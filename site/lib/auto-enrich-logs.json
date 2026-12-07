@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T03:25:04.443Z",
+  "lastRunAt": "2026-12-07T03:39:52.750Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8012,6 +8012,23 @@
       "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T03:25:04.443Z"
+    },
+    {
+      "id": "biology-content/ecossistemas-e-cadeias-alimentares-p3-2026-12-07T03:39:52.750Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "ecossistemas-e-cadeias-alimentares",
+      "href": "/naturezas/biologia/ecossistemas-e-cadeias-alimentares/",
+      "beforeChars": 53574,
+      "addedChars": -15,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T03:39:52.750Z"
     }
   ]
 }

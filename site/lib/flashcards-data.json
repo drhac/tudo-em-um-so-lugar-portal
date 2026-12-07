@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:25:04.443Z",
+  "updatedAt": "2026-12-07T03:39:52.750Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -814,6 +814,65 @@
           "front": "Qual é a diferença entre siRNA e miRNA na regulação gênica pós-transcricional?",
           "back": "siRNA geralmente induz degradação de mRNA alvo com complementaridade perfeita; miRNA frequentemente bloqueia a tradução com pareamento imperfeito.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "naturezas/biologia/ecossistemas-e-cadeias-alimentares": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "ecossistemas-e-cadeias-alimentares",
+      "updatedAt": "2026-12-07T03:39:52.750Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre habitat e nicho ecológico segundo a aula?",
+          "back": "Habitat é o lugar físico onde a espécie vive. Nicho ecológico abrange condições de vida, recursos utilizados e relações com outras espécies. Duas espécies podem compartilhar habitat, mas ocupar nichos distintos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual bioma brasileiro é exclusivamente nacional e possui vegetação xerófita adaptada a longos períodos de seca?",
+          "back": "A Caatinga é o bioma exclusivamente brasileiro, caracterizado por vegetação xerófita adaptada a longos períodos de seca.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula da produtividade primária líquida (PPL)?",
+          "back": "PPL = PPB - R, onde PPB é produtividade primária bruta e R é respiração das plantas. Representa a biomassa líquida disponível aos consumidores.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a eficiência média de transferência de energia entre níveis tróficos consecutivos?",
+          "back": "A eficiência ecológica média é de cerca de 10 por cento. A maior parte da energia é perdida como calor na respiração, excreção e partes não consumidas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em que tipo de pirâmide ecológica pode ocorrer inversão, com base menor que níveis superiores?",
+          "back": "Pirâmide de biomassa e pirâmide de número podem ser invertidas. Exemplo: fitoplâncton com baixa biomassa sustentando maior biomassa de zooplâncton por turnover rápido. A pirâmide de energia nunca se inverte.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a diferença entre cadeia alimentar e teia alimentar?",
+          "back": "Cadeia alimentar é uma sequência linear de transferência de energia. Teia alimentar é a rede interligada de várias cadeias, mostrando múltiplas relações alimentares reais no ecossistema.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual processo permite cadeias alimentares independentes da luz solar em aberturas hidrotermais?",
+          "back": "Quimiossíntese. Bactérias quimioautotróficas oxidam compostos inorgânicos como sulfeto de hidrogênio e metano para fixar CO2 em matéria orgânica, sem fotólise da água nem produção de O2.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre bioacumulação e bioconcentração?",
+          "back": "Bioacumulação envolve absorção do meio e ingestão de alimentos contaminados. Bioconcentração ocorre apenas por absorção direta do ambiente externo, como pelas brânquias, sem participação da dieta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é biomagnificação e em qual nível trófico ela é mais intensa?",
+          "back": "Biomagnificação é o aumento da concentração de contaminantes ao longo dos níveis tróficos. É mais intensa em predadores de topo, pois acumulam toxinas de muitas presas e as substâncias persistem nos tecidos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais contaminantes são exemplos de poluentes orgânicos persistentes (POPs) que se biomagnificam?",
+          "back": "Exemplos incluem DDT, PCBs e dioxinas. São resistentes à degradação, solúveis em gordura e transferem-se eficientemente entre níveis tróficos, atingindo concentrações críticas em predadores de topo.",
+          "tag": "Pegadinha"
         }
       ]
     }

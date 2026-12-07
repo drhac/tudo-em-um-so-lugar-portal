@@ -167,8 +167,20 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T03:25:04.443Z"
+    },
+    "biology-content/ecossistemas-e-cadeias-alimentares": {
+      "subject": "Biologia",
+      "slug": "ecossistemas-e-cadeias-alimentares",
+      "deckKey": "naturezas/biologia/ecossistemas-e-cadeias-alimentares",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -15,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T03:25:04.443Z",
+  "lastRunAt": "2026-12-07T03:39:52.750Z",
   "gapsFilled": {}
 }
