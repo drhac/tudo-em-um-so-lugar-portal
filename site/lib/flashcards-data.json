@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:24:54.078Z",
+  "updatedAt": "2026-12-07T08:39:43.786Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -1108,6 +1108,124 @@
         {
           "front": "Quais são os princípios de criação e exploração de espaço nos esportes coletivos?",
           "back": "Desmarcação, bloqueio, pick-and-roll e linhas de passe, visando desorganizar a defesa adversária e gerar oportunidades de finalização.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/evolucao-e-selecao-natural": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "evolucao-e-selecao-natural",
+      "updatedAt": "2026-12-07T08:40:22.750Z",
+      "cards": [
+        {
+          "front": "Qual unidade evolui biologicamente segundo a definição de evolução como mudança na composição genética de populações?",
+          "back": "A população, não o indivíduo. Indivíduos não evoluem durante a vida; apenas populações mudam suas frequências gênicas entre gerações por variantes hereditárias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a mutação não é direcionada pelas necessidades do organismo?",
+          "back": "Ocorre ao acaso, sem relação com necessidades futuras. O ambiente apenas seleciona variantes já existentes que conferem vantagem reprodutiva naquele contexto.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são as três condições necessárias para ocorrência de seleção natural?",
+          "back": "Variação entre indivíduos, parte dessa variação ser herdável e relação das variantes com diferenças de sobrevivência ou reprodução no ambiente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de seleção natural reduz a variabilidade fenotípica ao favorecer intermediários e eliminar extremos?",
+          "back": "Seleção estabilizadora. Mantém o traço estável ao longo do tempo, como o peso ao nascer em humanos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de seleção desloca a média da população para um fenótipo extremo em resposta a mudança ambiental?",
+          "back": "Seleção direcional. Favorece um extremo, como bicos maiores em aves durante seca com sementes duras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de seleção favorece extremos em ambos os lados e elimina intermediários, podendo levar à especiação simpátrica?",
+          "back": "Seleção disruptiva ou diversificadora. Pode formar dois grupos fenotípicos distintos dentro da mesma população.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo a teoria neutra de Kimura, o que fixa a maioria das substituições de nucleotídeos no DNA?",
+          "back": "Deriva genética, não seleção natural. A maioria das mutações é neutra ou quase neutra quanto à aptidão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para mutações estritamente neutras, como a taxa de substituição se relaciona com a taxa de mutação?",
+          "back": "É igual à taxa de mutação por geração, independentemente do tamanho efetivo da população, devido à probabilidade de fixação inversamente proporcional ao número de cópias.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que mede o índice dN/dS e o que indica valor maior que 1?",
+          "back": "Razão entre substituições não sinônimas (dN) e sinônimas (dS). Valor maior que 1 indica seleção positiva favorecendo mudanças de aminoácidos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são genes Hox e qual sua função principal no desenvolvimento animal?",
+          "back": "Genes homeóticos em clusters que determinam identidade segmentar ao eixo anteroposterior. Não criam estruturas, mas atribuem identidade posicional a células e tecidos.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/educacao-fisica/esporte-e-midia": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "esporte-e-midia",
+      "updatedAt": "2026-12-07T08:39:43.786Z",
+      "cards": [
+        {
+          "front": "Segundo Mauro Betti, o que caracteriza a passagem do esporte praticado para o esporte telespetáculo?",
+          "back": "Transformação do esporte em produto de entretenimento global financiado por direitos de transmissão, patrocínios bilionários e publicidade, mediado pela televisão e plataformas digitais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual mudança de regra no voleibol foi motivada pela lógica da televisão e em que ano foi adotada?",
+          "back": "Adoção do rally point (ponto a cada jogada) em 1998, tornando as partidas mais curtas e previsíveis para a grade de TV.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o excesso de espetacularização esportiva pode levar ao espectador sedentário?",
+          "back": "O cidadão substitui a prática esportiva pelo consumo passivo de transmissões, camisas e narrativas midiáticas, reduzindo a atividade física real.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o erro comum ao analisar a relação entre mídia e esporte?",
+          "back": "Acreditar que a mídia apenas transmite passivamente; na verdade, ela seleciona, edita, agenda horários, cria narrativas e influencia mudanças nas regras.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é monocultura esportiva na cobertura midiática brasileira?",
+          "back": "Concentração da visibilidade no futebol masculino profissional, deixando modalidades olímpicas, esportes femininos e paradesporto com espaço muito menor.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como o male gaze se manifesta na transmissão esportiva de atletas mulheres?",
+          "back": "Câmeras enquadram partes do corpo (pernas, glúteos, seios) em vez da execução técnica, reposicionando o espectador em consumo erótico do corpo feminino.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual efeito da baixa visibilidade midiática no esporte feminino é clássico no ENEM?",
+          "back": "Reduz patrocínios e salários de atletas mulheres, criando um ciclo de desigualdade que precisa ser rompido.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como os direitos de transmissão funcionam como ativo econômico no futebol brasileiro?",
+          "back": "A CBF negocia em bloco os direitos do Campeonato Brasileiro e distribui receitas entre clubes, com janelas de exclusividade que geram desigualdades históricas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença entre consumir esporte na mídia e praticar atividade física?",
+          "back": "Consumir é assistir a transmissões e comprar produtos; praticar é realizar atividade física corporal. A mídia pode confundir essas esferas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como as redes sociais transformam a figura do atleta na mídia esportiva?",
+          "back": "Atletas tornam-se produtores de conteúdo direto, sem mediação jornalística, criando a figura do atleta-influenciador e ampliando sua autonomia comunicativa.",
           "tag": "Conceito"
         }
       ]

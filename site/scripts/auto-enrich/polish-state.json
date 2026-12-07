@@ -227,9 +227,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T08:24:54.078Z"
+    },
+    "biology-content/evolucao-e-selecao-natural": {
+      "subject": "Biologia",
+      "slug": "evolucao-e-selecao-natural",
+      "deckKey": "naturezas/biologia/evolucao-e-selecao-natural",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 5,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T08:40:22.750Z"
+    },
+    "physical-education-content/esporte-e-midia": {
+      "subject": "Educação Física",
+      "slug": "esporte-e-midia",
+      "deckKey": "outros/educacao-fisica/esporte-e-midia",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T08:39:43.786Z"
     }
   },
-  "lastRunAt": "2026-12-07T08:24:54.078Z",
+  "lastRunAt": "2026-12-07T08:39:43.786Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

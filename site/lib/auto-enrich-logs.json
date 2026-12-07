@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T08:24:54.078Z",
+  "lastRunAt": "2026-12-07T08:39:43.786Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8821,6 +8821,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T08:24:54.078Z"
+    },
+    {
+      "id": "biology-content/evolucao-e-selecao-natural-p3-2026-12-07T08:40:22.750Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "evolucao-e-selecao-natural",
+      "href": "/naturezas/biologia/evolucao-e-selecao-natural/",
+      "beforeChars": 55908,
+      "addedChars": 5,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T08:40:22.750Z"
+    },
+    {
+      "id": "physical-education-content/esporte-e-midia-p3-2026-12-07T08:39:43.786Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "esporte-e-midia",
+      "href": "/outros/educacao-fisica/esporte-e-midia/",
+      "beforeChars": 47616,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T08:39:43.786Z"
     }
   ]
 }
