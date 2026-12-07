@@ -75,12 +75,50 @@ export function Header() {
         >
           <span
             aria-hidden="true"
-            className="grid h-7 w-7 shrink-0 grid-cols-2 place-items-center gap-0.5 rounded-xs border border-line-strong bg-surface-2 p-1 transition-transform duration-base ease-snap group-hover:scale-110 group-hover:rotate-3"
+            className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#FACC15]/50 bg-[#080A0F] shadow-[0_0_14px_rgba(250,204,21,0.22)] transition-transform duration-base ease-snap group-hover:scale-110 group-hover:rotate-3"
           >
-            <span className="h-2 w-2 rounded-full bg-humanas shadow-[0_0_6px_rgba(139,92,246,0.6)]" />
-            <span className="h-2 w-2 rounded-full bg-exatas shadow-[0_0_6px_rgba(14,165,233,0.6)]" />
-            <span className="h-2 w-2 rounded-full bg-naturezas shadow-[0_0_6px_rgba(16,185,129,0.6)]" />
-            <span className="h-2 w-2 rounded-full bg-outros shadow-[0_0_6px_rgba(245,158,11,0.6)]" />
+            <svg
+              viewBox="0 0 64 64"
+              className="h-full w-full"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <radialGradient id="hdr-omega-glow" cx="50%" cy="46%" r="52%">
+                  <stop offset="0%" stopColor="#FACC15" stopOpacity="0.32" />
+                  <stop offset="65%" stopColor="#CA8A04" stopOpacity="0.08" />
+                  <stop offset="100%" stopColor="#080A0F" stopOpacity="0" />
+                </radialGradient>
+                <linearGradient id="hdr-omega-stroke" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#FEF9C3" />
+                  <stop offset="48%" stopColor="#FACC15" />
+                  <stop offset="100%" stopColor="#CA8A04" />
+                </linearGradient>
+              </defs>
+              <rect width="64" height="64" fill="url(#hdr-omega-glow)" />
+              <g fill="#FACC15" fillOpacity="0.34">
+                <circle cx="11" cy="14" r="1.4" />
+                <circle cx="53" cy="14" r="1.4" />
+                <circle cx="9" cy="31" r="1.2" />
+                <circle cx="55" cy="31" r="1.2" />
+                <circle cx="32" cy="7" r="1.3" />
+              </g>
+              <path
+                d="M12.5 46.5V50.5H24.5V43.5C19.1 40.3 15.6 34.5 15.6 27.9C15.6 18.6 22.9 11.5 32 11.5C41.1 11.5 48.4 18.6 48.4 27.9C48.4 34.5 44.9 40.3 39.5 43.5V50.5H51.5V46.5"
+                stroke="url(#hdr-omega-stroke)"
+                strokeWidth="5.2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              <path
+                d="M20.5 27.9C20.5 21.4 25.6 16.4 32 16.4C38.4 16.4 43.5 21.4 43.5 27.9"
+                stroke="#FEF9C3"
+                strokeOpacity="0.55"
+                strokeWidth="1.4"
+                strokeLinecap="round"
+                strokeDasharray="2.5 4"
+              />
+            </svg>
           </span>
           <span className="hidden whitespace-nowrap font-display text-[15px] font-semibold tracking-[-0.02em] text-text min-[440px]:inline">
             Tudo em um <em className="font-normal italic text-focus">só</em> lugar
