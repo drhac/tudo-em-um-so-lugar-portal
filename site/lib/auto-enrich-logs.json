@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T02:54:55.416Z",
+  "lastRunAt": "2026-12-07T03:10:06.389Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -7967,6 +7967,34 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T02:54:55.416Z"
+    },
+    {
+      "id": "biology-content/divisao-celular-p3-2026-12-07T03:10:02.716Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "divisao-celular",
+      "href": "/naturezas/biologia/divisao-celular/",
+      "beforeChars": 44085,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T03:10:02.716Z"
+    },
+    {
+      "id": "physical-education-content/ginasticas-p3-2026-12-07T03:10:06.389Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "ginasticas",
+      "href": "/outros/educacao-fisica/ginasticas/",
+      "beforeChars": 52219,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T03:10:06.389Z"
     }
   ]
 }

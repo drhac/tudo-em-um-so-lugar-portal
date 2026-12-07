@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:54:55.416Z",
+  "updatedAt": "2026-12-07T03:10:06.389Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -637,6 +637,124 @@
           "front": "Quando a inclusão plena na aula de Educação Física pode não ser viável?",
           "back": "Quando há risco comprovado à segurança do estudante ou de outros, devendo ser oferecida alternativa equivalente com acompanhamento da equipe multiprofissional.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "naturezas/biologia/divisao-celular": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "divisao-celular",
+      "updatedAt": "2026-12-07T03:10:02.716Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre bipartição bacteriana e mitose eucariótica quanto ao aparelho de divisão?",
+          "back": "A bipartição bacteriana não utiliza fuso mitótico nem envoltória nuclear; a segregação do cromossomo circular ocorre por mecanismos distintos, enquanto a mitose emprega fuso de microtúbulos e cinetocoros.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual proteína bacteriana é homóloga funcional da tubulina e forma o anel contrátil Z-ring na bipartição?",
+          "back": "A proteína FtsZ polimeriza na presença de GTP, formando o anel Z que recruta o divisoma e orienta a formação do septo no meio celular.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em qual fase do ciclo celular ocorre a duplicação do DNA e quais complexos ciclina-CDK predominam no fim de G1 e início de S?",
+          "back": "A duplicação ocorre na fase S. Predominam os complexos ciclina D-CDK4/6 e ciclina E-CDK2, que fosforilam pRb e liberam o fator E2F para iniciar a replicação.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o papel do p53 no checkpoint de danos ao DNA e o que acontece se o dano for irreparável?",
+          "back": "O p53 ativa a transcrição de p21, inibindo complexos ciclina-CDK e bloqueando o ciclo em G1 para reparo; se o dano for irreparável, induz apoptose ou senescência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual complexo promove a transição da metáfase para a anáfase e como ele atua?",
+          "back": "O complexo APC/C ubiquitina securinas e ciclinas, levando à degradação da securina, ativação da separase e clivagem da coesina, permitindo a separação das cromátides-irmãs.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o número cromossômico das células resultantes da meiose em relação à célula-mãe diploide?",
+          "back": "As quatro células-filhas são haploides (n), com metade do número cromossômico da célula-mãe diploide (2n), devido a duas divisões consecutivas sem nova replicação de DNA entre elas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em que momento da meiose ocorre o crossing-over e qual sua consequência genética?",
+          "back": "O crossing-over ocorre na profase I da meiose, entre cromátides não-irmãs de homólogos, gerando recombinação genética e variabilidade nas células gaméticas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são sincícios e cite um exemplo humano de formação por fusão celular.",
+          "back": "Sincícios são células multinucleadas resultantes de citocinese incompleta ou fusão de precursores. Exemplo: osteoclastos, formados pela fusão de monócitos/macrófagos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que células vegetais não realizam citocinese por estrangulamento como as células animais?",
+          "back": "Possuem parede celular rígida, impossibilitando o estreitamento por anel de actina-miosina; formam uma placa celular a partir de vesículas de Golgi que se fundem no plano equatorial.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a consequência da endomitose em células somáticas e cite exemplo humano?",
+          "back": "A endomitose replica o DNA sem divisão celular, gerando poliploidia. Exemplo: megacariócitos da medula óssea, que tornam-se poliploides antes de produzir plaquetas.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/educacao-fisica/ginasticas": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "ginasticas",
+      "updatedAt": "2026-12-07T03:10:06.389Z",
+      "cards": [
+        {
+          "front": "Quais são as três grandes vertentes da ginástica segundo a BNCC?",
+          "back": "Ginástica de condicionamento físico, ginástica de conscientização corporal e ginásticas competitivas e demonstrativas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os cinco aparelhos portáteis da Ginástica Rítmica?",
+          "back": "Corda, arco, bola, maças e fita.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os quatro aparelhos da Ginástica Artística Feminina?",
+          "back": "Solo, salto sobre a mesa, barras assimétricas e trave de equilíbrio.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a marca central da Ginástica Para Todos (GPT)?",
+          "back": "Caráter não competitivo, participativo e inclusivo, sem pódio nem eliminação.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre Ginástica Artística e Ginástica Rítmica quanto aos aparelhos?",
+          "back": "Artística usa grandes aparelhos fixos (argolas, trave, barras, cavalo); Rítmica usa os cinco aparelhos portáteis.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza a ginástica de condicionamento físico segundo o ENEM?",
+          "back": "Exercitar-se para saúde e autonomia funcional, diferentemente da corpolatria ou culto extremo ao corpo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais métodos pertencem à ginástica de conscientização corporal?",
+          "back": "Yoga, tai chi chuan, alongamento consciente, eutonia, antiginástica, RPG, Pilates, Feldenkrais e Alexander.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre treinamento funcional e calistenia?",
+          "back": "Funcional imita atividades diárias com ênfase em core e propriocepção; calistenia usa peso corporal para desenvolver força relativa.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quem foram os principais nomes da ginástica na Idade Moderna?",
+          "back": "Guts Muths, Jahn e Ling.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o objetivo principal da ginástica de conscientização corporal?",
+          "back": "Percepção respiratória, alinhamento postural, relaxamento e equilíbrio corpo-mente.",
+          "tag": "Conceito"
         }
       ]
     }

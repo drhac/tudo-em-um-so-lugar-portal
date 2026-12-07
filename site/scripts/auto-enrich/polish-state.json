@@ -131,7 +131,31 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T02:54:55.416Z"
+    },
+    "biology-content/divisao-celular": {
+      "subject": "Biologia",
+      "slug": "divisao-celular",
+      "deckKey": "naturezas/biologia/divisao-celular",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T03:10:02.716Z"
+    },
+    "physical-education-content/ginasticas": {
+      "subject": "Educação Física",
+      "slug": "ginasticas",
+      "deckKey": "outros/educacao-fisica/ginasticas",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T03:10:06.389Z"
     }
   },
-  "lastRunAt": "2026-12-07T02:54:55.416Z"
+  "lastRunAt": "2026-12-07T03:10:06.389Z"
 }
