@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T04:21:25.318Z",
+  "lastRunAt": "2026-12-07T04:36:26.588Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -276,6 +276,34 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T04:21:25.318Z"
+    },
+    "geography-content/climatologia": {
+      "subject": "Geografia",
+      "slug": "climatologia",
+      "addedChars": 6973,
+      "h2Count": 3,
+      "chapterTitles": [
+        "Tipos de Chuvas: Convectiva, Frontal e Orográfica",
+        "Tabela Comparativa dos Tipos de Chuva",
+        "Exemplos Aplicados e Resolução Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T04:36:24.462Z"
+    },
+    "geography-content/industria-e-energia": {
+      "subject": "Geografia",
+      "slug": "industria-e-energia",
+      "addedChars": 8702,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Modais de Transporte e Logística no Brasil",
+        "Industrialização Brasileira e Substituição de Importações",
+        "Desconcentração Industrial e Novos Espaços Produtivos",
+        "Tabela Comparativa: Modais de Transporte e Logística",
+        "Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T04:36:26.588Z"
     }
   }
 }

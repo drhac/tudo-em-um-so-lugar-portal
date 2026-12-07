@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T04:21:25.318Z",
+  "lastRunAt": "2026-12-07T04:36:26.588Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8177,6 +8177,52 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T04:21:25.318Z"
+    },
+    {
+      "id": "geography-content/climatologia-p3b-2026-12-07T04:36:24.462Z",
+      "phase": 4,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "climatologia",
+      "href": "/humanas/geografia/climatologia/",
+      "beforeChars": 53143,
+      "addedChars": 6973,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 3,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Tipos de Chuvas: Convectiva, Frontal e Orográfica",
+        "Tabela Comparativa dos Tipos de Chuva",
+        "Exemplos Aplicados e Resolução Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T04:36:24.462Z"
+    },
+    {
+      "id": "geography-content/industria-e-energia-p3b-2026-12-07T04:36:26.588Z",
+      "phase": 4,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "industria-e-energia",
+      "href": "/humanas/geografia/industria-e-energia/",
+      "beforeChars": 5124,
+      "addedChars": 8702,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Modais de Transporte e Logística no Brasil",
+        "Industrialização Brasileira e Substituição de Importações",
+        "Desconcentração Industrial e Novos Espaços Produtivos",
+        "Tabela Comparativa: Modais de Transporte e Logística",
+        "Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T04:36:26.588Z"
     }
   ]
 }

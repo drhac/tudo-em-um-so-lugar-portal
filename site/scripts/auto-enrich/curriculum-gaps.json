@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T04:22:32.018Z",
+  "generatedAt": "2026-12-07T04:37:24.531Z",
   "summary": {
-    "generatedAt": "2026-12-07T04:22:32.018Z",
+    "generatedAt": "2026-12-07T04:37:24.531Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 521,
+    "covered": 523,
     "shallow": 15,
-    "missing": 11,
-    "coveragePct": 95
+    "missing": 9,
+    "coveragePct": 96
   },
   "disciplines": [
     {
@@ -15,10 +15,10 @@
       "subjectName": "Geografia",
       "areaId": "humanas",
       "totalTopics": 65,
-      "covered": 59,
+      "covered": 61,
       "shallow": 2,
-      "missing": 4,
-      "coveragePct": 91
+      "missing": 2,
+      "coveragePct": 94
     },
     {
       "subjectSlug": "historia",
@@ -161,87 +161,8 @@
       "coveragePct": 93
     }
   ],
-  "lessonsWithGaps": 25,
+  "lessonsWithGaps": 24,
   "queue": [
-    {
-      "key": "geography-content/climatologia",
-      "subjectSlug": "geografia",
-      "subject": "Geografia",
-      "areaId": "humanas",
-      "dir": "geography-content",
-      "slug": "climatologia",
-      "targetFile": "site/lib/topics/geography-content/climatologia.ts",
-      "missing": [
-        {
-          "id": "geo-tipos-de-chuva",
-          "label": "Tipos de Chuvas (Convectiva, Frontal e Orográfica)",
-          "terms": [
-            "chuva orográfica",
-            "chuva frontal",
-            "chuva convectiva"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "geography-content/industria-e-energia",
-      "subjectSlug": "geografia",
-      "subject": "Geografia",
-      "areaId": "humanas",
-      "dir": "geography-content",
-      "slug": "industria-e-energia",
-      "targetFile": "site/lib/topics/geography-content/industria-e-energia.ts",
-      "missing": [
-        {
-          "id": "geo-modais-transporte",
-          "label": "Modais de Transporte e Logística no Brasil (Rodoviarismo vs Ferroviário/Hidroviário)",
-          "terms": [
-            "rodoviarismo",
-            "modais de transporte",
-            "intermodalidade"
-          ],
-          "priority": "media",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [
-        {
-          "id": "geo-industrializacao-brasil",
-          "label": "Industrialização Brasileira, Substituição de Importações e Desconcentração Industrial",
-          "terms": [
-            "substituição de importações",
-            "desconcentração industrial",
-            "desindustrialização"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 5
-    },
     {
       "key": "geography-content/migracoes",
       "subjectSlug": "geografia",
@@ -903,6 +824,36 @@
             "FUVEST"
           ],
           "occurrences": 1
+        }
+      ],
+      "priorityScore": 1
+    },
+    {
+      "key": "geography-content/industria-e-energia",
+      "subjectSlug": "geografia",
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "dir": "geography-content",
+      "slug": "industria-e-energia",
+      "targetFile": "site/lib/topics/geography-content/industria-e-energia.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "geo-modais-transporte",
+          "label": "Modais de Transporte e Logística no Brasil (Rodoviarismo vs Ferroviário/Hidroviário)",
+          "terms": [
+            "rodoviarismo",
+            "modais de transporte",
+            "intermodalidade"
+          ],
+          "priority": "media",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST"
+          ],
+          "occurrences": 2
         }
       ],
       "priorityScore": 1
