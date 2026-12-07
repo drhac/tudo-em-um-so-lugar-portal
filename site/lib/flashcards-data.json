@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:54:49.301Z",
+  "updatedAt": "2026-12-07T12:10:03.612Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2761,6 +2761,124 @@
           "front": "O que caracteriza uma tese autoral na redação da UEL e qual é o erro de uma tese fraca?",
           "back": "Afirmação declarativa que antecipa o posicionamento e anuncia os dois eixos do texto. Tese fraca repete o tema ou diz apenas que o assunto é um problema grave, sem tomada de posição.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/america-latina": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "america-latina",
+      "updatedAt": "2026-12-07T12:06:19.385Z",
+      "cards": [
+        {
+          "front": "Qual critério define historicamente a América Latina como região?",
+          "back": "Predomínio de línguas de origem latina, especialmente espanhol e português, em países americanos. É denominação histórico-cultural, não coincidindo exatamente com América do Sul, América Central e Caribe.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a América Latina não é uma unidade homogênea?",
+          "back": "Por reunir povos indígenas, diásporas africanas, migrações europeias e asiáticas e sociedades mestiças, com histórias, idiomas, economias e identidades diversas, sem uma única experiência latino-americana.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que persistiu nas economias latino-americanas após as independências do século XIX?",
+          "back": "Estruturas fundiárias concentradas, especialização exportadora e desigualdade, apesar da mudança na soberania política.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a premissa central da teoria centro-periferia aplicada à América Latina?",
+          "back": "Países centrais acumulam capital explorando periféricas, que se especializam na exportação de produtos primários e importam manufaturados, gerando dependência estrutural.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha ao comparar países da América Latina?",
+          "back": "Achar que todos seguiram o mesmo caminho de atraso inevitável; na verdade, houve escolhas, conflitos e formas de agência locais diferentes entre países e períodos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o objetivo da ALALC criada em 1960?",
+          "back": "Promover a integração econômica dos países latino-americanos por meio de acordos comerciais e redução de barreiras alfandegárias entre os membros.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi a principal limitação da ALALC como projeto de integração?",
+          "back": "Pouca complementaridade entre economias, protecionismo nacional e dificuldade de eliminar barreiras comerciais, limitando o comércio intra-regional.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o objetivo do ALADI, sucessor da ALALC?",
+          "back": "Aprofundar a integração econômica latino-americana com maior flexibilidade, permitindo acordos parciais e preferenciais entre países ou grupos de países.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença entre ALALC e ALADI em termos de flexibilidade?",
+          "back": "A ALADI substituiu a rigidez da ALALC por acordos parciais e preferenciais, permitindo integração entre subgrupos de países sem exigir adesão total de todos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o principal desafio dos projetos de integração na América Latina?",
+          "back": "Superar a dependência de mercados externos, a baixa complementaridade produtiva e o protecionismo nacional para viabilizar o comércio e a cooperação intra-regional.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/norma-culta-na-redacao": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "norma-culta-na-redacao",
+      "updatedAt": "2026-12-07T12:10:03.612Z",
+      "cards": [
+        {
+          "front": "Qual o limite de desvios permitidos pelo ENEM para obter 200 pontos na Competência 1?",
+          "back": "No máximo dois desvios gramaticais ou ortográficos leves e uma falha de estrutura sintática, sem que sejam recorrentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro de pontuação ocorre ao separar sujeito e predicado por vírgula?",
+          "back": "Vírgula inadequada entre sujeito e verbo, como em “A falta de investimento, compromete o futuro”. A vírgula não deve separar sujeito de predicado.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como escrever corretamente a expressão que indica finalidade?",
+          "back": "Escreve-se separado: “a fim de reduzir desigualdades”. Junto, “afim” significa afinidade ou semelhança, como em “ideias afins”.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre “acerca de”, “a cerca de” e “há cerca de”?",
+          "back": "“Acerca de” significa sobre ou a respeito de. “A cerca de” indica distância aproximada. “Há cerca de” indica tempo passado aproximado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quando é obrigatória a vírgula após adjunto adverbial deslocado?",
+          "back": "Quando o adjunto adverbial deslocado tem três ou mais palavras, como em “No Brasil contemporâneo, a desigualdade persiste”.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a regra de crase com substantivo feminino plural precedido de artigo?",
+          "back": "Usa-se crase: “às escolas públicas”. Não se usa crase quando não há artigo: “a escolas públicas” está incorreto; o correto é “às escolas públicas”.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a colocação pronominal correta em “observa-se” ou “observam-se”?",
+          "back": "Concorda com o sujeito real: “observam-se muitos casos” (plural) e “observa-se um caso” (singular). O verbo acompanha o substantivo após ele.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre norma culta, norma padrão e norma de uso?",
+          "back": "Norma culta: usos prestigiados ensinados formalmente. Norma padrão: variedade oficial de referência. Norma de uso: empregos reais na prática dos falantes, incluindo variações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza desvio normativo versus erro de desempenho na correção de redações?",
+          "back": "Desvio normativo é violação sistemática da norma culta. Erro de desempenho é lapso ocasional, não recorrente, que não compromete o domínio da norma.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a regra de crase antes de verbo no infinitivo?",
+          "back": "Não há crase antes de verbo no infinitivo. Exemplo correto: “Frente aos problemas, visa reduzir desigualdades”, sem crase antes de “reduzir”.",
+          "tag": "Exceção"
         }
       ]
     }

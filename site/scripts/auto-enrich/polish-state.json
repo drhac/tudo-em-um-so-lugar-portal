@@ -563,9 +563,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T11:54:49.301Z"
+    },
+    "geography-content/america-latina": {
+      "subject": "Geografia",
+      "slug": "america-latina",
+      "deckKey": "humanas/geografia/america-latina",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T12:06:19.385Z"
+    },
+    "redacao-content/norma-culta-na-redacao": {
+      "subject": "Redação",
+      "slug": "norma-culta-na-redacao",
+      "deckKey": "outros/redacao/norma-culta-na-redacao",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -2,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T12:10:03.612Z"
     }
   },
-  "lastRunAt": "2026-12-07T11:54:49.301Z",
+  "lastRunAt": "2026-12-07T12:10:03.612Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
