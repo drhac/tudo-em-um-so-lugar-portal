@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T05:52:22.001Z",
+  "generatedAt": "2026-12-07T06:07:12.854Z",
   "summary": {
-    "generatedAt": "2026-12-07T05:52:22.001Z",
+    "generatedAt": "2026-12-07T06:07:12.854Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 529,
-    "shallow": 15,
-    "missing": 3,
+    "covered": 531,
+    "shallow": 14,
+    "missing": 2,
     "coveragePct": 97
   },
   "disciplines": [
@@ -105,10 +105,10 @@
       "subjectName": "Biologia",
       "areaId": "naturezas",
       "totalTopics": 80,
-      "covered": 77,
-      "shallow": 3,
+      "covered": 78,
+      "shallow": 2,
       "missing": 0,
-      "coveragePct": 96
+      "coveragePct": 98
     },
     {
       "subjectSlug": "quimica",
@@ -135,10 +135,10 @@
       "subjectName": "Matemática",
       "areaId": "exatas",
       "totalTopics": 32,
-      "covered": 28,
+      "covered": 29,
       "shallow": 2,
-      "missing": 2,
-      "coveragePct": 88
+      "missing": 1,
+      "coveragePct": 91
     },
     {
       "subjectSlug": "geometria",
@@ -161,7 +161,7 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 18,
+  "lessonsWithGaps": 16,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -226,74 +226,6 @@
       ],
       "shallow": [],
       "priorityScore": 5
-    },
-    {
-      "key": "math-content/funcao-afim",
-      "subjectSlug": "matematica",
-      "subject": "Matemática",
-      "areaId": "exatas",
-      "dir": "math-content",
-      "slug": "funcao-afim",
-      "targetFile": "site/lib/topics/math-content/funcao-afim.ts",
-      "missing": [
-        {
-          "id": "mat-inequacoes-primeiro-grau",
-          "label": "Estudo do Sinal e Inequações do 1º Grau (Produto e Quociente)",
-          "terms": [
-            "estudo do sinal",
-            "inequacao do primeiro grau",
-            "inequacao produto",
-            "inequacao quociente"
-          ],
-          "priority": "media",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 3
-    },
-    {
-      "key": "biology-content/zoologia-animais",
-      "subjectSlug": "biologia",
-      "subject": "Biologia",
-      "areaId": "naturezas",
-      "dir": "biology-content",
-      "slug": "zoologia-animais",
-      "targetFile": "site/lib/topics/biology-content/zoologia-animais.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "bio-teniase-cisticercose",
-          "label": "Teníase e Cisticercose (Taenia solium e Taenia saginata)",
-          "terms": [
-            "teniase",
-            "cisticercose",
-            "taenia solium",
-            "taenia saginata",
-            "cisticerco",
-            "solitaria"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "UNIOESTE",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 2
     },
     {
       "key": "chemistry-content/equilibrio-quimico",

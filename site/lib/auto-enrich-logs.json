@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T05:51:14.622Z",
+  "lastRunAt": "2026-12-07T06:06:24.722Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8418,6 +8418,53 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T05:51:14.622Z"
+    },
+    {
+      "id": "math-content/funcao-afim-p3b-2026-12-07T06:06:22.447Z",
+      "phase": 4,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "funcao-afim",
+      "href": "/exatas/matematica/funcao-afim/",
+      "beforeChars": 34021,
+      "addedChars": 4653,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Estudo do Sinal de Expressões do Primeiro Grau",
+        "Inequações do Primeiro Grau por Produto e Quociente",
+        "Exemplos Resolvidos Passo a Passo",
+        "Tabela Comparativa: Sinais e Soluções de Inequações do Primeiro Grau",
+        "Aplicação no Contexto do Paraná e do Brasil"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T06:06:22.447Z"
+    },
+    {
+      "id": "biology-content/zoologia-animais-p3b-2026-12-07T06:06:24.722Z",
+      "phase": 4,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "zoologia-animais",
+      "href": "/naturezas/biologia/zoologia-animais/",
+      "beforeChars": 52547,
+      "addedChars": 5602,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 4,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Teníase e Cisticercose: Doenças Causadas por Taenia solium e Taenia saginata",
+        "Ciclo de Vida e Transmissão da Teníase",
+        "Cisticercose: Quando a Larva Invade o Corpo Humano",
+        "Prevenção e Controle no Brasil e no Paraná"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T06:06:24.722Z"
     }
   ]
 }

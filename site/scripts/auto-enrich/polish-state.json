@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T05:51:14.622Z",
+  "lastRunAt": "2026-12-07T06:06:24.722Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -427,6 +427,35 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T05:51:14.622Z"
+    },
+    "math-content/funcao-afim": {
+      "subject": "Matemática",
+      "slug": "funcao-afim",
+      "addedChars": 4653,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Estudo do Sinal de Expressões do Primeiro Grau",
+        "Inequações do Primeiro Grau por Produto e Quociente",
+        "Exemplos Resolvidos Passo a Passo",
+        "Tabela Comparativa: Sinais e Soluções de Inequações do Primeiro Grau",
+        "Aplicação no Contexto do Paraná e do Brasil"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T06:06:22.447Z"
+    },
+    "biology-content/zoologia-animais": {
+      "subject": "Biologia",
+      "slug": "zoologia-animais",
+      "addedChars": 5602,
+      "h2Count": 4,
+      "chapterTitles": [
+        "Teníase e Cisticercose: Doenças Causadas por Taenia solium e Taenia saginata",
+        "Ciclo de Vida e Transmissão da Teníase",
+        "Cisticercose: Quando a Larva Invade o Corpo Humano",
+        "Prevenção e Controle no Brasil e no Paraná"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T06:06:24.722Z"
     }
   }
 }
