@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T14:40:18.345Z",
+  "lastRunAt": "2026-12-07T14:55:14.040Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9671,6 +9671,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T14:40:18.345Z"
+    },
+    {
+      "id": "geography-content/migracoes-p3-2026-12-07T14:53:01.057Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "migracoes",
+      "href": "/humanas/geografia/migracoes/",
+      "beforeChars": 14612,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 8,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T14:53:01.057Z"
+    },
+    {
+      "id": "literature-content/realismo-e-naturalismo-p3-2026-12-07T14:55:14.040Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "realismo-e-naturalismo",
+      "href": "/outros/literatura/realismo-e-naturalismo/",
+      "beforeChars": 53381,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T14:55:14.040Z"
     }
   ]
 }

@@ -827,9 +827,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T14:40:18.345Z"
+    },
+    "geography-content/migracoes": {
+      "subject": "Geografia",
+      "slug": "migracoes",
+      "deckKey": "humanas/geografia/migracoes",
+      "pagesChecked": 1,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 8,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T14:53:01.057Z"
+    },
+    "literature-content/realismo-e-naturalismo": {
+      "subject": "Literatura",
+      "slug": "realismo-e-naturalismo",
+      "deckKey": "outros/literatura/realismo-e-naturalismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T14:55:14.040Z"
     }
   },
-  "lastRunAt": "2026-12-07T14:40:18.345Z",
+  "lastRunAt": "2026-12-07T14:55:14.040Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

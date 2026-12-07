@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:40:18.345Z",
+  "updatedAt": "2026-12-07T14:55:14.040Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -4038,6 +4038,114 @@
         {
           "front": "Qual é a principal característica do eu lírico na poesia de Casimiro de Abreu e Fagundes Varela?",
           "back": "Construção da primeira pessoa subjetiva, com sentimento exacerbado, nostalgia e natureza interagindo com o eu poético.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/migracoes": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "migracoes",
+      "updatedAt": "2026-12-07T14:53:01.057Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre migração e mobilidade cotidiana segundo o texto?",
+          "back": "Migração é mudança de residência habitual que atravessa divisão espacial e temporalmente relevante. Mobilidade cotidiana, como ir trabalhar ou estudar, não implica necessariamente mudança de residência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como se chama quem chega ao destino e quem sai da origem em um fluxo migratório?",
+          "back": "Imigrante é quem chega ao lugar de destino. Emigrante é quem sai do lugar de origem. O mesmo movimento recebe nomes diferentes conforme a perspectiva.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a migração pendular e onde é comum no Brasil?",
+          "back": "Deslocamento diário ou semanal entre residência e trabalho/estudo com retorno ao ponto de origem, mantendo domicílio fixo. Comum em regiões metropolitanas, como Curitiba e São Paulo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o risco de usar apenas fatores de expulsão e atração para explicar migrações?",
+          "back": "É uma simplificação que pode reduzir escolhas a uma conta mecânica, ignorando redes de parentesco, custos, leis, gênero, idade e recursos que determinam quem parte e para onde.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é migração seletiva e qual seu efeito sobre origem e destino?",
+          "back": "É a saída de grupos com características específicas (idade, profissão, gênero). Altera a composição etária e profissional tanto do local de origem quanto do destino.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os possíveis efeitos das remessas de migrantes sobre a localidade de origem?",
+          "back": "Podem sustentar famílias, mas a saída de trabalhadores também pode aprofundar carências locais. Os efeitos variam conforme o contexto e não são uniformes.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é migração forçada e exemplos citados na aula?",
+          "back": "É o deslocamento não voluntário causado por conflitos, perseguições ou desastres. Inclui refúgio e deslocamento interno, diferindo da migração voluntária por trabalho ou estudo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual distinção entre imigração e emigração em relação ao mesmo fluxo migratório?",
+          "back": "São perspectivas opostas do mesmo movimento: imigração é vista do destino (quem chega) e emigração da origem (quem sai). Não são fenômenos distintos.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/literatura/realismo-e-naturalismo": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "realismo-e-naturalismo",
+      "updatedAt": "2026-12-07T14:55:14.040Z",
+      "cards": [
+        {
+          "front": "Qual ano marca o início do Realismo e do Naturalismo no Brasil e quais obras fundamentais foram publicadas nele?",
+          "back": "1881, com Memórias póstumas de Brás Cubas, de Machado de Assis, e O Mulato, de Aluísio Azevedo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três fatores deterministas do meio segundo Hippolyte Taine, base do Naturalismo?",
+          "back": "Raça, meio e momento.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a principal diferença de foco entre Realismo e Naturalismo na análise dos personagens?",
+          "back": "Realismo analisa a psicologia e a moral de indivíduos da elite; Naturalismo analisa grupos marginalizados sob determinação biológica e ambiental.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é zoomorfização no Naturalismo e qual efeito produz na descrição dos personagens?",
+          "back": "É a comparação do ser humano a animais, reduzindo seu comportamento a instintos biológicos e forças do meio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Machado de Assis pode ser classificado como naturalista? Justifique com base em sua postura frente ao cientificismo.",
+          "back": "Não. Machado satiriza o determinismo cientificista, como no Humanitismo de Quincas Borba e na psiquiatria de O alienista.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a pegadinha ao interpretar o relacionamento entre Bentinho e Capitu em Dom Casmurro?",
+          "back": "Não se pode afirmar com certeza se Capitu traiu, pois a narrativa é filtrada pelo ponto de vista parcial e não confiável de Bentinho.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual obra de Aluísio Azevedo é considerada o marco inaugural do Naturalismo brasileiro e em que cenário se passa?",
+          "back": "O Mulato (1881), ambientado no Maranhão, com protagonista mestiço submetido a forças de raça, meio e momento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais autoras oitocentistas ampliam o Realismo brasileiro ao criticar o patriarcado e reivindicar autonomia feminina?",
+          "back": "Júlia Lopes de Almeida, com A falência, e Josefina Álvares de Azevedo, com O voto feminino.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a proposta central do romance experimental de Émile Zola, inspirado em Claude Bernard?",
+          "back": "Transferir para a ficção o método da ciência experimental, fazendo do romancista um observador que testa hipóteses sobre o comportamento humano.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença entre Naturalismo de denúncia social e de análise patológica no Brasil?",
+          "back": "Denúncia social, de Aluísio Azevedo, expõe exploração de escravizados e cortiços; análise patológica, de Adolfo Caminha, foca desvios e doenças mentais.",
           "tag": "Conceito"
         }
       ]
