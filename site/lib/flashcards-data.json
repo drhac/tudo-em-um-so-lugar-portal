@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:54:31.237Z",
+  "updatedAt": "2026-12-07T20:09:58.628Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -6211,6 +6211,124 @@
         {
           "front": "Qual pegadinha comum em vestibulares confunde resumo com resenha crítica?",
           "back": "Acreditar que resenha é apenas relato de conteúdo ou opinião solta. Na verdade, é gênero argumentativo que exige posição fundamentada sobre o texto analisado.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/grandes-navegacoes": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "grandes-navegacoes",
+      "updatedAt": "2026-12-07T20:09:56.852Z",
+      "cards": [
+        {
+          "front": "Qual foi o objetivo principal das navegações portuguesas no século XV em relação ao comércio de especiarias?",
+          "back": "Buscar rota marítima alternativa para as Índias, evitando intermediários otomanos e venezianos no comércio de pimenta, cravo, canela e noz-moscada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quem concluiu a primeira circum-navegação do globo após a morte de Fernão de Magalhães nas Filipinas?",
+          "back": "Juan Sebastián Elcano concluiu a viagem em 1522, comprovando a escala global das rotas e os custos humanos da expansão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que o Tratado de Tordesilhas de 1494 realmente representava na divisão de terras entre Portugal e Espanha?",
+          "back": "Uma pretensão diplomática entre as coroas ibéricas, sem consentimento dos povos indígenas e sem impedir a entrada de outras potências europeias.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o impacto demográfico das doenças europeias sobre as populações indígenas americanas no primeiro contato?",
+          "back": "Varíola, sarampo e outras doenças causaram mortandade em massa, facilitando a conquista europeia e alterando drasticamente as sociedades ameríndias.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais embarcações foram fundamentais para as Grandes Navegações e qual delas permitiu maior capacidade de carga?",
+          "back": "Caravelas eram ágeis para exploração; naus e carracas tinham maior capacidade de carga e eram usadas em rotas comerciais de longa distância.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como a crise do século XIV, especialmente a Peste Negra, contribuiu para o surgimento das Grandes Navegações?",
+          "back": "A redução da população enfraqueceu o feudalismo, elevou salários, estimulou a acumulação de capital e incentivou a busca por novas rotas e mercados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel da Casa da Índia na organização das navegações portuguesas?",
+          "back": "Instituição criada pela Coroa portuguesa para controlar o comércio, as rotas e as informações náuticas das possessões na Ásia e África.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que foi a Troca Columbiana e quais foram seus principais fluxos?",
+          "back": "Intercâmbio biológico, epidemiológico e ecológico entre América, África, Ásia e Europa, envolvendo plantas, animais, doenças e populações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que interpretar um mapa de divisão de terras como prova de controle efetivo sobre a América é um erro histórico?",
+          "back": "O mapa reflete apenas a pretensão diplomática europeia; o controle concreto dependia de ocupação, resistência indígena e concorrência de outros impérios.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais grupos sociais compunham a sociedade asteca e como ocorria a ascensão social dos guerreiros?",
+          "back": "Pipiltin, macehualtin, artesãos, pochteca e escravos; guerreiros ascendiam capturando prisioneiros para o sacrifício ritual.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/portugues/morfologia-classes-de-palavras": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "morfologia-classes-de-palavras",
+      "updatedAt": "2026-12-07T20:09:58.628Z",
+      "cards": [
+        {
+          "front": "Qual o radical e a vogal temática do verbo “partir” e qual desinência marca o presente do indicativo, 1ª pessoa do singular, por amálgama?",
+          "back": "Radical “part-”, vogal temática “-i-” (3ª conjugação). A desinência “-o” em “parto” é amálgama: acumula presente do indicativo e 1ª pessoa do singular.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em “cantávamos”, identifique radical, vogal temática, DMT e DNP.",
+          "back": "Radical “cant-”, vogal temática “-a-”, tema “canta-”, DMT “-va-” (pretérito imperfeito do indicativo) e DNP “-mos” (1ª pessoa do plural).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o processo de formação de “entardecer” e por que não é prefixal simples?",
+          "back": "Derivação parassintética: prefixo “en-” e sufixo “-ecer” entram simultaneamente, sem formas intermediárias existentes na língua (*entarde, *tardecer).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o processo de formação de “combate” e qual a diferença para “ancorar”?",
+          "back": "“Combate” é derivação regressiva (substantivo abstrato de ação a partir do verbo “combater”). “Ancorar” é derivação sufixal (verbo a partir do substantivo concreto “âncora”).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o plural correto de “guarda-chuva” e por que não varia o primeiro elemento?",
+          "back": "“Guarda-chuvas”. Varia apenas o segundo elemento porque o primeiro é verbo (“guardar”) ou palavra invariável na composição.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o plural de “navios-escola” e por que varia apenas o primeiro elemento?",
+          "back": "“Navios-escolas”. Varia apenas o primeiro porque os elementos estão ligados por preposição (“de” elidida) ou o segundo limita/especifica o primeiro.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais substantivos têm plural metafônico e quais não mudam o timbre?",
+          "back": "Mudam: ovo/ovos, imposto/impostos, corpo/corpos, esforço/esforços (ô fechado para ó aberto). Não mudam: bolso/bolsos, acordo/acordos, gosto/gostos (permanecem fechados).",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como se forma o imperativo afirmativo para “você” e “nós” e qual a exceção do verbo “ser”?",
+          "back": "Deriva do presente do subjuntivo: “cante você”, “cantemos nós”. Exceção: “ser” faz “seja você” e “sejamos nós” (não “sere”).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a forma correta do futuro do subjuntivo de “ver” e de “vir” na 1ª pessoa do singular?",
+          "back": "“Quando eu vir o resultado” (de “ver”) x “quando eu vier ao Brasil” (de “vir”). “Vir” tem “-ier-” no futuro do subjuntivo; “ver” não.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a regra de colocação do pronome átono no imperativo afirmativo e qual a exceção com “você”?",
+          "back": "No imperativo afirmativo, o pronome átono é pós-verbal e hífenado (“cante-me”). Com “você”, usa-se “me” antes ou depois? Na norma culta, após o verbo: “diga-me”. Não se coloca antes no afirmativo.",
           "tag": "Pegadinha"
         }
       ]

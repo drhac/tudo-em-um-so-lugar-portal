@@ -1271,9 +1271,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T19:54:31.237Z"
+    },
+    "history-content/grandes-navegacoes": {
+      "subject": "História",
+      "slug": "grandes-navegacoes",
+      "deckKey": "humanas/historia/grandes-navegacoes",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 54,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T20:09:56.852Z"
+    },
+    "portuguese-content/morfologia-classes-de-palavras": {
+      "subject": "Português",
+      "slug": "morfologia-classes-de-palavras",
+      "deckKey": "outros/portugues/morfologia-classes-de-palavras",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T20:09:58.628Z"
     }
   },
-  "lastRunAt": "2026-12-07T19:54:31.237Z",
+  "lastRunAt": "2026-12-07T20:09:58.628Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
