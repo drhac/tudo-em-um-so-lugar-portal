@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T01:40:55.213Z",
+  "lastRunAt": "2026-12-07T01:54:48.758Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -7827,6 +7827,34 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T01:40:55.213Z"
+    },
+    {
+      "id": "biology-content/bioquimica-celular-p3-2026-12-07T01:55:20.844Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "bioquimica-celular",
+      "href": "/naturezas/biologia/bioquimica-celular/",
+      "beforeChars": 49841,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T01:55:20.844Z"
+    },
+    {
+      "id": "physical-education-content/saude-e-qualidade-de-vida-p3-2026-12-07T01:54:48.758Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "saude-e-qualidade-de-vida",
+      "href": "/outros/educacao-fisica/saude-e-qualidade-de-vida/",
+      "beforeChars": 55348,
+      "addedChars": 7,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T01:54:48.758Z"
     }
   ]
 }

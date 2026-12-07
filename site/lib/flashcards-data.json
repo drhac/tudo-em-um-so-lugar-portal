@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:40:55.213Z",
+  "updatedAt": "2026-12-07T01:54:48.758Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -57,6 +57,124 @@
           "front": "Qual tipo de meiose ocorre em animais e algumas algas, onde o organismo é diploide e produz gametas haploides por meiose?",
           "back": "Meiose gamética.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/bioquimica-celular": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "bioquimica-celular",
+      "updatedAt": "2026-12-07T01:55:20.844Z",
+      "cards": [
+        {
+          "front": "Qual a diferença estrutural entre amido e celulose que impede a digestão da celulose pelo ser humano?",
+          "back": "Amido possui ligações glicosídicas α-1,4, hidrolisadas por amilases humanas. Celulose possui ligações β-1,4, que não são hidrolisadas porque o ser humano não produz celulase.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o efeito do colesterol sobre a fluidez da membrana em altas e baixas temperaturas?",
+          "back": "Em altas temperaturas, o colesterol reduz a mobilidade dos grupos cabeça dos fosfolipídios, diminuindo a fluidez. Em baixas temperaturas, impede o empacotamento estreito das cadeias de ácidos graxos, evitando o congelamento da bicamada.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a fórmula da energia livre de Gibbs e o que indica ΔG negativo?",
+          "back": "ΔG = ΔH − TΔS. ΔG negativo indica reação espontânea na direção direta, liberando energia livre ao ambiente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a fotofosforilação cíclica não produz NADPH nem O2?",
+          "back": "Utiliza apenas o fotossistema I. Os elétrons retornam ao citocromo b6f após passar pela ferredoxina, gerando apenas ATP. Não há fotólise da água nem redução do NADP+.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o balanço energético total da respiração aeróbica em eucariontes?",
+          "back": "Aproximadamente 30 a 32 ATP por molécula de glicose. A variação ocorre pelo custo de transporte do NADH citosólico para a mitocórnia via ônibus de glicerol-3-fosfato ou malato-aspartato.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre transporte ativo primário e secundário?",
+          "back": "Primário usa ATP diretamente para bombear substâncias contra o gradiente, como a Na+/K+-ATPase. Secundário usa a energia armazenada no gradiente eletroquímico estabelecido pelo transporte primário, sem consumir ATP diretamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o papel do ponto de restrição (checkpoint G1/S) no ciclo celular?",
+          "back": "É o ponto de comprometimento no qual a célula decide se prosseguirá para a fase S. Depende de sinais de crescimento, tamanho celular adequado e integridade do DNA.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre vias intrínseca e extrínseca da apoptose?",
+          "back": "A via intrínseca é iniciada por danos intracelulares, com liberação de citocromo c pelas mitocôndrias. A via extrínseca é iniciada por ligação de ligantes a receptores de morte na membrana plasmática. Ambas ativam caspases.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o papel das ciclinas e CDKs na regulação do ciclo celular?",
+          "back": "Ciclinas são proteínas cuja concentração varia ao longo do ciclo e se ligam a CDKs, formando complexos cinases que fosforilam proteínas-alvo e promovem a progressão pelas fases do ciclo celular.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre crossing over e segregação de cromossomos homólogos na meiose?",
+          "back": "Crossing over é a troca de segmentos entre cromátides não-irmãs de homólogos na prófase I, gerando recombinação. Segregação de homólogos é a separação dos cromossomos homólogos para polos opostos na anáfase I, reduzindo o número cromossômico pela metade.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/educacao-fisica/saude-e-qualidade-de-vida": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "saude-e-qualidade-de-vida",
+      "updatedAt": "2026-12-07T01:54:48.758Z",
+      "cards": [
+        {
+          "front": "Segundo a OMS (2020), qual a recomendação semanal de atividade aeróbia moderada para adultos de 18 a 64 anos?",
+          "back": "150 a 300 minutos por semana de atividade aeróbia moderada, ou 75 a 150 minutos vigorosa, mais fortalecimento muscular em 2 ou mais dias por semana.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre comportamento sedentário e não frequentar academia?",
+          "back": "Sedentarismo é ficar sentado por longos períodos, mesmo que se treine diariamente; interromper o tempo sentado reduz riscos metabólicos independentemente da academia.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os seis domínios avaliados pelo WHOQOL-bref?",
+          "back": "Físico, psicológico, nível de independência, relações sociais, meio ambiente e aspectos religiosos/espirituais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença conceitual entre qualidade de vida e padrão de vida?",
+          "back": "Qualidade de vida é a percepção subjetiva do indivíduo sobre sua posição na vida; padrão de vida refere-se a condições materiais e econômicas objetivas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais riscos cardiovasculares o uso de esteroides anabolizantes sem prescrição pode causar?",
+          "back": "Hipertrofia patológica do miocárdio, alterações no perfil lipídico, hipertensão e aumento do risco de eventos cardiovasculares graves.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a recomendação de atividade física para idosos acima de 65 anos segundo a OMS?",
+          "back": "Mesma base dos adultos mais exercícios multicomponentes de equilíbrio funcional e força, 3 ou mais dias por semana, para prevenir quedas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são determinantes sociais da saúde segundo a OMS?",
+          "back": "Condições nas quais as pessoas nascem, crescem, vivem, trabalham e envelhecem, incluindo renda, educação, emprego, moradia e acesso à saúde.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro comum ao associar saúde a estética corporal?",
+          "back": "Reduzir saúde a corpo magro ou musculoso ignora o bem-estar físico, mental e social e pode levar a dietas restritivas e uso de anabolizantes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são exemplos de alimentos ultraprocessados segundo o Guia Alimentar brasileiro?",
+          "back": "Refrigerantes, salgadinhos de pacote, embutidos e biscoitos recheados, formulados industrialmente com aditivos e devem ser evitados como base da dieta.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a recomendação diária de atividade física para crianças e adolescentes de 5 a 17 anos?",
+          "back": "Média de 60 minutos por dia de atividade física moderada a vigorosa, predominantemente aeróbia, mais fortalecimento muscular e ósseo 3 dias por semana.",
+          "tag": "Fórmula"
         }
       ]
     }

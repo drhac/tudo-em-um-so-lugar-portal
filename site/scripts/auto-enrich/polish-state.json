@@ -11,7 +11,31 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T01:40:55.213Z"
+    },
+    "biology-content/bioquimica-celular": {
+      "subject": "Biologia",
+      "slug": "bioquimica-celular",
+      "deckKey": "naturezas/biologia/bioquimica-celular",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T01:55:20.844Z"
+    },
+    "physical-education-content/saude-e-qualidade-de-vida": {
+      "subject": "Educação Física",
+      "slug": "saude-e-qualidade-de-vida",
+      "deckKey": "outros/educacao-fisica/saude-e-qualidade-de-vida",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 7,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T01:54:48.758Z"
     }
   },
-  "lastRunAt": "2026-12-07T01:40:55.213Z"
+  "lastRunAt": "2026-12-07T01:54:48.758Z"
 }
