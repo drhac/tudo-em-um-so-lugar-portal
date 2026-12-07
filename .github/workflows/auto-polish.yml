@@ -82,7 +82,7 @@ jobs:
           fi
           for f in $CHANGED; do
             case "$f" in
-              site/lib/topics/*-content/*.ts|site/lib/flashcards-data.json|site/scripts/auto-enrich/polish-state.json|site/lib/auto-enrich-logs.json|site/scripts/auto-enrich/last-run*.json)
+              site/lib/topics/*-content/*.ts|site/lib/flashcards-data.json|site/scripts/auto-enrich/polish-state.json|site/scripts/auto-enrich/curriculum-gaps.json|site/lib/auto-enrich-logs.json|site/scripts/auto-enrich/last-run*.json)
                 ;;
               *)
                 echo "ERRO DE SEGURANÇA — arquivo fora do escopo permitido alterado: $f"

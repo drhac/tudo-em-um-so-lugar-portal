@@ -1,0 +1,2140 @@
+{
+  "disciplines": [
+    {
+      "subjectSlug": "biologia",
+      "subjectName": "Biologia",
+      "areaId": "naturezas",
+      "contentDir": "biology-content",
+      "topics": [
+        {
+          "id": "bio-agua-sais-minerais",
+          "label": "Água e Sais Minerais (Propriedades Físico-Químicas e Íons Biológicos)",
+          "targetSlug": "bioquimica-celular",
+          "terms": ["calor especifico da agua", "coesao e adesao", "sais minerais", "solvente universal", "capilaridade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "bio-carboidratos-lipidios",
+          "label": "Carboidratos e Lipídios (Monossacarídeos, Polissacarídeos, Fosfolipídios e Colesterol)",
+          "targetSlug": "bioquimica-celular",
+          "terms": ["carboidratos", "polissacarideos", "glicogenio", "fosfolipidios", "colesterol"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-proteinas-enzimas",
+          "label": "Proteínas, Enzimas e Desnaturação Proteica",
+          "targetSlug": "bioquimica-celular",
+          "terms": ["desnaturacao proteica", "sitio ativo", "chave-fechadura", "ligacao peptidica", "enzimas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-vitaminas-avitaminoses",
+          "label": "Vitaminas Hidrossolúveis, Lipossolúveis e Avitaminoses",
+          "targetSlug": "bioquimica-celular",
+          "terms": ["avitaminoses", "vitaminas lipossoluveis", "vitaminas hidrossoluveis", "escorbuto", "raquitismo", "cegueira noturna"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-fotossintese-fase-clara-calvin",
+          "label": "Fotossíntese: Fase Clara (Fotoquímica) e Ciclo de Calvin",
+          "targetSlug": "bioquimica-celular",
+          "terms": ["fotossintese", "fase clara", "ciclo de calvin", "fotolise da agua", "clorofila", "fase escura"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-respiracao-celular",
+          "label": "Respiração Celular: Glicólise, Ciclo de Krebs e Cadeia Respiratória",
+          "targetSlug": "bioquimica-celular",
+          "terms": ["respiracao celular", "glicolise", "ciclo de krebs", "cadeia respiratoria", "fosforilacao oxidativa"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-fermentacao-latica-alcoolica",
+          "label": "Fermentação Lática e Fermentação Alcoólica",
+          "targetSlug": "bioquimica-celular",
+          "terms": ["fermentacao latica", "fermentacao alcoolica", "acido latico", "respiracao anaerobica", "leveduras"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-osmose-plasmolise-turgor",
+          "label": "Osmose, Plasmólise, Turgor e Tonicidade Celular",
+          "targetSlug": "membrana-plasmatica-e-transportes",
+          "terms": ["osmose", "plasmolise", "turgor", "meio hipertonico", "meio hipotonico", "hemolise"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-bomba-sodio-potassio",
+          "label": "Transporte Ativo e Bomba de Sódio-Potássio (Na+/K+)",
+          "targetSlug": "membrana-plasmatica-e-transportes",
+          "terms": ["bomba de sodio e potassio", "bomba de sodio", "transporte ativo", "gradiente de concentracao", "difusao facilitada"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-endocitose-exocitose",
+          "label": "Endocitose (Fagocitose e Pinocitose) e Exocitose",
+          "targetSlug": "membrana-plasmatica-e-transportes",
+          "terms": ["endocitose", "fagocitose", "pinocitose", "exocitose", "clasmocitose"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "bio-lisossomo-autofagia",
+          "label": "Lisossomos, Digestão Intracelular e Autofagia",
+          "targetSlug": "celulas-e-organelas",
+          "terms": ["lisossomo", "lisossomos", "autofagia", "autolise", "digestao intracelular", "heterofagia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-complexo-golgi",
+          "label": "Complexo de Golgi, Secreção Celular e Formação do Acrossomo",
+          "targetSlug": "celulas-e-organelas",
+          "terms": ["complexo de golgi", "complexo golgiense", "secrecao celular", "acrossomo", "lamela media"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-reticulo-endoplasmatico",
+          "label": "Retículo Endoplasmático Rugoso e Liso",
+          "targetSlug": "celulas-e-organelas",
+          "terms": ["reticulo endoplasmatico", "reticulo endoplasmatico rugoso", "reticulo endoplasmatico liso", "sintese de lipidios", "desintoxicacao celular"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-peroxissomo-catalase",
+          "label": "Peroxissomos, Catalase e Desintoxicação de Peróxido de Hidrogênio",
+          "targetSlug": "celulas-e-organelas",
+          "terms": ["peroxissomo", "peroxissomos", "catalase", "peroxido de hidrogenio", "glioxissomo"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-mitocondria-cloroplasto-endossimbiose",
+          "label": "Mitocôndrias, Cloroplastos e Teoria Endossimbiótica",
+          "targetSlug": "celulas-e-organelas",
+          "terms": ["teoria endossimbiotica", "endossimbiose", "dna mitocondrial", "mitocondrias", "cloroplastos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-apoptose-vs-necrose",
+          "label": "Apoptose (Morte Celular Programada) versus Necrose",
+          "targetSlug": "celulas-e-organelas",
+          "terms": ["apoptose", "necrose", "morte celular programada", "membranas interdigitais"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-ciclo-celular-interfase",
+          "label": "Ciclo Celular, Intérfase (G1, S e G2) e Controle da Proliferação",
+          "targetSlug": "divisao-celular",
+          "terms": ["interfase", "ciclo celular", "duplicacao do dna", "fase s", "pontos de checagem"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-mitose-fases",
+          "label": "Mitose: Prófase, Metáfase, Anáfase, Telófase e Citocinese",
+          "targetSlug": "divisao-celular",
+          "terms": ["mitose", "profase", "metafase", "anafase", "telofase", "citocinese"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-meiose-crossing-over",
+          "label": "Meiose, Crossing-Over (Permutação) e Variabilidade Genética",
+          "targetSlug": "divisao-celular",
+          "terms": ["meiose", "crossing-over", "crossing over", "permutacao", "cromossomos homologos", "quiasmas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-aneuploidias-cromossomicas",
+          "label": "Aneuploidias e Síndromes Cromossômicas (Down, Turner e Klinefelter)",
+          "targetSlug": "divisao-celular",
+          "terms": ["aneuploidia", "aneuploidias", "sindrome de down", "sindrome de turner", "sindrome de klinefelter", "nao disjuncao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-replicacao-dna",
+          "label": "Replicação Semiconservativa do DNA e Enzimas Envolvidas",
+          "targetSlug": "dna-e-sintese-proteica",
+          "terms": ["replicacao semiconservativa", "dna polimerase", "helicase", "replicacao do dna", "dupla helice"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-transcricao-splicing",
+          "label": "Transcrição, RNA Mensageiro e Splicing (Íntrons e Éxons)",
+          "targetSlug": "dna-e-sintese-proteica",
+          "terms": ["transcricao", "splicing", "introns", "exons", "rna polimerase", "rna mensageiro"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-traducao-codigo-genetico",
+          "label": "Tradução, Ribossomos e Propriedades do Código Genético",
+          "targetSlug": "dna-e-sintese-proteica",
+          "terms": ["traducao", "codigo genetico", "codigo degenerado", "codon", "anticodon", "sintese proteica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-mutacoes-genicas",
+          "label": "Mutações Gênicas (Substituição, Inserção e Deleção)",
+          "targetSlug": "dna-e-sintese-proteica",
+          "terms": ["mutacao genica", "mutacoes genicas", "mutacao silenciosa", "delecao", "insercao"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-leis-de-mendel-heredogramas",
+          "label": "Primeira e Segunda Leis de Mendel e Análise de Heredogramas",
+          "targetSlug": "genetica-molecular-e-biotecnologia",
+          "terms": ["primeira lei de mendel", "segunda lei de mendel", "heredograma", "heredogramas", "segregacao independente"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-grupos-sanguineos-abo-rh",
+          "label": "Sistema ABO, Fator Rh e Eritroblastose Fetal",
+          "targetSlug": "genetica-molecular-e-biotecnologia",
+          "terms": ["sistema abo", "fator rh", "eritroblastose fetal", "codominancia", "alelos multiplos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-heranca-ligada-ao-sexo",
+          "label": "Herança Ligada ao Sexo (Daltonismo e Hemofilia) e Epistasia",
+          "targetSlug": "genetica-molecular-e-biotecnologia",
+          "terms": ["heranca ligada ao sexo", "daltonismo", "hemofilia", "epistasia", "cromossomo x"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-pcr-eletroforese-dna",
+          "label": "PCR, Enzimas de Restrição, Eletroforese e Teste de Paternidade",
+          "targetSlug": "genetica-molecular-e-biotecnologia",
+          "terms": ["reacao em cadeia da polimerase", "eletroforese", "enzimas de restricao", "teste de paternidade", "amplificacao de dna"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-crispr-transgenicos-clonagem",
+          "label": "CRISPR, Organismos Transgênicos, Clonagem e Células-Tronco",
+          "targetSlug": "genetica-molecular-e-biotecnologia",
+          "terms": ["crispr", "transgenicos", "dna recombinante", "clonagem", "celulas-tronco", "celulas tronco"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-origem-da-vida-oparin-miller",
+          "label": "Origem da Vida: Oparin-Haldane, Experimento de Miller-Urey e Biogênese",
+          "targetSlug": "origem-da-vida-e-classificacao",
+          "terms": ["oparin", "miller", "abiogenese", "biogenese", "atmosfera primitiva", "experimento de pasteur"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-taxonomia-nomenclatura-lineu",
+          "label": "Taxonomia, Categorias Taxonômicas e Nomenclatura Binomial de Lineu",
+          "targetSlug": "origem-da-vida-e-classificacao",
+          "terms": ["nomenclatura binomial", "taxonomia", "lineu", "categorias taxonomicas", "genero e especie"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-sistematica-filogenetica-cladogramas",
+          "label": "Sistemática Filogenética, Cladogramas e Grupos Monofiléticos",
+          "targetSlug": "origem-da-vida-e-classificacao",
+          "terms": ["cladograma", "cladogramas", "filogenia", "monofiletico", "ancestral comum", "apomorfia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-virus-ciclo-litico-lisogenico",
+          "label": "Vírus, Retrovírus e Ciclos Lítico e Lisogênico",
+          "targetSlug": "virus-bacterias-e-arqueas",
+          "terms": ["ciclo litico", "ciclo lisogenico", "retrovirus", "transcriptase reversa", "bacteriofago"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-dengue-arboviroses",
+          "label": "Dengue, Zika, Chikungunya, Febre Amarela e Arboviroses",
+          "targetSlug": "virus-bacterias-e-arqueas",
+          "terms": ["dengue", "arboviroses", "aedes aegypti", "febre amarela", "chikungunya", "zika"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-bacterias-tuberculose-antibioticos",
+          "label": "Bactérias, Tuberculose, Ação de Antibióticos e Resistência Bacteriana",
+          "targetSlug": "virus-bacterias-e-arqueas",
+          "terms": ["tuberculose", "antibioticos", "resistencia bacteriana", "bacterias", "conjugacao bacteriana", "plasmideo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-arqueas-extremofilas",
+          "label": "Arqueas Extremófilas e Domínio Archaea",
+          "targetSlug": "virus-bacterias-e-arqueas",
+          "terms": ["arqueas", "archaea", "extremofilas", "metanogenicas", "halofilas"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-doenca-de-chagas",
+          "label": "Doença de Chagas (Trypanosoma cruzi e Barbeiro)",
+          "targetSlug": "protistas-e-fungos",
+          "terms": ["doenca de chagas", "trypanosoma cruzi", "barbeiro", "triatomineo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-malaria-plasmodium",
+          "label": "Malária (Plasmodium e Mosquito Anopheles)",
+          "targetSlug": "protistas-e-fungos",
+          "terms": ["malaria", "plasmodium", "anopheles", "mosquito-prego", "mosquito prego"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-leishmaniose-protozooses",
+          "label": "Leishmaniose (Visceral e Tegumentar) e Outras Protozooses",
+          "targetSlug": "protistas-e-fungos",
+          "terms": ["leishmaniose", "leishmania", "mosquito-palha", "lutzomyia", "protozooses", "toxoplasmose"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-fungos-micorrizas-liquens",
+          "label": "Fungos, Decomposição, Micorrizas, Líquens e Micoses",
+          "targetSlug": "protistas-e-fungos",
+          "terms": ["fungos", "micorrizas", "liquens", "hifas", "micelio", "quitina"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-briofitas-pteridofitas",
+          "label": "Briófitas e Pteridófitas: Alternância de Gerações e Dependência da Água",
+          "targetSlug": "botanica-plantas",
+          "terms": ["briofitas", "pteridofitas", "gametofito", "esporofito", "vasos condutores", "anterozoides"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-gimnospermas-angiospermas",
+          "label": "Gimnospermas e Angiospermas: Grão de Pólen, Semente, Flor e Dupla Fecundação",
+          "targetSlug": "botanica-plantas",
+          "terms": ["gimnospermas", "angiospermas", "grao de polen", "dupla fecundacao", "tubo polinico", "fruto"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-tecidos-vegetais-seiva",
+          "label": "Tecidos Vegetais, Xilema, Floema e Condução de Seiva",
+          "targetSlug": "botanica-plantas",
+          "terms": ["xilema", "floema", "seiva bruta", "seiva elaborada", "meristema", "anel de malpighi"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-transpiracao-estomatos",
+          "label": "Transpiração Vegetal, Estômatos e Adaptações Xerófitas",
+          "targetSlug": "botanica-plantas",
+          "terms": ["estomatos", "transpiracao vegetal", "celulas-guarda", "xerofitas", "cuticula"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-hormonios-vegetais",
+          "label": "Hormônios Vegetais (Auxina, Etileno, Giberelina, Citocinina e Ácido Abscísico)",
+          "targetSlug": "botanica-plantas",
+          "terms": ["hormonios vegetais", "fitormonios", "auxina", "etileno", "giberelina", "acido abscisico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-tropismos-fotoperiodismo",
+          "label": "Tropismos (Fototropismo e Geotropismo), Nastismos e Fotoperiodismo",
+          "targetSlug": "botanica-plantas",
+          "terms": ["fototropismo", "geotropismo", "gravitropismo", "fotoperiodismo", "fitocromo", "tropismos"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-poriferos-cnidarios",
+          "label": "Poríferos e Cnidários: Coanócitos, Cnidócitos e Recifes de Coral",
+          "targetSlug": "zoologia-animais",
+          "terms": ["poriferos", "cnidarios", "coanocitos", "cnidocitos", "branqueamento de corais"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "bio-esquistossomose-platelmintos",
+          "label": "Platelmintos e Esquistossomose (Schistosoma mansoni e Caramujo)",
+          "targetSlug": "zoologia-animais",
+          "terms": ["esquistossomose", "schistosoma mansoni", "caramujo", "biomphalaria", "cercaria", "platelmintos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-teniase-cisticercose",
+          "label": "Teníase e Cisticercose (Taenia solium e Taenia saginata)",
+          "targetSlug": "zoologia-animais",
+          "terms": ["teniase", "cisticercose", "taenia solium", "taenia saginata", "cisticerco", "solitaria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-nematelmintos-verminoses",
+          "label": "Nematelmintos e Verminoses (Ascaridíase, Ancilostomíase e Filariose)",
+          "targetSlug": "zoologia-animais",
+          "terms": ["nematelmintos", "nematodeos", "ascaridiase", "ancilostomiase", "amarelao", "filariose"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-moluscos-anelideos",
+          "label": "Moluscos e Anelídeos: Celoma, Metameria e Circulação",
+          "targetSlug": "zoologia-animais",
+          "terms": ["moluscos", "anelideos", "celoma", "metameria", "radula", "minhocas"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-artropodes-equinodermos",
+          "label": "Artrópodes (Exoesqueleto e Metamorfose) e Equinodermos",
+          "targetSlug": "zoologia-animais",
+          "terms": ["artropodes", "exoesqueleto", "ecdises", "muda", "equinodermos", "sistema ambulacrario"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-cordados-vertebrados",
+          "label": "Cordados e Vertebrados: Peixes, Anfíbios, Répteis, Aves e Mamíferos",
+          "targetSlug": "zoologia-animais",
+          "terms": ["cordados", "notocorda", "anfibios", "repteis", "aves", "mamiferos", "endotermia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-enzimas-digestivas-ph",
+          "label": "Enzimas Digestivas (Amilase, Pepsina, Tripsina e Lipase) e pH",
+          "targetSlug": "sistema-digestorio",
+          "terms": ["enzimas digestivas", "amilase salivar", "pepsina", "tripsina", "lipase", "suco gastrico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-absorcao-intestinal-bile",
+          "label": "Bile, Emulsificação de Lipídios e Absorção nas Vilosidades Intestinais",
+          "targetSlug": "sistema-digestorio",
+          "terms": ["bile", "emulsificacao", "vilosidades intestinais", "microvilosidades", "vesicula biliar"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-pequena-grande-circulacao",
+          "label": "Pequena e Grande Circulação, Câmaras Cardíacas e Vasos Sanguíneos",
+          "targetSlug": "circulatorio-e-respiratorio",
+          "terms": ["pequena circulacao", "grande circulacao", "circulacao pulmonar", "circulacao sistemica", "arterias", "veias"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-hematose-transporte-gases",
+          "label": "Hematose Alveolar, Transporte de Gases Respiratórios e Hemoglobina",
+          "targetSlug": "circulatorio-e-respiratorio",
+          "terms": ["hematose", "alveolos pulmonares", "hemoglobina", "oxi-hemoglobina", "bicarbonato", "diafragma"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-coagulacao-sanguinea",
+          "label": "Elementos Figurados do Sangue e Coagulação Sanguínea",
+          "targetSlug": "circulatorio-e-respiratorio",
+          "terms": ["coagulacao sanguinea", "plaquetas", "fibrina", "hemacias", "leucocitos"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-nefron-filtracao-reabsorcao",
+          "label": "Néfron: Filtração Glomerular, Reabsorção Tubular e Secreção",
+          "targetSlug": "sistema-urinario-e-excretor",
+          "terms": ["nefron", "nefrons", "filtracao glomerular", "reabsorcao tubular", "capsula de bowman", "alca de henle"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-adh-osmorregulacao-excretas",
+          "label": "Hormônio ADH, Osmorregulação e Excretas Nitrogenadas (Amônia, Ureia e Ácido Úrico)",
+          "targetSlug": "sistema-urinario-e-excretor",
+          "terms": ["hormonio antidiuretico", "vasopressina", "aldosterona", "ureia", "acido urico", "osmorregulacao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-sinapse-impulso-arco-reflexo",
+          "label": "Impulso Nervoso, Sinapses, Neurotransmissores e Arco Reflexo",
+          "targetSlug": "nervoso-e-endocrino",
+          "terms": ["sinapse", "sinapses", "arco reflexo", "impulso nervoso", "potencial de acao", "neurotransmissores", "bainha de mielina"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-insulina-glucagon-glicemia",
+          "label": "Regulação da Glicemia: Insulina, Glucagon e Diabetes",
+          "targetSlug": "nervoso-e-endocrino",
+          "terms": ["insulina", "glucagon", "glicemia", "pancreas", "diabetes", "glicogenolise"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-adrenalina-tireoide-hipofise",
+          "label": "Sistema Endócrino: Hipófise, Tireoide, Adrenalina e Feedback Hormonal",
+          "targetSlug": "nervoso-e-endocrino",
+          "terms": ["adrenalina", "hipofise", "tireoide", "tiroxina", "retroalimentacao", "sistema simpatico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-soro-vs-vacina",
+          "label": "Vacina versus Soro Terapêutico (Imunização Ativa e Passiva)",
+          "targetSlug": "imunologia-e-vacinas",
+          "terms": ["soro e vacina", "imunidade ativa", "imunidade passiva", "vacina", "soro antiofidico", "memoria imunologica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-linfocitos-anticorpos-alergias",
+          "label": "Resposta Imune Inata e Adaptativa: Linfócitos B e T, Anticorpos e Antígenos",
+          "targetSlug": "imunologia-e-vacinas",
+          "terms": ["linfocitos", "anticorpos", "antigenos", "imunidade inata", "imunidade adaptativa", "macrofagos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-ciclo-menstrual-hormonios",
+          "label": "Ciclo Menstrual e Regulação Hormonal (FSH, LH, Estrogênio e Progesterona)",
+          "targetSlug": "reproducao-e-embriologia",
+          "terms": ["ciclo menstrual", "progesterona", "estrogenio", "ovulacao", "corpo luteo", "hormonio luteinizante"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-metodos-contraceptivos-ists",
+          "label": "Métodos Contraceptivos e Prevenção de ISTs",
+          "targetSlug": "reproducao-e-embriologia",
+          "terms": ["metodos contraceptivos", "pilula anticoncepcional", "preservativo", "vasectomia", "laqueadura", "dispositivo intrauterino"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "bio-embriologia-folhetos-anexos",
+          "label": "Embriologia: Clivagem, Gastrulação, Folhetos Germinativos e Anexos Embrionários",
+          "targetSlug": "reproducao-e-embriologia",
+          "terms": ["gastrulacao", "folhetos germinativos", "ectoderme", "mesoderme", "endoderme", "anexos embrionarios", "placenta"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-cadeias-teias-piramides",
+          "label": "Cadeias e Teias Alimentares, Fluxo de Energia e Pirâmides Ecológicas",
+          "targetSlug": "ecossistemas-e-cadeias-alimentares",
+          "terms": ["cadeia alimentar", "teia alimentar", "niveis troficos", "fluxo de energia", "piramides ecologicas", "produtividade primaria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-biomas-brasileiros",
+          "label": "Biomas Brasileiros (Amazônia, Cerrado, Caatinga, Mata Atlântica, Pampa e Pantanal)",
+          "targetSlug": "ecossistemas-e-cadeias-alimentares",
+          "terms": ["biomas brasileiros", "cerrado", "caatinga", "mata atlantica", "pantanal", "amazonia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-relacoes-harmonicas-desarmonicas",
+          "label": "Relações Ecológicas Harmônicas e Desarmônicas (Mutualismo, Parasitismo, Competição e Predatismo)",
+          "targetSlug": "relacoes-ecologicas",
+          "terms": ["relacoes ecologicas", "mutualismo", "comensalismo", "parasitismo", "competicao interespecifica", "predatismo", "amensalismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-ciclo-do-nitrogenio",
+          "label": "Ciclo do Nitrogênio: Bactérias Fixadoras, Nitrificação e Desnitrificação",
+          "targetSlug": "ciclos-biogeoquimicos",
+          "terms": ["ciclo do nitrogenio", "bacterias fixadoras", "nitrificacao", "desnitrificacao", "rhizobium", "leguminosas", "fixacao biologica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-ciclo-carbono-agua",
+          "label": "Ciclos do Carbono, do Oxigênio e da Água",
+          "targetSlug": "ciclos-biogeoquimicos",
+          "terms": ["ciclo do carbono", "ciclo da agua", "ciclo do oxigenio", "combustiveis fosseis", "sequestro de carbono"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-sucessao-ecologica-climax",
+          "label": "Sucessão Ecológica Primária e Secundária (Pioneiras até Comunidade Clímax)",
+          "targetSlug": "dinamica-populacoes-sucessao-ecologica",
+          "terms": ["sucessao ecologica", "sucessao primaria", "sucessao secundaria", "especies pioneiras", "comunidade climax"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-dinamica-populacional-capacidade-suporte",
+          "label": "Dinâmica Populacional, Potencial Biótico e Capacidade de Suporte",
+          "targetSlug": "dinamica-populacoes-sucessao-ecologica",
+          "terms": ["dinamica populacional", "potencial biotico", "resistencia ambiental", "capacidade de suporte", "densidade populacional"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-eutrofizacao-dbo",
+          "label": "Eutrofização, Floração de Algas e Demanda Bioquímica de Oxigênio (DBO)",
+          "targetSlug": "sustentabilidade-e-impactos",
+          "terms": ["eutrofizacao", "demanda bioquimica de oxigenio", "floracao de algas", "esgoto domestico", "hipoxia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-magnificacao-trofica-impactos",
+          "label": "Magnificação Trófica (Bioacumulação), Espécies Invasoras e Perda de Biodiversidade",
+          "targetSlug": "sustentabilidade-e-impactos",
+          "terms": ["magnificacao trofica", "bioacumulacao", "biomagnificacao", "especies invasoras", "metais pesados", "desmatamento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-lamarck-darwin-neodarwinismo",
+          "label": "Lamarckismo, Darwinismo (Seleção Natural) e Neodarwinismo",
+          "targetSlug": "evolucao-e-selecao-natural",
+          "terms": ["lamarck", "darwin", "selecao natural", "neodarwinismo", "teoria sintetica da evolucao", "uso e desuso"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-especiacao-alopatrica-simpatrica",
+          "label": "Especiação Alopátrica, Simpátrica e Isolamento Reprodutivo",
+          "targetSlug": "evolucao-e-selecao-natural",
+          "terms": ["especiacao alopatrica", "especiacao simpatrica", "isolamento geografico", "isolamento reprodutivo", "especiacao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "bio-evidencias-evolutivas-hardy-weinberg",
+          "label": "Evidências da Evolução (Homologia, Analogia, Convergência) e Hardy-Weinberg",
+          "targetSlug": "evolucao-e-selecao-natural",
+          "terms": ["orgaos homologos", "orgaos analogos", "convergencia adaptativa", "irradiacao adaptativa", "hardy-weinberg", "deriva genetica"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "quimica",
+      "subjectName": "Química",
+      "areaId": "naturezas",
+      "contentDir": "chemistry-content",
+      "topics": [
+        {
+          "id": "qui-mudancas-estado-misturas-euteticas",
+          "label": "Estados Físicos, Mudanças de Estado e Misturas Eutéticas e Azeotrópicas",
+          "targetSlug": "materia-e-separacao-de-misturas",
+          "terms": ["mistura eutetica", "mistura azeotropica", "ponto de fusao", "ponto de ebulicao", "sublimacao"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "qui-destilacao-simples-fracionada",
+          "label": "Destilação Simples e Destilação Fracionada (Refino do Petróleo)",
+          "targetSlug": "materia-e-separacao-de-misturas",
+          "terms": ["destilacao simples", "destilacao fracionada", "refino do petroleo", "coluna de fracionamento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-cromatografia-extracao",
+          "label": "Cromatografia, Extração por Solvente e Recristalização",
+          "targetSlug": "materia-e-separacao-de-misturas",
+          "terms": ["cromatografia", "extracao por solvente", "fase estacionaria", "fase movel", "recristalizacao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-filtracao-decantacao-centrifugacao",
+          "label": "Separação de Misturas Heterogêneas (Filtração, Decantação, Centrifugação e Flotação)",
+          "targetSlug": "materia-e-separacao-de-misturas",
+          "terms": ["filtracao", "decantacao", "centrifugacao", "flotacao", "funil de bromo", "levigacao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "qui-modelos-atomicos",
+          "label": "Modelos Atômicos: Dalton, Thomson, Rutherford, Bohr e Schrödinger",
+          "targetSlug": "estrutura-atomica",
+          "terms": ["modelo de dalton", "modelo de thomson", "modelo de rutherford", "modelo de bohr", "schrodinger", "salto quantico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-distribuicao-eletronica-pauling",
+          "label": "Distribuição Eletrônica, Diagrama de Pauling e Números Quânticos",
+          "targetSlug": "estrutura-atomica",
+          "terms": ["diagrama de pauling", "distribuicao eletronica", "camada de valencia", "subniveis de energia", "numeros quanticos"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-isotopos-isobaros-isotonos",
+          "label": "Número Atômico, Número de Massa, Íons e Semelhanças Atômicas (Isótopos, Isóbaros e Isótonos)",
+          "targetSlug": "estrutura-atomica",
+          "terms": ["isotopos", "isobaros", "isotonos", "isoeletronicos", "numero atomico", "numero de massa"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "qui-classificacao-familias-periodos",
+          "label": "Organização da Tabela Periódica: Famílias, Períodos, Metais e Gases Nobres",
+          "targetSlug": "tabela-periodica",
+          "terms": ["tabela periodica", "metais alcalinos", "halogenios", "gases nobres", "metais de transicao"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "qui-propriedades-periodicas",
+          "label": "Propriedades Periódicas: Raio Atômico, Eletronegatividade e Energia de Ionização",
+          "targetSlug": "tabela-periodica",
+          "terms": ["propriedades periodicas", "raio atomico", "eletronegatividade", "energia de ionizacao", "afinidade eletronica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-ligacoes-ionica-covalente-metalica",
+          "label": "Ligações Químicas: Iônica, Covalente e Metálica",
+          "targetSlug": "ligacoes-quimicas",
+          "terms": ["ligacao ionica", "ligacao covalente", "ligacao metalica", "regra do octeto", "reticulo cristalino"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "qui-geometria-molecular-vsepr",
+          "label": "Geometria Molecular (Teoria VSEPR) e Polaridade das Moléculas",
+          "targetSlug": "ligacoes-quimicas",
+          "terms": ["geometria molecular", "vsepr", "tetraedrica", "trigonal plana", "polaridade das moleculas", "momento dipolar"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-forcas-intermoleculares",
+          "label": "Forças Intermoleculares: Ligação de Hidrogênio, Dipolo-Dipolo e Forças de London",
+          "targetSlug": "ligacoes-quimicas",
+          "terms": ["forcas intermoleculares", "ligacao de hidrogenio", "dipolo-dipolo", "forcas de london", "dipolo induzido", "van der waals"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-acidos-bases-teorias",
+          "label": "Teorias Ácido-Base: Arrhenius, Brønsted-Lowry e Lewis",
+          "targetSlug": "funcoes-inorganicas",
+          "terms": ["arrhenius", "bronsted-lowry", "acido de lewis", "base de lewis", "par conjugado", "acidos e bases"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-sais-oxidos-inorganicos",
+          "label": "Sais e Óxidos Inorgânicos (Ácidos, Básicos, Anfóteros e Neutros)",
+          "targetSlug": "funcoes-inorganicas",
+          "terms": ["oxidos acidos", "oxidos basicos", "oxidos anfoteros", "oxidos neutros", "sais inorganicos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-neutralizacao-indicadores",
+          "label": "Reações de Neutralização e Indicadores Ácido-Base",
+          "targetSlug": "funcoes-inorganicas",
+          "terms": ["reacao de neutralizacao", "indicadores acido-base", "fenolftaleina", "tornassol", "calagem"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-classificacao-balanceamento",
+          "label": "Classificação de Reações Químicas e Balanceamento de Equações",
+          "targetSlug": "reacoes-quimicas",
+          "terms": ["balanceamento de equacoes", "dupla troca", "simples troca", "reacao de sintese", "reacao de decomposicao"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "qui-nox-oxirreducao",
+          "label": "Número de Oxidação (Nox), Agente Oxidante/Redutor e Balanceamento Redox",
+          "targetSlug": "reacoes-quimicas",
+          "terms": ["numero de oxidacao", "oxirreducao", "agente oxidante", "agente redutor", "balanceamento redox"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-leis-ponderais-lavoisier-proust",
+          "label": "Leis Ponderais (Lavoisier e Proust), Mol e Constante de Avogadro",
+          "targetSlug": "reacoes-quimicas",
+          "terms": ["lei de lavoisier", "lei de proust", "constante de avogadro", "massa molar", "conservacao das massas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "qui-calculo-estequiometrico-gases",
+          "label": "Cálculo Estequiométrico, Volume Molar (CNTP) e Equação de Clapeyron",
+          "targetSlug": "estequiometria",
+          "terms": ["estequiometria", "volume molar", "equacao de clapeyron", "calculo estequiometrico", "proporcao molar"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-reagente-limitante-excesso",
+          "label": "Reagente Limitante e Reagente em Excesso",
+          "targetSlug": "estequiometria",
+          "terms": ["reagente limitante", "reagente em excesso", "excesso de reagente"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-pureza-rendimento-consecutivas",
+          "label": "Pureza de Reagentes, Rendimento Percentual e Reações Consecutivas",
+          "targetSlug": "estequiometria",
+          "terms": ["rendimento da reacao", "grau de pureza", "pureza de reagentes", "reacoes consecutivas", "rendimento percentual"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-curvas-solubilidade",
+          "label": "Coeficiente de Solubilidade e Curvas de Solubilidade",
+          "targetSlug": "solucoes-e-concentracao",
+          "terms": ["coeficiente de solubilidade", "curva de solubilidade", "solucao saturada", "solucao supersaturada", "corpo de fundo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-concentracao-molaridade-ppm",
+          "label": "Concentração Comum, Molaridade, Título e Partes por Milhão (ppm)",
+          "targetSlug": "solucoes-e-concentracao",
+          "terms": ["molaridade", "concentracao molar", "concentracao comum", "partes por milhao", "fracao molar"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-diluicao-mistura-titulacao",
+          "label": "Diluição, Mistura de Soluções e Titulação Ácido-Base",
+          "targetSlug": "solucoes-e-concentracao",
+          "terms": ["diluicao de solucoes", "mistura de solucoes", "titulacao", "ponto de equivalencia", "volumetria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-propriedades-coligativas",
+          "label": "Propriedades Coligativas: Tonoscopia, Ebulioscopia, Crioscopia e Osmoscopia",
+          "targetSlug": "solucoes-e-concentracao",
+          "terms": ["propriedades coligativas", "tonoscopia", "ebulioscopia", "crioscopia", "osmoscopia", "pressao osmotica", "osmose reversa"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-entalpia-exo-endotermico",
+          "label": "Processos Exotérmicos e Endotérmicos, Entalpia de Formação e de Combustão",
+          "targetSlug": "termoquimica",
+          "terms": ["entalpia", "reacao exotermica", "reacao endotermica", "entalpia de formacao", "entalpia de combustao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-lei-de-hess",
+          "label": "Lei de Hess e Cálculo de Variação de Entalpia",
+          "targetSlug": "termoquimica",
+          "terms": ["lei de hess", "variacao de entalpia", "equacoes termoquimicas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-energia-de-ligacao",
+          "label": "Energia de Ligação e Poder Calorífico de Combustíveis",
+          "targetSlug": "termoquimica",
+          "terms": ["energia de ligacao", "poder calorifico", "quebra de ligacoes", "formacao de ligacoes"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-velocidade-fatores-cineticos",
+          "label": "Velocidade das Reações, Teoria das Colisões e Fatores Cinéticos",
+          "targetSlug": "cinetica-quimica",
+          "terms": ["velocidade de reacao", "teoria das colisoes", "superficie de contato", "colisao efetiva", "cinetica quimica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "qui-energia-ativacao-catalisador",
+          "label": "Energia de Ativação, Complexo Ativado, Catalisadores e Lei da Velocidade",
+          "targetSlug": "cinetica-quimica",
+          "terms": ["energia de ativacao", "catalisador", "catalisadores", "complexo ativado", "lei da velocidade", "ordem de reacao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-constante-equilibrio-kc-kp",
+          "label": "Equilíbrio Químico e Constantes de Equilíbrio (Kc e Kp)",
+          "targetSlug": "equilibrio-quimico",
+          "terms": ["equilibrio quimico", "constante de equilibrio", "equilibrio dinamico", "pressoes parciais"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-principio-le-chatelier",
+          "label": "Princípio de Le Chatelier (Deslocamento do Equilíbrio Químico)",
+          "targetSlug": "equilibrio-quimico",
+          "terms": ["le chatelier", "deslocamento do equilibrio", "efeito da pressao", "efeito da temperatura", "efeito do ion comum"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-equilibrio-ionico-ph-ka-kb",
+          "label": "Equilíbrio Iônico da Água (Kw), Escala de pH e pOH e Constantes Ka e Kb",
+          "targetSlug": "equilibrio-quimico",
+          "terms": ["escala de ph", "produto ionico da agua", "constante de acidez", "grau de ionizacao", "lei de ostwald"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-hidrolise-salina-tampao-kps",
+          "label": "Hidrólise Salina, Solução Tampão e Produto de Solubilidade (Kps)",
+          "targetSlug": "equilibrio-quimico",
+          "terms": ["hidrolise salina", "solucao tampao", "produto de solubilidade", "efeito tampao", "carater acido-base de sais"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-pilha-daniell-ddp",
+          "label": "Pilha de Daniell, Potenciais de Redução e Cálculo da ddp",
+          "targetSlug": "eletroquimica",
+          "terms": ["pilha de daniell", "potencial de reducao", "ponte salina", "anodo", "catodo", "diferenca de potencial"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-eletrolise-ignea-aquosa",
+          "label": "Eletrólise Ígnea, Eletrólise Aquosa e Prioridade de Descarga",
+          "targetSlug": "eletroquimica",
+          "terms": ["eletrolise ignea", "eletrolise aquosa", "prioridade de descarga", "galvanoplastia", "eletrolise"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-leis-de-faraday",
+          "label": "Estequiometria da Eletrólise e Leis de Faraday",
+          "targetSlug": "eletroquimica",
+          "terms": ["leis de faraday", "constante de faraday", "carga eletrica na eletrolise", "estequiometria da eletrolise"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-corrosao-metal-sacrificio",
+          "label": "Corrosão Metálica, Galvanização e Metal de Sacrifício (Proteção Catódica)",
+          "targetSlug": "eletroquimica",
+          "terms": ["metal de sacrificio", "protecao catodica", "corrosao metalica", "galvanizacao", "ferrugem"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-hibridizacao-cadeias-carbonicas",
+          "label": "Hibridização do Carbono (sp³, sp² e sp), Ligações Sigma/Pi e Cadeias Carbônicas",
+          "targetSlug": "quimica-do-carbono",
+          "terms": ["hibridizacao", "sp3", "sp2", "ligacao sigma", "ligacao pi", "cadeias carbonicas", "carbono assimetrico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-hidrocarbonetos-petroleo",
+          "label": "Hidrocarbonetos (Alcanos, Alcenos, Alcinos e Aromáticos), Petróleo e Octanagem",
+          "targetSlug": "quimica-do-carbono",
+          "terms": ["hidrocarbonetos", "alcanos", "alcenos", "alcinos", "hidrocarbonetos aromaticos", "octanagem", "craqueamento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-alcool-fenol-eter",
+          "label": "Funções Oxigenadas I: Álcool, Fenol, Enol e Éter",
+          "targetSlug": "funcoes-organicas",
+          "terms": ["alcool", "fenol", "eter", "enol", "hidroxila", "funcoes oxigenadas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-aldeido-cetona",
+          "label": "Funções Oxigenadas II: Aldeído e Cetona",
+          "targetSlug": "funcoes-organicas",
+          "terms": ["aldeido", "cetona", "carbonila", "formol", "propanona"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-acido-carboxilico-ester",
+          "label": "Funções Oxigenadas III: Ácido Carboxílico, Éster, Sal Orgânico e Anidrido",
+          "targetSlug": "funcoes-organicas",
+          "terms": ["acido carboxilico", "ester", "esteres", "carboxila", "anidrido", "flavorizantes"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-amina-amida-acidez-basicidade",
+          "label": "Funções Nitrogenadas (Amina e Amida), Haletos Orgânicos e Acidez/Basicidade Orgânica",
+          "targetSlug": "funcoes-organicas",
+          "terms": ["amina", "amida", "funcoes nitrogenadas", "haleto organico", "basicidade de aminas", "acidez de compostos organicos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-isomeria-plana",
+          "label": "Isomeria Plana (Função, Cadeia, Posição, Metameria e Tautomeria)",
+          "targetSlug": "isomeria",
+          "terms": ["isomeria plana", "isomeria de funcao", "isomeria de cadeia", "isomeria de posicao", "metameria", "tautomeria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-isomeria-geometrica-cis-trans",
+          "label": "Isomeria Geométrica (Cis-Trans e Sistema E-Z)",
+          "targetSlug": "isomeria",
+          "terms": ["isomeria geometrica", "cis-trans", "isomero cis", "isomero trans", "gordura trans"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-isomeria-optica-talidomida",
+          "label": "Isomeria Óptica, Carbono Quiral, Enantiômeros, Mistura Racêmica e Talidomida",
+          "targetSlug": "isomeria",
+          "terms": ["isomeria optica", "carbono quiral", "enantiomeros", "mistura racemica", "talidomida", "luz polarizada", "diastereoisomeros"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-esterificacao-saponificacao-biodiesel",
+          "label": "Esterificação, Saponificação (Sabões e Detergentes) e Transesterificação (Biodiesel)",
+          "targetSlug": "reacoes-organicas",
+          "terms": ["esterificacao", "saponificacao", "transesterificacao", "biodiesel", "micela", "sabao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-reacoes-adicao-eliminacao",
+          "label": "Reações de Adição (Regra de Markovnikov) e Eliminação (Desidratação de Álcoois)",
+          "targetSlug": "reacoes-organicas",
+          "terms": ["reacao de adicao", "reacao de eliminacao", "markovnikov", "desidratacao de alcoois", "hidrogenacao", "saytzeff"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-reacoes-substituicao",
+          "label": "Reações de Substituição em Alcanos e Compostos Aromáticos",
+          "targetSlug": "reacoes-organicas",
+          "terms": ["reacao de substituicao", "halogenacao", "nitracao", "sulfonacao", "alquilacao", "dirigencia"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-oxidacao-alcoois-alcenos",
+          "label": "Oxidação de Álcoois (Teste do Bafômetro) e Oxidação/Ozonólise de Alcenos",
+          "targetSlug": "reacoes-organicas",
+          "terms": ["oxidacao de alcoois", "ozonolise", "bafometro", "oxidacao energetica", "oxidacao branda"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-polimeros-adicao-condensacao",
+          "label": "Polímeros de Adição e de Condensação, Reciclagem e Polímeros Biodegradáveis",
+          "targetSlug": "polimeros-e-bioquimica",
+          "terms": ["polimeros de adicao", "polimeros de condensacao", "polietileno", "nailon", "poliester", "vulcanizacao", "monomero"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-carboidratos-lipidios-aminoacidos",
+          "label": "Química de Biomoléculas: Carboidratos, Triglicerídeos, Aminoácidos e Proteínas",
+          "targetSlug": "polimeros-e-bioquimica",
+          "terms": ["aminoacidos", "triglicerideos", "acidos graxos", "ligacao peptidica", "biopolimeros", "celulose"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-chuva-acida",
+          "label": "Chuva Ácida: Óxidos de Enxofre e Nitrogênio e Impactos Ambientais",
+          "targetSlug": "quimica-ambiental",
+          "terms": ["chuva acida", "dioxido de enxofre", "oxidos de nitrogenio", "acido sulfurico", "acido nitrico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-efeito-estufa-combustiveis",
+          "label": "Efeito Estufa, Aquecimento Global e Emissão de Gases por Combustíveis",
+          "targetSlug": "quimica-ambiental",
+          "terms": ["efeito estufa", "gases de efeito estufa", "dioxido de carbono", "metano", "aquecimento global", "biocombustiveis"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "qui-camada-ozonio-tratamento-agua",
+          "label": "Camada de Ozônio (CFCs), Tratamento de Água (ETA) e Química Verde",
+          "targetSlug": "quimica-ambiental",
+          "terms": ["camada de ozonio", "clorofluorcarbonetos", "tratamento de agua", "floculacao", "cloracao", "quimica verde"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "fisica",
+      "subjectName": "Física",
+      "areaId": "naturezas",
+      "contentDir": "physics-content",
+      "topics": [
+        {
+          "id": "fis-mru-mruv-graficos",
+          "label": "MRU, MRUV, Equação de Torricelli e Análise de Gráficos Cinemáticos",
+          "targetSlug": "cinematica",
+          "terms": ["movimento retilineo uniforme", "movimento uniformemente variado", "equacao de torricelli", "velocidade media", "aceleracao escalar"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-queda-livre-lancamento-vertical",
+          "label": "Queda Livre e Lançamento Vertical sob Ação da Gravidade",
+          "targetSlug": "cinematica",
+          "terms": ["queda livre", "lancamento vertical", "aceleracao da gravidade", "altura maxima"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "fis-lancamento-obliquo-horizontal",
+          "label": "Lançamento Oblíquo e Lançamento Horizontal (Composição de Movimentos)",
+          "targetSlug": "cinematica",
+          "terms": ["lancamento obliquo", "lancamento horizontal", "alcance horizontal", "trajetoria parabolica", "composicao de movimentos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-mcu-transmissao-movimento",
+          "label": "Movimento Circular Uniforme (MCU) e Transmissão por Polias e Engrenagens",
+          "targetSlug": "cinematica",
+          "terms": ["movimento circular uniforme", "velocidade angular", "aceleracao centripeta", "acoplamento de polias", "periodo e frequencia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-tres-leis-de-newton",
+          "label": "Leis de Newton: Inércia, Princípio Fundamental da Dinâmica e Ação e Reação",
+          "targetSlug": "leis-de-newton",
+          "terms": ["leis de newton", "principio da inercia", "forca resultante", "acao e reacao", "forca normal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-forca-atrito-estatico-cinetico",
+          "label": "Força de Atrito Estático, Atrito Cinético e Força Elástica (Lei de Hooke)",
+          "targetSlug": "leis-de-newton",
+          "terms": ["forca de atrito", "atrito estatico", "atrito cinetico", "coeficiente de atrito", "lei de hooke", "forca elastica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-plano-inclinado-roldanas",
+          "label": "Plano Inclinado, Tração em Fios e Sistemas com Polias (Roldanas)",
+          "targetSlug": "leis-de-newton",
+          "terms": ["plano inclinado", "polia movel", "roldanas", "forca de tracao", "decomposicao do peso"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-dinamica-movimento-circular",
+          "label": "Dinâmica do Movimento Circular e Força Centrípeta",
+          "targetSlug": "leis-de-newton",
+          "terms": ["forca centripeta", "resultante centripeta", "globo da morte", "curva em pista plana", "pendulo conico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-trabalho-potencia-rendimento",
+          "label": "Trabalho de uma Força, Potência Mecânica e Rendimento",
+          "targetSlug": "trabalho-e-energia",
+          "terms": ["trabalho de uma forca", "potencia mecanica", "rendimento mecanico", "forca conservativa"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "fis-conservacao-energia-mecanica",
+          "label": "Energia Cinética, Potencial (Gravitacional e Elástica) e Conservação da Energia Mecânica",
+          "targetSlug": "trabalho-e-energia",
+          "terms": ["conservacao da energia mecanica", "energia cinetica", "energia potencial gravitacional", "energia potencial elastica", "sistema conservativo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-forca-dissipativa-teorema-tec",
+          "label": "Teorema da Energia Cinética e Sistemas com Forças Dissipativas",
+          "targetSlug": "trabalho-e-energia",
+          "terms": ["teorema da energia cinetica", "forcas dissipativas", "dissipacao de energia", "trabalho do atrito"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-teorema-impulso-momento",
+          "label": "Teorema do Impulso e Quantidade de Movimento (Momento Linear)",
+          "targetSlug": "impulso-e-quantidade-de-movimento",
+          "terms": ["teorema do impulso", "quantidade de movimento", "momento linear", "forca media de impacto", "airbag"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-colisoes-elasticas-inelasticas",
+          "label": "Conservação da Quantidade de Movimento e Colisões Elásticas e Inelásticas",
+          "targetSlug": "impulso-e-quantidade-de-movimento",
+          "terms": ["colisao elastica", "colisao inelastica", "colisoes mecanicas", "coeficiente de restituicao", "conservacao da quantidade de movimento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-leis-de-kepler",
+          "label": "Leis de Kepler (Órbitas Elípticas, Lei das Áreas e Lei dos Períodos)",
+          "targetSlug": "gravitacao",
+          "terms": ["leis de kepler", "lei das areas", "lei dos periodos", "perielio", "afelio", "orbitas elipticas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-gravitacao-universal-satelites",
+          "label": "Lei da Gravitação Universal, Velocidade Orbital e Satélites Geoestacionários",
+          "targetSlug": "gravitacao",
+          "terms": ["gravitacao universal", "constante gravitacional", "satelite geoestacionario", "velocidade orbital", "velocidade de escape"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-torque-equilibrio-corpo-extenso",
+          "label": "Torque (Momento de uma Força), Alavancas e Equilíbrio de Corpo Extenso",
+          "targetSlug": "estatica-e-hidrostatica",
+          "terms": ["torque", "momento de uma forca", "equilibrio de corpo extenso", "alavancas", "centro de massa", "braco de alavanca"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-lei-de-stevin-pressao",
+          "label": "Pressão Hidrostática, Lei de Stevin, Vasos Comunicantes e Barômetro",
+          "targetSlug": "estatica-e-hidrostatica",
+          "terms": ["lei de stevin", "pressao hidrostatica", "vasos comunicantes", "pressao atmosferica", "experimento de torricelli"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-principio-de-pascal",
+          "label": "Princípio de Pascal e Prensa Hidráulica",
+          "targetSlug": "estatica-e-hidrostatica",
+          "terms": ["principio de pascal", "teorema de pascal", "prensa hidraulica", "elevador hidraulico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "fis-empuxo-arquimedes",
+          "label": "Empuxo e Princípio de Arquimedes (Flutuação e Peso Aparente)",
+          "targetSlug": "estatica-e-hidrostatica",
+          "terms": ["empuxo", "principio de arquimedes", "peso aparente", "flutuacao", "volume submerso"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-escalas-termometricas",
+          "label": "Escalas Termométricas (Celsius, Fahrenheit e Kelvin) e Equilíbrio Térmico",
+          "targetSlug": "termometria-e-calor",
+          "terms": ["escalas termometricas", "escala kelvin", "escala fahrenheit", "zero absoluto", "equilibrio termico"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "fis-dilatacao-termica",
+          "label": "Dilatação Térmica (Linear, Superficial, Volumétrica e Anômala da Água)",
+          "targetSlug": "termometria-e-calor",
+          "terms": ["dilatacao linear", "dilatacao superficial", "dilatacao volumetrica", "dilatacao anomala da agua", "lamina bimetalica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-calor-sensivel-latente",
+          "label": "Calor Sensível, Calor Latente, Capacidade Térmica e Curva de Aquecimento",
+          "targetSlug": "termometria-e-calor",
+          "terms": ["calor sensivel", "calor latente", "curva de aquecimento", "calor especifico", "capacidade termica", "trocas de calor"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-propagacao-calor",
+          "label": "Propagação de Calor: Condução, Convecção e Irradiação Térmica",
+          "targetSlug": "termometria-e-calor",
+          "terms": ["conducao termica", "conveccao termica", "irradiacao termica", "lei de fourier", "garrafa termica", "correntes de conveccao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-transformacoes-gasosas",
+          "label": "Transformações Gasosas (Isotérmica, Isobárica, Isocórica e Adiabática)",
+          "targetSlug": "gases-e-termodinamica",
+          "terms": ["transformacao isotermica", "transformacao isobarica", "transformacao isocorica", "transformacao adiabatica", "lei geral dos gases"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-primeira-lei-termodinamica",
+          "label": "Primeira Lei da Termodinâmica, Energia Interna e Trabalho de um Gás",
+          "targetSlug": "gases-e-termodinamica",
+          "terms": ["primeira lei da termodinamica", "energia interna", "trabalho de um gas", "diagrama pressao volume"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-segunda-lei-carnot-entropia",
+          "label": "Segunda Lei da Termodinâmica, Ciclo de Carnot e Entropia",
+          "targetSlug": "gases-e-termodinamica",
+          "terms": ["segunda lei da termodinamica", "ciclo de carnot", "entropia", "rendimento de carnot", "processos irreversiveis"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-maquinas-termicas-refrigeradores",
+          "label": "Máquinas Térmicas, Refrigeradores e Bomba de Calor",
+          "targetSlug": "gases-e-termodinamica",
+          "terms": ["maquinas termicas", "refrigeradores", "bomba de calor", "eficiencia frigorifica", "fonte quente e fonte fria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-equacao-onda-classificacao",
+          "label": "Equação Fundamental da Ondulatória e Classificação das Ondas",
+          "targetSlug": "ondulatoria",
+          "terms": ["comprimento de onda", "ondas mecanicas", "ondas transversais", "ondas longitudinais", "equacao fundamental da ondulatoria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "fis-acustica-qualidades-som",
+          "label": "Acústica: Altura, Intensidade Sonora (Decibéis), Timbre e Eco",
+          "targetSlug": "ondulatoria",
+          "terms": ["qualidades fisiologicas do som", "intensidade sonora", "nivel sonoro", "decibeis", "timbre", "reverberacao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-efeito-doppler-ressonancia",
+          "label": "Efeito Doppler e Ressonância",
+          "targetSlug": "ondulatoria",
+          "terms": ["efeito doppler", "ressonancia", "frequencia natural", "desvio para o vermelho", "radar doppler"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-ondas-estacionarias-tubos",
+          "label": "Ondas Estacionárias, Cordas Vibrantes e Tubos Sonoros (Abertos e Fechados)",
+          "targetSlug": "ondulatoria",
+          "terms": ["cordas vibrantes", "tubos sonoros", "ondas estacionarias", "harmonicos", "frequencia fundamental"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-reflexao-espelhos-planos-esfericos",
+          "label": "Reflexão da Luz, Espelhos Planos e Espelhos Esféricos (Côncavos e Convexos)",
+          "targetSlug": "optica-geometrica",
+          "terms": ["espelhos esfericos", "espelho concavo", "espelho convexo", "espelho plano", "imagem real e virtual", "equacao de gauss"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-refracao-snell-reflexao-total",
+          "label": "Refração (Lei de Snell), Ângulo Limite, Reflexão Total e Fibra Óptica",
+          "targetSlug": "optica-geometrica",
+          "terms": ["reflexao total", "fibra optica", "lei de snell", "indice de refracao", "angulo limite", "miragem"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-lentes-delgadas-gauss",
+          "label": "Lentes Esféricas Delgadas, Vergência (Dioptria) e Instrumentos Ópticos",
+          "targetSlug": "optica-geometrica",
+          "terms": ["lentes delgadas", "lente convergente", "lente divergente", "vergencia", "dioptria", "distancia focal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-optica-visao-defeitos",
+          "label": "Óptica da Visão e Defeitos Visuais (Miopia, Hipermetropia, Astigmatismo e Presbiopia)",
+          "targetSlug": "optica-geometrica",
+          "terms": ["miopia", "hipermetropia", "astigmatismo", "presbiopia", "defeitos da visao", "cristalino"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-interferencia-difracao-polarizacao",
+          "label": "Interferência (Experimento de Young), Difração e Polarização da Luz",
+          "targetSlug": "fenomenos-luminosos",
+          "terms": ["interferencia luminosa", "difracao", "polarizacao da luz", "experimento de young", "interferencia construtiva"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-dispersao-espectro-cores",
+          "label": "Dispersão da Luz, Prismas, Arco-Íris e Cores dos Objetos",
+          "targetSlug": "fenomenos-luminosos",
+          "terms": ["dispersao da luz", "prisma optico", "arco-iris", "absorcao e reflexao de cores", "luz monocromatica"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "fis-eletrizacao-lei-de-coulomb",
+          "label": "Processos de Eletrização e Lei de Coulomb",
+          "targetSlug": "eletrostatica",
+          "terms": ["lei de coulomb", "eletrizacao por atrito", "eletrizacao por contato", "eletrizacao por inducao", "forca eletrostatica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-campo-potencial-eletrico",
+          "label": "Campo Elétrico, Potencial Elétrico e Trabalho da Força Elétrica",
+          "targetSlug": "eletrostatica",
+          "terms": ["campo eletrico", "potencial eletrico", "linhas de forca", "superficies equipotenciais", "campo eletrico uniforme"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-blindagem-gaiola-faraday-capacitores",
+          "label": "Blindagem Eletrostática (Gaiola de Faraday), Poder das Pontas e Capacitores",
+          "targetSlug": "eletrostatica",
+          "terms": ["blindagem eletrostatica", "gaiola de faraday", "poder das pontas", "para-raios", "capacitores", "capacitancia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-leis-de-ohm-resistores",
+          "label": "Leis de Ohm, Resistividade e Associação de Resistores (Série, Paralelo e Mista)",
+          "targetSlug": "circuitos-eletricos",
+          "terms": ["primeira lei de ohm", "segunda lei de ohm", "associacao de resistores", "resistores em paralelo", "resistores em serie", "resistividade eletrica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-potencia-efeito-joule-kwh",
+          "label": "Potência Elétrica, Efeito Joule e Consumo de Energia em kWh",
+          "targetSlug": "circuitos-eletricos",
+          "terms": ["potencia eletrica", "efeito joule", "quilowatt-hora", "consumo de energia eletrica", "chuveiro eletrico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-leis-de-kirchhoff-geradores",
+          "label": "Leis de Kirchhoff, Geradores Reais, Receptores e Medidores (Amperímetro e Voltímetro)",
+          "targetSlug": "circuitos-eletricos",
+          "terms": ["leis de kirchhoff", "lei dos nos", "lei das malhas", "forca eletromotriz", "amperimetro", "voltimetro", "ponte de wheatstone"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-curto-circuito-disjuntores",
+          "label": "Curto-Circuito, Fusíveis, Disjuntores e Segurança em Instalações Elétricas",
+          "targetSlug": "circuitos-eletricos",
+          "terms": ["curto-circuito", "curto circuito", "disjuntor", "fusivel", "sobrecarga eletrica", "aterramento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-campo-magnetico-imas-oersted",
+          "label": "Ímãs, Campo Magnético Terrestre, Experimento de Oersted e Solenoide",
+          "targetSlug": "magnetismo",
+          "terms": ["campo magnetico", "experimento de oersted", "solenoide", "regra da mao direita", "inseparabilidade dos polos", "eletroima"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-forca-magnetica-lorentz",
+          "label": "Força Magnética sobre Cargas e Condutores (Força de Lorentz)",
+          "targetSlug": "magnetismo",
+          "terms": ["forca de lorentz", "forca magnetica", "regra da mao esquerda", "motor eletrico", "espectrometro de massa"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-lei-faraday-lenz-transformadores",
+          "label": "Indução Eletromagnética (Lei de Faraday-Lenz), Geradores e Transformadores",
+          "targetSlug": "inducao-e-ondas-eletromagneticas",
+          "terms": ["lei de faraday", "lei de lenz", "inducao eletromagnetica", "fluxo magnetico", "transformadores", "corrente alternada"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-espectro-eletromagnetico",
+          "label": "Ondas Eletromagnéticas e Espectro Eletromagnético",
+          "targetSlug": "inducao-e-ondas-eletromagneticas",
+          "terms": ["espectro eletromagnetico", "ondas eletromagneticas", "radiacao ionizante", "ultravioleta", "infravermelho", "raios x"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-efeito-fotoeletrico-quantizacao",
+          "label": "Efeito Fotoelétrico, Quantização de Planck e Dualidade Onda-Partícula",
+          "targetSlug": "fisica-moderna-e-radioatividade",
+          "terms": ["efeito fotoeletrico", "funcao trabalho", "constante de planck", "foton", "dualidade onda-particula"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-relatividade-restrita",
+          "label": "Relatividade Restrita: Dilatação do Tempo, Contração do Espaço e Equivalência Massa-Energia",
+          "targetSlug": "fisica-moderna-e-radioatividade",
+          "terms": ["relatividade restrita", "dilatacao temporal", "contracao do comprimento", "velocidade da luz", "equivalencia massa-energia"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-decaimento-radioativo-meia-vida",
+          "label": "Radioatividade: Decaimento Alfa, Beta e Gama e Tempo de Meia-Vida",
+          "targetSlug": "fisica-moderna-e-radioatividade",
+          "terms": ["decaimento radioativo", "emissao alfa", "emissao beta", "radiacao gama", "meia-vida", "tempo de meia-vida", "datacao por carbono 14"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fis-fissao-fusao-nuclear",
+          "label": "Fissão Nuclear, Reação em Cadeia e Fusão Nuclear",
+          "targetSlug": "fisica-moderna-e-radioatividade",
+          "terms": ["fissao nuclear", "fusao nuclear", "reacao em cadeia", "usina nuclear", "uranio enriquecido"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "matematica",
+      "subjectName": "Matemática",
+      "areaId": "exatas",
+      "contentDir": "math-content",
+      "topics": [
+        {
+          "id": "mat-diagrama-de-venn-operacoes",
+          "label": "Operações com Conjuntos e Diagrama de Venn",
+          "targetSlug": "conjuntos-e-intervalos",
+          "terms": ["diagrama de venn", "uniao de conjuntos", "intersecao de conjuntos", "diferenca de conjuntos", "conjunto complementar"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "mat-intervalos-reais",
+          "label": "Intervalos Reais e Operações na Reta Numérica",
+          "targetSlug": "conjuntos-e-intervalos",
+          "terms": ["intervalos reais", "intervalo aberto", "intervalo fechado", "reta numerica"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "mat-dizimas-periodicas-racionais",
+          "label": "Conjuntos Numéricos, Dízimas Periódicas (Fração Geratriz) e Irracionais",
+          "targetSlug": "conjuntos-numericos",
+          "terms": ["dizima periodica", "dizimas periodicas", "fracao geratriz", "numeros racionais", "numeros irracionais"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "mat-mmc-mdc-divisibilidade",
+          "label": "Divisibilidade, Fatoração em Primos, MMC e MDC",
+          "targetSlug": "conjuntos-numericos",
+          "terms": ["minimo multiplo comum", "maximo divisor comum", "numeros primos", "fatoracao", "criterios de divisibilidade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-aumentos-descontos-sucessivos",
+          "label": "Porcentagem, Fatores Multiplicativos e Aumentos e Descontos Sucessivos",
+          "targetSlug": "porcentagem-e-proporcao",
+          "terms": ["aumentos sucessivos", "descontos sucessivos", "porcentagem", "fator de aumento", "variacao percentual"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-regra-de-tres-composta",
+          "label": "Grandezas Direta e Inversamente Proporcionais e Regra de Três Composta",
+          "targetSlug": "porcentagem-e-proporcao",
+          "terms": ["regra de tres composta", "regra de tres simples", "inversamente proporcionais", "diretamente proporcionais", "divisao proporcional"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-escala-razoes-especiais",
+          "label": "Escala Cartográfica (Linear, de Áreas e de Volumes) e Razões Especiais",
+          "targetSlug": "porcentagem-e-proporcao",
+          "terms": ["escala cartografica", "escala numerica", "razao entre areas", "razao entre volumes", "densidade demografica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-juros-simples-compostos",
+          "label": "Matemática Financeira: Juros Simples e Juros Compostos",
+          "targetSlug": "porcentagem-e-proporcao",
+          "terms": ["juros simples", "juros compostos", "montante", "taxa de juros", "capitalizacao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-dominio-contradominio-imagem",
+          "label": "Conceito de Função: Domínio, Contradomínio, Imagem e Leitura Gráfica",
+          "targetSlug": "conceito-de-funcao",
+          "terms": ["dominio da funcao", "conjunto imagem", "contradominio", "grafico de funcao", "funcao crescente e decrescente"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "mat-funcao-composta-inversa-paridade",
+          "label": "Função Injetora, Sobrejetora, Bijetora, Composta e Inversa",
+          "targetSlug": "conceito-de-funcao",
+          "terms": ["funcao composta", "funcao inversa", "funcao bijetora", "funcao injetora", "funcao sobrejetora"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-funcao-afim-coeficientes",
+          "label": "Função Afim: Coeficiente Angular, Coeficiente Linear e Raiz",
+          "targetSlug": "funcao-afim",
+          "terms": ["funcao afim", "coeficiente angular", "coeficiente linear", "taxa de variacao", "funcao linear"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-inequacoes-primeiro-grau",
+          "label": "Estudo do Sinal e Inequações do 1º Grau (Produto e Quociente)",
+          "targetSlug": "funcao-afim",
+          "terms": ["estudo do sinal", "inequacao do primeiro grau", "inequacao produto", "inequacao quociente"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "mat-funcao-quadratica-vertice-maximo",
+          "label": "Função Quadrática: Vértice da Parábola e Problemas de Máximo e Mínimo",
+          "targetSlug": "funcao-quadratica",
+          "terms": ["funcao quadratica", "vertice da parabola", "valor maximo", "valor minimo", "eixo de simetria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-discriminante-soma-produto-inequacao",
+          "label": "Discriminante (Delta), Bhaskara, Soma e Produto das Raízes e Inequação do 2º Grau",
+          "targetSlug": "funcao-quadratica",
+          "terms": ["discriminante", "formula de bhaskara", "soma e produto", "inequacao do segundo grau", "forma fatorada"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-funcao-equacao-modular",
+          "label": "Função Modular, Gráfico e Equações/Inequações Modulares",
+          "targetSlug": "funcao-modular",
+          "terms": ["funcao modular", "equacao modular", "inequacao modular", "modulo de um numero real", "valor absoluto"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-funcao-exponencial-crescimento",
+          "label": "Função Exponencial: Crescimento Exponencial, Decaimento e Meia-Vida",
+          "targetSlug": "funcao-exponencial",
+          "terms": ["funcao exponencial", "crescimento exponencial", "decaimento exponencial", "meia-vida", "assintota horizontal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-equacoes-inequacoes-exponenciais",
+          "label": "Equações e Inequações Exponenciais",
+          "targetSlug": "funcao-exponencial",
+          "terms": ["equacao exponencial", "inequacao exponencial", "propriedades das potencias"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-propriedades-logaritmos-mudanca-base",
+          "label": "Logaritmos: Definição, Propriedades Operatórias e Mudança de Base",
+          "targetSlug": "logaritmos",
+          "terms": ["propriedades dos logaritmos", "mudanca de base", "logaritmo decimal", "logaritmo natural", "condicao de existencia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-funcao-equacao-logaritmica",
+          "label": "Função Logarítmica, Escalas Logarítmicas e Equações Logarítmicas",
+          "targetSlug": "logaritmos",
+          "terms": ["funcao logaritmica", "equacao logaritmica", "escala richter", "escala logaritmica", "inequacao logaritmica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-pa-termo-geral-propriedades",
+          "label": "Progressão Aritmética (PA): Termo Geral, Razão e Propriedades",
+          "targetSlug": "progressoes-aritmeticas",
+          "terms": ["progressao aritmetica", "termo geral da pa", "razao da pa", "termo medio", "interpolacao aritmetica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-pa-soma-dos-termos",
+          "label": "Soma dos Termos de uma Progressão Aritmética Finita",
+          "targetSlug": "progressoes-aritmeticas",
+          "terms": ["soma dos termos da pa", "soma de gauss", "soma da progressao aritmetica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-pg-termo-geral-finita",
+          "label": "Progressão Geométrica (PG): Termo Geral e Soma da PG Finita",
+          "targetSlug": "progressoes-geometricas",
+          "terms": ["progressao geometrica", "termo geral da pg", "razao da pg", "soma da pg finita"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-pg-soma-infinita",
+          "label": "Soma dos Termos de uma Progressão Geométrica Infinita Convergente",
+          "targetSlug": "progressoes-geometricas",
+          "terms": ["soma da pg infinita", "pg infinita", "serie geometrica convergente", "limite da soma"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-operacoes-matriz-inversa",
+          "label": "Matrizes: Multiplicação, Transposta, Identidade e Matriz Inversa",
+          "targetSlug": "matrizes-e-determinantes",
+          "terms": ["multiplicacao de matrizes", "matriz inversa", "matriz transposta", "matriz identidade", "matriz simetrica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-determinantes-sarrus-laplace",
+          "label": "Determinantes: Regra de Sarrus, Teorema de Laplace, Binet e Propriedades",
+          "targetSlug": "matrizes-e-determinantes",
+          "terms": ["determinante", "regra de sarrus", "teorema de laplace", "teorema de binet", "cofator"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-sistemas-lineares-classificacao",
+          "label": "Sistemas Lineares: Escalonamento, Regra de Cramer e Classificação (SPD, SPI e SI)",
+          "targetSlug": "sistemas-lineares",
+          "terms": ["sistemas lineares", "escalonamento", "regra de cramer", "sistema possivel e determinado", "sistema possivel e indeterminado", "sistema impossivel"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-principio-fundamental-contagem",
+          "label": "Princípio Fundamental da Contagem (Multiplicativo e Aditivo) e Fatorial",
+          "targetSlug": "analise-combinatoria",
+          "terms": ["principio fundamental da contagem", "principio multiplicativo", "fatorial", "analise combinatoria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-arranjo-permutacao-combinacao",
+          "label": "Arranjo, Permutação (Simples, Circular e com Repetição) e Combinação Simples",
+          "targetSlug": "analise-combinatoria",
+          "terms": ["arranjo simples", "permutacao simples", "permutacao com repeticao", "permutacao circular", "combinacao simples", "anagramas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-binomio-newton-triangulo-pascal",
+          "label": "Binômio de Newton, Termo Geral e Triângulo de Pascal",
+          "targetSlug": "binomio-de-newton",
+          "terms": ["binomio de newton", "triangulo de pascal", "numero binomial", "relacao de stifel", "termo geral do binomio"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-teorema-resto-briot-ruffini",
+          "label": "Polinômios: Divisão, Teorema do Resto, D'Alembert e Dispositivo de Briot-Ruffini",
+          "targetSlug": "polinomios-e-equacoes",
+          "terms": ["teorema do resto", "briot-ruffini", "briot ruffini", "divisao de polinomios", "teorema de dalembert"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-relacoes-girard-raizes-complexas",
+          "label": "Equações Polinomiais, Relações de Girard e Raízes Complexas Conjugadas",
+          "targetSlug": "polinomios-e-equacoes",
+          "terms": ["relacoes de girard", "raizes racionais", "raizes complexas conjugadas", "multiplicidade de raiz", "teorema fundamental da algebra"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "mat-numeros-complexos-trigonometrica",
+          "label": "Números Complexos: Forma Algébrica, Forma Trigonométrica e Fórmulas de Moivre",
+          "targetSlug": "numeros-complexos",
+          "terms": ["numeros complexos", "forma trigonometrica", "unidade imaginaria", "plano de argand-gauss", "formula de moivre", "conjugado complexo"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "geometria",
+      "subjectName": "Geometria",
+      "areaId": "exatas",
+      "contentDir": "geometry-content",
+      "topics": [
+        {
+          "id": "geo-retas-paralelas-transversal-poligonos",
+          "label": "Retas Paralelas Cortadas por Transversal, Ângulos e Polígonos Regulares",
+          "targetSlug": "angulos-e-retas",
+          "terms": ["retas paralelas", "angulos alternos internos", "angulos opostos pelo vertice", "soma dos angulos internos", "diagonais de um poligono"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "geo-classificacao-congruencia-triangulos",
+          "label": "Triângulos: Condição de Existência, Classificação e Casos de Congruência",
+          "targetSlug": "triangulos",
+          "terms": ["condicao de existencia", "desigualdade triangular", "congruencia de triangulos", "triangulo isosceles", "triangulo equilatero"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-pontos-notaveis-triangulo",
+          "label": "Pontos Notáveis do Triângulo: Baricentro, Incentro, Circuncentro e Ortocentro",
+          "targetSlug": "triangulos",
+          "terms": ["pontos notaveis", "baricentro", "incentro", "circuncentro", "ortocentro", "mediana", "mediatriz"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-teorema-de-tales",
+          "label": "Teorema de Tales e Teorema da Bissetriz Interna",
+          "targetSlug": "semelhanca-e-teorema-de-tales",
+          "terms": ["teorema de tales", "feixe de paralelas", "teorema da bissetriz interna", "segmentos proporcionais"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-semelhanca-de-triangulos",
+          "label": "Semelhança de Triângulos e Razão de Semelhança",
+          "targetSlug": "semelhanca-e-teorema-de-tales",
+          "terms": ["semelhanca de triangulos", "razao de semelhanca", "casos de semelhanca", "base media"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-pitagoras-relacoes-metricas",
+          "label": "Teorema de Pitágoras e Relações Métricas no Triângulo Retângulo",
+          "targetSlug": "relacoes-metricas-e-pitagoras",
+          "terms": ["teorema de pitagoras", "relacoes metricas", "hipotenusa", "catetos", "projecoes ortogonais"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-quadrilateros-notaveis",
+          "label": "Quadriláteros Notáveis: Paralelogramo, Retângulo, Losango, Quadrado e Trapézio",
+          "targetSlug": "quadrilateros",
+          "terms": ["quadrilateros notaveis", "paralelogramo", "losango", "trapezio", "base media do trapezio"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-areas-figuras-planas",
+          "label": "Áreas de Figuras Planas (Triângulos, Heron, Quadriláteros e Hexágono Regular)",
+          "targetSlug": "areas-e-perimetros",
+          "terms": ["area de figuras planas", "formula de heron", "area do trapezio", "area do losango", "area do hexagono", "area do triangulo equilatero"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-comprimento-area-setor-circular",
+          "label": "Comprimento da Circunferência, Área do Círculo, Setor Circular e Coroa Circular",
+          "targetSlug": "circunferencia-e-circulo",
+          "terms": ["setor circular", "coroa circular", "segmento circular", "comprimento da circunferencia", "area do circulo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-angulos-potencia-circunferencia",
+          "label": "Ângulos na Circunferência (Central e Inscrito) e Potência de Ponto",
+          "targetSlug": "circunferencia-e-circulo",
+          "terms": ["angulo inscrito", "angulo central", "potencia de ponto", "arco capaz", "reta tangente"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-razoes-trigonometricas-notaveis",
+          "label": "Razões Trigonométricas no Triângulo Retângulo (Seno, Cosseno, Tangente e Ângulos Notáveis)",
+          "targetSlug": "razoes-trigonometricas",
+          "terms": ["razoes trigonometricas", "seno", "cosseno", "tangente", "angulos notaveis"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-lei-dos-senos-cossenos",
+          "label": "Lei dos Senos, Lei dos Cossenos e Área do Triângulo via Seno",
+          "targetSlug": "lei-dos-senos-e-cossenos",
+          "terms": ["lei dos senos", "lei dos cossenos", "area pelo seno", "triangulo qualquer"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-ciclo-trigonometrico-reducao",
+          "label": "Ciclo Trigonométrico, Radianos, Arcos Côngruos e Redução ao 1º Quadrante",
+          "targetSlug": "ciclo-trigonometrico",
+          "terms": ["ciclo trigonometrico", "circulo trigonometrico", "radianos", "reducao ao primeiro quadrante", "arcos congruos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-funcoes-seno-cosseno-periodo",
+          "label": "Funções Trigonométricas (Seno e Cosseno): Amplitude, Período e Gráficos",
+          "targetSlug": "ciclo-trigonometrico",
+          "terms": ["funcao seno", "funcao cosseno", "periodo da funcao", "amplitude", "fenomenos periodicos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-identidades-arcos-equacoes",
+          "label": "Identidades Trigonométricas, Adição de Arcos, Arco Duplo e Equações",
+          "targetSlug": "identidades-e-equacoes",
+          "terms": ["relacao fundamental da trigonometria", "adicao de arcos", "arco duplo", "equacoes trigonometricas", "secante e cossecante"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-posicoes-relativas-projecao",
+          "label": "Geometria de Posição (Retas Reversas, Ortogonais, Planos) e Projeção Ortogonal",
+          "targetSlug": "ponto-reta-e-plano",
+          "terms": ["projecao ortogonal", "retas reversas", "retas ortogonais", "geometria de posicao", "planos perpendiculares"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-relacao-euler-poliedros",
+          "label": "Poliedros Convexos, Relação de Euler (V + F = A + 2) e Poliedros de Platão",
+          "targetSlug": "ponto-reta-e-plano",
+          "terms": ["relacao de euler", "poliedros de platao", "poliedros convexos", "vertices arestas e faces"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-prismas-paralelepipedo-cubo",
+          "label": "Prismas, Cubo e Paralelepípedo: Área Total, Diagonal e Volume",
+          "targetSlug": "prismas-e-piramides",
+          "terms": ["volume do prisma", "paralelepipedo", "diagonal do cubo", "principio de cavalieri", "prisma hexagonal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-piramides-tronco-piramide",
+          "label": "Pirâmides, Tetraedro Regular e Tronco de Pirâmide",
+          "targetSlug": "prismas-e-piramides",
+          "terms": ["volume da piramide", "tronco de piramide", "tetraedro regular", "apotema da piramide", "seccao transversal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-cilindro-cone-tronco",
+          "label": "Cilindro, Cone e Tronco de Cone (Área Lateral, Geratriz e Volume)",
+          "targetSlug": "cilindros-cones-e-esferas",
+          "terms": ["volume do cilindro", "volume do cone", "tronco de cone", "geratriz", "cilindro equilatero", "planificacao do cone"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-esfera-fuso-cunha",
+          "label": "Esfera: Área da Superfície, Volume, Secção Esférica e Sólidos Inscritos",
+          "targetSlug": "cilindros-cones-e-esferas",
+          "terms": ["volume da esfera", "area da superficie esferica", "seccao esferica", "fuso esferico", "cunha esferica", "solidos inscritos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-distancia-ponto-reta-area",
+          "label": "Distância entre Pontos, Ponto Médio, Área por Determinante e Distância Ponto-Reta",
+          "targetSlug": "geometria-analitica",
+          "terms": ["distancia entre dois pontos", "distancia ponto-reta", "distancia de ponto a reta", "ponto medio", "condicao de alinhamento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-equacao-da-reta-posicoes",
+          "label": "Equação da Reta (Reduzida e Geral), Coeficiente Angular e Perpendicularidade",
+          "targetSlug": "geometria-analitica",
+          "terms": ["equacao da reta", "equacao reduzida da reta", "equacao geral da reta", "retas perpendiculares", "coeficiente angular"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-equacao-circunferencia",
+          "label": "Equação Reduzida e Geral da Circunferência e Posições Relativas",
+          "targetSlug": "circunferencia-e-conicas",
+          "terms": ["equacao da circunferencia", "equacao reduzida da circunferencia", "equacao geral da circunferencia", "reta tangente a circunferencia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-conicas-elipse-hiperbole-parabola",
+          "label": "Cônicas: Elipse, Hipérbole e Parábola (Focos, Excentricidade e Equações)",
+          "targetSlug": "circunferencia-e-conicas",
+          "terms": ["conicas", "elipse", "hiperbole", "parabola", "excentricidade", "focos da elipse"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-vetores-produto-escalar",
+          "label": "Vetores, Operações Vetoriais e Produto Escalar",
+          "targetSlug": "vetores",
+          "terms": ["produto escalar", "vetores", "modulo de um vetor", "vetores ortogonais", "angulo entre vetores", "soma vetorial"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "estatistica",
+      "subjectName": "Estatística",
+      "areaId": "exatas",
+      "contentDir": "statistics-content",
+      "topics": [
+        {
+          "id": "est-media-mediana-moda",
+          "label": "Medidas de Tendência Central: Média Aritmética, Média Ponderada, Mediana e Moda",
+          "targetSlug": "interpretacao-critica-de-pesquisas",
+          "terms": ["media aritmetica", "media ponderada", "mediana", "moda", "medidas de tendencia central"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-variancia-desvio-padrao",
+          "label": "Medidas de Dispersão: Amplitude, Variância e Desvio Padrão",
+          "targetSlug": "interpretacao-critica-de-pesquisas",
+          "terms": ["variancia", "desvio padrao", "medidas de dispersao", "amplitude", "coeficiente de variacao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-quartis-boxplot-percentis",
+          "label": "Quartis, Amplitude Interquartil, Percentis e Gráfico Boxplot",
+          "targetSlug": "interpretacao-critica-de-pesquisas",
+          "terms": ["quartis", "boxplot", "box-plot", "diagrama de caixa", "amplitude interquartil", "percentis"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-graficos-tabelas-distorcoes",
+          "label": "Interpretação Crítica de Gráficos, Histogramas e Distorções Visuais",
+          "targetSlug": "interpretacao-critica-de-pesquisas",
+          "terms": ["histograma", "tabela de frequencias", "distorcao grafica", "eixo truncado", "grafico de setores"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-probabilidade-classica-uniao",
+          "label": "Probabilidade Clássica, Evento Complementar e Probabilidade da União",
+          "targetSlug": "probabilidade-condicional",
+          "terms": ["espaco amostral", "evento complementar", "probabilidade da uniao", "eventos mutuamente exclusivos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-probabilidade-condicional-independencia",
+          "label": "Probabilidade Condicional, Regra do Produto e Eventos Independentes",
+          "targetSlug": "probabilidade-condicional",
+          "terms": ["probabilidade condicional", "eventos independentes", "regra do produto", "arvore de probabilidades"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-teorema-de-bayes",
+          "label": "Teorema de Bayes e Probabilidade Total (Testes Diagnósticos e Falsos Positivos)",
+          "targetSlug": "probabilidade-condicional",
+          "terms": ["teorema de bayes", "probabilidade total", "falso positivo", "sensibilidade e especificidade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-valor-esperado-variaveis",
+          "label": "Variáveis Aleatórias e Esperança Matemática (Valor Esperado)",
+          "targetSlug": "distribuicoes-e-esperanca",
+          "terms": ["esperanca matematica", "valor esperado", "variavel aleatoria", "distribuicao de probabilidade"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-distribuicao-binomial",
+          "label": "Distribuição Binomial e Ensaios de Bernoulli",
+          "targetSlug": "distribuicoes-e-esperanca",
+          "terms": ["distribuicao binomial", "ensaios de bernoulli", "probabilidade binomial", "sucesso e fracasso"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-distribuicao-normal-curva-gauss",
+          "label": "Distribuição Normal (Curva de Gauss), Escore Z e Regra Empírica (68-95-99,7%)",
+          "targetSlug": "distribuicoes-e-esperanca",
+          "terms": ["distribuicao normal", "curva de gauss", "regra empirica", "escore z", "curva em sino"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-margem-de-erro-confianca",
+          "label": "Margem de Erro, Nível de Confiança e Intervalo de Confiança",
+          "targetSlug": "intervalo-de-confianca",
+          "terms": ["margem de erro", "intervalo de confianca", "nivel de confianca", "erro padrao"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-tamanho-amostra-empate-tecnico",
+          "label": "Tamanho da Amostra, Precisão Estatística e Empate Técnico",
+          "targetSlug": "intervalo-de-confianca",
+          "terms": ["tamanho da amostra", "empate tecnico", "pesquisa eleitoral", "precisao estatistica"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-correlacao-pearson-causalidade",
+          "label": "Correlação Linear de Pearson versus Causalidade",
+          "targetSlug": "correlacao-e-regressao",
+          "terms": ["correlacao de pearson", "coeficiente de correlacao", "correlacao e causalidade", "correlacao espuria", "correlacao positiva e negativa"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-regressao-linear-dispersao",
+          "label": "Diagrama de Dispersão e Regressão Linear Simples",
+          "targetSlug": "correlacao-e-regressao",
+          "terms": ["regressao linear", "diagrama de dispersao", "reta de regressao", "minimos quadrados", "coeficiente de determinacao"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "est-amostragem-vies-selecao",
+          "label": "Técnicas de Amostragem e Viés de Amostragem / Seleção",
+          "targetSlug": "amostragem-e-vies",
+          "terms": ["vies de amostragem", "vies de selecao", "amostragem aleatoria", "amostragem estratificada", "populacao e amostra"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        }
+      ]
+    }
+  ]
+}

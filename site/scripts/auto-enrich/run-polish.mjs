@@ -16,6 +16,8 @@ const TOPICS_ROOT = path.join(SITE_ROOT, "lib", "topics");
 const POLISH_STATE_FILE = path.join(__dirname, "polish-state.json");
 const POLISH_MEMORY_FILE = path.join(__dirname, "polish-memory.md");
 const GAPS_MEMORY_FILE = path.join(__dirname, "gaps-memory.md");
+const CURRICULUM_GAPS_FILE = path.join(__dirname, "curriculum-gaps.json");
+const MCP_ENGINE_FILE = path.resolve(SITE_ROOT, "..", "mcp", "curriculum-audit-mcp", "engine.mjs");
 const FLASHCARDS_FILE = path.join(SITE_ROOT, "lib", "flashcards-data.json");
 const SITE_LOGS_FILE = path.join(SITE_ROOT, "lib", "auto-enrich-logs.json");
 const LAST_RUN_POLISH_FILE = path.join(__dirname, "last-run-polish.json");
@@ -58,11 +60,15 @@ function loadPromptFile(filePath) {
 
 function parseLessonTsFile(filePath) {
   const raw = fs.readFileSync(filePath, "utf8");
-  const match = raw.match(/export\s+default\s+([\s\S]*?);?\s*$/);
-  if (!match) {
+  if (!/\bexport\s+default\b/.test(raw)) {
     throw new Error(`Formato não reconhecido (sem export default) em ${filePath}`);
   }
-  const obj = vm.runInNewContext(`(${match[1]})`);
+  const transformed = raw
+    .replace(/^\s*import\s+[\s\S]*?;\s*$/gm, "")
+    .replace(/\bexport\s+default\b/, "module.exports =");
+  const sandbox = { module: { exports: null }, exports: {} };
+  vm.runInNewContext(transformed, sandbox);
+  const obj = sandbox.module.exports;
   if (!obj || !Array.isArray(obj.pages) || typeof obj.credits !== "string") {
     throw new Error(`Objeto inválido (pages/credits ausentes) em ${filePath}`);
   }
@@ -165,6 +171,44 @@ function discoverPolishQueue(state, filterSubject, filterSlug) {
   return discoverAllTargets(filterSubject, filterSlug).filter(
     (item) => !state.polished[item.key],
   );
+}
+
+async function loadSurgicalMcpGapsQueue(state, filterSubject, filterSlug) {
+  let queuePayload = null;
+  try {
+    if (fs.existsSync(MCP_ENGINE_FILE)) {
+      const { pathToFileURL } = await import("node:url");
+      const mcpEngine = await import(pathToFileURL(MCP_ENGINE_FILE).href);
+      queuePayload = mcpEngine.exportGapsQueueFile();
+    } else if (fs.existsSync(CURRICULUM_GAPS_FILE)) {
+      queuePayload = JSON.parse(fs.readFileSync(CURRICULUM_GAPS_FILE, "utf8"));
+    }
+  } catch (err) {
+    console.warn(`[auto-polish] Aviso ao carregar fila cirúrgica MCP: ${err.message}`);
+  }
+
+  if (!queuePayload || !Array.isArray(queuePayload.queue)) return [];
+
+  const allTargets = new Map(
+    discoverAllTargets(filterSubject, filterSlug).map((item) => [item.key, item]),
+  );
+
+  const prioritized = [];
+  for (const gapEntry of queuePayload.queue) {
+    if (state.gapsFilled[gapEntry.key]) continue;
+    const target = allTargets.get(gapEntry.key);
+    if (!target) continue;
+    if ((gapEntry.missing?.length || 0) === 0 && (gapEntry.shallow?.length || 0) === 0) continue;
+    prioritized.push({
+      ...target,
+      mcpGaps: {
+        missing: gapEntry.missing || [],
+        shallow: gapEntry.shallow || [],
+        priorityScore: gapEntry.priorityScore || 0,
+      },
+    });
+  }
+  return prioritized;
 }
 
 function discoverGapsQueue(state, filterSubject, filterSlug) {
@@ -635,6 +679,28 @@ async function executeGapsForLesson({
   const systemPrompt = loadPromptFile(GAPS_MEMORY_FILE);
   const inventory = buildExistingInventory(lesson.pages);
 
+  const missingList = target.mcpGaps?.missing || [];
+  const shallowList = target.mcpGaps?.shallow || [];
+  const mcpDirective =
+    missingList.length > 0 || shallowList.length > 0
+      ? [
+          `ALVOS CIRÚRGICOS DETECTADOS PELO RADAR CURRICULAR (curriculum-audit-mcp):`,
+          missingList.length > 0
+            ? `- Microassuntos AUSENTES (0 menções — OBRIGATÓRIO cobrir com explicação completa): ${missingList
+                .map((m) => `${m.label} [${(m.exams || []).join("/")}]`)
+                .join("; ")}`
+            : null,
+          shallowList.length > 0
+            ? `- Microassuntos RASOS (citados só de passagem — aprofundar didaticamente): ${shallowList
+                .map((m) => `${m.label} [${(m.exams || []).join("/")}]`)
+                .join("; ")}`
+            : null,
+          `Cubra TODOS os itens acima de forma clara, rigorosa e acessível para iniciantes (com exemplos do Brasil/Paraná quando aplicável).`,
+        ]
+          .filter(Boolean)
+          .join("\n")
+      : `Identifique de 4 a 8 conceitos canônicos clássicos de Ensino Médio, ENEM, UFPR, UEM, UEL ou FUVEST pertencentes a "${target.slug}" (${target.subject}) que AINDA ESTEJAM FALTANDO ou citados apenas de passagem sem explicação completa.`;
+
   const userPrompt = [
     `Matéria: ${target.subject} (área: ${target.areaId})`,
     `Tópico (slug): ${target.slug}`,
@@ -644,7 +710,7 @@ async function executeGapsForLesson({
     inventory.slice(0, 7500),
     ``,
     `TAREFA:`,
-    `Identifique de 4 a 8 conceitos canônicos clássicos de Ensino Médio, ENEM, UFPR, UEM, UEL ou FUVEST pertencentes a "${target.slug}" (${target.subject}) que AINDA ESTEJAM FALTANDO ou citados apenas de passagem sem explicação completa.`,
+    mcpDirective,
     `Redija UMA única página complementar em Markdown limpo (entre 4.200 e 10.500 caracteres) contendo:`,
     `- 3 a 5 seções ## (e ### se necessário) explicando claramente cada lacuna canônica para que até um aluno iniciante compreenda;`,
     `- 1 tabela comparativa/glossário em Markdown (| ... |);`,
@@ -905,20 +971,22 @@ async function main() {
   const state = loadPolishState();
   const baseUrl = process.env.AI_BASE_URL || "https://integrate.api.nvidia.com/v1";
   const polishQueue = discoverPolishQueue(state, filterSubject, filterSlug);
-  const gapsQueue = discoverGapsQueue(state, filterSubject, filterSlug);
+  const mcpGapsQueue = await loadSurgicalMcpGapsQueue(state, filterSubject, filterSlug);
 
-  if (polishQueue.length === 0 && gapsQueue.length === 0) {
+  if (polishQueue.length === 0 && mcpGapsQueue.length === 0) {
     console.log(
-      "[auto-polish] Todas as aulas elegíveis já concluíram Fase 3A (Revisão + Flashcards) e Fase 3B (Caçador de Lacunas)!",
+      "[auto-polish] Todas as lacunas cirúrgicas do MCP (Fase 3B) e todas as revisões + flashcards (Fase 3A) foram concluídas!",
     );
     return;
   }
 
   // =========================================================================
-  // MODO PARALELO (--dual):
-  //   - Nemotron 1 (AI_API_KEY): Fase 3A (Revisão Técnico-Ortográfica + Flashcards)
-  //   - Nemotron 2 (AI_API_KEY_ENCYCLOPEDIA): Fase 3B (Caçador de Lacunas Canônicas)
-  //   Sempre em arquivos estritamente disjuntos (zero conflitos!).
+  // MODO PARALELO (--dual) COM ENCADEMAENTO INTELIGENTE (FASE 3B PRIMEIRO -> FASE 3A DEPOIS):
+  //   1) Enquanto houver lacunas reais detectadas pelo MCP (`curriculum-gaps.json`),
+  //      OS DOIS NEMOTRONS fecham essas lacunas cirúrgicas em paralelo (2 aulas disjuntas/ciclo)
+  //      para evitar retrabalho na revisão ortográfica e nos flashcards!
+  //   2) Assim que a fila cirúrgica do MCP zerar (ou restar só 1 aula), o(s) Nemotron(s)
+  //      retomam AUTOMATICAMENTE a Fase 3A (Revisão Editorial + Flashcards SM-2)!
   // =========================================================================
   if (dualMode) {
     const apiKey1 = process.env.AI_API_KEY || process.env.NVIDIA_API_KEY || "";
@@ -927,29 +995,58 @@ async function main() {
     const model2 = process.env.AI_MODEL_ENCYCLOPEDIA || model1;
 
     const tasks = [];
-    const polishTarget = polishQueue[0] ?? null;
-    if (polishTarget && (dryRun || apiKey1)) {
-      tasks.push({
-        kind: "polish",
-        robotLabel: "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
-        target: polishTarget,
-        apiKey: apiKey1,
-        model: model1,
-      });
+    const usedKeys = new Set();
+
+    // Nemotron 1: prioriza Fase 3B (lacuna MCP #1); se zerada, assume Fase 3A
+    if (dryRun || apiKey1) {
+      if (mcpGapsQueue.length > 0) {
+        const g1 = mcpGapsQueue[0];
+        usedKeys.add(g1.key);
+        tasks.push({
+          kind: "gaps",
+          robotLabel: "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+          target: g1,
+          apiKey: apiKey1,
+          model: model1,
+        });
+      } else if (polishQueue.length > 0) {
+        const p1 = polishQueue[0];
+        usedKeys.add(p1.key);
+        tasks.push({
+          kind: "polish",
+          robotLabel: "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+          target: p1,
+          apiKey: apiKey1,
+          model: model1,
+        });
+      }
     }
 
-    // Nemotron 2 escolhe a próxima aula pendente na fila de lacunas (Fase 3B)
-    // garantindo que seja um arquivo DIFERENTE do alvo do Nemotron 1!
-    const gapsTarget =
-      gapsQueue.find((item) => !polishTarget || item.key !== polishTarget.key) ?? null;
-    if (gapsTarget && (dryRun || apiKey2)) {
-      tasks.push({
-        kind: "gaps",
-        robotLabel: "Nemotron 2 · Caçador de Lacunas (Fase 3B)",
-        target: gapsTarget,
-        apiKey: apiKey2,
-        model: model2,
-      });
+    // Nemotron 2: prioriza Fase 3B (próxima lacuna MCP disjunta); se zerada, assume Fase 3A disjunta
+    if (dryRun || apiKey2) {
+      const g2 = mcpGapsQueue.find((item) => !usedKeys.has(item.key)) ?? null;
+      if (g2) {
+        usedKeys.add(g2.key);
+        tasks.push({
+          kind: "gaps",
+          robotLabel: "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+          target: g2,
+          apiKey: apiKey2,
+          model: model2,
+        });
+      } else {
+        const p2 = [...polishQueue].reverse().find((item) => !usedKeys.has(item.key)) ?? null;
+        if (p2) {
+          usedKeys.add(p2.key);
+          tasks.push({
+            kind: "polish",
+            robotLabel: "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+            target: p2,
+            apiKey: apiKey2,
+            model: model2,
+          });
+        }
+      }
     }
 
     if (tasks.length === 0) {
@@ -959,11 +1056,14 @@ async function main() {
     }
 
     console.log(
-      `[auto-polish] [Modo Dual · 2× Nemotron] Pendentes Fase 3A: ${polishQueue.length} | Pendentes Fase 3B (Lacunas): ${gapsQueue.length} | Pausa anti-429: ${Math.round(pacingMs / 1000)}s`,
+      `[auto-polish] [Modo Dual · 2× Nemotron] Lacunas MCP (Fase 3B): ${mcpGapsQueue.length} aula(s) | Pendentes Fase 3A: ${polishQueue.length} | Pausa anti-429: ${Math.round(pacingMs / 1000)}s`,
     );
     for (const t of tasks) {
+      const gapNote = t.target.mcpGaps
+        ? ` | MCP: ❌${t.target.mcpGaps.missing.length} ⚠️${t.target.mcpGaps.shallow.length}`
+        : "";
       console.log(
-        `  -> ${t.robotLabel}: ${t.target.subject} / ${t.target.slug} (${t.target.pageCount} págs, ${t.target.totalChars} chars)`,
+        `  -> ${t.robotLabel}: ${t.target.subject} / ${t.target.slug} (${t.target.pageCount} págs, ${t.target.totalChars} chars${gapNote})`,
       );
     }
 

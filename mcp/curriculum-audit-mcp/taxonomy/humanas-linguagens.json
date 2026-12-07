@@ -1,0 +1,2364 @@
+{
+  "disciplines": [
+    {
+      "subjectSlug": "geografia",
+      "subjectName": "Geografia",
+      "areaId": "humanas",
+      "contentDir": "geography-content",
+      "topics": [
+        {
+          "id": "geo-placas-tectonicas",
+          "label": "Tectônica de Placas, Vulcanismo e Abalos Sísmicos",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["placas tectônicas", "deriva continental", "subducção"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-estruturas-geologicas",
+          "label": "Estruturas Geológicas: Dobramentos Modernos, Escudos Cristalinos e Bacias Sedimentares",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["escudos cristalinos", "bacias sedimentares", "dobramentos modernos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-intemperismo-erosao",
+          "label": "Intemperismo Físico, Químico e Biológico e Agentes Erosivos",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["intemperismo físico", "intemperismo químico", "erosão"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-fiordes",
+          "label": "Fiordes e Modelado Glacial",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["fiorde", "fiordes", "erosão glacial"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-falesias",
+          "label": "Falésias e Abrasão Marinha",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["falésia", "falésias", "abrasão marinha"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-restingas-tombolos",
+          "label": "Restingas, Tômbolos e Geomorfologia Litorânea",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["restinga", "tômbolo", "planície costeira"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-canions",
+          "label": "Cânions e Erosão Fluvial Profunda",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["cânion", "cânions", "desfiladeiro"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UNIOESTE", "ENEM"]
+        },
+        {
+          "id": "geo-cuestas-chapadas",
+          "label": "Cuestas, Chapadas e Escarpas Sedimentares",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["cuesta", "cuestas", "chapada"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-relevo-carstico-dolinas",
+          "label": "Relevo Cárstico, Dolinas, Estalactites e Cavernas Calcárias",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["relevo cárstico", "dolina", "calcário"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-inselbergs",
+          "label": "Inselbergs e Pediplanação no Semiárido",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["inselberg", "inselbergs", "pediplanação"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-classificacao-relevo-brasil",
+          "label": "Classificações do Relevo Brasileiro (Aroldo de Azevedo, Aziz Ab'Sáber e Jurandyr Ross)",
+          "targetSlug": "geomorfologia-e-relevo",
+          "terms": ["Jurandyr Ross", "Aziz Ab'Sáber", "planaltos e depressões"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-fatores-elementos-clima",
+          "label": "Fatores e Elementos Climáticos (Latitude, Altitude, Maritimidade e Continentalidade)",
+          "targetSlug": "climatologia",
+          "terms": ["maritimidade", "continentalidade", "amplitude térmica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-massas-de-ar-brasil",
+          "label": "Massas de Ar Atuantes no Brasil (mEc, mEa, mTc, mTa e mPa)",
+          "targetSlug": "climatologia",
+          "terms": ["massas de ar", "mPa", "friagem"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "geo-el-nino-la-nina",
+          "label": "Fenômenos El Niño e La Niña e Impactos no Brasil",
+          "targetSlug": "climatologia",
+          "terms": ["El Niño", "La Niña", "ressurgência"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-tipos-de-chuva",
+          "label": "Tipos de Chuvas (Convectiva, Frontal e Orográfica)",
+          "targetSlug": "climatologia",
+          "terms": ["chuva orográfica", "chuva frontal", "chuva convectiva"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-climas-do-brasil",
+          "label": "Tipos Climáticos do Brasil e Climogramas",
+          "targetSlug": "climatologia",
+          "terms": ["climograma", "clima subtropical", "clima semiárido"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "geo-rios-voadores",
+          "label": "Rios Voadores e Evapotranspiração Amazônica",
+          "targetSlug": "climatologia",
+          "terms": ["rios voadores", "evapotranspiração", "umidade amazônica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-ilhas-de-calor-inversao",
+          "label": "Microclimas Urbanos: Ilhas de Calor e Inversão Térmica",
+          "targetSlug": "climatologia",
+          "terms": ["ilha de calor", "inversão térmica", "albedo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-chuva-acida-efeito-estufa",
+          "label": "Chuva Ácida, Efeito Estufa e Aquecimento Global",
+          "targetSlug": "questoes-ambientais",
+          "terms": ["chuva ácida", "efeito estufa", "aquecimento global"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-conferencias-ambientais",
+          "label": "Conferências Ambientais e Acordos Climáticos (Eco-92, Quioto, Acordo de Paris, COP)",
+          "targetSlug": "questoes-ambientais",
+          "terms": ["Acordo de Paris", "Protocolo de Quioto", "desenvolvimento sustentável"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "geo-desmatamento-queimadas",
+          "label": "Desmatamento, Arco do Desmatamento e Unidades de Conservação (SNUC)",
+          "targetSlug": "questoes-ambientais",
+          "terms": ["arco do desmatamento", "unidades de conservação", "Código Florestal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-bacias-hidrograficas",
+          "label": "Bacias Hidrográficas Brasileiras e Conceitos Hidrológicos (Jusante, Montante, Exorreica)",
+          "targetSlug": "hidrografia",
+          "terms": ["bacia hidrográfica", "divisor de águas", "jusante"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-bacia-parana-itaipu",
+          "label": "Bacia do Paraná, Potencial Hidrelétrico e Usina de Itaipu",
+          "targetSlug": "hidrografia",
+          "terms": ["Bacia do Paraná", "Itaipu", "Hidrovia Tietê-Paraná"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "geo-aquifero-guarani",
+          "label": "Águas Subterrâneas: Aquífero Guarani e Aquífero Alter do Chão",
+          "targetSlug": "hidrografia",
+          "terms": ["Aquífero Guarani", "lençol freático", "Alter do Chão"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "geo-transposicao-sao-francisco",
+          "label": "Bacia do São Francisco, Transposição e Crise Hídrica",
+          "targetSlug": "hidrografia",
+          "terms": ["São Francisco", "transposição", "estresse hídrico"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        },
+        {
+          "id": "geo-bioma-amazonia",
+          "label": "Bioma Amazônia e Domínio Amazônico",
+          "targetSlug": "biomas-e-dominios",
+          "terms": ["Amazônia", "mata de igapó", "floresta latifoliada"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-bioma-cerrado",
+          "label": "Bioma Cerrado e Expansão Agrícola",
+          "targetSlug": "biomas-e-dominios",
+          "terms": ["Cerrado", "savana", "raízes profundas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-bioma-caatinga",
+          "label": "Bioma Caatinga e Vegetação Xerófila",
+          "targetSlug": "biomas-e-dominios",
+          "terms": ["Caatinga", "xerófila", "sertão nordestino"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-bioma-mata-atlantica",
+          "label": "Mata Atlântica e Hotspots de Biodiversidade",
+          "targetSlug": "biomas-e-dominios",
+          "terms": ["Mata Atlântica", "hotspot", "mares de morros"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-mata-araucarias-parana",
+          "label": "Domínio das Araucárias, Campos Gerais e Biomas do Paraná",
+          "targetSlug": "biomas-e-dominios",
+          "terms": ["Mata de Araucária", "araucária", "aciculifoliada"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "ENEM"]
+        },
+        {
+          "id": "geo-biomas-pampa-pantanal",
+          "label": "Biomas Pampa (Pradarias) e Pantanal",
+          "targetSlug": "biomas-e-dominios",
+          "terms": ["Pampa", "Pantanal", "pradarias"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-solos-brasileiros",
+          "label": "Solos Brasileiros: Terra Roxa, Massapê, Latossolo e Solo de Várzea",
+          "targetSlug": "solos-e-degradacao",
+          "terms": ["terra roxa", "massapê", "latossolo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-lixiviacao-laterizacao",
+          "label": "Processos Pedogenéticos e Químicos: Lixiviação, Laterização e Calagem",
+          "targetSlug": "solos-e-degradacao",
+          "terms": ["lixiviação", "laterização", "calagem"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-vocorocas-ravinas",
+          "label": "Erosão Laminar, Ravinas, Voçorocas e Curvas de Nível no Manejo",
+          "targetSlug": "solos-e-degradacao",
+          "terms": ["voçoroca", "voçorocas", "terraceamento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "geo-arenizacao-desertificacao",
+          "label": "Arenização no Pampa e Desertificação no Semiárido",
+          "targetSlug": "solos-e-degradacao",
+          "terms": ["arenização", "desertificação", "salinização"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-projecoes-cartograficas",
+          "label": "Projeções Cartográficas (Mercator, Peters, Robinson e Azimutal)",
+          "targetSlug": "cartografia",
+          "terms": ["Mercator", "Peters", "projeção azimutal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-escala-cartografica",
+          "label": "Escala Numérica e Gráfica e Relação entre Escala Grande e Pequena",
+          "targetSlug": "cartografia",
+          "terms": ["escala cartográfica", "escala numérica", "escala gráfica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-curvas-de-nivel-topografia",
+          "label": "Curvas de Nível (Isoípsas), Perfil Topográfico e Declividade",
+          "targetSlug": "cartografia",
+          "terms": ["curvas de nível", "isoípsas", "perfil topográfico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-coordenadas-fusos-horarios",
+          "label": "Coordenadas Geográficas (Latitude/Longitude) e Fusos Horários",
+          "targetSlug": "cartografia",
+          "terms": ["fusos horários", "Meridiano de Greenwich", "coordenadas geográficas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-sensoriamento-sig-anamorfose",
+          "label": "Sensoriamento Remoto, GPS, SIG e Anamorfose Geográfica",
+          "targetSlug": "cartografia",
+          "terms": ["sensoriamento remoto", "anamorfose", "geoprocessamento"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        },
+        {
+          "id": "geo-transicao-demografica",
+          "label": "Transição Demográfica, Taxas de Natalidade, Mortalidade e Fecundidade",
+          "targetSlug": "demografia",
+          "terms": ["transição demográfica", "taxa de fecundidade", "crescimento vegetativo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-piramides-etarias-bonus",
+          "label": "Pirâmides Etárias, Envelhecimento Populacional e Bônus Demográfico",
+          "targetSlug": "demografia",
+          "terms": ["pirâmide etária", "bônus demográfico", "envelhecimento populacional"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-teorias-demograficas",
+          "label": "Teorias Demográficas (Malthusiana, Neomalthusiana e Reformista)",
+          "targetSlug": "demografia",
+          "terms": ["malthusiana", "neomalthusiana", "reformista"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE"]
+        },
+        {
+          "id": "geo-migracoes-internas-brasil",
+          "label": "Migrações Internas no Brasil: Êxodo Rural, Migração de Retorno e Fronteira Agrícola",
+          "targetSlug": "migracoes",
+          "terms": ["êxodo rural", "migração de retorno", "fluxos migratórios"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-migracao-pendular-sazonal",
+          "label": "Migração Pendular, Transumância e Mobilidade Cotidiana",
+          "targetSlug": "migracoes",
+          "terms": ["migração pendular", "transumância", "cidades-dormitório"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-refugiados-xenofobia",
+          "label": "Migrações Internacionais, Refugiados, Fuga de Cérebros e Xenofobia",
+          "targetSlug": "migracoes",
+          "terms": ["refugiados", "xenofobia", "fuga de cérebros"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-conurbacao-metropole-megalopole",
+          "label": "Hierarquia Urbana, Conurbação, Regiões Metropolitanas, Megacidades e Megalópoles",
+          "targetSlug": "urbanizacao",
+          "terms": ["conurbação", "megalópole", "região metropolitana"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-gentrificacao-segregacao",
+          "label": "Segregação Socioespacial, Gentrificação e Especulação Imobiliária",
+          "targetSlug": "urbanizacao",
+          "terms": ["gentrificação", "segregação socioespacial", "especulação imobiliária"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-macrocefalia-mobilidade",
+          "label": "Macrocefalia Urbana, Favelização e Mobilidade Urbana",
+          "targetSlug": "urbanizacao",
+          "terms": ["macrocefalia urbana", "mobilidade urbana", "favelização"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-estrutura-fundiaria-reforma",
+          "label": "Estrutura Fundiária Brasileira, Latifúndio, Grilagem e Reforma Agrária",
+          "targetSlug": "agricultura-e-agronegocio",
+          "terms": ["estrutura fundiária", "reforma agrária", "grilagem"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-revolucao-verde-agronegocio",
+          "label": "Revolução Verde, Modernização Conservadora e Agronegócio",
+          "targetSlug": "agricultura-e-agronegocio",
+          "terms": ["Revolução Verde", "agronegócio", "agricultura familiar"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-fronteira-agricola-matopiba",
+          "label": "Expansão da Fronteira Agrícola e Região do MATOPIBA",
+          "targetSlug": "agricultura-e-agronegocio",
+          "terms": ["MATOPIBA", "fronteira agrícola", "commodities"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "geo-industrializacao-brasil",
+          "label": "Industrialização Brasileira, Substituição de Importações e Desconcentração Industrial",
+          "targetSlug": "industria-e-energia",
+          "terms": ["substituição de importações", "desconcentração industrial", "desindustrialização"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-matriz-energetica-brasil",
+          "label": "Matriz Energética e Elétrica Brasileira e Fontes Renováveis (Eólica, Solar, Biomassa)",
+          "targetSlug": "industria-e-energia",
+          "terms": ["matriz energética", "energia eólica", "biomassa"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-petroleo-pre-sal-combustiveis",
+          "label": "Petróleo, Camada Pré-Sal, Gás Natural e Transição Energética",
+          "targetSlug": "industria-e-energia",
+          "terms": ["pré-sal", "combustíveis fósseis", "transição energética"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-modais-transporte",
+          "label": "Modais de Transporte e Logística no Brasil (Rodoviarismo vs Ferroviário/Hidroviário)",
+          "targetSlug": "industria-e-energia",
+          "terms": ["rodoviarismo", "modais de transporte", "intermodalidade"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "geo-formacao-territorial-brasil",
+          "label": "Formação Territorial do Brasil: Tratados (Tordesilhas, Madri, Petrópolis) e Ciclos Econômicos",
+          "targetSlug": "formacao-territorial-do-brasil",
+          "terms": ["Tratado de Madri", "arquipélago econômico", "formação territorial"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-regionalizacao-brasil",
+          "label": "Regionalizações do Brasil (IBGE, Pedro Pinchas Geiger e Milton Santos)",
+          "targetSlug": "regioes-brasileiras",
+          "terms": ["complexos regionais", "Quatro Brasis", "região concentrada"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-regiao-sul-parana",
+          "label": "Geografia da Região Sul e do Paraná (Relevo, Economia e Ocupação)",
+          "targetSlug": "regioes-brasileiras",
+          "terms": ["Região Sul", "Paraná", "cooperativismo"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "geo-globalizacao-dit",
+          "label": "Globalização, Divisão Internacional do Trabalho (DIT) e Meio Técnico-Científico-Informacional",
+          "targetSlug": "globalizacao-e-comercio",
+          "terms": ["Divisão Internacional do Trabalho", "meio técnico-científico-informacional", "neoliberalismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-blocos-economicos",
+          "label": "Blocos Econômicos e Organizações Multilaterais (Mercosul, União Europeia, USMCA, BRICS)",
+          "targetSlug": "globalizacao-e-comercio",
+          "terms": ["Mercosul", "União Europeia", "BRICS"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "geo-geopolitica-oriente-medio",
+          "label": "Geopolítica do Oriente Médio: Questão Israel-Palestina, Petróleo e Conflitos Regionais",
+          "targetSlug": "geopolitica-e-conflitos",
+          "terms": ["Israel", "Palestina", "Oriente Médio"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-geopolitica-ucrania-otan",
+          "label": "Guerra da Ucrânia, Expansão da OTAN e Geopolítica da Rússia",
+          "targetSlug": "geopolitica-e-conflitos",
+          "terms": ["Ucrânia", "OTAN", "Rússia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-geopolitica-china-eua",
+          "label": "Disputa Geopolítica e Tecnológica China-EUA e Nova Rota da Seda",
+          "targetSlug": "geopolitica-e-conflitos",
+          "terms": ["Nova Rota da Seda", "guerra comercial", "Taiwan"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "geo-america-latina-integracao",
+          "label": "América Latina: Industrialização Tardia, Extrativismo e Integração Regional",
+          "targetSlug": "america-latina",
+          "terms": ["América Latina", "maquiladoras", "Cordilheira dos Andes"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "historia",
+      "subjectName": "História",
+      "areaId": "humanas",
+      "contentDir": "history-content",
+      "topics": [
+        {
+          "id": "hist-revolucao-neolitica",
+          "label": "Pré-História: Paleolítico, Revolução Neolítica e Sedentarização",
+          "targetSlug": "pre-historia",
+          "terms": ["Revolução Neolítica", "sedentarização", "Paleolítico"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "hist-mesopotamia-hamurabi",
+          "label": "Mesopotâmia: Crescente Fértil, Escrita Cuneiforme e Código de Hamurabi",
+          "targetSlug": "mesopotamia",
+          "terms": ["Código de Hamurabi", "escrita cuneiforme", "Crescente Fértil"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-egito-teocracia",
+          "label": "Egito Antigo: Teocracia, Rio Nilo e Servidão Coletiva",
+          "targetSlug": "egito-antigo",
+          "terms": ["teocracia", "faraó", "servidão coletiva"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-democracia-ateniense",
+          "label": "Grécia Antiga: Pólis e Democracia Direta Ateniense",
+          "targetSlug": "grecia-antiga",
+          "terms": ["democracia ateniense", "pólis", "ágora"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-esparta-guerras-helenismo",
+          "label": "Esparta, Guerras Médicas, Guerra do Peloponeso e Período Helenístico",
+          "targetSlug": "grecia-antiga",
+          "terms": ["Esparta", "Guerra do Peloponeso", "helenismo"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-republica-romana-pao-circo",
+          "label": "República Romana: Patrícios, Plebeus, Expansão e Política do Pão e Circo",
+          "targetSlug": "roma-antiga",
+          "terms": ["patrícios", "plebeus", "pão e circo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-imperio-romano-queda",
+          "label": "Império Romano: Pax Romana, Cristianismo, Crise do Escravismo e Queda de Roma",
+          "targetSlug": "imperadores-romanos",
+          "terms": ["Pax Romana", "colonatos", "invasões bárbaras"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-feudalismo-estrutura",
+          "label": "Feudalismo: Suserania e Vassalagem, Servidão e Sociedade Estamental",
+          "targetSlug": "feudalismo",
+          "terms": ["suserania", "vassalagem", "servidão"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "hist-cruzadas-renascimento-comercial",
+          "label": "Baixa Idade Média: Cruzadas, Renascimento Comercial e Urbano e Crise do Século XIV",
+          "targetSlug": "feudalismo",
+          "terms": ["Cruzadas", "renascimento comercial", "burgos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-imperio-bizantino-isla",
+          "label": "Império Bizantino (Justiniano/Cesaropapismo) e Expansão Islâmica",
+          "targetSlug": "isla-e-bizancio",
+          "terms": ["Império Bizantino", "cesaropapismo", "Hégira"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-reinos-africanos",
+          "label": "Reinos Africanos Pré-Coloniais: Gana, Mali, Songai, Iorubás e Reino do Congo",
+          "targetSlug": "reinos-africanos",
+          "terms": ["Império do Mali", "Reino do Congo", "Timbuktu"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-renascimento-cultural",
+          "label": "Renascimento Cultural, Humanismo, Antropocentrismo e Mecenato",
+          "targetSlug": "renascimento",
+          "terms": ["antropocentrismo", "mecenato", "humanismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-reforma-protestante",
+          "label": "Reforma Protestante (Lutero, Calvino, Anglicanismo) e Contrarreforma",
+          "targetSlug": "reformas-religiosas",
+          "terms": ["Reforma Protestante", "Contrarreforma", "Concílio de Trento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-grandes-navegacoes-tordesilhas",
+          "label": "Expansão Marítima, Mercantilismo e Tratado de Tordesilhas",
+          "targetSlug": "grandes-navegacoes",
+          "terms": ["Grandes Navegações", "mercantilismo", "Tratado de Tordesilhas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-absolutismo-estados-nacionais",
+          "label": "Formação dos Estados Nacionais Modernos e Absolutismo Monárquico",
+          "targetSlug": "grandes-navegacoes",
+          "terms": ["absolutismo", "Estados Nacionais", "direito divino"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-maias-astecas-incas",
+          "label": "Civilizações Pré-Colombianas: Maias, Astecas e Incas",
+          "targetSlug": "america-pre-colombiana",
+          "terms": ["Astecas", "Incas", "Maias"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-colonizacao-espanhola",
+          "label": "Colonização Espanhola na América: Mita, Encomienda e Vice-Reinos",
+          "targetSlug": "espanhois-na-america",
+          "terms": ["mita", "encomienda", "vice-reinos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-povos-originarios-brasil",
+          "label": "Povos Originários do Brasil (Tupi, Guarani, Macro-Jê e Kaingang)",
+          "targetSlug": "povos-originarios",
+          "terms": ["Tupi", "Guarani", "Kaingang"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "hist-capitanias-governo-geral",
+          "label": "Período Pré-Colonial, Capitanias Hereditárias, Governo-Geral e Câmaras Municipais",
+          "targetSlug": "colonizacao-portuguesa",
+          "terms": ["capitanias hereditárias", "Governo-Geral", "sesmarias"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-plantation-acucar",
+          "label": "Economia Açucareira, Sistema de Plantation e Sociedade Colonial",
+          "targetSlug": "acucar-e-escravidao",
+          "terms": ["plantation", "engenho", "pacto colonial"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-escravidao-palmares",
+          "label": "Tráfico Negreiro, Escravidão Africana e Resistência (Quilombo dos Palmares)",
+          "targetSlug": "acucar-e-escravidao",
+          "terms": ["Quilombo dos Palmares", "Zumbi", "tráfico negreiro"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-invasoes-holandesas-bandeirismo",
+          "label": "União Ibérica, Invasões Holandesas, Bandeirantismo e Interiorização",
+          "targetSlug": "mineracao-e-interiorizacao",
+          "terms": ["União Ibérica", "bandeirantes", "Brasil Holandês"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-ciclo-ouro-derrama",
+          "label": "Ciclo do Ouro, Sociedade Mineradora, Quinto e Derrama",
+          "targetSlug": "mineracao-e-interiorizacao",
+          "terms": ["ciclo do ouro", "derrama", "casas de fundição"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-parana-tropeirismo-erva-mate",
+          "label": "História do Paraná: Tropeirismo, Ciclo da Erva-Mate e Emancipação Política (1853)",
+          "targetSlug": "mineracao-e-interiorizacao",
+          "terms": ["tropeirismo", "erva-mate", "emancipação do Paraná"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "hist-revoltas-nativistas",
+          "label": "Revoltas Nativistas (Beckman, Emboabas, Mascates e Vila Rica)",
+          "targetSlug": "revoltas-coloniais",
+          "terms": ["Guerra dos Emboabas", "Guerra dos Mascates", "Revolta de Filipe dos Santos"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-inconfidencia-conjuracao",
+          "label": "Revoltas Separatistas: Inconfidência Mineira e Conjuração Baiana",
+          "targetSlug": "revoltas-coloniais",
+          "terms": ["Inconfidência Mineira", "Conjuração Baiana", "Tiradentes"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-iluminismo-despotismo",
+          "label": "Iluminismo, Separação dos Poderes, Liberalismo Econômico e Despotismo Esclarecido",
+          "targetSlug": "iluminismo",
+          "terms": ["Iluminismo", "Montesquieu", "despotismo esclarecido"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-revolucao-industrial",
+          "label": "Revolução Industrial, Cercamentos e Divisão do Trabalho",
+          "targetSlug": "revolucao-industrial",
+          "terms": ["Revolução Industrial", "cercamentos", "máquina a vapor"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-movimento-operario-ludismo-cartismo",
+          "label": "Movimento Operário: Ludismo, Cartismo e Sindicalismo",
+          "targetSlug": "revolucao-industrial",
+          "terms": ["ludismo", "cartismo", "trade unions"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "hist-revolucao-francesa",
+          "label": "Revolução Francesa: Antigo Regime, Declaração dos Direitos, Jacobinos e Girondinos",
+          "targetSlug": "revolucao-francesa",
+          "terms": ["Revolução Francesa", "jacobinos", "girondinos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-era-napoleonica-viena",
+          "label": "Era Napoleônica, Bloqueio Continental e Congresso de Viena",
+          "targetSlug": "revolucao-francesa",
+          "terms": ["Bloqueio Continental", "Congresso de Viena", "Código Napoleônico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-independencias-america",
+          "label": "Independência dos EUA, Revolução Haitiana e Independências da América Espanhola (Bolívar)",
+          "targetSlug": "independencias-da-america",
+          "terms": ["Simón Bolívar", "Revolução Haitiana", "criollos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-familia-real-independencia-brasil",
+          "label": "Vinda da Família Real (1808), Abertura dos Portos e Independência do Brasil (1822)",
+          "targetSlug": "independencia-do-brasil",
+          "terms": ["Abertura dos Portos", "Família Real", "Revolução do Porto"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-primeiro-reinado-constituicao-1824",
+          "label": "Primeiro Reinado: Constituição de 1824, Poder Moderador e Confederação do Equador",
+          "targetSlug": "primeiro-reinado",
+          "terms": ["Constituição de 1824", "Poder Moderador", "Confederação do Equador"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-periodo-regencial-instituicoes",
+          "label": "Período Regencial: Guarda Nacional, Ato Adicional de 1834 e Golpe da Maioridade",
+          "targetSlug": "periodo-regencial",
+          "terms": ["Guarda Nacional", "Ato Adicional", "Golpe da Maioridade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-revoltas-regenciais",
+          "label": "Revoltas Regenciais: Cabanagem, Farroupilha, Sabinada, Balaiada e Revolta dos Malês",
+          "targetSlug": "periodo-regencial",
+          "terms": ["Cabanagem", "Revolução Farroupilha", "Revolta dos Malês"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-segundo-reinado-cafe-parlamentarismo",
+          "label": "Segundo Reinado: Parlamentarismo às Avessas, Economia Cafeeira e Lei de Terras (1850)",
+          "targetSlug": "segundo-reinado",
+          "terms": ["parlamentarismo às avessas", "Lei de Terras", "Vale do Paraíba"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-guerra-do-paraguai",
+          "label": "Guerra do Paraguai (Tríplice Aliança) e Crise do Império",
+          "targetSlug": "segundo-reinado",
+          "terms": ["Guerra do Paraguai", "Tríplice Aliança", "questão militar"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-leis-abolicionistas",
+          "label": "Movimento Abolicionista e Leis Eusébio de Queirós, Ventre Livre, Sexagenários e Lei Áurea",
+          "targetSlug": "abolicao-e-imigracao",
+          "terms": ["Lei Eusébio de Queirós", "Lei do Ventre Livre", "Lei Áurea"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-imigracao-brasil-colonato",
+          "label": "Imigração Europeia e Japonesa no Brasil, Sistema de Parceria, Colonato e Branqueamento",
+          "targetSlug": "abolicao-e-imigracao",
+          "terms": ["imigração europeia", "colonato", "branqueamento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-imperialismo-neocolonialismo",
+          "label": "Imperialismo, Partilha da África (Conferência de Berlim) e Darwinismo Social",
+          "targetSlug": "imperialismo",
+          "terms": ["Conferência de Berlim", "neocolonialismo", "darwinismo social"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-unificacoes-primavera-povos",
+          "label": "Primavera dos Povos (1848), Comuna de Paris e Unificações da Itália e da Alemanha",
+          "targetSlug": "imperialismo",
+          "terms": ["Primavera dos Povos", "Comuna de Paris", "unificação alemã"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-republica-velha-coronelismo",
+          "label": "República Velha: Constituição de 1891, Coronelismo, Voto de Cabresto e Café com Leite",
+          "targetSlug": "republica-velha",
+          "terms": ["coronelismo", "voto de cabresto", "café com leite"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-canudos-contestado",
+          "label": "Movimentos Messiânicos na Primeira República: Guerra de Canudos e Guerra do Contestado",
+          "targetSlug": "republica-velha",
+          "terms": ["Guerra de Canudos", "Guerra do Contestado", "Antônio Conselheiro"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "hist-vacina-chibata-tenentismo",
+          "label": "Revolta da Vacina, Revolta da Chibata, Greve de 1917 e Tenentismo",
+          "targetSlug": "republica-velha",
+          "terms": ["Revolta da Vacina", "Revolta da Chibata", "tenentismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-primeira-guerra-mundial",
+          "label": "Primeira Guerra Mundial: Alianças, Guerra de Trincheiras e Tratado de Versalhes",
+          "targetSlug": "primeira-guerra-mundial",
+          "terms": ["Tríplice Entente", "guerra de trincheiras", "Tratado de Versalhes"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-revolucao-russa",
+          "label": "Revolução Russa de 1917: Bolcheviques, Mencheviques, NEP e Stalinismo",
+          "targetSlug": "revolucao-russa",
+          "terms": ["bolcheviques", "Revolução Russa", "stalinismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-crise-1929-new-deal",
+          "label": "Crise de 1929, Grande Depressão e New Deal (Keynesianismo)",
+          "targetSlug": "entreguerras-e-nazifascismo",
+          "terms": ["Crise de 1929", "New Deal", "keynesianismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-nazifascismo-totalitarismo",
+          "label": "Regimes Totalitários: Fascismo Italiano e Nazismo Alemão",
+          "targetSlug": "entreguerras-e-nazifascismo",
+          "terms": ["fascismo", "nazismo", "totalitarismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-segunda-guerra-holocausto",
+          "label": "Segunda Guerra Mundial: Eixo vs Aliados, Holocausto, Bombas Atômicas e Criação da ONU",
+          "targetSlug": "segunda-guerra-mundial",
+          "terms": ["Segunda Guerra Mundial", "Holocausto", "Hiroshima"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-era-vargas-revolucao-30",
+          "label": "Era Vargas: Revolução de 1930, Revolução Constitucionalista de 1932 e Constituição de 1934",
+          "targetSlug": "era-vargas",
+          "terms": ["Revolução de 1930", "Constituição de 1934", "voto feminino"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-era-vargas-estado-novo-clt",
+          "label": "Estado Novo (1937-1945): DIP, Trabalhismo, CLT, CSN e Participação da FEB",
+          "targetSlug": "era-vargas",
+          "terms": ["Estado Novo", "CLT", "FEB"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-populismo-vargas-petrobras",
+          "label": "República Populista: Constituição de 1946, Governo Vargas (1951-1954) e Petrobras",
+          "targetSlug": "populismo-e-desenvolvimentismo",
+          "terms": ["populismo", "Petrobras", "nacional-desenvolvimentismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-governo-jk-brasilia",
+          "label": "Governo Juscelino Kubitschek: Plano de Metas (50 anos em 5) e Construção de Brasília",
+          "targetSlug": "populismo-e-desenvolvimentismo",
+          "terms": ["Plano de Metas", "50 anos em 5", "Brasília"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-jango-reformas-de-base",
+          "label": "Governo Jânio Quadros, João Goulart, Reformas de Base e Polarização Pré-1964",
+          "targetSlug": "populismo-e-desenvolvimentismo",
+          "terms": ["Reformas de Base", "João Goulart", "Política Externa Independente"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-america-latina-sec-xx",
+          "label": "América Latina no Século XX: Revolução Mexicana, Revolução Cubana e Ditaduras do Cone Sul",
+          "targetSlug": "america-latina-no-seculo-xx",
+          "terms": ["Revolução Cubana", "Operação Condor", "Revolução Mexicana"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-ditadura-golpe-ai5",
+          "label": "Ditadura Militar no Brasil: Golpe de 1964, Atos Institucionais, AI-5 e Repressão/Censura",
+          "targetSlug": "ditadura-militar",
+          "terms": ["Golpe de 1964", "AI-5", "DOI-CODI"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-ditadura-milagre-economico",
+          "label": "Milagre Econômico, Obras Faraônicas, Endividamento Externo e Resistência Cultural",
+          "targetSlug": "ditadura-militar",
+          "terms": ["Milagre Econômico", "Transamazônica", "bipartidarismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-redemocratizacao-anistia-diretas",
+          "label": "Abertura Política, Lei da Anistia (1979), Novo Sindicalismo e Diretas Já",
+          "targetSlug": "redemocratizacao",
+          "terms": ["Lei da Anistia", "Diretas Já", "abertura política"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-constituicao-1988-plano-real",
+          "label": "Nova República: Constituição Cidadã de 1988, Hiperinflação e Plano Real",
+          "targetSlug": "nova-republica",
+          "terms": ["Constituição de 1988", "Plano Real", "Constituição Cidadã"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-presidentes-nova-republica",
+          "label": "Governos da Nova República (Sarney, Collor, Itamar, FHC, Lula, Dilma e Democracia Atual)",
+          "targetSlug": "presidentes-do-brasil",
+          "terms": ["impeachment", "neoliberalismo no Brasil", "programas sociais"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE"]
+        },
+        {
+          "id": "hist-guerra-fria-bipolaridade",
+          "label": "Guerra Fria: Bipolaridade, Doutrina Truman, Plano Marshall, OTAN e Pacto de Varsóvia",
+          "targetSlug": "guerra-fria",
+          "terms": ["Plano Marshall", "Doutrina Truman", "Pacto de Varsóvia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-guerra-fria-conflitos-espacial",
+          "label": "Conflitos da Guerra Fria (Coreia, Vietnã, Crise dos Mísseis), Corrida Espacial e Queda do Muro de Berlim",
+          "targetSlug": "guerra-fria",
+          "terms": ["Muro de Berlim", "corrida espacial", "Guerra do Vietnã"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "hist-descolonizacao-africa-asia",
+          "label": "Descolonização Afro-Asiática, Conferência de Bandung e Independência da Índia (Gandhi)",
+          "targetSlug": "descolonizacao-da-africa-e-asia",
+          "terms": ["Conferência de Bandung", "descolonização", "Mahatma Gandhi"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "hist-apartheid-africa-do-sul",
+          "label": "Apartheid na África do Sul e Nelson Mandela",
+          "targetSlug": "descolonizacao-da-africa-e-asia",
+          "terms": ["Apartheid", "Nelson Mandela", "segregação racial"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "hist-mundo-contemporaneo-globalizacao",
+          "label": "Mundo Pós-Guerra Fria: Fim da URSS, 11 de Setembro, Primavera Árabe e Globalização",
+          "targetSlug": "globalizacao-e-mundo-atual",
+          "terms": ["Perestroika", "Primavera Árabe", "11 de Setembro"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "sociologia",
+      "subjectName": "Sociologia",
+      "areaId": "humanas",
+      "contentDir": "sociology-content",
+      "topics": [
+        {
+          "id": "soc-comte-positivismo",
+          "label": "Auguste Comte: Positivismo, Lei dos Três Estados e Ordem e Progresso",
+          "targetSlug": "comte-e-o-positivismo",
+          "terms": ["positivismo", "Lei dos Três Estados", "Auguste Comte"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-durkheim-fato-social",
+          "label": "Émile Durkheim: Fato Social (Coercitividade, Exterioridade e Generalidade)",
+          "targetSlug": "durkheim",
+          "terms": ["fato social", "coercitividade", "Durkheim"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "soc-durkheim-solidariedade-anomia",
+          "label": "Durkheim: Solidariedade Mecânica vs Orgânica, Consciência Coletiva e Anomia",
+          "targetSlug": "durkheim",
+          "terms": ["solidariedade mecânica", "solidariedade orgânica", "anomia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-marx-materialismo-luta-classes",
+          "label": "Karl Marx: Materialismo Histórico, Infraestrutura/Superestrutura e Luta de Classes",
+          "targetSlug": "marx",
+          "terms": ["materialismo histórico", "luta de classes", "modos de produção"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "soc-marx-mais-valia-alienacao",
+          "label": "Marx: Mais-Valia, Alienação do Trabalho e Fetichismo da Mercadoria",
+          "targetSlug": "marx",
+          "terms": ["mais-valia", "alienação", "fetichismo da mercadoria"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-gramsci-hegemonia-ideologia",
+          "label": "Ideologia e Hegemonia Cultural (Antonio Gramsci)",
+          "targetSlug": "marx",
+          "terms": ["hegemonia", "Gramsci", "ideologia"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "soc-weber-acao-social-tipo-ideal",
+          "label": "Max Weber: Sociologia Compreensiva, Ação Social e Tipo Ideal",
+          "targetSlug": "weber",
+          "terms": ["ação social", "tipo ideal", "sociologia compreensiva"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-weber-dominacao-burocracia",
+          "label": "Weber: Dominação Legítima (Tradicional, Carismática e Racional-Legal) e Burocracia",
+          "targetSlug": "weber",
+          "terms": ["dominação legítima", "burocracia", "monopólio da violência"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-weber-etica-protestante",
+          "label": "Weber: A Ética Protestante e o Espírito do Capitalismo e Desencantamento do Mundo",
+          "targetSlug": "weber",
+          "terms": ["ética protestante", "desencantamento do mundo", "racionalização"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "soc-bourdieu-habitus-capital",
+          "label": "Pierre Bourdieu: Habitus, Capital Cultural e Violência Simbólica",
+          "targetSlug": "desigualdade-e-estratificacao",
+          "terms": ["habitus", "capital cultural", "violência simbólica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "soc-estratificacao-mobilidade",
+          "label": "Estratificação Social (Castas, Estamentos, Classes) e Desigualdade no Brasil",
+          "targetSlug": "desigualdade-e-estratificacao",
+          "terms": ["estratificação social", "mobilidade social", "Índice de Gini"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "soc-foucault-panoptico-biopolitica",
+          "label": "Michel Foucault: Sociedade Disciplinar, Panóptico, Microfísica do Poder e Biopolítica",
+          "targetSlug": "poder-estado-e-cidadania",
+          "terms": ["panóptico", "sociedade disciplinar", "biopolítica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "soc-cidadania-marshall",
+          "label": "Estado, Democracia e Cidadania: Direitos Civis, Políticos e Sociais (T. H. Marshall)",
+          "targetSlug": "poder-estado-e-cidadania",
+          "terms": ["T. H. Marshall", "direitos civis", "cidadania"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-estado-bem-estar-neoliberalismo",
+          "label": "Estado de Bem-Estar Social (Welfare State), Neoliberalismo e Políticas Públicas",
+          "targetSlug": "poder-estado-e-cidadania",
+          "terms": ["Welfare State", "Estado de Bem-Estar Social", "políticas públicas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "soc-socializacao-instituicoes",
+          "label": "Processo de Socialização (Primária e Secundária) e Instituições Sociais",
+          "targetSlug": "cultura-e-identidade",
+          "terms": ["socialização", "instituições sociais", "identidade cultural"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "soc-bauman-modernidade-liquida",
+          "label": "Zygmunt Bauman: Modernidade Líquida e Relações de Consumo",
+          "targetSlug": "cultura-e-identidade",
+          "terms": ["modernidade líquida", "Bauman", "consumismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "soc-etnocentrismo-relativismo",
+          "label": "Antropologia: Etnocentrismo vs Relativismo Cultural e Diversidade Cultural",
+          "targetSlug": "cultura-e-identidade",
+          "terms": ["etnocentrismo", "relativismo cultural", "alteridade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "soc-industria-cultural",
+          "label": "Indústria Cultural e Cultura de Massa (Adorno e Horkheimer)",
+          "targetSlug": "midia-e-sociedade-em-rede",
+          "terms": ["indústria cultural", "cultura de massa", "Adorno"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-sociedade-em-rede-algoritmos",
+          "label": "Sociedade em Rede (Manuel Castells), Redes Sociais, Algoritmos e Desinformação",
+          "targetSlug": "midia-e-sociedade-em-rede",
+          "terms": ["sociedade em rede", "Manuel Castells", "algoritmos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        },
+        {
+          "id": "soc-gilberto-freyre-florestan",
+          "label": "Formação Social Brasileira: Gilberto Freyre vs Florestan Fernandes e Mito da Democracia Racial",
+          "targetSlug": "formacao-social-brasileira",
+          "terms": ["democracia racial", "Gilberto Freyre", "Florestan Fernandes"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "soc-sergio-buarque-homem-cordial",
+          "label": "Sérgio Buarque de Holanda: Raízes do Brasil, Homem Cordial e Patrimonialismo",
+          "targetSlug": "formacao-social-brasileira",
+          "terms": ["homem cordial", "patrimonialismo", "Sérgio Buarque de Holanda"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "soc-darcy-ribeiro-caio-prado",
+          "label": "Darcy Ribeiro (Matrizes do Povo Brasileiro) e Caio Prado Jr.",
+          "targetSlug": "formacao-social-brasileira",
+          "terms": ["Darcy Ribeiro", "Caio Prado", "miscigenação"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "soc-taylorismo-fordismo-toyotismo",
+          "label": "Modelos Produtivos: Taylorismo, Fordismo e Toyotismo (Acumulação Flexível)",
+          "targetSlug": "trabalho-e-capitalismo",
+          "terms": ["taylorismo", "fordismo", "toyotismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-uberizacao-precarizacao",
+          "label": "Mundo do Trabalho Contemporâneo: Terceirização, Uberização e Precarização",
+          "targetSlug": "trabalho-e-capitalismo",
+          "terms": ["uberização", "precarização", "trabalho informal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "soc-racismo-estrutural-acoes-afirmativas",
+          "label": "Racismo Estrutural, Institucional e Políticas de Ações Afirmativas (Cotas)",
+          "targetSlug": "racismo-e-desigualdade-racial",
+          "terms": ["racismo estrutural", "ações afirmativas", "cotas raciais"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "soc-genero-patriarcado-feminismo",
+          "label": "Gênero, Patriarcado, Divisão Sexual do Trabalho e Movimentos Feministas",
+          "targetSlug": "genero-e-sexualidade",
+          "terms": ["patriarcado", "divisão sexual do trabalho", "Simone de Beauvoir"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "soc-movimentos-sociais-novos",
+          "label": "Movimentos Sociais Clássicos e Novos Movimentos Sociais (MST, Indígenas, Ambientalistas)",
+          "targetSlug": "movimentos-sociais",
+          "terms": ["movimentos sociais", "direitos humanos", "participação política"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "soc-violencia-seguranca-publica",
+          "label": "Violência Urbana, Violência Estrutural, Sistema Prisional e Segurança Pública",
+          "targetSlug": "violencia-e-seguranca-publica",
+          "terms": ["violência estrutural", "segurança pública", "encarceramento"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "filosofia",
+      "subjectName": "Filosofia",
+      "areaId": "humanas",
+      "contentDir": "philosophy-content",
+      "topics": [
+        {
+          "id": "fil-mito-ao-logos",
+          "label": "Passagem do Mito ao Logos e Origem da Filosofia na Grécia Antiga",
+          "targetSlug": "pre-socraticos",
+          "terms": ["mito ao logos", "cosmologia", "logos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-pre-socraticos-arche",
+          "label": "Pré-Socráticos e a Arché: Tales, Heráclito (Devir), Parmênides (Ser) e Demócrito (Atomismo)",
+          "targetSlug": "pre-socraticos",
+          "terms": ["arché", "Heráclito", "Parmênides"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-sofistas-vs-socrates",
+          "label": "Sofistas (Retórica e Relativismo) vs Sócrates (Ironia e Maiêutica)",
+          "targetSlug": "socrates-e-platao",
+          "terms": ["sofistas", "maiêutica", "ironia socrática"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-platao-caverna-ideias",
+          "label": "Platão: Teoria das Ideias, Alegoria da Caverna, Episteme vs Doxa e A República",
+          "targetSlug": "socrates-e-platao",
+          "terms": ["Alegoria da Caverna", "Mundo das Ideias", "rei-filósofo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "fil-aristoteles-etica-justo-meio",
+          "label": "Aristóteles: Ética a Nicômaco, Eudaimonia e Virtude como Justo Meio",
+          "targetSlug": "aristoteles",
+          "terms": ["Ética a Nicômaco", "justo meio", "eudaimonia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-aristoteles-metafisica-logica",
+          "label": "Aristóteles: Potência e Ato, Quatro Causas, Silogismo e Animal Político (Zoon Politikon)",
+          "targetSlug": "aristoteles",
+          "terms": ["potência e ato", "silogismo", "animal político"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-helenismo-estoicismo-epicurismo",
+          "label": "Filosofia Helenística: Estoicismo, Epicurismo, Ceticismo e Cinismo (Ataraxia)",
+          "targetSlug": "helenismo-e-estoicismo",
+          "terms": ["estoicismo", "epicurismo", "ataraxia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-patristica-agostinho",
+          "label": "Patrística e Santo Agostinho: Fé e Razão, Teoria da Iluminação e Livre-Arbítrio",
+          "targetSlug": "patristica-e-agostinho",
+          "terms": ["Patrística", "livre-arbítrio", "teoria da iluminação"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "fil-escolastica-tomas-aquino",
+          "label": "Escolástica e São Tomás de Aquino: As Cinco Vias e Síntese entre Aristóteles e Cristianismo",
+          "targetSlug": "escolastica-e-tomas-de-aquino",
+          "terms": ["Escolástica", "Cinco Vias", "Tomás de Aquino"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "fil-maquiavel-virtu-fortuna",
+          "label": "Nicolau Maquiavel: Realismo Político, Virtù, Fortuna e Autonomia da Política",
+          "targetSlug": "escolas-filosoficas",
+          "terms": ["Maquiavel", "virtù", "fortuna"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "fil-descartes-racionalismo",
+          "label": "René Descartes: Racionalismo, Dúvida Metódica, Cogito e Dualismo Corpo-Mente",
+          "targetSlug": "racionalismo",
+          "terms": ["dúvida metódica", "cogito", "racionalismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-espinosa-leibniz",
+          "label": "Racionalismo Moderno: Espinosa (Monismo/Deus sive Natura) e Leibniz",
+          "targetSlug": "racionalismo",
+          "terms": ["Espinosa", "ideias inatas", "dedução"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-empirismo-bacon-idolos",
+          "label": "Francis Bacon: Método Indutivo, Teoria dos Ídolos e Saber é Poder",
+          "targetSlug": "empirismo",
+          "terms": ["Francis Bacon", "teoria dos ídolos", "indução"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "fil-empirismo-locke-hume",
+          "label": "John Locke (Tábula Rasa) e David Hume (Hábito e Crítica à Causalidade)",
+          "targetSlug": "empirismo",
+          "terms": ["tábula rasa", "David Hume", "causalidade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-contratualistas-hobbes-locke-rousseau",
+          "label": "Contratualismo Político: Hobbes (Leviatã), Locke (Propriedade) e Rousseau (Vontade Geral)",
+          "targetSlug": "escolas-filosoficas",
+          "terms": ["contrato social", "Hobbes", "Rousseau"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "fil-kant-criticismo-conhecimento",
+          "label": "Immanuel Kant: Criticismo, Revolução Copernicana e Juízos Sintéticos a Priori",
+          "targetSlug": "kant-e-o-criticismo",
+          "terms": ["juízos sintéticos a priori", "fenômeno", "criticismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-kant-imperativo-esclarecimento",
+          "label": "Kant: Ética Deontológica, Imperativo Categórico e Esclarecimento (Saída da Menoridade)",
+          "targetSlug": "kant-e-o-criticismo",
+          "terms": ["imperativo categórico", "menoridade", "esclarecimento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "fil-hegel-dialetica",
+          "label": "Hegel: Idealismo Absoluto, Dialética (Tese, Antítese, Síntese) e Dialética do Senhor e do Escravo",
+          "targetSlug": "hegel-e-a-dialetica",
+          "terms": ["dialética", "senhor e escravo", "Hegel"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-nietzsche-niilismo-moral",
+          "label": "Friedrich Nietzsche: Crítica à Metafísica, Niilismo e Genealogia da Moral",
+          "targetSlug": "nietzsche",
+          "terms": ["niilismo", "genealogia da moral", "vontade de potência"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-nietzsche-apolineo-eterno-retorno",
+          "label": "Nietzsche: Apolíneo e Dionisíaco, Eterno Retorno e Além-do-Homem (Übermensch)",
+          "targetSlug": "nietzsche",
+          "terms": ["apolíneo", "dionisíaco", "eterno retorno"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "fil-frankfurt-razao-instrumental",
+          "label": "Escola de Frankfurt: Teoria Crítica, Razão Instrumental e Indústria Cultural",
+          "targetSlug": "escola-de-frankfurt",
+          "terms": ["razão instrumental", "Teoria Crítica", "Escola de Frankfurt"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-frankfurt-benjamin-habermas",
+          "label": "Walter Benjamin (Aura e Reprodutibilidade Técnica) e Jürgen Habermas (Agir Comunicativo)",
+          "targetSlug": "escola-de-frankfurt",
+          "terms": ["Walter Benjamin", "reprodutibilidade técnica", "Habermas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "fil-sartre-existencialismo",
+          "label": "Jean-Paul Sartre: Existencialismo, Liberdade Radical, Angústia e Má-Fé",
+          "targetSlug": "existencialismo",
+          "terms": ["existência precede a essência", "má-fé", "Sartre"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "fil-fenomenologia-heidegger-beauvoir",
+          "label": "Fenomenologia e Existencialismo: Heidegger (Ser-no-Mundo) e Simone de Beauvoir",
+          "targetSlug": "existencialismo",
+          "terms": ["fenomenologia", "Heidegger", "Simone de Beauvoir"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "fil-hannah-arendt-banalidade-mal",
+          "label": "Hannah Arendt: Banalidade do Mal, Totalitarismo e Espaço Público (Vita Activa)",
+          "targetSlug": "etica-e-politica-contemporanea",
+          "terms": ["banalidade do mal", "Hannah Arendt", "espaço público"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "UNICAMP"]
+        },
+        {
+          "id": "fil-john-rawls-justica",
+          "label": "John Rawls: Teoria da Justiça, Posição Original e Véu da Ignorância",
+          "targetSlug": "etica-e-politica-contemporanea",
+          "terms": ["véu da ignorância", "John Rawls", "justiça como equidade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "fil-utilitarismo-bioetica",
+          "label": "Utilitarismo (Bentham e Stuart Mill) e Bioética Contemporânea (Hans Jonas)",
+          "targetSlug": "etica-e-politica-contemporanea",
+          "terms": ["utilitarismo", "bioética", "princípio responsabilidade"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "fil-epistemologia-popper-kuhn",
+          "label": "Filosofia da Ciência: Karl Popper (Falseabilidade) e Thomas Kuhn (Paradigmas)",
+          "targetSlug": "escolas-filosoficas",
+          "terms": ["falseabilidade", "Karl Popper", "Thomas Kuhn"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "fil-estetica-mimesis-belo",
+          "label": "Estética Filosófica: Mímesis (Platão e Aristóteles), Juízo de Gosto e Sublime (Kant)",
+          "targetSlug": "escolas-filosoficas",
+          "terms": ["estética", "mímesis", "juízo de gosto"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "portugues",
+      "subjectName": "Português",
+      "areaId": "outros",
+      "contentDir": "portuguese-content",
+      "topics": [
+        {
+          "id": "port-funcoes-da-linguagem",
+          "label": "Funções da Linguagem de Roman Jakobson (Referencial, Emotiva, Conativa, Fática, Metalinguística e Poética)",
+          "targetSlug": "funcoes-da-linguagem",
+          "terms": ["função metalinguística", "função conativa", "função fática"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "port-figuras-de-linguagem-semantica",
+          "label": "Figuras de Linguagem (Metáfora, Metonímia, Ironia, Antítese, Paradoxo, Eufemismo e Hipérbole)",
+          "targetSlug": "semantica-e-figuras-de-linguagem",
+          "terms": ["metonímia", "antítese", "paradoxo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-semantica-polissemia-ambiguidade",
+          "label": "Semântica: Denotação, Conotação, Polissemia, Ambiguidade e Pressupostos/Subentendidos",
+          "targetSlug": "semantica-e-figuras-de-linguagem",
+          "terms": ["polissemia", "ambiguidade", "conotação"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-variacao-linguistica",
+          "label": "Variação Linguística (Regional, Social, Histórica, Situacional) e Preconceito Linguístico",
+          "targetSlug": "variacao-linguistica",
+          "terms": ["variação linguística", "preconceito linguístico", "norma-padrão"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "port-coesao-referencial-sequencial",
+          "label": "Coesão Referencial (Anáfora, Catáfora, Elipse) e Coesão Sequencial (Operadores Argumentativos)",
+          "targetSlug": "coesao-e-coerencia",
+          "terms": ["coesão referencial", "anáfora", "coesão sequencial"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-coerencia-textual",
+          "label": "Coerência Textual, Progressão Temática e Informatividade",
+          "targetSlug": "coesao-e-coerencia",
+          "terms": ["coerência textual", "progressão temática", "não contradição"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNIOESTE"]
+        },
+        {
+          "id": "port-intertextualidade",
+          "label": "Intertextualidade: Paródia, Paráfrase, Citação, Alusão e Epígrafe",
+          "targetSlug": "interpretacao-de-texto",
+          "terms": ["intertextualidade", "paródia", "paráfrase"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-inferencia-humor-ironia",
+          "label": "Leitura Crítica, Inferência, Linguagem Verbal e Não Verbal (Charges e Tirinhas)",
+          "targetSlug": "interpretacao-de-texto",
+          "terms": ["inferência", "linguagem não verbal", "implícito"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-tipos-vs-generos-textuais",
+          "label": "Tipos Textuais (Narração, Descrição, Dissertação, Injunção) vs Gêneros Textuais",
+          "targetSlug": "generos-textuais",
+          "terms": ["gêneros textuais", "tipos textuais", "texto injuntivo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "port-generos-digitais-jornalisticos",
+          "label": "Gêneros Jornalísticos (Editorial, Artigo de Opinião, Crônica) e Gêneros Digitais",
+          "targetSlug": "generos-textuais",
+          "terms": ["editorial", "artigo de opinião", "crônica"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        },
+        {
+          "id": "port-formacao-de-palavras",
+          "label": "Estrutura e Formação de Palavras (Derivação, Composição, Hibridismo e Neologismo)",
+          "targetSlug": "morfologia-classes-de-palavras",
+          "terms": ["derivação", "composição", "neologismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-classes-gramaticais-verbos",
+          "label": "Classes de Palavras: Substantivo, Adjetivo, Pronomes, Preposições, Conjunções e Tempos/Modos Verbais",
+          "targetSlug": "morfologia-classes-de-palavras",
+          "terms": ["classes de palavras", "modo subjuntivo", "pronome relativo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "port-colocacao-pronominal",
+          "label": "Colocação Pronominal (Próclise, Mesóclise e Ênclise)",
+          "targetSlug": "morfologia-classes-de-palavras",
+          "terms": ["próclise", "mesóclise", "ênclise"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "port-sintaxe-sujeito-predicado",
+          "label": "Sintaxe do Período Simples: Tipos de Sujeito, Predicado e Vozes Verbais",
+          "targetSlug": "sintaxe-do-periodo-simples",
+          "terms": ["sujeito indeterminado", "voz passiva", "agente da passiva"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "port-transitividade-termos-integrantes",
+          "label": "Transitividade Verbal, Objetos Direto e Indireto, Complemento Nominal, Adjunto Adnominal e Aposto",
+          "targetSlug": "sintaxe-do-periodo-simples",
+          "terms": ["transitividade verbal", "complemento nominal", "adjunto adnominal"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "port-oracoes-coordenadas",
+          "label": "Período Composto por Coordenação (Aditiva, Adversativa, Alternativa, Conclusiva e Explicativa)",
+          "targetSlug": "sintaxe-do-periodo-composto",
+          "terms": ["orações coordenadas", "adversativa", "conclusiva"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "port-oracoes-subordinadas-substantivas-adjetivas",
+          "label": "Orações Subordinadas Substantivas e Adjetivas (Restritivas vs Explicativas)",
+          "targetSlug": "sintaxe-do-periodo-composto",
+          "terms": ["subordinada adjetiva", "restritiva", "explicativa"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-oracoes-subordinadas-adverbiais",
+          "label": "Orações Subordinadas Adverbiais (Causal, Concessiva, Condicional, Consecutiva, Final, Temporal)",
+          "targetSlug": "sintaxe-do-periodo-composto",
+          "terms": ["concessiva", "consecutiva", "subordinada adverbial"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-concordancia-verbal-nominal",
+          "label": "Concordância Verbal e Concordância Nominal (Casos Especiais: Haver, Fazer, Se, Anexos)",
+          "targetSlug": "concordancia-e-regencia",
+          "terms": ["concordância verbal", "concordância nominal", "verbo impessoal"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "port-regencia-verbal-nominal",
+          "label": "Regência Verbal e Regência Nominal (Assistir, Aspirar, Visar, Preferir, Implicar)",
+          "targetSlug": "concordancia-e-regencia",
+          "terms": ["regência verbal", "regência nominal", "preposição"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "port-crase",
+          "label": "Emprego do Sinal Indicativo de Crase (Obrigatório, Proibido e Facultativo)",
+          "targetSlug": "crase-e-pontuacao",
+          "terms": ["crase", "acento grave", "crase facultativa"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]
+        },
+        {
+          "id": "port-uso-da-virgula-pontuacao",
+          "label": "Pontuação e Uso da Vírgula, Ponto e Vírgula, Dois-Pontos e Travessão",
+          "targetSlug": "crase-e-pontuacao",
+          "terms": ["uso da vírgula", "pontuação", "aposto explicativo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "port-fonologia-novo-acordo",
+          "label": "Fonologia, Acentuação Gráfica, Uso do Hífen e Novo Acordo Ortográfico",
+          "targetSlug": "fonologia-e-ortografia",
+          "terms": ["Novo Acordo Ortográfico", "acentuação gráfica", "hífen"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "port-dissertacao-argumentativa",
+          "label": "Estrutura da Dissertação Argumentativa e Estratégias Argumentativas",
+          "targetSlug": "dissertacao-argumentativa",
+          "terms": ["dissertação argumentativa", "tese", "contra-argumentação"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "port-resumo-resenha-carta",
+          "label": "Gêneros Acadêmicos e Profissionais: Resumo, Resenha Crítica, Carta e E-mail Formal",
+          "targetSlug": "resumo-e-resenha",
+          "terms": ["resumo", "resenha crítica", "síntese"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UNICAMP"]
+        },
+        {
+          "id": "port-carta-email-revisao",
+          "label": "Adequação de Registro em Carta/E-mail Formal e Reescrita com Manutenção de Sentido",
+          "targetSlug": "revisao-e-reescrita",
+          "terms": ["reescrita", "paráfrase", "adequação vocabular"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "port-carta-formal-vocativo",
+          "label": "Carta Aberta, Carta de Solicitação e E-mail Formal: Estrutura e Pronomes de Tratamento",
+          "targetSlug": "carta-e-email-formal",
+          "terms": ["carta aberta", "pronomes de tratamento", "vocativo"],
+          "priority": "media",
+          "exams": ["UFPR", "UEM", "UNICAMP"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "literatura",
+      "subjectName": "Literatura",
+      "areaId": "outros",
+      "contentDir": "literature-content",
+      "topics": [
+        {
+          "id": "lit-generos-literarios-metrica",
+          "label": "Gêneros Literários (Épico, Lírico, Dramático), Eu Lírico, Foco Narrativo e Recursos Expressivos",
+          "targetSlug": "analise-literaria-e-figuras-de-linguagem",
+          "terms": ["eu lírico", "foco narrativo", "gênero lírico"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-trovadorismo-cantigas",
+          "label": "Trovadorismo: Cantigas de Amor, de Amigo, de Escárnio e de Maldizer",
+          "targetSlug": "trovadorismo-e-humanismo",
+          "terms": ["cantiga de amigo", "cantiga de amor", "trovadorismo"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "lit-humanismo-gil-vicente",
+          "label": "Humanismo Português (Gil Vicente, Fernão Lopes) e Quinhentismo no Brasil (Carta de Caminha e Anchieta)",
+          "targetSlug": "trovadorismo-e-humanismo",
+          "terms": ["Gil Vicente", "Quinhentismo", "Carta de Caminha"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "lit-classicismo-camoes",
+          "label": "Classicismo Português e Luís de Camões (Os Lusíadas e Sonetos Líricos)",
+          "targetSlug": "classicismo-e-camoes",
+          "terms": ["Os Lusíadas", "Camões", "medida nova"],
+          "priority": "alta",
+          "exams": ["UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-barroco-cultismo-conceptismo",
+          "label": "Barroco: Cultismo, Conceptismo, Gregório de Matos e Padre Antônio Vieira",
+          "targetSlug": "barroco-e-arcadismo",
+          "terms": ["cultismo", "conceptismo", "Gregório de Matos"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-arcadismo-neoclassicismo",
+          "label": "Arcadismo: Carpe Diem, Fugere Urbem, Locus Amoenus e Inconfidência (Tomás Antônio Gonzaga e Cláudio Manuel da Costa)",
+          "targetSlug": "barroco-e-arcadismo",
+          "terms": ["carpe diem", "fugere urbem", "Arcadismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "lit-poesia-romantica-geracoes",
+          "label": "Poesia Romântica no Brasil: 1ª (Indianista), 2ª (Ultrarromântica) e 3ª Geração (Condoreira)",
+          "targetSlug": "poesia-romantica",
+          "terms": ["ultrarromantismo", "condoreirismo", "Castro Alves"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-prosa-romantica",
+          "label": "Prosa Romântica Brasileira: Romance Indianista, Regionalista e Urbano (José de Alencar e Manuel Antônio de Almeida)",
+          "targetSlug": "romantismo-brasileiro",
+          "terms": ["José de Alencar", "indianismo", "romance urbano"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-realismo-machado",
+          "label": "Realismo no Brasil e em Portugal: Machado de Assis e Eça de Queirós",
+          "targetSlug": "realismo-e-naturalismo",
+          "terms": ["Machado de Assis", "Realismo", "análise psicológica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-naturalismo-determinismo",
+          "label": "Naturalismo: Determinismo, Zoomorfização e Aluísio Azevedo (O Cortiço)",
+          "targetSlug": "realismo-e-naturalismo",
+          "terms": ["Naturalismo", "determinismo", "O Cortiço"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-parnasianismo",
+          "label": "Parnasianismo: Arte pela Arte, Rigor Formal e Olavo Bilac",
+          "targetSlug": "parnasianismo-e-simbolismo",
+          "terms": ["arte pela arte", "Parnasianismo", "Olavo Bilac"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "lit-simbolismo",
+          "label": "Simbolismo: Sinestesia, Musicalidade, Misticismo, Cruz e Sousa e Alphonsus de Guimaraens",
+          "targetSlug": "parnasianismo-e-simbolismo",
+          "terms": ["Simbolismo", "Cruz e Sousa", "sinestesia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "lit-pre-modernismo",
+          "label": "Pré-Modernismo: Euclides da Cunha (Os Sertões), Lima Barreto, Monteiro Lobato e Augusto dos Anjos",
+          "targetSlug": "pre-modernismo",
+          "terms": ["Pré-Modernismo", "Euclides da Cunha", "Lima Barreto"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-semana-1922-antropofagia",
+          "label": "Modernismo 1ª Fase: Semana de Arte Moderna de 1922, Manifesto Antropofágico, Oswald e Mário de Andrade",
+          "targetSlug": "modernismo-primeira-fase",
+          "terms": ["Semana de Arte Moderna", "Antropofagia", "Oswald de Andrade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-modernismo-manuel-bandeira",
+          "label": "Modernismo 1ª Fase: Manuel Bandeira, Verso Livre e Cotidiano",
+          "targetSlug": "modernismo-primeira-fase",
+          "terms": ["Manuel Bandeira", "verso livre", "Macunaíma"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-modernismo-2-fase-poesia",
+          "label": "Modernismo 2ª Fase (Poesia de 30): Carlos Drummond de Andrade, Cecília Meireles e Vinícius de Moraes",
+          "targetSlug": "modernismo-segunda-e-terceira-fases",
+          "terms": ["Carlos Drummond de Andrade", "Cecília Meireles", "poesia de 30"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-modernismo-2-fase-prosa-regionalista",
+          "label": "Modernismo 2ª Fase (Prosa Regionalista de 30): Graciliano Ramos, Rachel de Queiroz, Jorge Amado e Érico Veríssimo",
+          "targetSlug": "modernismo-segunda-e-terceira-fases",
+          "terms": ["Graciliano Ramos", "Vidas Secas", "Rachel de Queiroz"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-modernismo-3-fase",
+          "label": "Modernismo 3ª Fase (Geração de 45): Guimarães Rosa, Clarice Lispector e João Cabral de Melo Neto",
+          "targetSlug": "modernismo-segunda-e-terceira-fases",
+          "terms": ["Guimarães Rosa", "Clarice Lispector", "João Cabral"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-concretismo-tropicalia",
+          "label": "Concretismo (Irmãos Campos e Décio Pignatari) e Tropicália",
+          "targetSlug": "poesia-marginal-e-concretismo",
+          "terms": ["Concretismo", "poesia concreta", "Tropicália"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-poesia-marginal",
+          "label": "Poesia Marginal (Geração Mimeógrafo): Ana Cristina Cesar, Paulo Leminski e Cacaso",
+          "targetSlug": "poesia-marginal-e-concretismo",
+          "terms": ["poesia marginal", "Paulo Leminski", "geração mimeógrafo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "lit-afro-brasileira",
+          "label": "Literatura Afro-Brasileira e Escrevivência (Conceição Evaristo, Carolina Maria de Jesus, Maria Firmina dos Reis)",
+          "targetSlug": "literatura-afro-brasileira-e-indigena",
+          "terms": ["Conceição Evaristo", "Carolina Maria de Jesus", "escrevivência"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-indigena-contemporanea",
+          "label": "Literatura Indígena Brasileira (Ailton Krenak, Daniel Munduruku e Eliane Potiguara)",
+          "targetSlug": "literatura-afro-brasileira-e-indigena",
+          "terms": ["Ailton Krenak", "Daniel Munduruku", "literatura indígena"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "lit-contemporanea-pos-1970",
+          "label": "Literatura Contemporânea: Lygia Fagundes Telles, Dalton Trevisan, Itamar Vieira Jr. e Literatura Portuguesa/Africana (Fernando Pessoa e Mia Couto)",
+          "targetSlug": "literatura-contemporanea",
+          "terms": ["Dalton Trevisan", "Fernando Pessoa", "literatura contemporânea"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "lit-abordagem-enem",
+          "label": "Leitura Literária no ENEM: Função Social da Literatura, Diálogo entre Épocas e Intermidialidade",
+          "targetSlug": "literatura-no-enem",
+          "terms": ["função social da literatura", "intertextualidade literária", "cânone"],
+          "priority": "alta",
+          "exams": ["ENEM"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "redacao",
+      "subjectName": "Redação",
+      "areaId": "outros",
+      "contentDir": "redacao-content",
+      "topics": [
+        {
+          "id": "red-competencias-enem",
+          "label": "As 5 Competências da Matriz de Correção da Redação do ENEM",
+          "targetSlug": "competencias-do-enem",
+          "terms": ["Competência 1", "Competência 5", "matriz de referência"],
+          "priority": "alta",
+          "exams": ["ENEM"]
+        },
+        {
+          "id": "red-leitura-proposta-recorte",
+          "label": "Leitura da Proposta, Textos Motivadores, Recorte Temático e Tangenciamento",
+          "targetSlug": "leitura-da-proposta",
+          "terms": ["recorte temático", "tangenciamento", "textos motivadores"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "red-introducao-contextualizacao",
+          "label": "Estrutura da Introdução: Contextualização, Problematização e Tese",
+          "targetSlug": "introducao",
+          "terms": ["introdução", "contextualização", "problematização"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "red-tese-argumentacao",
+          "label": "Projeto de Texto, Tese Clara e Tipos de Argumento (Autoridade, Exemplificação, Causa e Consequência)",
+          "targetSlug": "tese-e-argumentacao",
+          "terms": ["projeto de texto", "argumento de autoridade", "causa e consequência"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "red-desenvolvimento-topico-frasal",
+          "label": "Estrutura do Desenvolvimento: Tópico Frasal, Fundamentação e Fechamento Crítico",
+          "targetSlug": "desenvolvimento",
+          "terms": ["tópico frasal", "desenvolvimento", "fundamentação"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "red-proposta-intervencao-5-elementos",
+          "label": "Proposta de Intervenção ENEM: 5 Elementos (Agente, Ação, Meio/Modo, Finalidade e Detalhamento) e Direitos Humanos",
+          "targetSlug": "conclusao-e-proposta-de-intervencao",
+          "terms": ["proposta de intervenção", "detalhamento", "agente"],
+          "priority": "alta",
+          "exams": ["ENEM"]
+        },
+        {
+          "id": "red-conectivos-operadores",
+          "label": "Operadores Argumentativos e Conectivos Interparágrafos e Intraparágrafos",
+          "targetSlug": "conectivos",
+          "terms": ["operadores argumentativos", "conectivos", "conjunções"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST"]
+        },
+        {
+          "id": "red-coesao-progressao",
+          "label": "Coesão, Progressão Textual e Prevenção de Repetições Vocabulares",
+          "targetSlug": "coesao-e-progressao",
+          "terms": ["progressão textual", "coesão", "retomada"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "red-repertorio-sociocultural",
+          "label": "Repertório Sociocultural Legitimado, Pertinente e Produtivo",
+          "targetSlug": "repertorio-sociocultural",
+          "terms": ["repertório sociocultural", "legitimado", "produtivo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "red-citacao-parafrase",
+          "label": "Uso de Citações Diretas, Indiretas e Paráfrases sem Cópia dos Textos Motivadores",
+          "targetSlug": "citacao-e-parafrase",
+          "terms": ["citação direta", "citação indireta", "paráfrase"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        },
+        {
+          "id": "red-norma-culta",
+          "label": "Domínio da Norma Culta na Redação (Desvios Gramaticais e Estrutura Sintática)",
+          "targetSlug": "norma-culta-na-redacao",
+          "terms": ["norma culta", "desvios gramaticais", "estrutura sintática"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE"]
+        },
+        {
+          "id": "red-ufpr",
+          "label": "Redação UFPR: Compreensão e Produção de Textos (Síntese, Continuação, Artigo de Opinião e Reforma de Gêneros)",
+          "targetSlug": "redacao-ufpr",
+          "terms": ["UFPR", "síntese", "continuação"],
+          "priority": "alta",
+          "exams": ["UFPR"]
+        },
+        {
+          "id": "red-uem",
+          "label": "Redação UEM: Gêneros Cobrados (Carta Aberta, Artigo de Opinião, Resposta Argumentativa e Editorial)",
+          "targetSlug": "redacao-uem",
+          "terms": ["UEM", "carta aberta", "resposta argumentativa"],
+          "priority": "alta",
+          "exams": ["UEM"]
+        },
+        {
+          "id": "red-uel",
+          "label": "Redação UEL: Propostas Dissertativas e Gêneros Diversos",
+          "targetSlug": "redacao-uel",
+          "terms": ["UEL", "proposta", "gênero textual"],
+          "priority": "alta",
+          "exams": ["UEL"]
+        },
+        {
+          "id": "red-unioeste",
+          "label": "Redação UNIOESTE: Gêneros (Artigo de Opinião, Carta do Leitor e Comentário Interpretativo)",
+          "targetSlug": "redacao-unioeste",
+          "terms": ["UNIOESTE", "carta do leitor", "artigo de opinião"],
+          "priority": "alta",
+          "exams": ["UNIOESTE"]
+        },
+        {
+          "id": "red-nota-1000-modelos",
+          "label": "Análise Comentada de Redações Nota 1000 e Padrões de Excelência",
+          "targetSlug": "redacoes-nota-1000",
+          "terms": ["nota 1000", "excelência", "estrutura"],
+          "priority": "media",
+          "exams": ["ENEM"]
+        },
+        {
+          "id": "red-revisao-autocorrecao",
+          "label": "Checklist de Revisão, Autocorreção e Critérios de Anulação/Nota Zero",
+          "targetSlug": "revisao-e-autocorrecao",
+          "terms": ["autocorreção", "revisão", "fuga ao tema"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "red-treino-cronometrado",
+          "label": "Gestão de Tempo, Rascunho e Estratégias de Treino Cronometrado",
+          "targetSlug": "treino-cronometrado",
+          "terms": ["gestão de tempo", "rascunho", "cronometrado"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "artes",
+      "subjectName": "Artes",
+      "areaId": "outros",
+      "contentDir": "art-content",
+      "topics": [
+        {
+          "id": "art-elementos-visuais-leitura",
+          "label": "Elementos da Linguagem Visual (Ponto, Linha, Cor, Textura, Composição) e Leitura de Imagens",
+          "targetSlug": "elementos-das-artes-visuais",
+          "terms": ["composição visual", "cores complementares", "perspectiva"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "art-leitura-de-obras",
+          "label": "Análise e Leitura de Obras de Arte (Abordagem Triangular de Ana Mae Barbosa)",
+          "targetSlug": "leitura-de-obras",
+          "terms": ["leitura de obras", "Ana Mae Barbosa", "fruição estética"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEL"]
+        },
+        {
+          "id": "art-antiga-medieval",
+          "label": "Arte Rupestre, Arte Egípcia (Lei da Frontalidade), Arte Grega e Arte Medieval (Românico e Gótico)",
+          "targetSlug": "arte-antiga-e-medieval",
+          "terms": ["arte rupestre", "arte gótica", "lei da frontalidade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "art-renascimento-perspectiva",
+          "label": "Renascimento Artístico: Perspectiva Linear, Sfumato, Claro-Escuro, Da Vinci e Michelangelo",
+          "targetSlug": "renascimento-e-barroco",
+          "terms": ["sfumato", "perspectiva", "Renascimento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "art-barroco-brasileiro",
+          "label": "Arte Barroca Europeia e Barroco Brasileiro (Aleijadinho e Mestre Ataíde)",
+          "targetSlug": "renascimento-e-barroco",
+          "terms": ["Aleijadinho", "Barroco", "claro-escuro"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST"]
+        },
+        {
+          "id": "art-vanguardas-europeias",
+          "label": "Vanguardas Europeias: Cubismo, Futurismo, Expressionismo, Dadaísmo e Surrealismo",
+          "targetSlug": "modernismo-europeu",
+          "terms": ["Cubismo", "Dadaísmo", "Surrealismo"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "art-modernismo-brasileiro",
+          "label": "Arte Brasileira e Modernismo: Tarsila do Amaral, Anita Malfatti, Di Cavalcanti e Candido Portinari",
+          "targetSlug": "arte-brasileira",
+          "terms": ["Tarsila do Amaral", "Anita Malfatti", "Portinari"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "art-contemporanea-instalacao-performance",
+          "label": "Arte Contemporânea: Ready-Made, Pop Art, Neoconcretismo (Lygia Clark/Hélio Oiticica), Instalação e Performance",
+          "targetSlug": "vanguardas-e-arte-contemporanea",
+          "terms": ["ready-made", "instalação", "Hélio Oiticica"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "FUVEST", "UNICAMP"]
+        },
+        {
+          "id": "art-patrimonio-cultural",
+          "label": "Patrimônio Cultural Material e Imaterial, Tombamento, IPHAN e UNESCO",
+          "targetSlug": "patrimonio-cultural",
+          "terms": ["patrimônio imaterial", "IPHAN", "tombamento"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL", "UNICAMP"]
+        },
+        {
+          "id": "art-teatro-brecht-boal",
+          "label": "Teatro: Tragédia Grega, Teatro Épico (Bertolt Brecht) e Teatro do Oprimido (Augusto Boal)",
+          "targetSlug": "teatro-e-performance",
+          "terms": ["Teatro do Oprimido", "Augusto Boal", "Bertolt Brecht"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        },
+        {
+          "id": "art-musica-elementos-mpb",
+          "label": "Música: Parâmetros do Som (Altura, Intensidade, Duração, Timbre) e Música Brasileira (Choro, Samba, Bossa Nova)",
+          "targetSlug": "musica-e-som",
+          "terms": ["timbre", "Bossa Nova", "samba"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "art-danca-corpo",
+          "label": "Dança Contemporânea, Danças Populares Brasileiras e Expressão Corporal",
+          "targetSlug": "danca-e-corpo",
+          "terms": ["dança contemporânea", "expressão corporal", "frevo"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR"]
+        },
+        {
+          "id": "art-fotografia-cinema",
+          "label": "Fotografia, Linguagem Cinematográfica (Enquadramento, Montagem) e Cinema Novo",
+          "targetSlug": "fotografia-e-audiovisual",
+          "terms": ["Cinema Novo", "enquadramento", "fotografia"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UNICAMP"]
+        },
+        {
+          "id": "art-arte-politica-urbana",
+          "label": "Arte Engajada, Grafite, Arte Urbana e Intervenção Social",
+          "targetSlug": "arte-e-politica",
+          "terms": ["grafite", "arte urbana", "arte engajada"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UNICAMP"]
+        },
+        {
+          "id": "art-arte-tecnologia",
+          "label": "Arte Digital, Videoarte, Interatividade e Novas Tecnologias nas Artes",
+          "targetSlug": "artes-integradas-e-tecnologia",
+          "terms": ["arte digital", "videoarte", "interatividade"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR"]
+        }
+      ]
+    },
+    {
+      "subjectSlug": "educacao-fisica",
+      "subjectName": "Educação Física",
+      "areaId": "outros",
+      "contentDir": "physical-education-content",
+      "topics": [
+        {
+          "id": "edf-capacidades-fisicas",
+          "label": "Capacidades Físicas (Força, Resistência, Flexibilidade, Velocidade e Agilidade)",
+          "targetSlug": "capacidades-fisicas",
+          "terms": ["resistência", "flexibilidade", "agilidade"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "edf-fisiologia-sistemas-energeticos",
+          "label": "Fisiologia do Exercício: Sistemas Energéticos Aeróbio vs Anaeróbio e Frequência Cardíaca",
+          "targetSlug": "fisiologia-do-exercicio",
+          "terms": ["aeróbio", "anaeróbio", "frequência cardíaca"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UEL"]
+        },
+        {
+          "id": "edf-sedentarismo-doencas-cronicas",
+          "label": "Saúde Pública, Sedentarismo, Obesidade e Prevenção de Doenças Crônicas Não Transmissíveis",
+          "targetSlug": "saude-e-qualidade-de-vida",
+          "terms": ["sedentarismo", "doenças crônicas", "atividade física"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "edf-padroes-esteticos-doping",
+          "label": "Culto ao Corpo, Padrões Estéticos, Transtornos Alimentares, Anabolizantes e Doping Esportivo",
+          "targetSlug": "corpo-genero-e-identidade",
+          "terms": ["padrões estéticos", "anabolizantes", "doping"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM", "UNICAMP"]
+        },
+        {
+          "id": "edf-esporte-paralimpico-inclusao",
+          "label": "Esporte Paralímpico, Esporte Adaptado e Inclusão de Pessoas com Deficiência",
+          "targetSlug": "inclusao-e-adaptacao",
+          "terms": ["esporte paralímpico", "inclusão", "esporte adaptado"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "edf-lutas-capoeira-orientais",
+          "label": "Lutas Brasileiras (Capoeira, Huka-Huka) e Artes Marciais Orientais (Judô, Karatê) vs Violência",
+          "targetSlug": "lutas-e-artes-marciais",
+          "terms": ["capoeira", "artes marciais", "lutas"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "edf-primeiros-socorros",
+          "label": "Primeiros Socorros no Esporte e no Cotidiano (RCP, Manobra de Heimlich, Entorses e Fraturas)",
+          "targetSlug": "primeiros-socorros-e-prevencao",
+          "terms": ["manobra de Heimlich", "reanimação cardiopulmonar", "entorse"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "edf-esporte-midia-espetacularizacao",
+          "label": "Esporte de Alto Rendimento, Mídia, Espetacularização e Desigualdade de Gênero no Esporte",
+          "targetSlug": "esporte-e-midia",
+          "terms": ["espetacularização", "esporte de rendimento", "mídia"],
+          "priority": "alta",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "edf-corpo-movimento-postura",
+          "label": "Esquema Corporal, Consciência Corporal, Ergonomia e Saúde Postural",
+          "targetSlug": "corpo-e-movimento",
+          "terms": ["consciência corporal", "ergonomia", "postura"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR"]
+        },
+        {
+          "id": "edf-esportes-coletivos",
+          "label": "Esportes Coletivos de Invasão e Rede (Futebol, Basquete, Vôlei, Handebol): Lógica Interna e Tática",
+          "targetSlug": "esportes-coletivos",
+          "terms": ["esportes de invasão", "esportes coletivos", "tática"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        },
+        {
+          "id": "edf-esportes-individuais",
+          "label": "Esportes Individuais de Marca e Precisão (Atletismo, Natação, Ginástica, Skate)",
+          "targetSlug": "esportes-individuais",
+          "terms": ["atletismo", "esportes de marca", "olimpíadas"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR"]
+        },
+        {
+          "id": "edf-ginasticas",
+          "label": "Ginásticas de Condicionamento Físico, Conscientização Corporal (Yoga/Pilates) e Competição",
+          "targetSlug": "ginasticas",
+          "terms": ["ginástica de condicionamento", "alongamento", "pilates"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR"]
+        },
+        {
+          "id": "edf-dancas-ritmicas",
+          "label": "Danças Urbanas, Danças Populares e Atividades Rítmicas na Cultura Corporal de Movimento",
+          "targetSlug": "dancas-e-atividades-ritmicas",
+          "terms": ["cultura corporal de movimento", "danças urbanas", "hip-hop"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR"]
+        },
+        {
+          "id": "edf-jogos-brincadeiras-lazer",
+          "label": "Jogos Populares, Jogos Cooperativos vs Competitivos, Jogos Indígenas e Direito ao Lazer",
+          "targetSlug": "jogos-e-brincadeiras",
+          "terms": ["jogos cooperativos", "lazer", "brincadeiras populares"],
+          "priority": "media",
+          "exams": ["ENEM", "UFPR", "UEM"]
+        }
+      ]
+    }
+  ]
+}

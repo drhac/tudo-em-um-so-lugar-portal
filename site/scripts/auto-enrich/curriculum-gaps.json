@@ -1,0 +1,1150 @@
+{
+  "generatedAt": "2026-12-07T03:41:46.168Z",
+  "summary": {
+    "generatedAt": "2026-12-07T03:41:46.168Z",
+    "totalDisciplines": 15,
+    "totalMicroTopics": 547,
+    "covered": 510,
+    "shallow": 18,
+    "missing": 19,
+    "coveragePct": 93
+  },
+  "lessonsWithGaps": 31,
+  "queue": [
+    {
+      "key": "geography-content/geopolitica-e-conflitos",
+      "subjectSlug": "geografia",
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "dir": "geography-content",
+      "slug": "geopolitica-e-conflitos",
+      "targetFile": "site/lib/topics/geography-content/geopolitica-e-conflitos.ts",
+      "missing": [
+        {
+          "id": "geo-geopolitica-oriente-medio",
+          "label": "Geopolítica do Oriente Médio: Questão Israel-Palestina, Petróleo e Conflitos Regionais",
+          "terms": [
+            "Israel",
+            "Palestina",
+            "Oriente Médio"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        },
+        {
+          "id": "geo-geopolitica-ucrania-otan",
+          "label": "Guerra da Ucrânia, Expansão da OTAN e Geopolítica da Rússia",
+          "terms": [
+            "Ucrânia",
+            "OTAN",
+            "Rússia"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        },
+        {
+          "id": "geo-geopolitica-china-eua",
+          "label": "Disputa Geopolítica e Tecnológica China-EUA e Nova Rota da Seda",
+          "terms": [
+            "Nova Rota da Seda",
+            "guerra comercial",
+            "Taiwan"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 15
+    },
+    {
+      "key": "biology-content/genetica-molecular-e-biotecnologia",
+      "subjectSlug": "biologia",
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "dir": "biology-content",
+      "slug": "genetica-molecular-e-biotecnologia",
+      "targetFile": "site/lib/topics/biology-content/genetica-molecular-e-biotecnologia.ts",
+      "missing": [
+        {
+          "id": "bio-grupos-sanguineos-abo-rh",
+          "label": "Sistema ABO, Fator Rh e Eritroblastose Fetal",
+          "terms": [
+            "sistema abo",
+            "fator rh",
+            "eritroblastose fetal",
+            "codominancia",
+            "alelos multiplos"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "UNIOESTE",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [
+        {
+          "id": "bio-leis-de-mendel-heredogramas",
+          "label": "Primeira e Segunda Leis de Mendel e Análise de Heredogramas",
+          "terms": [
+            "primeira lei de mendel",
+            "segunda lei de mendel",
+            "heredograma",
+            "heredogramas",
+            "segregacao independente"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "UNIOESTE",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 2
+        },
+        {
+          "id": "bio-heranca-ligada-ao-sexo",
+          "label": "Herança Ligada ao Sexo (Daltonismo e Hemofilia) e Epistasia",
+          "terms": [
+            "heranca ligada ao sexo",
+            "daltonismo",
+            "hemofilia",
+            "epistasia",
+            "cromossomo x"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 9
+    },
+    {
+      "key": "geography-content/urbanizacao",
+      "subjectSlug": "geografia",
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "dir": "geography-content",
+      "slug": "urbanizacao",
+      "targetFile": "site/lib/topics/geography-content/urbanizacao.ts",
+      "missing": [
+        {
+          "id": "geo-macrocefalia-mobilidade",
+          "label": "Macrocefalia Urbana, Favelização e Mobilidade Urbana",
+          "terms": [
+            "macrocefalia urbana",
+            "mobilidade urbana",
+            "favelização"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [
+        {
+          "id": "geo-gentrificacao-segregacao",
+          "label": "Segregação Socioespacial, Gentrificação e Especulação Imobiliária",
+          "terms": [
+            "gentrificação",
+            "segregação socioespacial",
+            "especulação imobiliária"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 7
+    },
+    {
+      "key": "art-content/arte-antiga-e-medieval",
+      "subjectSlug": "artes",
+      "subject": "Artes",
+      "areaId": "outros",
+      "dir": "art-content",
+      "slug": "arte-antiga-e-medieval",
+      "targetFile": "site/lib/topics/art-content/arte-antiga-e-medieval.ts",
+      "missing": [
+        {
+          "id": "art-antiga-medieval",
+          "label": "Arte Rupestre, Arte Egípcia (Lei da Frontalidade), Arte Grega e Arte Medieval (Românico e Gótico)",
+          "terms": [
+            "arte rupestre",
+            "arte gótica",
+            "lei da frontalidade"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "chemistry-content/estequiometria",
+      "subjectSlug": "quimica",
+      "subject": "Química",
+      "areaId": "naturezas",
+      "dir": "chemistry-content",
+      "slug": "estequiometria",
+      "targetFile": "site/lib/topics/chemistry-content/estequiometria.ts",
+      "missing": [
+        {
+          "id": "qui-pureza-rendimento-consecutivas",
+          "label": "Pureza de Reagentes, Rendimento Percentual e Reações Consecutivas",
+          "terms": [
+            "rendimento da reacao",
+            "grau de pureza",
+            "pureza de reagentes",
+            "reacoes consecutivas",
+            "rendimento percentual"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "UNIOESTE",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "chemistry-content/solucoes-e-concentracao",
+      "subjectSlug": "quimica",
+      "subject": "Química",
+      "areaId": "naturezas",
+      "dir": "chemistry-content",
+      "slug": "solucoes-e-concentracao",
+      "targetFile": "site/lib/topics/chemistry-content/solucoes-e-concentracao.ts",
+      "missing": [
+        {
+          "id": "qui-diluicao-mistura-titulacao",
+          "label": "Diluição, Mistura de Soluções e Titulação Ácido-Base",
+          "terms": [
+            "diluicao de solucoes",
+            "mistura de solucoes",
+            "titulacao",
+            "ponto de equivalencia",
+            "volumetria"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "geography-content/climatologia",
+      "subjectSlug": "geografia",
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "dir": "geography-content",
+      "slug": "climatologia",
+      "targetFile": "site/lib/topics/geography-content/climatologia.ts",
+      "missing": [
+        {
+          "id": "geo-tipos-de-chuva",
+          "label": "Tipos de Chuvas (Convectiva, Frontal e Orográfica)",
+          "terms": [
+            "chuva orográfica",
+            "chuva frontal",
+            "chuva convectiva"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "geography-content/industria-e-energia",
+      "subjectSlug": "geografia",
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "dir": "geography-content",
+      "slug": "industria-e-energia",
+      "targetFile": "site/lib/topics/geography-content/industria-e-energia.ts",
+      "missing": [
+        {
+          "id": "geo-modais-transporte",
+          "label": "Modais de Transporte e Logística no Brasil (Rodoviarismo vs Ferroviário/Hidroviário)",
+          "terms": [
+            "rodoviarismo",
+            "modais de transporte",
+            "intermodalidade"
+          ],
+          "priority": "media",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [
+        {
+          "id": "geo-industrializacao-brasil",
+          "label": "Industrialização Brasileira, Substituição de Importações e Desconcentração Industrial",
+          "terms": [
+            "substituição de importações",
+            "desconcentração industrial",
+            "desindustrialização"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 5
+    },
+    {
+      "key": "geography-content/migracoes",
+      "subjectSlug": "geografia",
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "dir": "geography-content",
+      "slug": "migracoes",
+      "targetFile": "site/lib/topics/geography-content/migracoes.ts",
+      "missing": [
+        {
+          "id": "geo-migracao-pendular-sazonal",
+          "label": "Migração Pendular, Transumância e Mobilidade Cotidiana",
+          "terms": [
+            "migração pendular",
+            "transumância",
+            "cidades-dormitório"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "geography-content/regioes-brasileiras",
+      "subjectSlug": "geografia",
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "dir": "geography-content",
+      "slug": "regioes-brasileiras",
+      "targetFile": "site/lib/topics/geography-content/regioes-brasileiras.ts",
+      "missing": [
+        {
+          "id": "geo-regionalizacao-brasil",
+          "label": "Regionalizações do Brasil (IBGE, Pedro Pinchas Geiger e Milton Santos)",
+          "terms": [
+            "complexos regionais",
+            "Quatro Brasis",
+            "região concentrada"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "math-content/porcentagem-e-proporcao",
+      "subjectSlug": "matematica",
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "dir": "math-content",
+      "slug": "porcentagem-e-proporcao",
+      "targetFile": "site/lib/topics/math-content/porcentagem-e-proporcao.ts",
+      "missing": [
+        {
+          "id": "mat-escala-razoes-especiais",
+          "label": "Escala Cartográfica (Linear, de Áreas e de Volumes) e Razões Especiais",
+          "terms": [
+            "escala cartografica",
+            "escala numerica",
+            "razao entre areas",
+            "razao entre volumes",
+            "densidade demografica"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "math-content/progressoes-aritmeticas",
+      "subjectSlug": "matematica",
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "dir": "math-content",
+      "slug": "progressoes-aritmeticas",
+      "targetFile": "site/lib/topics/math-content/progressoes-aritmeticas.ts",
+      "missing": [
+        {
+          "id": "mat-pa-soma-dos-termos",
+          "label": "Soma dos Termos de uma Progressão Aritmética Finita",
+          "terms": [
+            "soma dos termos da pa",
+            "soma de gauss",
+            "soma da progressao aritmetica"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "physics-content/cinematica",
+      "subjectSlug": "fisica",
+      "subject": "Física",
+      "areaId": "naturezas",
+      "dir": "physics-content",
+      "slug": "cinematica",
+      "targetFile": "site/lib/topics/physics-content/cinematica.ts",
+      "missing": [
+        {
+          "id": "fis-lancamento-obliquo-horizontal",
+          "label": "Lançamento Oblíquo e Lançamento Horizontal (Composição de Movimentos)",
+          "terms": [
+            "lancamento obliquo",
+            "lancamento horizontal",
+            "alcance horizontal",
+            "trajetoria parabolica",
+            "composicao de movimentos"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "UNIOESTE",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "physics-content/circuitos-eletricos",
+      "subjectSlug": "fisica",
+      "subject": "Física",
+      "areaId": "naturezas",
+      "dir": "physics-content",
+      "slug": "circuitos-eletricos",
+      "targetFile": "site/lib/topics/physics-content/circuitos-eletricos.ts",
+      "missing": [
+        {
+          "id": "fis-leis-de-ohm-resistores",
+          "label": "Leis de Ohm, Resistividade e Associação de Resistores (Série, Paralelo e Mista)",
+          "terms": [
+            "primeira lei de ohm",
+            "segunda lei de ohm",
+            "associacao de resistores",
+            "resistores em paralelo",
+            "resistores em serie",
+            "resistividade eletrica"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "UNIOESTE",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "sociology-content/cultura-e-identidade",
+      "subjectSlug": "sociologia",
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "dir": "sociology-content",
+      "slug": "cultura-e-identidade",
+      "targetFile": "site/lib/topics/sociology-content/cultura-e-identidade.ts",
+      "missing": [
+        {
+          "id": "soc-bauman-modernidade-liquida",
+          "label": "Zygmunt Bauman: Modernidade Líquida e Relações de Consumo",
+          "terms": [
+            "modernidade líquida",
+            "Bauman",
+            "consumismo"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "statistics-content/interpretacao-critica-de-pesquisas",
+      "subjectSlug": "estatistica",
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "dir": "statistics-content",
+      "slug": "interpretacao-critica-de-pesquisas",
+      "targetFile": "site/lib/topics/statistics-content/interpretacao-critica-de-pesquisas.ts",
+      "missing": [
+        {
+          "id": "est-quartis-boxplot-percentis",
+          "label": "Quartis, Amplitude Interquartil, Percentis e Gráfico Boxplot",
+          "terms": [
+            "quartis",
+            "boxplot",
+            "box-plot",
+            "diagrama de caixa",
+            "amplitude interquartil",
+            "percentis"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 5
+    },
+    {
+      "key": "math-content/funcao-afim",
+      "subjectSlug": "matematica",
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "dir": "math-content",
+      "slug": "funcao-afim",
+      "targetFile": "site/lib/topics/math-content/funcao-afim.ts",
+      "missing": [
+        {
+          "id": "mat-inequacoes-primeiro-grau",
+          "label": "Estudo do Sinal e Inequações do 1º Grau (Produto e Quociente)",
+          "terms": [
+            "estudo do sinal",
+            "inequacao do primeiro grau",
+            "inequacao produto",
+            "inequacao quociente"
+          ],
+          "priority": "media",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST"
+          ],
+          "occurrences": 0
+        }
+      ],
+      "shallow": [],
+      "priorityScore": 3
+    },
+    {
+      "key": "biology-content/zoologia-animais",
+      "subjectSlug": "biologia",
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "dir": "biology-content",
+      "slug": "zoologia-animais",
+      "targetFile": "site/lib/topics/biology-content/zoologia-animais.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "bio-teniase-cisticercose",
+          "label": "Teníase e Cisticercose (Taenia solium e Taenia saginata)",
+          "terms": [
+            "teniase",
+            "cisticercose",
+            "taenia solium",
+            "taenia saginata",
+            "cisticerco",
+            "solitaria"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "UNIOESTE",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "chemistry-content/equilibrio-quimico",
+      "subjectSlug": "quimica",
+      "subject": "Química",
+      "areaId": "naturezas",
+      "dir": "chemistry-content",
+      "slug": "equilibrio-quimico",
+      "targetFile": "site/lib/topics/chemistry-content/equilibrio-quimico.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "qui-equilibrio-ionico-ph-ka-kb",
+          "label": "Equilíbrio Iônico da Água (Kw), Escala de pH e pOH e Constantes Ka e Kb",
+          "terms": [
+            "escala de ph",
+            "produto ionico da agua",
+            "constante de acidez",
+            "grau de ionizacao",
+            "lei de ostwald"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "chemistry-content/funcoes-inorganicas",
+      "subjectSlug": "quimica",
+      "subject": "Química",
+      "areaId": "naturezas",
+      "dir": "chemistry-content",
+      "slug": "funcoes-inorganicas",
+      "targetFile": "site/lib/topics/chemistry-content/funcoes-inorganicas.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "qui-neutralizacao-indicadores",
+          "label": "Reações de Neutralização e Indicadores Ácido-Base",
+          "terms": [
+            "reacao de neutralizacao",
+            "indicadores acido-base",
+            "fenolftaleina",
+            "tornassol",
+            "calagem"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "chemistry-content/reacoes-organicas",
+      "subjectSlug": "quimica",
+      "subject": "Química",
+      "areaId": "naturezas",
+      "dir": "chemistry-content",
+      "slug": "reacoes-organicas",
+      "targetFile": "site/lib/topics/chemistry-content/reacoes-organicas.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "qui-oxidacao-alcoois-alcenos",
+          "label": "Oxidação de Álcoois (Teste do Bafômetro) e Oxidação/Ozonólise de Alcenos",
+          "terms": [
+            "oxidacao de alcoois",
+            "ozonolise",
+            "bafometro",
+            "oxidacao energetica",
+            "oxidacao branda"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "geography-content/globalizacao-e-comercio",
+      "subjectSlug": "geografia",
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "dir": "geography-content",
+      "slug": "globalizacao-e-comercio",
+      "targetFile": "site/lib/topics/geography-content/globalizacao-e-comercio.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "geo-globalizacao-dit",
+          "label": "Globalização, Divisão Internacional do Trabalho (DIT) e Meio Técnico-Científico-Informacional",
+          "terms": [
+            "Divisão Internacional do Trabalho",
+            "meio técnico-científico-informacional",
+            "neoliberalismo"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "math-content/conjuntos-e-intervalos",
+      "subjectSlug": "matematica",
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "dir": "math-content",
+      "slug": "conjuntos-e-intervalos",
+      "targetFile": "site/lib/topics/math-content/conjuntos-e-intervalos.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "mat-diagrama-de-venn-operacoes",
+          "label": "Operações com Conjuntos e Diagrama de Venn",
+          "terms": [
+            "diagrama de venn",
+            "uniao de conjuntos",
+            "intersecao de conjuntos",
+            "diferenca de conjuntos",
+            "conjunto complementar"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "UNIOESTE",
+            "FUVEST"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "math-content/funcao-exponencial",
+      "subjectSlug": "matematica",
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "dir": "math-content",
+      "slug": "funcao-exponencial",
+      "targetFile": "site/lib/topics/math-content/funcao-exponencial.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "mat-equacoes-inequacoes-exponenciais",
+          "label": "Equações e Inequações Exponenciais",
+          "terms": [
+            "equacao exponencial",
+            "inequacao exponencial",
+            "propriedades das potencias"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "physics-content/fisica-moderna-e-radioatividade",
+      "subjectSlug": "fisica",
+      "subject": "Física",
+      "areaId": "naturezas",
+      "dir": "physics-content",
+      "slug": "fisica-moderna-e-radioatividade",
+      "targetFile": "site/lib/topics/physics-content/fisica-moderna-e-radioatividade.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "fis-fissao-fusao-nuclear",
+          "label": "Fissão Nuclear, Reação em Cadeia e Fusão Nuclear",
+          "terms": [
+            "fissao nuclear",
+            "fusao nuclear",
+            "reacao em cadeia",
+            "usina nuclear",
+            "uranio enriquecido"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "physics-content/leis-de-newton",
+      "subjectSlug": "fisica",
+      "subject": "Física",
+      "areaId": "naturezas",
+      "dir": "physics-content",
+      "slug": "leis-de-newton",
+      "targetFile": "site/lib/topics/physics-content/leis-de-newton.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "fis-dinamica-movimento-circular",
+          "label": "Dinâmica do Movimento Circular e Força Centrípeta",
+          "terms": [
+            "forca centripeta",
+            "resultante centripeta",
+            "globo da morte",
+            "curva em pista plana",
+            "pendulo conico"
+          ],
+          "priority": "alta",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 2
+        }
+      ],
+      "priorityScore": 2
+    },
+    {
+      "key": "biology-content/bioquimica-celular",
+      "subjectSlug": "biologia",
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "dir": "biology-content",
+      "slug": "bioquimica-celular",
+      "targetFile": "site/lib/topics/biology-content/bioquimica-celular.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "bio-vitaminas-avitaminoses",
+          "label": "Vitaminas Hidrossolúveis, Lipossolúveis e Avitaminoses",
+          "terms": [
+            "avitaminoses",
+            "vitaminas lipossoluveis",
+            "vitaminas hidrossoluveis",
+            "escorbuto",
+            "raquitismo",
+            "cegueira noturna"
+          ],
+          "priority": "media",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UNIOESTE",
+            "FUVEST"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 1
+    },
+    {
+      "key": "biology-content/circulatorio-e-respiratorio",
+      "subjectSlug": "biologia",
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "dir": "biology-content",
+      "slug": "circulatorio-e-respiratorio",
+      "targetFile": "site/lib/topics/biology-content/circulatorio-e-respiratorio.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "bio-coagulacao-sanguinea",
+          "label": "Elementos Figurados do Sangue e Coagulação Sanguínea",
+          "terms": [
+            "coagulacao sanguinea",
+            "plaquetas",
+            "fibrina",
+            "hemacias",
+            "leucocitos"
+          ],
+          "priority": "media",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UNIOESTE",
+            "FUVEST"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 1
+    },
+    {
+      "key": "geometry-content/identidades-e-equacoes",
+      "subjectSlug": "geometria",
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "dir": "geometry-content",
+      "slug": "identidades-e-equacoes",
+      "targetFile": "site/lib/topics/geometry-content/identidades-e-equacoes.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "geo-identidades-arcos-equacoes",
+          "label": "Identidades Trigonométricas, Adição de Arcos, Arco Duplo e Equações",
+          "terms": [
+            "relacao fundamental da trigonometria",
+            "adicao de arcos",
+            "arco duplo",
+            "equacoes trigonometricas",
+            "secante e cossecante"
+          ],
+          "priority": "media",
+          "exams": [
+            "UFPR",
+            "UEM",
+            "UEL",
+            "UNIOESTE",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 1
+    },
+    {
+      "key": "history-content/imperialismo",
+      "subjectSlug": "historia",
+      "subject": "História",
+      "areaId": "humanas",
+      "dir": "history-content",
+      "slug": "imperialismo",
+      "targetFile": "site/lib/topics/history-content/imperialismo.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "hist-unificacoes-primavera-povos",
+          "label": "Primavera dos Povos (1848), Comuna de Paris e Unificações da Itália e da Alemanha",
+          "terms": [
+            "Primavera dos Povos",
+            "Comuna de Paris",
+            "unificação alemã"
+          ],
+          "priority": "media",
+          "exams": [
+            "UFPR",
+            "UEM",
+            "FUVEST",
+            "UNICAMP"
+          ],
+          "occurrences": 1
+        }
+      ],
+      "priorityScore": 1
+    },
+    {
+      "key": "philosophy-content/escolas-filosoficas",
+      "subjectSlug": "filosofia",
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "dir": "philosophy-content",
+      "slug": "escolas-filosoficas",
+      "targetFile": "site/lib/topics/philosophy-content/escolas-filosoficas.ts",
+      "missing": [],
+      "shallow": [
+        {
+          "id": "fil-epistemologia-popper-kuhn",
+          "label": "Filosofia da Ciência: Karl Popper (Falseabilidade) e Thomas Kuhn (Paradigmas)",
+          "terms": [
+            "falseabilidade",
+            "Karl Popper",
+            "Thomas Kuhn"
+          ],
+          "priority": "media",
+          "exams": [
+            "ENEM",
+            "UFPR",
+            "UEM",
+            "UEL"
+          ],
+          "occurrences": 2
+        }
+      ],
+      "priorityScore": 1
+    }
+  ]
+}
