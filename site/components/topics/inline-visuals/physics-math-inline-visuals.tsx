@@ -209,7 +209,9 @@ export function PhotoelectricEffectInlineVisual({
           </span>
           <h3 className="mt-1.5 text-base sm:text-lg font-semibold text-text">
             Efeito Fotoelétrico:{" "}
-            <span className="font-mono text-[#BAE6FD]">E_cin = h·ν − φ</span>
+            <span className="font-mono text-[#BAE6FD]">
+              E<sub>cin</sub> = h·ν − φ
+            </span>
           </h3>
           <p className="mt-0.5 text-xs sm:text-sm text-text-soft">
             Escolha o metal e deslize a cor da luz para testar quando os fótons arrancam elétrons da placa.
@@ -589,11 +591,11 @@ export function PhotoelectricEffectInlineVisual({
             A
           </text>
           <text
-            x="490"
-            y="249"
+            x="494"
+            y="244"
             textAnchor="middle"
             fill={hasEmission ? "#A7F3D0" : "#8A93A6"}
-            fontSize="10.5"
+            fontSize="9.8"
             fontWeight="600"
           >
             {hasEmission ? "Corrente fotoelétrica (I > 0)" : "Sem corrente (I = 0)"}

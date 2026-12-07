@@ -50,11 +50,15 @@ function normalizeMatchText(value: string): string {
 }
 
 const SKIP_HEADING_RE =
-  /\b(creditos|fontes|referencias|verifique se entendeu|questoes de vestibular|exercicios|pratique|quadro de formulas|quadro comparativo|obras relacionadas|curiosidades|resumo geral)\b/;
+  /\b(creditos|fontes|referencias|verifique se entendeu|questoes de vestibular|exercicios|pratique|quadro de formulas|quadro comparativo|obras relacionadas|curiosidades|resumo geral|exemplo resolvido|comparacao aplicada)\b/;
 
 /**
  * Seleciona uma ilustração interativa contextualmente ligada à seção (## / ###)
- * sendo lida pelo aluno — apenas na matéria correta e sem duplicar na mesma página.
+ * usando estratégia em 2 passos:
+ *   Passo 1: Prioridade absoluta ao título da seção (garante que "Mitose" receba Mitose,
+ *            "Meiose" receba Meiose, "DNA" receba DNA, "Transcrição" receba Transcrição e
+ *            "Tradução" receba Ribossomo — mesmo se o parágrafo citar os outros temas).
+ *   Passo 2: Fallback pelo corpo do parágrafo apenas quando o título for genérico.
  */
 export function matchContextualVisual({
   subjectSlug,
@@ -84,168 +88,122 @@ export function matchContextualVisual({
   };
 
   if (subjectSlug === "biologia") {
-    // 1. Meiose & Crossing-Over & Homólogos vs Cromátides
-    if (
-      /\bmeiose\b|crossing[\s-]?over|permutacao|cromossomos?\s+homologos?|divisao\s+reducional/.test(
-        h,
-      ) ||
-      (/\bmeiose\b/.test(bodySample) &&
-        /homologos?|crossing[\s-]?over|quiasma|cromatides/.test(bodySample))
-    ) {
-      const id = pick("meiosis-homologues");
-      if (id) return id;
+    // PASSO 1: Correspondência exata pelo TÍTULO DA SEÇÃO
+    if (/\bmeiose\b|crossing[\s-]?over|permutacao|cromossomos?\s+homologos?|divisao\s+reducional/.test(h)) {
+      return pick("meiosis-homologues");
     }
-
-    // 2. Mitose & Separação de Cromátides-Irmãs
-    if (
-      /\bmitose\b|cromatides[\s-]?irmas|divisao\s+equacional/.test(h) ||
-      (/\bmitose\b/.test(bodySample) && /cromatides|metafase|anafase/.test(bodySample))
-    ) {
-      const id = pick("mitosis-chromatids");
-      if (id) return id;
+    if (/\bmitose\b|cromatides[\s-]?irmas|divisao\s+equacional/.test(h)) {
+      return pick("mitosis-chromatids");
     }
-
-    // 3. Transcrição (DNA -> RNA)
-    if (
-      /\btranscricao\b|do dna a rna|rna\s+polimerase/.test(h) ||
-      (/\btranscricao\b/.test(bodySample) && /\brna\b|uracila|polimerase/.test(bodySample))
-    ) {
-      const id = pick("rna-transcription");
-      if (id) return id;
+    if (/\btranscricao\b|do dna a rna|rna\s+polimerase/.test(h)) {
+      return pick("rna-transcription");
     }
-
-    // 4. Tradução (Ribossomo / Código Genético / Síntese Proteica)
-    if (
-      /\btraducao\b|cadeia de aminoacidos|codigo genetico|sintese proteica/.test(h) ||
-      (/\btraducao\b|ribossomo/.test(bodySample) && /codon|anticodon|aminoacido/.test(bodySample))
-    ) {
-      const id = pick("translation-ribosome");
-      if (id) return id;
+    if (/\btraducao\b|cadeia de aminoacidos|codigo genetico|sintese proteica/.test(h)) {
+      return pick("translation-ribosome");
     }
-
-    // 5. DNA Dupla-Hélice & Replicação
-    if (
-      /\bdna\b|replicacao|dupla[\s-]?helice|acidos?\s+nucleicos?/.test(h) ||
-      (/\bdna\b/.test(bodySample) &&
-        /dupla[\s-]?helice|nucleotideo|adenina|timina|pareamento/.test(bodySample))
-    ) {
-      const id = pick("dna-helix");
-      if (id) return id;
+    if (/\bdna\b|dupla[\s-]?helice|acidos?\s+nucleicos?/.test(h)) {
+      return pick("dna-helix");
     }
-
-    // 6. Membrana Plasmática, Osmose, Difusão & Bomba Na+/K+
-    if (
-      /membrana|transporte\s+(passivo|ativo)|osmose|difusao|fronteira\s+dinamica|fosfolipidio/.test(
-        h,
-      ) ||
-      (topicSlug === "membrana-plasmatica-e-transportes" &&
-        /bicamada|osmose|bomba|difusao/.test(bodySample))
-    ) {
-      const id = pick("membrane-transport");
-      if (id) return id;
+    if (/membrana|transporte\s+(passivo|ativo)|osmose|difusao|fronteira\s+dinamica|fosfolipidio/.test(h)) {
+      return pick("membrane-transport");
     }
-
-    // 7. Fotossíntese (Cloroplasto) & Respiração Celular (Mitocôndria / ATP)
-    if (
-      /fotossintese|respiracao\s+celular|cloroplasto|mitocondria|atp\s+e\s+transformacao|energia,\s*suporte/.test(
-        h,
-      ) ||
-      (/fotossintese|ciclo\s+de\s+calvin|ciclo\s+de\s+krebs|cadeia\s+respiratoria/.test(
-        combined,
-      ) &&
-        /\batp\b|glicose|cloroplasto|mitocondria/.test(combined))
-    ) {
-      const id = pick("photosynthesis-respiration");
-      if (id) return id;
+    if (/fotossintese|respiracao\s+celular|cloroplasto|mitocondria|atp\s+e\s+transformacao|energia,\s*suporte/.test(h)) {
+      return pick("photosynthesis-respiration");
     }
-
-    // 8. Alternância de Gerações / Ciclo de Vida Vegetal
     if (
       topicSlug === "botanica-plantas" &&
-      /ciclo\s+de\s+vida|reproducao\s+e\s+evolucao|alternancia\s+de\s+geracoes|esporofito|gametofito/.test(
-        combined,
-      )
+      /ciclo\s+de\s+vida|reproducao\s+e\s+evolucao|alternancia\s+de\s+geracoes|esporofito|gametofito/.test(h)
     ) {
-      const id = pick("plant-life-cycle");
-      if (id) return id;
+      return pick("plant-life-cycle");
+    }
+
+    // PASSO 2: Fallback pelo corpo (apenas quando o título não apontou outro conceito específico)
+    if (/\breplicacao\b/.test(h)) return null; // Evita duplicar DNA se já apareceu na introdução ou em seção dedicada
+    if (
+      topicSlug === "membrana-plasmatica-e-transportes" &&
+      /bicamada|osmose|bomba|difusao/.test(bodySample)
+    ) {
+      return pick("membrane-transport");
+    }
+    if (
+      /fotossintese|ciclo\s+de\s+calvin|ciclo\s+de\s+krebs|cadeia\s+respiratoria/.test(bodySample) &&
+      /\batp\b|glicose|cloroplasto|mitocondria/.test(bodySample)
+    ) {
+      return pick("photosynthesis-respiration");
+    }
+    if (
+      topicSlug === "botanica-plantas" &&
+      /alternancia\s+de\s+geracoes|esporofito|gametofito/.test(bodySample)
+    ) {
+      return pick("plant-life-cycle");
     }
   }
 
   if (subjectSlug === "quimica") {
-    // 9. Isomeria (Plana, Geométrica Cis/Trans, Óptica Quiral)
-    if (
-      /isomeria|isomero|mesma\s+composicao,\s+estrutura\s+distinta|enantiomero|quiral|cis[\s-]?trans/.test(
-        h,
-      ) ||
-      (topicSlug === "isomeria" && /isomeria|cis|trans|quiral|funcao|cadeia/.test(bodySample))
-    ) {
-      const id = pick("chemical-isomerism");
-      if (id) return id;
+    // PASSO 1: Título
+    if (/isomeria|isomero|mesma\s+composicao,\s+estrutura\s+distinta|enantiomero|quiral|cis[\s-]?trans/.test(h)) {
+      return pick("chemical-isomerism");
+    }
+    if (/hibridizacao|por\s+que\s+o\s+carbono\s+forma|classificar\s+cadeias/.test(h)) {
+      return pick("carbon-hybridization");
+    }
+    if (/le\s+chatelier|equilibrio\s+quimico|um\s+estado\s+dinamico|deslocamento/.test(h)) {
+      return pick("le-chatelier");
+    }
+    if (/oxidacao\s+e\s+reducao|pilha|eletroquimica|celula\s+galvanica/.test(h)) {
+      return pick("daniell-cell");
     }
 
-    // 10. Hibridização do Carbono (sp3 / sp2 / sp)
-    if (
-      /hibridizacao|por\s+que\s+o\s+carbono\s+forma|classificar\s+cadeias/.test(h) ||
-      (topicSlug === "quimica-do-carbono" && /sp3|sp2|tetraedric|ligacao\s+pi|hibrid/.test(combined))
-    ) {
-      const id = pick("carbon-hybridization");
-      if (id) return id;
+    // PASSO 2: Fallback pelo corpo
+    if (topicSlug === "isomeria" && /isomeria|cis|trans|quiral|funcao|cadeia/.test(bodySample)) {
+      return pick("chemical-isomerism");
     }
-
-    // 11. Equilíbrio Químico & Le Chatelier
-    if (
-      /le\s+chatelier|equilibrio\s+quimico|um\s+estado\s+dinamico|deslocamento/.test(h) ||
-      (topicSlug === "equilibrio-quimico" && /le\s+chatelier|reversivel|constante\s+de\s+equilibrio/.test(combined))
-    ) {
-      const id = pick("le-chatelier");
-      if (id) return id;
+    if (topicSlug === "quimica-do-carbono" && /sp3|sp2|tetraedric|ligacao\s+pi|hibrid/.test(combined)) {
+      return pick("carbon-hybridization");
     }
-
-    // 12. Eletroquímica / Pilha de Daniell
-    if (
-      /oxidacao\s+e\s+reducao|pilha|eletroquimica|celula\s+galvanica/.test(h) ||
-      (topicSlug === "eletroquimica" && /daniell|ponte\s+salina|anodo|catodo/.test(combined))
-    ) {
-      const id = pick("daniell-cell");
-      if (id) return id;
+    if (topicSlug === "equilibrio-quimico" && /le\s+chatelier|reversivel|constante\s+de\s+equilibrio/.test(combined)) {
+      return pick("le-chatelier");
+    }
+    if (topicSlug === "eletroquimica" && /daniell|ponte\s+salina|anodo|catodo/.test(combined)) {
+      return pick("daniell-cell");
     }
   }
 
   if (subjectSlug === "fisica") {
-    // 13. Efeito Fotoelétrico / Quantização e Fótons
-    if (
-      /quantizacao|fotoeletrico|fotons?/.test(h) ||
-      (topicSlug === "fisica-moderna-e-radioatividade" &&
-        /fotoeletrico|funcao\s+trabalho|foton|planck/.test(combined))
-    ) {
-      const id = pick("photoelectric-effect");
-      if (id) return id;
+    // PASSO 1: Título
+    if (/quantizacao|fotoeletrico|fotons?/.test(h)) {
+      return pick("photoelectric-effect");
     }
-
-    // 14. Leis de Newton & Plano Inclinado
-    if (
-      /segunda\s+lei|plano\s+inclinado|forcas\s+e\s+referenciais|inercia\s+e\s+forca/.test(h) ||
-      (topicSlug === "leis-de-newton" && /plano\s+inclinado|atrito|normal|resultante/.test(combined))
-    ) {
-      const id = pick("newton-inclined-plane");
-      if (id) return id;
+    if (/segunda\s+lei|plano\s+inclinado|forcas\s+e\s+referenciais|inercia\s+e\s+forca/.test(h)) {
+      return pick("newton-inclined-plane");
     }
-
-    // 15. Termodinâmica & Diagrama P×V
     if (
       /modelo\s+de\s+gas\s+ideal|primeira\s+lei|segunda\s+lei\s+e\s+maquinas|transformacoes?\s+gasosas?|isotermica|isobarica|adiabatica/.test(
         h,
-      ) ||
-      (topicSlug === "gases-e-termodinamica" &&
-        /isotermica|isobarica|isocorica|adiabatica|diagrama/.test(combined))
+      )
     ) {
-      const id = pick("thermodynamics-pv");
-      if (id) return id;
+      return pick("thermodynamics-pv");
+    }
+
+    // PASSO 2: Fallback pelo corpo
+    if (
+      topicSlug === "fisica-moderna-e-radioatividade" &&
+      /fotoeletrico|funcao\s+trabalho|foton|planck/.test(combined)
+    ) {
+      return pick("photoelectric-effect");
+    }
+    if (topicSlug === "leis-de-newton" && /plano\s+inclinado|atrito|normal|resultante/.test(combined)) {
+      return pick("newton-inclined-plane");
+    }
+    if (
+      topicSlug === "gases-e-termodinamica" &&
+      /isotermica|isobarica|isocorica|adiabatica|diagrama/.test(combined)
+    ) {
+      return pick("thermodynamics-pv");
     }
   }
 
   if (subjectSlug === "matematica") {
-    // 16. Laboratório de Funções no Plano Cartesiano
     if (
       /parabola|vertice|grafico,\s*raiz|variavel\s+no\s+expoente|funcao\s+logaritmica|logaritmo\s+como\s+expoente|regra\s+que\s+associa|variacao\s+constante/.test(
         h,
@@ -259,8 +217,7 @@ export function matchContextualVisual({
       ].includes(topicSlug ?? "") &&
         /grafico|parabola|raiz|exponencial|logaritmo|dominio/.test(bodySample))
     ) {
-      const id = pick("math-functions-plot");
-      if (id) return id;
+      return pick("math-functions-plot");
     }
   }
 
