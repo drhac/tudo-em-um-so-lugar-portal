@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:55:15.816Z",
+  "updatedAt": "2026-12-07T22:09:46.943Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7156,6 +7156,114 @@
           "front": "Como se usa meio e bastante como advérbios de modificação?",
           "back": "Como advérbios modificando adjetivo, verbo ou advérbio, meio e bastante são invariáveis: ela está meio cansada; elas estão bastante felizes. Variam apenas quando exercem função adnominal.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/historia/isla-e-bizancio": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "isla-e-bizancio",
+      "updatedAt": "2026-12-07T22:10:15.327Z",
+      "cards": [
+        {
+          "front": "Qual evento marca o início do calendário islâmico e a formação da umma?",
+          "back": "A Hégira, migração de Muhammad de Meca para Yathrib (Medina) em 622, inaugura o calendário islâmico e consolida a comunidade política dos muçulmanos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o resultado da Batalha de Manzicerta (1071) para o Império Bizantino?",
+          "back": "A derrota bizantino frente aos seljúcidas de Alp Arslan abriu a Anatólia à ocupação turca, enfraqueceu o império e levou ao apelo a Urbano II em 1095.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual sistema fiscal-militar otomano concedia direito de arrecadação de impostos em troca de serviço militar?",
+          "back": "O sistema timar concedia ao sipahi o direito de coletar impostos de uma região, obrigando-o a prestar serviço militar com cavalo e equipamento quando convocado.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi a consequência religiosa da conquista de Constantinopla pelos otomanos em 1453?",
+          "back": "O fim do Império Bizantino e a transformação de Hagia Sophia em mesquita, simbolizando a substituição do cristianismo ortodoxo pelo islã na cidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual ramo do xiismo os fatímidas seguiam e qual era sua pretensão ao califado?",
+          "back": "Seguiam o ismailismo, reconheciam descendência de Fátima e Ali e reivindicavam a legitimidade universal do califado contra os abássidas sunitas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o resultado da Batalha de Chaldiran (1514) entre otomanos e safávidas?",
+          "back": "Vitória otomana de Selim I sobre Ismail I, consolidando a fronteira entre o islã sunita otomano e o xiita safávida no Irã e Anatólia oriental.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel do devşirme no Império Otomano?",
+          "back": "O devşirme era o recrutamento forçado de meninos cristãos dos Bálcãs, convertidos ao islã e treinados para formar os janízaros e a burocracia otomana.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi a principal consequência da invasão afegã de 1722 para o Império Safávida?",
+          "back": "O declínio e fim efetivo do domínio safávida, abrindo caminho para as dinastias Afsharida e Qajar no Irã.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/portugues/coesao-e-coerencia": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "coesao-e-coerencia",
+      "updatedAt": "2026-12-07T22:09:46.943Z",
+      "cards": [
+        {
+          "front": "Quais são os sete fatores da textualidade segundo Beaugrande e Dressler?",
+          "back": "Coesão, coerência, intencionalidade, aceitabilidade, situacionalidade, informatividade e intertextualidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Um texto pode ser coeso e incoerente? Dê exemplo.",
+          "back": "Sim. Exemplo: Choveu intensamente; portanto, o triângulo tem três lados. Há coesão superficial, mas não há unidade de sentido.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre pouco e um pouco como operadores argumentativos de Ducrot?",
+          "back": "Pouco orienta negativamente (insuficiência); um pouco orienta positivamente (existência de quantidade favorável).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a direção argumentativa em estruturas adversativas com mas, porém, contudo?",
+          "back": "Prevalece sempre a direção do segundo segmento (q), independentemente do primeiro (p).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é anáfora indireta ou associativa?",
+          "back": "Retomada ancorada em frame cognitivo ou conhecimento de mundo, sem antecedente literal explícito no texto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual pronome relativo usar com substantivo abstrato como área, situação, questão?",
+          "back": "Em que ou na qual. Onde é reservado a locais físicos e constitui erro de regência com substantivos abstratos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais são as três operações de redução de van Dijk e Kintsch para macroproposições?",
+          "back": "Deleção, generalização e construção.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a coesão sequencial?",
+          "back": "Depende de conectores e operadores argumentativos que encadeiam enunciados e orientam a interpretação do texto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é encapsulamento anafórico?",
+          "back": "Condensa um segmento textual inteiro em um sintagma nominal demonstrativo, promovendo recategorização avaliativa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre coesão e coerência?",
+          "back": "Coesão é a articulação explícita na superfície linguística; coerência é a unidade global de sentido construída com contexto e conhecimento de mundo.",
+          "tag": "Conceito"
         }
       ]
     }
