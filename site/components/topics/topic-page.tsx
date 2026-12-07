@@ -10,6 +10,7 @@ import { allTopicsOf, getGroupOf, getSubjectTopics, getTopicOf } from "@/lib/top
 import { yearLabels } from "@/lib/historia";
 import { TopicIcon } from "./topic-icon";
 import { LessonReader } from "./lesson-reader";
+import { compactLessonPages } from "@/lib/lesson-pages";
 import { artLessons } from "@/lib/topics/art-content";
 import { ArtworkFigure } from "./artwork-figure";
 import { statisticsLessons } from "@/lib/topics/statistics-content";
@@ -120,10 +121,21 @@ export async function TopicPage({ slug, topico }: { slug: string; topico: string
   const lesson = biologyLesson ?? physicsLesson ?? chemistryLesson ?? mathLesson ?? geometryLesson ?? philosophyLesson ?? sociologyLesson ?? geographyLesson ?? statisticsLesson ?? artLesson ?? portugueseLesson ?? literatureLesson ?? redacaoLesson ?? englishLesson ?? spanishLesson ?? lifeProjectLesson ?? physicalEducationLesson;
   const works = workAdditions[`${slug}/${topico}`];
   const embeddedCredits: string[] = [];
-  const cleanPages = lesson?.pages.map((page) => page.replace(/^## (?:Créditos e fontes|Fontes e créditos|Referências bibliográficas)\s*\n([\s\S]*?)(?=\n## |$)/gmi, (_, sources: string) => {
-    embeddedCredits.push(sources.trim());
-    return "";
-  }).trim()).filter(Boolean);
+  const cleanPages = lesson
+    ? compactLessonPages(
+        lesson.pages.map((page) =>
+          page
+            .replace(
+              /^## (?:Créditos e fontes|Fontes e créditos|Referências bibliográficas)\s*\n([\s\S]*?)(?=\n## |$)/gmi,
+              (_, sources: string) => {
+                embeddedCredits.push(sources.trim());
+                return "";
+              },
+            )
+            .trim(),
+        ),
+      )
+    : undefined;
   const lessonPages = cleanPages && works ? [...cleanPages, `## Obras relacionadas\n\n${works.blocks.join("\n\n")}`] : cleanPages;
   const lessonCredits = lesson ? [lesson.credits, ...embeddedCredits, ...(works ? works.sources : [])].filter(Boolean).join("\n\n") : undefined;
   const followingSlug = nextTopicSlug(slug, topico);

@@ -15,6 +15,7 @@ const SITE_ROOT = path.resolve(__dirname, "..", "..");
 const TOPICS_ROOT = path.join(SITE_ROOT, "lib", "topics");
 const POLISH_STATE_FILE = path.join(__dirname, "polish-state.json");
 const POLISH_MEMORY_FILE = path.join(__dirname, "polish-memory.md");
+const GAPS_MEMORY_FILE = path.join(__dirname, "gaps-memory.md");
 const FLASHCARDS_FILE = path.join(SITE_ROOT, "lib", "flashcards-data.json");
 const SITE_LOGS_FILE = path.join(SITE_ROOT, "lib", "auto-enrich-logs.json");
 const LAST_RUN_POLISH_FILE = path.join(__dirname, "last-run-polish.json");
@@ -75,16 +76,17 @@ function serializeLessonTsFile(lesson) {
 
 function loadPolishState() {
   if (!fs.existsSync(POLISH_STATE_FILE)) {
-    return { polished: {}, lastRunAt: null };
+    return { polished: {}, gapsFilled: {}, lastRunAt: null };
   }
   try {
     const parsed = JSON.parse(fs.readFileSync(POLISH_STATE_FILE, "utf8"));
     return {
       polished: parsed.polished && typeof parsed.polished === "object" ? parsed.polished : {},
+      gapsFilled: parsed.gapsFilled && typeof parsed.gapsFilled === "object" ? parsed.gapsFilled : {},
       lastRunAt: parsed.lastRunAt ?? null,
     };
   } catch {
-    return { polished: {}, lastRunAt: null };
+    return { polished: {}, gapsFilled: {}, lastRunAt: null };
   }
 }
 
@@ -162,6 +164,12 @@ function discoverAllTargets(filterSubject, filterSlug) {
 function discoverPolishQueue(state, filterSubject, filterSlug) {
   return discoverAllTargets(filterSubject, filterSlug).filter(
     (item) => !state.polished[item.key],
+  );
+}
+
+function discoverGapsQueue(state, filterSubject, filterSlug) {
+  return discoverAllTargets(filterSubject, filterSlug).filter(
+    (item) => !state.gapsFilled[item.key],
   );
 }
 
@@ -605,25 +613,134 @@ async function executePolishForLesson({
   };
 }
 
-function updateSiteLogsForPolish({ target, netCharDelta, pagesPolished, flashcardsCount, model, nowIso }) {
+function extractH2Titles(markdown) {
+  return [...String(markdown || "").matchAll(/^##\s+(.+)$/gm)].map((m) => m[1].trim());
+}
+
+/**
+ * Fase 3B — Caçador de Lacunas Canônicas (Nemotron #2):
+ * Audita a aula inteira e adiciona 1 página complementar de glossário/conceitos
+ * canônicos de Ensino Médio e vestibular ainda ausentes (ex.: fiordes/falésias,
+ * síndromes, fenômenos clássicos, autores/leis essenciais), sem duplicar seções.
+ */
+async function executeGapsForLesson({
+  target,
+  apiKey,
+  baseUrl,
+  model,
+  robotLabel = "Nemotron 2 · Caçador de Lacunas (Fase 3B)",
+}) {
+  const originalRaw = fs.readFileSync(target.filePath, "utf8");
+  const lesson = parseLessonTsFile(target.filePath);
+  const systemPrompt = loadPromptFile(GAPS_MEMORY_FILE);
+  const inventory = buildExistingInventory(lesson.pages);
+
+  const userPrompt = [
+    `Matéria: ${target.subject} (área: ${target.areaId})`,
+    `Tópico (slug): ${target.slug}`,
+    `Quantidade atual de páginas: ${lesson.pages.length} (${target.totalChars} caracteres)`,
+    ``,
+    `INVENTÁRIO COMPLETO DO QUE JÁ EXISTE NESTA AULA (NÃO REPITA ESTES TÓPICOS):`,
+    inventory.slice(0, 7500),
+    ``,
+    `TAREFA:`,
+    `Identifique de 4 a 8 conceitos canônicos clássicos de Ensino Médio, ENEM, UFPR, UEM, UEL ou FUVEST pertencentes a "${target.slug}" (${target.subject}) que AINDA ESTEJAM FALTANDO ou citados apenas de passagem sem explicação completa.`,
+    `Redija UMA única página complementar em Markdown limpo (entre 4.200 e 10.500 caracteres) contendo:`,
+    `- 3 a 5 seções ## (e ### se necessário) explicando claramente cada lacuna canônica para que até um aluno iniciante compreenda;`,
+    `- 1 tabela comparativa/glossário em Markdown (| ... |);`,
+    `- 1 lista numerada (1. ...) com exemplos aplicados ou questões resolvidas passo a passo sobre esses conceitos.`,
+    `Retorne APENAS o Markdown puro da nova página.`,
+  ].join("\n");
+
+  console.log(`[auto-polish] [${robotLabel}] Auditando lacunas em ${target.subject} / ${target.slug}...`);
+
+  const rawMd = await callChatCompletion({
+    baseUrl,
+    apiKey,
+    model,
+    systemPrompt,
+    userPrompt,
+    temperature: 0.3,
+    maxTokens: 12288,
+  });
+
+  const cleanPage = sanitizeMarkdown(rawMd);
+  const check = validateNewPage(cleanPage, {
+    minChars: 2800,
+    maxChars: 13500,
+    requireOrderedList: true,
+    existingPages: lesson.pages,
+  });
+
+  if (!check.ok) {
+    throw new Error(`Validação Fase 3B rejeitou página de lacunas: ${check.errors.join(" | ")}`);
+  }
+
+  const chapterTitles = extractH2Titles(cleanPage);
+  const updatedLesson = {
+    credits: lesson.credits,
+    pages: [...lesson.pages, cleanPage],
+  };
+
+  fs.writeFileSync(target.filePath, serializeLessonTsFile(updatedLesson), "utf8");
+  const nowIso = new Date().toISOString();
+
+  console.log(
+    `[auto-polish] [${robotLabel}] ✓ ${target.key} enriquecida com +1 página de lacunas (+${cleanPage.length} chars, ${chapterTitles.length} seções ##).`,
+  );
+
+  return {
+    kind: "gaps",
+    phase: 4,
+    robotLabel,
+    target,
+    originalRaw,
+    tsModified: true,
+    pagesChecked: lesson.pages.length,
+    pagesPolished: 1,
+    pagesKeptOriginal: 0,
+    netCharDelta: cleanPage.length,
+    h2Count: chapterTitles.length,
+    chapterTitles,
+    cards: [],
+    model,
+    nowIso,
+  };
+}
+
+function updateSiteLogsForPolish({
+  target,
+  phase = 3,
+  netCharDelta,
+  pagesPolished,
+  flashcardsCount = 0,
+  h2Count = 0,
+  chapterTitles = [],
+  robotLabel = "",
+  model,
+  nowIso,
+}) {
   try {
     const logs = fs.existsSync(SITE_LOGS_FILE)
       ? JSON.parse(fs.readFileSync(SITE_LOGS_FILE, "utf8"))
       : {
-          schedule: "Revisão Editorial e Flashcards (Fase 3A)",
+          schedule: "2× Nemotron em paralelo · Fase 3A (Revisão + Flashcards) + Fase 3B (Caçador de Lacunas)",
           excludedSubjects: ["Inglês", "Espanhol", "Matemática Financeira", "Projeto de Vida"],
           totalQueueTarget: 243,
           lastRunAt: null,
           entries: [],
         };
 
+    logs.schedule =
+      "2× Nemotron em paralelo · Fase 3A (Revisão + Flashcards) + Fase 3B (Caçador de Lacunas) · a cada 15 min";
     logs.lastRunAt = nowIso;
     if (!Array.isArray(logs.entries)) logs.entries = [];
 
     const href = `/${target.areaId}/${target.subjectSlug}/${target.slug}/`;
+    const suffix = phase === 4 ? "p3b" : "p3";
     logs.entries.push({
-      id: `${target.key}-p3-${nowIso}`,
-      phase: 3,
+      id: `${target.key}-${suffix}-${nowIso}`,
+      phase,
       subject: target.subject,
       areaId: target.areaId,
       slug: target.slug,
@@ -632,6 +749,10 @@ function updateSiteLogsForPolish({ target, netCharDelta, pagesPolished, flashcar
       addedChars: netCharDelta,
       pagesPolished,
       flashcardsCount,
+      h2Count,
+      chaptersAdded: phase === 4 ? 1 : 0,
+      chapterTitles: chapterTitles.length > 0 ? chapterTitles : undefined,
+      robotLabel: robotLabel || undefined,
       model,
       enrichedAt: nowIso,
     });
@@ -652,31 +773,41 @@ function persistPolishBatchResults({ state, results, skipBuild }) {
     : null;
 
   const flashcardsStore = loadFlashcardsStore();
+  let flashcardsChanged = false;
   for (const res of results) {
-    flashcardsStore.decks[res.target.deckKey] = {
-      subject: res.target.subject,
-      areaId: res.target.areaId,
-      subjectSlug: res.target.subjectSlug,
-      slug: res.target.slug,
-      updatedAt: res.nowIso,
-      cards: res.cards,
-    };
-    flashcardsStore.updatedAt = res.nowIso;
+    if (res.kind !== "gaps" && Array.isArray(res.cards) && res.cards.length > 0) {
+      flashcardsStore.decks[res.target.deckKey] = {
+        subject: res.target.subject,
+        areaId: res.target.areaId,
+        subjectSlug: res.target.subjectSlug,
+        slug: res.target.slug,
+        updatedAt: res.nowIso,
+        cards: res.cards,
+      };
+      flashcardsStore.updatedAt = res.nowIso;
+      flashcardsChanged = true;
+    }
 
     updateSiteLogsForPolish({
       target: res.target,
+      phase: res.kind === "gaps" ? 4 : 3,
       netCharDelta: res.netCharDelta,
       pagesPolished: res.pagesPolished,
-      flashcardsCount: res.cards.length,
+      flashcardsCount: res.kind === "gaps" ? 0 : res.cards.length,
+      h2Count: res.h2Count || 0,
+      chapterTitles: res.chapterTitles || [],
+      robotLabel: res.robotLabel || "",
       model: res.model,
       nowIso: res.nowIso,
     });
   }
-  saveFlashcardsStore(flashcardsStore);
+  if (flashcardsChanged) {
+    saveFlashcardsStore(flashcardsStore);
+  }
 
   if (!skipBuild) {
     try {
-      console.log("[auto-polish] Executando npm run build (validando páginas revisadas + flashcards + logs)...");
+      console.log("[auto-polish] Executando npm run build (validando páginas revisadas + lacunas + flashcards + logs)...");
       const npmCmd = process.platform === "win32" ? "npm.cmd" : "npm";
       execSync(`${npmCmd} run build`, { cwd: SITE_ROOT, stdio: "inherit" });
     } catch (err) {
@@ -700,22 +831,35 @@ function persistPolishBatchResults({ state, results, skipBuild }) {
 
   const summaries = [];
   for (const res of results) {
-    state.polished[res.target.key] = {
-      subject: res.target.subject,
-      slug: res.target.slug,
-      deckKey: res.target.deckKey,
-      pagesChecked: res.pagesChecked,
-      pagesPolished: res.pagesPolished,
-      pagesKeptOriginal: res.pagesKeptOriginal,
-      netCharDelta: res.netCharDelta,
-      flashcardsCount: res.cards.length,
-      model: res.model,
-      polishedAt: res.nowIso,
-    };
+    if (res.kind === "gaps") {
+      state.gapsFilled[res.target.key] = {
+        subject: res.target.subject,
+        slug: res.target.slug,
+        addedChars: res.netCharDelta,
+        h2Count: res.h2Count || 0,
+        chapterTitles: res.chapterTitles || [],
+        model: res.model,
+        filledAt: res.nowIso,
+      };
+    } else {
+      state.polished[res.target.key] = {
+        subject: res.target.subject,
+        slug: res.target.slug,
+        deckKey: res.target.deckKey,
+        pagesChecked: res.pagesChecked,
+        pagesPolished: res.pagesPolished,
+        pagesKeptOriginal: res.pagesKeptOriginal,
+        netCharDelta: res.netCharDelta,
+        flashcardsCount: res.cards.length,
+        model: res.model,
+        polishedAt: res.nowIso,
+      };
+    }
     state.lastRunAt = res.nowIso;
 
     summaries.push({
-      phase: 3,
+      phase: res.kind === "gaps" ? 4 : 3,
+      kind: res.kind === "gaps" ? "gaps" : "polish",
       robotLabel: res.robotLabel,
       key: res.target.key,
       deckKey: res.target.deckKey,
@@ -725,7 +869,8 @@ function persistPolishBatchResults({ state, results, skipBuild }) {
       pagesChecked: res.pagesChecked,
       pagesPolished: res.pagesPolished,
       netCharDelta: res.netCharDelta,
-      flashcardsCount: res.cards.length,
+      flashcardsCount: res.kind === "gaps" ? 0 : res.cards.length,
+      chapterTitles: res.chapterTitles || [],
       model: res.model,
       polishedAt: res.nowIso,
     });
@@ -759,17 +904,21 @@ async function main() {
 
   const state = loadPolishState();
   const baseUrl = process.env.AI_BASE_URL || "https://integrate.api.nvidia.com/v1";
-  const queue = discoverPolishQueue(state, filterSubject, filterSlug);
+  const polishQueue = discoverPolishQueue(state, filterSubject, filterSlug);
+  const gapsQueue = discoverGapsQueue(state, filterSubject, filterSlug);
 
-  if (queue.length === 0) {
+  if (polishQueue.length === 0 && gapsQueue.length === 0) {
     console.log(
-      "[auto-polish] Todas as aulas elegíveis já foram revisadas na Fase 3A! Nenhuma aula pendente.",
+      "[auto-polish] Todas as aulas elegíveis já concluíram Fase 3A (Revisão + Flashcards) e Fase 3B (Caçador de Lacunas)!",
     );
     return;
   }
 
   // =========================================================================
-  // MODO PARALELO (--dual): Robô 1 (frente) + Robô 2 (verso), estritamente disjuntos
+  // MODO PARALELO (--dual):
+  //   - Nemotron 1 (AI_API_KEY): Fase 3A (Revisão Técnico-Ortográfica + Flashcards)
+  //   - Nemotron 2 (AI_API_KEY_ENCYCLOPEDIA): Fase 3B (Caçador de Lacunas Canônicas)
+  //   Sempre em arquivos estritamente disjuntos (zero conflitos!).
   // =========================================================================
   if (dualMode) {
     const apiKey1 = process.env.AI_API_KEY || process.env.NVIDIA_API_KEY || "";
@@ -778,26 +927,29 @@ async function main() {
     const model2 = process.env.AI_MODEL_ENCYCLOPEDIA || model1;
 
     const tasks = [];
-    const frontTarget = queue[0];
-    if (dryRun || apiKey1) {
+    const polishTarget = polishQueue[0] ?? null;
+    if (polishTarget && (dryRun || apiKey1)) {
       tasks.push({
-        robotLabel: "Revisor 1 (Frente)",
-        target: frontTarget,
+        kind: "polish",
+        robotLabel: "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+        target: polishTarget,
         apiKey: apiKey1,
         model: model1,
       });
     }
 
-    if (queue.length >= 2) {
-      const backTarget = queue[queue.length - 1];
-      if (backTarget.key !== frontTarget.key && (dryRun || apiKey2)) {
-        tasks.push({
-          robotLabel: "Revisor 2 (Verso)",
-          target: backTarget,
-          apiKey: apiKey2,
-          model: model2,
-        });
-      }
+    // Nemotron 2 escolhe a próxima aula pendente na fila de lacunas (Fase 3B)
+    // garantindo que seja um arquivo DIFERENTE do alvo do Nemotron 1!
+    const gapsTarget =
+      gapsQueue.find((item) => !polishTarget || item.key !== polishTarget.key) ?? null;
+    if (gapsTarget && (dryRun || apiKey2)) {
+      tasks.push({
+        kind: "gaps",
+        robotLabel: "Nemotron 2 · Caçador de Lacunas (Fase 3B)",
+        target: gapsTarget,
+        apiKey: apiKey2,
+        model: model2,
+      });
     }
 
     if (tasks.length === 0) {
@@ -807,11 +959,11 @@ async function main() {
     }
 
     console.log(
-      `[auto-polish] [Modo Dual · Fase 3A] Pendentes: ${queue.length} | Pausa anti-429: ${Math.round(pacingMs / 1000)}s`,
+      `[auto-polish] [Modo Dual · 2× Nemotron] Pendentes Fase 3A: ${polishQueue.length} | Pendentes Fase 3B (Lacunas): ${gapsQueue.length} | Pausa anti-429: ${Math.round(pacingMs / 1000)}s`,
     );
     for (const t of tasks) {
       console.log(
-        `  -> ${t.robotLabel}: ${t.target.subject} / ${t.target.slug} (deck: ${t.target.deckKey}, ${t.target.pageCount} págs, ${t.target.totalChars} chars)`,
+        `  -> ${t.robotLabel}: ${t.target.subject} / ${t.target.slug} (${t.target.pageCount} págs, ${t.target.totalChars} chars)`,
       );
     }
 
@@ -822,14 +974,22 @@ async function main() {
 
     const settled = await Promise.allSettled(
       tasks.map((t) =>
-        executePolishForLesson({
-          target: t.target,
-          apiKey: t.apiKey,
-          baseUrl,
-          model: t.model,
-          pacingMs,
-          robotLabel: t.robotLabel,
-        }),
+        t.kind === "gaps"
+          ? executeGapsForLesson({
+              target: t.target,
+              apiKey: t.apiKey,
+              baseUrl,
+              model: t.model,
+              robotLabel: t.robotLabel,
+            })
+          : executePolishForLesson({
+              target: t.target,
+              apiKey: t.apiKey,
+              baseUrl,
+              model: t.model,
+              pacingMs,
+              robotLabel: t.robotLabel,
+            }),
       ),
     );
 
@@ -856,6 +1016,11 @@ async function main() {
   // =========================================================================
   // MODO INDIVIDUAL
   // =========================================================================
+  const queue = polishQueue;
+  if (queue.length === 0) {
+    console.log("[auto-polish] Nenhuma aula pendente na Fase 3A.");
+    return;
+  }
   const target = queue[0];
   console.log(
     `[auto-polish] Fase 3A (Individual) | Pendentes: ${queue.length} | Pausa anti-429: ${Math.round(pacingMs / 1000)}s`,

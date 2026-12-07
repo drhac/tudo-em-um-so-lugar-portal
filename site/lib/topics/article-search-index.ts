@@ -26,6 +26,7 @@ import { physicalEducationLessons } from "@/lib/topics/physical-education-conten
 import { literatureWorks } from "@/lib/topics/literature-works";
 import { workAdditions } from "@/lib/topics/work-additions";
 import { historyWorkAdditions } from "@/lib/topics/history-work-additions";
+import { compactLessonPages } from "@/lib/lesson-pages";
 
 type Lesson = { pages: readonly string[]; credits?: string };
 export type ArticleSearchHit = {
@@ -89,7 +90,7 @@ for (const [subject, lessons] of Object.entries(lessonsBySubject)) {
   const names = new Map(info.groups.flatMap((group) => group.topics.map((topic) => [topic.slug, topic.name] as const)));
   for (const [slug, lesson] of Object.entries(lessons)) {
     const additions = workAdditions[`${subject}/${slug}`]?.blocks.join("\n\n") ?? "";
-    const pages = lesson.pages.map(stripCredits);
+    const pages = compactLessonPages(lesson.pages.map(stripCredits));
     if (additions) pages.push(`## Obras relacionadas\n\n${additions}`);
     pages.forEach((page, pageIndex) => records.push(...sectionRecords(subject, slug, names.get(slug) ?? slug, page, pageIndex, `/${info.area}/${subject}`)));
   }
@@ -98,7 +99,16 @@ for (const [subject, lessons] of Object.entries(lessonsBySubject)) {
 const historyNames = new Map(historyGroups.flatMap((group) => group.topics.map((topic) => [topic.slug, topic.name] as const)));
 for (const [slug, lesson] of Object.entries(historyLessons)) {
   const name = historyNames.get(slug) ?? slug;
-  const pages = lesson.pages.map((page) => page.replace(/^## (?:Créditos|Créditos e fontes|Fontes e créditos|Referências bibliográficas)\s*\n([\s\S]*?)(?=\n## |$)/gmi, "").trim());
+  const pages = compactLessonPages(
+    lesson.pages.map((page) =>
+      page
+        .replace(
+          /^## (?:Créditos|Créditos e fontes|Fontes e créditos|Referências bibliográficas)\s*\n([\s\S]*?)(?=\n## |$)/gmi,
+          "",
+        )
+        .trim(),
+    ),
+  );
   const addition = historyWorkAdditions[slug]?.page;
   if (addition) pages.push(addition);
   pages.forEach((page, pageIndex) => records.push(...sectionRecords("historia", slug, name, page, pageIndex, "/humanas/historia")));

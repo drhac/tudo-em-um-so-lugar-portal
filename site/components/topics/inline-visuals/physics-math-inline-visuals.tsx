@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import { Pause, Play, RotateCcw } from "lucide-react";
+import { Flame, Pause, Play, RotateCcw, Snowflake } from "lucide-react";
 
 interface InlineVisualProps {
   className?: string;
@@ -147,7 +147,7 @@ export function PhotoelectricEffectInlineVisual({
   const [metalId, setMetalId] = useState<MetalSpec["id"]>("cs");
   // Slider vai de 0 (700 nm - Vermelho, menor energia) até 460 (240 nm - UV, maior energia)
   const [energySlider, setEnergySlider] = useState<number>(280); // 420 nm (Violeta)
-  const [playing, setPlaying] = useState<boolean>(true);
+  const [playing, setPlaying] = useState<boolean>(false);
 
   useEffect(() => {
     if (reducedMotion) setPlaying(false);
@@ -689,7 +689,7 @@ export function NewtonInclinedPlaneInlineVisual({
   const [angleDeg, setAngleDeg] = useState<number>(30);
   const [massKg, setMassKg] = useState<number>(4);
   const [mu, setMu] = useState<number>(0.25);
-  const [playing, setPlaying] = useState<boolean>(true);
+  const [playing, setPlaying] = useState<boolean>(false);
 
   useEffect(() => {
     if (reducedMotion) setPlaying(false);
@@ -1442,7 +1442,7 @@ export function ThermodynamicsPvInlineVisual({
   const reducedMotion = usePrefersReducedMotion();
 
   const [mode, setMode] = useState<ThermoMode>("isotermica");
-  const [playing, setPlaying] = useState<boolean>(true);
+  const [playing, setPlaying] = useState<boolean>(false);
   const [manualProgress, setManualProgress] = useState<number>(0.72);
 
   useEffect(() => {
@@ -2815,5 +2815,928 @@ function ParameterSlider({
         className="mt-1.5 h-2 w-full cursor-pointer accent-[#0EA5E9] focus-visible:shadow-focus"
       />
     </div>
+  );
+}
+
+/* ============================================================================
+ * 5. MÁQUINAS TÉRMICAS, CICLO DE CARNOT E 2ª LEI (HeatEngineCarnotInlineVisual)
+ *    Motor Térmico (Kelvin-Planck) vs. Refrigerador / Bomba de Calor (Clausius)
+ * ========================================================================== */
+
+type HeatMachineMode = "engine" | "refrigerator";
+
+export function HeatEngineCarnotInlineVisual({
+  className = "",
+}: {
+  className?: string;
+}): ReactNode {
+  const uid = useId().replace(/:/g, "");
+  const reducedMotion = usePrefersReducedMotion();
+
+  const [mode, setMode] = useState<HeatMachineMode>("engine");
+  const [th, setTh] = useState<number>(600); // K (400..900)
+  const [tc, setTc] = useState<number>(300); // K (200..380, sempre < Th)
+  const [playing, setPlaying] = useState<boolean>(false);
+
+  useEffect(() => {
+    if (reducedMotion) setPlaying(false);
+  }, [reducedMotion]);
+
+  const timeSec = useAnimationClock(playing);
+
+  // Garantia rigorosa de Tc < Th
+  const safeTc = Math.min(tc, th - 20);
+  const deltaT = th - safeTc;
+  const thC = th - 273;
+  const tcC = safeTc - 273;
+
+  // Grandezas termodinâmicas
+  const etaCarnot = 1 - safeTc / th; // rendimento máximo teórico (0..1)
+  const etaReal = etaCarnot * 0.62; // rendimento típico realista (< Carnot)
+
+  const copRef = safeTc / deltaT; // COP do refrigerador ideal (Qc / W)
+  const copPump = th / deltaT; // COP da bomba de calor ideal (Qh / W = COP_ref + 1)
+
+  const isEngine = mode === "engine";
+
+  // Fluxos energéticos por ciclo (em Joules) conservando Qh = W + Qc
+  const qh = isEngine ? 1000 : Math.round(200 * copPump);
+  const work = isEngine ? Math.round(qh * etaCarnot) : 200;
+  const qc = Math.max(1, qh - work);
+
+  // Comparação realista para motor (com irreversibilidades: ΔS_univ > 0)
+  const workReal = Math.round(1000 * etaReal);
+  const qcReal = 1000 - workReal;
+  const deltaSReal = qcReal / safeTc - 1000 / th; // J/K > 0
+
+  // Larguras proporcionais dos canais Sankey
+  const wFrac = work / qh;
+  const cFrac = qc / qh;
+  const qhBandW = 46;
+  const qcBandW = Math.max(14, Math.min(42, qhBandW * cFrac));
+  const wBandH = Math.max(14, Math.min(42, qhBandW * wFrac));
+
+  // Coordenadas do diagrama Sankey (lado direito do SVG 660x360)
+  const sankeyCx = 382;
+  const sankeyCy = 180;
+  const cycleR = 46;
+  const hotBottomY = 68;
+  const coldTopY = 292;
+  const workBoxLeftX = 526;
+
+  // Movimento suave do pistão interno e pacotes de energia
+  const pistonOffset = Math.sin(timeSec * 3.4 * (isEngine ? 1 : -1)) * 9;
+  const packetPhases = [0.18, 0.52, 0.84];
+
+  // Mini diagrama P × V do Ciclo de Carnot (lado esquerdo do SVG)
+  const carnotLoop = useMemo(() => {
+    const hotLevel = (th - 400) / 500; // 0..1
+    const coldLevel = (safeTc - 200) / 180; // 0..1
+
+    // 4 vértices esquemáticos do ciclo de Carnot no espaço (x: 42..196, y: 54..210)
+    const p1 = { x: 64, y: 92 - hotLevel * 28 };
+    const p2 = { x: 146, y: 120 - hotLevel * 24 };
+    const p3 = { x: 184, y: 194 - coldLevel * 20 };
+    const p4 = { x: 96, y: 170 - coldLevel * 22 };
+
+    const sampleQuad = (
+      a: { x: number; y: number },
+      c: { x: number; y: number },
+      b: { x: number; y: number },
+      t: number
+    ) => {
+      const mt = 1 - t;
+      return {
+        x: mt * mt * a.x + 2 * mt * t * c.x + t * t * b.x,
+        y: mt * mt * a.y + 2 * mt * t * c.y + t * t * b.y,
+      };
+    };
+
+    const c12 = { x: (p1.x + p2.x) / 2 - 8, y: (p1.y + p2.y) / 2 + 10 };
+    const c23 = { x: (p2.x + p3.x) / 2 - 10, y: (p2.y + p3.y) / 2 + 6 };
+    const c34 = { x: (p3.x + p4.x) / 2 - 6, y: (p3.y + p4.y) / 2 + 12 };
+    const c41 = { x: (p4.x + p1.x) / 2 - 10, y: (p4.y + p1.y) / 2 + 4 };
+
+    const fillPath = `M ${p1.x} ${p1.y} Q ${c12.x} ${c12.y} ${p2.x} ${p2.y} Q ${c23.x} ${c23.y} ${p3.x} ${p3.y} Q ${c34.x} ${c34.y} ${p4.x} ${p4.y} Q ${c41.x} ${c41.y} ${p1.x} ${p1.y} Z`;
+    const hotPath = `M ${p1.x} ${p1.y} Q ${c12.x} ${c12.y} ${p2.x} ${p2.y}`;
+    const adExpPath = `M ${p2.x} ${p2.y} Q ${c23.x} ${c23.y} ${p3.x} ${p3.y}`;
+    const coldPath = `M ${p3.x} ${p3.y} Q ${c34.x} ${c34.y} ${p4.x} ${p4.y}`;
+    const adCompPath = `M ${p4.x} ${p4.y} Q ${c41.x} ${c41.y} ${p1.x} ${p1.y}`;
+
+    const pointAt = (uRaw: number) => {
+      const u = ((uRaw % 1) + 1) % 1;
+      const seg = u * 4;
+      if (seg < 1) return sampleQuad(p1, c12, p2, seg);
+      if (seg < 2) return sampleQuad(p2, c23, p3, seg - 1);
+      if (seg < 3) return sampleQuad(p3, c34, p4, seg - 2);
+      return sampleQuad(p4, c41, p1, seg - 3);
+    };
+
+    const centerX = (p1.x + p2.x + p3.x + p4.x) / 4;
+    const centerY = (p1.y + p2.y + p3.y + p4.y) / 4;
+
+    return { fillPath, hotPath, adExpPath, coldPath, adCompPath, pointAt, centerX, centerY, p1, p3 };
+  }, [th, safeTc]);
+
+  const carnotPhase = isEngine ? 0.14 + timeSec * 0.22 : 0.86 - timeSec * 0.22;
+  const carnotDot = carnotLoop.pointAt(carnotPhase);
+
+  const ariaDescription = isEngine
+    ? `Diagrama de Sankey e ciclo de Carnot de uma máquina térmica operando entre fonte quente a ${th} K e fonte fria a ${safeTc} K. Rendimento máximo de Carnot ${formatBR(etaCarnot * 100, 1)}%, rendimento realista ${formatBR(etaReal * 100, 1)}%. Absorve ${qh} J da fonte quente, realiza ${work} J de trabalho útil e rejeita ${qc} J para a fonte fria.`
+    : `Diagrama de Sankey e ciclo inverso de Carnot de um refrigerador ou bomba de calor operando entre fonte fria a ${safeTc} K e fonte quente a ${th} K. Trabalho externo ${work} J retira ${qc} J da fonte fria e libera ${qh} J na fonte quente. COP de refrigerador ${formatBR(copRef, 2)} e COP de bomba de calor ${formatBR(copPump, 2)}.`;
+
+  return (
+    <section
+      aria-label="Simulador interativo de Máquinas Térmicas, Refrigeradores e Ciclo de Carnot"
+      className={`my-6 rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card ${className}`}
+    >
+      {/* Cabeçalho */}
+      <div className="flex flex-wrap items-start justify-between gap-3 border-b border-line pb-3.5">
+        <div>
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#FDE68A]">
+            Termodinâmica · 2ª Lei &amp; Carnot
+          </span>
+          <h3 className="mt-1.5 text-base sm:text-lg font-semibold text-text">
+            {isEngine ? (
+              <>
+                Máquina Térmica e Limite de Carnot:{" "}
+                <span className="font-mono text-[#BAE6FD]">
+                  η<sub>Carnot</sub> = 1 − T<sub>c</sub>/T<sub>h</sub>
+                </span>
+              </>
+            ) : (
+              <>
+                Refrigerador e Bomba de Calor:{" "}
+                <span className="font-mono text-[#BAE6FD]">
+                  COP = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>)
+                </span>
+              </>
+            )}
+          </h3>
+          <p className="mt-0.5 text-xs sm:text-sm text-text-soft">
+            Alterne o sentido do ciclo e ajuste as temperaturas absolutas (em Kelvin) das fontes quente e fria.
+          </p>
+        </div>
+
+        <button
+          type="button"
+          onClick={() => setPlaying((p) => !p)}
+          aria-pressed={playing}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-medium text-text hover:border-line-strong focus-visible:shadow-focus"
+        >
+          {playing ? (
+            <Pause className="h-3.5 w-3.5" aria-hidden="true" />
+          ) : (
+            <Play className="h-3.5 w-3.5" aria-hidden="true" />
+          )}
+          {playing ? "Pausar" : "Animar"}
+        </button>
+      </div>
+
+      {/* Seletor de Modo: Motor vs Refrigerador / Bomba de Calor */}
+      <div
+        role="tablist"
+        aria-label="Selecionar modo da máquina térmica"
+        className="mt-4 flex flex-wrap gap-2"
+      >
+        <button
+          type="button"
+          role="tab"
+          aria-selected={isEngine}
+          onClick={() => setMode("engine")}
+          className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition focus-visible:shadow-focus ${
+            isEngine
+              ? "border-[#F59E0B] bg-[#F59E0B]/15 text-[#FDE68A]"
+              : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
+          }`}
+        >
+          <Flame className="h-3.5 w-3.5" aria-hidden="true" />
+          Máquina Térmica (Motor)
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={!isEngine}
+          onClick={() => setMode("refrigerator")}
+          className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition focus-visible:shadow-focus ${
+            !isEngine
+              ? "border-[#38BDF8] bg-[#38BDF8]/15 text-[#BAE6FD]"
+              : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
+          }`}
+        >
+          <Snowflake className="h-3.5 w-3.5" aria-hidden="true" />
+          Refrigerador / Bomba de Calor
+        </button>
+      </div>
+
+      {/* Sliders das Fontes Térmicas */}
+      <div className="mt-3.5 grid gap-3 sm:grid-cols-2">
+        <div className="rounded-xl border border-line bg-surface-2 px-3.5 py-2.5">
+          <div className="flex items-center justify-between text-xs">
+            <label htmlFor={`${uid}-th`} className="font-semibold text-text-soft">
+              Fonte Quente (T<sub>h</sub>)
+            </label>
+            <span className="font-mono font-semibold text-[#FDE68A]">
+              {th} K <span className="text-[11px] text-text-muted">({thC} °C)</span>
+            </span>
+          </div>
+          <input
+            id={`${uid}-th`}
+            type="range"
+            min={400}
+            max={900}
+            step={10}
+            value={th}
+            onChange={(e) => {
+              const nextTh = Number(e.target.value);
+              setTh(nextTh);
+              if (tc >= nextTh - 20) setTc(Math.max(200, nextTh - 20));
+            }}
+            aria-valuetext={`${th} kelvins, equivalente a ${thC} graus Celsius`}
+            className="mt-2 h-2 w-full cursor-pointer accent-[#F59E0B] focus-visible:shadow-focus"
+          />
+          <div className="mt-1 flex justify-between text-[10px] text-text-muted">
+            <span>400 K (127 °C)</span>
+            <span>ΔT = {deltaT} K</span>
+            <span>900 K (627 °C)</span>
+          </div>
+        </div>
+
+        <div className="rounded-xl border border-line bg-surface-2 px-3.5 py-2.5">
+          <div className="flex items-center justify-between text-xs">
+            <label htmlFor={`${uid}-tc`} className="font-semibold text-text-soft">
+              Fonte Fria (T<sub>c</sub>)
+            </label>
+            <span className="font-mono font-semibold text-[#BAE6FD]">
+              {safeTc} K <span className="text-[11px] text-text-muted">({tcC} °C)</span>
+            </span>
+          </div>
+          <input
+            id={`${uid}-tc`}
+            type="range"
+            min={200}
+            max={380}
+            step={10}
+            value={safeTc}
+            onChange={(e) => {
+              const nextTc = Math.min(Number(e.target.value), th - 20);
+              setTc(nextTc);
+            }}
+            aria-valuetext={`${safeTc} kelvins, equivalente a ${tcC} graus Celsius`}
+            className="mt-2 h-2 w-full cursor-pointer accent-[#38BDF8] focus-visible:shadow-focus"
+          />
+          <div className="mt-1 flex justify-between text-[10px] text-text-muted">
+            <span>200 K (−73 °C)</span>
+            <span>Sempre T_c &lt; T_h</span>
+            <span>380 K (107 °C)</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Ilustração SVG: Ciclo de Carnot (Esq.) + Diagrama Sankey Animado (Dir.) */}
+      <div className="mt-4 overflow-hidden rounded-xl border border-line bg-[#0B0D12] p-2">
+        <svg
+          viewBox="0 0 660 360"
+          role="img"
+          aria-label={ariaDescription}
+          className="h-auto w-full select-none"
+        >
+          <defs>
+            <linearGradient id={`${uid}-hot-box`} x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#7C2D12" />
+              <stop offset="50%" stopColor="#B91C1C" stopOpacity="0.82" />
+              <stop offset="100%" stopColor="#9A3412" />
+            </linearGradient>
+            <linearGradient id={`${uid}-cold-box`} x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#0C4A6E" />
+              <stop offset="50%" stopColor="#0369A1" stopOpacity="0.82" />
+              <stop offset="100%" stopColor="#164E63" />
+            </linearGradient>
+            <linearGradient id={`${uid}-qh-flow`} x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stopColor="#EF4444" stopOpacity="0.52" />
+              <stop offset="100%" stopColor="#F59E0B" stopOpacity="0.28" />
+            </linearGradient>
+            <linearGradient id={`${uid}-qc-flow`} x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.32" />
+              <stop offset="100%" stopColor="#0284C7" stopOpacity="0.54" />
+            </linearGradient>
+            <linearGradient id={`${uid}-w-flow`} x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor={isEngine ? "#10B981" : "#A78BFA"} stopOpacity="0.34" />
+              <stop offset="100%" stopColor={isEngine ? "#34D399" : "#C084FC"} stopOpacity="0.55" />
+            </linearGradient>
+            <filter id={`${uid}-carnot-glow`} x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="3" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          {/* === COLUNA ESQUERDA: MINI CICLO DE CARNOT (P × V) === */}
+          <rect
+            x="14"
+            y="14"
+            width="212"
+            height="332"
+            rx="12"
+            fill="#12151C"
+            stroke="#262B36"
+            strokeWidth="1.2"
+          />
+          <text x="120" y="35" textAnchor="middle" fill="#F2F4F8" fontSize="11.5" fontWeight="700">
+            Ciclo Ideal de Carnot (P × V)
+          </text>
+          <text
+            x="120"
+            y="49"
+            textAnchor="middle"
+            fill={isEngine ? "#FDE68A" : "#BAE6FD"}
+            fontSize="9.8"
+            fontWeight="600"
+          >
+            {isEngine ? "Sentido horário (W > 0)" : "Sentido anti-horário (W entra)"}
+          </text>
+
+          {/* Eixos P e V */}
+          <line x1="38" y1="216" x2="206" y2="216" stroke="#6B7484" strokeWidth="1.5" />
+          <line x1="38" y1="216" x2="38" y2="62" stroke="#6B7484" strokeWidth="1.5" />
+          <text x="34" y="68" textAnchor="end" fill="#CBD5E1" fontSize="9.5" fontWeight="700">
+            P
+          </text>
+          <text x="206" y="229" textAnchor="end" fill="#CBD5E1" fontSize="9.5" fontWeight="700">
+            V
+          </text>
+
+          {/* Área interna do ciclo = Trabalho W */}
+          <path
+            d={carnotLoop.fillPath}
+            fill={isEngine ? "#10B981" : "#A78BFA"}
+            fillOpacity="0.18"
+          />
+          {/* 2 Isotermas + 2 Adiabáticas */}
+          <path d={carnotLoop.hotPath} fill="none" stroke="#F97316" strokeWidth="2.6" strokeLinecap="round" />
+          <path d={carnotLoop.adExpPath} fill="none" stroke="#C084FC" strokeWidth="2.2" strokeDasharray="4 2" />
+          <path d={carnotLoop.coldPath} fill="none" stroke="#38BDF8" strokeWidth="2.6" strokeLinecap="round" />
+          <path d={carnotLoop.adCompPath} fill="none" stroke="#C084FC" strokeWidth="2.2" strokeDasharray="4 2" />
+
+          {/* Rótulos das isotermas */}
+          <text x={carnotLoop.p1.x + 28} y={carnotLoop.p1.y - 6} fill="#FDBA74" fontSize="9.5" fontWeight="700">
+            T_h = {th} K
+          </text>
+          <text x={carnotLoop.p3.x - 50} y={carnotLoop.p3.y + 15} fill="#7DD3FC" fontSize="9.5" fontWeight="700">
+            T_c = {safeTc} K
+          </text>
+
+          {/* Indicador central de sentido e trabalho */}
+          <text
+            x={carnotLoop.centerX}
+            y={carnotLoop.centerY + 4}
+            textAnchor="middle"
+            fill={isEngine ? "#A7F3D0" : "#DDD6FE"}
+            fontSize="11"
+            fontWeight="700"
+          >
+            {isEngine ? "↻ W" : "↺ W"}
+          </text>
+
+          {/* Ponto de estado percorrendo o ciclo */}
+          <circle
+            cx={carnotDot.x}
+            cy={carnotDot.y}
+            r="5"
+            fill="#F2F4F8"
+            stroke={isEngine ? "#10B981" : "#38BDF8"}
+            strokeWidth="2"
+            filter={`url(#${uid}-carnot-glow)`}
+          />
+
+          {/* Legenda das curvas */}
+          <g transform="translate(26, 240)">
+            <line x1="0" y1="5" x2="14" y2="5" stroke="#F97316" strokeWidth="2.5" />
+            <text x="20" y="8" fill="#CBD5E1" fontSize="9.2">
+              Isoterma quente (Q_h)
+            </text>
+            <line x1="0" y1="20" x2="14" y2="20" stroke="#38BDF8" strokeWidth="2.5" />
+            <text x="20" y="23" fill="#CBD5E1" fontSize="9.2">
+              Isoterma fria (Q_c)
+            </text>
+            <line x1="0" y1="35" x2="14" y2="35" stroke="#C084FC" strokeWidth="2" strokeDasharray="3 2" />
+            <text x="20" y="38" fill="#CBD5E1" fontSize="9.2">
+              2 Adiabáticas (Q = 0)
+            </text>
+          </g>
+
+          {/* Barra comparativa de Rendimento (Motor) ou COP (Refrigerador) */}
+          <g transform="translate(26, 294)">
+            {isEngine ? (
+              <>
+                <text x="0" y="0" fill="#CBD5E1" fontSize="9.5" fontWeight="600">
+                  η_Carnot ({formatBR(etaCarnot * 100, 1)}%) vs η_real ({formatBR(etaReal * 100, 1)}%)
+                </text>
+                <rect x="0" y="8" width="188" height="10" rx="5" fill="#1E232E" />
+                <rect
+                  x="0"
+                  y="8"
+                  width={Math.max(6, 188 * etaCarnot)}
+                  height="10"
+                  rx="5"
+                  fill="#10B981"
+                  fillOpacity="0.45"
+                />
+                <rect
+                  x="0"
+                  y="8"
+                  width={Math.max(4, 188 * etaReal)}
+                  height="10"
+                  rx="5"
+                  fill="#34D399"
+                />
+                <text x="0" y="32" fill="#94A3B8" fontSize="8.8">
+                  0% (impossível atingir 100%)
+                </text>
+                <text x="188" y="32" textAnchor="end" fill="#A7F3D0" fontSize="8.8" fontWeight="700">
+                  100%
+                </text>
+              </>
+            ) : (
+              <>
+                <text x="0" y="0" fill="#CBD5E1" fontSize="9.5" fontWeight="600">
+                  COP_ref = {formatBR(copRef, 2)} · COP_bomba = {formatBR(copPump, 2)}
+                </text>
+                <rect x="0" y="8" width="188" height="10" rx="5" fill="#1E232E" />
+                <rect
+                  x="0"
+                  y="8"
+                  width={Math.min(188, Math.max(18, (copPump / 10) * 188))}
+                  height="10"
+                  rx="5"
+                  fill="#F59E0B"
+                  fillOpacity="0.55"
+                />
+                <rect
+                  x="0"
+                  y="8"
+                  width={Math.min(188, Math.max(12, (copRef / 10) * 188))}
+                  height="10"
+                  rx="5"
+                  fill="#38BDF8"
+                />
+                <text x="0" y="32" fill="#94A3B8" fontSize="8.8">
+                  COP_bomba = COP_ref + 1
+                </text>
+              </>
+            )}
+          </g>
+
+          {/* === COLUNA DIREITA: DIAGRAMA SANKEY ANIMADO === */}
+          {/* 1. Canal Superior: Qh (Fonte Quente <-> Ciclo) */}
+          <rect
+            x={sankeyCx - qhBandW / 2}
+            y={hotBottomY}
+            width={qhBandW}
+            height={sankeyCy - cycleR - hotBottomY + 4}
+            fill={`url(#${uid}-qh-flow)`}
+            stroke="#F97316"
+            strokeOpacity="0.45"
+            strokeWidth="1"
+          />
+          {/* Seta estática de direção dentro do canal Qh */}
+          <path
+            d={
+              isEngine
+                ? `M ${sankeyCx} ${hotBottomY + 14} L ${sankeyCx} ${sankeyCy - cycleR - 14} M ${sankeyCx - 8} ${sankeyCy - cycleR - 22} L ${sankeyCx} ${sankeyCy - cycleR - 12} L ${sankeyCx + 8} ${sankeyCy - cycleR - 22}`
+                : `M ${sankeyCx} ${sankeyCy - cycleR - 12} L ${sankeyCx} ${hotBottomY + 14} M ${sankeyCx - 8} ${hotBottomY + 22} L ${sankeyCx} ${hotBottomY + 12} L ${sankeyCx + 8} ${hotBottomY + 22}`
+            }
+            fill="none"
+            stroke="#FDE68A"
+            strokeWidth="2.2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            opacity="0.7"
+          />
+          {/* Pacotes térmicos animados em Qh */}
+          {packetPhases.map((phase, idx) => {
+            const p = (phase + timeSec * 0.52) % 1;
+            const yPos = isEngine
+              ? hotBottomY + 6 + p * (sankeyCy - cycleR - hotBottomY - 12)
+              : sankeyCy - cycleR - 6 - p * (sankeyCy - cycleR - hotBottomY - 12);
+            const xOff = (idx - 1) * 11;
+            return (
+              <circle
+                key={`qh-${idx}`}
+                cx={sankeyCx + xOff}
+                cy={yPos}
+                r="4.2"
+                fill="#FDBA74"
+                stroke="#EA580C"
+                strokeWidth="1.2"
+                filter={`url(#${uid}-carnot-glow)`}
+              />
+            );
+          })}
+          {/* Rótulo Qh */}
+          <rect x="242" y="84" width="106" height="34" rx="8" fill="#171B24" stroke="#F97316" strokeOpacity="0.55" />
+          <text x="295" y="99" textAnchor="middle" fill="#FDBA74" fontSize="10.5" fontWeight="700">
+            Q_h = {qh.toLocaleString("pt-BR")} J
+          </text>
+          <text x="295" y="112" textAnchor="middle" fill="#CBD5E1" fontSize="9">
+            {isEngine ? "Calor absorvido" : "Calor rejeitado"}
+          </text>
+
+          {/* 2. Canal Inferior: Qc (Ciclo <-> Fonte Fria) */}
+          <rect
+            x={sankeyCx - qcBandW / 2}
+            y={sankeyCy + cycleR - 4}
+            width={qcBandW}
+            height={coldTopY - (sankeyCy + cycleR) + 4}
+            fill={`url(#${uid}-qc-flow)`}
+            stroke="#38BDF8"
+            strokeOpacity="0.45"
+            strokeWidth="1"
+          />
+          {/* Seta estática de direção dentro do canal Qc */}
+          <path
+            d={
+              isEngine
+                ? `M ${sankeyCx} ${sankeyCy + cycleR + 12} L ${sankeyCx} ${coldTopY - 14} M ${sankeyCx - 7} ${coldTopY - 22} L ${sankeyCx} ${coldTopY - 12} L ${sankeyCx + 7} ${coldTopY - 22}`
+                : `M ${sankeyCx} ${coldTopY - 12} L ${sankeyCx} ${sankeyCy + cycleR + 14} M ${sankeyCx - 7} ${sankeyCy + cycleR + 22} L ${sankeyCx} ${sankeyCy + cycleR + 12} L ${sankeyCx + 7} ${sankeyCy + cycleR + 22}`
+            }
+            fill="none"
+            stroke="#BAE6FD"
+            strokeWidth="2.2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            opacity="0.72"
+          />
+          {/* Pacotes térmicos animados em Qc */}
+          {packetPhases.map((phase, idx) => {
+            const p = (phase + timeSec * 0.48) % 1;
+            const yPos = isEngine
+              ? sankeyCy + cycleR + 6 + p * (coldTopY - (sankeyCy + cycleR) - 12)
+              : coldTopY - 6 - p * (coldTopY - (sankeyCy + cycleR) - 12);
+            const xOff = qcBandW > 22 ? (idx - 1) * 7 : 0;
+            return (
+              <circle
+                key={`qc-${idx}`}
+                cx={sankeyCx + xOff}
+                cy={yPos}
+                r="3.8"
+                fill="#BAE6FD"
+                stroke="#0284C7"
+                strokeWidth="1.2"
+                filter={`url(#${uid}-carnot-glow)`}
+              />
+            );
+          })}
+          {/* Rótulo Qc */}
+          <rect x="242" y="242" width="106" height="34" rx="8" fill="#171B24" stroke="#38BDF8" strokeOpacity="0.55" />
+          <text x="295" y="257" textAnchor="middle" fill="#BAE6FD" fontSize="10.5" fontWeight="700">
+            Q_c = {qc.toLocaleString("pt-BR")} J
+          </text>
+          <text x="295" y="270" textAnchor="middle" fill="#CBD5E1" fontSize="9">
+            {isEngine ? "Calor rejeitado" : "Calor retirado"}
+          </text>
+
+          {/* 3. Canal Lateral Direito: Trabalho W */}
+          <rect
+            x={sankeyCx + cycleR - 4}
+            y={sankeyCy - wBandH / 2}
+            width={workBoxLeftX - (sankeyCx + cycleR) + 4}
+            height={wBandH}
+            fill={`url(#${uid}-w-flow)`}
+            stroke={isEngine ? "#10B981" : "#A78BFA"}
+            strokeOpacity="0.5"
+            strokeWidth="1"
+          />
+          {/* Seta estática de direção dentro do canal W */}
+          <path
+            d={
+              isEngine
+                ? `M ${sankeyCx + cycleR + 12} ${sankeyCy} L ${workBoxLeftX - 12} ${sankeyCy} M ${workBoxLeftX - 20} ${sankeyCy - 7} L ${workBoxLeftX - 10} ${sankeyCy} L ${workBoxLeftX - 20} ${sankeyCy + 7}`
+                : `M ${workBoxLeftX - 12} ${sankeyCy} L ${sankeyCx + cycleR + 12} ${sankeyCy} M ${sankeyCx + cycleR + 20} ${sankeyCy - 7} L ${sankeyCx + cycleR + 10} ${sankeyCy} L ${sankeyCx + cycleR + 20} ${sankeyCy + 7}`
+            }
+            fill="none"
+            stroke={isEngine ? "#A7F3D0" : "#DDD6FE"}
+            strokeWidth="2.2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            opacity="0.8"
+          />
+          {/* Pacotes de trabalho W animados */}
+          {packetPhases.map((phase, idx) => {
+            const p = (phase + timeSec * 0.55) % 1;
+            const xPos = isEngine
+              ? sankeyCx + cycleR + 6 + p * (workBoxLeftX - (sankeyCx + cycleR) - 12)
+              : workBoxLeftX - 6 - p * (workBoxLeftX - (sankeyCx + cycleR) - 12);
+            const yOff = wBandH > 22 ? (idx - 1) * 6 : 0;
+            return (
+              <circle
+                key={`w-${idx}`}
+                cx={xPos}
+                cy={sankeyCy + yOff}
+                r="3.8"
+                fill={isEngine ? "#A7F3D0" : "#DDD6FE"}
+                stroke={isEngine ? "#059669" : "#7C3AED"}
+                strokeWidth="1.2"
+                filter={`url(#${uid}-carnot-glow)`}
+              />
+            );
+          })}
+
+          {/* 4. Fonte Quente (Topo) */}
+          <rect
+            x="252"
+            y="14"
+            width="260"
+            height="54"
+            rx="12"
+            fill={`url(#${uid}-hot-box)`}
+            stroke="#F97316"
+            strokeWidth="1.8"
+          />
+          <text x="382" y="36" textAnchor="middle" fill="#FEF3C7" fontSize="12.5" fontWeight="700">
+            FONTE QUENTE (T_h = {th} K)
+          </text>
+          <text x="382" y="54" textAnchor="middle" fill="#FDE68A" fontSize="10">
+            {isEngine
+              ? `Fornece calor Q_h ao motor (${thC} °C)`
+              : `Recebe Q_h = Q_c + W na serpentina (${thC} °C)`}
+          </text>
+
+          {/* 5. Fonte Fria (Base) */}
+          <rect
+            x="252"
+            y={coldTopY}
+            width="260"
+            height="54"
+            rx="12"
+            fill={`url(#${uid}-cold-box)`}
+            stroke="#38BDF8"
+            strokeWidth="1.8"
+          />
+          <text x="382" y={coldTopY + 22} textAnchor="middle" fill="#E0F2FE" fontSize="12.5" fontWeight="700">
+            FONTE FRIA (T_c = {safeTc} K)
+          </text>
+          <text x="382" y={coldTopY + 40} textAnchor="middle" fill="#BAE6FD" fontSize="10">
+            {isEngine
+              ? `Absorve calor rejeitado Q_c (${tcC} °C)`
+              : `Interior resfriado: perde Q_c (${tcC} °C)`}
+          </text>
+
+          {/* 6. Bloco Central: Cilindro / Pistão da Máquina Térmica */}
+          <circle
+            cx={sankeyCx}
+            cy={sankeyCy}
+            r={cycleR}
+            fill="#171B24"
+            stroke={isEngine ? "#F59E0B" : "#38BDF8"}
+            strokeWidth="2.4"
+          />
+          <circle
+            cx={sankeyCx}
+            cy={sankeyCy}
+            r={cycleR - 7}
+            fill="none"
+            stroke="#3A4152"
+            strokeWidth="1.2"
+            strokeDasharray="5 4"
+          />
+          {/* Mini cilindro e pistão interno */}
+          <rect
+            x={sankeyCx - 18}
+            y={sankeyCy - 20}
+            width="36"
+            height="34"
+            rx="4"
+            fill="#0B0D12"
+            stroke="#64748B"
+            strokeWidth="1.4"
+          />
+          <rect
+            x={sankeyCx - 16}
+            y={sankeyCy - 2 + pistonOffset}
+            width="32"
+            height={Math.max(4, 15 - pistonOffset)}
+            fill={isEngine ? "#F59E0B" : "#38BDF8"}
+            fillOpacity="0.28"
+          />
+          <rect
+            x={sankeyCx - 16}
+            y={sankeyCy - 9 + pistonOffset}
+            width="32"
+            height="7"
+            rx="1.5"
+            fill="#94A3B8"
+          />
+          <line
+            x1={sankeyCx}
+            y1={sankeyCy - 20}
+            x2={sankeyCx}
+            y2={sankeyCy - 9 + pistonOffset}
+            stroke="#CBD5E1"
+            strokeWidth="2.4"
+          />
+          <text
+            x={sankeyCx}
+            y={sankeyCy + 28}
+            textAnchor="middle"
+            fill="#F2F4F8"
+            fontSize="9.2"
+            fontWeight="700"
+          >
+            {isEngine ? "MOTOR" : "COMPRESSOR"}
+          </text>
+
+          {/* 7. Terminal de Trabalho (W) à Direita */}
+          <rect
+            x={workBoxLeftX}
+            y="138"
+            width="120"
+            height="84"
+            rx="12"
+            fill="#171B24"
+            stroke={isEngine ? "#10B981" : "#A78BFA"}
+            strokeWidth="1.8"
+          />
+          <text
+            x={workBoxLeftX + 60}
+            y="160"
+            textAnchor="middle"
+            fill={isEngine ? "#A7F3D0" : "#DDD6FE"}
+            fontSize="11"
+            fontWeight="700"
+          >
+            {isEngine ? "TRABALHO ÚTIL" : "TRABALHO (W)"}
+          </text>
+          <text
+            x={workBoxLeftX + 60}
+            y="181"
+            textAnchor="middle"
+            fill="#F2F4F8"
+            fontSize="14"
+            fontWeight="800"
+          >
+            W = {work.toLocaleString("pt-BR")} J
+          </text>
+          <text
+            x={workBoxLeftX + 60}
+            y="198"
+            textAnchor="middle"
+            fill="#CBD5E1"
+            fontSize="9.2"
+          >
+            {isEngine ? "W = Q_h − Q_c" : "Fornecido na tomada"}
+          </text>
+          <text
+            x={workBoxLeftX + 60}
+            y="212"
+            textAnchor="middle"
+            fill={isEngine ? "#A7F3D0" : "#DDD6FE"}
+            fontSize="9"
+            fontWeight="600"
+          >
+            {isEngine ? `η_Carnot = ${formatBR(etaCarnot * 100, 1)}%` : "Energia elétrica"}
+          </text>
+        </svg>
+      </div>
+
+      {/* Leituras calculadas ao vivo */}
+      {isEngine ? (
+        <div className="mt-3.5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+          <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
+            <div className="text-[11px] font-medium text-text-muted">
+              Máx. teórico (η<sub>Carnot</sub>)
+            </div>
+            <div className="mt-0.5 font-mono text-sm sm:text-base font-semibold text-[#A7F3D0]">
+              {formatBR(etaCarnot * 100, 1)}%
+            </div>
+            <div className="text-[11px] text-text-muted">
+              1 − {safeTc}/{th} (reversível)
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
+            <div className="text-[11px] font-medium text-text-muted">
+              Rendimento real (η<sub>real</sub>)
+            </div>
+            <div className="mt-0.5 font-mono text-sm sm:text-base font-semibold text-[#FDE68A]">
+              {formatBR(etaReal * 100, 1)}%
+            </div>
+            <div className="text-[11px] text-text-muted">
+              Sempre η<sub>real</sub> &lt; η<sub>Carnot</sub>
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
+            <div className="text-[11px] font-medium text-text-muted">
+              Calor (Q<sub>h</sub> → Q<sub>c</sub>)
+            </div>
+            <div className="mt-0.5 font-mono text-sm sm:text-base font-semibold text-[#BAE6FD]">
+              {qh.toLocaleString("pt-BR")} → {qc.toLocaleString("pt-BR")} J
+            </div>
+            <div className="text-[11px] text-text-muted">
+              Real rejeita {qcReal.toLocaleString("pt-BR")} J
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
+            <div className="text-[11px] font-medium text-text-muted">
+              Trabalho útil (W) &amp; ΔS
+            </div>
+            <div className="mt-0.5 font-mono text-sm sm:text-base font-semibold text-text">
+              {work.toLocaleString("pt-BR")} J{" "}
+              <span className="text-xs font-normal text-text-muted">({workReal} J real)</span>
+            </div>
+            <div className="text-[11px] text-text-muted">
+              ΔS<sub>real</sub> = +{formatBR(deltaSReal, 2)} J/K
+            </div>
+          </div>
+        </div>
+      ) : (
+        <div className="mt-3.5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+          <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
+            <div className="text-[11px] font-medium text-text-muted">
+              COP Refrigerador
+            </div>
+            <div className="mt-0.5 font-mono text-sm sm:text-base font-semibold text-[#BAE6FD]">
+              {formatBR(copRef, 2)}
+            </div>
+            <div className="text-[11px] text-text-muted">
+              T<sub>c</sub> / (T<sub>h</sub> − T<sub>c</sub>) = Q<sub>c</sub>/W
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
+            <div className="text-[11px] font-medium text-text-muted">
+              COP Bomba de Calor
+            </div>
+            <div className="mt-0.5 font-mono text-sm sm:text-base font-semibold text-[#FDE68A]">
+              {formatBR(copPump, 2)}
+            </div>
+            <div className="text-[11px] text-text-muted">
+              T<sub>h</sub> / (T<sub>h</sub> − T<sub>c</sub>) = Q<sub>h</sub>/W
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
+            <div className="text-[11px] font-medium text-text-muted">
+              Calor bombeado (Q<sub>c</sub> → Q<sub>h</sub>)
+            </div>
+            <div className="mt-0.5 font-mono text-sm sm:text-base font-semibold text-[#A7F3D0]">
+              {qc.toLocaleString("pt-BR")} → {qh.toLocaleString("pt-BR")} J
+            </div>
+            <div className="text-[11px] text-text-muted">Para W = {work} J no compressor</div>
+          </div>
+
+          <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
+            <div className="text-[11px] font-medium text-text-muted">
+              Diferença térmica (ΔT)
+            </div>
+            <div className="mt-0.5 font-mono text-sm sm:text-base font-semibold text-text">
+              {deltaT} K
+            </div>
+            <div className="text-[11px] text-text-muted">
+              Menor ΔT ⇒ maior COP
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Callout da 2ª Lei da Termodinâmica */}
+      <p className="mt-3 rounded-xl border border-line bg-[#0B0D12]/80 px-3.5 py-2.5 text-xs sm:text-sm text-text-soft">
+        {isEngine ? (
+          <>
+            <strong className="text-[#FDE68A]">
+              2ª Lei da Termodinâmica (Kelvin-Planck &amp; Entropia ΔS ≥ 0):
+            </strong>{" "}
+            É impossível construir uma máquina térmica em ciclos que transforme 100% do calor{" "}
+            <strong className="text-text">Q<sub>h</sub></strong> em trabalho (η &lt; 100%): parte da
+            energia (<strong className="text-[#BAE6FD]">Q<sub>c</sub> &gt; 0</strong>) precisa ser
+            cedida à fonte fria. No limite ideal reversível de Carnot, a entropia do universo se
+            mantém constante (<span className="font-mono text-text">ΔS<sub>univ</sub> = 0</span>);
+            em qualquer motor real, atritos e perdas geram{" "}
+            <span className="font-mono text-[#A7F3D0]">
+              ΔS<sub>univ</sub> = +{formatBR(deltaSReal, 2)} J/K &gt; 0
+            </span>{" "}
+            e <span className="font-mono text-text">η<sub>real</sub> &lt; η<sub>Carnot</sub></span>.
+          </>
+        ) : (
+          <>
+            <strong className="text-[#BAE6FD]">
+              2ª Lei da Termodinâmica (Enunciado de Clausius):
+            </strong>{" "}
+            O calor <strong className="text-text">não flui espontaneamente</strong> de um corpo frio (
+            {safeTc} K) para um corpo quente ({th} K). Para remover{" "}
+            <strong className="text-[#BAE6FD]">{qc.toLocaleString("pt-BR")} J</strong> do interior
+            refrigerado e dissipar{" "}
+            <strong className="text-[#FDE68A]">{qh.toLocaleString("pt-BR")} J</strong> na traseira da
+            geladeira (ou aquecer um ambiente como bomba de calor), o compressor precisa receber{" "}
+            <strong className="text-[#DDD6FE]">W = {work} J</strong> de trabalho externo,
+            garantindo sempre <span className="font-mono text-text">ΔS<sub>univ</sub> ≥ 0</span>.
+          </>
+        )}
+      </p>
+    </section>
   );
 }

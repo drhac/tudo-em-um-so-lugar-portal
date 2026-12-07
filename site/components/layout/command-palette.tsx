@@ -184,9 +184,16 @@ export function CommandPalette() {
     (entry: PaletteEntry | undefined) => {
       if (!entry) return;
       setOpen(false);
-      router.push(entry.href);
+      const trimmed = query.trim();
+      if (entry.kind === "lesson" && trimmed.length >= 2) {
+        const [base, hash] = entry.href.split("#");
+        const sep = base.includes("?") ? "&" : "?";
+        router.push(`${base}${sep}q=${encodeURIComponent(trimmed)}${hash ? `#${hash}` : ""}`);
+      } else {
+        router.push(entry.href);
+      }
     },
-    [router],
+    [router, query],
   );
 
   function handleInputKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {

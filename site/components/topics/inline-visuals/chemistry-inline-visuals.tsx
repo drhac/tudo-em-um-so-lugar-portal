@@ -100,19 +100,28 @@ const ISOMER_TABS: ReadonlyArray<{
 ];
 
 export function ChemicalIsomerismInlineVisual({
-  className,
-}: InlineVisualProps): ReactNode {
+  className = "",
+  initialTab = "funcao",
+}: {
+  className?: string;
+  initialTab?: "funcao" | "cadeia-posicao" | "geometrica" | "optica";
+}): ReactNode {
   const uid = useId().replace(/:/g, "");
   const reducedMotion = usePrefersReducedMotion();
-  const [activeTab, setActiveTab] = useState<IsomerTabKey>("funcao");
-  const [isPlaying, setIsPlaying] = useState(true);
-  const [userToggledPlay, setUserToggledPlay] = useState(false);
+  const [activeTab, setActiveTab] = useState<IsomerTabKey>(initialTab);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
   // Estado da animação de sobreposição (rotação 180° do enantiômero na aba Óptica)
   const [superimposeTarget, setSuperimposeTarget] = useState(false);
   const [superimposeProgress, setSuperimposeProgress] = useState(0);
 
-  const effectivePlaying = userToggledPlay ? isPlaying : !reducedMotion;
+  useEffect(() => {
+    if (reducedMotion) {
+      setIsPlaying(false);
+    }
+  }, [reducedMotion]);
+
+  const effectivePlaying = isPlaying;
   const t = useAnimationClock(effectivePlaying);
 
   useEffect(() => {
@@ -208,12 +217,10 @@ export function ChemicalIsomerismInlineVisual({
 
         <button
           type="button"
-          onClick={() => {
-            setUserToggledPlay(true);
-            setIsPlaying(!effectivePlaying);
-          }}
+          onClick={() => setIsPlaying((prev) => !prev)}
           aria-pressed={effectivePlaying}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-semibold text-text-soft transition hover:border-line-strong hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+          aria-label={effectivePlaying ? "Pausar animação" : "Reproduzir animação"}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-400/40 bg-emerald-500/15 px-3 py-1.5 text-xs font-semibold text-[#A7F3D0] transition hover:bg-emerald-500/25 focus-visible:outline-none focus-visible:shadow-focus"
         >
           {effectivePlaying ? (
             <>
@@ -1342,10 +1349,15 @@ export function CarbonHybridizationInlineVisual({
   const uid = useId().replace(/:/g, "");
   const reducedMotion = usePrefersReducedMotion();
   const [mode, setMode] = useState<HybridModeKey>("sp3");
-  const [isPlaying, setIsPlaying] = useState(true);
-  const [userToggledPlay, setUserToggledPlay] = useState(false);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
-  const effectivePlaying = userToggledPlay ? isPlaying : !reducedMotion;
+  useEffect(() => {
+    if (reducedMotion) {
+      setIsPlaying(false);
+    }
+  }, [reducedMotion]);
+
+  const effectivePlaying = isPlaying;
   const t = useAnimationClock(effectivePlaying);
   const pulse = effectivePlaying ? 0.5 + 0.5 * Math.sin(t * 2.4) : 0.6;
   const spec = HYBRID_SPECS[mode];
@@ -1378,12 +1390,10 @@ export function CarbonHybridizationInlineVisual({
 
         <button
           type="button"
-          onClick={() => {
-            setUserToggledPlay(true);
-            setIsPlaying(!effectivePlaying);
-          }}
+          onClick={() => setIsPlaying((prev) => !prev)}
           aria-pressed={effectivePlaying}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-semibold text-text-soft transition hover:border-line-strong hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+          aria-label={effectivePlaying ? "Pausar animação" : "Reproduzir animação"}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-400/40 bg-emerald-500/15 px-3 py-1.5 text-xs font-semibold text-[#A7F3D0] transition hover:bg-emerald-500/25 focus-visible:outline-none focus-visible:shadow-focus"
         >
           {effectivePlaying ? (
             <>
@@ -1955,10 +1965,15 @@ export function LeChatelierInlineVisual({
   const uid = useId().replace(/:/g, "");
   const reducedMotion = usePrefersReducedMotion();
   const [stateKey, setStateKey] = useState<PerturbationKey>("inicial");
-  const [isPlaying, setIsPlaying] = useState(true);
-  const [userToggledPlay, setUserToggledPlay] = useState(false);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
-  const effectivePlaying = userToggledPlay ? isPlaying : !reducedMotion;
+  useEffect(() => {
+    if (reducedMotion) {
+      setIsPlaying(false);
+    }
+  }, [reducedMotion]);
+
+  const effectivePlaying = isPlaying;
   const t = useAnimationClock(effectivePlaying);
   const spec = PERTURBATIONS[stateKey];
 
@@ -2010,12 +2025,10 @@ export function LeChatelierInlineVisual({
 
         <button
           type="button"
-          onClick={() => {
-            setUserToggledPlay(true);
-            setIsPlaying(!effectivePlaying);
-          }}
+          onClick={() => setIsPlaying((prev) => !prev)}
           aria-pressed={effectivePlaying}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-semibold text-text-soft transition hover:border-line-strong hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+          aria-label={effectivePlaying ? "Pausar animação" : "Reproduzir animação"}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-400/40 bg-emerald-500/15 px-3 py-1.5 text-xs font-semibold text-[#A7F3D0] transition hover:bg-emerald-500/25 focus-visible:outline-none focus-visible:shadow-focus"
         >
           {effectivePlaying ? (
             <>
@@ -2411,10 +2424,15 @@ export function DaniellCellInlineVisual({
   const uid = useId().replace(/:/g, "");
   const reducedMotion = usePrefersReducedMotion();
   const [inspect, setInspect] = useState<DaniellInspectorKey>("geral");
-  const [isPlaying, setIsPlaying] = useState(true);
-  const [userToggledPlay, setUserToggledPlay] = useState(false);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
-  const effectivePlaying = userToggledPlay ? isPlaying : !reducedMotion;
+  useEffect(() => {
+    if (reducedMotion) {
+      setIsPlaying(false);
+    }
+  }, [reducedMotion]);
+
+  const effectivePlaying = isPlaying;
   const t = useAnimationClock(effectivePlaying);
 
   // Calcula posição (x, y) de um elétron ao longo do caminho retangular do fio externo:
@@ -2498,12 +2516,10 @@ export function DaniellCellInlineVisual({
 
         <button
           type="button"
-          onClick={() => {
-            setUserToggledPlay(true);
-            setIsPlaying(!effectivePlaying);
-          }}
+          onClick={() => setIsPlaying((prev) => !prev)}
           aria-pressed={effectivePlaying}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-semibold text-text-soft transition hover:border-line-strong hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+          aria-label={effectivePlaying ? "Pausar animação" : "Reproduzir animação"}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-400/40 bg-emerald-500/15 px-3 py-1.5 text-xs font-semibold text-[#A7F3D0] transition hover:bg-emerald-500/25 focus-visible:outline-none focus-visible:shadow-focus"
         >
           {effectivePlaying ? (
             <>

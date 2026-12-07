@@ -92,12 +92,16 @@ async function main() {
     if (!headState.phase2Enriched?.[k]) deltaPhase2[k] = v;
   }
 
-  // 3. Delta de polish-state.json (Fase 3A)
-  const headPolish = readHeadJson(POLISH_STATE_REL, { polished: {} });
-  const currPolish = readJsonSafe(path.join(REPO_ROOT, POLISH_STATE_REL), { polished: {} });
+  // 3. Delta de polish-state.json (Fase 3A + Fase 3B Caçador de Lacunas)
+  const headPolish = readHeadJson(POLISH_STATE_REL, { polished: {}, gapsFilled: {} });
+  const currPolish = readJsonSafe(path.join(REPO_ROOT, POLISH_STATE_REL), { polished: {}, gapsFilled: {} });
   const deltaPolished = {};
   for (const [k, v] of Object.entries(currPolish.polished || {})) {
     if (!headPolish.polished?.[k]) deltaPolished[k] = v;
+  }
+  const deltaGapsFilled = {};
+  for (const [k, v] of Object.entries(currPolish.gapsFilled || {})) {
+    if (!headPolish.gapsFilled?.[k]) deltaGapsFilled[k] = v;
   }
 
   // 4. Delta de flashcards-data.json (Fase 3A)
@@ -116,7 +120,7 @@ async function main() {
   const deltaLogEntries = (currLogs.entries || []).filter((e) => e?.id && !headLogIds.has(e.id));
 
   console.log(
-    `[sync-push] Delta: ${topicContents.size} .ts, +${Object.keys(deltaEnriched).length} F1, +${Object.keys(deltaPhase2).length} F2, +${Object.keys(deltaPolished).length} F3A, +${Object.keys(deltaDecks).length} deck(s), +${deltaLogEntries.length} log(s).`,
+    `[sync-push] Delta: ${topicContents.size} .ts, +${Object.keys(deltaEnriched).length} F1, +${Object.keys(deltaPhase2).length} F2, +${Object.keys(deltaPolished).length} F3A, +${Object.keys(deltaGapsFilled).length} F3B, +${Object.keys(deltaDecks).length} deck(s), +${deltaLogEntries.length} log(s).`,
   );
 
   // 6. Loop resiliente de sincronização + merge semântico + push direto em main
@@ -153,12 +157,14 @@ async function main() {
         toStage.push(STATE_REL);
       }
 
-      if (Object.keys(deltaPolished).length > 0) {
+      if (Object.keys(deltaPolished).length > 0 || Object.keys(deltaGapsFilled).length > 0) {
         const latestPolish = readJsonSafe(path.join(REPO_ROOT, POLISH_STATE_REL), {
           polished: {},
+          gapsFilled: {},
           lastRunAt: null,
         });
         latestPolish.polished = { ...(latestPolish.polished || {}), ...deltaPolished };
+        latestPolish.gapsFilled = { ...(latestPolish.gapsFilled || {}), ...deltaGapsFilled };
         if (currPolish.lastRunAt) latestPolish.lastRunAt = currPolish.lastRunAt;
         fs.writeFileSync(
           path.join(REPO_ROOT, POLISH_STATE_REL),

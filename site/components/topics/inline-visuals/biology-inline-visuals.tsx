@@ -194,7 +194,7 @@ const BASE_META: Record<
 
 export function DnaHelixInlineVisual({ className }: InlineVisualProps): ReactNode {
   const reducedMotion = useReducedMotion();
-  const [isPlaying, setIsPlaying] = useState<boolean>(true);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [selectedPairIndex, setSelectedPairIndex] = useState<number>(1);
   const [inspectNucleotide, setInspectNucleotide] = useState<boolean>(false);
 
@@ -582,11 +582,49 @@ export function DnaHelixInlineVisual({ className }: InlineVisualProps): ReactNod
             </text>
           </g>
 
-          {/* Covalent bond lines */}
-          <line x1="158" y1="130" x2="274" y2="112" stroke="#A7AFBF" strokeWidth="3" />
-          <line x1="398" y1="132" x2="494" y2="132" stroke="#A7AFBF" strokeWidth="3" />
+          {/* Covalent bonds: phosphoester (PO4 -> C5'), exocyclic C5'-C4', and N-glycosidic (C1' -> Base) */}
+          <line
+            x1="156.9"
+            y1="125.2"
+            x2="264"
+            y2="98"
+            stroke="#F59E0B"
+            strokeWidth="3"
+            strokeLinecap="round"
+          />
+          <line
+            x1="264"
+            y1="98"
+            x2="286"
+            y2="136"
+            stroke="#34D399"
+            strokeWidth="3"
+            strokeLinecap="round"
+          />
+          <line
+            x1="402"
+            y1="136"
+            x2="494"
+            y2="136"
+            stroke="#A7AFBF"
+            strokeWidth="3"
+            strokeLinecap="round"
+          />
+
+          {/* Phosphoester bond label */}
+          <text
+            x="200"
+            y="102"
+            textAnchor="middle"
+            fill="#FDE68A"
+            fontSize="9.5"
+            fontWeight="700"
+          >
+            Lig. fosfoéster
+          </text>
 
           {/* Phosphate circle */}
+          <circle cx="122" cy="134" r="36" fill="#171B24" />
           <circle cx="122" cy="134" r="36" fill="#F59E0B" fillOpacity="0.18" stroke="#F59E0B" strokeWidth="2.5" />
           <text x="122" y="131" textAnchor="middle" fill="#FDE68A" fontSize="16" fontWeight="800">
             PO₄³⁻
@@ -595,48 +633,71 @@ export function DnaHelixInlineVisual({ className }: InlineVisualProps): ReactNod
             Carga negativa
           </text>
           <text x="122" y="206" textAnchor="middle" fill="#8A93A6" fontSize="11">
-            Conecta-se ao C5&apos;
+            Conecta-se ao C5&apos; (CH₂)
           </text>
 
           {/* Pentose (Deoxyribose) pentagon */}
           <polygon
-            points="339,92 398,132 376,192 302,192 280,132"
+            points="344,96 402,136 380,194 308,194 286,136"
             fill="#10B981"
             fillOpacity="0.16"
             stroke="#34D399"
             strokeWidth="2.5"
+            strokeLinejoin="round"
           />
-          <circle cx="339" cy="92" r="11" fill="#0B0D12" stroke="#34D399" strokeWidth="1.5" />
-          <text x="339" y="96" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="700">
+          <circle cx="344" cy="96" r="11" fill="#0B0D12" stroke="#34D399" strokeWidth="1.5" />
+          <text x="344" y="100" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="700">
             O
           </text>
-          {/* Carbon markers */}
-          <text x="266" y="106" textAnchor="middle" fill="#F2F4F8" fontSize="11" fontWeight="700">
-            5&apos;
+
+          {/* Ring carbon vertex dots */}
+          <circle cx="286" cy="136" r="3.5" fill="#34D399" stroke="#0B0D12" strokeWidth="1.2" />
+          <circle cx="308" cy="194" r="3.5" fill="#34D399" stroke="#0B0D12" strokeWidth="1.2" />
+          <circle cx="380" cy="194" r="3.5" fill="#FB7185" stroke="#0B0D12" strokeWidth="1.2" />
+          <circle cx="402" cy="136" r="3.5" fill="#A78BFA" stroke="#0B0D12" strokeWidth="1.2" />
+
+          {/* Exocyclic C5' (CH2) carbon node */}
+          <rect
+            x="241"
+            y="83"
+            width="46"
+            height="30"
+            rx="9"
+            fill="#0B0D12"
+            stroke="#34D399"
+            strokeWidth="2"
+          />
+          <text x="264" y="96" textAnchor="middle" fill="#F2F4F8" fontSize="10.5" fontWeight="800">
+            C5&apos;
           </text>
-          <text x="272" y="148" textAnchor="middle" fill="#A7AFBF" fontSize="10.5" fontWeight="600">
+          <text x="264" y="108" textAnchor="middle" fill="#A7F3D0" fontSize="9.5" fontWeight="700">
+            CH₂
+          </text>
+
+          {/* Carbon markers */}
+          <text x="273" y="151" textAnchor="middle" fill="#A7AFBF" fontSize="10.5" fontWeight="700">
             4&apos;
           </text>
-          <text x="296" y="209" textAnchor="middle" fill="#34D399" fontSize="11" fontWeight="700">
+          <text x="302" y="211" textAnchor="middle" fill="#34D399" fontSize="11" fontWeight="700">
             3&apos; (OH)
           </text>
-          <text x="382" y="209" textAnchor="middle" fill="#FB7185" fontSize="11" fontWeight="700">
+          <text x="386" y="211" textAnchor="middle" fill="#FB7185" fontSize="11" fontWeight="700">
             2&apos; (H)
           </text>
-          <text x="408" y="122" textAnchor="middle" fill="#F2F4F8" fontSize="11" fontWeight="700">
+          <text x="412" y="126" textAnchor="middle" fill="#F2F4F8" fontSize="11" fontWeight="700">
             1&apos;
           </text>
-          <text x="339" y="156" textAnchor="middle" fill="#A7F3D0" fontSize="12" fontWeight="700">
+          <text x="344" y="158" textAnchor="middle" fill="#A7F3D0" fontSize="12" fontWeight="700">
             C₅H₁₀O₄
           </text>
-          <text x="339" y="172" textAnchor="middle" fill="#8A93A6" fontSize="10">
+          <text x="344" y="174" textAnchor="middle" fill="#8A93A6" fontSize="10">
             (sem O no 2&apos;)
           </text>
 
           {/* Nitrogenous base hexagon/double ring */}
           <rect
             x="494"
-            y="102"
+            y="105"
             width="126"
             height="62"
             rx="12"
@@ -645,10 +706,10 @@ export function DnaHelixInlineVisual({ className }: InlineVisualProps): ReactNod
             stroke="#A78BFA"
             strokeWidth="2.5"
           />
-          <text x="557" y="130" textAnchor="middle" fill="#F2F4F8" fontSize="14" fontWeight="800">
+          <text x="557" y="133" textAnchor="middle" fill="#F2F4F8" fontSize="14" fontWeight="800">
             A, T, C ou G
           </text>
-          <text x="557" y="149" textAnchor="middle" fill="#DDD6FE" fontSize="10.5">
+          <text x="557" y="152" textAnchor="middle" fill="#DDD6FE" fontSize="10.5">
             Anéis com Nitrogênio
           </text>
           <text x="557" y="206" textAnchor="middle" fill="#8A93A6" fontSize="11">
@@ -702,7 +763,7 @@ const RNA_COLORS: Record<RnaBase, { fill: string; text: string }> = {
 export function RnaTranscriptionInlineVisual({ className }: InlineVisualProps): ReactNode {
   const reducedMotion = useReducedMotion();
   const [step, setStep] = useState<number>(6);
-  const [isPlaying, setIsPlaying] = useState<boolean>(true);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const uid = useId();
 
   useEffect(() => {
@@ -1165,7 +1226,7 @@ const CODON_STEPS: readonly CodonStep[] = [
 export function TranslationRibosomeInlineVisual({ className }: InlineVisualProps): ReactNode {
   const reducedMotion = useReducedMotion();
   const [codonIdx, setCodonIdx] = useState<number>(1);
-  const [isPlaying, setIsPlaying] = useState<boolean>(true);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
   useEffect(() => {
     if (reducedMotion) {
@@ -1648,7 +1709,7 @@ function SingleChromatid({
 export function MitosisChromatidsInlineVisual({ className }: InlineVisualProps): ReactNode {
   const reducedMotion = useReducedMotion();
   const [phaseIdx, setPhaseIdx] = useState<number>(3);
-  const [isPlaying, setIsPlaying] = useState<boolean>(true);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
   useEffect(() => {
     if (reducedMotion) {
@@ -2070,7 +2131,7 @@ function RecombinantSingleChromatid({
 export function MeiosisHomologuesInlineVisual({ className }: InlineVisualProps): ReactNode {
   const reducedMotion = useReducedMotion();
   const [phaseIdx, setPhaseIdx] = useState<number>(0);
-  const [isPlaying, setIsPlaying] = useState<boolean>(true);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
   useEffect(() => {
     if (reducedMotion) {
@@ -2465,10 +2526,17 @@ const TRANSPORT_MODES: readonly TransportMeta[] = [
   },
 ];
 
-export function MembraneTransportInlineVisual({ className }: InlineVisualProps): ReactNode {
+export function MembraneTransportInlineVisual({
+  className = "",
+  initialTab = "simples",
+}: {
+  className?: string;
+  initialTab?: "simples" | "osmose" | "facilitada" | "bomba" | "ativa";
+}): ReactNode {
   const reducedMotion = useReducedMotion();
-  const [mode, setMode] = useState<TransportTab>("simples");
-  const [isPlaying, setIsPlaying] = useState<boolean>(true);
+  const normalizedInitialTab: TransportTab = initialTab === "ativa" ? "bomba" : initialTab;
+  const [mode, setMode] = useState<TransportTab>(normalizedInitialTab);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
   useEffect(() => {
     if (reducedMotion) {
@@ -2479,12 +2547,12 @@ export function MembraneTransportInlineVisual({ className }: InlineVisualProps):
   const phase = useAnimationPhase(isPlaying, 1.2);
   const current = TRANSPORT_MODES.find((m) => m.id === mode) ?? TRANSPORT_MODES[0];
 
-  // Progress cyclic values [0..1)
-  const p1 = (phase * 0.25) % 1;
-  const p2 = (phase * 0.25 + 0.35) % 1;
-  const p3 = (phase * 0.25 + 0.7) % 1;
+  // Progress cyclic values [0..1) — offset so paused t=0 frame is balanced and mid-action
+  const p1 = (phase * 0.25 + 0.12) % 1;
+  const p2 = (phase * 0.25 + 0.47) % 1;
+  const p3 = (phase * 0.25 + 0.82) % 1;
   // Pump cycle phase [0..4): 0=bind 3Na inside, 1=ATP->ADP+Pi flip out, 2=release Na & bind 2K outside, 3=flip in release K
-  const pumpCycle = (phase * 0.45) % 4;
+  const pumpCycle = (phase * 0.45 + 1.35) % 4;
   const pumpOpenOut = pumpCycle >= 1.1 && pumpCycle < 3.0;
   const atpHydrolyzing = pumpCycle >= 0.85 && pumpCycle < 1.9;
 
@@ -2873,10 +2941,16 @@ export function MembraneTransportInlineVisual({ className }: InlineVisualProps):
 
 type EnergyFocus = "ciclo" | "cloroplasto" | "mitocondria";
 
-export function PhotosynthesisRespirationInlineVisual({ className }: InlineVisualProps): ReactNode {
+export function PhotosynthesisRespirationInlineVisual({
+  className = "",
+  initialFocus = "ciclo",
+}: {
+  className?: string;
+  initialFocus?: "ciclo" | "cloroplasto" | "mitocondria";
+}): ReactNode {
   const reducedMotion = useReducedMotion();
-  const [focus, setFocus] = useState<EnergyFocus>("ciclo");
-  const [isPlaying, setIsPlaying] = useState<boolean>(true);
+  const [focus, setFocus] = useState<EnergyFocus>(initialFocus);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const uid = useId();
 
   useEffect(() => {
@@ -2886,7 +2960,7 @@ export function PhotosynthesisRespirationInlineVisual({ className }: InlineVisua
   }, [reducedMotion]);
 
   const phase = useAnimationPhase(isPlaying, 0.9);
-  const tFlow = (phase * 0.3) % 1;
+  const tFlow = (phase * 0.3 + 0.25) % 1;
   const tFlow2 = (tFlow + 0.5) % 1;
 
   // Quadratic curve evaluator for flowing particles between organelles
@@ -3247,7 +3321,7 @@ export function PlantLifeCycleInlineVisual({ className }: InlineVisualProps): Re
   const reducedMotion = useReducedMotion();
   const [group, setGroup] = useState<PlantGroup>("briofitas");
   const [activeNodeIdx, setActiveNodeIdx] = useState<number>(1);
-  const [isPlaying, setIsPlaying] = useState<boolean>(true);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const uid = useId();
 
   useEffect(() => {
@@ -3509,6 +3583,1273 @@ export function PlantLifeCycleInlineVisual({ className }: InlineVisualProps): Re
             </g>
           );
         })}
+      </svg>
+    </VisualCard>
+  );
+}
+
+/* ============================================================================
+ * 9. LysosomeDigestionInlineVisual
+ * ============================================================================ */
+
+type LysosomeMode = "heterofagia" | "autofagia";
+
+interface LysosomeStepSpec {
+  id: number;
+  shortLabel: string;
+  headline: string;
+  phLabel: string;
+  description: string;
+}
+
+const LYSOSOME_STEPS: Record<LysosomeMode, readonly LysosomeStepSpec[]> = {
+  heterofagia: [
+    {
+      id: 0,
+      shortLabel: "1. Englobamento / Fagossomo",
+      headline: "Pseudópodes englobam a partícula externa formando o Fagossomo",
+      phLabel: "Lisossomo primário: pH ≈ 5,0",
+      description:
+        "A membrana plasmática projeta pseudópodes ao redor de uma bactéria ou partícula alimentar (fagocitose), isolando-a numa vesícula chamada fagossomo.",
+    },
+    {
+      id: 1,
+      shortLabel: "2. Fusão com Lisossomo",
+      headline: "O lisossomo primário funde-se ao fagossomo",
+      phLabel: "Acidificação ativa (Bombas H⁺)",
+      description:
+        "O lisossomo oriundo do Complexo de Golgi une sua membrana à do fagossomo, despejando hidrolases ácidas (proteases, lipases, nucleases) no interior da vesícula.",
+    },
+    {
+      id: 2,
+      shortLabel: "3. Digestão Enzimática (pH ≈ 5)",
+      headline: "Hidrolases ácidas degradam o alvo no Fagolisossomo",
+      phLabel: "Fagolisossomo: pH ≈ 5,0 · Citosol: pH ≈ 7,2",
+      description:
+        "Bombas de prótons (H⁺) mantêm o interior ácido (pH ≈ 5), faixa ótima das hidrolases. O citosol neutro (pH ≈ 7,2) serve como proteção caso alguma enzima vaze!",
+    },
+    {
+      id: 3,
+      shortLabel: "4. Absorção + Clasmocitose",
+      headline: "Nutrientes úteis são absorvidos e restos são eliminados",
+      phLabel: "Monômeros → Citosol · Restos → Exocitose",
+      description:
+        "Aminoácidos, açúcares e nucleotídeos atravessam a membrana do vacúolo para nutrir o citosol. O que não foi digerido fica no vacúolo residual e sai por clasmocitose (exocitose).",
+    },
+  ],
+  autofagia: [
+    {
+      id: 0,
+      shortLabel: "1. Englobamento / Autofagossomo",
+      headline: "Membrana interna envolve uma organela envelhecida (Autofagossomo)",
+      phLabel: "Controle de qualidade celular",
+      description:
+        "Quando uma mitocôndria envelhece ou perde eficiência, membranas do retículo endoplasmático a isolam dentro de uma bolsa dupla chamada autofagossomo.",
+    },
+    {
+      id: 1,
+      shortLabel: "2. Fusão com Lisossomo",
+      headline: "Lisossomo funde-se ao autofagossomo formando o Autofagolisossomo",
+      phLabel: "Entrega de hidrolases ácidas",
+      description:
+        "O lisossomo primário acopla-se ao autofagossomo e libera suas enzimas digestivas no compartimento interno, ativando bombas de H⁺ para acidificar o meio.",
+    },
+    {
+      id: 2,
+      shortLabel: "3. Digestão Enzimática (pH ≈ 5)",
+      headline: "Enzimas desmontam a organela desgastada em peças reaproveitáveis",
+      phLabel: "Autofagolisossomo: pH ≈ 5,0 · Citosol: pH ≈ 7,2",
+      description:
+        "No lúmen ácido (pH ≈ 5), proteínas e lipídios da mitocôndria velha são desmontados em blocos menores sem agredir o restante da célula (citosol neutro em pH ≈ 7,2).",
+    },
+    {
+      id: 3,
+      shortLabel: "4. Absorção + Clasmocitose",
+      headline: "Reciclagem molecular para novas organelas e eliminação de resíduos",
+      phLabel: "Reciclagem ativa • Economia de energia",
+      description:
+        "Os monômeros reciclados voltam ao citosol para construir novas proteínas e organelas (essencial em jejum e renovação tecidual). Eventuais resíduos saem por clasmocitose.",
+    },
+  ],
+};
+
+function HydrolyticEnzyme({
+  x,
+  y,
+  angle,
+  mouthDeg,
+  color = "#F59E0B",
+  radius = 10.5,
+}: {
+  x: number;
+  y: number;
+  angle: number;
+  mouthDeg: number;
+  color?: string;
+  radius?: number;
+}): ReactNode {
+  const rad = (mouthDeg * Math.PI) / 180;
+  const x1 = (radius * Math.cos(rad)).toFixed(2);
+  const y1 = (-radius * Math.sin(rad)).toFixed(2);
+  const x2 = (radius * Math.cos(rad)).toFixed(2);
+  const y2 = (radius * Math.sin(rad)).toFixed(2);
+
+  return (
+    <g transform={`translate(${x.toFixed(1)}, ${y.toFixed(1)}) rotate(${angle.toFixed(1)})`}>
+      <path
+        d={`M 0 0 L ${x1} ${y1} A ${radius} ${radius} 0 1 0 ${x2} ${y2} Z`}
+        fill={color}
+        stroke="#0B0D12"
+        strokeWidth="1.4"
+      />
+      <circle cx={radius + 4.5} cy="0" r="2.2" fill="#FDE68A" opacity="0.9" />
+      <circle cx={radius + 9} cy="-3" r="1.4" fill="#A7F3D0" opacity="0.75" />
+    </g>
+  );
+}
+
+export function LysosomeDigestionInlineVisual({
+  className = "",
+}: {
+  className?: string;
+}): ReactNode {
+  const reducedMotion = useReducedMotion();
+  const [mode, setMode] = useState<LysosomeMode>("heterofagia");
+  const [step, setStep] = useState<number>(2);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
+  const uid = useId();
+
+  useEffect(() => {
+    if (reducedMotion) {
+      setIsPlaying(false);
+    }
+  }, [reducedMotion]);
+
+  useEffect(() => {
+    if (!isPlaying) return;
+    const timer = window.setInterval(() => {
+      setStep((prev) => (prev + 1) % 4);
+    }, 2400);
+    return () => {
+      window.clearInterval(timer);
+    };
+  }, [isPlaying]);
+
+  const phase = useAnimationPhase(isPlaying, 3.4);
+  const chompDeg = isPlaying ? 16 + Math.abs(Math.sin(phase * 2.4)) * 22 : 28;
+  const wobble = isPlaying ? Math.sin(phase * 1.8) * 3.5 : 0;
+
+  const steps = LYSOSOME_STEPS[mode];
+  const current = steps[step];
+
+  return (
+    <VisualCard
+      className={className}
+      badge="Citologia • Digestão Intracelular (Lisossomos)"
+      title="Digestão Intracelular: Heterofagia e Autofagia"
+      subtitle="Alterne entre Heterofagia (fagocitose de partícula externa) e Autofagia (reciclagem de organela velha) e percorra as 4 etapas."
+      controls={
+        <>
+          <PlayPauseButton isPlaying={isPlaying} onToggle={() => setIsPlaying((p) => !p)} />
+          <IconButton
+            label="Etapa anterior"
+            disabled={step <= 0}
+            onClick={() => {
+              setIsPlaying(false);
+              setStep((s) => Math.max(0, s - 1));
+            }}
+          >
+            <SkipBack className="h-3.5 w-3.5" aria-hidden="true" />
+          </IconButton>
+          <IconButton
+            label="Próxima etapa"
+            disabled={step >= 3}
+            onClick={() => {
+              setIsPlaying(false);
+              setStep((s) => Math.min(3, s + 1));
+            }}
+          >
+            <SkipForward className="h-3.5 w-3.5" aria-hidden="true" />
+          </IconButton>
+          <IconButton
+            label="Reiniciar para etapa 1"
+            onClick={() => {
+              setIsPlaying(false);
+              setStep(0);
+            }}
+          >
+            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+          </IconButton>
+        </>
+      }
+      footer={
+        <div className="space-y-3">
+          {/* Mode selector tabs */}
+          <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Tipo de digestão lisossômica">
+            {(
+              [
+                { id: "heterofagia", label: "Heterofagia (Fagocitose)" },
+                { id: "autofagia", label: "Autofagia (Reciclagem)" },
+              ] as const
+            ).map((tab) => {
+              const active = mode === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setMode(tab.id)}
+                  className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+                    active
+                      ? "border-emerald-400/60 bg-emerald-500/20 text-[#A7F3D0]"
+                      : "border-line bg-surface-2 text-text-muted hover:text-text"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* 4 interactive step buttons */}
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Etapas da digestão intracelular">
+            {steps.map((item, idx) => {
+              const active = idx === step;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => {
+                    setIsPlaying(false);
+                    setStep(idx);
+                  }}
+                  className={`rounded-lg border px-2.5 py-1 text-[11.5px] font-semibold transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+                    active
+                      ? "border-amber-400/60 bg-amber-500/15 text-[#FDE68A]"
+                      : "border-line bg-[#0B0D12] text-text-muted hover:text-text"
+                  }`}
+                >
+                  {item.shortLabel}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Contextual pedagogical card */}
+          <div className="rounded-xl border border-line bg-surface-2 p-3 space-y-1.5">
+            <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+              <span className="rounded-md border border-amber-400/45 bg-amber-500/15 px-2 py-0.5 text-[#FDE68A]">
+                {current.phLabel}
+              </span>
+              <span className="rounded-md border border-emerald-400/40 bg-emerald-500/15 px-2 py-0.5 text-[#A7F3D0]">
+                {mode === "heterofagia" ? "Alvo externo (ex.: bactéria)" : "Alvo interno (organela velha)"}
+              </span>
+            </div>
+            <p className="text-xs text-text-soft leading-relaxed">
+              <strong className="text-text">{current.headline}:</strong> {current.description}
+            </p>
+          </div>
+        </div>
+      }
+    >
+      <svg
+        viewBox="0 0 680 310"
+        className="w-full h-auto block"
+        role="img"
+        aria-label={`Animação de digestão intracelular por lisossomos no modo ${
+          mode === "heterofagia" ? "Heterofagia por fagocitose" : "Autofagia por reciclagem"
+        }, etapa ${step + 1} de 4: ${current.headline}.`}
+      >
+        <defs>
+          <radialGradient id={`${uid}-acid`} cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stopColor="#F59E0B" stopOpacity="0.30" />
+            <stop offset="70%" stopColor="#FB7185" stopOpacity="0.16" />
+            <stop offset="100%" stopColor="#F59E0B" stopOpacity="0.05" />
+          </radialGradient>
+          <marker
+            id={`${uid}-arr-emerald`}
+            viewBox="0 0 10 10"
+            refX="7"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto"
+          >
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399" />
+          </marker>
+          <marker
+            id={`${uid}-arr-amber`}
+            viewBox="0 0 10 10"
+            refX="7"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto"
+          >
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B" />
+          </marker>
+        </defs>
+
+        {/* Extracellular (left) vs Cytoplasm (right) backdrop */}
+        <rect x="0" y="0" width="128" height="310" fill="#0EA5E9" fillOpacity="0.05" />
+        <rect x="128" y="0" width="552" height="310" fill="#10B981" fillOpacity="0.04" />
+
+        {/* Region labels & pH safety pill */}
+        <text x="14" y="24" fill="#BAE6FD" fontSize="10.5" fontWeight="800">
+          MEIO EXTERNO
+        </text>
+        <text x="150" y="24" fill="#A7F3D0" fontSize="10.5" fontWeight="800">
+          CITOPLASMA / CITOSOL
+        </text>
+
+        {/* Neutral Cytosol safety badge */}
+        <rect
+          x="432"
+          y="10"
+          width="234"
+          height="26"
+          rx="13"
+          fill="#064E3B"
+          fillOpacity="0.65"
+          stroke="#34D399"
+          strokeWidth="1.2"
+        />
+        <text x="549" y="27" textAnchor="middle" fill="#A7F3D0" fontSize="10.5" fontWeight="700">
+          Citosol neutro (pH ≈ 7,2) — Seguro!
+        </text>
+
+        {/* Plasma membrane vertical boundary (adapts for engulfment in step 0 or exocytosis in step 3) */}
+        {mode === "heterofagia" && step === 0 ? (
+          <path
+            d="M 128 0 L 128 92 C 128 112, 74 102, 74 128 C 74 140, 96 142, 114 146 C 148 152, 148 184, 114 190 C 96 194, 74 196, 74 208 C 74 234, 128 224, 128 244 L 128 310"
+            fill="none"
+            stroke="#34D399"
+            strokeWidth="4"
+            strokeLinecap="round"
+          />
+        ) : step === 3 ? (
+          <path
+            d="M 128 0 L 128 116 C 128 134, 160 132, 174 146 C 188 160, 188 182, 174 196 C 160 210, 128 208, 128 226 L 128 310"
+            fill="none"
+            stroke="#34D399"
+            strokeWidth="4"
+            strokeLinecap="round"
+          />
+        ) : (
+          <path
+            d="M 128 0 Q 134 155 128 310"
+            fill="none"
+            stroke="#34D399"
+            strokeWidth="4"
+          />
+        )}
+        <text x="140" y="298" fill="#8A93A6" fontSize="9.5" fontWeight="600">
+          Membrana plasmática
+        </text>
+
+        {/* STEP 0: Englobamento / Fagossomo OR Isolamento / Autofagossomo */}
+        {step === 0 ? (
+          <g>
+            {mode === "heterofagia" ? (
+              <g>
+                {/* Invading bacterium being engulfed by pseudopods */}
+                <g transform={`translate(${104 + wobble * 0.4}, 168)`}>
+                  <rect
+                    x="-22"
+                    y="-12"
+                    width="44"
+                    height="24"
+                    rx="12"
+                    fill="#4C0519"
+                    stroke="#FB7185"
+                    strokeWidth="2.2"
+                  />
+                  <line x1="-10" y1="0" x2="10" y2="0" stroke="#FDA4AF" strokeWidth="2" strokeDasharray="3 2" />
+                </g>
+                <text x="64" y="102" textAnchor="middle" fill="#A7F3D0" fontSize="10" fontWeight="700">
+                  Pseudópodes
+                </text>
+                <text x="64" y="248" textAnchor="middle" fill="#FDA4AF" fontSize="10" fontWeight="700">
+                  Bactéria / Alvo
+                </text>
+
+                {/* Newly formed Phagosome moving inward */}
+                <line
+                  x1="154"
+                  y1="168"
+                  x2="218"
+                  y2="168"
+                  stroke="#34D399"
+                  strokeWidth="2"
+                  strokeDasharray="4 3"
+                  markerEnd={`url(#${uid}-arr-emerald)`}
+                />
+                <circle cx="284" cy="168" r="50" fill="#171B24" stroke="#38BDF8" strokeWidth="2.4" />
+                <rect x="262" y="156" width="44" height="24" rx="12" fill="#4C0519" stroke="#FB7185" strokeWidth="2" />
+                <text x="284" y="108" textAnchor="middle" fill="#BAE6FD" fontSize="11.5" fontWeight="800">
+                  Fagossomo
+                </text>
+                <text x="284" y="236" textAnchor="middle" fill="#8A93A6" fontSize="10">
+                  (sem enzimas ainda)
+                </text>
+              </g>
+            ) : (
+              <g>
+                {/* Aged mitochondrion wrapped by double-membrane phagophore -> Autophagosome */}
+                <circle
+                  cx="276"
+                  cy="168"
+                  r="58"
+                  fill="#171B24"
+                  stroke="#38BDF8"
+                  strokeWidth="2.4"
+                  strokeDasharray="10 5"
+                />
+                <circle cx="276" cy="168" r="50" fill="none" stroke="#38BDF8" strokeOpacity="0.55" strokeWidth="1.4" />
+                {/* Old mitochondrion inside */}
+                <g transform={`translate(276, ${168 + wobble * 0.3}) rotate(-12)`}>
+                  <ellipse cx="0" cy="0" rx="34" ry="20" fill="#451A03" stroke="#F59E0B" strokeWidth="2" />
+                  <path
+                    d="M -22 -4 Q -12 8 -4 -4 Q 4 8 12 -4 Q 20 8 24 -2"
+                    fill="none"
+                    stroke="#FDE68A"
+                    strokeWidth="1.6"
+                    opacity="0.7"
+                  />
+                </g>
+                <text x="276" y="96" textAnchor="middle" fill="#BAE6FD" fontSize="11.5" fontWeight="800">
+                  Autofagossomo
+                </text>
+                <text x="276" y="244" textAnchor="middle" fill="#FDE68A" fontSize="10" fontWeight="600">
+                  Mitocôndria envelhecida isolada
+                </text>
+              </g>
+            )}
+
+            {/* Primary Lysosome approaching from the right */}
+            <line
+              x1="468"
+              y1="168"
+              x2="378"
+              y2="168"
+              stroke="#F59E0B"
+              strokeWidth="2.2"
+              strokeDasharray="5 4"
+              markerEnd={`url(#${uid}-arr-amber)`}
+            />
+            <g transform={`translate(${528 - wobble * 0.5}, 168)`}>
+              <circle cx="0" cy="0" r="46" fill={`url(#${uid}-acid)`} stroke="#F59E0B" strokeWidth="2.4" />
+              <HydrolyticEnzyme x={-14} y={-12} angle={190} mouthDeg={chompDeg} color="#F59E0B" radius={9} />
+              <HydrolyticEnzyme x={14} y={-8} angle={160} mouthDeg={chompDeg} color="#34D399" radius={9} />
+              <HydrolyticEnzyme x={0} y={16} angle={210} mouthDeg={chompDeg} color="#FB7185" radius={9} />
+              <text x="0" y="-56" textAnchor="middle" fill="#FDE68A" fontSize="11.5" fontWeight="800">
+                Lisossomo Primário
+              </text>
+              <text x="0" y="64" textAnchor="middle" fill="#FDE68A" fontSize="10" fontWeight="700">
+                pH ≈ 5 · Hidrolases ácidas
+              </text>
+            </g>
+          </g>
+        ) : null}
+
+        {/* STEP 1: Fusão com Lisossomo */}
+        {step === 1 ? (
+          <g>
+            {/* Fusing figure-8 / peanut membrane */}
+            <path
+              d="M 244 168 C 244 106, 336 106, 366 138 C 394 108, 490 108, 490 168 C 490 228, 394 228, 366 198 C 336 230, 244 230, 244 168 Z"
+              fill={`url(#${uid}-acid)`}
+              stroke="#F59E0B"
+              strokeWidth="2.6"
+            />
+
+            {/* Target on left lobe */}
+            {mode === "heterofagia" ? (
+              <g transform="translate(304, 168)">
+                <rect x="-26" y="-14" width="52" height="28" rx="14" fill="#4C0519" stroke="#FB7185" strokeWidth="2.2" />
+                <line x1="-12" y1="0" x2="12" y2="0" stroke="#FDA4AF" strokeWidth="2" strokeDasharray="3 2" />
+              </g>
+            ) : (
+              <g transform="translate(304, 168) rotate(-10)">
+                <ellipse cx="0" cy="0" rx="32" ry="18" fill="#451A03" stroke="#F59E0B" strokeWidth="2" />
+                <path d="M -20 -4 Q -10 8 -2 -4 Q 6 8 14 -4" fill="none" stroke="#FDE68A" strokeWidth="1.6" />
+              </g>
+            )}
+
+            {/* Enzymes rushing from right lobe into left lobe */}
+            <HydrolyticEnzyme x={428 - wobble} y={146} angle={175} mouthDeg={chompDeg} color="#F59E0B" radius={10} />
+            <HydrolyticEnzyme x={402 - wobble} y={170} angle={180} mouthDeg={chompDeg} color="#34D399" radius={10} />
+            <HydrolyticEnzyme x={432 - wobble} y={194} angle={190} mouthDeg={chompDeg} color="#FB7185" radius={10} />
+
+            {/* Proton pump H+ badge */}
+            <rect x="330" y="72" width="150" height="26" rx="13" fill="#451A03" stroke="#F59E0B" strokeWidth="1.4" />
+            <text x="405" y="89" textAnchor="middle" fill="#FDE68A" fontSize="10.5" fontWeight="800">
+              Bomba H⁺ → Acidifica (pH ≈ 5)
+            </text>
+            <line
+              x1="405"
+              y1="98"
+              x2="405"
+              y2="126"
+              stroke="#F59E0B"
+              strokeWidth="2"
+              markerEnd={`url(#${uid}-arr-amber)`}
+            />
+
+            <text x="368" y="256" textAnchor="middle" fill="#FDE68A" fontSize="12" fontWeight="800">
+              Fusão das membranas: enzimas hidrolíticas invadem o vacúolo!
+            </text>
+            <text x="368" y="274" textAnchor="middle" fill="#8A93A6" fontSize="10.5">
+              Forma-se o {mode === "heterofagia" ? "Fagolisossomo (Vacúolo Digestivo)" : "Autofagolisossomo"}
+            </text>
+          </g>
+        ) : null}
+
+        {/* STEP 2: Digestão Enzimática no Fagolisossomo (pH ≈ 5) — Rich Default Paused Frame! */}
+        {step === 2 ? (
+          <g>
+            {/* Large acidic digestive vacuole */}
+            <circle
+              cx="374"
+              cy="166"
+              r="96"
+              fill={`url(#${uid}-acid)`}
+              stroke="#F59E0B"
+              strokeWidth="2.8"
+            />
+            <circle
+              cx="374"
+              cy="166"
+              r="88"
+              fill="none"
+              stroke="#FB7185"
+              strokeOpacity="0.45"
+              strokeWidth="1.4"
+              strokeDasharray="6 4"
+            />
+
+            {/* Proton pump channel on vacuole membrane */}
+            <g transform="translate(278, 166)">
+              <rect x="-18" y="-14" width="36" height="28" rx="8" fill="#451A03" stroke="#F59E0B" strokeWidth="1.8" />
+              <text x="0" y="4" textAnchor="middle" fill="#FDE68A" fontSize="10" fontWeight="800">
+                H⁺ →
+              </text>
+            </g>
+            <text x="210" y="162" textAnchor="middle" fill="#FDE68A" fontSize="10" fontWeight="700">
+              Bomba H⁺
+            </text>
+            <text x="210" y="176" textAnchor="middle" fill="#8A93A6" fontSize="9.5">
+              (gasta ATP)
+            </text>
+
+            {/* Target breaking down into fragments at center */}
+            <g transform="translate(374, 166)">
+              {mode === "heterofagia" ? (
+                <>
+                  <path
+                    d="M -26 -14 L -4 -14 L -8 12 L -26 12 A 13 13 0 0 1 -26 -14 Z"
+                    fill="#4C0519"
+                    stroke="#FB7185"
+                    strokeWidth="2"
+                  />
+                  <path
+                    d="M 6 -12 L 26 -12 A 12 12 0 0 1 26 12 L 4 12 L 10 -2 Z"
+                    fill="#4C0519"
+                    stroke="#FB7185"
+                    strokeWidth="2"
+                  />
+                </>
+              ) : (
+                <>
+                  <path
+                    d="M -30 -4 A 24 16 0 0 1 -2 -14 L -6 14 A 24 16 0 0 1 -30 -4 Z"
+                    fill="#451A03"
+                    stroke="#F59E0B"
+                    strokeWidth="2"
+                  />
+                  <path
+                    d="M 6 -14 A 24 16 0 0 1 32 0 A 24 16 0 0 1 8 14 L 10 0 Z"
+                    fill="#451A03"
+                    stroke="#F59E0B"
+                    strokeWidth="2"
+                  />
+                </>
+              )}
+              {/* Small digested fragments & glowing catalytic sparks */}
+              <circle cx="0" cy="-2" r="4" fill="#FDA4AF" />
+              <circle cx="4" cy="18" r="3.5" fill="#A7F3D0" />
+              <circle cx="-12" cy="22" r="3.5" fill="#BAE6FD" />
+              <circle cx="16" cy="-18" r="3.5" fill="#FDE68A" />
+            </g>
+
+            {/* 5 Hydrolytic Pac-Man enzymes actively digesting from all angles */}
+            <HydrolyticEnzyme x={324 + wobble * 0.6} y={122} angle={38} mouthDeg={chompDeg} color="#F59E0B" />
+            <HydrolyticEnzyme x={426 - wobble * 0.6} y={124} angle={142} mouthDeg={chompDeg} color="#34D399" />
+            <HydrolyticEnzyme x={434 - wobble * 0.5} y={182} angle={196} mouthDeg={chompDeg} color="#FB7185" />
+            <HydrolyticEnzyme x={374} y={228 - wobble * 0.5} angle={-90} mouthDeg={chompDeg} color="#A78BFA" />
+            <HydrolyticEnzyme x={316 + wobble * 0.5} y={196} angle={-22} mouthDeg={chompDeg} color="#38BDF8" />
+
+            {/* pH ≈ 5 badge */}
+            <rect x="304" y="54" width="140" height="26" rx="13" fill="#451A03" stroke="#F59E0B" strokeWidth="1.5" />
+            <text x="374" y="71" textAnchor="middle" fill="#FDE68A" fontSize="11" fontWeight="800">
+              {mode === "heterofagia" ? "Fagolisossomo · pH ≈ 5" : "Autofagolisossomo · pH ≈ 5"}
+            </text>
+
+            {/* Right callout explaining neutral cytosol protection */}
+            <rect x="494" y="132" width="170" height="72" rx="12" fill="#12151C" stroke="#34D399" strokeOpacity="0.5" />
+            <text x="579" y="152" textAnchor="middle" fill="#A7F3D0" fontSize="10.5" fontWeight="800">
+              Por que a célula não se
+            </text>
+            <text x="579" y="166" textAnchor="middle" fill="#A7F3D0" fontSize="10.5" fontWeight="800">
+              autodestrói?
+            </text>
+            <text x="579" y="184" textAnchor="middle" fill="#A7AFBF" fontSize="9.5">
+              Enzimas só agem em pH ≈ 5!
+            </text>
+            <text x="579" y="197" textAnchor="middle" fill="#8A93A6" fontSize="9">
+              No citosol (pH ≈ 7,2) inativam.
+            </text>
+
+            <text x="374" y="286" textAnchor="middle" fill="#A7AFBF" fontSize="11" fontWeight="600">
+              Hidrolases ácidas (Pac-Man) quebram macromoléculas em aminoácidos, açúcares e nucleotídeos.
+            </text>
+          </g>
+        ) : null}
+
+        {/* STEP 3: Absorção de Nutrientes + Clasmocitose */}
+        {step === 3 ? (
+          <g>
+            {/* Right side: Nutrient absorption into Cytosol */}
+            <circle cx="468" cy="166" r="64" fill="#171B24" stroke="#34D399" strokeWidth="2.4" strokeDasharray="5 3" />
+            <text x="468" y="86" textAnchor="middle" fill="#A7F3D0" fontSize="11.5" fontWeight="800">
+              Absorção / Reciclagem
+            </text>
+            <text x="468" y="162" textAnchor="middle" fill="#A7F3D0" fontSize="10.5" fontWeight="700">
+              Nutrientes úteis
+            </text>
+            <text x="468" y="177" textAnchor="middle" fill="#8A93A6" fontSize="9.5">
+              cruzam p/ o citosol
+            </text>
+
+            {/* Monomers exiting into cytoplasm */}
+            {[
+              { x: 562 + wobble, y: 122, lbl: "AA", color: "#34D399" },
+              { x: 582 + wobble, y: 168, lbl: "Gli", color: "#38BDF8" },
+              { x: 558 + wobble, y: 214, lbl: "Lip", color: "#F59E0B" },
+            ].map((m) => (
+              <g key={m.lbl}>
+                <line
+                  x1="518"
+                  y1={m.y}
+                  x2={m.x - 18}
+                  y2={m.y}
+                  stroke={m.color}
+                  strokeWidth="1.8"
+                  markerEnd={`url(#${uid}-arr-emerald)`}
+                />
+                <circle cx={m.x} cy={m.y} r="13" fill={m.color} stroke="#0B0D12" strokeWidth="1.6" />
+                <text x={m.x} y={m.y + 4} textAnchor="middle" fill="#07080C" fontSize="9.5" fontWeight="800">
+                  {m.lbl}
+                </text>
+              </g>
+            ))}
+
+            {/* Left side: Residual vacuole fusing with plasma membrane -> Clasmocitose (Exocitose) */}
+            <text x="236" y="116" textAnchor="middle" fill="#FDE68A" fontSize="11.5" fontWeight="800">
+              Vacúolo Residual
+            </text>
+            <line
+              x1="158"
+              y1="171"
+              x2="88"
+              y2="171"
+              stroke="#F59E0B"
+              strokeWidth="2.4"
+              strokeDasharray="4 3"
+              markerEnd={`url(#${uid}-arr-amber)`}
+            />
+            {/* Expelled undigested debris */}
+            <g transform={`translate(${62 - wobble * 0.6}, 171)`}>
+              <polygon points="-10,-6 2,-10 8,0 -2,8" fill="#64748B" stroke="#CBD5E1" strokeWidth="1.2" />
+              <circle cx="14" cy="-12" r="5" fill="#475569" stroke="#94A3B8" strokeWidth="1.2" />
+              <circle cx="12" cy="14" r="4.5" fill="#475569" stroke="#94A3B8" strokeWidth="1.2" />
+            </g>
+            <rect x="10" y="214" width="112" height="36" rx="10" fill="#171B24" stroke="#F59E0B" strokeOpacity="0.6" />
+            <text x="66" y="230" textAnchor="middle" fill="#FDE68A" fontSize="10.5" fontWeight="800">
+              Clasmocitose
+            </text>
+            <text x="66" y="243" textAnchor="middle" fill="#A7AFBF" fontSize="9">
+              (Exocitose de restos)
+            </text>
+
+            <text x="392" y="280" textAnchor="middle" fill="#A7AFBF" fontSize="11" fontWeight="600">
+              Blocos úteis nutrem/renovam a célula; dejetos não digeridos são expulsos para fora.
+            </text>
+          </g>
+        ) : null}
+      </svg>
+    </VisualCard>
+  );
+}
+
+/* ============================================================================
+ * 10. ApoptosisPathwayInlineVisual
+ * ============================================================================ */
+
+interface ApoptosisStepSpec {
+  id: number;
+  shortLabel: string;
+  badge: string;
+  headline: string;
+  explanation: string;
+}
+
+const APOPTOSIS_STEPS: readonly ApoptosisStepSpec[] = [
+  {
+    id: 0,
+    shortLabel: "1. Sinal & Mitocôndria",
+    badge: "Ativação (Via Intrínseca)",
+    headline: "Sinal pró-apoptótico abre poros Bax/Bak na membrana mitocondrial",
+    explanation:
+      "Diante de dano irreparável no DNA (ou sinal de desenvolvimento embrionário), a proteína p53 ativa Bax e Bak, que formam canais na membrana externa da mitocôndria.",
+  },
+  {
+    id: 1,
+    shortLabel: "2. Citocromo c & Caspases",
+    badge: "Cascata Proteolítica",
+    headline: "Mitocôndria libera Citocromo c e dispara a cascata de Caspases",
+    explanation:
+      "O Citocromo c escapa para o citosol, monta o complexo Apoptossomo e ativa as Caspases (proteases que agem como 'tesouras moleculares'), desmontando a célula de forma controlada.",
+  },
+  {
+    id: 2,
+    shortLabel: "3. Corpos Apoptóticos",
+    badge: "Empacotamento Seguro",
+    headline: "Cromatina condensa e a célula se fragmenta em Corpos Apoptóticos selados",
+    explanation:
+      "O núcleo sofre condensação (picnose) e fragmentação do DNA. A membrana forma brotamentos (blebbing) e empacota tudo em vesículas íntegras — nada vaza para o tecido!",
+  },
+  {
+    id: 3,
+    shortLabel: "4. Fagocitose Limpa",
+    badge: "Zero Inflamação",
+    headline: "Macrófago fagocita os corpos apoptóticos sem provocar inflamação",
+    explanation:
+      "Os corpos apoptóticos expõem sinais 'coma-me' (fosfatidilserina). Macrófagos recolhem esses pacotes silenciosamente, preservando 100% das células vizinhas saudáveis.",
+  },
+];
+
+export function ApoptosisPathwayInlineVisual({
+  className = "",
+}: {
+  className?: string;
+}): ReactNode {
+  const reducedMotion = useReducedMotion();
+  const [step, setStep] = useState<number>(1);
+  const [isPlaying, setIsPlaying] = useState<boolean>(false);
+  const uid = useId();
+
+  useEffect(() => {
+    if (reducedMotion) {
+      setIsPlaying(false);
+    }
+  }, [reducedMotion]);
+
+  useEffect(() => {
+    if (!isPlaying) return;
+    const timer = window.setInterval(() => {
+      setStep((prev) => (prev + 1) % APOPTOSIS_STEPS.length);
+    }, 2500);
+    return () => {
+      window.clearInterval(timer);
+    };
+  }, [isPlaying]);
+
+  const phase = useAnimationPhase(isPlaying, 2.2);
+  const pulse = isPlaying ? 0.5 + 0.5 * Math.sin(phase * 2.5) : 0.65;
+  const drift = isPlaying ? (phase * 0.35) % 1 : 0.45;
+  const active = APOPTOSIS_STEPS[step];
+
+  return (
+    <VisualCard
+      className={className}
+      badge="Biologia Celular • Apoptose (Via Intrínseca Mitocondrial)"
+      title="Apoptose: Morte Celular Programada Passo a Passo"
+      subtitle="Acompanhe como a mitocôndria coordena o desligamento ordenado da célula via Citocromo c e Caspases — sem romper a membrana nem causar inflamação."
+      controls={
+        <>
+          <PlayPauseButton isPlaying={isPlaying} onToggle={() => setIsPlaying((p) => !p)} />
+          <IconButton
+            label="Etapa anterior"
+            disabled={step <= 0}
+            onClick={() => {
+              setIsPlaying(false);
+              setStep((s) => Math.max(0, s - 1));
+            }}
+          >
+            <SkipBack className="h-3.5 w-3.5" aria-hidden="true" />
+          </IconButton>
+          <IconButton
+            label="Próxima etapa"
+            disabled={step >= APOPTOSIS_STEPS.length - 1}
+            onClick={() => {
+              setIsPlaying(false);
+              setStep((s) => Math.min(APOPTOSIS_STEPS.length - 1, s + 1));
+            }}
+          >
+            <SkipForward className="h-3.5 w-3.5" aria-hidden="true" />
+          </IconButton>
+          <IconButton
+            label="Reiniciar para etapa 1"
+            onClick={() => {
+              setIsPlaying(false);
+              setStep(0);
+            }}
+          >
+            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+          </IconButton>
+        </>
+      }
+      footer={
+        <div className="space-y-3">
+          {/* 4 interactive step pills */}
+          <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Etapas da apoptose mitocondrial">
+            {APOPTOSIS_STEPS.map((item, idx) => {
+              const selected = idx === step;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={selected}
+                  onClick={() => {
+                    setIsPlaying(false);
+                    setStep(idx);
+                  }}
+                  className={`rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+                    selected
+                      ? "border-violet-400/60 bg-violet-500/20 text-[#DDD6FE]"
+                      : "border-line bg-surface-2 text-text-muted hover:text-text"
+                  }`}
+                >
+                  {item.shortLabel}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Current step description */}
+          <div className="rounded-xl border border-line bg-surface-2 p-3 space-y-1.5">
+            <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+              <span className="rounded-md border border-violet-400/45 bg-violet-500/15 px-2 py-0.5 text-[#DDD6FE]">
+                Etapa {step + 1}/4 · {active.badge}
+              </span>
+              <span className="rounded-md border border-emerald-400/40 bg-emerald-500/15 px-2 py-0.5 text-[#A7F3D0]">
+                Processo fisiológico controlado (requer ATP)
+              </span>
+            </div>
+            <p className="text-xs text-text-soft leading-relaxed">
+              <strong className="text-text">{active.headline}:</strong> {active.explanation}
+            </p>
+          </div>
+
+          {/* Side-by-side comparison box: Apoptose vs. Necrose */}
+          <div className="grid gap-2.5 sm:grid-cols-2 text-xs">
+            <div className="rounded-xl border border-emerald-400/40 bg-emerald-500/10 p-3 space-y-1">
+              <div className="flex items-center justify-between gap-2">
+                <strong className="text-[#A7F3D0] font-bold">
+                  Apoptose (Ordenada)
+                </strong>
+                <span className="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[10px] font-bold text-[#A7F3D0]">
+                  SEM inflamação
+                </span>
+              </div>
+              <p className="text-text-soft leading-relaxed">
+                Morte programada dependente de <strong className="text-text">Caspases</strong>. A
+                membrana permanece íntegra formando{" "}
+                <strong className="text-text">corpos apoptóticos</strong> fagocitados com limpeza
+                (ex.: separação dos dedos no embrião).
+              </p>
+            </div>
+            <div className="rounded-xl border border-rose-400/40 bg-rose-500/10 p-3 space-y-1">
+              <div className="flex items-center justify-between gap-2">
+                <strong className="text-rose-200 font-bold">
+                  Necrose (Lise Desordenada)
+                </strong>
+                <span className="rounded-full bg-rose-500/20 border border-rose-400/40 px-2 py-0.5 text-[10px] font-bold text-rose-200">
+                  COM inflamação
+                </span>
+              </div>
+              <p className="text-text-soft leading-relaxed">
+                Morte acidental por trauma, toxinas ou falta de O₂. A célula incha e{" "}
+                <strong className="text-text">rompe a membrana (lise)</strong>, extravasando enzimas
+                que lesionam e inflamam o tecido vizinho.
+              </p>
+            </div>
+          </div>
+        </div>
+      }
+    >
+      <svg
+        viewBox="0 0 680 304"
+        className="w-full h-auto block"
+        role="img"
+        aria-label={`Animação da via intrínseca mitocondrial da apoptose na etapa ${step + 1} de 4: ${active.headline}.`}
+      >
+        <defs>
+          <radialGradient id={`${uid}-cyto-glow`} cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stopColor="#A78BFA" stopOpacity={0.32 + pulse * 0.22} />
+            <stop offset="100%" stopColor="#A78BFA" stopOpacity="0" />
+          </radialGradient>
+          <marker
+            id={`${uid}-arr-violet`}
+            viewBox="0 0 10 10"
+            refX="7"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto"
+          >
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA" />
+          </marker>
+          <marker
+            id={`${uid}-arr-rose`}
+            viewBox="0 0 10 10"
+            refX="7"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto"
+          >
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185" />
+          </marker>
+        </defs>
+
+        {/* Top phase header */}
+        <text x="340" y="22" textAnchor="middle" fill="#DDD6FE" fontSize="12" fontWeight="800">
+          ETAPA {step + 1}/4 — {active.shortLabel.toUpperCase()}
+        </text>
+
+        {/* STEP 0: Sinal Pró-Apoptótico & Mitocôndria */}
+        {step === 0 ? (
+          <g>
+            {/* Intact cell boundary */}
+            <ellipse cx="340" cy="162" rx="250" ry="114" fill="#12151C" stroke="#3A4152" strokeWidth="2.4" />
+
+            {/* Nucleus with irreparable DNA damage -> p53 */}
+            <circle cx="210" cy="162" r="66" fill="#171B24" stroke="#A78BFA" strokeWidth="2.2" />
+            <text x="210" y="118" textAnchor="middle" fill="#DDD6FE" fontSize="10.5" fontWeight="800">
+              NÚCLEO
+            </text>
+            {/* Broken DNA strand icon */}
+            <path d="M 176 150 Q 194 136 206 152" fill="none" stroke="#38BDF8" strokeWidth="2.6" strokeLinecap="round" />
+            <path d="M 218 152 Q 230 136 244 150" fill="none" stroke="#38BDF8" strokeWidth="2.6" strokeLinecap="round" />
+            <path d="M 176 168 Q 194 182 206 166" fill="none" stroke="#FB7185" strokeWidth="2.6" strokeLinecap="round" />
+            <path d="M 218 166 Q 230 182 244 168" fill="none" stroke="#FB7185" strokeWidth="2.6" strokeLinecap="round" />
+            <text x="212" y="164" textAnchor="middle" fill="#FB7185" fontSize="14" fontWeight="900">
+              ⚡
+            </text>
+            <rect x="158" y="186" width="104" height="24" rx="12" fill="#4C0519" stroke="#FB7185" strokeWidth="1.2" />
+            <text x="210" y="202" textAnchor="middle" fill="#FDA4AF" fontSize="10" fontWeight="800">
+              Dano DNA → p53 ↑
+            </text>
+
+            {/* Signaling arrow Bax/Bak to Mitochondria */}
+            <line
+              x1="284"
+              y1="162"
+              x2="386"
+              y2="162"
+              stroke="#A78BFA"
+              strokeWidth="2.8"
+              strokeDasharray="6 4"
+              markerEnd={`url(#${uid}-arr-violet)`}
+            />
+            <rect x="292" y="128" width="88" height="24" rx="10" fill="#2E1065" stroke="#A78BFA" strokeWidth="1.2" />
+            <text x="336" y="144" textAnchor="middle" fill="#DDD6FE" fontSize="10.5" fontWeight="800">
+              Bax / Bak
+            </text>
+
+            {/* Mitochondria with forming Bax/Bak pores (purple/rose apoptotic theme) */}
+            <g transform="translate(476, 162)">
+              <ellipse cx="0" cy="0" rx="82" ry="48" fill="#2E1065" fillOpacity="0.45" stroke="#A78BFA" strokeWidth="2.6" />
+              <path
+                d="M -56 -4 C -44 -26, -24 22, -10 -4 C 4 -26, 22 22, 36 -4 C 46 -22, 56 12, 62 0"
+                fill="none"
+                stroke="#C4B5FD"
+                strokeOpacity="0.65"
+                strokeWidth="2"
+              />
+              {/* Opening Bax/Bak pores on outer membrane */}
+              <circle cx="-46" cy="-38" r={7 + pulse * 2} fill="#FB7185" stroke="#0B0D12" strokeWidth="1.6" />
+              <circle cx="-18" cy="-46" r={7 + pulse * 2} fill="#FB7185" stroke="#0B0D12" strokeWidth="1.6" />
+              <text x="0" y="68" textAnchor="middle" fill="#DDD6FE" fontSize="11.5" fontWeight="800">
+                Mitocôndria (Poros Bax/Bak)
+              </text>
+              <text x="-32" y="-60" textAnchor="middle" fill="#FDA4AF" fontSize="10" fontWeight="700">
+                Abertura de poros!
+              </text>
+            </g>
+
+            <text x="340" y="294" textAnchor="middle" fill="#A7AFBF" fontSize="11" fontWeight="600">
+              Sinais internos de estresse ou genéticos tornam a membrana mitocondrial permeável.
+            </text>
+          </g>
+        ) : null}
+
+        {/* STEP 1: Liberação de Citocromo c & Cascata de Caspases — Rich Default Paused Frame! */}
+        {step === 1 ? (
+          <g>
+            {/* Cell boundary */}
+            <ellipse cx="340" cy="162" rx="268" ry="116" fill="#12151C" stroke="#A78BFA" strokeOpacity="0.55" strokeWidth="2.4" />
+
+            {/* Left: Mitochondrion releasing glowing Cytochrome c */}
+            <g transform="translate(174, 166)">
+              <ellipse cx="0" cy="0" rx="74" ry="44" fill="#2E1065" fillOpacity="0.52" stroke="#A78BFA" strokeWidth="2.5" />
+              <path
+                d="M -48 -4 C -36 -22, -18 18, -6 -4 C 6 -22, 24 18, 36 -4 C 44 -16, 52 10, 56 0"
+                fill="none"
+                stroke="#C4B5FD"
+                strokeOpacity="0.55"
+                strokeWidth="1.8"
+              />
+              {/* Open pores */}
+              <rect x="34" y="-36" width="16" height="10" rx="4" fill="#0B0D12" stroke="#FB7185" strokeWidth="1.6" />
+              <rect x="52" y="-20" width="16" height="10" rx="4" fill="#0B0D12" stroke="#FB7185" strokeWidth="1.6" />
+              <text x="0" y="64" textAnchor="middle" fill="#DDD6FE" fontSize="11" fontWeight="800">
+                Mitocôndria
+              </text>
+            </g>
+
+            {/* Cytochrome c particles streaming out of mitochondria -> Apoptosome */}
+            {[0, 0.33, 0.66].map((off, idx) => {
+              const p = (drift + off) % 1;
+              const cx = 230 + p * 84;
+              const cy = 136 - Math.sin(p * Math.PI) * 20 + idx * 14;
+              return (
+                <g key={idx} transform={`translate(${cx.toFixed(1)}, ${cy.toFixed(1)})`}>
+                  <circle r="11" fill="#0C4A6E" stroke="#38BDF8" strokeWidth="1.8" />
+                  <text y="3.5" textAnchor="middle" fill="#BAE6FD" fontSize="8.5" fontWeight="800">
+                    Cit c
+                  </text>
+                </g>
+              );
+            })}
+            <text x="274" y="102" textAnchor="middle" fill="#BAE6FD" fontSize="10.5" fontWeight="800">
+              Liberação de Citocromo c →
+            </text>
+
+            {/* Center: Apoptosome 7-spoke wheel (Apaf-1 + Cit c + Caspase-9) */}
+            <g transform="translate(362, 162)">
+              <circle r="54" fill={`url(#${uid}-cyto-glow)`} />
+              {[0, 51, 103, 154, 206, 257, 309].map((deg) => {
+                const r = (deg * Math.PI) / 180;
+                const x2 = Math.cos(r) * 34;
+                const y2 = Math.sin(r) * 34;
+                return (
+                  <g key={deg}>
+                    <line x1="0" y1="0" x2={x2} y2={y2} stroke="#A78BFA" strokeWidth="3.2" strokeLinecap="round" />
+                    <circle cx={x2} cy={y2} r="5.5" fill="#38BDF8" stroke="#0B0D12" strokeWidth="1.2" />
+                  </g>
+                );
+              })}
+              <circle r="16" fill="#2E1065" stroke="#DDD6FE" strokeWidth="2" />
+              <text y="3.5" textAnchor="middle" fill="#F2F4F8" fontSize="9" fontWeight="800">
+                Casp-9
+              </text>
+              <text x="0" y="-50" textAnchor="middle" fill="#DDD6FE" fontSize="11" fontWeight="800">
+                Apoptossomo
+              </text>
+              <text x="0" y="56" textAnchor="middle" fill="#8A93A6" fontSize="9.5">
+                (Apaf-1 + Cit c)
+              </text>
+            </g>
+
+            {/* Arrow to Caspase Cascade */}
+            <line
+              x1="414"
+              y1="162"
+              x2="462"
+              y2="162"
+              stroke="#FB7185"
+              strokeWidth="2.8"
+              markerEnd={`url(#${uid}-arr-rose)`}
+            />
+
+            {/* Right: Active Executioner Caspases (3 & 7) cascade */}
+            <g transform="translate(530, 162)">
+              <rect
+                x="-60"
+                y="-64"
+                width="120"
+                height="128"
+                rx="16"
+                fill="#4C0519"
+                fillOpacity="0.45"
+                stroke="#FB7185"
+                strokeWidth="2"
+              />
+              <text x="0" y="-42" textAnchor="middle" fill="#FDA4AF" fontSize="11" fontWeight="800">
+                CASCATA DE
+              </text>
+              <text x="0" y="-28" textAnchor="middle" fill="#FDA4AF" fontSize="11" fontWeight="800">
+                CASPASES (3 e 7)
+              </text>
+
+              {/* Molecular scissors badges */}
+              {[
+                { x: -24, y: 2, lbl: "Casp-3" },
+                { x: 24, y: 12, lbl: "Casp-7" },
+                { x: 0, y: 40, lbl: "Casp-6" },
+              ].map((c) => (
+                <g key={c.lbl} transform={`translate(${c.x}, ${c.y})`}>
+                  <rect x="-25" y="-11" width="50" height="22" rx="11" fill="#FB7185" stroke="#0B0D12" strokeWidth="1.4" />
+                  <text y="3.5" textAnchor="middle" fill="#07080C" fontSize="9.5" fontWeight="900">
+                    {c.lbl}
+                  </text>
+                </g>
+              ))}
+            </g>
+
+            <text x="340" y="294" textAnchor="middle" fill="#A7AFBF" fontSize="11" fontWeight="600">
+              Caspases desmontam o citoesqueleto e ativam endonucleases que fragmentam o DNA de forma ordenada.
+            </text>
+          </g>
+        ) : null}
+
+        {/* STEP 2: Condensação Nuclear & Corpos Apoptóticos (Blebbing) */}
+        {step === 2 ? (
+          <g>
+            {/* Central blebbing cell membrane — intact, never lysed! */}
+            <path
+              d="M 270 112 C 296 86, 362 82, 392 108 C 430 100, 462 134, 444 166 C 464 198, 424 236, 386 220 C 358 248, 296 244, 276 216 C 236 226, 214 188, 234 162 C 216 132, 240 102, 270 112 Z"
+              fill="#171B24"
+              stroke="#A78BFA"
+              strokeWidth="2.8"
+            />
+            <text x="340" y="72" textAnchor="middle" fill="#DDD6FE" fontSize="11.5" fontWeight="800">
+              Retração celular e &quot;Blebbing&quot; (Membrana 100% íntegra!)
+            </text>
+
+            {/* Condensed, fragmented chromatin clumps inside */}
+            <g fill="#6D28D9" stroke="#C4B5FD" strokeWidth="1.8">
+              <circle cx="312" cy="144" r="18" />
+              <circle cx="362" cy="140" r="14" />
+              <circle cx="342" cy="182" r="16" />
+              <circle cx="384" cy="176" r="11" />
+            </g>
+            <text x="344" y="210" textAnchor="middle" fill="#DDD6FE" fontSize="10" fontWeight="700">
+              Cromatina condensada
+            </text>
+
+            {/* Pinching off Apoptotic Bodies (sealed vesicles!) */}
+            {[
+              { x: 152, y: 124, r: 28, inner: "#6D28D9" },
+              { x: 146, y: 204, r: 24, inner: "#38BDF8" },
+              { x: 528, y: 132, r: 26, inner: "#6D28D9" },
+              { x: 536, y: 206, r: 28, inner: "#34D399" },
+            ].map((b, idx) => (
+              <g key={idx} transform={`translate(${b.x}, ${b.y + (idx % 2 === 0 ? pulse * 3 : -pulse * 3)})`}>
+                <circle r={b.r} fill="#12151C" stroke="#34D399" strokeWidth="2.2" />
+                <circle cx="-5" cy="-3" r={b.r * 0.36} fill={b.inner} opacity="0.85" />
+                <circle cx="8" cy="6" r={b.r * 0.24} fill="#A78BFA" opacity="0.8" />
+                {/* Phosphatidylserine "eat-me" surface dots */}
+                <circle cx={b.r} cy="0" r="3.2" fill="#FDE68A" />
+                <circle cx={-b.r} cy="0" r="3.2" fill="#FDE68A" />
+              </g>
+            ))}
+
+            <rect x="466" y="76" width="178" height="24" rx="12" fill="#064E3B" stroke="#34D399" strokeWidth="1.2" />
+            <text x="555" y="92" textAnchor="middle" fill="#A7F3D0" fontSize="10.5" fontWeight="800">
+              Corpos Apoptóticos selados
+            </text>
+
+            <text x="340" y="286" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="700">
+              Nenhum conteúdo celular vaza para fora — sinalizadores amarelos (&quot;coma-me&quot;) atraem macrófagos!
+            </text>
+          </g>
+        ) : null}
+
+        {/* STEP 3: Fagocitose Limpa por Macrófago — Sem Inflamação */}
+        {step === 3 ? (
+          <g>
+            {/* Friendly Macrophage on left/center engulfing apoptotic bodies */}
+            <path
+              d="M 116 102 C 166 56, 276 62, 326 104 C 358 130, 398 110, 412 132 C 424 150, 364 152, 360 172 C 356 192, 416 202, 402 224 C 384 252, 336 226, 298 248 C 232 280, 128 264, 96 212 C 74 174, 82 132, 116 102 Z"
+              fill="#064E3B"
+              fillOpacity="0.42"
+              stroke="#34D399"
+              strokeWidth="2.8"
+            />
+            {/* Macrophage kidney-shaped nucleus */}
+            <path
+              d="M 152 138 C 176 120, 212 134, 210 166 C 208 198, 174 214, 150 198 C 138 190, 158 176, 158 166 C 158 156, 140 148, 152 138 Z"
+              fill="#0F766E"
+              fillOpacity="0.65"
+              stroke="#5EEAD4"
+              strokeWidth="1.8"
+            />
+            <text x="218" y="96" textAnchor="middle" fill="#A7F3D0" fontSize="12" fontWeight="800">
+              MACRÓFAGO (Fagocitose Limpa)
+            </text>
+
+            {/* Apoptotic bodies being cleanly engulfed inside & at mouth of macrophage */}
+            <g transform="translate(274, 152)">
+              <circle r="20" fill="#171B24" stroke="#A78BFA" strokeWidth="2" />
+              <circle r="8" fill="#6D28D9" />
+            </g>
+            <g transform="translate(314, 198)">
+              <circle r="17" fill="#171B24" stroke="#A78BFA" strokeWidth="2" />
+              <circle r="6.5" fill="#38BDF8" />
+            </g>
+            <g transform={`translate(${404 - pulse * 10}, 172)`}>
+              <circle r="20" fill="#171B24" stroke="#34D399" strokeWidth="2.2" />
+              <circle r="7.5" fill="#6D28D9" />
+              <circle cx="-20" cy="0" r="3" fill="#FDE68A" />
+              <circle cx="20" cy="0" r="3" fill="#FDE68A" />
+            </g>
+            <text x="404" y="138" textAnchor="middle" fill="#FDE68A" fontSize="9.5" fontWeight="700">
+              Corpo apoptótico
+            </text>
+
+            {/* Right side: Healthy intact neighboring tissue cells */}
+            <rect
+              x="474"
+              y="62"
+              width="184"
+              height="196"
+              rx="16"
+              fill="#12151C"
+              stroke="#34D399"
+              strokeOpacity="0.45"
+              strokeDasharray="5 4"
+            />
+            <text x="566" y="84" textAnchor="middle" fill="#A7F3D0" fontSize="10.5" fontWeight="800">
+              TECIDO VIZINHO SAUDÁVEL
+            </text>
+            {[
+              { x: 528, y: 128 },
+              { x: 604, y: 128 },
+              { x: 528, y: 196 },
+              { x: 604, y: 196 },
+            ].map((cell, i) => (
+              <g key={i} transform={`translate(${cell.x}, ${cell.y})`}>
+                <rect x="-28" y="-24" width="56" height="48" rx="14" fill="#171B24" stroke="#38BDF8" strokeWidth="1.6" />
+                <circle r="10" fill="#0C4A6E" stroke="#38BDF8" strokeWidth="1.2" />
+              </g>
+            ))}
+            <rect x="492" y="230" width="148" height="22" rx="11" fill="#064E3B" stroke="#34D399" strokeWidth="1.2" />
+            <text x="566" y="245" textAnchor="middle" fill="#A7F3D0" fontSize="10" fontWeight="800">
+              ✓ ZERO INFLAMAÇÃO!
+            </text>
+
+            <text x="340" y="292" textAnchor="middle" fill="#A7AFBF" fontSize="11" fontWeight="600">
+              Macrófagos reciclam os corpos apoptóticos sem disparar resposta inflamatória no organismo.
+            </text>
+          </g>
+        ) : null}
       </svg>
     </VisualCard>
   );

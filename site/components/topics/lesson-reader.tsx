@@ -49,7 +49,66 @@ type LessonReaderProps = {
   previousTopic?: { href: string; title: string };
 };
 
-const inline = (text: string): ReactNode[] => {
+const highlightPlainText = (text: string, highlightTerm?: string): ReactNode => {
+  const cleanTerm = highlightTerm?.trim() ?? "";
+  if (cleanTerm.length < 2) return text;
+
+  // Mapeia índices do texto normalizado (sem acentos, minúsculas) de volta ao texto original
+  const normChars: string[] = [];
+  const origIndices: number[] = [];
+  for (let i = 0; i < text.length; i++) {
+    const base = text[i]
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+    for (const ch of base) {
+      normChars.push(ch);
+      origIndices.push(i);
+    }
+  }
+  const normText = normChars.join("");
+  const normQuery = cleanTerm
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+
+  if (!normQuery || !normText.includes(normQuery)) return text;
+
+  const nodes: ReactNode[] = [];
+  let searchFrom = 0;
+  let lastOrigEnd = 0;
+  let hitIdx = 0;
+
+  while (searchFrom < normText.length) {
+    const found = normText.indexOf(normQuery, searchFrom);
+    if (found === -1) break;
+    const origStart = origIndices[found];
+    const lastNormPos = found + normQuery.length - 1;
+    const origEnd = (origIndices[lastNormPos] ?? origStart) + 1;
+
+    if (origStart > lastOrigEnd) {
+      nodes.push(text.slice(lastOrigEnd, origStart));
+    }
+    nodes.push(
+      <mark
+        key={`hl-${origStart}-${hitIdx++}`}
+        data-search-hit="true"
+        className="search-highlight-mark"
+      >
+        {text.slice(origStart, origEnd)}
+      </mark>,
+    );
+    lastOrigEnd = origEnd;
+    searchFrom = found + normQuery.length;
+  }
+
+  if (lastOrigEnd < text.length) {
+    nodes.push(text.slice(lastOrigEnd));
+  }
+  return nodes.length > 0 ? nodes : text;
+};
+
+const inline = (text: string, highlightTerm?: string): ReactNode[] => {
   const result: ReactNode[] = [];
   // Markdown links (external https:// and safe internal /path) are recognized before bare URLs, avoiding nested anchors.
   const pattern =
@@ -59,11 +118,13 @@ const inline = (text: string): ReactNode[] => {
   let offset = 0;
   let match: RegExpExecArray | null;
   while ((match = pattern.exec(text))) {
-    if (match.index > offset) result.push(text.slice(offset, match.index));
+    if (match.index > offset) {
+      result.push(highlightPlainText(text.slice(offset, match.index), highlightTerm));
+    }
     if (match[1]) {
       result.push(
         <strong key={match.index} className="font-semibold text-text">
-          {match[1]}
+          {highlightPlainText(match[1], highlightTerm)}
         </strong>,
       );
     } else if (match[2]) {
@@ -71,13 +132,13 @@ const inline = (text: string): ReactNode[] => {
       if (targetHref.startsWith("/") && !targetHref.startsWith("//")) {
         result.push(
           <Link key={match.index} href={targetHref} className={linkClass}>
-            {match[2]}
+            {highlightPlainText(match[2], highlightTerm)}
           </Link>,
         );
       } else {
         result.push(
           <a key={match.index} href={targetHref} className={linkClass}>
-            {match[2]}
+            {highlightPlainText(match[2], highlightTerm)}
           </a>,
         );
       }
@@ -143,7 +204,9 @@ const inline = (text: string): ReactNode[] => {
     }
     offset = pattern.lastIndex;
   }
-  if (offset < text.length) result.push(text.slice(offset));
+  if (offset < text.length) {
+    result.push(highlightPlainText(text.slice(offset), highlightTerm));
+  }
   return result;
 };
 
@@ -176,11 +239,13 @@ function LessonText({
   pageIndex,
   subjectSlug,
   topicSlug,
+  highlightTerm,
 }: {
   source: string;
   pageIndex?: number;
   subjectSlug?: string;
   topicSlug?: string;
+  highlightTerm?: string;
 }) {
   const blocks = source
     .trim()
@@ -279,10 +344,10 @@ function LessonText({
               }}
             >
               <h3 className="text-lg font-semibold text-text">
-                {inline(title.slice(6))}
+                {inline(title.slice(6), highlightTerm)}
               </h3>
               <p className="mt-2 text-body leading-relaxed text-text-soft">
-                {inline(description.join(" ").replace(/^Resumo:\s*/, ""))}
+                {inline(description.join(" ").replace(/^Resumo:\s*/, ""), highlightTerm)}
               </p>
             </article>,
           );
@@ -309,7 +374,7 @@ function LessonText({
                   boxShadow: "0 0 10px var(--accent-glow)",
                 }}
               />
-              <span>{inline(title)}</span>
+              <span>{inline(title, highlightTerm)}</span>
             </h2>,
           );
         }
@@ -326,7 +391,7 @@ function LessonText({
               key={i}
               className="scroll-mt-28 pt-2 text-h3 text-text focus:outline-none"
             >
-              {inline(title)}
+              {inline(title, highlightTerm)}
             </h3>,
           );
         }
@@ -352,11 +417,11 @@ function LessonText({
                   dangerouslySetInnerHTML={{ __html: katexHtml }}
                 />
               ) : (
-                <div className="font-medium text-text">{inline(expr)}</div>
+                <div className="font-medium text-text">{inline(expr, highlightTerm)}</div>
               )}
               {note ? (
                 <p className="mt-2 border-t border-line/60 pt-2 text-xs leading-relaxed text-text-muted">
-                  {inline(note)}
+                  {inline(note, highlightTerm)}
                 </p>
               ) : null}
             </div>,
@@ -389,7 +454,7 @@ function LessonText({
                             "color-mix(in srgb, var(--accent) 9%, var(--surface-2))",
                         }}
                       >
-                        {inline(cell)}
+                        {inline(cell, highlightTerm)}
                       </th>
                     ))}
                   </tr>
@@ -402,7 +467,7 @@ function LessonText({
                           key={k}
                           className="border-b border-line/80 px-4 py-3 leading-relaxed [tr:last-child>&]:border-b-0"
                         >
-                          {inline(cell)}
+                          {inline(cell, highlightTerm)}
                         </td>
                       ))}
                     </tr>
@@ -420,7 +485,7 @@ function LessonText({
             >
               {lines.map((line, j) => (
                 <li key={j} className="pl-1">
-                  {inline(line.replace(/^\d+\.\s/, ""))}
+                  {inline(line.replace(/^\d+\.\s/, ""), highlightTerm)}
                 </li>
               ))}
             </ol>,
@@ -434,13 +499,15 @@ function LessonText({
             >
               {lines.map((line, j) => (
                 <li key={j} className="pl-1">
-                  {inline(line.slice(2))}
+                  {inline(line.slice(2), highlightTerm)}
                 </li>
               ))}
             </ul>,
           );
         }
-        return renderWithVisual(<p key={i}>{inline(lines.join(" ").replace(/\s+$/, ""))}</p>);
+        return renderWithVisual(
+          <p key={i}>{inline(lines.join(" ").replace(/\s+$/, ""), highlightTerm)}</p>,
+        );
       })}
     </div>
   );
@@ -740,6 +807,10 @@ export function LessonReader({
   }, []);
 
   const [page, setPage] = useState(0);
+  const [highlightTerm, setHighlightTerm] = useState("");
+  const [highlightCount, setHighlightCount] = useState(0);
+  const [activeHitIndex, setActiveHitIndex] = useState(0);
+  const lessonBodyRef = useRef<HTMLDivElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const [changed, setChanged] = useState(false);
@@ -750,19 +821,80 @@ export function LessonReader({
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    const raw = params.get("page");
-    const requested = raw === null ? 0 : Number(raw);
-    const target =
-      Number.isInteger(requested) && requested >= 0 && requested < pages.length
-        ? requested
-        : 0;
+    const rawPage = params.get("page");
+    const rawQ = (params.get("q") ?? "").trim();
+    let target = 0;
+
+    if (rawPage !== null) {
+      const requested = Number(rawPage);
+      if (Number.isInteger(requested) && requested >= 0 && requested < pages.length) {
+        target = requested;
+      }
+    }
+
+    if (rawQ.length >= 2) {
+      setHighlightTerm(rawQ);
+      const normQ = normalizeSearchText(rawQ);
+      const pageHasTerm = (idx: number) =>
+        normalizeSearchText(pages[idx] ?? "").includes(normQ);
+      if (!pageHasTerm(target)) {
+        const foundIdx = pages.findIndex((p) => normalizeSearchText(p).includes(normQ));
+        if (foundIdx !== -1) target = foundIdx;
+      }
+    } else {
+      setHighlightTerm("");
+    }
+
     if (target !== 0) setPage(target);
-    if (window.location.hash)
+    if (window.location.hash && rawQ.length < 2) {
       setDestination({
         page: target,
         hash: decodeURIComponent(window.location.hash.slice(1)),
       });
-  }, [pages.length]);
+    }
+  }, [pages, pathname]);
+
+  // Rola exatamente até a linha marcada pelo marca-texto quando vindo da busca
+  useEffect(() => {
+    if (!highlightTerm) {
+      setHighlightCount(0);
+      setActiveHitIndex(0);
+      return;
+    }
+    const frame = window.requestAnimationFrame(() => {
+      const container = lessonBodyRef.current;
+      if (!container) return;
+      const marks = Array.from(
+        container.querySelectorAll<HTMLElement>('mark[data-search-hit="true"]'),
+      );
+      setHighlightCount(marks.length);
+      if (marks.length === 0) return;
+      const safeIdx = Math.min(activeHitIndex, marks.length - 1);
+      marks.forEach((m, i) => {
+        if (i === safeIdx) m.setAttribute("data-active-hit", "true");
+        else m.removeAttribute("data-active-hit");
+      });
+      marks[safeIdx].scrollIntoView({
+        behavior: reduceMotion ? "auto" : "smooth",
+        block: "center",
+      });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [highlightTerm, page, activeHitIndex, reduceMotion]);
+
+  const jumpHighlightHit = (delta: number) => {
+    if (highlightCount <= 0) return;
+    setActiveHitIndex((prev) => (prev + delta + highlightCount) % highlightCount);
+  };
+
+  const clearHighlight = () => {
+    setHighlightTerm("");
+    setHighlightCount(0);
+    setActiveHitIndex(0);
+    const url = new URL(window.location.href);
+    url.searchParams.delete("q");
+    window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+  };
 
   useEffect(() => {
     if (!destination || destination.page !== page) return;
@@ -1093,12 +1225,61 @@ export function LessonReader({
         )}
       </div>
 
-      <div key={page} className="lesson-page-enter">
+      {highlightTerm ? (
+        <div
+          role="status"
+          aria-live="polite"
+          className="mb-5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-400/45 bg-amber-400/12 px-4 py-2.5 text-xs text-amber-100 shadow-card"
+        >
+          <div className="flex flex-wrap items-center gap-2">
+            <Search size={14} aria-hidden="true" className="text-amber-300" />
+            <span>
+              Destacando <strong className="rounded bg-amber-300/25 px-1.5 py-0.5 text-amber-100">{highlightTerm}</strong>
+              {highlightCount > 0
+                ? ` · ocorrência ${activeHitIndex + 1} de ${highlightCount} nesta página`
+                : " · termo pesquisado"}
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5">
+            {highlightCount > 1 ? (
+              <>
+                <button
+                  type="button"
+                  onClick={() => jumpHighlightHit(-1)}
+                  aria-label="Ocorrência anterior"
+                  className="inline-flex h-7 items-center gap-1 rounded-md border border-amber-300/40 bg-surface/80 px-2 text-[11px] font-semibold text-amber-100 hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus"
+                >
+                  <ChevronUp size={13} aria-hidden="true" /> Anterior
+                </button>
+                <button
+                  type="button"
+                  onClick={() => jumpHighlightHit(1)}
+                  aria-label="Próxima ocorrência"
+                  className="inline-flex h-7 items-center gap-1 rounded-md border border-amber-300/40 bg-surface/80 px-2 text-[11px] font-semibold text-amber-100 hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus"
+                >
+                  Próxima <ChevronDown size={13} aria-hidden="true" />
+                </button>
+              </>
+            ) : null}
+            <button
+              type="button"
+              onClick={clearHighlight}
+              aria-label="Limpar destaque da busca"
+              className="inline-flex h-7 items-center gap-1 rounded-md border border-line bg-surface/80 px-2 text-[11px] text-text-soft hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+            >
+              <X size={12} aria-hidden="true" /> Limpar
+            </button>
+          </div>
+        </div>
+      ) : null}
+
+      <div key={page} ref={lessonBodyRef} className="lesson-page-enter">
         <LessonText
           source={pages[page]}
           pageIndex={page}
           subjectSlug={subjectSlug}
           topicSlug={topicSlug}
+          highlightTerm={highlightTerm}
         />
       </div>
 

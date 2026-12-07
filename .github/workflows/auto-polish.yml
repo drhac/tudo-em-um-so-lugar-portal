@@ -111,13 +111,21 @@ jobs:
             const p = "site/scripts/auto-enrich/last-run-polish.json";
             const list = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : [];
             if (Array.isArray(list) && list.length >= 2) {
-              const [a, b] = list;
-              console.log(`polish(dual): ${a.slug} (${a.flashcardsCount} cards) & ${b.slug} (${b.flashcardsCount} cards)`);
+              const parts = list.map((x) =>
+                x.kind === "gaps"
+                  ? `3B:${x.slug} (+${x.netCharDelta}c)`
+                  : `3A:${x.slug} (${x.flashcardsCount} cards)`
+              );
+              console.log(`polish+gaps(dual): ${parts.join(" & ")}`);
             } else if (Array.isArray(list) && list.length === 1) {
               const x = list[0];
-              console.log(`polish(${x.slug}): revisão Fase 3A em ${x.subject} (${x.pagesPolished} págs, ${x.flashcardsCount} cards)`);
+              if (x.kind === "gaps") {
+                console.log(`gaps(${x.slug}): Fase 3B completude em ${x.subject} (+${x.netCharDelta} chars)`);
+              } else {
+                console.log(`polish(${x.slug}): revisão Fase 3A em ${x.subject} (${x.pagesPolished} págs, ${x.flashcardsCount} cards)`);
+              }
             } else {
-              console.log("polish(fase-3a): revisão técnico-ortográfica e flashcards curados");
+              console.log("polish+gaps(fase-3): revisão editorial, flashcards e completude canônica");
             }
           ')
           COMMIT_MSG="$COMMIT_MSG" node site/scripts/auto-enrich/sync-commit-push.mjs

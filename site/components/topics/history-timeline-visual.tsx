@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import {
   ArrowUpRight,
+  ChevronDown,
+  ChevronUp,
   Compass,
   Globe2,
   History,
@@ -545,6 +547,7 @@ function TrackCard({
 }
 
 export function HistoryTimelineVisual() {
+  const [isOpen, setIsOpen] = useState(false);
   const [selectedEra, setSelectedEra] = useState<EraId>("todas");
 
   const visibleMilestones = useMemo(() => {
@@ -555,126 +558,182 @@ export function HistoryTimelineVisual() {
   return (
     <section
       aria-labelledby="timeline-paralela-heading"
-      className="rounded-xl border border-line bg-surface p-5 shadow-card sm:p-6"
+      className="overflow-hidden rounded-xl border border-[var(--accent)]/30 bg-surface shadow-card transition-colors"
     >
-      {/* Cabeçalho */}
-      <div className="flex flex-col gap-4 border-b border-line pb-5 lg:flex-row lg:items-end lg:justify-between">
-        <div>
-          <div className="inline-flex items-center gap-2 rounded-full border border-[var(--accent)]/35 bg-[var(--accent)]/12 px-3 py-1 text-xs font-medium text-[var(--accent-text)]">
-            <History className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Linha do Tempo Sincronizada</span>
+      {/* Barra-gatilho elegante (sempre visível; recolhida por padrão) */}
+      <button
+        type="button"
+        onClick={() => setIsOpen((prev) => !prev)}
+        aria-expanded={isOpen}
+        aria-controls="timeline-paralela-body"
+        className="group flex w-full flex-col gap-3 p-4 text-left transition-colors hover:bg-surface-2/80 focus-visible:outline-none focus-visible:shadow-focus sm:flex-row sm:items-center sm:justify-between sm:p-5"
+      >
+        <div className="min-w-0 flex-1">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--accent)]/40 bg-[var(--accent)]/12 px-2.5 py-0.5 text-[11px] font-semibold text-[var(--accent-text)]">
+              <History className="h-3.5 w-3.5" aria-hidden="true" />
+              Linha do Tempo Sincronizada
+            </span>
+            <span className="rounded-full border border-line bg-surface-2 px-2 py-0.5 text-[11px] tabular-nums text-text-muted">
+              {MILESTONES.length} marcos · Geral ↔ Brasil ↔ Paraná
+            </span>
           </div>
           <h2
             id="timeline-paralela-heading"
-            className="mt-2.5 font-display text-xl font-semibold tracking-tight text-text sm:text-2xl"
+            className="mt-2 font-display text-lg font-semibold tracking-tight text-text sm:text-xl"
           >
-            História Geral ↔ Brasil ↔ Paraná
+            Compare o que acontecia ao mesmo tempo no Mundo, no Brasil e no Paraná
           </h2>
-          <p className="mt-1 max-w-2xl text-sm text-text-soft">
-            Compare o que acontecia ao mesmo tempo no mundo, no Brasil e no contexto paranaense
-            — essencial para questões interdisciplinares do ENEM, UFPR e UEM.
-          </p>
-        </div>
-
-        <div className="flex items-center gap-2 text-xs text-text-muted">
-          <Compass className="h-4 w-4 text-[var(--accent-text)]" aria-hidden="true" />
-          <span>
-            Exibindo <strong className="text-text">{visibleMilestones.length}</strong> de{" "}
-            {MILESTONES.length} marcos
-          </span>
-        </div>
-      </div>
-
-      {/* Filtros por era */}
-      <div
-        role="tablist"
-        aria-label="Filtrar linha do tempo por era histórica"
-        className="mt-4 flex flex-wrap gap-2"
-      >
-        {ERAS.map((era) => {
-          const isActive = selectedEra === era.id;
-          return (
-            <button
-              key={era.id}
-              type="button"
-              role="tab"
-              aria-selected={isActive}
-              onClick={() => setSelectedEra(era.id)}
-              className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors duration-fast focus-visible:outline-none focus-visible:shadow-focus motion-reduce:transition-none ${
-                isActive
-                  ? "border-[var(--accent)]/55 bg-[var(--accent)]/18 text-[var(--accent-text)]"
-                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
-              }`}
-            >
-              {era.label}
-            </button>
-          );
-        })}
-      </div>
-
-      {/* Cabeçalho das 3 trilhas em desktop */}
-      <div
-        aria-hidden="true"
-        className="mt-5 hidden grid-cols-3 gap-3 px-4 text-[11px] font-semibold uppercase tracking-[0.08em] text-text-muted lg:grid"
-      >
-        <div className="flex items-center gap-1.5">
-          <span className="h-2 w-2 rounded-full bg-[#8B5CF6]" />
-          <span>História Geral</span>
-        </div>
-        <div className="flex items-center gap-1.5">
-          <span className="h-2 w-2 rounded-full bg-[#10B981]" />
-          <span>História do Brasil</span>
-        </div>
-        <div className="flex items-center gap-1.5">
-          <span className="h-2 w-2 rounded-full bg-[#F59E0B]" />
-          <span>Paraná / Contexto Regional</span>
-        </div>
-      </div>
-
-      {/* Lista de marcos sincronizados */}
-      <ol className="relative mt-4 space-y-4 before:pointer-events-none before:absolute before:bottom-4 before:left-3 before:top-4 before:w-px before:bg-line sm:pl-2">
-        {visibleMilestones.map((milestone) => (
-          <li key={milestone.id} className="relative pl-7 sm:pl-8">
-            {/* Marcador na haste vertical */}
-            <span
-              aria-hidden="true"
-              className="absolute left-[7px] top-5 h-2.5 w-2.5 rounded-full border-2 border-bg bg-[var(--accent-soft)] shadow-[0_0_0_3px_rgba(139,92,246,0.2)]"
-            />
-
-            <div className="rounded-lg border border-line bg-bg/60 p-4">
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                <span className="font-display text-sm font-semibold text-[var(--accent-text)] sm:text-base">
-                  {milestone.period}
-                </span>
-                <span className="rounded-full border border-line bg-surface-2 px-2.5 py-0.5 text-[11px] font-medium text-text-soft">
-                  {milestone.tag}
-                </span>
-              </div>
-
-              <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
-                <TrackCard
-                  columnLabel="História Geral"
-                  accentHex="#8B5CF6"
-                  icon="geral"
-                  track={milestone.geral}
-                />
-                <TrackCard
-                  columnLabel="Brasil"
-                  accentHex="#10B981"
-                  icon="brasil"
-                  track={milestone.brasil}
-                />
-                <TrackCard
-                  columnLabel="Paraná / Regional"
-                  accentHex="#F59E0B"
-                  icon="parana"
-                  track={milestone.parana}
-                />
-              </div>
+          {!isOpen && (
+            <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px] text-text-muted">
+              <span className="inline-flex items-center gap-1">
+                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#8B5CF6]" />
+                Antiguidade
+              </span>
+              <span aria-hidden="true">→</span>
+              <span className="inline-flex items-center gap-1">
+                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
+                1500 Colônia
+              </span>
+              <span aria-hidden="true">→</span>
+              <span className="inline-flex items-center gap-1">
+                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#F59E0B]" />
+                1822 Império
+              </span>
+              <span aria-hidden="true">→</span>
+              <span>1930 Era Vargas</span>
+              <span aria-hidden="true">→</span>
+              <span>1988 Contemporâneo</span>
             </div>
-          </li>
-        ))}
-      </ol>
+          )}
+        </div>
+
+        <span className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-full border border-[var(--accent)]/45 bg-[var(--accent)]/14 px-4 text-xs font-semibold text-[var(--accent-text)] transition-colors group-hover:bg-[var(--accent)]/22">
+          {isOpen ? (
+            <>
+              Recolher linha do tempo
+              <ChevronUp className="h-4 w-4" aria-hidden="true" />
+            </>
+          ) : (
+            <>
+              Expandir linha do tempo
+              <ChevronDown className="h-4 w-4" aria-hidden="true" />
+            </>
+          )}
+        </span>
+      </button>
+
+      {isOpen ? (
+        <div
+          id="timeline-paralela-body"
+          className="border-t border-line p-5 pt-4 sm:p-6 sm:pt-5"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="max-w-2xl text-sm text-text-soft">
+              Filtre por era histórica e navegue diretamente para a aula correspondente —
+              essencial para questões interdisciplinares do ENEM, UFPR e UEM.
+            </p>
+            <div className="flex items-center gap-2 text-xs text-text-muted">
+              <Compass className="h-4 w-4 text-[var(--accent-text)]" aria-hidden="true" />
+              <span>
+                Exibindo <strong className="text-text">{visibleMilestones.length}</strong> de{" "}
+                {MILESTONES.length} marcos
+              </span>
+            </div>
+          </div>
+
+          {/* Filtros por era */}
+          <div
+            role="tablist"
+            aria-label="Filtrar linha do tempo por era histórica"
+            className="mt-4 flex flex-wrap gap-2"
+          >
+            {ERAS.map((era) => {
+              const isActive = selectedEra === era.id;
+              return (
+                <button
+                  key={era.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  onClick={() => setSelectedEra(era.id)}
+                  className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors duration-fast focus-visible:outline-none focus-visible:shadow-focus motion-reduce:transition-none ${
+                    isActive
+                      ? "border-[var(--accent)]/55 bg-[var(--accent)]/18 text-[var(--accent-text)]"
+                      : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
+                  }`}
+                >
+                  {era.label}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Cabeçalho das 3 trilhas em desktop */}
+          <div
+            aria-hidden="true"
+            className="mt-5 hidden grid-cols-3 gap-3 px-4 text-[11px] font-semibold uppercase tracking-[0.08em] text-text-muted lg:grid"
+          >
+            <div className="flex items-center gap-1.5">
+              <span className="h-2 w-2 rounded-full bg-[#8B5CF6]" />
+              <span>História Geral</span>
+            </div>
+            <div className="flex items-center gap-1.5">
+              <span className="h-2 w-2 rounded-full bg-[#10B981]" />
+              <span>História do Brasil</span>
+            </div>
+            <div className="flex items-center gap-1.5">
+              <span className="h-2 w-2 rounded-full bg-[#F59E0B]" />
+              <span>Paraná / Contexto Regional</span>
+            </div>
+          </div>
+
+          {/* Lista de marcos sincronizados */}
+          <ol className="relative mt-4 space-y-4 before:pointer-events-none before:absolute before:bottom-4 before:left-3 before:top-4 before:w-px before:bg-line sm:pl-2">
+            {visibleMilestones.map((milestone) => (
+              <li key={milestone.id} className="relative pl-7 sm:pl-8">
+                {/* Marcador na haste vertical */}
+                <span
+                  aria-hidden="true"
+                  className="absolute left-[7px] top-5 h-2.5 w-2.5 rounded-full border-2 border-bg bg-[var(--accent-soft)] shadow-[0_0_0_3px_rgba(139,92,246,0.2)]"
+                />
+
+                <div className="rounded-lg border border-line bg-bg/60 p-4">
+                  <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                    <span className="font-display text-sm font-semibold text-[var(--accent-text)] sm:text-base">
+                      {milestone.period}
+                    </span>
+                    <span className="rounded-full border border-line bg-surface-2 px-2.5 py-0.5 text-[11px] font-medium text-text-soft">
+                      {milestone.tag}
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
+                    <TrackCard
+                      columnLabel="História Geral"
+                      accentHex="#8B5CF6"
+                      icon="geral"
+                      track={milestone.geral}
+                    />
+                    <TrackCard
+                      columnLabel="Brasil"
+                      accentHex="#10B981"
+                      icon="brasil"
+                      track={milestone.brasil}
+                    />
+                    <TrackCard
+                      columnLabel="Paraná / Regional"
+                      accentHex="#F59E0B"
+                      icon="parana"
+                      track={milestone.parana}
+                    />
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ) : null}
     </section>
   );
 }
