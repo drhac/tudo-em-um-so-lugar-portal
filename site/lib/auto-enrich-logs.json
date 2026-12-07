@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T07:06:32.683Z",
+  "lastRunAt": "2026-12-07T07:21:20.853Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8632,6 +8632,54 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T07:06:32.683Z"
+    },
+    {
+      "id": "physics-content/leis-de-newton-p3b-2026-12-07T07:21:17.405Z",
+      "phase": 4,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "leis-de-newton",
+      "href": "/naturezas/fisica/leis-de-newton/",
+      "beforeChars": 42809,
+      "addedChars": 6221,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Força centrípeta e movimento circular uniforme",
+        "Exemplos cotidianos e regionais",
+        "Força centrífuga: força real ou fictícia?",
+        "Tabela comparativa: conceitos do movimento circular",
+        "Questões resolvidas passo a passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T07:21:17.405Z"
+    },
+    {
+      "id": "biology-content/bioquimica-celular-p3b-2026-12-07T07:21:20.853Z",
+      "phase": 4,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "bioquimica-celular",
+      "href": "/naturezas/biologia/bioquimica-celular/",
+      "beforeChars": 49841,
+      "addedChars": 7881,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Vitaminas hidrossolúveis e lipossolúveis: classificação, fontes e funções",
+        "Avitaminoses: doenças causadas pela falta de vitaminas",
+        "Fontes alimentares e exemplos da dieta brasileira e paranaense",
+        "Tabela comparativa: vitaminas hidrossolúveis e lipossolúveis",
+        "Questões resolvidas passo a passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T07:21:20.853Z"
     }
   ]
 }

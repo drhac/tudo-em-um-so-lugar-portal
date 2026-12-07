@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T07:06:32.683Z",
+  "lastRunAt": "2026-12-07T07:21:20.853Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -560,6 +560,36 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T07:06:32.683Z"
+    },
+    "physics-content/leis-de-newton": {
+      "subject": "Física",
+      "slug": "leis-de-newton",
+      "addedChars": 6221,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Força centrípeta e movimento circular uniforme",
+        "Exemplos cotidianos e regionais",
+        "Força centrífuga: força real ou fictícia?",
+        "Tabela comparativa: conceitos do movimento circular",
+        "Questões resolvidas passo a passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T07:21:17.405Z"
+    },
+    "biology-content/bioquimica-celular": {
+      "subject": "Biologia",
+      "slug": "bioquimica-celular",
+      "addedChars": 7881,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Vitaminas hidrossolúveis e lipossolúveis: classificação, fontes e funções",
+        "Avitaminoses: doenças causadas pela falta de vitaminas",
+        "Fontes alimentares e exemplos da dieta brasileira e paranaense",
+        "Tabela comparativa: vitaminas hidrossolúveis e lipossolúveis",
+        "Questões resolvidas passo a passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T07:21:20.853Z"
     }
   }
 }

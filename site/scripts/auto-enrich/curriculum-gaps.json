@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T07:07:39.856Z",
+  "generatedAt": "2026-12-07T07:22:09.146Z",
   "summary": {
-    "generatedAt": "2026-12-07T07:07:39.856Z",
+    "generatedAt": "2026-12-07T07:22:09.146Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 538,
-    "shallow": 7,
+    "covered": 541,
+    "shallow": 4,
     "missing": 2,
-    "coveragePct": 98
+    "coveragePct": 99
   },
   "disciplines": [
     {
@@ -105,10 +105,10 @@
       "subjectName": "Biologia",
       "areaId": "naturezas",
       "totalTopics": 80,
-      "covered": 78,
-      "shallow": 2,
+      "covered": 80,
+      "shallow": 0,
       "missing": 0,
-      "coveragePct": 98
+      "coveragePct": 100
     },
     {
       "subjectSlug": "quimica",
@@ -125,10 +125,10 @@
       "subjectName": "Física",
       "areaId": "naturezas",
       "totalTopics": 52,
-      "covered": 51,
-      "shallow": 1,
+      "covered": 52,
+      "shallow": 0,
       "missing": 0,
-      "coveragePct": 98
+      "coveragePct": 100
     },
     {
       "subjectSlug": "matematica",
@@ -161,7 +161,7 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 9,
+  "lessonsWithGaps": 6,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -226,107 +226,6 @@
       ],
       "shallow": [],
       "priorityScore": 5
-    },
-    {
-      "key": "physics-content/leis-de-newton",
-      "subjectSlug": "fisica",
-      "subject": "Física",
-      "areaId": "naturezas",
-      "dir": "physics-content",
-      "slug": "leis-de-newton",
-      "targetFile": "site/lib/topics/physics-content/leis-de-newton.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "fis-dinamica-movimento-circular",
-          "label": "Dinâmica do Movimento Circular e Força Centrípeta",
-          "terms": [
-            "forca centripeta",
-            "resultante centripeta",
-            "globo da morte",
-            "curva em pista plana",
-            "pendulo conico"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 2
-        }
-      ],
-      "priorityScore": 2
-    },
-    {
-      "key": "biology-content/bioquimica-celular",
-      "subjectSlug": "biologia",
-      "subject": "Biologia",
-      "areaId": "naturezas",
-      "dir": "biology-content",
-      "slug": "bioquimica-celular",
-      "targetFile": "site/lib/topics/biology-content/bioquimica-celular.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "bio-vitaminas-avitaminoses",
-          "label": "Vitaminas Hidrossolúveis, Lipossolúveis e Avitaminoses",
-          "terms": [
-            "avitaminoses",
-            "vitaminas lipossoluveis",
-            "vitaminas hidrossoluveis",
-            "escorbuto",
-            "raquitismo",
-            "cegueira noturna"
-          ],
-          "priority": "media",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UNIOESTE",
-            "FUVEST"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 1
-    },
-    {
-      "key": "biology-content/circulatorio-e-respiratorio",
-      "subjectSlug": "biologia",
-      "subject": "Biologia",
-      "areaId": "naturezas",
-      "dir": "biology-content",
-      "slug": "circulatorio-e-respiratorio",
-      "targetFile": "site/lib/topics/biology-content/circulatorio-e-respiratorio.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "bio-coagulacao-sanguinea",
-          "label": "Elementos Figurados do Sangue e Coagulação Sanguínea",
-          "terms": [
-            "coagulacao sanguinea",
-            "plaquetas",
-            "fibrina",
-            "hemacias",
-            "leucocitos"
-          ],
-          "priority": "media",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UNIOESTE",
-            "FUVEST"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 1
     },
     {
       "key": "geography-content/industria-e-energia",
