@@ -1247,9 +1247,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T19:39:45.457Z"
+    },
+    "history-content/globalizacao-e-mundo-atual": {
+      "subject": "História",
+      "slug": "globalizacao-e-mundo-atual",
+      "deckKey": "humanas/historia/globalizacao-e-mundo-atual",
+      "pagesChecked": 4,
+      "pagesPolished": 4,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 2957,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T19:55:19.342Z"
+    },
+    "portuguese-content/resumo-e-resenha": {
+      "subject": "Português",
+      "slug": "resumo-e-resenha",
+      "deckKey": "outros/portugues/resumo-e-resenha",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 367,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T19:54:31.237Z"
     }
   },
-  "lastRunAt": "2026-12-07T19:39:45.457Z",
+  "lastRunAt": "2026-12-07T19:54:31.237Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

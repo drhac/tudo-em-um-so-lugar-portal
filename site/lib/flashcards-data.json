@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:39:45.457Z",
+  "updatedAt": "2026-12-07T19:54:31.237Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -6094,6 +6094,124 @@
           "front": "Qual é o papel do revisor humano diante de softwares corretores e IA generativa?",
           "back": "Os softwares e a IA têm limites na automação; o revisor humano é indispensável para garantir sentido, coesão, registro e nuances que a máquina não captura.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/globalizacao-e-mundo-atual": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "globalizacao-e-mundo-atual",
+      "updatedAt": "2026-12-07T19:55:19.342Z",
+      "cards": [
+        {
+          "front": "Qual o marco institucional da globalização contemporânea criado em 1995, sem ser o início do fenômeno?",
+          "back": "A Organização Mundial do Comércio (OMC), criada em 1995, é um marco institucional da globalização contemporânea, mas não seu ponto de partida, pois redes de integração existem há séculos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual período marcou a primeira grande interrupção da integração global moderna entre 1914 e 1945?",
+          "back": "As duas guerras mundiais e o protecionismo nas entreguerras interromperam a tendência de integração iniciada no século XIX, configurando um processo de desglobalização.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a principal diferença entre globalização arcaica e globalização da Era Moderna?",
+          "back": "A globalização arcaica envolvia redes de longa distância sem integração política unificada, enquanto a Era Moderna trouxe descobrimentos, circulação atlântica e comércio triangular com expansão europeia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são cadeias globais de cuidado segundo a divisão internacional do trabalho reprodutivo?",
+          "back": "São fluxos de trabalhadoras migrantes do Sul Global que preenchem o vazio de cuidados domésticos nos países centrais, decorrente da inserção feminina no mercado formal sem redistribuição de tarefas de gênero.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as três instituições criadas no sistema de Bretton Woods após 1945?",
+          "back": "Fundo Monetário Internacional (FMI), Banco Mundial e, posteriormente, a Organização Mundial do Comércio (OMC), que regula acordos comerciais globais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual conceito de David Harvey explica a redução do tempo e do espaço devido a transportes e comunicações?",
+          "back": "Compressão do tempo-espaço, fenômeno em que inovações tecnológicas reduzem as distâncias e aceleram os fluxos globais de capital, informação e mercadorias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento marcou o auge dos protestos antiglobalização contra o neoliberalismo em 1999?",
+          "back": "Os protestos de Seattle contra a reunião ministerial da OMC em 1999 simbolizaram a crítica ao neoliberalismo e deram impulso ao Fórum Social Mundial.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que significa friend-shoring no contexto de desglobalização e regionalização?",
+          "back": "É a realocação de cadeias produtivas para países aliados politicamente, priorizando afinidades geopolíticas sobre eficiência de custo, como resposta a crises sistêmicas recentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal crítica de Michael Hardt e Antonio Negri à globalização?",
+          "back": "Eles argumentam que a globalização produz um império descentralizado de poder, onde a soberania nacional é substituída por redes globais de controle biopolítico e econômico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como o agronegócio brasileiro se insere na globalização segundo a aula?",
+          "back": "O Brasil integra a economia global principalmente via agronegócio, exportando commodities para blocos comerciais e enfrentando desafios de soberania, acordos comerciais e valor agregado.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/portugues/resumo-e-resenha": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "resumo-e-resenha",
+      "updatedAt": "2026-12-07T19:54:31.237Z",
+      "cards": [
+        {
+          "front": "Segundo a ABNT NBR 6028:2021, qual é a diferença essencial entre resumo indicativo e informativo quanto à leitura do original?",
+          "back": "O resumo indicativo apenas aponta os pontos principais e não dispensa a leitura do original. O informativo condensa finalidade, método, argumentos e conclusões de forma autônoma, podendo dispensar a consulta ao texto-fonte.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A ABNT NBR 6028:2021 manteve a obrigatoriedade de voz ativa e 3ª pessoa do singular no resumo?",
+          "back": "Não. Ao contrário da edição de 2003, a NBR 6028:2021 retirou a exigência de voz ativa e 3ª pessoa do singular, permitindo maior flexibilidade enunciativa.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual macrorregra de van Dijk consiste em substituir uma lista de itens específicos por um termo mais abrangente?",
+          "back": "É a generalização, que substitui elementos particulares por categorias superiores, preservando o sentido global e reduzindo o texto-fonte.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a autonomia enunciativa de um resumo em vestibulares como NC-UFPR e UNICAMP?",
+          "back": "O resumo deve ser compreendido integralmente por quem não leu o original, sem referências órfãs nem enumeração mecânica como No primeiro parágrafo o autor diz.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro elimina a possibilidade de cópia literal na produção de resumo acadêmico?",
+          "back": "Reestruturar a sintaxe por nominalizações, inversão de voz verbal e condensação de orações, preservando apenas termos técnicos insubstituíveis.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como escolher o verbo dicendi adequado ao atribuir ideias ao autor-fonte?",
+          "back": "De acordo com a força argumentativa exata: sustenta e defende para tese; aponta e expõe para exposição; reconhece e admite para concessão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo textual predomina na resenha crítica, mesmo havendo trechos descritivos e narrativos?",
+          "back": "O tipo argumentativo, pois a resenha crítica apresenta apreciação fundamentada e posição enunciativa explícita sobre a obra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre resenha descritiva e resenha crítica?",
+          "back": "A descritiva apenas informa o conteúdo sem juízo de valor. A crítica avalia fundamentadamente, com posição enunciativa explícita e apreciação do valor da obra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é recensão e quem costuma elaborá-la?",
+          "back": "É análise crítica, descritiva e/ou comparativa de uma obra, geralmente elaborada por especialista na área.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual pegadinha comum em vestibulares confunde resumo com resenha crítica?",
+          "back": "Acreditar que resenha é apenas relato de conteúdo ou opinião solta. Na verdade, é gênero argumentativo que exige posição fundamentada sobre o texto analisado.",
+          "tag": "Pegadinha"
         }
       ]
     }
