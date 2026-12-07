@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T09:54:49.993Z",
+  "lastRunAt": "2026-12-07T10:10:00.349Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9025,6 +9025,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T09:54:49.993Z"
+    },
+    {
+      "id": "biology-content/relacoes-ecologicas-p3-2026-12-07T10:10:42.747Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "relacoes-ecologicas",
+      "href": "/naturezas/biologia/relacoes-ecologicas/",
+      "beforeChars": 57477,
+      "addedChars": -4,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T10:10:42.747Z"
+    },
+    {
+      "id": "redacao-content/tese-e-argumentacao-p3-2026-12-07T10:10:00.349Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "tese-e-argumentacao",
+      "href": "/outros/redacao/tese-e-argumentacao/",
+      "beforeChars": 56298,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T10:10:00.349Z"
     }
   ]
 }

@@ -371,9 +371,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T09:54:49.993Z"
+    },
+    "biology-content/relacoes-ecologicas": {
+      "subject": "Biologia",
+      "slug": "relacoes-ecologicas",
+      "deckKey": "naturezas/biologia/relacoes-ecologicas",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -4,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T10:10:42.747Z"
+    },
+    "redacao-content/tese-e-argumentacao": {
+      "subject": "Redação",
+      "slug": "tese-e-argumentacao",
+      "deckKey": "outros/redacao/tese-e-argumentacao",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T10:10:00.349Z"
     }
   },
-  "lastRunAt": "2026-12-07T09:54:49.993Z",
+  "lastRunAt": "2026-12-07T10:10:00.349Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

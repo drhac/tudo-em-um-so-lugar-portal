@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:54:49.993Z",
+  "updatedAt": "2026-12-07T10:10:00.349Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -1817,6 +1817,124 @@
           "front": "O que o candidato deve fazer nos primeiros 10 minutos da prova de redação?",
           "back": "Ler e decodificar a proposta, sublinhar os 4 núcleos da frase-tema, ler os textos motivadores e anotar ideias-chave nas margens.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "naturezas/biologia/relacoes-ecologicas": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "relacoes-ecologicas",
+      "updatedAt": "2026-12-07T10:10:42.747Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre população e comunidade em ecologia?",
+          "back": "População é grupo de indivíduos da mesma espécie numa área e período definidos. Comunidade reúne populações de espécies diferentes interagindo no mesmo local.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os sinais de efeito em predação, competição, mutualismo e comensalismo?",
+          "back": "Predação +/−, competição −/−, mutualismo +/+ e comensalismo +/0. Os sinais resumem efeitos médios, não intenções dos organismos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são alomônios e kairomônios em relações ecológicas?",
+          "back": "Alomônios beneficiam o emissor e prejudicam o receptor. Kairomônios beneficiam o receptor e prejudicam o emissor, como CO2 usado por insetos para localizar hospedeiros.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre parasita e parasitoide?",
+          "back": "Parasita usa recursos do hospedeiro, geralmente sem matá-lo imediatamente. Parasitoide acaba causando a morte do hospedeiro ao completar seu desenvolvimento.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é cophylogenia e o que indica congruência entre árvores de parasita e hospedeiro?",
+          "back": "Cophylogenia compara árvores filogenéticas de espécies interagentes. Congruência indica cospeciação prolongada, com história evolutiva compartilhada entre os parceiros.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são espécies-chave e centralidade de intermediação em redes ecológicas?",
+          "back": "Espécies-chave têm impacto desproporcional na comunidade. Centralidade de intermediação mede quão frequentemente um nó fica no caminho mais curto entre outros nós.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o efeito da remoção de uma espécie-chave em uma rede ecológica?",
+          "back": "Pode causar cascata trófica, extinções secundárias e colapso da rede, devido à perda de nós com alta centralidade e conectividade.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é amensalismo e qual exemplo clássico?",
+          "back": "Amensalismo é interação −/0, onde uma espécie é prejudicada e a outra não é afetada. Exemplo: liberação de substâncias inibidoras por plantas ou microrganismos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é neutralismo e por que é raro na prática?",
+          "back": "Neutralismo é interação 0/0 sem efeito mensurável. É raro porque quase toda interação gera algum efeito, ainda que pequeno, entre as espécies.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que são matrizes de adjacência em redes ecológicas?",
+          "back": "Matriz S×S onde aij=1 se espécie j afeta diretamente espécie i, e 0 caso contrário. Em redes direcionadas, aij pode ser diferente de aji.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "outros/redacao/tese-e-argumentacao": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "tese-e-argumentacao",
+      "updatedAt": "2026-12-07T10:10:00.349Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre constatação fraca e tese analítica forte em redação dissertativo-argumentativa?",
+          "back": "Constatação apenas relata fato óbvio sem posicionamento (ex: a evasão escolar é um problema). Tese analítica defende ponto de vista com causas e roteiro de desenvolvimento (ex: a evasão persiste por vulnerabilidade socioeconômica e desconexão curricular).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que apresentar argumentos na introdução diferentes dos desenvolvidos no texto prejudica a Competência 3 do ENEM?",
+          "back": "Quebra o projeto de texto. O corretor verifica se D1 e D2 correspondem exatamente ao anunciado na tese. Desvio configura falta de organização e coesão argumentativa, reduzindo a nota.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os três tipos de tese segundo o posicionamento e qual exige viabilidade, custos e benefícios?",
+          "back": "Tese de fato afirma existência ou ocorrência; de valor julga como bom ou injusto; de política defende ação concreta. A tese de política exige demonstrar viabilidade, custos e benefícios esperados da proposta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que usar primeira pessoa do singular enfraquece a dissertação-argumentativa padrão?",
+          "back": "Fere a convenção de impessoalidade do gênero. Expressões como eu acho ou na minha opinião subjetivam o texto e reduzem a autoridade do argumento diante do corretor.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é circularidade (tautologia) na argumentação e por que deve ser evitada?",
+          "back": "É defender a tese usando a própria tese como justificativa, sem prova independente. Exemplo: o problema é grave porque é sério. Não avança o raciocínio e configura vício argumentativo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os seis componentes do esquema de Toulmin para análise de argumentos informais?",
+          "back": "Reivindicação (claim), dados (grounds), warrant (ponte), backing (suporte), qualificador (qualifier) e rebuttal (reserva). Permite avaliar força argumentativa além da validade formal.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre validade dedutiva e força indutiva na tese de redação?",
+          "back": "Validade dedutiva garante conclusão se premissas são verdadeiras. Força indutiva torna conclusão provável com base em evidências. Na redação curta, a indutiva é mais comum e exige dados consistentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual estrutura de tese é mais segura para a Competência 3 do ENEM e por que?",
+          "back": "Tese dedutiva, apresentada logo na introdução. Deixa o projeto de texto explícito, facilita a correção de D1 e D2 e demonstra domínio da organização argumentativa exigida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são provas entechnos e atechnos na argumentação escrita?",
+          "back": "Entechnos são provas artísticas criadas pelo orador (lógica, ethos, pathos). Atechnos são provas não artísticas pré-existentes (testemunhos, contratos, leis, documentos). Ambos sustentam a tese.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como evitar defender duas causas idênticas com nomes diferentes nos parágrafos de desenvolvimento?",
+          "back": "Use eixos complementares e distintos, como D1 estrutural/institucional e D2 cultural/midiático. Repetir mesma causa com sinônimos gera redundância e enfraquece o projeto de texto.",
+          "tag": "Pegadinha"
         }
       ]
     }
