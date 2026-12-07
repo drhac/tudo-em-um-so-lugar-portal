@@ -89,15 +89,22 @@ export function SelectionHighlighterTooltip({
       setCoords({ text, top, left: clampedLeft });
     };
 
-    const onMouseUp = () => window.requestAnimationFrame(checkSelection);
+    let selTimer: number | null = null;
+    const scheduleCheck = () => {
+      if (selTimer) window.clearTimeout(selTimer);
+      selTimer = window.setTimeout(checkSelection, 80);
+    };
     const onScroll = () => setCoords(null);
 
-    document.addEventListener("mouseup", onMouseUp);
-    document.addEventListener("touchend", onMouseUp);
+    document.addEventListener("mouseup", scheduleCheck);
+    document.addEventListener("touchend", scheduleCheck);
+    document.addEventListener("selectionchange", scheduleCheck);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
-      document.removeEventListener("mouseup", onMouseUp);
-      document.removeEventListener("touchend", onMouseUp);
+      if (selTimer) window.clearTimeout(selTimer);
+      document.removeEventListener("mouseup", scheduleCheck);
+      document.removeEventListener("touchend", scheduleCheck);
+      document.removeEventListener("selectionchange", scheduleCheck);
       window.removeEventListener("scroll", onScroll);
     };
   }, [containerRef]);

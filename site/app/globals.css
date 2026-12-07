@@ -57,10 +57,10 @@ html[data-reading-theme="sepia"] {
   --line-rgb: 204 190 160;
   --line-strong-rgb: 174 159 128;
   --line-ui-rgb: 120 106 82;
-  --text-rgb: 43 36 26;
-  --text-soft-rgb: 74 62 46;
-  --text-muted-rgb: 105 90 70;
-  --text-faint-rgb: 140 124 100;
+  --text-rgb: 38 30 20;
+  --text-soft-rgb: 60 49 35;
+  --text-muted-rgb: 84 70 52;
+  --text-faint-rgb: 118 102 80;
   --inverse-rgb: 248 242 228;
   --focus-rgb: 109 76 36;
   --danger-rgb: 185 28 28;
