@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:40:24.660Z",
+  "updatedAt": "2026-12-07T10:54:54.585Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2170,6 +2170,124 @@
         {
           "front": "Quais pensadores são centrais no eixo desigualdade, raça e gênero para repertório sociocultural de alto rendimento?",
           "back": "Carolina Maria de Jesus, Conceição Evaristo, Lélia Gonzalez, Sueli Carneiro, Djamila Ribeiro e Florestan Fernandes, com obras e conceitos sobre racismo, gênero e desigualdade social.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/sistema-urinario-e-excretor": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "sistema-urinario-e-excretor",
+      "updatedAt": "2026-12-07T10:51:13.015Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre filtração glomerular e reabsorção tubular no néfron?",
+          "back": "Filtração glomerular move água e solutos do sangue para a cápsula renal; reabsorção tubular move substâncias úteis do túbulo de volta para o sangue.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais componentes do sangue não são filtrados no corpúsculo renal?",
+          "back": "Células sanguíneas e proteínas plasmáticas grandes permanecem na circulação devido à barreira de filtração do glomérulo.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que acontece com a glicose filtrada no néfron de uma pessoa saudável?",
+          "back": "É totalmente reabsorvida nos túbulos proximais e não aparece na urina final.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual hormônio aumenta a reabsorção de água nos túbulos coletores em situações de desidratação?",
+          "back": "Hormônio antidiurético (ADH ou vasopressina), que aumenta a permeabilidade à água nos túbulos coletores.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a urina não é considerada produto da digestão?",
+          "back": "A urina resulta da filtração sanguínea nos rins, enquanto a digestão ocorre no trato gastrointestinal e produz fezes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o caminho correto da urina desde sua formação até a eliminação?",
+          "back": "Rim, ureter, bexiga e uretra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três processos que determinam a composição final da urina?",
+          "back": "Filtração glomerular, reabsorção tubular e secreção tubular.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual processo tubular remove substâncias do sangue para o líquido tubular?",
+          "back": "Secreção tubular, que transfere íons, drogas e resíduos do sangue para o túbulo renal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como a perda de água pelo suor influencia a produção de urina?",
+          "back": "Diminui o volume urinário pela ação do ADH, que aumenta a reabsorção de água nos túbulos coletores.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual estrutura é a unidade funcional do rim responsável pela formação da urina?",
+          "back": "O néfron, composto por corpúsculo renal e túbulos.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/redacoes-nota-1000": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "redacoes-nota-1000",
+      "updatedAt": "2026-12-07T10:54:54.585Z",
+      "cards": [
+        {
+          "front": "Quais são as seis características estruturais verificáveis das redações nota 1000 segundo o INEP?",
+          "back": "Arquitetura equilibrada de 4 parágrafos entre 26 e 30 linhas, projeto de texto visível e cumprido, repertório orgânico com uma referência principal por parágrafo, densidade autoral com mais da metade de análise causal, coesão transparente e variada, e limpeza gramatical.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a distribuição ideal de linhas em uma redação nota 1000 de 28 linhas divididas em 4 parágrafos?",
+          "back": "Introdução de 6 linhas, Desenvolvimento 1 de 8 linhas, Desenvolvimento 2 de 8 linhas e Conclusão de 6 linhas, garantindo espaço para contextualização, ponte, tese e desenvolvimento equilibrado dos argumentos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quantos repertórios externos são suficientes em uma redação nota 1000 do ENEM?",
+          "back": "Apenas 2 ou 3 repertórios externos muito bem desenvolvidos, por exemplo um na introdução e um em cada desenvolvimento, evitando a lista apressada de 5 ou 6 citações.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que copiar esqueletos prontos da internet é prejudicial para redações de vestibulares como FUVEST e UNICAMP?",
+          "back": "Gera repertórios forçados que travam as competências C2 e C3, deixa o candidato indefeso diante de temas específicos e não funciona em vestibulares não ENEM que exigem adaptação ao tema proposto.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o risco de usar vocabulário rebuscado fora de contexto na redação?",
+          "back": "Trocar palavras simples por termos rebuscados sem precisão sintática não dá ponto extra e pode causar inadequação lexical na competência C1 do ENEM.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os quatro tipos de nexo causal na argumentação dissertativa segundo a tradição aristotélica?",
+          "back": "Nexo material (matéria-prima ou substrato), nexo eficiente (agente que produz diretamente o efeito), nexo final (propósito ou fim visado) e nexo formal (essência ou definição do fenômeno).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o repertório orgânico em redações nota 1000?",
+          "back": "Cada parágrafo traz uma referência principal bem explicada e conectada ao recorte brasileiro, nunca uma lista apressada de autores, com integração orgânica através de paráfrase, citação direta, alusão e intertextualidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre correlação e causalidade na proposta de intervenção da redação?",
+          "back": "Correlação apenas associa fenômenos sem estabelecer causa, enquanto causalidade demonstra mecanismo de produção do efeito; a proposta de intervenção deve atacar a causa eficiente identificada, não apenas sintomas correlacionados.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais são os elementos obrigatórios da proposta de intervenção na competência C5 do ENEM?",
+          "back": "Agente, ação, meio, modo, finalidade e detalhamento, com viabilidade, escalabilidade e mensurabilidade, respeitando a matriz de validade externa para evitar propostas genéricas ou impossíveis de executar.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o impacto do cancelamento do ENEM de 2009 na credibilidade da redação?",
+          "back": "O cancelamento da edição de 2009 devido a vazamento de questões impactou a credibilidade do exame, levando à criação do SISU em 2010 e à padronização da redação como critério nacional de acesso ao ensino superior.",
           "tag": "Conceito"
         }
       ]

@@ -443,9 +443,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T10:40:24.660Z"
+    },
+    "biology-content/sistema-urinario-e-excretor": {
+      "subject": "Biologia",
+      "slug": "sistema-urinario-e-excretor",
+      "deckKey": "naturezas/biologia/sistema-urinario-e-excretor",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T10:51:13.015Z"
+    },
+    "redacao-content/redacoes-nota-1000": {
+      "subject": "Redação",
+      "slug": "redacoes-nota-1000",
+      "deckKey": "outros/redacao/redacoes-nota-1000",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T10:54:54.585Z"
     }
   },
-  "lastRunAt": "2026-12-07T10:40:24.660Z",
+  "lastRunAt": "2026-12-07T10:54:54.585Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T10:40:24.660Z",
+  "lastRunAt": "2026-12-07T10:54:54.585Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9127,6 +9127,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T10:40:24.660Z"
+    },
+    {
+      "id": "biology-content/sistema-urinario-e-excretor-p3-2026-12-07T10:51:13.015Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "sistema-urinario-e-excretor",
+      "href": "/naturezas/biologia/sistema-urinario-e-excretor/",
+      "beforeChars": 2792,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T10:51:13.015Z"
+    },
+    {
+      "id": "redacao-content/redacoes-nota-1000-p3-2026-12-07T10:54:54.585Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "redacoes-nota-1000",
+      "href": "/outros/redacao/redacoes-nota-1000/",
+      "beforeChars": 45475,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T10:54:54.585Z"
     }
   ]
 }
