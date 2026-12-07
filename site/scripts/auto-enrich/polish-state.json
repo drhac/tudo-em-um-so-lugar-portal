@@ -515,9 +515,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T11:24:53.816Z"
+    },
+    "biology-content/zoologia-animais": {
+      "subject": "Biologia",
+      "slug": "zoologia-animais",
+      "deckKey": "naturezas/biologia/zoologia-animais",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 7,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T11:40:16.370Z"
+    },
+    "redacao-content/redacao-uem": {
+      "subject": "Redação",
+      "slug": "redacao-uem",
+      "deckKey": "outros/redacao/redacao-uem",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T11:39:55.788Z"
     }
   },
-  "lastRunAt": "2026-12-07T11:24:53.816Z",
+  "lastRunAt": "2026-12-07T11:39:55.788Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

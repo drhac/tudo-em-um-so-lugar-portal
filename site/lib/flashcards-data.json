@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:24:53.816Z",
+  "updatedAt": "2026-12-07T11:39:55.788Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2525,6 +2525,124 @@
           "front": "O que acontece se o candidato fizer quatro parágrafos em uma dissertação de 15 linhas na UFPR?",
           "back": "Deixa blocos nanicos de cerca de três linhas sem fôlego argumentativo. O ideal é três parágrafos equilibrados para desenvolver tese, argumentos e conclusão com coesão.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/biologia/zoologia-animais": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "zoologia-animais",
+      "updatedAt": "2026-12-07T11:40:16.370Z",
+      "cards": [
+        {
+          "front": "Qual filo animal carece de tecidos verdadeiros, ostíolos e ósculo, sendo a exceção à organização tecidual dos Metazoa?",
+          "back": "Porifera. São animais sem tecidos verdadeiros nem simetria definida; ostíolos são entradas de água e o ósculo é a saída, com coanócitos criando corrente para filtração.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual classe de Porifera possui espículas de carbonato de cálcio, diferentemente de Demospongiae e Hexactinellida?",
+          "back": "Calcarea. Possui espículas de carbonato de cálcio; Demospongiae tem síquina e/ou espongina; Hexactinellida tem espículas siliciosas de seis raios.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a célula característica dos cnidários que abriga o nematocisto para captura de presas e defesa?",
+          "back": "Cnidocito. Célula especializada dos cnidários que abriga o nematocisto, estrutura urticante usada na captura de presas e defesa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual plano corporal de cnidário é séssil com boca voltada para cima, como corais e hidras?",
+          "back": "Pólipo. Forma séssil com boca voltada para cima; a medusa é livre com boca voltada para baixo, como águas-vivas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual filo apresenta simetria radial, tecidos organizados, mas sem órgãos, com epiderme, gastroderme e mesogleia?",
+          "back": "Cnidaria. Diploblásticos com simetria radial, tecidos mas sem órgãos, e camadas epiderme, gastroderme e mesogleia entre elas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual filo animal não possui sistema circulatório, dependendo de difusão pela superfície corporal ou cavidade gastrovascular?",
+          "back": "Platyhelminthes. Sem sistema circulatório propriamente dito; troca por difusão limitada pela relação superfície-volume e espessura tecidual.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são sinapomorfias na cladística metazoária e por que diferenciam clados?",
+          "back": "Caracteres derivados compartilhados surgidos no ancestral comum de um clado e transmitidos aos descendentes, delimitando grupos monofiléticos, ao contrário de plesiomorfias ancestrais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual filo apresenta notocorda, tubo nervoso dorsal, fendas faringianas e cauda pós-anal em alguma fase do desenvolvimento?",
+          "back": "Chordata. Caracteres definidores dos cordados em alguma fase do desenvolvimento; vertebrados adicionam crânio e coluna vertebral.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual filo animal possui simetria bilateral, corpo metamericamente segmentado e inclui minhocas e sanguessugas?",
+          "back": "Annelida. Simetria bilateral e segmentação do corpo em metâmeros; exemplos são minhocas (Oligochaeta) e sanguessugas (Hirudinea).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual filo animal possui exoesqueleto de quitina, apêndices articulados e inclui insetos, aracnídeos e crustáceos?",
+          "back": "Arthropoda. Exoesqueleto de quitina, apêndices articulados e simetria bilateral; maior filo do reino animal em diversidade de espécies.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/redacao-uem": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "redacao-uem",
+      "updatedAt": "2026-12-07T11:39:55.788Z",
+      "cards": [
+        {
+          "front": "Qual a extensão obrigatória da redação da UEM, incluindo título e elementos de gênero?",
+          "back": "Mínimo de 15 linhas e máximo de 22 linhas na folha definitiva, incluindo título, local/data, vocativo, despedida e assinatura genérica quando exigidos pelo gênero.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a nota mínima eliminatória da redação UEM e o que ocorre abaixo dela?",
+          "back": "A nota mínima eliminatória é 24 pontos em 120. Abaixo disso, o candidato é desclassificado automaticamente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual gênero da UEM exige título obrigatório, vocativo e despedida, mas não usa 1ª pessoa do plural?",
+          "back": "Carta de solicitação. É epistolar institucional e protocolar, destinada a autoridade específica, com máscara formal e assinatura genérica obrigatória.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual gênero da UEM exige título obrigatório e usa 1ª pessoa do plural para mobilizar a opinião pública?",
+          "back": "Carta aberta. Combina moldura epistolar com circulação pública, vocativo coletivo e objetivo de cobrar posicionamento de autoridades e sociedade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual gênero da UEM NÃO usa título, vocativo nem despedida, focando em convencer leitor amplo?",
+          "back": "Artigo de opinião. Veiculado em jornais ou portais, exige título expressivo e tese clara, sem máscara epistolary.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual gênero da UEM NÃO exige título nem assinatura, sendo direcionado à banca ou leitor interessado?",
+          "back": "Resposta argumentativa. Estrutura voltada ao diálogo crítico com a coletânea, sem máscara epistolary ou jornalística.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro grave que causa perda severa no eixo Conteúdo da UEM?",
+          "back": "Misturar gêneros, como escrever carta quando o comando pede artigo, ou ignorar a máscara enunciativa exigida pela situação comunicativa concreta.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que acontece se houver discrepância igual ou superior a 25% entre os dois avaliadores cegos da UEM?",
+          "back": "Aciona-se um terceiro avaliador para definir a nota, garantindo correção dupla cega e isonomia na avaliação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual gênero da UEM permite título dispensado, salvo indicação do comando, e comenta notícia publicada?",
+          "back": "Carta de leitor. Veiculada em seção de correspondência, tem tom curto e direto, com editor e público leitor como destinatários.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o núcleo comum obrigatório a todos os cinco gêneros da redação UEM?",
+          "back": "15 a 22 linhas, norma-padrão, diálogo crítico com a coletânea sem cópia e tese fundamentada, independentemente do gênero exigido.",
+          "tag": "Conceito"
         }
       ]
     }

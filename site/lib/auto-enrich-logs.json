@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T11:24:53.816Z",
+  "lastRunAt": "2026-12-07T11:39:55.788Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9229,6 +9229,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T11:24:53.816Z"
+    },
+    {
+      "id": "biology-content/zoologia-animais-p3-2026-12-07T11:40:16.370Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "zoologia-animais",
+      "href": "/naturezas/biologia/zoologia-animais/",
+      "beforeChars": 58149,
+      "addedChars": 7,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T11:40:16.370Z"
+    },
+    {
+      "id": "redacao-content/redacao-uem-p3-2026-12-07T11:39:55.788Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "redacao-uem",
+      "href": "/outros/redacao/redacao-uem/",
+      "beforeChars": 60816,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T11:39:55.788Z"
     }
   ]
 }
