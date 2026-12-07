@@ -1391,9 +1391,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T21:09:50.908Z"
+    },
+    "history-content/imperialismo": {
+      "subject": "História",
+      "slug": "imperialismo",
+      "deckKey": "humanas/historia/imperialismo",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 62,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T21:25:17.024Z"
+    },
+    "portuguese-content/dissertacao-argumentativa": {
+      "subject": "Português",
+      "slug": "dissertacao-argumentativa",
+      "deckKey": "outros/portugues/dissertacao-argumentativa",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1115,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T21:24:40.794Z"
     }
   },
-  "lastRunAt": "2026-12-07T21:09:50.908Z",
+  "lastRunAt": "2026-12-07T21:24:40.794Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

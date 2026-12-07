@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:09:50.908Z",
+  "updatedAt": "2026-12-07T21:24:40.794Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -6802,6 +6802,124 @@
           "front": "Quando o u em qu e gu é pronunciado e não muda?",
           "back": "É pronunciado quando seguido de a ou o, como em água e frequente, formando semivogal. É mudo antes de e e i, como em queijo e guerra.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/historia/imperialismo": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "imperialismo",
+      "updatedAt": "2026-12-07T21:25:17.024Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre imperialismo e colonialismo segundo a aula?",
+          "back": "Imperialismo é relação de poder que pode ser territorial, política, econômica ou cultural. Colonialismo é domínio específico de uma potência sobre território e população. Não são sinônimos perfeitos: há influência imperial sem anexação formal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o critério estabelecido na Conferência de Berlim para reconhecimento de soberania na África?",
+          "back": "Ocupação efetiva. As potências deveriam demonstrar controle real sobre o território, não apenas proclamar reivindicações. Nenhum representante africano participou da conferência.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a causa central do imperialismo na teoria de John A. Hobson?",
+          "back": "Subconsumção: concentração de renda reduz o poder de compra interno, criando excedentes de capital e mercadorias que buscam saída em regiões menos desenvolvidas com juros mais altos e matérias-primas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como Lenin interpreta o imperialismo em relação às fases do capitalismo?",
+          "back": "Fase superior do capitalismo: capitalismo de monopólio, exportação de capital, divisão do mundo entre potências e formação de cartéis. O imperialismo é estágio necessário da acumulação imperial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal diferença entre imperialismo colonial de ocupação e informal?",
+          "back": "Ocupação envolve anexação formal e administração direta, como na África pós-Berlim. Informal impõe controle político e econômico sobre território soberano, sem anexação, como na China com esferas de influência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o resultado das Guerras do Ópio para a China?",
+          "back": "Tratados desiguais que impuseram comércio livre, abriram portos ao comércio estrangeiro, concederam extraterritorialidade e criaram esferas de influência, sem anexação formal imediata.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que foi a Política da Porta Aberta nos Estados Unidos?",
+          "back": "Proposta estadunidense para garantir acesso igualitário de todas as potências ao comércio chinês dentro das esferas de influência, preservando a integridade territorial da China formalmente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o papel do Brasil no imperialismo britânico do século XIX?",
+          "back": "Imperialismo informal: influência britânica via comércio de café, financiamento de ferrovias e dependência econômica, sem anexação territorial formal do Brasil pelo Reino Unido.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao ligar imperialismo à Primeira Guerra Mundial?",
+          "back": "Dizer que o imperialismo causou sozinho a guerra. Ele contribuiu para rivalidades, mas nacionalismos, alianças militares e corrida armamentista também foram fatores decisivos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o impacto do regime de Leopoldo II no Congo?",
+          "back": "Domínio pessoal do rei belga, baseado em extração de borracha e marfim com trabalho forçado, considerado um dos regimes coloniais mais brutais do período imperialista.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/portugues/dissertacao-argumentativa": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "dissertacao-argumentativa",
+      "updatedAt": "2026-12-07T21:24:40.794Z",
+      "cards": [
+        {
+          "front": "Qual a diferença essencial entre dissertação expositiva e argumentativa no vestibular?",
+          "back": "A expositiva explica conceitos ou dados consensuais sem tomar partido; a argumentativa formula uma tese contestável sobre tema controverso e mobiliza provas racionais para persuadir o leitor.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o tangenciamento na redação do ENEM e como difere da fuga total ao tema?",
+          "back": "Tangenciamento é abordar apenas o assunto amplo ignorando o recorte específico da proposta, prejudicando C2 e C3. Fuga total ao tema resulta em nota zero.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os três movimentos obrigatórios da introdução canônica da dissertação argumentativa?",
+          "back": "Contextualização produtiva, problematização cobrindo integralmente o recorte temático e tese analítica que projeta os dois argumentos do desenvolvimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os quatro movimentos obrigatórios de cada parágrafo do desenvolvimento?",
+          "back": "Tópico frasal argumentativo, fundamentação com repertório sociocultural legítimo, aprofundamento crítico e fechamento do parágrafo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é tese analítica e por que ela deve projetar D1 e D2?",
+          "back": "É uma tese clara e contestável que já antecipa os dois eixos argumentativos independentes do desenvolvimento, guiando a organização estratégica do texto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a estrutura do argumento de Toulmin citada na aula?",
+          "back": "Dado, garantia, qualificador e respaldo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual erro grave ao iniciar o tópico frasal de um parágrafo argumentativo?",
+          "back": "Iniciar com citação crua. O tópico frasal deve ser uma tese parcial argumentativa, nunca uma citação isolada.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os tipos de prova listados na aula para fundamentação argumentativa?",
+          "back": "Prova lógica, empírica, testemunhal e documental.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são modalizadores e léxico axiológico na dissertação argumentativa?",
+          "back": "Recursos linguísticos que expressam a posição enunciativa do autor e valores do texto, exigidos pela Competência IV do ENEM.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a exigência da Competência III do ENEM na redação?",
+          "back": "Selecionar, relacionar, organizar e interpretar informações, fatos, opiniões e argumentos em defesa de um ponto de vista, com projeto de texto estratégico.",
+          "tag": "Conceito"
         }
       ]
     }

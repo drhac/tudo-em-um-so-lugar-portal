@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T21:09:50.908Z",
+  "lastRunAt": "2026-12-07T21:24:40.794Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10470,6 +10470,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T21:09:50.908Z"
+    },
+    {
+      "id": "history-content/imperialismo-p3-2026-12-07T21:25:17.024Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "imperialismo",
+      "href": "/humanas/historia/imperialismo/",
+      "beforeChars": 73393,
+      "addedChars": 62,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T21:25:17.024Z"
+    },
+    {
+      "id": "portuguese-content/dissertacao-argumentativa-p3-2026-12-07T21:24:40.794Z",
+      "phase": 3,
+      "subject": "Português",
+      "areaId": "outros",
+      "slug": "dissertacao-argumentativa",
+      "href": "/outros/portugues/dissertacao-argumentativa/",
+      "beforeChars": 51326,
+      "addedChars": 1115,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T21:24:40.794Z"
     }
   ]
 }
