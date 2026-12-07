@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T06:06:24.722Z",
+  "lastRunAt": "2026-12-07T06:21:24.487Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -456,6 +456,36 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T06:06:24.722Z"
+    },
+    "chemistry-content/equilibrio-quimico": {
+      "subject": "Química",
+      "slug": "equilibrio-quimico",
+      "addedChars": 6937,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Equilíbrio Iônico da Água e a Constante Kw",
+        "Escala de pH e pOH",
+        "Constantes Ka e Kb: Força de Ácidos e Bases",
+        "Tabela Comparativa: Kw, pH, pOH, Ka e Kb",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T06:21:28.566Z"
+    },
+    "chemistry-content/funcoes-inorganicas": {
+      "subject": "Química",
+      "slug": "funcoes-inorganicas",
+      "addedChars": 7064,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Reações de Neutralização: Ácido + Base → Sal + Água",
+        "Indicadores Ácido-Base: Substâncias que Revelam o pH",
+        "Titulação Ácido-Base: Determinando Concentrações com Precisão",
+        "Tabela Comparativa: Indicadores Ácido-Base Comuns",
+        "Exemplos Resolvidos Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T06:21:24.487Z"
     }
   }
 }

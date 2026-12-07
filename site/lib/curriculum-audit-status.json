@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T06:07:12.854Z",
+  "generatedAt": "2026-12-07T06:22:35.963Z",
   "summary": {
-    "generatedAt": "2026-12-07T06:07:12.854Z",
+    "generatedAt": "2026-12-07T06:22:35.963Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 531,
-    "shallow": 14,
+    "covered": 533,
+    "shallow": 12,
     "missing": 2,
     "coveragePct": 97
   },
@@ -115,10 +115,10 @@
       "subjectName": "Química",
       "areaId": "naturezas",
       "totalTopics": 56,
-      "covered": 53,
-      "shallow": 3,
+      "covered": 55,
+      "shallow": 1,
       "missing": 0,
-      "coveragePct": 95
+      "coveragePct": 98
     },
     {
       "subjectSlug": "fisica",
@@ -161,7 +161,7 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 16,
+  "lessonsWithGaps": 14,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -226,73 +226,6 @@
       ],
       "shallow": [],
       "priorityScore": 5
-    },
-    {
-      "key": "chemistry-content/equilibrio-quimico",
-      "subjectSlug": "quimica",
-      "subject": "Química",
-      "areaId": "naturezas",
-      "dir": "chemistry-content",
-      "slug": "equilibrio-quimico",
-      "targetFile": "site/lib/topics/chemistry-content/equilibrio-quimico.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "qui-equilibrio-ionico-ph-ka-kb",
-          "label": "Equilíbrio Iônico da Água (Kw), Escala de pH e pOH e Constantes Ka e Kb",
-          "terms": [
-            "escala de ph",
-            "produto ionico da agua",
-            "constante de acidez",
-            "grau de ionizacao",
-            "lei de ostwald"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 2
-    },
-    {
-      "key": "chemistry-content/funcoes-inorganicas",
-      "subjectSlug": "quimica",
-      "subject": "Química",
-      "areaId": "naturezas",
-      "dir": "chemistry-content",
-      "slug": "funcoes-inorganicas",
-      "targetFile": "site/lib/topics/chemistry-content/funcoes-inorganicas.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "qui-neutralizacao-indicadores",
-          "label": "Reações de Neutralização e Indicadores Ácido-Base",
-          "terms": [
-            "reacao de neutralizacao",
-            "indicadores acido-base",
-            "fenolftaleina",
-            "tornassol",
-            "calagem"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 2
     },
     {
       "key": "chemistry-content/reacoes-organicas",

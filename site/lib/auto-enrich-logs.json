@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T06:06:24.722Z",
+  "lastRunAt": "2026-12-07T06:21:24.487Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8465,6 +8465,54 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T06:06:24.722Z"
+    },
+    {
+      "id": "chemistry-content/equilibrio-quimico-p3b-2026-12-07T06:21:28.566Z",
+      "phase": 4,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "equilibrio-quimico",
+      "href": "/naturezas/quimica/equilibrio-quimico/",
+      "beforeChars": 36322,
+      "addedChars": 6937,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Equilíbrio Iônico da Água e a Constante Kw",
+        "Escala de pH e pOH",
+        "Constantes Ka e Kb: Força de Ácidos e Bases",
+        "Tabela Comparativa: Kw, pH, pOH, Ka e Kb",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T06:21:28.566Z"
+    },
+    {
+      "id": "chemistry-content/funcoes-inorganicas-p3b-2026-12-07T06:21:24.487Z",
+      "phase": 4,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "funcoes-inorganicas",
+      "href": "/naturezas/quimica/funcoes-inorganicas/",
+      "beforeChars": 38859,
+      "addedChars": 7064,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Reações de Neutralização: Ácido + Base → Sal + Água",
+        "Indicadores Ácido-Base: Substâncias que Revelam o pH",
+        "Titulação Ácido-Base: Determinando Concentrações com Precisão",
+        "Tabela Comparativa: Indicadores Ácido-Base Comuns",
+        "Exemplos Resolvidos Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T06:21:24.487Z"
     }
   ]
 }
