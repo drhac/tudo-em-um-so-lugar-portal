@@ -48,6 +48,14 @@
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
+.katex-inline-wrap .katex {
+  font-size: 1.02em;
+}
+
+.katex-display-block .katex-display {
+  margin: 0.25rem 0;
+}
+
 /* Tema Sépia Quente (pergaminho confortável para leitura longa) */
 html[data-reading-theme="sepia"] {
   color-scheme: light;

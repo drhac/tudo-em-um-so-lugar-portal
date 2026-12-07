@@ -338,3 +338,69 @@ export function renderFormulaKatex(rawExpr: string): string | null {
     return null;
   }
 }
+
+/**
+ * Renderiza blocos de LaTeX display (`$$...$$`) diretamente via KaTeX com throwOnError: true.
+ */
+export function renderRawLatexDisplay(rawLatex: string): string | null {
+  const latex = rawLatex
+    .trim()
+    .replace(/^\$\$/, "")
+    .replace(/\$\$$/, "")
+    .replace(/\r?\n/g, " ")
+    .replace(/−/g, "-")
+    .trim();
+  if (!latex || latex.length > 600 || !isBalanced(latex)) return null;
+
+  try {
+    const html = katex.renderToString(latex, {
+      displayMode: true,
+      throwOnError: true,
+      strict: false,
+      trust: false,
+    });
+    if (html.includes("katex-error")) return null;
+    return html;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Renderiza expressões LaTeX inline (`$...$`) com proteção rígida contra valores monetários (`R$ 50`).
+ */
+export function renderRawLatexInline(rawLatex: string): string | null {
+  const latex = rawLatex
+    .trim()
+    .replace(/^\$/, "")
+    .replace(/\$$/, "")
+    .replace(/−/g, "-")
+    .trim();
+  if (!latex || latex.length > 220 || !isBalanced(latex)) return null;
+
+  // Bloqueia valores monetários (ex.: 50,00 reais, 1.200,00, 100 mil)
+  if (/^\d[\d.,]*\s*(?:reais|real|mil|milh(?:ão|ões)|bilh(?:ão|ões)|%)/i.test(latex)) {
+    return null;
+  }
+
+  // Exige sinal matemático, comando LaTeX, letra grega ou identificador matemático curto (ex.: z, t, xy)
+  const looksMath =
+    /\\[a-zA-Z]+/.test(latex) ||
+    /[_^=+\-*/<>()|,;·×±≤≥≠≈∞]/.test(latex) ||
+    /[α-ωΑ-ΩΔπθλφμρστωΩ]/.test(latex) ||
+    /^[A-Za-z][A-Za-z0-9]{0,2}$/.test(latex);
+  if (!looksMath) return null;
+
+  try {
+    const html = katex.renderToString(latex, {
+      displayMode: false,
+      throwOnError: true,
+      strict: false,
+      trust: false,
+    });
+    if (html.includes("katex-error")) return null;
+    return html;
+  } catch {
+    return null;
+  }
+}

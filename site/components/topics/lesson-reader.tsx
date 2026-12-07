@@ -31,7 +31,12 @@ import {
   TOTAL_CATALOG_LESSONS,
   type CatalogLessonItem,
 } from "@/lib/catalog-index";
-import { renderFormulaKatex, splitFormulaAndNote } from "@/lib/katex-formula";
+import {
+  renderFormulaKatex,
+  renderRawLatexDisplay,
+  renderRawLatexInline,
+  splitFormulaAndNote,
+} from "@/lib/katex-formula";
 import { useReadingPreferences } from "@/lib/reading-preferences";
 import {
   readLessonPageProgress,
@@ -292,9 +297,9 @@ const inline = (
   glossaryCtx?: GlossaryMatchCtx,
 ): ReactNode[] => {
   const result: ReactNode[] = [];
-  // Markdown links (external https:// and safe internal /path) are recognized before bare URLs, avoiding nested anchors.
+  // Inline LaTeX ($...$, currency-safe for R$/US$) is matched first so subscripts/backslashes inside $...$ go straight to KaTeX.
   const pattern =
-    /\*\*([^*]+)\*\*|\[([^\]]+)\]\(((?:https?:\/\/[^)]+|\/(?![/\\])[^)\s]*))\)|(https?:\/\/[^\s<>"']+)|([A-Za-z0-9τ])⃗(?:_([\p{L}\p{N}]+))?|(?<![\p{L}\p{N}_])([A-Za-zΔλρφτψ])_\{([^}]+)\}|(?<![\p{L}\p{N}_])([A-Za-zΔλρφτψ])_([\p{L}\p{N}]+)|\^([0-9n])/gu;
+    /(?<![A-Za-z\\$])\$(?!\$|\s)([^$\n]+?)(?<!\s)\$(?!\$|\d)|\*\*([^*]+)\*\*|\[([^\]]+)\]\(((?:https?:\/\/[^)]+|\/(?![/\\])[^)\s]*))\)|(https?:\/\/[^\s<>"']+)|([A-Za-z0-9τ])⃗(?:_([\p{L}\p{N}]+))?|(?<![\p{L}\p{N}_])([A-Za-zΔλρφτψ])_\{([^}]+)\}|(?<![\p{L}\p{N}_])([A-Za-zΔλρφτψ])_([\p{L}\p{N}]+)|\^([0-9n])/gu;
   const linkClass =
     "break-words text-[var(--accent-text)] underline decoration-[var(--accent-soft)]/50 underline-offset-4 transition-colors hover:decoration-[var(--accent-text)] hover:text-text focus-visible:outline-none focus-visible:shadow-focus";
   let offset = 0;
@@ -311,60 +316,77 @@ const inline = (
       );
     }
     if (match[1]) {
+      const katexInline = renderRawLatexInline(match[1]);
+      if (katexInline) {
+        result.push(
+          <span
+            key={match.index}
+            className="katex-inline-wrap mx-[0.06em] inline-block align-baseline text-text"
+            dangerouslySetInnerHTML={{ __html: katexInline }}
+          />,
+        );
+      } else {
+        result.push(
+          highlightPlainText(match[0], highlightTerm, userHighlights, glossaryCtx),
+        );
+      }
+    } else if (match[2]) {
       result.push(
         <strong key={match.index} className="font-semibold text-text">
-          {highlightPlainText(match[1], highlightTerm, userHighlights)}
+          {match[2].includes("$")
+            ? inline(match[2], highlightTerm, userHighlights)
+            : highlightPlainText(match[2], highlightTerm, userHighlights)}
         </strong>,
       );
-    } else if (match[2]) {
-      const targetHref = match[3];
+    } else if (match[3]) {
+      const targetHref = match[4];
       if (targetHref.startsWith("/") && !targetHref.startsWith("//")) {
         result.push(
           <Link key={match.index} href={targetHref} className={linkClass}>
-            {highlightPlainText(match[2], highlightTerm, userHighlights)}
+            {highlightPlainText(match[3], highlightTerm, userHighlights)}
           </Link>,
         );
       } else {
         result.push(
           <a key={match.index} href={targetHref} className={linkClass}>
-            {highlightPlainText(match[2], highlightTerm, userHighlights)}
+            {highlightPlainText(match[3], highlightTerm, userHighlights)}
           </a>,
         );
       }
-    } else if (match[5]) {
+    } else if (match[6]) {
       result.push(
         <span
           key={match.index}
-          aria-label={`vetor ${match[5]}${match[6] ? ` ${match[6]}` : ""}`}
+          aria-label={`vetor ${match[6]}${match[7] ? ` ${match[7]}` : ""}`}
         >
           <span
             aria-hidden="true"
             className="inline-flex flex-col items-center align-middle leading-none"
           >
             <span className="text-[0.7em] leading-[0.65]">→</span>
-            <span>{match[5]}</span>
+            <span>{match[6]}</span>
           </span>
-          {match[6] && <sub>{match[6]}</sub>}
+          {match[7] && <sub>{match[7]}</sub>}
         </span>,
       );
-    } else if (match[7]) {
+    } else if (match[8]) {
       result.push(
         <span key={match.index}>
-          {match[7]}
-          <sub>{match[8]}</sub>
+          {match[8]}
+          <sub>{match[9]}</sub>
         </span>,
       );
-    } else if (match[9]) {
+    } else if (match[10]) {
       result.push(
         <span key={match.index}>
-          {match[9]}
-          <sub>{match[10]}</sub>
+          {match[10]}
+          <sub>{match[11]}</sub>
         </span>,
       );
-    } else if (match[11]) {
-      result.push(<sup key={match.index}>{match[11]}</sup>);
+    } else if (match[12]) {
+      result.push(<sup key={match.index}>{match[12]}</sup>);
     } else {
-      let url = match[4];
+      let url = match[5];
       let suffix = "";
       // Keep sentence punctuation outside the link; retain balanced URL parentheses.
       while (
@@ -388,7 +410,7 @@ const inline = (
           suffix,
         );
       } catch {
-        result.push(match[4]);
+        result.push(match[5]);
       }
     }
     offset = pattern.lastIndex;
@@ -720,7 +742,63 @@ function LessonText({
             </blockquote>,
           );
         }
+        const trimmedBlock = block.trim();
+        if (
+          trimmedBlock.startsWith("$$") &&
+          trimmedBlock.endsWith("$$") &&
+          trimmedBlock.length > 4 &&
+          trimmedBlock.indexOf("$$", 2) === trimmedBlock.length - 2
+        ) {
+          const displayHtml = renderRawLatexDisplay(trimmedBlock.slice(2, -2));
+          if (displayHtml) {
+            return renderWithVisual(
+              <div
+                key={i}
+                className="katex-display-block my-2 overflow-x-auto rounded-xl border border-line/75 bg-surface-2/80 px-4 py-3 text-center text-text shadow-hair"
+                aria-label="Equação matemática"
+              >
+                <div
+                  className="katex-formula-wrap text-text"
+                  dangerouslySetInnerHTML={{ __html: displayHtml }}
+                />
+              </div>,
+            );
+          }
+        }
         const joinedParagraph = lines.join(" ").replace(/\s+$/, "");
+        if (joinedParagraph.includes("$$") && /\$\$[\s\S]+?\$\$/.test(joinedParagraph)) {
+          const segments = joinedParagraph.split(/(\$\$[\s\S]+?\$\$)/g);
+          return renderWithVisual(
+            <div key={i} className="space-y-3">
+              {segments.map((seg, sIdx) => {
+                const tSeg = seg.trim();
+                if (!tSeg) return null;
+                if (tSeg.startsWith("$$") && tSeg.endsWith("$$") && tSeg.length > 4) {
+                  const html = renderRawLatexDisplay(tSeg.slice(2, -2));
+                  if (html) {
+                    return (
+                      <div
+                        key={sIdx}
+                        className="katex-display-block overflow-x-auto rounded-xl border border-line/75 bg-surface-2/80 px-4 py-3 text-center text-text shadow-hair"
+                        aria-label="Equação matemática"
+                      >
+                        <div
+                          className="katex-formula-wrap text-text"
+                          dangerouslySetInnerHTML={{ __html: html }}
+                        />
+                      </div>
+                    );
+                  }
+                }
+                return (
+                  <p key={sIdx}>
+                    {inline(tSeg, highlightTerm, userHighlights, glossaryCtx)}
+                  </p>
+                );
+              })}
+            </div>,
+          );
+        }
         const calloutMatch = joinedParagraph.match(
           /^\*\*(Pegadinha[^*]{0,36}|Atenção[^*]{0,30}|Cuidado[^*]{0,30}|Erro comum[^*]{0,30}|Analogia[^*]{0,30}|Intuição[^*]{0,30}|Na prática[^*]{0,30}|Exemplo resolvido[^*]{0,36}|Exemplo[^*]{0,30}|Resumo[^*]{0,30}|Em síntese[^*]{0,30}|Dica[^*]{0,30})\s*:?\*\*\s*:?\s+([\s\S]+)$/i,
         );
