@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:10:07.194Z",
+  "updatedAt": "2026-12-07T14:25:03.650Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -3803,6 +3803,124 @@
           "front": "O que caracteriza alusão histórica, literária ou cultural na redação e qual cuidado é indispensável?",
           "back": "Remete sinteticamente a evento, obra ou conceito reconhecido sem transcrever frases. Deve ser acompanhada de explicação clara para que o argumento não fique obscuro ou descontextualizado.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/hidrografia": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "hidrografia",
+      "updatedAt": "2026-12-07T14:24:57.532Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre rio perene, intermitente e efêmero quanto ao regime de vazão?",
+          "back": "Perenes fluem o ano todo; intermitentes secam em parte do ano; efêmeros correm apenas após chuvas, sendo secos a maior parte do tempo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como calcular a vazão média Q usando volume e tempo?",
+          "back": "Q = V/t, onde V é o volume de água e t o intervalo de tempo, resultando em m³/s.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre aquífero livre e cativo (confinado)?",
+          "back": "Livre tem superfície livre em contato com a atmosfera; cativo fica confinado entre camadas impermeáveis, sob pressão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o sistema de drenagem dendrítico?",
+          "back": "Padrão em galhos, típico de regiões com litologia e relevo homogêneos, sem controle estrutural predominante.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre golfo e baía na classificação hidrográfica marinha?",
+          "back": "Golfo é penetração profunda e estreita do oceano entre massas de terra; baía é menor, com abertura mais ampla para o mar.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é o exutório de uma bacia hidrográfica?",
+          "back": "É o ponto de saída da água da bacia, onde a rede de drenagem desemboca em outro corpo d'água ou no oceano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum ao confundir bacia hidrográfica com limite político?",
+          "back": "A bacia é uma unidade física de drenagem delimitada por divisores de água, não coincidindo necessariamente com fronteiras administrativas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é comprometimento hídrico e como se calcula?",
+          "back": "(demanda ÷ oferta de referência) × 100%, devendo informar período, local e critério de oferta de referência.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre lago e lagoa?",
+          "back": "Lago é corpo d'água parado em depressão do relevo, de maior extensão e profundidade; lagoa é rasa e de pequena extensão, comum em planícies e planaltos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são vazões de referência VQ90, VQ95 e Q100?",
+          "back": "VQ90 e VQ95 são vazões excedidas 90% e 95% do tempo, respectivamente; Q100 é a vazão de projeto com período de retorno de 100 anos.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "outros/literatura/trovadorismo-e-humanismo": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "trovadorismo-e-humanismo",
+      "updatedAt": "2026-12-07T14:25:03.650Z",
+      "cards": [
+        {
+          "front": "Qual gênero trovadoresco tem eu lírico feminino, saudade do amigo ausente e refrão, embora escrito por homens?",
+          "back": "Cantiga de amigo. O eu lírico é feminino, mas os trovadores medievais eram homens; marca-se por paralelismo e refrão, ligados à origem oral e musical.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No galego-português, o que significa 'mia senhor' nas cantigas de amor e a quem se refere?",
+          "back": "Significa 'minha senhora' e refere-se à mulher idealizada e inacessível. 'Senhor' era uniforme no galego-português, refletindo a vassalagem amorosa feudal.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença técnica entre escárnio e maldizer na poesia trovadoresca?",
+          "back": "Escárnio é crítica irônica, velada e indireta, com duplo sentido. Maldizer é ataque direto e explícito, sem disfarce.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual métrica predomina nas cantigas trovadorescas e quais são suas redondilhas?",
+          "back": "A medida velha, com redondilha menor de 5 sílabas e redondilha maior de 7 sílabas, além de estrofes como trovo e cobla.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quem cunhou o termo 'dolce stil novo' e em qual obra?",
+          "back": "Dante Alighieri, no canto XXIV do Purgatório da Divina Comédia, ao elogiar Guinizzelli como pai dessa nova poesia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é 'gentilezza' segundo Guinizzelli no Dolce Stil Novo?",
+          "back": "Nobreza de alma, não de nascimento. A verdadeira nobreza deriva da virtude interior e do amor, rompendo com a nobreza feudal de sangue.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como é estruturado o Canzoniere de Petrarca em partes e quantos poemas tem cada uma?",
+          "back": "Divide-se em Rerum vulgarium fragmenta: 266 poemas sobre Laura viva e 100 sobre sua morte e luto, totalizando 366 poemas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual esquema de rima e estrutura tem o soneto petrarquista?",
+          "back": "Dois quartetos (ABBA ABBA) e dois tercetos (CDC CDC ou CDE CDE), com volta entre o oitavo e o nono verso.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual erro comum ao analisar o eu lírico nas cantigas de amigo?",
+          "back": "Confundir eu lírico com autor: o eu lírico é feminino, mas os trovadores medievais eram homens que escreviam na voz de uma mulher.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a posição de Gil Vicente sobre o clero em suas peças?",
+          "back": "Ataca a corrupção moral do clero, como o frade mundano, mas mantém visão cristã medieval de salvação e condenação, não sendo antirreligioso.",
+          "tag": "Exceção"
         }
       ]
     }

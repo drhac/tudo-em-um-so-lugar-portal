@@ -779,9 +779,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T14:10:07.194Z"
+    },
+    "geography-content/hidrografia": {
+      "subject": "Geografia",
+      "slug": "hidrografia",
+      "deckKey": "humanas/geografia/hidrografia",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T14:24:57.532Z"
+    },
+    "literature-content/trovadorismo-e-humanismo": {
+      "subject": "Literatura",
+      "slug": "trovadorismo-e-humanismo",
+      "deckKey": "outros/literatura/trovadorismo-e-humanismo",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T14:25:03.650Z"
     }
   },
-  "lastRunAt": "2026-12-07T14:10:07.194Z",
+  "lastRunAt": "2026-12-07T14:25:03.650Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
