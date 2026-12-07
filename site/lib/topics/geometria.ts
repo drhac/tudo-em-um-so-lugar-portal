@@ -1,0 +1,153 @@
+import type { SubjectTopics } from "./types";
+
+export const geometria: SubjectTopics = {
+  area: "exatas",
+  slug: "geometria",
+  name: "Geometria",
+  tagline: "Formas, medidas e relações no plano e no espaço.",
+  intro:
+    "Do ângulo ao sólido de revolução: reconhecer propriedades, justificar relações e calcular medidas com precisão — no plano, no espaço e no plano cartesiano.",
+  keywords: ["geometria", "triângulos", "trigonometria", "geometria espacial", "geometria analítica"],
+  groups: [
+    {
+      id: "geometria-plana",
+      label: "Geometria Plana",
+      tagline: "Figuras, ângulos e demonstrações.",
+      topics: [
+        {
+          name: "Ângulos e retas",
+          slug: "angulos-e-retas",
+          description: "Paralelas, transversais e as relações entre ângulos.",
+          icon: "ruler",
+          year: 1,
+        },
+        {
+          name: "Triângulos",
+          slug: "triangulos",
+          description: "Classificação, congruência e a soma dos ângulos internos.",
+          icon: "triangle",
+          year: 1,
+        },
+        {
+          name: "Quadriláteros",
+          slug: "quadrilateros",
+          description: "Paralelogramos, trapézios e suas propriedades.",
+          icon: "shapes",
+          year: 1,
+        },
+        {
+          name: "Circunferência e círculo",
+          slug: "circunferencia-e-circulo",
+          description: "Arcos, cordas, tangentes e ângulos no círculo.",
+          icon: "circle",
+          year: 2,
+        },
+        {
+          name: "Áreas e perímetros",
+          slug: "areas-e-perimetros",
+          description: "Fórmulas, composição de figuras e de áreas sombreadas.",
+          icon: "grid-3x3",
+          year: 1,
+        },
+        {
+          name: "Semelhança e teorema de Tales",
+          slug: "semelhanca-e-teorema-de-tales",
+          description: "Proporcionalidade em figuras e feixes de retas paralelas.",
+          icon: "columns-3",
+          year: 2,
+        },
+        {
+          name: "Relações métricas e Pitágoras",
+          slug: "relacoes-metricas-e-pitagoras",
+          description: "Alturas, projeções e o teorema mais famoso da geometria.",
+          icon: "radical",
+          year: 2,
+        },
+      ],
+    },
+    {
+      id: "trigonometria",
+      label: "Trigonometria",
+      tagline: "Ângulos que viram números.",
+      topics: [
+        {
+          name: "Razões trigonométricas",
+          slug: "razoes-trigonometricas",
+          description: "Seno, cosseno e tangente no triângulo retângulo.",
+          icon: "triangle",
+          year: 2,
+        },
+        {
+          name: "Ciclo trigonométrico",
+          slug: "ciclo-trigonometrico",
+          description: "Arcos, quadrantes, sinais e redução ao primeiro quadrante.",
+          icon: "circle",
+          year: 3,
+        },
+        {
+          name: "Identidades e equações",
+          slug: "identidades-e-equacoes",
+          description: "Relações fundamentais e resolução de equações trigonométricas.",
+          icon: "equal",
+          year: 3,
+        },
+        {
+          name: "Lei dos senos e cossenos",
+          slug: "lei-dos-senos-e-cossenos",
+          description: "Resolver triângulos quaisquer, não só os retângulos.",
+          icon: "scale",
+          year: 3,
+        },
+      ],
+    },
+    {
+      id: "espacial-e-analitica",
+      label: "Espacial e Analítica",
+      tagline: "Volume, coordenadas e vetores.",
+      topics: [
+        {
+          name: "Prismas e pirâmides",
+          slug: "prismas-e-piramides",
+          description: "Área da base, volume e relação de Euler.",
+          icon: "box",
+          year: 2,
+        },
+        {
+          name: "Cilindros, cones e esferas",
+          slug: "cilindros-cones-e-esferas",
+          description: "Sólidos de revolução, áreas e volumes.",
+          icon: "cylinder",
+          year: 3,
+        },
+        {
+          name: "Ponto, reta e plano",
+          slug: "ponto-reta-e-plano",
+          description: "Posições relativas e distâncias no espaço.",
+          icon: "layers",
+          year: 3,
+        },
+        {
+          name: "Geometria analítica",
+          slug: "geometria-analitica",
+          description: "Distância, ponto médio, equação da reta e coeficiente angular.",
+          icon: "chart-line",
+          year: 3,
+        },
+        {
+          name: "Circunferência e cônicas",
+          slug: "circunferencia-e-conicas",
+          description: "Equação da circunferência, elipse, parábola e hipérbole.",
+          icon: "circle",
+          year: 3,
+        },
+        {
+          name: "Vetores",
+          slug: "vetores",
+          description: "Operações, módulo, produto escalar e aplicações.",
+          icon: "arrow-right",
+          year: 3,
+        },
+      ],
+    },
+  ],
+};

@@ -1,0 +1,220 @@
+name: Enriquecimento Automático 24h (IA)
+
+on:
+  # Disparado exclusivamente via Cloudflare Cron Worker tudo-em-um-cron (10 em 10 min) ou manualmente
+  workflow_dispatch:
+    inputs:
+      phase:
+        description: "Modo: both (Robô 1 Fase 1 + Robô 2 Enciclopédia no mesmo ciclo), 1 (só Robô 1) ou 2 (só Robô 2)"
+        required: false
+        default: "both"
+      subject:
+        description: "Matéria específica (opcional, ex.: Biologia, Física, História). Vazio = próxima da fila."
+        required: false
+        default: ""
+      slug:
+        description: "Slug específico de aula (opcional, ex.: bioquimica-celular)"
+        required: false
+        default: ""
+      batch:
+        description: "Capítulos por ciclo no Robô 2 Enciclopédia (padrão: 3)"
+        required: false
+        default: "3"
+      model:
+        description: "Modelo OpenAI-compatível (opcional; vazio = variáveis AI_MODEL / AI_MODEL_ENCYCLOPEDIA)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+  deployments: write
+
+concurrency:
+  group: auto-enrich-content
+  cancel-in-progress: false
+
+jobs:
+  enrich-one-lesson:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: site/package-lock.json
+
+      - name: Instalar dependências do site
+        working-directory: site
+        run: npm ci
+
+      - name: Limpar resumos temporários de ciclos anteriores
+        run: rm -f site/scripts/auto-enrich/last-run*.json
+
+      - name: "Ciclo Paralelo — Robô 1 + Robô 2 (Modo Dual)"
+        if: ${{ inputs.phase != '1' && inputs.phase != '2' }}
+        continue-on-error: true
+        working-directory: site
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_API_KEY_ENCYCLOPEDIA: ${{ secrets.AI_API_KEY_ENCYCLOPEDIA }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://integrate.api.nvidia.com/v1' }}
+          AI_MODEL: ${{ inputs.model || vars.AI_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          AI_MODEL_ENCYCLOPEDIA: ${{ inputs.model || vars.AI_MODEL_ENCYCLOPEDIA || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          ENRICH_PHASE: "both"
+          ENRICH_SUBJECT: ${{ inputs.subject || '' }}
+          ENRICH_SLUG: ${{ inputs.slug || '' }}
+          ENRICH_BATCH: ${{ inputs.batch || '3' }}
+        run: node scripts/auto-enrich/run.mjs --dual --skip-build
+
+      - name: Robô 1 — Fase 1 (Base) manual exclusivo
+        if: ${{ inputs.phase == '1' }}
+        continue-on-error: true
+        working-directory: site
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://integrate.api.nvidia.com/v1' }}
+          AI_MODEL: ${{ inputs.model || vars.AI_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          ENRICH_PHASE: "1"
+          ENRICH_SUBJECT: ${{ inputs.subject || '' }}
+          ENRICH_SLUG: ${{ inputs.slug || '' }}
+        run: node scripts/auto-enrich/run.mjs --phase 1 --skip-build
+
+      - name: Robô 2 — Fase 2 (Modo Enciclopédia) manual exclusivo
+        if: ${{ inputs.phase == '2' }}
+        continue-on-error: true
+        working-directory: site
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY_ENCYCLOPEDIA }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://integrate.api.nvidia.com/v1' }}
+          AI_MODEL: ${{ inputs.model || vars.AI_MODEL_ENCYCLOPEDIA || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          ENRICH_PHASE: "2"
+          ENRICH_SUBJECT: ${{ inputs.subject || '' }}
+          ENRICH_SLUG: ${{ inputs.slug || '' }}
+          ENRICH_BATCH: ${{ inputs.batch || '3' }}
+        run: node scripts/auto-enrich/run.mjs --phase 2 --skip-build
+
+      - name: Garantir que apenas arquivos de conteúdo/estado foram alterados (trava anti-design)
+        run: |
+          CHANGED=$(git status --porcelain | awk '{print $2}')
+          if [ -z "$CHANGED" ]; then
+            echo "Nenhuma alteração pendente."
+            exit 0
+          fi
+          for f in $CHANGED; do
+            case "$f" in
+              site/lib/topics/*-content/*.ts|site/scripts/auto-enrich/state.json|site/lib/auto-enrich-logs.json|site/scripts/auto-enrich/last-run*.json)
+                ;;
+              *)
+                echo "ERRO DE SEGURANÇA: arquivo fora do escopo de conteúdo alterado: $f"
+                exit 1
+                ;;
+            esac
+          done
+
+      - name: Compilar site completo (build único offline validando Robô 1 + Robô 2 + Logs)
+        id: build
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            echo "Sem alterações para compilar."
+            exit 0
+          fi
+          echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          cd site && npm run build
+
+      - name: Abrir Pull Request com revisão segura (ou auto-merge se AUTO_MERGE=true)
+        id: pr
+        if: ${{ success() && steps.build.outputs.has_changes == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUTO_MERGE: ${{ vars.AUTO_MERGE || 'false' }}
+        run: |
+          META=$(node -e '
+            const fs = require("fs");
+            const read = (p) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : null);
+            const dual = read("site/scripts/auto-enrich/last-run-dual.json");
+            const list = Array.isArray(dual) ? dual : [read("site/scripts/auto-enrich/last-run-p1.json"), read("site/scripts/auto-enrich/last-run-p2.json")].filter(Boolean);
+            let commitMsg, prTitle, branchSlug;
+            const lines = ["Atualização automática paralela (Robô 1 + Robô 2) validada pelo pipeline 24h.", ""];
+            if (list.length >= 2) {
+              const [a, b] = list;
+              branchSlug = `dual-${a.slug}-${b.slug}`.slice(0, 48);
+              if (a.phase === 2 && b.phase === 2) {
+                commitMsg = `encyclopedia(dual): ${a.slug} (+${a.chaptersAdded} págs, +${a.addedChars}) & ${b.slug} (+${b.chaptersAdded} págs, +${b.addedChars})`;
+                prTitle = `📖📖 Enciclopédia dupla: ${a.subject} (${a.slug}) + ${b.subject} (${b.slug})`;
+              } else {
+                commitMsg = `content+encyclopedia: Fase ${a.phase} (${a.slug} +${a.addedChars}) + Fase ${b.phase} (${b.slug} +${b.chaptersAdded} págs, +${b.addedChars})`;
+                prTitle = `📚📖 Ciclo duplo: ${a.subject} (${a.slug}) + ${b.subject} (${b.slug})`;
+              }
+            } else if (list.length === 1) {
+              const x = list[0];
+              branchSlug = `p${x.phase}-${x.slug}`;
+              commitMsg = x.phase === 2
+                ? `encyclopedia(${x.slug}): +${x.chaptersAdded} capítulos em ${x.subject} (+${x.addedChars} chars)`
+                : `content(${x.slug}): aprofundar aula de ${x.subject} (+${x.addedChars} chars)`;
+              prTitle = x.phase === 2
+                ? `📖 Enciclopédia automática: ${x.subject} — ${x.slug} (+${x.chaptersAdded} capítulos)`
+                : `📚 Aprofundamento automático: ${x.subject} — ${x.slug}`;
+            } else {
+              branchSlug = "auto-update";
+              commitMsg = "content: atualização automática validada";
+              prTitle = "📚 Atualização automática validada";
+            }
+            for (const item of list) {
+              lines.push(`- **${item.robotLabel || ("Fase " + item.phase)} (Fase ${item.phase}):** ${item.subject} — \`${item.slug}\` (+${item.chaptersAdded} cap., +${item.addedChars} chars, modelo \`${item.model}\`)`);
+            }
+            lines.push("- **Validações aprovadas:** sintaxe estrita do `LessonReader`, trava anti-duplicação, trava anti-design e `npm run build` único offline com código 0.");
+            console.log(JSON.stringify({ branchSlug, commitMsg, prTitle, prBody: lines.join("\n") }));
+          ')
+
+          BRANCH_SLUG=$(node -e 'console.log(JSON.parse(process.argv[1]).branchSlug)' "$META")
+          COMMIT_MSG=$(node -e 'console.log(JSON.parse(process.argv[1]).commitMsg)' "$META")
+          PR_TITLE=$(node -e 'console.log(JSON.parse(process.argv[1]).prTitle)' "$META")
+          PR_BODY=$(node -e 'console.log(JSON.parse(process.argv[1]).prBody)' "$META")
+
+          if [ "$AUTO_MERGE" = "true" ]; then
+            COMMIT_MSG="$COMMIT_MSG" node site/scripts/auto-enrich/sync-commit-push.mjs
+            echo "deployed_needed=true" >> "$GITHUB_OUTPUT"
+          else
+            BRANCH="auto-enrich/${BRANCH_SLUG}-$(date +%Y%m%d%H%M)"
+            git config user.name "Auto Enrich Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git checkout -b "$BRANCH"
+            git add site/lib/topics/*-content/*.ts site/scripts/auto-enrich/state.json site/lib/auto-enrich-logs.json
+            git commit -m "$COMMIT_MSG"
+            git push origin "$BRANCH"
+
+            PR_URL=$(gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "$PR_TITLE" \
+              --body "$PR_BODY")
+            echo "PR criado para revisão manual: $PR_URL"
+            echo "deployed_needed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publicar atualização automática no Cloudflare Pages (com retry)
+        if: ${{ success() && steps.pr.outputs.deployed_needed == 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          DEPLOYED="false"
+          for attempt in 1 2 3; do
+            echo "Deploy Cloudflare Pages (tentativa ${attempt}/3)..."
+            if npx --yes wrangler@3 pages deploy site/out --project-name=tudo-em-um-so-lugar --commit-dirty=true; then
+              DEPLOYED="true"
+              break
+            fi
+            echo "Blip temporário no Cloudflare Pages. Aguardando 15s para tentar novamente..."
+            sleep 15
+          done
+          if [ "$DEPLOYED" != "true" ]; then
+            echo "Erro: falha ao publicar no Cloudflare Pages após 3 tentativas."
+            exit 1
+          fi

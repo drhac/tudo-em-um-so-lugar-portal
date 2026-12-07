@@ -1,0 +1,145 @@
+name: "Revisão Editorial e Flashcards (Fase 3A)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: "Matéria específica opcional (ex. Biologia, Física, História). Vazio seleciona a próxima da fila."
+        required: false
+        default: ""
+      slug:
+        description: "Slug específico de aula opcional (ex. bioquimica-celular)"
+        required: false
+        default: ""
+      mode:
+        description: "Modo de execução (dual para 2 revisores em paralelo ou single para 1 revisor)"
+        required: false
+        default: "dual"
+
+permissions:
+  contents: write
+  deployments: write
+
+concurrency:
+  group: auto-polish-content
+  cancel-in-progress: false
+
+jobs:
+  polish-lessons:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Baixar repositório"
+        uses: actions/checkout@v4
+
+      - name: "Configurar Node.js 22"
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: site/package-lock.json
+
+      - name: "Instalar dependências do site"
+        working-directory: site
+        run: npm ci
+
+      - name: "Limpar resumos temporários de ciclos anteriores"
+        run: rm -f site/scripts/auto-enrich/last-run*.json
+
+      - name: "Ciclo Paralelo — Revisão Editorial e Flashcards (Modo Dual)"
+        if: ${{ inputs.mode != 'single' }}
+        continue-on-error: true
+        working-directory: site
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_API_KEY_ENCYCLOPEDIA: ${{ secrets.AI_API_KEY_ENCYCLOPEDIA }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://integrate.api.nvidia.com/v1' }}
+          AI_MODEL: ${{ vars.AI_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          AI_MODEL_ENCYCLOPEDIA: ${{ vars.AI_MODEL_ENCYCLOPEDIA || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          POLISH_MODE: "dual"
+          POLISH_SUBJECT: ${{ inputs.subject || '' }}
+          POLISH_SLUG: ${{ inputs.slug || '' }}
+        run: node scripts/auto-enrich/run-polish.mjs --dual --skip-build
+
+      - name: "Ciclo Individual — Revisão Editorial e Flashcards"
+        if: ${{ inputs.mode == 'single' }}
+        continue-on-error: true
+        working-directory: site
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://integrate.api.nvidia.com/v1' }}
+          AI_MODEL: ${{ vars.AI_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          POLISH_MODE: "single"
+          POLISH_SUBJECT: ${{ inputs.subject || '' }}
+          POLISH_SLUG: ${{ inputs.slug || '' }}
+        run: node scripts/auto-enrich/run-polish.mjs --skip-build
+
+      - name: "Garantir que apenas arquivos de revisão e flashcards foram alterados (trava anti-design)"
+        run: |
+          CHANGED=$(git status --porcelain | awk '{print $2}')
+          if [ -z "$CHANGED" ]; then
+            echo "Nenhuma alteração pendente."
+            exit 0
+          fi
+          for f in $CHANGED; do
+            case "$f" in
+              site/lib/topics/*-content/*.ts|site/lib/flashcards-data.json|site/scripts/auto-enrich/polish-state.json|site/lib/auto-enrich-logs.json|site/scripts/auto-enrich/last-run*.json)
+                ;;
+              *)
+                echo "ERRO DE SEGURANÇA — arquivo fora do escopo permitido alterado: $f"
+                exit 1
+                ;;
+            esac
+          done
+
+      - name: "Compilar site completo (build único offline)"
+        id: build
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            echo "Sem alterações para compilar."
+            exit 0
+          fi
+          echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          cd site && npm run build
+
+      - name: "Sincronizar e publicar alterações na branch principal"
+        id: push
+        if: ${{ success() && steps.build.outputs.has_changes == 'true' }}
+        run: |
+          COMMIT_MSG=$(node -e '
+            const fs = require("fs");
+            const p = "site/scripts/auto-enrich/last-run-polish.json";
+            const list = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : [];
+            if (Array.isArray(list) && list.length >= 2) {
+              const [a, b] = list;
+              console.log(`polish(dual): ${a.slug} (${a.flashcardsCount} cards) & ${b.slug} (${b.flashcardsCount} cards)`);
+            } else if (Array.isArray(list) && list.length === 1) {
+              const x = list[0];
+              console.log(`polish(${x.slug}): revisão Fase 3A em ${x.subject} (${x.pagesPolished} págs, ${x.flashcardsCount} cards)`);
+            } else {
+              console.log("polish(fase-3a): revisão técnico-ortográfica e flashcards curados");
+            }
+          ')
+          COMMIT_MSG="$COMMIT_MSG" node site/scripts/auto-enrich/sync-commit-push.mjs
+          echo "deployed_needed=true" >> "$GITHUB_OUTPUT"
+
+      - name: "Publicar atualização automática no Cloudflare Pages (com retry)"
+        if: ${{ success() && steps.push.outputs.deployed_needed == 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          DEPLOYED="false"
+          for attempt in 1 2 3; do
+            echo "Deploy Cloudflare Pages (tentativa ${attempt}/3)..."
+            if npx --yes wrangler@3 pages deploy site/out --project-name=tudo-em-um-so-lugar --commit-dirty=true; then
+              DEPLOYED="true"
+              break
+            fi
+            echo "Blip temporário no Cloudflare Pages. Aguardando 15s para tentar novamente..."
+            sleep 15
+          done
+          if [ "$DEPLOYED" != "true" ]; then
+            echo "Erro — falha ao publicar no Cloudflare Pages após 3 tentativas."
+            exit 1
+          fi

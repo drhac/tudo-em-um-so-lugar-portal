@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "policy": {
+    "deduplicate": true,
+    "focus": "curiosidades, atualidades do Brasil e do Paraná, descobertas recentes, repertório sociocultural e padrões das bancas",
+    "avoidStaticWaste": "NÃO reescrever fórmulas fixas, teoremas básicos ou definições estáticas que já estão consolidadas na Página 1."
+  },
+  "categories": {
+    "bancas_parana": [
+      { "name": "NC/UFPR", "url": "https://www.nc.ufpr.br", "use": "Provas 1ª/2ª fase, Compreensão e Produção de Textos e obras obrigatórias UFPR" },
+      { "name": "COPS/UEL", "url": "https://www.cops.uel.br", "use": "Provas 1ª/2ª fase, expectativas de resposta comentadas e redação UEL" },
+      { "name": "CVU/UEM", "url": "https://www.cvu.uem.br", "use": "Vestibular e PAS-UEM, questões de somatória (01–16) e 5 gêneros textuais" },
+      { "name": "CPS/UEPG", "url": "https://www2.uepg.br/cps/", "use": "Vestibular e PSS-UEPG, provas vocacionadas e somatórias" },
+      { "name": "UNIOESTE", "url": "https://www.unioeste.br/portal/vestibular/anteriores", "use": "Cadernos de prova e gabaritos definitivos da Unioeste" },
+      { "name": "Vestibular UNICENTRO", "url": "https://vestibular.unicentro.br", "use": "Provas e gabaritos do Vestibular e do PAC" }
+    ],
+    "bancas_nacionais_e_aberto": [
+      { "name": "INEP — ENEM", "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos", "use": "Provas e gabaritos oficiais do ENEM" },
+      { "name": "Acervo Digital FUVEST (USP)", "url": "https://acervo.fuvest.br", "use": "Provas, estatísticas e obras obrigatórias da USP" },
+      { "name": "COMVEST (Unicamp)", "url": "https://www.comvest.unicamp.br", "use": "Provas, expectativas de resposta e redações exemplares" },
+      { "name": "Wikipédia em Português (MediaWiki API)", "url": "https://pt.wikipedia.org", "use": "Cruzamento enciclopédico aberto (CC BY-SA 4.0) e temas regionais do PR" },
+      { "name": "Portal Domínio Público (MEC)", "url": "http://www.dominiopublico.gov.br", "use": "Textos integrais livres de obras clássicas de vestibular" },
+      { "name": "SciELO Brasil", "url": "https://www.scielo.br", "use": "Artigos científicos em acesso aberto para dados e repertórios acadêmicos" }
+    ],
+    "atualidades_e_regional_pr": [
+      { "name": "IPARDES", "url": "https://www.ipardes.pr.gov.br", "use": "Dados socioeconômicos, demográficos, ambientais e agropecuários dos 399 municípios do PR" },
+      { "name": "Agência Estadual de Notícias do Paraná (AEN-PR)", "url": "https://www.aen.pr.gov.br", "use": "Atualidades paranaenses (infraestrutura, economia, educação, meio ambiente)" },
+      { "name": "Agência Brasil (EBC)", "url": "https://agenciabrasil.ebc.com.br", "use": "Notícias públicas nacionais para atualidades e repertório sociocultural (citando fonte)" }
+    ],
+    "portais_teoricos_gerais": [
+      { "name": "Brasil Escola", "url": "https://brasilescola.uol.com.br", "use": "Cobertura completa do Ensino Médio e exercícios comentados" },
+      { "name": "Toda Matéria", "url": "https://www.todamateria.com.br", "use": "Resumos estruturados e gêneros textuais" },
+      { "name": "Mundo Educação", "url": "https://mundoeducacao.uol.com.br", "use": "Temas recorrentes de ENEM e vestibulares tradicionais" },
+      { "name": "InfoEscola", "url": "https://www.infoescola.com", "use": "Artigos densos para somatórias (UEM/UEPG) e discursivas (UFPR/UEL/FUVEST)" },
+      { "name": "PrePara ENEM", "url": "https://www.preparaenem.com", "use": "Matriz de referência do ENEM e listas objetivas" },
+      { "name": "Khan Academy (Português)", "url": "https://pt.khanacademy.org", "use": "Explicações passo a passo sem login" }
+    ],
+    "aprofundamento_por_disciplina": [
+      { "name": "Portal da OBMEP (IMPA)", "url": "https://portaldaobmep.impa.br", "use": "Matemática de alto rigor e problemas criativos" },
+      { "name": "Só Matemática", "url": "https://www.somatematica.com.br", "use": "Curiosidades matemáticas, história e aplicações" },
+      { "name": "Só Física", "url": "https://www.sofisica.com.br", "use": "Aplicações tecnológicas e curiosidades da Física" },
+      { "name": "Manual da Química", "url": "https://www.manualdaquimica.com", "use": "Aplicações cotidianas, indústria e detalhes de somatórias" },
+      { "name": "Biologia Net", "url": "https://www.biologianet.com", "use": "Genética, biotecnologia, fisiologia e ecologia aprofundadas" },
+      { "name": "Norma Culta", "url": "https://www.normaculta.com.br", "use": "Gramática normativa, coesão, coerência e gêneros textuais" },
+      { "name": "História do Mundo", "url": "https://www.historiadomundo.com.br", "use": "Contextos geopolíticos, História Geral e do Brasil" }
+    ]
+  }
+}

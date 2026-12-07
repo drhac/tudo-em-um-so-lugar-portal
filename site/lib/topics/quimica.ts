@@ -1,0 +1,161 @@
+import type { SubjectTopics } from "./types";
+
+export const quimica: SubjectTopics = {
+  area: "naturezas",
+  slug: "quimica",
+  name: "Química",
+  tagline: "Substâncias, reações e o mundo em escala molecular.",
+  intro:
+    "Do átomo à química do carbono: interpretar fórmulas, prever reações, calcular quantidades e entender o que a química explica no cotidiano.",
+  keywords: ["química", "estequiometria", "tabela periódica", "equilíbrio químico", "química orgânica"],
+  groups: [
+    {
+      id: "quimica-geral",
+      label: "Química Geral",
+      tagline: "A estrutura da matéria.",
+      topics: [
+        {
+          name: "Matéria e separação de misturas",
+          slug: "materia-e-separacao-de-misturas",
+          description: "Estados físicos, substâncias, misturas e métodos de separação.",
+          icon: "flask-conical",
+          year: 1,
+        },
+        {
+          name: "Estrutura atômica",
+          slug: "estrutura-atomica",
+          description: "Modelos atômicos, número atômico e distribuição eletrônica.",
+          icon: "atom",
+          year: 1,
+        },
+        {
+          name: "Tabela periódica",
+          slug: "tabela-periodica",
+          description: "Famílias, períodos e propriedades periódicas.",
+          icon: "table",
+          year: 1,
+        },
+        {
+          name: "Ligações químicas",
+          slug: "ligacoes-quimicas",
+          description: "Iônica, covalente, metálica e forças intermoleculares.",
+          icon: "handshake",
+          year: 1,
+        },
+        {
+          name: "Funções inorgânicas",
+          slug: "funcoes-inorganicas",
+          description: "Ácidos, bases, sais e óxidos no cotidiano.",
+          icon: "flask-round",
+          year: 1,
+        },
+        {
+          name: "Reações químicas",
+          slug: "reacoes-quimicas",
+          description: "Tipos de reação, balanceamento e transformações.",
+          icon: "repeat",
+          year: 1,
+        },
+      ],
+    },
+    {
+      id: "fisico-quimica",
+      label: "Físico-Química",
+      tagline: "Quantidade, energia e velocidade das reações.",
+      topics: [
+        {
+          name: "Estequiometria",
+          slug: "estequiometria",
+          description: "Mol, massa molar, cálculo de massa e volume.",
+          icon: "scale",
+          year: 2,
+        },
+        {
+          name: "Soluções e concentração",
+          slug: "solucoes-e-concentracao",
+          description: "Solubilidade, molaridade e diluição.",
+          icon: "beaker",
+          year: 2,
+        },
+        {
+          name: "Termoquímica",
+          slug: "termoquimica",
+          description: "Entalpia, reações exotérmicas e endotérmicas, Hess.",
+          icon: "flame",
+          year: 2,
+        },
+        {
+          name: "Cinética química",
+          slug: "cinetica-quimica",
+          description: "Velocidade de reação, catalisadores e fatores.",
+          icon: "timer",
+          year: 2,
+        },
+        {
+          name: "Equilíbrio químico",
+          slug: "equilibrio-quimico",
+          description: "Constantes, princípio de Le Chatelier e pH.",
+          icon: "scale",
+          year: 3,
+        },
+        {
+          name: "Eletroquímica",
+          slug: "eletroquimica",
+          description: "Pilhas, potenciais-padrão e eletrólise.",
+          icon: "battery",
+          year: 3,
+        },
+      ],
+    },
+    {
+      id: "organica-e-ambiental",
+      label: "Orgânica e Ambiental",
+      tagline: "O carbono, a vida e a responsabilidade química.",
+      topics: [
+        {
+          name: "Química do carbono",
+          slug: "quimica-do-carbono",
+          description: "Tetravalência, cadeias e representações estruturais.",
+          icon: "network",
+          year: 3,
+        },
+        {
+          name: "Funções orgânicas",
+          slug: "funcoes-organicas",
+          description: "Hidrocarbonetos, álcoois, ácidos, ésteres e aminas.",
+          icon: "flask-conical",
+          year: 3,
+        },
+        {
+          name: "Isomeria",
+          slug: "isomeria",
+          description: "Isomeria plana, geométrica e óptica.",
+          icon: "shapes",
+          year: 3,
+        },
+        {
+          name: "Reações orgânicas",
+          slug: "reacoes-organicas",
+          description: "Substituição, adição, eliminação e polimerização.",
+          icon: "repeat",
+          year: 3,
+        },
+        {
+          name: "Polímeros e bioquímica",
+          slug: "polimeros-e-bioquimica",
+          description: "Plásticos, proteínas, carboidratos e lipídios.",
+          icon: "dna",
+          year: 3,
+        },
+        {
+          name: "Química ambiental",
+          slug: "quimica-ambiental",
+          description: "Poluição do ar, chuva ácida, efeito estufa e tratamento de água.",
+          icon: "recycle",
+          year: 3,
+        },
+      ],
+    },
+  ],
+};
+

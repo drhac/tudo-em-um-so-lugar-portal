@@ -1,0 +1,146 @@
+import type { SubjectTopics } from "./types";
+
+export const portugues: SubjectTopics = {
+  area: "outros",
+  slug: "portugues",
+  name: "Português",
+  tagline: "Gramática, leitura e produção de texto em prática.",
+  intro:
+    "A língua portuguesa em uso: gramática aplicada, leitura com método e produção de texto com coesão e norma culta.",
+  keywords: ["português", "gramática", "sintaxe", "interpretação de texto", "coesão"],
+  groups: [
+    {
+      id: "gramatica",
+      label: "Gramática",
+      tagline: "As regras que organizam a língua.",
+      topics: [
+        {
+          name: "Fonologia e ortografia",
+          slug: "fonologia-e-ortografia",
+          description: "Fonemas, acentuação, hífen e as mudanças do acordo.",
+          icon: "spell-check",
+          year: 1,
+        },
+        {
+          name: "Morfologia: classes de palavras",
+          slug: "morfologia-classes-de-palavras",
+          description: "Substantivo, adjetivo, verbo, advérbio e conectivos.",
+          icon: "layers",
+          year: 1,
+        },
+        {
+          name: "Sintaxe do período simples",
+          slug: "sintaxe-do-periodo-simples",
+          description: "Sujeito, predicado, complementos e adjuntos.",
+          icon: "brackets",
+          year: 2,
+        },
+        {
+          name: "Sintaxe do período composto",
+          slug: "sintaxe-do-periodo-composto",
+          description: "Coordenação, subordinação e orações reduzidas.",
+          icon: "git-branch",
+          year: 2,
+        },
+        {
+          name: "Concordância e regência",
+          slug: "concordancia-e-regencia",
+          description: "Nominal, verbal e os casos que confundem.",
+          icon: "equal",
+          year: 2,
+        },
+        {
+          name: "Crase e pontuação",
+          slug: "crase-e-pontuacao",
+          description: "Quando usar crase, vírgula e os sinais de pontuação.",
+          icon: "type",
+          year: 2,
+        },
+      ],
+    },
+    {
+      id: "leitura-e-texto",
+      label: "Leitura e Texto",
+      tagline: "Compreender o que está dito — e o que não está.",
+      topics: [
+        {
+          name: "Gêneros textuais",
+          slug: "generos-textuais",
+          description: "Notícia, crônica, editorial, charge e artigo de opinião.",
+          icon: "newspaper",
+          year: 1,
+        },
+        {
+          name: "Interpretação de texto",
+          slug: "interpretacao-de-texto",
+          description: "Ideia central, inferência, pressupostos e implícitos.",
+          icon: "eye",
+          year: 1,
+        },
+        {
+          name: "Coesão e coerência",
+          slug: "coesao-e-coerencia",
+          description: "Retomadas, conectivos e a lógica do texto.",
+          icon: "link",
+          year: 2,
+        },
+        {
+          name: "Semântica e figuras de linguagem",
+          slug: "semantica-e-figuras-de-linguagem",
+          description: "Sinonímia, ambiguidade, metáfora, ironia e paradoxo.",
+          icon: "quote",
+          year: 2,
+        },
+        {
+          name: "Funções da linguagem",
+          slug: "funcoes-da-linguagem",
+          description: "Referencial, emotiva, apelativa, poética e metalinguística.",
+          icon: "message-circle",
+          year: 1,
+        },
+        {
+          name: "Variação linguística",
+          slug: "variacao-linguistica",
+          description: "Norma culta, variedades regionais e preconceito linguístico.",
+          icon: "users",
+          year: 3,
+        },
+      ],
+    },
+    {
+      id: "producao",
+      label: "Produção",
+      tagline: "Escrever com clareza e intenção.",
+      topics: [
+        {
+          name: "Dissertação argumentativa",
+          slug: "dissertacao-argumentativa",
+          description: "Tese, argumentos e estrutura do texto escolar.",
+          icon: "file-text",
+          year: 3,
+        },
+        {
+          name: "Resumo e resenha",
+          slug: "resumo-e-resenha",
+          description: "Síntese fiel e apreciação crítica fundamentada.",
+          icon: "notebook-pen",
+          year: 2,
+        },
+        {
+          name: "Carta e e-mail formal",
+          slug: "carta-e-email-formal",
+          description: "Estrutura, tratamento e adequação ao destinatário.",
+          icon: "mail",
+          year: 1,
+        },
+        {
+          name: "Revisão e reescrita",
+          slug: "revisao-e-reescrita",
+          description: "Cortar excessos, corrigir desvios e melhorar o texto.",
+          icon: "pencil",
+          year: 3,
+        },
+      ],
+    },
+  ],
+};

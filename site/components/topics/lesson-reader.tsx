@@ -1,0 +1,1371 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import katex from "katex";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  ArrowUp,
+  ArrowUpRight,
+  BookOpen,
+  CheckCircle2,
+  ChevronDown,
+  ChevronUp,
+  Circle,
+  Clock,
+  Compass,
+  ListTree,
+  Search,
+  Sparkles,
+  X,
+} from "lucide-react";
+
+import {
+  ALL_CATALOG_LESSONS,
+  getCatalogLessonByHref,
+  TOTAL_CATALOG_LESSONS,
+  type CatalogLessonItem,
+} from "@/lib/catalog-index";
+import { recordVisitedLesson, useStudyProgress } from "@/lib/study-progress";
+import { LessonFlashcards } from "./lesson-flashcards";
+import { triggerSparkBurst } from "./spark-burst";
+
+type LessonReaderProps = {
+  pages: readonly string[];
+  credits: string;
+  nextTopic?: { href: string; title: string };
+  previousTopic?: { href: string; title: string };
+};
+
+const inline = (text: string): ReactNode[] => {
+  const result: ReactNode[] = [];
+  // Markdown links (external https:// and safe internal /path) are recognized before bare URLs, avoiding nested anchors.
+  const pattern =
+    /\*\*([^*]+)\*\*|\[([^\]]+)\]\(((?:https?:\/\/[^)]+|\/(?![/\\])[^)\s]*))\)|(https?:\/\/[^\s<>"']+)|([A-Za-z0-9τ])⃗(?:_([\p{L}\p{N}]+))?|(?<![\p{L}\p{N}_])([A-Za-zΔλρφτ])_([\p{L}\p{N}]+)|\^([0-9n])/gu;
+  const linkClass =
+    "break-words text-[var(--accent-text)] underline decoration-[var(--accent-soft)]/50 underline-offset-4 transition-colors hover:decoration-[var(--accent-text)] hover:text-text focus-visible:outline-none focus-visible:shadow-focus";
+  let offset = 0;
+  let match: RegExpExecArray | null;
+  while ((match = pattern.exec(text))) {
+    if (match.index > offset) result.push(text.slice(offset, match.index));
+    if (match[1]) {
+      result.push(
+        <strong key={match.index} className="font-semibold text-text">
+          {match[1]}
+        </strong>,
+      );
+    } else if (match[2]) {
+      const targetHref = match[3];
+      if (targetHref.startsWith("/") && !targetHref.startsWith("//")) {
+        result.push(
+          <Link key={match.index} href={targetHref} className={linkClass}>
+            {match[2]}
+          </Link>,
+        );
+      } else {
+        result.push(
+          <a key={match.index} href={targetHref} className={linkClass}>
+            {match[2]}
+          </a>,
+        );
+      }
+    } else if (match[5]) {
+      result.push(
+        <span
+          key={match.index}
+          aria-label={`vetor ${match[5]}${match[6] ? ` ${match[6]}` : ""}`}
+        >
+          <span
+            aria-hidden="true"
+            className="inline-flex flex-col items-center align-middle leading-none"
+          >
+            <span className="text-[0.7em] leading-[0.65]">→</span>
+            <span>{match[5]}</span>
+          </span>
+          {match[6] && <sub>{match[6]}</sub>}
+        </span>,
+      );
+    } else if (match[7]) {
+      result.push(
+        <span key={match.index}>
+          {match[7]}
+          <sub>{match[8]}</sub>
+        </span>,
+      );
+    } else if (match[9]) {
+      result.push(<sup key={match.index}>{match[9]}</sup>);
+    } else {
+      let url = match[4];
+      let suffix = "";
+      // Keep sentence punctuation outside the link; retain balanced URL parentheses.
+      while (
+        /[.,;:!?]$/.test(url) ||
+        (url.endsWith(")") &&
+          (url.match(/\)/g) || []).length > (url.match(/\(/g) || []).length) ||
+        (url.endsWith("]") &&
+          (url.match(/\]/g) || []).length > (url.match(/\[/g) || []).length)
+      ) {
+        suffix = url.slice(-1) + suffix;
+        url = url.slice(0, -1);
+      }
+      try {
+        const parsed = new URL(url);
+        if (parsed.protocol !== "http:" && parsed.protocol !== "https:")
+          throw new Error("Invalid URL");
+        result.push(
+          <a key={match.index} href={url} className={linkClass}>
+            {url}
+          </a>,
+          suffix,
+        );
+      } catch {
+        result.push(match[4]);
+      }
+    }
+    offset = pattern.lastIndex;
+  }
+  if (offset < text.length) result.push(text.slice(offset));
+  return result;
+};
+
+/** The approved text uses a small, explicit Markdown subset. Text is never inserted as HTML. */
+type LessonSubtopic = { id: string; title: string; page: number };
+
+function subtopicId(page: number, index: number) {
+  return "lesson-page-" + (page + 1) + "-section-" + (index + 1);
+}
+
+function getSubtopics(pages: readonly string[]): LessonSubtopic[] {
+  return pages.flatMap((source, page) => {
+    let index = 0;
+    return source.split(String.fromCharCode(10)).flatMap((line) => {
+      const match = line.match(/^#{2,3} (.+)$/);
+      if (!match) return [];
+      return [
+        {
+          id: subtopicId(page, index++),
+          title: match[1].replace(/^[0-9]+[.] /, "").replace(/[*]/g, ""),
+          page,
+        },
+      ];
+    });
+  });
+}
+
+function tryRenderFormulaKatex(rawExpr: string): string | null {
+  const expr = rawExpr.trim();
+  if (!expr || expr.length > 150) return null;
+  // Evita converter frases longas em português (ex.: "Fórmula: energia igual a massa vezes...")
+  const ptProseWords = expr.match(/\b[a-záéíóúâêôãõç]{5,}\b/gi) || [];
+  if (ptProseWords.length >= 4) return null;
+  if (!/[=→⇌^_√πΔλθ±×·÷≤≥≠≈∞/]/.test(expr)) return null;
+
+  let latex = expr
+    .replace(/\*\*/g, "")
+    .replace(/√\(([^)]+)\)/g, "\\sqrt{$1}")
+    .replace(/√([A-Za-z0-9]+)/g, "\\sqrt{$1}")
+    .replace(/([A-Za-z0-9)\]])²/g, "$1^{2}")
+    .replace(/([A-Za-z0-9)\]])³/g, "$1^{3}")
+    .replace(/([A-Za-z0-9)\]])⁴/g, "$1^{4}")
+    .replace(/⁻¹/g, "^{-1}")
+    .replace(/₀/g, "_{0}")
+    .replace(/₁/g, "_{1}")
+    .replace(/₂/g, "_{2}")
+    .replace(/₃/g, "_{3}")
+    .replace(/₄/g, "_{4}")
+    .replace(/₅/g, "_{5}")
+    .replace(/₆/g, "_{6}")
+    .replace(/₇/g, "_{7}")
+    .replace(/₈/g, "_{8}")
+    .replace(/₉/g, "_{9}")
+    .replace(/([A-Za-zΔλρφτ])_([A-Za-z0-9]+)/g, "$1_{$2}")
+    .replace(/\^([0-9n-]+)/g, "^{$1}")
+    .replace(/⇌/g, " \\rightleftharpoons ")
+    .replace(/→/g, " \\rightarrow ")
+    .replace(/π/g, "\\pi ")
+    .replace(/Δ/g, "\\Delta ")
+    .replace(/λ/g, "\\lambda ")
+    .replace(/ω/g, "\\omega ")
+    .replace(/θ/g, "\\theta ")
+    .replace(/α/g, "\\alpha ")
+    .replace(/β/g, "\\beta ")
+    .replace(/γ/g, "\\gamma ")
+    .replace(/μ/g, "\\mu ")
+    .replace(/ρ/g, "\\rho ")
+    .replace(/τ/g, "\\tau ")
+    .replace(/σ/g, "\\sigma ")
+    .replace(/Ω/g, "\\Omega ")
+    .replace(/±/g, " \\pm ")
+    .replace(/×/g, " \\times ")
+    .replace(/·/g, " \\cdot ")
+    .replace(/÷/g, " \\div ")
+    .replace(/≤/g, " \\le ")
+    .replace(/≥/g, " \\ge ")
+    .replace(/≠/g, " \\ne ")
+    .replace(/≈/g, " \\approx ")
+    .replace(/∞/g, "\\infty ");
+
+  // Converte frações simples (ex.: "d / D" ou "ΔS / Δt") quando houver apenas um "/" limpo
+  if ((latex.match(/\//g) || []).length === 1 && !latex.includes("\\frac")) {
+    latex = latex.replace(
+      /([A-Za-z0-9\\_{}^()·+\- ]+?)\s*\/\s*([A-Za-z0-9\\_{}^()·+\- ]+)/,
+      (_, num: string, den: string) => {
+        const eqIdx = num.lastIndexOf("=");
+        if (eqIdx !== -1) {
+          return `${num.slice(0, eqIdx + 1)} \\frac{${num.slice(eqIdx + 1).trim()}}{${den.trim()}}`;
+        }
+        return `\\frac{${num.trim()}}{${den.trim()}}`;
+      },
+    );
+  }
+
+  try {
+    return katex.renderToString(latex, {
+      displayMode: true,
+      throwOnError: true,
+      strict: false,
+      trust: false,
+    });
+  } catch {
+    return null;
+  }
+}
+
+function LessonText({ source, pageIndex }: { source: string; pageIndex?: number }) {
+  const blocks = source
+    .trim()
+    .replace(/^(#{1,3} [^\n]+)\n(?!\s*\n)/gm, "$1\n\n")
+    .replace(/^(Fórmula: [^\n]+)\n/gm, "$1\n\n")
+    .replace(/^(Onde: [^\n]+)\n(?!\s*\n)/gm, "$1\n\n")
+    .split(/\n\s*\n/);
+  let headingIndex = 0;
+
+  return (
+    <div className="space-y-5 text-body leading-relaxed text-text-soft">
+      {blocks.map((block, i) => {
+        const lines = block.split("\n");
+        if (block.startsWith("OBRA: ")) {
+          const [title, ...description] = lines;
+          return (
+            <article
+              key={i}
+              className="rounded-r-xl border-l-[3px] px-5 py-4 transition-colors"
+              style={{
+                borderColor: "var(--accent)",
+                background:
+                  "linear-gradient(90deg, color-mix(in srgb, var(--accent) 20%, transparent) 0%, color-mix(in srgb, var(--accent) 8%, transparent) 24%, transparent 52%)",
+                boxShadow: "inset 4px 0 16px -8px var(--accent-glow)",
+              }}
+            >
+              <h3 className="text-lg font-semibold text-text">
+                {inline(title.slice(6))}
+              </h3>
+              <p className="mt-2 text-body leading-relaxed text-text-soft">
+                {inline(description.join(" ").replace(/^Resumo:\s*/, ""))}
+              </p>
+            </article>
+          );
+        }
+        if (/^# /.test(block)) return null;
+        if (/^## /.test(block)) {
+          const title = block.slice(3);
+          const id =
+            pageIndex === undefined
+              ? undefined
+              : subtopicId(pageIndex, headingIndex++);
+          return (
+            <h2
+              id={id}
+              tabIndex={-1}
+              key={i}
+              className="flex scroll-mt-28 items-center gap-3 pt-4 font-display text-h2 text-text focus:outline-none"
+            >
+              <span
+                aria-hidden="true"
+                className="h-5 w-1 shrink-0 rounded-full"
+                style={{
+                  backgroundColor: "var(--accent)",
+                  boxShadow: "0 0 10px var(--accent-glow)",
+                }}
+              />
+              <span>{inline(title)}</span>
+            </h2>
+          );
+        }
+        if (/^### /.test(block)) {
+          const title = block.slice(4);
+          const id =
+            pageIndex === undefined
+              ? undefined
+              : subtopicId(pageIndex, headingIndex++);
+          return (
+            <h3
+              id={id}
+              tabIndex={-1}
+              key={i}
+              className="scroll-mt-28 pt-2 text-h3 text-text focus:outline-none"
+            >
+              {inline(title)}
+            </h3>
+          );
+        }
+        if (block.startsWith("Fórmula: ")) {
+          const rawFormula = block.slice(9);
+          const katexHtml = tryRenderFormulaKatex(rawFormula);
+          return (
+            <div
+              key={i}
+              className="relative overflow-x-auto rounded-xl border bg-surface-2 px-5 py-4 text-center text-lg leading-relaxed text-text shadow-card"
+              style={{
+                borderColor: "color-mix(in srgb, var(--accent) 30%, var(--line))",
+              }}
+              aria-label="Fórmula"
+            >
+              <span className="mb-1.5 block text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--accent-text)]">
+                Fórmula
+              </span>
+              {katexHtml ? (
+                <div
+                  className="katex-formula-wrap text-text"
+                  dangerouslySetInnerHTML={{ __html: katexHtml }}
+                />
+              ) : (
+                <div>{inline(rawFormula)}</div>
+              )}
+            </div>
+          );
+        }
+        if (lines.every((line) => /^\|/.test(line))) {
+          const rows = lines
+            .filter((line) => !/^\|\s*:?-+/.test(line))
+            .map((line) =>
+              line
+                .split("|")
+                .slice(1, -1)
+                .map((cell) => cell.trim()),
+            );
+          return (
+            <div
+              key={i}
+              className="overflow-x-auto rounded-xl border border-line-strong/80 bg-surface shadow-card"
+            >
+              <table className="lesson-table w-full text-left text-sm">
+                <thead>
+                  <tr>
+                    {rows[0].map((cell, j) => (
+                      <th
+                        key={j}
+                        scope="col"
+                        className="border-b border-line-strong/80 px-4 py-3 font-semibold text-text"
+                        style={{
+                          backgroundColor:
+                            "color-mix(in srgb, var(--accent) 9%, var(--surface-2))",
+                        }}
+                      >
+                        {inline(cell)}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {rows.slice(1).map((row, j) => (
+                    <tr key={j}>
+                      {row.map((cell, k) => (
+                        <td
+                          key={k}
+                          className="border-b border-line/80 px-4 py-3 leading-relaxed [tr:last-child>&]:border-b-0"
+                        >
+                          {inline(cell)}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
+        if (lines.every((line) => /^\d+\.\s/.test(line))) {
+          return (
+            <ol
+              key={i}
+              className="list-decimal space-y-2.5 pl-6 marker:font-semibold marker:text-[var(--accent-text)]"
+            >
+              {lines.map((line, j) => (
+                <li key={j} className="pl-1">
+                  {inline(line.replace(/^\d+\.\s/, ""))}
+                </li>
+              ))}
+            </ol>
+          );
+        }
+        if (lines.every((line) => /^-\s/.test(line))) {
+          return (
+            <ul
+              key={i}
+              className="list-disc space-y-2.5 pl-5 marker:text-[var(--accent-soft)]"
+            >
+              {lines.map((line, j) => (
+                <li key={j} className="pl-1">
+                  {inline(line.slice(2))}
+                </li>
+              ))}
+            </ul>
+          );
+        }
+        return <p key={i}>{inline(lines.join(" ").replace(/\s+$/, ""))}</p>;
+      })}
+    </div>
+  );
+}
+
+const AREA_DOT: Record<CatalogLessonItem["areaId"], string> = {
+  humanas: "bg-humanas",
+  exatas: "bg-exatas",
+  naturezas: "bg-naturezas",
+  outros: "bg-outros",
+};
+
+const RELATED_STOPWORDS = new Set([
+  "para",
+  "como",
+  "mais",
+  "menos",
+  "sobre",
+  "entre",
+  "pelo",
+  "pela",
+  "pelos",
+  "pelas",
+  "numa",
+  "neste",
+  "nesta",
+  "deste",
+  "desta",
+  "esse",
+  "essa",
+  "isso",
+  "qual",
+  "quais",
+  "onde",
+  "quando",
+  "porque",
+  "seus",
+  "suas",
+  "tudo",
+  "cada",
+  "outro",
+  "outra",
+  "outros",
+  "outras",
+  "parte",
+  "tema",
+  "temas",
+  "aula",
+  "aulas",
+  "topico",
+  "topicos",
+  "estudo",
+  "estudos",
+  "conceito",
+  "conceitos",
+  "introducao",
+  "resumo",
+  "revisao",
+  "conclusao",
+  "curiosidades",
+  "atualidades",
+  "vestibular",
+  "vestibulares",
+  "questoes",
+  "exercicios",
+  "enem",
+  "principais",
+  "formas",
+  "tipos",
+  "relacao",
+  "relacoes",
+  "processo",
+  "processos",
+  "sistema",
+  "sistemas",
+  "historia",
+  "contexto",
+]);
+
+function normalizeHref(href: string): string {
+  const clean = href.split("?")[0].split("#")[0];
+  return clean.endsWith("/") ? clean : `${clean}/`;
+}
+
+function normalizeSearchText(value: string): string {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
+function extractKeywords(text: string): string[] {
+  return normalizeSearchText(text)
+    .split(/[^a-z0-9]+/)
+    .filter((token) => token.length >= 4 && !RELATED_STOPWORDS.has(token));
+}
+
+function buildStemSet(tokens: string[]): Set<string> {
+  const stems = new Set<string>();
+  for (const token of tokens) {
+    if (token.length >= 6) {
+      stems.add(token.slice(0, 6));
+    }
+  }
+  return stems;
+}
+
+function scoreKeywordAffinity(
+  candidate: CatalogLessonItem,
+  titleTokens: Set<string>,
+  titleStems: Set<string>,
+  contextTokens: Set<string>,
+  contextStems: Set<string>,
+): number {
+  let score = 0;
+  const seen = new Set<string>();
+
+  const evalTokens = (tokens: string[], baseWeight: number) => {
+    for (const token of tokens) {
+      if (seen.has(token)) continue;
+      const stem = token.length >= 6 ? token.slice(0, 6) : "";
+      if (titleTokens.has(token)) {
+        score += baseWeight * 2.2;
+        seen.add(token);
+      } else if (contextTokens.has(token)) {
+        score += baseWeight;
+        seen.add(token);
+      } else if (stem && titleStems.has(stem)) {
+        score += baseWeight * 1.4;
+        seen.add(token);
+      } else if (stem && contextStems.has(stem)) {
+        score += baseWeight * 0.7;
+        seen.add(token);
+      }
+    }
+  };
+
+  evalTokens(extractKeywords(candidate.title), 3);
+  evalTokens(extractKeywords(candidate.description), 1.5);
+  return score;
+}
+
+function findRelatedLessons(
+  pathname: string,
+  subtopics: readonly LessonSubtopic[],
+  previousHref?: string,
+  nextHref?: string,
+): CatalogLessonItem[] {
+  if (!pathname) return [];
+
+  const currentLesson = getCatalogLessonByHref(pathname);
+  const excludedHrefs = new Set<string>([normalizeHref(pathname)]);
+  if (previousHref) excludedHrefs.add(normalizeHref(previousHref));
+  if (nextHref) excludedHrefs.add(normalizeHref(nextHref));
+
+  const titleTokenList = extractKeywords(currentLesson?.title ?? "");
+  const contextTokenList = [
+    ...titleTokenList,
+    ...extractKeywords(currentLesson?.description ?? ""),
+    ...subtopics.flatMap((item) => extractKeywords(item.title)),
+  ];
+
+  const titleTokens = new Set(titleTokenList);
+  const titleStems = buildStemSet(titleTokenList);
+  const contextTokens = new Set(contextTokenList);
+  const contextStems = buildStemSet(contextTokenList);
+
+  const sameSubjectScored: Array<{ lesson: CatalogLessonItem; score: number }> = [];
+  const crossSubjectScored: Array<{ lesson: CatalogLessonItem; score: number }> = [];
+
+  for (const candidate of ALL_CATALOG_LESSONS) {
+    if (excludedHrefs.has(normalizeHref(candidate.href))) continue;
+
+    const affinity = scoreKeywordAffinity(
+      candidate,
+      titleTokens,
+      titleStems,
+      contextTokens,
+      contextStems,
+    );
+
+    if (currentLesson && candidate.subjectSlug === currentLesson.subjectSlug) {
+      const sameYearBonus =
+        currentLesson.year && candidate.year === currentLesson.year ? 0.5 : 0;
+      sameSubjectScored.push({ lesson: candidate, score: affinity + sameYearBonus });
+    } else if (affinity > 0) {
+      crossSubjectScored.push({ lesson: candidate, score: affinity });
+    }
+  }
+
+  const byScoreDesc = (
+    a: { lesson: CatalogLessonItem; score: number },
+    b: { lesson: CatalogLessonItem; score: number },
+  ) => b.score - a.score || a.lesson.title.localeCompare(b.lesson.title, "pt-BR");
+
+  sameSubjectScored.sort(byScoreDesc);
+  crossSubjectScored.sort(byScoreDesc);
+
+  // Pick up to 3 interdisciplinary lessons (preferring distinct subjects) + up to 3 from same subject.
+  const pickedCross: CatalogLessonItem[] = [];
+  const usedCrossSubjects = new Set<string>();
+  for (const item of crossSubjectScored) {
+    if (pickedCross.length >= 3) break;
+    if (!usedCrossSubjects.has(item.lesson.subjectSlug)) {
+      pickedCross.push(item.lesson);
+      usedCrossSubjects.add(item.lesson.subjectSlug);
+    }
+  }
+  if (pickedCross.length < 3) {
+    for (const item of crossSubjectScored) {
+      if (pickedCross.length >= 3) break;
+      if (!pickedCross.includes(item.lesson)) {
+        pickedCross.push(item.lesson);
+      }
+    }
+  }
+
+  const targetCount = 6;
+  const sameSubjectTarget = Math.max(3, targetCount - pickedCross.length);
+  const pickedSame = sameSubjectScored
+    .slice(0, sameSubjectTarget)
+    .map((item) => item.lesson);
+
+  const combined: CatalogLessonItem[] = [...pickedSame, ...pickedCross];
+
+  // Fill up to 4 minimum if needed from remaining cross-subject affinity or same-area catalog.
+  if (combined.length < 4) {
+    const pickedHrefs = new Set(combined.map((item) => item.href));
+    for (const item of crossSubjectScored) {
+      if (combined.length >= 4) break;
+      if (!pickedHrefs.has(item.lesson.href)) {
+        combined.push(item.lesson);
+        pickedHrefs.add(item.lesson.href);
+      }
+    }
+    if (combined.length < 4 && currentLesson) {
+      for (const candidate of ALL_CATALOG_LESSONS) {
+        if (combined.length >= 4) break;
+        if (
+          candidate.areaId === currentLesson.areaId &&
+          !excludedHrefs.has(normalizeHref(candidate.href)) &&
+          !pickedHrefs.has(candidate.href)
+        ) {
+          combined.push(candidate);
+          pickedHrefs.add(candidate.href);
+        }
+      }
+    }
+  }
+
+  return combined.slice(0, targetCount);
+}
+
+export function LessonReader({
+  pages,
+  credits,
+  nextTopic,
+  previousTopic,
+}: LessonReaderProps) {
+  const pathname = usePathname() ?? "";
+  const reduceMotion = useReducedMotion();
+  const { isCompleted, toggle, totalCompleted } = useStudyProgress();
+  const completed = isCompleted(pathname);
+  const [justRewarded, setJustRewarded] = useState(false);
+  const [rewardToastOpen, setRewardToastOpen] = useState(false);
+  const [showDock, setShowDock] = useState(false);
+  const [subtopicsOpen, setSubtopicsOpen] = useState(true);
+  const [subtopicQuery, setSubtopicQuery] = useState("");
+  const toastTimer = useRef<number | null>(null);
+
+  const readingMinutes = useMemo(() => {
+    const words = pages.join(" ").trim().split(/\s+/).filter(Boolean).length;
+    return Math.max(2, Math.round(words / 190));
+  }, [pages]);
+
+  useEffect(() => {
+    setSubtopicQuery("");
+    if (pathname) {
+      recordVisitedLesson(pathname);
+    }
+  }, [pathname]);
+
+  useEffect(() => {
+    const onScroll = () => {
+      setShowDock(window.scrollY > 340);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (toastTimer.current) window.clearTimeout(toastTimer.current);
+    };
+  }, []);
+
+  const [page, setPage] = useState(0);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const [changed, setChanged] = useState(false);
+  const [destination, setDestination] = useState<{
+    page: number;
+    hash: string;
+  } | null>(null);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const raw = params.get("page");
+    const requested = raw === null ? 0 : Number(raw);
+    const target =
+      Number.isInteger(requested) && requested >= 0 && requested < pages.length
+        ? requested
+        : 0;
+    if (target !== 0) setPage(target);
+    if (window.location.hash)
+      setDestination({
+        page: target,
+        hash: decodeURIComponent(window.location.hash.slice(1)),
+      });
+  }, [pages.length]);
+
+  useEffect(() => {
+    if (!destination || destination.page !== page) return;
+    const frame = window.requestAnimationFrame(() => {
+      const target = document.getElementById(destination.hash);
+      target?.scrollIntoView({ behavior: "auto", block: "start" });
+      target?.focus({ preventScroll: true });
+      setDestination(null);
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [destination, page]);
+
+  const subtopics = useMemo(() => getSubtopics(pages), [pages]);
+
+  const filteredSubtopics = useMemo(() => {
+    const normalizedQuery = normalizeSearchText(subtopicQuery.trim());
+    const indexed = subtopics.map((item, index) => ({ item, index }));
+    if (!normalizedQuery) return indexed;
+    return indexed.filter(({ item }) => {
+      const titleNorm = normalizeSearchText(item.title);
+      const pageLabel = `p.${item.page + 1} pagina ${item.page + 1}`;
+      return titleNorm.includes(normalizedQuery) || pageLabel.includes(normalizedQuery);
+    });
+  }, [subtopics, subtopicQuery]);
+
+  const relatedLessons = useMemo(
+    () => findRelatedLessons(pathname, subtopics, previousTopic?.href, nextTopic?.href),
+    [pathname, subtopics, previousTopic?.href, nextTopic?.href],
+  );
+
+  useEffect(() => {
+    if (changed) heading.current?.focus({ preventScroll: true });
+  }, [page, changed]);
+
+  const navigate = (next: number) => {
+    const safeNext = Math.max(0, Math.min(pages.length - 1, next));
+    setChanged(true);
+    setPage(safeNext);
+    if (window.location.hash) {
+      window.history.replaceState(
+        window.history.state,
+        "",
+        window.location.pathname + window.location.search,
+      );
+    }
+    heading.current?.scrollIntoView({
+      behavior: reduceMotion ? "auto" : "smooth",
+      block: "start",
+    });
+  };
+
+  const handleToggleComplete = (event?: React.MouseEvent<HTMLButtonElement>) => {
+    const nextState = toggle(pathname);
+    if (nextState) {
+      triggerSparkBurst(event?.clientX, event?.clientY);
+      setJustRewarded(true);
+      setRewardToastOpen(true);
+      if (toastTimer.current) window.clearTimeout(toastTimer.current);
+      toastTimer.current = window.setTimeout(() => setRewardToastOpen(false), 4500);
+      window.setTimeout(() => setJustRewarded(false), 600);
+    } else {
+      setRewardToastOpen(false);
+    }
+  };
+
+  const progressPct = Math.round(((page + 1) / Math.max(1, pages.length)) * 100);
+
+  return (
+    <section className="mt-8 max-w-[46rem]" aria-labelledby="lesson-title">
+      {subtopics.length > 0 && (
+        <nav
+          aria-labelledby="lesson-subtopics-title"
+          className="mb-7 max-w-[46rem] rounded-xl border border-line-strong/80 bg-surface-2/90 p-4 shadow-card md:p-5"
+        >
+          <div className="flex items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center gap-2">
+              <ListTree
+                size={16}
+                aria-hidden="true"
+                className="text-[var(--accent-text)]"
+              />
+              <h2
+                id="lesson-subtopics-title"
+                className="text-sm font-semibold text-text"
+              >
+                Subtópicos deste tema
+              </h2>
+              <span className="rounded-full border border-line bg-surface px-2 py-0.5 text-[11px] tabular-nums text-text-muted">
+                {subtopicQuery.trim()
+                  ? `${filteredSubtopics.length}/${subtopics.length}`
+                  : subtopics.length}
+              </span>
+              {pages.length >= 3 && (
+                <span
+                  className="inline-flex items-center rounded-full border px-2 py-0.5 text-[11px] font-medium tabular-nums text-[var(--accent-text)]"
+                  style={{
+                    borderColor: "color-mix(in srgb, var(--accent) 32%, var(--line))",
+                    backgroundColor: "color-mix(in srgb, var(--accent) 10%, var(--surface))",
+                  }}
+                >
+                  {pages.length} páginas
+                </span>
+              )}
+            </div>
+            <button
+              type="button"
+              onClick={() => setSubtopicsOpen((open) => !open)}
+              aria-expanded={subtopicsOpen}
+              className="inline-flex h-7 shrink-0 items-center gap-1 rounded-xs border border-line px-2 text-xs text-text-muted transition-colors hover:bg-surface hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+            >
+              {subtopicsOpen ? (
+                <>
+                  Ocultar <ChevronUp size={13} aria-hidden="true" />
+                </>
+              ) : (
+                <>
+                  Ver lista <ChevronDown size={13} aria-hidden="true" />
+                </>
+              )}
+            </button>
+          </div>
+
+          {subtopicsOpen && (
+            <>
+              {subtopics.length > 8 && (
+                <div className="relative mt-3">
+                  <Search
+                    size={14}
+                    aria-hidden="true"
+                    className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-text-muted"
+                  />
+                  <input
+                    type="text"
+                    inputMode="search"
+                    value={subtopicQuery}
+                    onChange={(event) => setSubtopicQuery(event.target.value)}
+                    placeholder="Filtrar seção nesta aula..."
+                    aria-label="Filtrar seção nesta aula"
+                    className="h-9 w-full rounded-lg border border-line bg-surface pl-9 pr-8 text-xs text-text placeholder:text-text-muted transition-colors focus:border-[var(--accent)]/60 focus-visible:outline-none focus-visible:shadow-focus"
+                  />
+                  {subtopicQuery && (
+                    <button
+                      type="button"
+                      onClick={() => setSubtopicQuery("")}
+                      aria-label="Limpar filtro de seções"
+                      className="absolute right-1.5 top-1/2 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-md text-text-muted transition-colors hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+                    >
+                      <X size={13} aria-hidden="true" />
+                    </button>
+                  )}
+                </div>
+              )}
+
+              {filteredSubtopics.length > 0 ? (
+                <ol className="mt-3 grid max-h-64 grid-cols-1 gap-1 overflow-y-auto pr-1 sm:grid-cols-2">
+                  {filteredSubtopics.map(({ item, index }) => {
+                    const isCurrentPage = item.page === page;
+                    return (
+                      <li key={item.id}>
+                        <a
+                          href={"#" + item.id}
+                          onClick={(event) => {
+                            event.preventDefault();
+                            setChanged(true);
+                            setPage(item.page);
+                            window.requestAnimationFrame(() =>
+                              window.requestAnimationFrame(() => {
+                                const target = document.getElementById(item.id);
+                                if (!target) return;
+                                window.history.replaceState(
+                                  window.history.state,
+                                  "",
+                                  "#" + item.id,
+                                );
+                                target.scrollIntoView({
+                                  behavior: reduceMotion ? "auto" : "smooth",
+                                  block: "start",
+                                });
+                                target.focus({ preventScroll: true });
+                              }),
+                            );
+                          }}
+                          className={`group flex items-center justify-between gap-2 rounded-md px-3 py-2 text-sm leading-snug transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+                            isCurrentPage
+                              ? "bg-surface text-text"
+                              : "text-text-soft hover:bg-surface hover:text-text"
+                          }`}
+                        >
+                          <span className="min-w-0 truncate">
+                            <span className="mr-2 text-xs tabular-nums text-[var(--accent-text)]">
+                              {index + 1}.
+                            </span>
+                            {item.title}
+                          </span>
+                          {pages.length > 1 && (
+                            <span className="shrink-0 rounded-full border border-line px-1.5 py-0.5 text-[10px] tabular-nums text-text-muted">
+                              P.{item.page + 1}
+                            </span>
+                          )}
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ol>
+              ) : (
+                <p className="mt-3 rounded-lg border border-line/70 bg-surface px-3 py-2.5 text-xs text-text-muted">
+                  Nenhuma seção encontrada para &ldquo;{subtopicQuery.trim()}&rdquo;.
+                </p>
+              )}
+            </>
+          )}
+        </nav>
+      )}
+
+      <div className="mb-6 rounded-xl border border-line bg-surface/70 p-4 shadow-hair">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="text-xs font-medium uppercase tracking-[0.08em] text-[var(--accent-text)]" aria-live="polite">
+                Página {page + 1} de {pages.length} · {progressPct}% da leitura
+              </p>
+              <span className="inline-flex items-center gap-1 rounded-full border border-line bg-surface-2 px-2 py-0.5 text-[11px] tabular-nums text-text-muted">
+                <Clock size={11} aria-hidden="true" />
+                ~{readingMinutes} min
+              </span>
+            </div>
+            <h2
+              id="lesson-title"
+              ref={heading}
+              tabIndex={-1}
+              className="mt-1 scroll-mt-24 font-display text-h2 text-text focus:outline-none"
+            >
+              Conteúdo do tópico
+            </h2>
+          </div>
+
+          <button
+            type="button"
+            onClick={handleToggleComplete}
+            aria-pressed={completed}
+            className={`inline-flex h-9 items-center gap-2 rounded-full border px-3.5 text-xs font-semibold transition-all duration-base focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.96] ${
+              justRewarded ? "reward-pop" : ""
+            } ${
+              completed
+                ? "border-naturezas/50 bg-naturezas/15 text-[#a7f3d0] shadow-[0_0_20px_-6px_rgba(16,185,129,0.45)]"
+                : "border-line-ui bg-surface-2 text-text-soft hover:border-line-strong hover:bg-surface-3 hover:text-text"
+            }`}
+          >
+            {completed ? (
+              <>
+                <CheckCircle2 size={15} aria-hidden="true" className="text-naturezas" />
+                Aula concluída
+              </>
+            ) : (
+              <>
+                <Circle size={14} aria-hidden="true" className="text-text-muted" />
+                Concluir aula
+              </>
+            )}
+          </button>
+        </div>
+
+        {pages.length > 1 && (
+          <div
+            role="group"
+            aria-label="Progresso por página da aula"
+            className="mt-3.5 flex items-center gap-1.5"
+          >
+            {pages.map((_, idx) => {
+              const reached = idx <= page;
+              const current = idx === page;
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  onClick={() => navigate(idx)}
+                  aria-label={`Ir para página ${idx + 1} de ${pages.length}`}
+                  aria-current={current ? "step" : undefined}
+                  className="group relative flex h-5 flex-1 items-center focus-visible:outline-none focus-visible:shadow-focus"
+                >
+                  <span className="block h-2 w-full overflow-hidden rounded-full bg-surface-3 transition-transform group-hover:scale-y-125">
+                    <span
+                      className="block h-full w-full rounded-full transition-transform duration-fast ease-out-expo"
+                      style={{
+                        transform: reached ? "scaleX(1)" : "scaleX(0)",
+                        transformOrigin: "left",
+                        backgroundColor: "var(--accent)",
+                        opacity: current ? 1 : 0.65,
+                        boxShadow: current ? "0 0 10px var(--accent-glow)" : "none",
+                      }}
+                    />
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+      </div>
+
+      <div key={page} className="lesson-page-enter">
+        <LessonText source={pages[page]} pageIndex={page} />
+      </div>
+
+      {(() => {
+        const currentMeta = getCatalogLessonByHref(pathname);
+        const cleanKey = pathname.replace(/^\/+|\/+$/g, "");
+        if (!cleanKey) return null;
+        return (
+          <div className="mt-8">
+            <LessonFlashcards
+              lessonKey={cleanKey}
+              subjectName={currentMeta?.subjectName ?? "Estudo"}
+              topicTitle={currentMeta?.title ?? "Aula atual"}
+              href={currentMeta?.href ?? (pathname.endsWith("/") ? pathname : `${pathname}/`)}
+              pages={pages}
+            />
+          </div>
+        );
+      })()}
+
+      <div className="mt-10 border-t border-line pt-6">
+        <div className="flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            onClick={() => dialog.current?.showModal()}
+            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-line-ui bg-surface px-4 text-sm font-semibold text-text transition-[background-color,transform,border-color] duration-base hover:border-line-strong hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.98]"
+          >
+            <BookOpen size={17} aria-hidden="true" /> Créditos
+          </button>
+
+          {page > 0 && (
+            <button
+              type="button"
+              onClick={() => navigate(page - 1)}
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-line-ui bg-surface px-4 text-sm font-semibold text-text transition-[background-color,transform] duration-base hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.98]"
+            >
+              <ArrowLeft size={17} aria-hidden="true" /> Página anterior
+            </button>
+          )}
+
+          {page < pages.length - 1 ? (
+            <button
+              type="button"
+              onClick={() => navigate(page + 1)}
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-text px-5 text-sm font-semibold text-inverse shadow-hair transition-[background-color,transform] duration-base hover:bg-text/90 focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.98]"
+            >
+              Próxima página <ArrowRight size={17} aria-hidden="true" />
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={handleToggleComplete}
+              aria-pressed={completed}
+              className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-md border px-5 text-sm font-semibold transition-all duration-base focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] ${
+                justRewarded ? "reward-pop" : ""
+              } ${
+                completed
+                  ? "border-naturezas/50 bg-naturezas/15 text-[#a7f3d0]"
+                  : "border-transparent bg-text text-inverse hover:bg-text/90"
+              }`}
+            >
+              {completed ? (
+                <>
+                  <Sparkles size={17} aria-hidden="true" className="text-naturezas" />
+                  Aula concluída!
+                </>
+              ) : (
+                <>
+                  <CheckCircle2 size={17} aria-hidden="true" />
+                  Concluir esta aula
+                </>
+              )}
+            </button>
+          )}
+
+          <span className="ml-auto text-sm tabular-nums text-text-muted">
+            Página {page + 1} de {pages.length}
+          </span>
+        </div>
+
+        {relatedLessons.length > 0 && (
+          <aside
+            aria-labelledby="see-also-encyclopedia-title"
+            className="mt-6 rounded-xl border border-line bg-surface/75 p-4 shadow-hair md:p-5"
+          >
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <Compass
+                  size={15}
+                  aria-hidden="true"
+                  className="text-[var(--accent-text)]"
+                />
+                <h2
+                  id="see-also-encyclopedia-title"
+                  className="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--accent-text)]"
+                >
+                  Ver também nesta enciclopédia
+                </h2>
+              </div>
+              <span className="text-[11px] tabular-nums text-text-muted">
+                {relatedLessons.length} conexões
+              </span>
+            </div>
+
+            <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+              {relatedLessons.map((lesson) => (
+                <li key={lesson.href}>
+                  <Link
+                    href={lesson.href}
+                    className="group flex items-start gap-2.5 rounded-lg border border-line/80 bg-surface-2/70 px-3 py-2.5 transition-[background-color,border-color,transform] duration-base hover:border-line-strong hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus motion-safe:hover:-translate-y-0.5"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${AREA_DOT[lesson.areaId]}`}
+                    />
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-[11px] font-medium text-text-muted">
+                        {lesson.subjectName}
+                      </span>
+                      <span className="mt-0.5 block truncate text-sm font-semibold text-text transition-colors group-hover:text-[var(--accent-text)]">
+                        {lesson.title}
+                      </span>
+                    </span>
+                    <ArrowUpRight
+                      size={14}
+                      aria-hidden="true"
+                      className="mt-0.5 shrink-0 text-text-muted transition-transform duration-base group-hover:text-[var(--accent-text)] motion-safe:group-hover:-translate-y-0.5 motion-safe:group-hover:translate-x-0.5"
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        )}
+
+        {(previousTopic || nextTopic) && (
+          <div className="mt-6 grid grid-cols-1 gap-3 border-t border-line/70 pt-6 sm:grid-cols-2">
+            {previousTopic ? (
+              <Link
+                href={previousTopic.href}
+                aria-label={`Tópico anterior: ${previousTopic.title}`}
+                className="group flex min-h-14 items-center gap-3 rounded-lg border border-line-strong bg-surface px-4 py-3 text-left transition-[background-color,border-color,transform] duration-base hover:-translate-y-0.5 hover:border-[var(--accent)]/45 hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.99]"
+              >
+                <ArrowLeft
+                  size={17}
+                  aria-hidden="true"
+                  className="shrink-0 text-text-muted transition-transform duration-base group-hover:-translate-x-1 group-hover:text-[var(--accent-text)]"
+                />
+                <span className="min-w-0">
+                  <span className="block text-xs text-text-muted">
+                    Tópico anterior
+                  </span>
+                  <span className="block truncate text-sm font-semibold text-text">
+                    {previousTopic.title}
+                  </span>
+                </span>
+              </Link>
+            ) : (
+              <div className="hidden sm:block" />
+            )}
+
+            {nextTopic ? (
+              <Link
+                href={nextTopic.href}
+                aria-label={`Próximo tópico: ${nextTopic.title}`}
+                className="group flex min-h-14 items-center justify-end gap-3 rounded-lg border border-line-strong bg-surface-2 px-4 py-3 text-right transition-[background-color,border-color,transform,box-shadow] duration-base hover:-translate-y-0.5 hover:border-[var(--accent)]/55 hover:bg-surface-3 focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.99]"
+                style={{
+                  boxShadow: "inset 0 1px 0 rgba(255,255,255,0.04)",
+                }}
+              >
+                <span className="min-w-0">
+                  <span className="block text-xs text-[var(--accent-text)]">
+                    Próximo tópico
+                  </span>
+                  <span className="block truncate text-sm font-semibold text-text">
+                    {nextTopic.title}
+                  </span>
+                </span>
+                <ArrowRight
+                  size={17}
+                  aria-hidden="true"
+                  className="shrink-0 text-[var(--accent-text)] transition-transform duration-base group-hover:translate-x-1"
+                />
+              </Link>
+            ) : null}
+          </div>
+        )}
+      </div>
+
+      <dialog
+        ref={dialog}
+        aria-labelledby="credits-title"
+        className="m-auto max-h-[85vh] w-[min(92vw,42rem)] overflow-y-auto rounded-xl border border-line-ui bg-surface p-6 text-text shadow-lift backdrop:bg-black/75 backdrop:backdrop-blur-sm"
+      >
+        <div className="flex items-start justify-between gap-4">
+          <div>
+            <h2 id="credits-title" className="font-display text-h2 text-text">
+              Créditos e fontes
+            </h2>
+            <p className="mt-2 text-sm text-text-muted">
+              Fontes utilizadas na preparação deste material.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => dialog.current?.close()}
+            aria-label="Fechar créditos"
+            className="grid h-11 w-11 shrink-0 place-items-center rounded-md border border-line-ui text-text transition-colors hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus"
+          >
+            <X size={19} aria-hidden="true" />
+          </button>
+        </div>
+        <div className="mt-6">
+          <LessonText source={credits} />
+        </div>
+      </dialog>
+
+      {/* Toast flutuante de conquista dopaminérgica */}
+      <AnimatePresence>
+        {rewardToastOpen ? (
+          <motion.div
+            role="status"
+            aria-live="polite"
+            initial={reduceMotion ? { opacity: 1 } : { opacity: 0, y: 16, scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 10, scale: 0.97 }}
+            transition={
+              reduceMotion
+                ? { duration: 0 }
+                : { type: "spring", stiffness: 420, damping: 28 }
+            }
+            className="fixed right-4 top-20 z-50 flex max-w-[22rem] items-center gap-3 rounded-2xl border border-naturezas/45 bg-surface/95 p-3.5 shadow-lift backdrop-blur-xl"
+          >
+            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-naturezas/15 text-naturezas">
+              <Sparkles size={18} aria-hidden="true" />
+            </span>
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-semibold text-[#a7f3d0]">
+                Aula concluída! +1 domínio
+              </p>
+              <p className="mt-0.5 text-xs tabular-nums text-text-soft">
+                {totalCompleted} de {TOTAL_CATALOG_LESSONS} aulas dominadas.
+              </p>
+              {nextTopic ? (
+                <Link
+                  href={nextTopic.href}
+                  className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-text underline decoration-naturezas/60 underline-offset-4 hover:text-[#a7f3d0]"
+                >
+                  Ir para: {nextTopic.title} →
+                </Link>
+              ) : null}
+            </div>
+            <button
+              type="button"
+              onClick={() => setRewardToastOpen(false)}
+              aria-label="Fechar aviso de conclusão"
+              className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-text-muted hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+            >
+              <X size={14} aria-hidden="true" />
+            </button>
+          </motion.div>
+        ) : null}
+      </AnimatePresence>
+
+      {/* Dock flutuante de leitura rápida durante rolagem longa */}
+      <AnimatePresence>
+        {showDock ? (
+          <motion.div
+            aria-label="Controles rápidos de leitura"
+            initial={reduceMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 16 }}
+            transition={{ duration: 0.18 }}
+            className="fixed bottom-4 right-4 z-40 flex items-center gap-1.5 rounded-full border border-line-strong bg-surface/90 px-2.5 py-1.5 shadow-lift backdrop-blur-xl"
+          >
+            {pages.length > 1 ? (
+              <>
+                <button
+                  type="button"
+                  disabled={page === 0}
+                  onClick={() => navigate(Math.max(0, page - 1))}
+                  aria-label="Página anterior da aula"
+                  className="grid h-8 w-8 place-items-center rounded-full text-text-soft transition-colors hover:bg-surface-2 hover:text-text disabled:opacity-35 focus-visible:outline-none focus-visible:shadow-focus"
+                >
+                  <ArrowLeft size={15} aria-hidden="true" />
+                </button>
+                <span className="px-1.5 text-xs font-semibold tabular-nums text-text-soft">
+                  {page + 1}/{pages.length}
+                </span>
+                <button
+                  type="button"
+                  disabled={page >= pages.length - 1}
+                  onClick={() => navigate(Math.min(pages.length - 1, page + 1))}
+                  aria-label="Próxima página da aula"
+                  className="grid h-8 w-8 place-items-center rounded-full text-text-soft transition-colors hover:bg-surface-2 hover:text-text disabled:opacity-35 focus-visible:outline-none focus-visible:shadow-focus"
+                >
+                  <ArrowRight size={15} aria-hidden="true" />
+                </button>
+                <span aria-hidden="true" className="mx-0.5 h-4 w-px bg-line" />
+              </>
+            ) : null}
+
+            <button
+              type="button"
+              onClick={handleToggleComplete}
+              aria-pressed={completed}
+              className={`inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+                completed
+                  ? "bg-naturezas/15 text-[#a7f3d0]"
+                  : "bg-surface-2 text-text-soft hover:bg-surface-3 hover:text-text"
+              }`}
+            >
+              <CheckCircle2
+                size={13}
+                aria-hidden="true"
+                className={completed ? "text-naturezas" : "text-text-muted"}
+              />
+              {completed ? "Concluída" : "Concluir"}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" })}
+              aria-label="Voltar ao topo da aula"
+              className="grid h-8 w-8 place-items-center rounded-full text-text-muted transition-colors hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+            >
+              <ArrowUp size={14} aria-hidden="true" />
+            </button>
+          </motion.div>
+        ) : null}
+      </AnimatePresence>
+    </section>
+  );
+}

@@ -1,0 +1,191 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Activity, Brain, CheckCircle2, Flame, LayoutGrid, Search } from "lucide-react";
+
+import { TOTAL_CATALOG_LESSONS } from "@/lib/catalog-index";
+import { useFlashcardsStore } from "@/lib/flashcards-sm2";
+import { type AreaId } from "@/lib/subjects";
+import { useStudyProgress } from "@/lib/study-progress";
+import { openCommandPalette } from "./command-palette";
+
+function areaFromPath(pathname: string | null): AreaId | undefined {
+  if (!pathname) return undefined;
+  const seg = pathname.split("/").filter(Boolean)[0];
+  if (seg === "humanas" || seg === "exatas" || seg === "naturezas" || seg === "outros") {
+    return seg;
+  }
+  return undefined;
+}
+
+export function Header() {
+  const pathname = usePathname();
+  const isHome = pathname === "/";
+  const currentArea = areaFromPath(pathname);
+  const { totalCompleted, streak } = useStudyProgress();
+  const { dueCount } = useFlashcardsStore();
+  const [scrollProgress, setScrollProgress] = useState(0);
+
+  useEffect(() => {
+    if (isHome) {
+      setScrollProgress(0);
+      return;
+    }
+
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      if (max <= 80) {
+        setScrollProgress(0);
+        return;
+      }
+      const ratio = Math.min(1, Math.max(0, window.scrollY / max));
+      setScrollProgress(ratio);
+    };
+
+    const onScroll = () => {
+      if (frame) return;
+      frame = window.requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      if (frame) window.cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [isHome, pathname]);
+
+  return (
+    <header
+      data-area={currentArea}
+      className="sticky top-0 z-40 h-16 border-b border-line/80 bg-bg/85 backdrop-blur-xl"
+    >
+      <div className="container-page flex h-full items-center justify-between gap-3">
+        <Link
+          href="/"
+          aria-current={isHome ? "page" : undefined}
+          className="group flex min-h-11 items-center gap-2.5 rounded-sm focus-visible:outline-none focus-visible:shadow-focus"
+        >
+          <span
+            aria-hidden="true"
+            className="grid h-7 w-7 grid-cols-2 place-items-center gap-0.5 rounded-xs border border-line-strong bg-surface-2 p-1 transition-transform duration-base ease-snap group-hover:scale-110 group-hover:rotate-3"
+          >
+            <span className="h-2 w-2 rounded-full bg-humanas shadow-[0_0_6px_rgba(139,92,246,0.6)]" />
+            <span className="h-2 w-2 rounded-full bg-exatas shadow-[0_0_6px_rgba(14,165,233,0.6)]" />
+            <span className="h-2 w-2 rounded-full bg-naturezas shadow-[0_0_6px_rgba(16,185,129,0.6)]" />
+            <span className="h-2 w-2 rounded-full bg-outros shadow-[0_0_6px_rgba(245,158,11,0.6)]" />
+          </span>
+          <span className="font-display text-[15px] font-semibold tracking-[-0.02em] text-text">
+            Tudo em um <em className="font-normal italic text-focus">só</em> lugar
+          </span>
+        </Link>
+
+        <div className="flex items-center gap-2">
+          {streak > 0 ? (
+            <span
+              title={`Sequência ativa: ${streak} ${streak === 1 ? "dia estudando" : "dias seguidos estudando"}`}
+              className="hidden h-8 items-center gap-1 rounded-full border border-outros/35 bg-outros/10 px-2.5 text-xs font-semibold tabular-nums text-[#fde68a] sm:inline-flex"
+            >
+              <Flame size={13} aria-hidden="true" className="text-outros" />
+              <span>{streak}d</span>
+            </span>
+          ) : null}
+
+          {totalCompleted > 0 ? (
+            <span
+              title={`${totalCompleted} de ${TOTAL_CATALOG_LESSONS} aulas concluídas`}
+              className="inline-flex h-8 items-center gap-1.5 rounded-full border border-naturezas/40 bg-naturezas/12 px-2.5 text-xs font-medium tabular-nums text-[#a7f3d0]"
+              style={{ backgroundColor: "rgba(16, 185, 129, 0.12)" }}
+            >
+              <CheckCircle2 size={13} aria-hidden="true" className="text-naturezas" />
+              <span>
+                {totalCompleted}
+                <span className="text-text-muted">/{TOTAL_CATALOG_LESSONS}</span>
+              </span>
+            </span>
+          ) : null}
+
+          <button
+            type="button"
+            onClick={openCommandPalette}
+            aria-label="Abrir busca rápida em todas as matérias e aulas (Ctrl+K)"
+            className="inline-flex h-9 items-center gap-2 rounded-full border border-line-ui bg-surface-2/85 px-3 text-xs font-medium text-text-soft transition-[background-color,border-color,color,transform] duration-base ease-standard hover:border-focus/60 hover:bg-surface-3 hover:text-text focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97]"
+          >
+            <Search aria-hidden="true" focusable="false" size={14} strokeWidth={2} className="text-focus" />
+            <span className="hidden sm:inline">Buscar aula</span>
+            <span className="sm:hidden">Buscar</span>
+            <kbd className="hidden rounded-xs border border-line-strong bg-surface px-1.5 py-0.5 font-mono text-[10px] text-text-muted md:inline-block">
+              Ctrl K
+            </kbd>
+          </button>
+
+          <Link
+            href="/revisao/"
+            aria-current={pathname?.startsWith("/revisao") ? "page" : undefined}
+            title="Central de Revisão Diária (Flashcards SM-2)"
+            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] ${
+              pathname?.startsWith("/revisao")
+                ? "border-exatas/50 bg-exatas/15 text-[#BAE6FD]"
+                : "border-line-strong bg-surface/80 text-text-soft hover:border-line-ui hover:bg-surface-2 hover:text-text"
+            }`}
+          >
+            <Brain aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-exatas" />
+            <span className="hidden sm:inline">Revisão</span>
+            {dueCount > 0 ? (
+              <span className="rounded-full bg-exatas/20 px-1.5 py-0.5 text-[10px] font-semibold tabular-nums text-[#BAE6FD]">
+                {dueCount}
+              </span>
+            ) : null}
+          </Link>
+
+          <Link
+            href="/controle-de-logs/"
+            aria-current={pathname?.startsWith("/controle-de-logs") ? "page" : undefined}
+            title="Controle de Logs da automação 24h"
+            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] ${
+              pathname?.startsWith("/controle-de-logs")
+                ? "border-naturezas/50 bg-naturezas/15 text-[#A7F3D0]"
+                : "border-line-strong bg-surface/80 text-text-soft hover:border-line-ui hover:bg-surface-2 hover:text-text"
+            }`}
+          >
+            <Activity aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-naturezas" />
+            <span className="hidden sm:inline">Logs</span>
+          </Link>
+
+          {!isHome ? (
+            <Link
+              href="/"
+              className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line-strong bg-surface/80 px-3 text-xs font-medium text-text-soft transition-[background-color,border-color,color,transform] duration-base ease-standard hover:border-line-ui hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97]"
+            >
+              <LayoutGrid aria-hidden="true" focusable="false" size={14} strokeWidth={1.75} />
+              <span className="hidden sm:inline">Painel</span>
+            </Link>
+          ) : null}
+        </div>
+      </div>
+
+      {!isHome && scrollProgress > 0.01 ? (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[2px] bg-transparent"
+        >
+          <div
+            className="h-full origin-left transition-transform duration-75 ease-out"
+            style={{
+              transform: `scaleX(${scrollProgress})`,
+              backgroundColor: "var(--accent)",
+              boxShadow: "0 0 10px var(--accent-glow)",
+            }}
+          />
+        </div>
+      ) : null}
+    </header>
+  );
+}

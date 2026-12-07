@@ -1,0 +1,16 @@
+# Dependências e builds
+node_modules/
+site/node_modules/
+site/.next/
+site/out/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Temporários e logs
+*.log
+.DS_Store
+Thumbs.db
+site/scripts/auto-enrich/last-run.json

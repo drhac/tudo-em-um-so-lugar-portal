@@ -1,0 +1,146 @@
+import type { SubjectTopics } from "./types";
+
+export const fisica: SubjectTopics = {
+  area: "naturezas",
+  slug: "fisica",
+  name: "Física",
+  tagline: "Movimento, energia e forças explicados com clareza.",
+  intro:
+    "Da queda de um corpo ao funcionamento de um circuito: as leis que descrevem o movimento, a energia, o calor, a luz e o eletromagnetismo.",
+  keywords: ["física", "cinemática", "leis de newton", "termodinâmica", "eletricidade", "ondas"],
+  groups: [
+    {
+      id: "mecanica",
+      label: "Mecânica",
+      tagline: "Como os corpos se movem e por quê.",
+      topics: [
+        {
+          name: "Cinemática",
+          slug: "cinematica",
+          description: "MRU, MRUV, gráficos e queda livre.",
+          icon: "activity",
+          year: 1,
+        },
+        {
+          name: "Leis de Newton",
+          slug: "leis-de-newton",
+          description: "Inércia, força resultante, ação e reação.",
+          icon: "arrow-right",
+          year: 1,
+        },
+        {
+          name: "Trabalho e energia",
+          slug: "trabalho-e-energia",
+          description: "Trabalho, potência e conservação da energia mecânica.",
+          icon: "zap",
+          year: 1,
+        },
+        {
+          name: "Impulso e quantidade de movimento",
+          slug: "impulso-e-quantidade-de-movimento",
+          description: "Teorema do impulso, choques e conservação.",
+          icon: "target",
+          year: 2,
+        },
+        {
+          name: "Gravitação",
+          slug: "gravitacao",
+          description: "Lei da gravitação universal, órbitas e satélites.",
+          icon: "globe",
+          year: 2,
+        },
+        {
+          name: "Estática e hidrostática",
+          slug: "estatica-e-hidrostatica",
+          description: "Equilíbrio de forças, empuxo, pressão e densidade.",
+          icon: "scale",
+          year: 2,
+        },
+      ],
+    },
+    {
+      id: "termologia-e-otica",
+      label: "Termologia e Óptica",
+      tagline: "Calor, luz e os fenômenos que percebemos.",
+      topics: [
+        {
+          name: "Termometria e calor",
+          slug: "termometria-e-calor",
+          description: "Escalas, calor específico, dilatação e mudanças de fase.",
+          icon: "thermometer",
+          year: 2,
+        },
+        {
+          name: "Gases e termodinâmica",
+          slug: "gases-e-termodinamica",
+          description: "Leis dos gases, trabalho e as duas leis da termodinâmica.",
+          icon: "flame",
+          year: 2,
+        },
+        {
+          name: "Ondulatória",
+          slug: "ondulatoria",
+          description: "Ondas, som, frequência, interferência e ressonância.",
+          icon: "waves",
+          year: 3,
+        },
+        {
+          name: "Óptica geométrica",
+          slug: "optica-geometrica",
+          description: "Reflexão, refração, espelhos e lentes.",
+          icon: "eye",
+          year: 3,
+        },
+        {
+          name: "Fenômenos luminosos",
+          slug: "fenomenos-luminosos",
+          description: "Dispersão, difração, polarização e cores.",
+          icon: "sun",
+          year: 3,
+        },
+      ],
+    },
+    {
+      id: "eletromagnetismo-e-moderna",
+      label: "Eletromagnetismo e Moderna",
+      tagline: "Da carga elétrica ao átomo.",
+      topics: [
+        {
+          name: "Eletrostática",
+          slug: "eletrostatica",
+          description: "Carga, lei de Coulomb, campo e potencial elétrico.",
+          icon: "battery",
+          year: 3,
+        },
+        {
+          name: "Circuitos elétricos",
+          slug: "circuitos-eletricos",
+          description: "Corrente, tensão, resistência, potência e associação.",
+          icon: "circuit-board",
+          year: 3,
+        },
+        {
+          name: "Magnetismo",
+          slug: "magnetismo",
+          description: "Ímãs, campo magnético e força sobre cargas.",
+          icon: "magnet",
+          year: 3,
+        },
+        {
+          name: "Indução e ondas eletromagnéticas",
+          slug: "inducao-e-ondas-eletromagneticas",
+          description: "Faraday, geradores, transformadores e o espectro EM.",
+          icon: "radio",
+          year: 3,
+        },
+        {
+          name: "Física moderna e radioatividade",
+          slug: "fisica-moderna-e-radioatividade",
+          description: "Quantização, relatividade, decaimento e fissão.",
+          icon: "atom",
+          year: 3,
+        },
+      ],
+    },
+  ],
+};

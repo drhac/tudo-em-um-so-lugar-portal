@@ -1,0 +1,30 @@
+"use client";
+import { useMemo, useState } from "react";
+import type { ArticleSearchHit } from "@/lib/topics/article-search-index";
+
+type SearchTopic = { name: string; slug: string; description: string };
+const normalize = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("pt-BR");
+function excerpt(text: string, query: string) {
+  const index = normalize(text).indexOf(normalize(query));
+  if (index < 0) return text.slice(0, 150) + (text.length > 150 ? "…" : "");
+  const start = Math.max(0, index - 60), end = Math.min(text.length, index + query.length + 100);
+  return `${start ? "…" : ""}${text.slice(start, end)}${end < text.length ? "…" : ""}`;
+}
+export function SubjectSearch({ topics, basePath, subject, hits }: { topics: SearchTopic[]; basePath: string; subject: string; hits: ArticleSearchHit[] }) {
+  const [query, setQuery] = useState("");
+  const term = normalize(query.trim());
+  const results = useMemo(() => {
+    if (term.length < 2) return [];
+    const headings = topics.filter((item) => normalize(`${item.name} ${item.description}`).includes(term)).map((item) => ({ topicName: item.name, section: "Tópico", text: item.description, href: `${basePath}/${item.slug}/` }));
+    const body = hits.filter((hit) => normalize(`${hit.topicName} ${hit.section} ${hit.text}`).includes(term));
+    return [...headings, ...body].slice(0, 30);
+  }, [term, topics, hits, basePath]);
+  return <section className="relative mt-6 max-w-[46rem]" aria-label={`Pesquisa em ${subject}`}>
+    <label htmlFor="subject-topic-search" className="mb-2 block text-sm font-semibold text-text">Pesquisar em {subject}</label>
+    <input id="subject-topic-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Tópico, nome, obra ou trecho" autoComplete="off" aria-controls="subject-search-results" className="min-h-11 w-full rounded-md border border-line-ui bg-surface px-4 text-text placeholder:text-text-muted focus-visible:outline-none focus-visible:shadow-focus" />
+    {term.length >= 2 && <div id="subject-search-results" className="relative z-30 mt-2 rounded-lg border border-line bg-surface p-2 shadow-card" aria-live="polite">
+      <p className="px-3 py-2 text-sm text-text-muted" role="status">{results.length ? `${results.length} resultado${results.length === 1 ? "" : "s"}${results.length === 30 ? " (primeiros 30)" : ""}` : "Nenhum resultado encontrado nesta matéria."}</p>
+      {results.length > 0 && <ul className="max-h-96 overflow-y-auto">{results.map((hit, index) => <li key={`${hit.href}-${index}`}><a href={hit.href} className="block rounded-md px-3 py-3 text-text hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus"><span className="block text-sm font-semibold">{hit.topicName} <span aria-hidden="true">·</span> {hit.section}</span><span className="mt-1 block text-sm leading-relaxed text-text-soft">{excerpt(hit.text, query.trim())}</span></a></li>)}</ul>}
+    </div>}
+  </section>;
+}

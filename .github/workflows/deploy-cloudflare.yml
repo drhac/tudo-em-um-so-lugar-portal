@@ -1,0 +1,50 @@
+name: Deploy Cloudflare Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: site/package-lock.json
+
+      - name: Instalar dependências e gerar build estático
+        working-directory: site
+        run: |
+          npm ci
+          npm run build
+
+      - name: Publicar pasta site/out no Cloudflare Pages (com retry)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          DEPLOYED="false"
+          for attempt in 1 2 3; do
+            echo "Deploy Cloudflare Pages (tentativa ${attempt}/3)..."
+            if npx --yes wrangler@3 pages deploy site/out --project-name=tudo-em-um-so-lugar --commit-dirty=true; then
+              DEPLOYED="true"
+              break
+            fi
+            echo "Blip temporário no Cloudflare Pages. Aguardando 15s para tentar novamente..."
+            sleep 15
+          done
+          if [ "$DEPLOYED" != "true" ]; then
+            echo "Erro: falha ao publicar no Cloudflare Pages após 3 tentativas."
+            exit 1
+          fi

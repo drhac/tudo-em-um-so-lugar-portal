@@ -1,0 +1,153 @@
+import type { SubjectTopics } from "./types";
+
+export const geografia: SubjectTopics = {
+  area: "humanas",
+  slug: "geografia",
+  name: "Geografia",
+  tagline: "Espaços, territórios, clima e dinâmicas da população.",
+  intro:
+    "O espaço geográfico em três camadas: a natureza que sustenta, a sociedade que transforma e o Brasil que organiza tudo isso em território.",
+  keywords: ["geografia", "clima", "urbanização", "geopolítica", "geografia do brasil"],
+  groups: [
+    {
+      id: "geografia-fisica",
+      label: "Geografia Física",
+      tagline: "A base natural do espaço.",
+      topics: [
+        {
+          name: "Cartografia",
+          slug: "cartografia",
+          description: "Escalas, projeções, coordenadas e leitura de mapas.",
+          icon: "map",
+          year: 1,
+        },
+        {
+          name: "Climatologia",
+          slug: "climatologia",
+          description: "Massas de ar, circulação atmosférica e tipos de clima.",
+          icon: "cloud-sun",
+          year: 1,
+        },
+        {
+          name: "Geomorfologia e relevo",
+          slug: "geomorfologia-e-relevo",
+          description: "Agentes internos e externos que esculpem a superfície.",
+          icon: "mountain",
+          year: 1,
+        },
+        {
+          name: "Hidrografia",
+          slug: "hidrografia",
+          description: "Bacias, rios, aquíferos e o ciclo da água.",
+          icon: "waves",
+          year: 1,
+        },
+        {
+          name: "Biomas e domínios morfoclimáticos",
+          slug: "biomas-e-dominios",
+          description: "Amazônia, cerrado, caatinga, mata atlântica e pampas.",
+          icon: "tree-pine",
+          year: 1,
+        },
+        {
+          name: "Solos e degradação",
+          slug: "solos-e-degradacao",
+          description: "Formação, uso agrícola, erosão e conservação.",
+          icon: "sprout",
+          year: 1,
+        },
+      ],
+    },
+    {
+      id: "populacao-e-economia",
+      label: "População e Economia",
+      tagline: "Quem habita, como produz e onde vive.",
+      topics: [
+        {
+          name: "Demografia",
+          slug: "demografia",
+          description: "Crescimento populacional, pirâmides etárias e indicadores.",
+          icon: "users",
+          year: 2,
+        },
+        {
+          name: "Migrações",
+          slug: "migracoes",
+          description: "Fluxos internos e internacionais, refúgio e xenofobia.",
+          icon: "plane",
+          year: 2,
+        },
+        {
+          name: "Urbanização",
+          slug: "urbanizacao",
+          description: "Cidades, metrópoles, periferias e problemas urbanos.",
+          icon: "building-2",
+          year: 2,
+        },
+        {
+          name: "Agricultura e agronegócio",
+          slug: "agricultura-e-agronegocio",
+          description: "Sistemas agrícolas, fronteira agrícola e segurança alimentar.",
+          icon: "wheat",
+          year: 2,
+        },
+        {
+          name: "Indústria e energia",
+          slug: "industria-e-energia",
+          description: "Fases da industrialização, matriz energética e mineração.",
+          icon: "factory",
+          year: 2,
+        },
+        {
+          name: "Globalização e comércio",
+          slug: "globalizacao-e-comercio",
+          description: "Blocos econômicos, divisão do trabalho e redes globais.",
+          icon: "globe",
+          year: 2,
+        },
+      ],
+    },
+    {
+      id: "brasil-e-geopolitica",
+      label: "Brasil e Geopolítica",
+      tagline: "Território, conflitos e questões do presente.",
+      topics: [
+        {
+          name: "Formação territorial do Brasil",
+          slug: "formacao-territorial-do-brasil",
+          description: "Bandeirantes, tratados e a construção das fronteiras.",
+          icon: "map-pin",
+          year: 1,
+        },
+        {
+          name: "Regiões brasileiras",
+          slug: "regioes-brasileiras",
+          description: "Cinco regiões, contrastes econômicos e regionalização.",
+          icon: "layers",
+          year: 1,
+        },
+        {
+          name: "Questões ambientais",
+          slug: "questoes-ambientais",
+          description: "Desmatamento, queimadas, recursos hídricos e clima.",
+          icon: "recycle",
+          year: 3,
+        },
+        {
+          name: "Geopolítica e conflitos",
+          slug: "geopolitica-e-conflitos",
+          description: "Poder mundial, recursos estratégicos e zonas de tensão.",
+          icon: "shield",
+          year: 3,
+        },
+        {
+          name: "América Latina",
+          slug: "america-latina",
+          description: "Integração regional, desigualdade e dependência econômica.",
+          icon: "globe-2",
+          year: 3,
+        },
+      ],
+    },
+  ],
+};
