@@ -2,11 +2,11 @@
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import {
+  ArrowRightLeft,
   Atom,
   FlaskConical,
   Pause,
   Play,
-  RotateCcw,
   RotateCw,
   Scale,
   Sparkles,
@@ -16,6 +16,10 @@ import {
 type InlineVisualProps = {
   className?: string;
 };
+
+/* ============================================================================
+   UTILITÁRIOS COMPARTILHADOS
+   ============================================================================ */
 
 function usePrefersReducedMotion(): boolean {
   const [reduced, setReduced] = useState(false);
@@ -32,1158 +36,1226 @@ function usePrefersReducedMotion(): boolean {
   return reduced;
 }
 
-function useAnimationPhase(active: boolean, durationMs: number): number {
-  const [phase, setPhase] = useState(0.28);
+/**
+ * Relógio contínuo em segundos controlado por Play/Pause e respeitando
+ * `prefers-reduced-motion`. Retorna o tempo acumulado `t` para animações SVG
+ * determinísticas e pausáveis.
+ */
+function useAnimationClock(isPlaying: boolean): number {
+  const [elapsed, setElapsed] = useState(0);
+  const rafRef = useRef<number | null>(null);
+  const lastRef = useRef<number | null>(null);
 
   useEffect(() => {
-    if (!active) return;
-    let rafId = 0;
-    let lastTime = performance.now();
-
-    const tick = (now: number) => {
-      const dt = now - lastTime;
-      lastTime = now;
-      setPhase((prev) => (prev + dt / durationMs) % 1);
-      rafId = requestAnimationFrame(tick);
-    };
-
-    rafId = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(rafId);
-  }, [active, durationMs]);
-
-  return phase;
-}
-
-/* ============================================================================
-   1. ESTÚDIO INTERATIVO DE ISOMERIA QUÍMICA (PLANA E ESPACIAL)
-   ============================================================================ */
-
-type IsomerTab = "funcao" | "cadeia-posicao" | "geometrica" | "optica";
-type ChainPosSubTab = "cadeia" | "posicao";
-
-const ISOMER_TABS: { id: IsomerTab; label: string; shortTag: string }[] = [
-  { id: "funcao", label: "Função (Plana)", shortTag: "C₂H₆O" },
-  { id: "cadeia-posicao", label: "Cadeia & Posição", shortTag: "C₄H₁₀ · C₃H₈O" },
-  { id: "geometrica", label: "Geométrica (Cis / Trans)", shortTag: "C₂H₂Cl₂" },
-  { id: "optica", label: "Óptica (Espelho Quiral)", shortTag: "Ácido lático" },
-];
-
-type AtomSphereProps = {
-  cx: number;
-  cy: number;
-  r: number;
-  label: string;
-  fill: string;
-  stroke: string;
-  textColor?: string;
-  fontSize?: number;
-};
-
-function AtomSphere({
-  cx,
-  cy,
-  r,
-  label,
-  fill,
-  stroke,
-  textColor = "#F2F4F8",
-  fontSize = 11,
-}: AtomSphereProps): ReactNode {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={fill} stroke={stroke} strokeWidth={1.6} />
-      <circle
-        cx={cx - r * 0.28}
-        cy={cy - r * 0.28}
-        r={r * 0.26}
-        fill="#FFFFFF"
-        fillOpacity={0.22}
-      />
-      <text
-        x={cx}
-        y={cy + 0.5}
-        textAnchor="middle"
-        dominantBaseline="central"
-        fill={textColor}
-        fontSize={fontSize}
-        fontWeight={700}
-      >
-        {label}
-      </text>
-    </g>
-  );
-}
-
-export function ChemicalIsomerismInlineVisual({ className }: InlineVisualProps): ReactNode {
-  const uid = useId().replace(/:/g, "");
-  const reducedMotion = usePrefersReducedMotion();
-  const [tab, setTab] = useState<IsomerTab>("funcao");
-  const [chainPosMode, setChainPosMode] = useState<ChainPosSubTab>("cadeia");
-  const [rotated180, setRotated180] = useState(false);
-  const [rotProgress, setRotProgress] = useState(0);
-  const rotProgressRef = useRef(0);
-
-  useEffect(() => {
-    const target = rotated180 ? 1 : 0;
-    if (reducedMotion) {
-      rotProgressRef.current = target;
-      setRotProgress(target);
+    if (!isPlaying) {
+      if (rafRef.current !== null) {
+        cancelAnimationFrame(rafRef.current);
+        rafRef.current = null;
+      }
+      lastRef.current = null;
       return;
     }
 
-    let rafId = 0;
-    const startVal = rotProgressRef.current;
-    const startTime = performance.now();
-    const duration = 820;
+    const tick = (now: number) => {
+      if (lastRef.current !== null) {
+        const dt = Math.min((now - lastRef.current) / 1000, 0.08);
+        setElapsed((prev) => (prev + dt) % 10000);
+      }
+      lastRef.current = now;
+      rafRef.current = requestAnimationFrame(tick);
+    };
+
+    rafRef.current = requestAnimationFrame(tick);
+    return () => {
+      if (rafRef.current !== null) {
+        cancelAnimationFrame(rafRef.current);
+        rafRef.current = null;
+      }
+      lastRef.current = null;
+    };
+  }, [isPlaying]);
+
+  return elapsed;
+}
+
+function cn(...parts: Array<string | undefined | false>): string {
+  return parts.filter(Boolean).join(" ");
+}
+
+/* ============================================================================
+   1. ESTÚDIO INTERATIVO DE ISOMERIA (PLANA, GEOMÉTRICA E ÓPTICA)
+   ============================================================================ */
+
+type IsomerTabKey = "funcao" | "cadeia-posicao" | "geometrica" | "optica";
+
+const ISOMER_TABS: ReadonlyArray<{
+  id: IsomerTabKey;
+  label: string;
+  formula: string;
+}> = [
+  { id: "funcao", label: "Função (Plana)", formula: "C₂H₆O" },
+  { id: "cadeia-posicao", label: "Cadeia & Posição", formula: "C₄H₁₀ · C₃H₈O" },
+  { id: "geometrica", label: "Geométrica (Cis / Trans)", formula: "C₂H₂Cl₂" },
+  { id: "optica", label: "Óptica (Espelho Quiral)", formula: "C₃H₆O₃" },
+];
+
+export function ChemicalIsomerismInlineVisual({
+  className,
+}: InlineVisualProps): ReactNode {
+  const uid = useId().replace(/:/g, "");
+  const reducedMotion = usePrefersReducedMotion();
+  const [activeTab, setActiveTab] = useState<IsomerTabKey>("funcao");
+  const [isPlaying, setIsPlaying] = useState(true);
+  const [userToggledPlay, setUserToggledPlay] = useState(false);
+
+  // Estado da animação de sobreposição (rotação 180° do enantiômero na aba Óptica)
+  const [superimposeTarget, setSuperimposeTarget] = useState(false);
+  const [superimposeProgress, setSuperimposeProgress] = useState(0);
+
+  const effectivePlaying = userToggledPlay ? isPlaying : !reducedMotion;
+  const t = useAnimationClock(effectivePlaying);
+
+  useEffect(() => {
+    if (activeTab !== "optica") {
+      setSuperimposeTarget(false);
+      setSuperimposeProgress(0);
+    }
+  }, [activeTab]);
+
+  useEffect(() => {
+    const targetVal = superimposeTarget ? 1 : 0;
+    if (reducedMotion) {
+      setSuperimposeProgress(targetVal);
+      return;
+    }
+
+    let frameId: number | null = null;
+    let lastTime: number | null = null;
 
     const animate = (now: number) => {
-      const t = Math.min(1, (now - startTime) / duration);
-      // Ease in-out cubic
-      const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-      const next = startVal + (target - startVal) * eased;
-      rotProgressRef.current = next;
-      setRotProgress(next);
-      if (t < 1) {
-        rafId = requestAnimationFrame(animate);
-      }
+      if (lastTime === null) lastTime = now;
+      const dt = Math.min((now - lastTime) / 1000, 0.05);
+      lastTime = now;
+
+      setSuperimposeProgress((prev) => {
+        const speed = 1.15;
+        if (targetVal > prev) {
+          const next = Math.min(1, prev + dt * speed);
+          if (next < 1) frameId = requestAnimationFrame(animate);
+          return next;
+        }
+        const next = Math.max(0, prev - dt * speed);
+        if (next > 0) frameId = requestAnimationFrame(animate);
+        return next;
+      });
     };
 
-    rafId = requestAnimationFrame(animate);
-    return () => cancelAnimationFrame(rafId);
-  }, [rotated180, reducedMotion]);
-
-  // Chiral right molecule 3D rotation around vertical C*—COOH axis (0 -> 180 deg)
-  const angleRad = rotProgress * Math.PI;
-  const rightCenterX = 562;
-  const rightCenterY = 160;
-  // In mirror image (angleRad = 0):
-  // OH is at (+78, +12, z=0) [right in-plane]
-  // CH3 is at (-48, +40, z=+1) [front-left, solid wedge -> y=219]
-  // H is at (-48, +40, z=-1) [back-left, dashed wedge -> y=181]
-  // At 180 deg: OH aligns on outer-left, while CH3 and H swap front <-> back cleanly!
-  const projectGroup = (x0: number, y0: number, z0: number) => {
-    const xRot = x0 * Math.cos(angleRad) + z0 * 44 * Math.sin(angleRad);
-    const zRot = (-x0 / 64) * Math.sin(angleRad) + z0 * Math.cos(angleRad);
-    return {
-      x: rightCenterX + xRot,
-      y: rightCenterY + y0 + zRot * 19,
-      z: zRot,
+    frameId = requestAnimationFrame(animate);
+    return () => {
+      if (frameId !== null) cancelAnimationFrame(frameId);
     };
+  }, [superimposeTarget, reducedMotion]);
+
+  const pulse = effectivePlaying ? 0.5 + 0.5 * Math.sin(t * 2.6) : 0.65;
+
+  // Curva suave (easeInOutCubic) para a tentativa de sobreposição óptica
+  const ease = (x: number): number =>
+    x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  const pEase = ease(superimposeProgress);
+
+  // Fase 1 (0 -> 0.55): gira 180° em torno do eixo vertical C*—COOH (cos(pi * rotPhase))
+  // Fase 2 (0.45 -> 1.0): desliza parcialmente sobre o enantiômero esquerdo para comparar
+  const rotPhase = Math.min(1, pEase / 0.6);
+  const slidePhase = Math.max(0, (pEase - 0.35) / 0.65);
+  const cosAngle = Math.cos(Math.PI * rotPhase); // +1 -> -1
+  const rightCenterX = 590 - slidePhase * 285; // 590 -> 305 (bem próximo do esquerdo em 230)
+  const rightCenterY = 175;
+  const showMismatch = superimposeProgress > 0.88;
+
+  const ariaDescriptions: Record<IsomerTabKey, string> = {
+    funcao:
+      "Comparação estrutural da isomeria de função para C2H6O: etanol com hidroxila e ponto de ebulição 78 graus Celsius versus éter dimetílico com oxigênio entre carbonos e ponto de ebulição menos 24 graus Celsius.",
+    "cadeia-posicao":
+      "Comparação de isomeria de cadeia entre butano linear e metilpropano ramificado (C4H10), e de isomeria de posição entre propan-1-ol e propan-2-ol (C3H8O) com numeração de carbonos.",
+    geometrica:
+      "Comparação da isomeria geométrica cis-1,2-dicloroeteno polar (momento dipolar diferente de zero) e trans-1,2-dicloroeteno apolar (momento dipolar igual a zero) em torno da ligação dupla rígida carbono-carbono.",
+    optica:
+      "Comparação de enantiômeros do ácido lático com carbono quiral diante de um plano espelho, ilustrando que o dextrogiro e o levogiro não se sobrepõem mesmo girando 180 graus.",
   };
-
-  const rightOH = projectGroup(78, 12, 0);
-  const rightCH3 = projectGroup(-48, 40, 1);
-  const rightH = projectGroup(-46, 40, -1);
-
-  const rightGroupsSorted = [
-    {
-      id: "OH",
-      label: "—OH",
-      fill: "#DC2626",
-      stroke: "#FCA5A5",
-      textColor: "#FFFFFF",
-      pos: rightOH,
-      aligned: rotProgress > 0.85,
-    },
-    {
-      id: "CH3",
-      label: "—CH₃",
-      fill: "#059669",
-      stroke: "#6EE7B7",
-      textColor: "#ECFDF5",
-      pos: rightCH3,
-      aligned: false,
-    },
-    {
-      id: "H",
-      label: "—H",
-      fill: "#0284C7",
-      stroke: "#BAE6FD",
-      textColor: "#F0F9FF",
-      pos: rightH,
-      aligned: false,
-    },
-  ].sort((a, b) => a.pos.z - b.pos.z);
 
   return (
     <section
-      aria-label="Estúdio interativo de isomeria química"
-      className={`my-6 rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card ${className ?? ""}`}
+      className={cn(
+        "rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card my-6",
+        className,
+      )}
+      aria-label="Estúdio Interativo de Isomeria Química"
     >
-      {/* Header */}
-      <div className="flex flex-wrap items-start justify-between gap-3">
+      {/* Cabeçalho */}
+      <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
         <div>
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-naturezas">
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-naturezas/30 bg-naturezas/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#A7F3D0]">
             <FlaskConical className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Química Orgânica · Estúdio Visual</span>
+            Química Orgânica · Estúdio Visual
           </div>
-          <h3 className="mt-1 text-base sm:text-lg font-semibold text-text">
-            Isomeria: mesma fórmula, estruturas e propriedades diferentes
+          <h3 className="mt-1.5 font-display text-lg sm:text-xl font-semibold text-text">
+            Isomeria: Mesma Fórmula, Estruturas Diferentes
           </h3>
+          <p className="mt-0.5 text-sm text-text-soft">
+            Compare os átomos lado a lado e veja como a mudança de posição ou geometria altera as propriedades da molécula.
+          </p>
         </div>
-        <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-xs font-medium text-emerald-300">
-          ENEM · FUVEST · UFPR
-        </span>
+
+        <button
+          type="button"
+          onClick={() => {
+            setUserToggledPlay(true);
+            setIsPlaying(!effectivePlaying);
+          }}
+          aria-pressed={effectivePlaying}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-semibold text-text-soft transition hover:border-line-strong hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+        >
+          {effectivePlaying ? (
+            <>
+              <Pause className="h-3.5 w-3.5 text-[#A7F3D0]" aria-hidden="true" />
+              Pausar
+            </>
+          ) : (
+            <>
+              <Play className="h-3.5 w-3.5 text-[#A7F3D0]" aria-hidden="true" />
+              Animar
+            </>
+          )}
+        </button>
       </div>
 
-      {/* Tabs */}
+      {/* Abas */}
       <div
         role="tablist"
         aria-label="Tipos de isomeria"
-        className="mt-4 flex flex-wrap gap-2"
+        className="flex flex-wrap gap-2 mb-4"
       >
-        {ISOMER_TABS.map((item) => {
-          const active = tab === item.id;
+        {ISOMER_TABS.map((tab) => {
+          const selected = activeTab === tab.id;
           return (
             <button
-              key={item.id}
+              key={tab.id}
               type="button"
               role="tab"
-              aria-selected={active}
-              onClick={() => setTab(item.id)}
-              className={`inline-flex items-center gap-2 rounded-lg border px-3 py-1.5 text-xs sm:text-sm font-medium transition-colors focus-visible:shadow-focus ${
-                active
-                  ? "border-emerald-400/60 bg-emerald-500/15 text-emerald-200"
-                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
-              }`}
+              aria-selected={selected}
+              onClick={() => setActiveTab(tab.id)}
+              className={cn(
+                "inline-flex items-center gap-2 rounded-xl border px-3 py-2 text-xs sm:text-sm font-medium transition focus-visible:outline-none focus-visible:shadow-focus",
+                selected
+                  ? "border-naturezas/60 bg-naturezas/15 text-[#A7F3D0]"
+                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text",
+              )}
             >
-              <span>{item.label}</span>
+              <span>{tab.label}</span>
               <span
-                className={`rounded px-1.5 py-0.5 text-[11px] font-mono ${
-                  active ? "bg-emerald-500/20 text-emerald-200" : "bg-bg/70 text-text-muted"
-                }`}
+                className={cn(
+                  "rounded-md px-1.5 py-0.5 font-mono text-[11px]",
+                  selected
+                    ? "bg-naturezas/20 text-[#A7F3D0]"
+                    : "bg-bg/70 text-text-muted",
+                )}
               >
-                {item.shortTag}
+                {tab.formula}
               </span>
             </button>
           );
         })}
       </div>
 
-      {/* Sub-toggle for Tab 2 */}
-      {tab === "cadeia-posicao" && (
-        <div className="mt-3 flex flex-wrap items-center gap-2">
-          <span className="text-xs font-medium text-text-muted">Comparar par:</span>
-          <button
-            type="button"
-            aria-pressed={chainPosMode === "cadeia"}
-            onClick={() => setChainPosMode("cadeia")}
-            className={`rounded-md border px-2.5 py-1 text-xs font-medium transition-colors focus-visible:shadow-focus ${
-              chainPosMode === "cadeia"
-                ? "border-sky-400/60 bg-sky-500/15 text-sky-200"
-                : "border-line bg-surface-2 text-text-soft hover:text-text"
-            }`}
-          >
-            Isomeria de Cadeia (C₄H₁₀: Butano vs Isobutano)
-          </button>
-          <button
-            type="button"
-            aria-pressed={chainPosMode === "posicao"}
-            onClick={() => setChainPosMode("posicao")}
-            className={`rounded-md border px-2.5 py-1 text-xs font-medium transition-colors focus-visible:shadow-focus ${
-              chainPosMode === "posicao"
-                ? "border-sky-400/60 bg-sky-500/15 text-sky-200"
-                : "border-line bg-surface-2 text-text-soft hover:text-text"
-            }`}
-          >
-            Isomeria de Posição (C₃H₈O: Propan-1-ol vs Propan-2-ol)
-          </button>
-        </div>
-      )}
-
-      {/* Interactive control for Tab 4 */}
-      {tab === "optica" && (
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface-2/80 px-3 py-2">
-          <p className="text-xs text-text-soft">
-            Teste se a imagem no espelho (direita) encaixa sobre a molécula original (esquerda):
-          </p>
-          <button
-            type="button"
-            onClick={() => setRotated180((prev) => !prev)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-400/60 bg-emerald-500/15 px-3 py-1.5 text-xs font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25 focus-visible:shadow-focus"
-          >
-            {rotated180 ? (
-              <>
-                <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Voltar ao espelho (0°)</span>
-              </>
-            ) : (
-              <>
-                <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Tentar sobrepor (girar 180°)</span>
-              </>
-            )}
-          </button>
-        </div>
-      )}
-
-      {/* Main SVG Stage */}
-      <div className="mt-4 overflow-hidden rounded-xl border border-line bg-bg p-2 sm:p-3">
-        {tab === "funcao" && (
+      {/* Palco SVG */}
+      <div className="rounded-xl border border-line bg-[#0B0D12] p-2 sm:p-3 overflow-hidden">
+        {activeTab === "funcao" && (
           <svg
-            viewBox="0 0 760 300"
-            className="h-auto w-full"
+            viewBox="0 0 820 335"
+            className="w-full h-auto block"
             role="img"
-            aria-label="Comparação lado a lado de isomeria de função entre Etanol e Éter Dimetílico, ambos com fórmula molecular C2H6O"
-          >
-            {/* Formula banner */}
-            <rect x={220} y={10} width={320} height={28} rx={14} fill="#171B24" stroke="#34D399" strokeOpacity={0.5} />
-            <text x={380} y={24} textAnchor="middle" dominantBaseline="central" fill="#A7F3D0" fontSize={12.5} fontWeight={700}>
-              Mesma fórmula: C₂H₆O (2 C · 6 H · 1 O)
-            </text>
-
-            {/* Left Card: Etanol */}
-            <rect x={16} y={48} width={342} height={238} rx={14} fill="#12151C" stroke="#262B36" />
-            <text x={32} y={72} fill="#34D399" fontSize={13.5} fontWeight={700}>
-              Etanol (Álcool)
-            </text>
-            <text x={342} y={72} textAnchor="end" fill="#8A93A6" fontSize={11.5} fontFamily="monospace">
-              CH₃—CH₂—OH
-            </text>
-
-            {/* Highlight box around OH */}
-            <rect
-              x={216}
-              y={114}
-              width={112}
-              height={62}
-              rx={10}
-              fill="#10B981"
-              fillOpacity={0.12}
-              stroke="#34D399"
-              strokeDasharray="5 3"
-              strokeWidth={1.5}
-            />
-            <text x={272} y={105} textAnchor="middle" fill="#A7F3D0" fontSize={10.5} fontWeight={600}>
-              Hidroxila (—OH)
-            </text>
-
-            {/* Ethanol bonds */}
-            <g stroke="#94A3B8" strokeWidth={2.4} strokeLinecap="round">
-              {/* C1 - C2 */}
-              <line x1={96} y1={145} x2={170} y2={145} />
-              {/* C1 - H's */}
-              <line x1={96} y1={145} x2={96} y2={100} />
-              <line x1={96} y1={145} x2={96} y2={190} />
-              <line x1={96} y1={145} x2={52} y2={145} />
-              {/* C2 - H's */}
-              <line x1={170} y1={145} x2={170} y2={100} />
-              <line x1={170} y1={145} x2={170} y2={190} />
-              {/* C2 - O */}
-              <line x1={170} y1={145} x2={244} y2={145} stroke="#34D399" />
-              {/* O - H */}
-              <line x1={244} y1={145} x2={302} y2={145} stroke="#34D399" />
-            </g>
-
-            {/* Hydrogen bond hint */}
-            <line x1={315} y1={145} x2={346} y2={145} stroke="#34D399" strokeDasharray="3 3" strokeWidth={1.6} />
-            <text x={270} y={196} textAnchor="middle" fill="#6EE7B7" fontSize={10}>
-              Ligações de H (O—H ··· O)
-            </text>
-
-            {/* Ethanol atoms */}
-            <AtomSphere cx={96} cy={145} r={16} label="C" fill="#1E293B" stroke="#94A3B8" />
-            <AtomSphere cx={170} cy={145} r={16} label="C" fill="#1E293B" stroke="#94A3B8" />
-            <AtomSphere cx={244} cy={145} r={16} label="O" fill="#DC2626" stroke="#FCA5A5" />
-            <AtomSphere cx={96} cy={98} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={96} cy={192} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={50} cy={145} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={170} cy={98} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={170} cy={192} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={302} cy={145} r={12} label="H" fill="#E2E8F0" stroke="#34D399" textColor="#0B0D12" fontSize={10} />
-
-            {/* Ethanol properties */}
-            <rect x={28} y={214} width={150} height={58} rx={10} fill="#171B24" stroke="#262B36" />
-            <text x={40} y={234} fill="#8A93A6" fontSize={10.5}>Ponto de ebulição</text>
-            <text x={40} y={256} fill="#34D399" fontSize={15} fontWeight={700}>+78 °C (líquido)</text>
-
-            <rect x={188} y={214} width={156} height={58} rx={10} fill="#171B24" stroke="#262B36" />
-            <text x={200} y={234} fill="#8A93A6" fontSize={10.5}>Interação dominante</text>
-            <text x={200} y={256} fill="#F2F4F8" fontSize={13} fontWeight={600}>Ligação de H (forte)</text>
-
-            {/* Center VS divider */}
-            <circle cx={380} cy={156} r={16} fill="#171B24" stroke="#3A4152" strokeWidth={1.5} />
-            <text x={380} y={156.5} textAnchor="middle" dominantBaseline="central" fill="#FDE68A" fontSize={15} fontWeight={800}>
-              ≠
-            </text>
-
-            {/* Right Card: Éter Dimetílico */}
-            <rect x={402} y={48} width={342} height={238} rx={14} fill="#12151C" stroke="#262B36" />
-            <text x={418} y={72} fill="#FBBF24" fontSize={13.5} fontWeight={700}>
-              Éter Dimetílico (Éter)
-            </text>
-            <text x={728} y={72} textAnchor="end" fill="#8A93A6" fontSize={11.5} fontFamily="monospace">
-              CH₃—O—CH₃
-            </text>
-
-            {/* Highlight box around -O- */}
-            <rect
-              x={534}
-              y={114}
-              width={78}
-              height={62}
-              rx={10}
-              fill="#F59E0B"
-              fillOpacity={0.12}
-              stroke="#FBBF24"
-              strokeDasharray="5 3"
-              strokeWidth={1.5}
-            />
-            <text x={573} y={105} textAnchor="middle" fill="#FDE68A" fontSize={10.5} fontWeight={600}>
-              Heteroátomo —O—
-            </text>
-
-            {/* Ether bonds */}
-            <g stroke="#94A3B8" strokeWidth={2.4} strokeLinecap="round">
-              <line x1={492} y1={145} x2={573} y2={145} stroke="#FBBF24" />
-              <line x1={573} y1={145} x2={654} y2={145} stroke="#FBBF24" />
-              {/* Left C - H's */}
-              <line x1={492} y1={145} x2={492} y2={100} />
-              <line x1={492} y1={145} x2={492} y2={190} />
-              <line x1={492} y1={145} x2={448} y2={145} />
-              {/* Right C - H's */}
-              <line x1={654} y1={145} x2={654} y2={100} />
-              <line x1={654} y1={145} x2={654} y2={190} />
-              <line x1={654} y1={145} x2={698} y2={145} />
-            </g>
-            <text x={573} y={194} textAnchor="middle" fill="#FDE68A" fontSize={10}>
-              Sem H ligado ao O → sem ligações de H
-            </text>
-
-            {/* Ether atoms */}
-            <AtomSphere cx={492} cy={145} r={16} label="C" fill="#1E293B" stroke="#94A3B8" />
-            <AtomSphere cx={573} cy={145} r={16} label="O" fill="#DC2626" stroke="#FDE68A" />
-            <AtomSphere cx={654} cy={145} r={16} label="C" fill="#1E293B" stroke="#94A3B8" />
-            <AtomSphere cx={492} cy={98} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={492} cy={192} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={446} cy={145} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={654} cy={98} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={654} cy={192} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={700} cy={145} r={11} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-
-            {/* Ether properties */}
-            <rect x={414} y={214} width={150} height={58} rx={10} fill="#171B24" stroke="#262B36" />
-            <text x={426} y={234} fill="#8A93A6" fontSize={10.5}>Ponto de ebulição</text>
-            <text x={426} y={256} fill="#FBBF24" fontSize={15} fontWeight={700}>−24 °C (gás)</text>
-
-            <rect x={574} y={214} width={156} height={58} rx={10} fill="#171B24" stroke="#262B36" />
-            <text x={586} y={234} fill="#8A93A6" fontSize={10.5}>Interação dominante</text>
-            <text x={586} y={256} fill="#F2F4F8" fontSize={13} fontWeight={600}>Dipolo-dipolo (fraca)</text>
-          </svg>
-        )}
-
-        {tab === "cadeia-posicao" && chainPosMode === "cadeia" && (
-          <svg
-            viewBox="0 0 760 296"
-            className="h-auto w-full"
-            role="img"
-            aria-label="Comparação de isomeria de cadeia entre Butano (cadeia normal) e Metilpropano ou Isobutano (cadeia ramificada), ambos C4H10"
-          >
-            <rect x={210} y={10} width={340} height={28} rx={14} fill="#171B24" stroke="#38BDF8" strokeOpacity={0.5} />
-            <text x={380} y={24} textAnchor="middle" dominantBaseline="central" fill="#BAE6FD" fontSize={12.5} fontWeight={700}>
-              Isomeria de Cadeia · Mesma fórmula: C₄H₁₀
-            </text>
-
-            {/* Left: Butano */}
-            <rect x={16} y={48} width={346} height={236} rx={14} fill="#12151C" stroke="#262B36" />
-            <text x={32} y={72} fill="#34D399" fontSize={13.5} fontWeight={700}>
-              Butano (Cadeia Normal)
-            </text>
-            <text x={346} y={72} textAnchor="end" fill="#8A93A6" fontSize={11.5}>
-              4 carbonos em sequência
-            </text>
-
-            {/* Highlight strip for linear main chain */}
-            <rect
-              x={44}
-              y={114}
-              width={290}
-              height={46}
-              rx={23}
-              fill="#10B981"
-              fillOpacity={0.11}
-              stroke="#34D399"
-              strokeDasharray="5 3"
-              strokeWidth={1.4}
-            />
-            <g stroke="#34D399" strokeWidth={2.8} strokeLinecap="round">
-              <line x1={74} y1={137} x2={150} y2={137} />
-              <line x1={150} y1={137} x2={226} y2={137} />
-              <line x1={226} y1={137} x2={302} y2={137} />
-            </g>
-            {[
-              { x: 74, label: "CH₃", num: "C1" },
-              { x: 150, label: "CH₂", num: "C2" },
-              { x: 226, label: "CH₂", num: "C3" },
-              { x: 302, label: "CH₃", num: "C4" },
-            ].map((c) => (
-              <g key={c.num}>
-                <circle cx={c.x} cy={137} r={19} fill="#1E293B" stroke="#34D399" strokeWidth={1.8} />
-                <text x={c.x} y={137.5} textAnchor="middle" dominantBaseline="central" fill="#F2F4F8" fontSize={11} fontWeight={700}>
-                  {c.label}
-                </text>
-                <rect x={c.x - 13} y={96} width={26} height={16} rx={8} fill="#064E3B" stroke="#34D399" />
-                <text x={c.x} y={104.5} textAnchor="middle" dominantBaseline="central" fill="#A7F3D0" fontSize={9.5} fontWeight={700}>
-                  {c.num}
-                </text>
-              </g>
-            ))}
-
-            <text x={189} y={182} textAnchor="middle" fill="#A7AFBF" fontSize={11}>
-              Só carbonos primários e secundários (sem ramificação)
-            </text>
-            <rect x={32} y={204} width={314} height={64} rx={10} fill="#171B24" stroke="#262B36" />
-            <text x={46} y={226} fill="#34D399" fontSize={12.5} fontWeight={700}>
-              P.E. = −0,5 °C (maior superfície de contato)
-            </text>
-            <text x={46} y={248} fill="#A7AFBF" fontSize={11}>
-              Cadeia estendida permite mais interações de London entre moléculas.
-            </text>
-
-            {/* Center VS */}
-            <circle cx={380} cy={154} r={15} fill="#171B24" stroke="#3A4152" strokeWidth={1.5} />
-            <text x={380} y={154.5} textAnchor="middle" dominantBaseline="central" fill="#BAE6FD" fontSize={13} fontWeight={800}>
-              ≠
-            </text>
-
-            {/* Right: Metilpropano (Isobutano) */}
-            <rect x={398} y={48} width={346} height={236} rx={14} fill="#12151C" stroke="#262B36" />
-            <text x={414} y={72} fill="#FBBF24" fontSize={13.5} fontWeight={700}>
-              Metilpropano / Isobutano (Ramificada)
-            </text>
-
-            {/* Main chain highlight */}
-            <rect
-              x={448}
-              y={104}
-              width={244}
-              height={44}
-              rx={22}
-              fill="#0EA5E9"
-              fillOpacity={0.11}
-              stroke="#38BDF8"
-              strokeDasharray="5 3"
-              strokeWidth={1.4}
-            />
-
-            {/* Branch highlight */}
-            <rect
-              x={530}
-              y={158}
-              width={80}
-              height={36}
-              rx={10}
-              fill="#F59E0B"
-              fillOpacity={0.14}
-              stroke="#FBBF24"
-              strokeDasharray="4 3"
-              strokeWidth={1.4}
-            />
-
-            <g stroke="#38BDF8" strokeWidth={2.8} strokeLinecap="round">
-              <line x1={484} y1={126} x2={570} y2={126} />
-              <line x1={570} y1={126} x2={656} y2={126} />
-            </g>
-            <line x1={570} y1={126} x2={570} y2={176} stroke="#FBBF24" strokeWidth={2.8} />
-
-            {[
-              { x: 484, label: "CH₃", num: "C1" },
-              { x: 570, label: "CH", num: "C2" },
-              { x: 656, label: "CH₃", num: "C3" },
-            ].map((c) => (
-              <g key={c.num}>
-                <circle cx={c.x} cy={126} r={19} fill="#1E293B" stroke="#38BDF8" strokeWidth={1.8} />
-                <text x={c.x} y={126.5} textAnchor="middle" dominantBaseline="central" fill="#F2F4F8" fontSize={11} fontWeight={700}>
-                  {c.label}
-                </text>
-                <rect x={c.x - 13} y={85} width={26} height={16} rx={8} fill="#0C4A6E" stroke="#38BDF8" />
-                <text x={c.x} y={93.5} textAnchor="middle" dominantBaseline="central" fill="#BAE6FD" fontSize={9.5} fontWeight={700}>
-                  {c.num}
-                </text>
-              </g>
-            ))}
-
-            <circle cx={570} cy={176} r={17} fill="#451A03" stroke="#FBBF24" strokeWidth={1.8} />
-            <text x={570} y={176.5} textAnchor="middle" dominantBaseline="central" fill="#FDE68A" fontSize={10.5} fontWeight={700}>
-              CH₃
-            </text>
-            <text x={672} y={180} textAnchor="middle" fill="#FDE68A" fontSize={10.5} fontWeight={600}>
-              ← Ramificação metil
-            </text>
-
-            <rect x={414} y={204} width={314} height={64} rx={10} fill="#171B24" stroke="#262B36" />
-            <text x={428} y={226} fill="#FBBF24" fontSize={12.5} fontWeight={700}>
-              P.E. = −11,7 °C (formato mais compacto)
-            </text>
-            <text x={428} y={248} fill="#A7AFBF" fontSize={11}>
-              C2 é carbono terciário → menor área de contato, menor P.E.
-            </text>
-          </svg>
-        )}
-
-        {tab === "cadeia-posicao" && chainPosMode === "posicao" && (
-          <svg
-            viewBox="0 0 760 296"
-            className="h-auto w-full"
-            role="img"
-            aria-label="Comparação de isomeria de posição entre Propan-1-ol e Propan-2-ol, destacando a numeração C1, C2 e C3"
-          >
-            <rect x={196} y={10} width={368} height={28} rx={14} fill="#171B24" stroke="#38BDF8" strokeOpacity={0.5} />
-            <text x={380} y={24} textAnchor="middle" dominantBaseline="central" fill="#BAE6FD" fontSize={12.5} fontWeight={700}>
-              Isomeria de Posição · Mesma função (Álcool) · C₃H₈O
-            </text>
-
-            {/* Left: Propan-1-ol */}
-            <rect x={16} y={48} width={346} height={236} rx={14} fill="#12151C" stroke="#262B36" />
-            <text x={32} y={72} fill="#34D399" fontSize={13.5} fontWeight={700}>
-              Propan-1-ol
-            </text>
-            <text x={346} y={72} textAnchor="end" fill="#A7F3D0" fontSize={11.5} fontWeight={600}>
-              —OH no carbono C1
-            </text>
-
-            <g stroke="#94A3B8" strokeWidth={2.8} strokeLinecap="round">
-              <line x1={88} y1={134} x2={176} y2={134} />
-              <line x1={176} y1={134} x2={264} y2={134} />
-            </g>
-            {/* OH attached to C1 */}
-            <line x1={88} y1={134} x2={88} y2={182} stroke="#34D399" strokeWidth={2.8} />
-            <rect x={54} y={166} width={68} height={32} rx={10} fill="#10B981" fillOpacity={0.18} stroke="#34D399" strokeWidth={1.6} />
-            <text x={88} y={182.5} textAnchor="middle" dominantBaseline="central" fill="#A7F3D0" fontSize={12} fontWeight={700}>
-              —OH
-            </text>
-
-            {[
-              { x: 88, label: "CH₂", num: "C1", active: true },
-              { x: 176, label: "CH₂", num: "C2", active: false },
-              { x: 264, label: "CH₃", num: "C3", active: false },
-            ].map((c) => (
-              <g key={c.num}>
-                <circle
-                  cx={c.x}
-                  cy={134}
-                  r={20}
-                  fill={c.active ? "#064E3B" : "#1E293B"}
-                  stroke={c.active ? "#34D399" : "#64748B"}
-                  strokeWidth={c.active ? 2.4 : 1.6}
-                />
-                <text x={c.x} y={134.5} textAnchor="middle" dominantBaseline="central" fill="#F2F4F8" fontSize={11} fontWeight={700}>
-                  {c.label}
-                </text>
-                <rect
-                  x={c.x - 15}
-                  y={90}
-                  width={30}
-                  height={18}
-                  rx={9}
-                  fill={c.active ? "#10B981" : "#171B24"}
-                  stroke={c.active ? "#A7F3D0" : "#3A4152"}
-                />
-                <text
-                  x={c.x}
-                  y={99.5}
-                  textAnchor="middle"
-                  dominantBaseline="central"
-                  fill={c.active ? "#052E16" : "#A7AFBF"}
-                  fontSize={10}
-                  fontWeight={800}
-                >
-                  {c.num}
-                </text>
-              </g>
-            ))}
-
-            <rect x={32} y={210} width={314} height={58} rx={10} fill="#171B24" stroke="#262B36" />
-            <text x={46} y={232} fill="#34D399" fontSize={12.5} fontWeight={700}>
-              Álcool primário · P.E. = +97 °C
-            </text>
-            <text x={46} y={252} fill="#A7AFBF" fontSize={11}>
-              A hidroxila fica na extremidade (C1). Oxida a aldeído → ácido.
-            </text>
-
-            {/* Center VS */}
-            <circle cx={380} cy={154} r={15} fill="#171B24" stroke="#3A4152" strokeWidth={1.5} />
-            <text x={380} y={154.5} textAnchor="middle" dominantBaseline="central" fill="#BAE6FD" fontSize={13} fontWeight={800}>
-              ≠
-            </text>
-
-            {/* Right: Propan-2-ol */}
-            <rect x={398} y={48} width={346} height={236} rx={14} fill="#12151C" stroke="#262B36" />
-            <text x={414} y={72} fill="#38BDF8" fontSize={13.5} fontWeight={700}>
-              Propan-2-ol (Álcool isopropílico)
-            </text>
-            <text x={728} y={72} textAnchor="end" fill="#BAE6FD" fontSize={11.5} fontWeight={600}>
-              —OH no carbono C2
-            </text>
-
-            <g stroke="#94A3B8" strokeWidth={2.8} strokeLinecap="round">
-              <line x1={484} y1={134} x2={572} y2={134} />
-              <line x1={572} y1={134} x2={660} y2={134} />
-            </g>
-            {/* OH attached to C2 */}
-            <line x1={572} y1={134} x2={572} y2={182} stroke="#38BDF8" strokeWidth={2.8} />
-            <rect x={538} y={166} width={68} height={32} rx={10} fill="#0EA5E9" fillOpacity={0.18} stroke="#38BDF8" strokeWidth={1.6} />
-            <text x={572} y={182.5} textAnchor="middle" dominantBaseline="central" fill="#BAE6FD" fontSize={12} fontWeight={700}>
-              —OH
-            </text>
-
-            {[
-              { x: 484, label: "CH₃", num: "C1", active: false },
-              { x: 572, label: "CH", num: "C2", active: true },
-              { x: 660, label: "CH₃", num: "C3", active: false },
-            ].map((c) => (
-              <g key={c.num}>
-                <circle
-                  cx={c.x}
-                  cy={134}
-                  r={20}
-                  fill={c.active ? "#0C4A6E" : "#1E293B"}
-                  stroke={c.active ? "#38BDF8" : "#64748B"}
-                  strokeWidth={c.active ? 2.4 : 1.6}
-                />
-                <text x={c.x} y={134.5} textAnchor="middle" dominantBaseline="central" fill="#F2F4F8" fontSize={11} fontWeight={700}>
-                  {c.label}
-                </text>
-                <rect
-                  x={c.x - 15}
-                  y={90}
-                  width={30}
-                  height={18}
-                  rx={9}
-                  fill={c.active ? "#38BDF8" : "#171B24"}
-                  stroke={c.active ? "#BAE6FD" : "#3A4152"}
-                />
-                <text
-                  x={c.x}
-                  y={99.5}
-                  textAnchor="middle"
-                  dominantBaseline="central"
-                  fill={c.active ? "#082F49" : "#A7AFBF"}
-                  fontSize={10}
-                  fontWeight={800}
-                >
-                  {c.num}
-                </text>
-              </g>
-            ))}
-
-            <rect x={414} y={210} width={314} height={58} rx={10} fill="#171B24" stroke="#262B36" />
-            <text x={428} y={232} fill="#38BDF8" fontSize={12.5} fontWeight={700}>
-              Álcool secundário · P.E. = +82 °C
-            </text>
-            <text x={428} y={252} fill="#A7AFBF" fontSize={11}>
-              A hidroxila muda para o carbono central (C2). Oxida a cetona.
-            </text>
-          </svg>
-        )}
-
-        {tab === "geometrica" && (
-          <svg
-            viewBox="0 0 760 315"
-            className="h-auto w-full"
-            role="img"
-            aria-label="Comparação de isomeria geométrica entre cis-1,2-dicloroeteno (polar) e trans-1,2-dicloroeteno (apolar), mostrando a trava da ligação pi e os vetores dipolo"
+            aria-label={ariaDescriptions.funcao}
           >
             <defs>
-              <marker id={`arrow-sky-${uid}`} viewBox="0 0 10 10" refX={7} refY={5} markerWidth={6} markerHeight={6} orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
+              <radialGradient id={`${uid}-oh-glow`} cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stopColor="#10B981" stopOpacity={0.35 + pulse * 0.2} />
+                <stop offset="100%" stopColor="#10B981" stopOpacity="0" />
+              </radialGradient>
+              <radialGradient id={`${uid}-ether-glow`} cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stopColor="#F59E0B" stopOpacity={0.35 + pulse * 0.2} />
+                <stop offset="100%" stopColor="#F59E0B" stopOpacity="0" />
+              </radialGradient>
+            </defs>
+
+            {/* Cartão Esquerdo: Etanol */}
+            <rect
+              x="16"
+              y="16"
+              width="368"
+              height="303"
+              rx="16"
+              fill="#12151C"
+              stroke="#262B36"
+            />
+            <text x="36" y="44" fill="#A7F3D0" fontSize="14" fontWeight="700">
+              ETANOL (Álcool)
+            </text>
+            <text x="36" y="62" fill="#8A93A6" fontSize="12" fontFamily="monospace">
+              CH₃ — CH₂ — OH
+            </text>
+
+            {/* Destaque Hidroxila */}
+            <ellipse cx="298" cy="156" rx="56" ry="38" fill={`url(#${uid}-oh-glow)`} />
+            <rect
+              x="252"
+              y="128"
+              width="94"
+              height="56"
+              rx="28"
+              fill="rgba(16,185,129,0.10)"
+              stroke="#10B981"
+              strokeWidth="1.5"
+              strokeDasharray="4 3"
+            />
+            <text x="299" y="117" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="600">
+              Grupo Hidroxila (—OH)
+            </text>
+
+            {/* Ligações Etanol */}
+            <g stroke="#94A3B8" strokeWidth="3" strokeLinecap="round">
+              {/* C1-C2 */}
+              <line x1="115" y1="156" x2="195" y2="156" />
+              {/* C1-Hs */}
+              <line x1="115" y1="156" x2="115" y2="106" />
+              <line x1="115" y1="156" x2="115" y2="206" />
+              <line x1="115" y1="156" x2="66" y2="156" />
+              {/* C2-Hs */}
+              <line x1="195" y1="156" x2="195" y2="106" />
+              <line x1="195" y1="156" x2="195" y2="206" />
+              {/* C2-O */}
+              <line x1="195" y1="156" x2="274" y2="156" stroke="#34D399" />
+              {/* O-H */}
+              <line x1="274" y1="156" x2="324" y2="156" stroke="#34D399" />
+            </g>
+
+            {/* Ligação de Hidrogênio animada (pontilhada) */}
+            <g opacity={0.55 + pulse * 0.45}>
+              <line
+                x1="338"
+                y1="156"
+                x2="372"
+                y2="156"
+                stroke="#38BDF8"
+                strokeWidth="2.5"
+                strokeDasharray="4 4"
+                strokeDashoffset={effectivePlaying ? -t * 22 : 0}
+              />
+              <text x="315" y="203" textAnchor="middle" fill="#BAE6FD" fontSize="10.5" fontWeight="600">
+                Faz ligações de H (O—H···O)
+              </text>
+            </g>
+
+            {/* Átomos Etanol */}
+            {[
+              { x: 115, y: 156, label: "C", r: 19, fill: "#1E293B", stroke: "#CBD5E1", text: "#F2F4F8" },
+              { x: 195, y: 156, label: "C", r: 19, fill: "#1E293B", stroke: "#CBD5E1", text: "#F2F4F8" },
+              { x: 274, y: 156, label: "O", r: 19, fill: "#7F1D1D", stroke: "#F87171", text: "#FEE2E2" },
+              { x: 324, y: 156, label: "H", r: 14, fill: "#064E3B", stroke: "#34D399", text: "#A7F3D0" },
+              { x: 115, y: 104, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 115, y: 208, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 64, y: 156, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 195, y: 104, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 195, y: 208, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+            ].map((a, idx) => (
+              <g key={idx}>
+                <circle cx={a.x} cy={a.y} r={a.r} fill={a.fill} stroke={a.stroke} strokeWidth="2" />
+                <text
+                  x={a.x}
+                  y={a.y + 4.5}
+                  textAnchor="middle"
+                  fill={a.text}
+                  fontSize={a.r > 15 ? "14" : "11"}
+                  fontWeight="700"
+                >
+                  {a.label}
+                </text>
+              </g>
+            ))}
+
+            {/* Badges Etanol */}
+            <rect x="36" y="236" width="328" height="66" rx="10" fill="#171B24" stroke="#262B36" />
+            <text x="50" y="258" fill="#A7F3D0" fontSize="12.5" fontWeight="700">
+              P.E. = +78 °C · Líquido a 25 °C
+            </text>
+            <text x="50" y="277" fill="#A7AFBF" fontSize="11.5">
+              Interação forte: Ligações de Hidrogênio entre moléculas.
+            </text>
+            <text x="50" y="293" fill="#8A93A6" fontSize="11">
+              Muito solúvel em água (combustível e antisséptico).
+            </text>
+
+            {/* Conector Central */}
+            <g transform="translate(410, 166)">
+              <circle r="24" fill="#171B24" stroke="#3A4152" strokeWidth="1.5" />
+              <text y="-2" textAnchor="middle" fill="#F2F4F8" fontSize="12" fontWeight="700">
+                C₂H₆O
+              </text>
+              <text y="13" textAnchor="middle" fill="#A7F3D0" fontSize="10" fontWeight="600">
+                2C·6H·1O
+              </text>
+            </g>
+
+            {/* Cartão Direito: Éter Dimetílico */}
+            <rect
+              x="436"
+              y="16"
+              width="368"
+              height="303"
+              rx="16"
+              fill="#12151C"
+              stroke="#262B36"
+            />
+            <text x="456" y="44" fill="#FDE68A" fontSize="14" fontWeight="700">
+              ÉTER DIMETÍLICO (Metoximetano)
+            </text>
+            <text x="456" y="62" fill="#8A93A6" fontSize="12" fontFamily="monospace">
+              CH₃ — O — CH₃
+            </text>
+
+            {/* Destaque Heteroátomo O */}
+            <circle cx="620" cy="156" r="38" fill={`url(#${uid}-ether-glow)`} />
+            <circle
+              cx="620"
+              cy="156"
+              r="30"
+              fill="rgba(245,158,11,0.10)"
+              stroke="#F59E0B"
+              strokeWidth="1.5"
+              strokeDasharray="4 3"
+            />
+            <text x="620" y="116" textAnchor="middle" fill="#FDE68A" fontSize="11" fontWeight="600">
+              Oxigênio entre C (—O—)
+            </text>
+
+            {/* Ligações Éter */}
+            <g stroke="#94A3B8" strokeWidth="3" strokeLinecap="round">
+              <line x1="538" y1="156" x2="620" y2="156" stroke="#F59E0B" />
+              <line x1="620" y1="156" x2="702" y2="156" stroke="#F59E0B" />
+              {/* Left C-Hs */}
+              <line x1="538" y1="156" x2="538" y2="106" />
+              <line x1="538" y1="156" x2="538" y2="206" />
+              <line x1="538" y1="156" x2="488" y2="156" />
+              {/* Right C-Hs */}
+              <line x1="702" y1="156" x2="702" y2="106" />
+              <line x1="702" y1="156" x2="702" y2="206" />
+              <line x1="702" y1="156" x2="752" y2="156" />
+            </g>
+
+            {/* Pares de elétrons livres no O */}
+            <circle cx="614" cy="132" r="2.2" fill="#FDE68A" />
+            <circle cx="626" cy="132" r="2.2" fill="#FDE68A" />
+            <text x="620" y="203" textAnchor="middle" fill="#FDE68A" fontSize="10.5" fontWeight="600">
+              Sem H ligado ao O → sem ligação de H
+            </text>
+
+            {/* Átomos Éter */}
+            {[
+              { x: 538, y: 156, label: "C", r: 19, fill: "#1E293B", stroke: "#CBD5E1", text: "#F2F4F8" },
+              { x: 620, y: 156, label: "O", r: 19, fill: "#78350F", stroke: "#F59E0B", text: "#FEF3C7" },
+              { x: 702, y: 156, label: "C", r: 19, fill: "#1E293B", stroke: "#CBD5E1", text: "#F2F4F8" },
+              { x: 538, y: 104, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 538, y: 208, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 486, y: 156, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 702, y: 104, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 702, y: 208, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+              { x: 754, y: 156, label: "H", r: 13, fill: "#171B24", stroke: "#64748B", text: "#CBD5E1" },
+            ].map((a, idx) => (
+              <g key={idx}>
+                <circle cx={a.x} cy={a.y} r={a.r} fill={a.fill} stroke={a.stroke} strokeWidth="2" />
+                <text
+                  x={a.x}
+                  y={a.y + 4.5}
+                  textAnchor="middle"
+                  fill={a.text}
+                  fontSize={a.r > 15 ? "14" : "11"}
+                  fontWeight="700"
+                >
+                  {a.label}
+                </text>
+              </g>
+            ))}
+
+            {/* Badges Éter */}
+            <rect x="456" y="236" width="328" height="66" rx="10" fill="#171B24" stroke="#262B36" />
+            <text x="470" y="258" fill="#FDE68A" fontSize="12.5" fontWeight="700">
+              P.E. = −24 °C · Gás a 25 °C
+            </text>
+            <text x="470" y="277" fill="#A7AFBF" fontSize="11.5">
+              Interação mais fraca: Dipolo permanente entre moléculas.
+            </text>
+            <text x="470" y="293" fill="#8A93A6" fontSize="11">
+              Diferença de 102 °C no P.E. mesmo tendo os mesmos átomos!
+            </text>
+          </svg>
+        )}
+
+        {activeTab === "cadeia-posicao" && (
+          <svg
+            viewBox="0 0 820 390"
+            className="w-full h-auto block"
+            role="img"
+            aria-label={ariaDescriptions["cadeia-posicao"]}
+          >
+            {/* LINHA 1: ISOMERIA DE CADEIA (C4H10) */}
+            <rect x="14" y="12" width="792" height="176" rx="14" fill="#12151C" stroke="#262B36" />
+            <rect x="28" y="24" width="218" height="24" rx="12" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.45)" />
+            <text x="137" y="40" textAnchor="middle" fill="#BAE6FD" fontSize="11.5" fontWeight="700">
+              1. ISOMERIA DE CADEIA · C₄H₁₀
+            </text>
+            <text x="260" y="40" fill="#8A93A6" fontSize="11.5">
+              Mesma função (alcano), mas o esqueleto carbônico muda (normal vs ramificada).
+            </text>
+
+            {/* Esquerda: Butano */}
+            <text x="40" y="76" fill="#F2F4F8" fontSize="13" fontWeight="700">
+              Butano (cadeia normal)
+            </text>
+            <text x="40" y="168" fill="#8A93A6" fontSize="11">
+              4 carbonos em sequência linear · P.E. −0,5 °C
+            </text>
+            <g stroke="#38BDF8" strokeWidth="3.5" strokeLinecap="round">
+              <line x1="78" y1="120" x2="162" y2="120" />
+              <line x1="162" y1="120" x2="246" y2="120" />
+              <line x1="246" y1="120" x2="330" y2="120" />
+            </g>
+            {[
+              { x: 78, lbl: "CH₃", num: "1" },
+              { x: 162, lbl: "CH₂", num: "2" },
+              { x: 246, lbl: "CH₂", num: "3" },
+              { x: 330, lbl: "CH₃", num: "4" },
+            ].map((node) => (
+              <g key={node.num}>
+                <rect x={node.x - 24} y="102" width="48" height="36" rx="10" fill="#171B24" stroke="#38BDF8" strokeWidth="1.8" />
+                <text x={node.x} y="125" textAnchor="middle" fill="#F2F4F8" fontSize="13" fontWeight="700">
+                  {node.lbl}
+                </text>
+                <circle cx={node.x} cy="93" r="9.5" fill="#0EA5E9" />
+                <text x={node.x} y="97" textAnchor="middle" fill="#0B0D12" fontSize="10.5" fontWeight="800">
+                  {node.num}
+                </text>
+              </g>
+            ))}
+
+            {/* Divisor */}
+            <line x1="410" y1="62" x2="410" y2="174" stroke="#262B36" strokeDasharray="4 4" />
+
+            {/* Direita: Metilpropano (Isobutano) */}
+            <text x="438" y="76" fill="#FDE68A" fontSize="13" fontWeight="700">
+              Metilpropano / Isobutano (ramificada)
+            </text>
+            <text x="438" y="168" fill="#8A93A6" fontSize="11">
+              Cadeia principal de 3 C + ramificação metil no C2 · P.E. −11,7 °C
+            </text>
+            <g stroke="#38BDF8" strokeWidth="3.5" strokeLinecap="round">
+              <line x1="490" y1="108" x2="590" y2="108" />
+              <line x1="590" y1="108" x2="690" y2="108" />
+            </g>
+            <line x1="590" y1="108" x2="590" y2="148" stroke="#F59E0B" strokeWidth="3.5" />
+            {[
+              { x: 490, lbl: "CH₃", num: "1" },
+              { x: 590, lbl: "CH", num: "2" },
+              { x: 690, lbl: "CH₃", num: "3" },
+            ].map((node) => (
+              <g key={node.num}>
+                <rect x={node.x - 24} y="91" width="48" height="34" rx="10" fill="#171B24" stroke="#38BDF8" strokeWidth="1.8" />
+                <text x={node.x} y="113" textAnchor="middle" fill="#F2F4F8" fontSize="13" fontWeight="700">
+                  {node.lbl}
+                </text>
+                <circle cx={node.x} cy="83" r="9" fill="#0EA5E9" />
+                <text x={node.x} y="87" textAnchor="middle" fill="#0B0D12" fontSize="10" fontWeight="800">
+                  {node.num}
+                </text>
+              </g>
+            ))}
+            {/* Ramificação metil */}
+            <rect
+              x="564"
+              y="134"
+              width="52"
+              height="26"
+              rx="8"
+              fill="rgba(245,158,11,0.20)"
+              stroke="#F59E0B"
+              strokeWidth={1.6 + pulse * 0.8}
+            />
+            <text x="590" y="151" textAnchor="middle" fill="#FDE68A" fontSize="12" fontWeight="700">
+              CH₃
+            </text>
+            <text x="626" y="150" fill="#FDE68A" fontSize="10.5" fontWeight="600">
+              ← ramificação
+            </text>
+
+            {/* LINHA 2: ISOMERIA DE POSIÇÃO (C3H8O) */}
+            <rect x="14" y="202" width="792" height="176" rx="14" fill="#12151C" stroke="#262B36" />
+            <rect x="28" y="214" width="224" height="24" rx="12" fill="rgba(16,185,129,0.14)" stroke="rgba(16,185,129,0.45)" />
+            <text x="140" y="230" textAnchor="middle" fill="#A7F3D0" fontSize="11.5" fontWeight="700">
+              2. ISOMERIA DE POSIÇÃO · C₃H₈O
+            </text>
+            <text x="266" y="230" fill="#8A93A6" fontSize="11.5">
+              Mesma função (álcool) e mesma cadeia, muda o carbono onde a hidroxila (—OH) se liga.
+            </text>
+
+            {/* Esquerda: Propan-1-ol */}
+            <text x="40" y="266" fill="#A7F3D0" fontSize="13" fontWeight="700">
+              Propan-1-ol
+            </text>
+            <text x="40" y="360" fill="#8A93A6" fontSize="11">
+              Grupo —OH no carbono 1 (álcool primário)
+            </text>
+            <g stroke="#94A3B8" strokeWidth="3.5" strokeLinecap="round">
+              <line x1="92" y1="305" x2="188" y2="305" />
+              <line x1="188" y1="305" x2="284" y2="305" />
+            </g>
+            <line x1="92" y1="305" x2="92" y2="342" stroke="#10B981" strokeWidth="3.5" />
+            {[
+              { x: 92, lbl: "CH₂", num: "1", active: true },
+              { x: 188, lbl: "CH₂", num: "2", active: false },
+              { x: 284, lbl: "CH₃", num: "3", active: false },
+            ].map((node) => (
+              <g key={node.num}>
+                <rect
+                  x={node.x - 24}
+                  y="288"
+                  width="48"
+                  height="34"
+                  rx="10"
+                  fill="#171B24"
+                  stroke={node.active ? "#10B981" : "#475569"}
+                  strokeWidth={node.active ? "2.2" : "1.6"}
+                />
+                <text x={node.x} y="310" textAnchor="middle" fill="#F2F4F8" fontSize="13" fontWeight="700">
+                  {node.lbl}
+                </text>
+                <circle cx={node.x} cy="280" r="9.5" fill={node.active ? "#10B981" : "#334155"} />
+                <text
+                  x={node.x}
+                  y="284"
+                  textAnchor="middle"
+                  fill={node.active ? "#0B0D12" : "#E2E8F0"}
+                  fontSize="10.5"
+                  fontWeight="800"
+                >
+                  {node.num}
+                </text>
+              </g>
+            ))}
+            <rect
+              x="68"
+              y="328"
+              width="48"
+              height="25"
+              rx="8"
+              fill="rgba(16,185,129,0.22)"
+              stroke="#10B981"
+              strokeWidth={1.6 + pulse * 0.8}
+            />
+            <text x="92" y="345" textAnchor="middle" fill="#A7F3D0" fontSize="12" fontWeight="800">
+              OH
+            </text>
+            <text x="125" y="344" fill="#A7F3D0" fontSize="10.5" fontWeight="600">
+              ← locante 1
+            </text>
+
+            {/* Divisor */}
+            <line x1="410" y1="252" x2="410" y2="366" stroke="#262B36" strokeDasharray="4 4" />
+
+            {/* Direita: Propan-2-ol */}
+            <text x="438" y="266" fill="#A7F3D0" fontSize="13" fontWeight="700">
+              Propan-2-ol (Álcool Isopropílico)
+            </text>
+            <text x="438" y="360" fill="#8A93A6" fontSize="11">
+              Grupo —OH no carbono 2 (álcool secundário)
+            </text>
+            <g stroke="#94A3B8" strokeWidth="3.5" strokeLinecap="round">
+              <line x1="490" y1="305" x2="590" y2="305" />
+              <line x1="590" y1="305" x2="690" y2="305" />
+            </g>
+            <line x1="590" y1="305" x2="590" y2="342" stroke="#10B981" strokeWidth="3.5" />
+            {[
+              { x: 490, lbl: "CH₃", num: "1", active: false },
+              { x: 590, lbl: "CH", num: "2", active: true },
+              { x: 690, lbl: "CH₃", num: "3", active: false },
+            ].map((node) => (
+              <g key={node.num}>
+                <rect
+                  x={node.x - 24}
+                  y="288"
+                  width="48"
+                  height="34"
+                  rx="10"
+                  fill="#171B24"
+                  stroke={node.active ? "#10B981" : "#475569"}
+                  strokeWidth={node.active ? "2.2" : "1.6"}
+                />
+                <text x={node.x} y="310" textAnchor="middle" fill="#F2F4F8" fontSize="13" fontWeight="700">
+                  {node.lbl}
+                </text>
+                <circle cx={node.x} cy="280" r="9.5" fill={node.active ? "#10B981" : "#334155"} />
+                <text
+                  x={node.x}
+                  y="284"
+                  textAnchor="middle"
+                  fill={node.active ? "#0B0D12" : "#E2E8F0"}
+                  fontSize="10.5"
+                  fontWeight="800"
+                >
+                  {node.num}
+                </text>
+              </g>
+            ))}
+            <rect
+              x="566"
+              y="328"
+              width="48"
+              height="25"
+              rx="8"
+              fill="rgba(16,185,129,0.22)"
+              stroke="#10B981"
+              strokeWidth={1.6 + pulse * 0.8}
+            />
+            <text x="590" y="345" textAnchor="middle" fill="#A7F3D0" fontSize="12" fontWeight="800">
+              OH
+            </text>
+            <text x="623" y="344" fill="#A7F3D0" fontSize="10.5" fontWeight="600">
+              ← locante 2
+            </text>
+          </svg>
+        )}
+
+        {activeTab === "geometrica" && (
+          <svg
+            viewBox="0 0 820 345"
+            className="w-full h-auto block"
+            role="img"
+            aria-label={ariaDescriptions.geometrica}
+          >
+            <defs>
+              <marker
+                id={`${uid}-arrow-amber`}
+                viewBox="0 0 10 10"
+                refX="7"
+                refY="5"
+                markerWidth="6"
+                markerHeight="6"
+                orient="auto-start-reverse"
+              >
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B" />
               </marker>
-              <marker id={`arrow-amber-${uid}`} viewBox="0 0 10 10" refX={7} refY={5} markerWidth={6} markerHeight={6} orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24" />
+              <marker
+                id={`${uid}-arrow-sky`}
+                viewBox="0 0 10 10"
+                refX="7"
+                refY="5"
+                markerWidth="6"
+                markerHeight="6"
+                orient="auto-start-reverse"
+              >
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
               </marker>
             </defs>
 
-            <rect x={165} y={10} width={430} height={28} rx={14} fill="#171B24" stroke="#A78BFA" strokeOpacity={0.55} />
-            <text x={380} y={24} textAnchor="middle" dominantBaseline="central" fill="#DDD6FE" fontSize={12} fontWeight={700}>
-              Ligação dupla C=C (nuvem π) trava a rotação · 1,2-dicloroeteno (C₂H₂Cl₂)
-            </text>
-
-            {/* Left: CIS */}
-            <rect x={16} y={48} width={346} height={254} rx={14} fill="#12151C" stroke="#262B36" />
-            <text x={32} y={72} fill="#38BDF8" fontSize={13.5} fontWeight={700}>
+            {/* ESQUERDA: CIS-1,2-DICLOROETENO */}
+            <rect x="16" y="14" width="382" height="316" rx="16" fill="#12151C" stroke="#262B36" />
+            <text x="36" y="42" fill="#A7F3D0" fontSize="14.5" fontWeight="700">
               cis-1,2-dicloroeteno
             </text>
-            <text x={346} y={72} textAnchor="end" fill="#BAE6FD" fontSize={11} fontWeight={600}>
-              Cl no mesmo lado
+            <text x="36" y="60" fill="#8A93A6" fontSize="11.5">
+              Os dois átomos de Cl ficam do MESMO lado do plano da dupla
             </text>
 
-            {/* Reference dashed plane */}
-            <line x1={38} y1={164} x2={342} y2={164} stroke="#64748B" strokeDasharray="6 4" strokeWidth={1.3} />
-            <text x={338} y={156} textAnchor="end" fill="#8A93A6" fontSize={9.5}>
-              Plano C=C
+            {/* Plano de referência horizontal */}
+            <line x1="48" y1="176" x2="366" y2="176" stroke="#3A4152" strokeWidth="1.2" strokeDasharray="5 5" />
+
+            {/* Trava da ligação pi */}
+            <rect
+              x="166"
+              y="153"
+              width="82"
+              height="46"
+              rx="10"
+              fill={`rgba(167,139,250,${0.12 + pulse * 0.12})`}
+              stroke="#A78BFA"
+              strokeWidth="1.4"
+              strokeDasharray="3 3"
+            />
+            <text x="207" y="214" textAnchor="middle" fill="#DDD6FE" fontSize="10.5" fontWeight="700">
+              Trava π (sem giro livre)
             </text>
 
-            {/* Pi bond lock highlight */}
-            <rect x={144} y={146} width={92} height={36} rx={12} fill="#8B5CF6" fillOpacity={0.18} stroke="#A78BFA" strokeDasharray="4 2" />
-            <text x={190} y={196} textAnchor="middle" fill="#DDD6FE" fontSize={9.5} fontWeight={600}>
-              Trava π (não gira!)
-            </text>
+            {/* Dupla ligação C=C */}
+            <line x1="162" y1="171" x2="252" y2="171" stroke="#E2E8F0" strokeWidth="3.5" />
+            <line x1="162" y1="181" x2="252" y2="181" stroke="#A78BFA" strokeWidth="3.5" />
 
-            {/* Double bond C=C */}
-            <line x1={154} y1={159} x2={226} y2={159} stroke="#F2F4F8" strokeWidth={2.8} />
-            <line x1={154} y1={169} x2={226} y2={169} stroke="#A78BFA" strokeWidth={2.8} />
-
-            {/* Bonds to Cl (top) and H (bottom) */}
-            <g stroke="#94A3B8" strokeWidth={2.4} strokeLinecap="round">
-              <line x1={154} y1={164} x2={116} y2={114} />
-              <line x1={226} y1={164} x2={264} y2={114} />
-              <line x1={154} y1={164} x2={116} y2={212} />
-              <line x1={226} y1={164} x2={264} y2={212} />
+            {/* Ligações para Cl (acima) e H (abaixo) */}
+            <g stroke="#94A3B8" strokeWidth="3" strokeLinecap="round">
+              <line x1="162" y1="176" x2="112" y2="112" />
+              <line x1="252" y1="176" x2="302" y2="112" />
+              <line x1="162" y1="176" x2="116" y2="234" />
+              <line x1="252" y1="176" x2="298" y2="234" />
             </g>
 
-            {/* Dipole arrows along C->Cl */}
-            <line x1={144} y1={146} x2={125} y2={122} stroke="#38BDF8" strokeWidth={2} markerEnd={`url(#arrow-sky-${uid})`} />
-            <line x1={236} y1={146} x2={255} y2={122} stroke="#38BDF8" strokeWidth={2} markerEnd={`url(#arrow-sky-${uid})`} />
+            {/* Vetores dipolo individuais C -> Cl */}
+            <line
+              x1="147"
+              y1="158"
+              x2="126"
+              y2="130"
+              stroke="#F59E0B"
+              strokeWidth="2.4"
+              markerEnd={`url(#${uid}-arrow-amber)`}
+            />
+            <line
+              x1="267"
+              y1="158"
+              x2="288"
+              y2="130"
+              stroke="#F59E0B"
+              strokeWidth="2.4"
+              markerEnd={`url(#${uid}-arrow-amber)`}
+            />
 
-            {/* Resultant dipole arrow */}
-            <line x1={190} y1={134} x2={190} y2={88} stroke="#38BDF8" strokeWidth={3} markerEnd={`url(#arrow-sky-${uid})`} />
-            <text x={190} y={80} textAnchor="middle" fill="#BAE6FD" fontSize={10.5} fontWeight={700}>
-              μ_R ↑ (soma)
+            {/* Vetor resultante μ ≠ 0 */}
+            <g transform={`translate(207, ${138 - pulse * 5})`}>
+              <line
+                x1="0"
+                y1="12"
+                x2="0"
+                y2="-36"
+                stroke="#38BDF8"
+                strokeWidth="3.4"
+                markerEnd={`url(#${uid}-arrow-sky)`}
+              />
+              <rect x="-46" y="-62" width="92" height="22" rx="8" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" />
+              <text x="0" y="-47" textAnchor="middle" fill="#BAE6FD" fontSize="11.5" fontWeight="800">
+                μ ≠ 0 · POLAR
+              </text>
+            </g>
+
+            {/* Átomos Cis */}
+            {[
+              { x: 162, y: 176, lbl: "C", r: 17, fill: "#1E293B", stroke: "#CBD5E1", txt: "#F2F4F8" },
+              { x: 252, y: 176, lbl: "C", r: 17, fill: "#1E293B", stroke: "#CBD5E1", txt: "#F2F4F8" },
+              { x: 110, y: 108, lbl: "Cl", r: 19, fill: "#064E3B", stroke: "#34D399", txt: "#A7F3D0" },
+              { x: 304, y: 108, lbl: "Cl", r: 19, fill: "#064E3B", stroke: "#34D399", txt: "#A7F3D0" },
+              { x: 116, y: 236, lbl: "H", r: 14, fill: "#171B24", stroke: "#64748B", txt: "#CBD5E1" },
+              { x: 298, y: 236, lbl: "H", r: 14, fill: "#171B24", stroke: "#64748B", txt: "#CBD5E1" },
+            ].map((a, i) => (
+              <g key={i}>
+                <circle cx={a.x} cy={a.y} r={a.r} fill={a.fill} stroke={a.stroke} strokeWidth="2" />
+                <text x={a.x} y={a.y + 4.5} textAnchor="middle" fill={a.txt} fontSize="13" fontWeight="700">
+                  {a.lbl}
+                </text>
+              </g>
+            ))}
+
+            {/* Rodapé Cis */}
+            <rect x="34" y="264" width="346" height="52" rx="10" fill="#171B24" stroke="#262B36" />
+            <text x="48" y="285" fill="#BAE6FD" fontSize="12" fontWeight="700">
+              Dipolos se somam para cima → Molécula POLAR (μ ≠ 0)
+            </text>
+            <text x="48" y="303" fill="#8A93A6" fontSize="11">
+              Maior atração intermolecular → P.E. mais alto (+60 °C).
             </text>
 
-            {/* Atoms */}
-            <AtomSphere cx={154} cy={164} r={14} label="C" fill="#1E293B" stroke="#94A3B8" fontSize={10.5} />
-            <AtomSphere cx={226} cy={164} r={14} label="C" fill="#1E293B" stroke="#94A3B8" fontSize={10.5} />
-            <AtomSphere cx={112} cy={110} r={16} label="Cl" fill="#059669" stroke="#6EE7B7" textColor="#ECFDF5" fontSize={11} />
-            <AtomSphere cx={268} cy={110} r={16} label="Cl" fill="#059669" stroke="#6EE7B7" textColor="#ECFDF5" fontSize={11} />
-            <AtomSphere cx={114} cy={214} r={12} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={266} cy={214} r={12} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-
-            {/* CIS result box */}
-            <rect x={30} y={240} width={318} height={48} rx={10} fill="#0C4A6E" fillOpacity={0.35} stroke="#38BDF8" strokeOpacity={0.6} />
-            <text x={189} y={259} textAnchor="middle" fill="#BAE6FD" fontSize={12.5} fontWeight={700}>
-              μ ≠ 0 → POLAR · P.E. = +60 °C
-            </text>
-            <text x={189} y={277} textAnchor="middle" fill="#A7AFBF" fontSize={10.5}>
-              Os vetores C→Cl apontam para cima e se somam!
-            </text>
-
-            {/* Right: TRANS */}
-            <rect x={398} y={48} width={346} height={254} rx={14} fill="#12151C" stroke="#262B36" />
-            <text x={414} y={72} fill="#FBBF24" fontSize={13.5} fontWeight={700}>
+            {/* DIREITA: TRANS-1,2-DICLOROETENO */}
+            <rect x="422" y="14" width="382" height="316" rx="16" fill="#12151C" stroke="#262B36" />
+            <text x="442" y="42" fill="#FDE68A" fontSize="14.5" fontWeight="700">
               trans-1,2-dicloroeteno
             </text>
-            <text x={728} y={72} textAnchor="end" fill="#FDE68A" fontSize={11} fontWeight={600}>
-              Cl em lados opostos
+            <text x="442" y="60" fill="#8A93A6" fontSize="11.5">
+              Os átomos de Cl ficam em lados OPOSTOS (diagonal)
             </text>
 
-            {/* Reference dashed plane */}
-            <line x1={420} y1={164} x2={724} y2={164} stroke="#64748B" strokeDasharray="6 4" strokeWidth={1.3} />
-            <text x={720} y={156} textAnchor="end" fill="#8A93A6" fontSize={9.5}>
-              Plano C=C
+            {/* Plano de referência horizontal */}
+            <line x1="454" y1="176" x2="772" y2="176" stroke="#3A4152" strokeWidth="1.2" strokeDasharray="5 5" />
+
+            {/* Trava da ligação pi */}
+            <rect
+              x="572"
+              y="153"
+              width="82"
+              height="46"
+              rx="10"
+              fill={`rgba(167,139,250,${0.12 + pulse * 0.12})`}
+              stroke="#A78BFA"
+              strokeWidth="1.4"
+              strokeDasharray="3 3"
+            />
+            <text x="613" y="214" textAnchor="middle" fill="#DDD6FE" fontSize="10.5" fontWeight="700">
+              Trava π (sem giro livre)
             </text>
 
-            {/* Pi bond lock highlight */}
-            <rect x={526} y={146} width={92} height={36} rx={12} fill="#8B5CF6" fillOpacity={0.18} stroke="#A78BFA" strokeDasharray="4 2" />
-            <text x={572} y={196} textAnchor="middle" fill="#DDD6FE" fontSize={9.5} fontWeight={600}>
-              Trava π (não gira!)
-            </text>
+            {/* Dupla ligação C=C */}
+            <line x1="568" y1="171" x2="658" y2="171" stroke="#E2E8F0" strokeWidth="3.5" />
+            <line x1="568" y1="181" x2="658" y2="181" stroke="#A78BFA" strokeWidth="3.5" />
 
-            {/* Double bond C=C */}
-            <line x1={536} y1={159} x2={608} y2={159} stroke="#F2F4F8" strokeWidth={2.8} />
-            <line x1={536} y1={169} x2={608} y2={169} stroke="#A78BFA" strokeWidth={2.8} />
-
-            {/* Bonds */}
-            <g stroke="#94A3B8" strokeWidth={2.4} strokeLinecap="round">
-              <line x1={536} y1={164} x2={498} y2={114} />
-              <line x1={608} y1={164} x2={646} y2={114} />
-              <line x1={536} y1={164} x2={498} y2={212} />
-              <line x1={608} y1={164} x2={646} y2={212} />
+            {/* Ligações diagonais */}
+            <g stroke="#94A3B8" strokeWidth="3" strokeLinecap="round">
+              <line x1="568" y1="176" x2="518" y2="112" />
+              <line x1="658" y1="176" x2="708" y2="236" />
+              <line x1="568" y1="176" x2="522" y2="234" />
+              <line x1="658" y1="176" x2="704" y2="112" />
             </g>
 
-            {/* Opposing dipole arrows */}
-            <line x1={526} y1={146} x2={507} y2={122} stroke="#FBBF24" strokeWidth={2} markerEnd={`url(#arrow-amber-${uid})`} />
-            <line x1={618} y1={182} x2={637} y2={204} stroke="#FBBF24" strokeWidth={2} markerEnd={`url(#arrow-amber-${uid})`} />
-            <text x={572} y={102} textAnchor="middle" fill="#FDE68A" fontSize={10.5} fontWeight={700}>
-              ↖ e ↘ se anulam!
+            {/* Vetores dipolo opostos que se anulam */}
+            <line
+              x1="553"
+              y1="158"
+              x2="532"
+              y2="130"
+              stroke="#F59E0B"
+              strokeWidth="2.4"
+              markerEnd={`url(#${uid}-arrow-amber)`}
+            />
+            <line
+              x1="673"
+              y1="194"
+              x2="694"
+              y2="220"
+              stroke="#F59E0B"
+              strokeWidth="2.4"
+              markerEnd={`url(#${uid}-arrow-amber)`}
+            />
+
+            {/* Badge μ = 0 */}
+            <rect x="562" y="84" width="102" height="24" rx="8" fill="rgba(245,158,11,0.16)" stroke="#F59E0B" />
+            <text x="613" y="100" textAnchor="middle" fill="#FDE68A" fontSize="11.5" fontWeight="800">
+              μ = 0 · APOLAR
+            </text>
+            <text x="613" y="122" textAnchor="middle" fill="#A7AFBF" fontSize="10">
+              Vetores opostos se anulam
             </text>
 
-            {/* Atoms */}
-            <AtomSphere cx={536} cy={164} r={14} label="C" fill="#1E293B" stroke="#94A3B8" fontSize={10.5} />
-            <AtomSphere cx={608} cy={164} r={14} label="C" fill="#1E293B" stroke="#94A3B8" fontSize={10.5} />
-            <AtomSphere cx={494} cy={110} r={16} label="Cl" fill="#059669" stroke="#6EE7B7" textColor="#ECFDF5" fontSize={11} />
-            <AtomSphere cx={650} cy={214} r={16} label="Cl" fill="#059669" stroke="#6EE7B7" textColor="#ECFDF5" fontSize={11} />
-            <AtomSphere cx={648} cy={112} r={12} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
-            <AtomSphere cx={496} cy={214} r={12} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10} />
+            {/* Átomos Trans */}
+            {[
+              { x: 568, y: 176, lbl: "C", r: 17, fill: "#1E293B", stroke: "#CBD5E1", txt: "#F2F4F8" },
+              { x: 658, y: 176, lbl: "C", r: 17, fill: "#1E293B", stroke: "#CBD5E1", txt: "#F2F4F8" },
+              { x: 516, y: 108, lbl: "Cl", r: 19, fill: "#064E3B", stroke: "#34D399", txt: "#A7F3D0" },
+              { x: 710, y: 238, lbl: "Cl", r: 19, fill: "#064E3B", stroke: "#34D399", txt: "#A7F3D0" },
+              { x: 522, y: 236, lbl: "H", r: 14, fill: "#171B24", stroke: "#64748B", txt: "#CBD5E1" },
+              { x: 704, y: 108, lbl: "H", r: 14, fill: "#171B24", stroke: "#64748B", txt: "#CBD5E1" },
+            ].map((a, i) => (
+              <g key={i}>
+                <circle cx={a.x} cy={a.y} r={a.r} fill={a.fill} stroke={a.stroke} strokeWidth="2" />
+                <text x={a.x} y={a.y + 4.5} textAnchor="middle" fill={a.txt} fontSize="13" fontWeight="700">
+                  {a.lbl}
+                </text>
+              </g>
+            ))}
 
-            {/* TRANS result box */}
-            <rect x={412} y={240} width={318} height={48} rx={10} fill="#78350F" fillOpacity={0.32} stroke="#FBBF24" strokeOpacity={0.6} />
-            <text x={571} y={259} textAnchor="middle" fill="#FDE68A" fontSize={12.5} fontWeight={700}>
-              μ = 0 → APOLAR · P.E. = +48 °C
+            {/* Rodapé Trans */}
+            <rect x="440" y="264" width="346" height="52" rx="10" fill="#171B24" stroke="#262B36" />
+            <text x="454" y="285" fill="#FDE68A" fontSize="12" fontWeight="700">
+              Dipolos se cancelam (simetria) → APOLAR (μ = 0)
             </text>
-            <text x={571} y={277} textAnchor="middle" fill="#A7AFBF" fontSize={10.5}>
-              Vetores opostos e iguais cancelam o dipolo resultante!
+            <text x="454" y="303" fill="#8A93A6" fontSize="11">
+              Menor atração entre moléculas → P.E. mais baixo (+48 °C).
             </text>
           </svg>
         )}
 
-        {tab === "optica" && (
-          <svg
-            viewBox="0 0 760 326"
-            className="h-auto w-full"
-            role="img"
-            aria-label="Isomeria óptica do ácido lático com carbono quiral C asterisco diante de um plano espelho e teste interativo de rotação em 180 graus"
-          >
-            {/* Header badges */}
-            <text x={195} y={26} textAnchor="middle" fill="#34D399" fontSize={13.5} fontWeight={700}>
-              Enantiômero (+) · Dextrogiro
-            </text>
-            <text x={195} y={44} textAnchor="middle" fill="#8A93A6" fontSize={11}>
-              Ácido L-(+)-lático · gira luz p/ direita
-            </text>
+        {activeTab === "optica" && (
+          <div>
+            <div className="flex flex-wrap items-center justify-between gap-2 px-2 pb-2 pt-1">
+              <p className="text-xs text-text-soft">
+                <strong className="text-text">Ácido Lático (C₃H₆O₃)</strong>: carbono quiral{" "}
+                <span className="font-mono text-[#FDE68A]">C*</span> com 4 ligantes distintos (
+                <span className="text-[#FDE68A]">—COOH</span>,{" "}
+                <span className="text-[#BAE6FD]">—H</span>,{" "}
+                <span className="text-[#A7F3D0]">—OH</span>,{" "}
+                <span className="text-[#DDD6FE]">—CH₃</span>).
+              </p>
+              <button
+                type="button"
+                onClick={() => setSuperimposeTarget((v) => !v)}
+                aria-pressed={superimposeTarget}
+                className={cn(
+                  "inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition focus-visible:outline-none focus-visible:shadow-focus",
+                  superimposeTarget
+                    ? "border-[#F87171]/60 bg-[#F87171]/15 text-[#FECACA]"
+                    : "border-naturezas/60 bg-naturezas/15 text-[#A7F3D0] hover:bg-naturezas/25",
+                )}
+              >
+                <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
+                {superimposeTarget
+                  ? "Voltar ao espelho"
+                  : "Tentar sobrepor (girar 180°)"}
+              </button>
+            </div>
 
-            <text x={562} y={26} textAnchor="middle" fill="#38BDF8" fontSize={13.5} fontWeight={700}>
-              {rotProgress > 0.5 ? "Enantiômero (−) girado 180°" : "Enantiômero (−) · Levogiro"}
-            </text>
-            <text x={562} y={44} textAnchor="middle" fill="#8A93A6" fontSize={11}>
-              {rotProgress > 0.5
-                ? "—COOH e —OH coincidem, mas —CH₃ e —H ficam invertidos!"
-                : "Imagem especular · gira luz p/ esquerda"}
-            </text>
+            <svg
+              viewBox="0 0 820 345"
+              className="w-full h-auto block"
+              role="img"
+              aria-label={ariaDescriptions.optica}
+            >
+              {/* Plano Espelho Central */}
+              <g opacity={1 - slidePhase * 0.72}>
+                <rect x="405" y="24" width="10" height="278" rx="5" fill="rgba(56,189,248,0.10)" />
+                <line
+                  x1="410"
+                  y1="24"
+                  x2="410"
+                  y2="302"
+                  stroke="#38BDF8"
+                  strokeWidth="2.4"
+                  strokeDasharray="7 6"
+                />
+                <rect x="352" y="8" width="116" height="22" rx="11" fill="#12151C" stroke="#38BDF8" />
+                <text x="410" y="23" textAnchor="middle" fill="#BAE6FD" fontSize="10.5" fontWeight="700">
+                  PLANO ESPELHO
+                </text>
+              </g>
 
-            {/* Central Mirror Plane */}
-            <line
-              x1={380}
-              y1={24}
-              x2={380}
-              y2={278}
-              stroke="#C7D2FE"
-              strokeWidth={2}
-              strokeDasharray="7 5"
-              strokeOpacity={0.75}
-            />
-            <rect x={324} y={136} width={112} height={24} rx={12} fill="#171B24" stroke="#C7D2FE" strokeOpacity={0.6} />
-            <text x={380} y={148.5} textAnchor="middle" dominantBaseline="central" fill="#E0E7FF" fontSize={10.5} fontWeight={700}>
-              Plano Espelho
-            </text>
+              {/* ENANTIÔMERO ESQUERDO (FIXO — DEXTROGIRO) */}
+              <g transform="translate(230, 175)">
+                <text x="0" y="-128" textAnchor="middle" fill="#A7F3D0" fontSize="13.5" fontWeight="700">
+                  Enantiômero (+) · Dextrogiro
+                </text>
+                <text x="0" y="-111" textAnchor="middle" fill="#8A93A6" fontSize="11">
+                  Desvia luz polarizada para a direita
+                </text>
 
-            {/* LEFT MOLECULE (Original, fixed) */}
-            {/* Vertical bond to COOH */}
-            <line x1={195} y1={160} x2={195} y2={88} stroke="#FBBF24" strokeWidth={2.8} />
-            {/* Left in-plane bond to OH */}
-            <line x1={195} y1={160} x2={117} y2={172} stroke="#FCA5A5" strokeWidth={2.8} />
-            {/* Back-right dashed wedge to H */}
-            <g stroke="#7DD3FC" strokeWidth={2.4} strokeLinecap="round">
-              <line x1={209} y1={167} x2={211} y2={171} />
-              <line x1={217} y1={171} x2={221} y2={177} />
-              <line x1={225} y1={175} x2={231} y2={183} />
-              <line x1={233} y1={179} x2={241} y2={189} />
-            </g>
-            {/* Front-right solid wedge to CH3 */}
-            <polygon points="198,166 236,216 250,206" fill="#34D399" fillOpacity={0.85} />
+                {/* Ligação topo: —COOH (no plano) */}
+                <line x1="0" y1="0" x2="0" y2="-76" stroke="#F59E0B" strokeWidth="3.5" />
+                {/* Ligação direita (voltada ao espelho): —H (no plano) */}
+                <line x1="0" y1="0" x2="86" y2="12" stroke="#BAE6FD" strokeWidth="3.5" />
+                {/* Cunha cheia (frente-esquerda): —OH */}
+                <polygon points="0,0 -78,56 -64,72" fill="#10B981" opacity="0.92" />
+                {/* Cunha tracejada (fundo-baixo): —CH3 */}
+                <g stroke="#A78BFA" strokeWidth="2.6" strokeLinecap="round">
+                  <line x1="-2" y1="22" x2="-12" y2="28" />
+                  <line x1="-10" y1="36" x2="-24" y2="44" />
+                  <line x1="-18" y1="50" x2="-36" y2="60" />
+                  <line x1="-26" y1="64" x2="-48" y2="76" />
+                </g>
 
-            {/* Left Substituent Nodes */}
-            <rect x={160} y={66} width={70} height={28} rx={14} fill="#78350F" stroke="#FBBF24" strokeWidth={1.6} />
-            <text x={195} y={80.5} textAnchor="middle" dominantBaseline="central" fill="#FDE68A" fontSize={11.5} fontWeight={700}>
-              —COOH
-            </text>
+                {/* Carbono Quiral C* */}
+                <circle cx="0" cy="0" r="21" fill="#1E293B" stroke="#FDE68A" strokeWidth="2.4" />
+                <text x="0" y="5" textAnchor="middle" fill="#FDE68A" fontSize="15" fontWeight="800">
+                  C*
+                </text>
 
-            <rect x={68} y={158} width={54} height={28} rx={14} fill="#7F1D1D" stroke="#FCA5A5" strokeWidth={1.6} />
-            <text x={95} y={172.5} textAnchor="middle" dominantBaseline="central" fill="#FEE2E2" fontSize={11.5} fontWeight={700}>
-              —OH
-            </text>
+                {/* Ligantes Esquerdo */}
+                {/* COOH */}
+                <rect x="-32" y="-102" width="64" height="28" rx="14" fill="#451A03" stroke="#F59E0B" strokeWidth="2" />
+                <text x="0" y="-84" textAnchor="middle" fill="#FDE68A" fontSize="12" fontWeight="800">
+                  COOH
+                </text>
+                {/* H */}
+                <circle cx="96" cy="14" r="16" fill="#0C4A6E" stroke="#38BDF8" strokeWidth="2" />
+                <text x="96" y="19" textAnchor="middle" fill="#BAE6FD" fontSize="13" fontWeight="800">
+                  H
+                </text>
+                {/* OH (Frente) */}
+                <rect x="-112" y="54" width="52" height="28" rx="14" fill="#064E3B" stroke="#10B981" strokeWidth="2" />
+                <text x="-86" y="72" textAnchor="middle" fill="#A7F3D0" fontSize="12.5" fontWeight="800">
+                  OH
+                </text>
+                <text x="-86" y="96" textAnchor="middle" fill="#A7F3D0" fontSize="9.5" fontWeight="600">
+                  (frente)
+                </text>
+                {/* CH3 (Fundo) */}
+                <rect x="-64" y="82" width="54" height="26" rx="13" fill="#2E1065" stroke="#A78BFA" strokeWidth="2" />
+                <text x="-37" y="99" textAnchor="middle" fill="#DDD6FE" fontSize="12" fontWeight="800">
+                  CH₃
+                </text>
+                <text x="-37" y="121" textAnchor="middle" fill="#DDD6FE" fontSize="9.5" fontWeight="600">
+                  (fundo)
+                </text>
+              </g>
 
-            <rect x={236} y={172} width={44} height={24} rx={12} fill="#0C4A6E" stroke="#7DD3FC" strokeWidth={1.4} opacity={0.88} />
-            <text x={258} y={184.5} textAnchor="middle" dominantBaseline="central" fill="#E0F2FE" fontSize={10.5} fontWeight={700}>
-              —H
-            </text>
+              {/* ENANTIÔMERO DIREITO (IMAG. ESPELHAR — LEVOGIRO, ANIMÁVEL EM 180°) */}
+              <g transform={`translate(${rightCenterX}, ${rightCenterY})`}>
+                <text
+                  x="0"
+                  y="-128"
+                  textAnchor="middle"
+                  fill="#DDD6FE"
+                  fontSize="13.5"
+                  fontWeight="700"
+                  opacity={1 - slidePhase * 0.55}
+                >
+                  Enantiômero (−) · Levogiro
+                </text>
+                <text
+                  x="0"
+                  y="-111"
+                  textAnchor="middle"
+                  fill="#8A93A6"
+                  fontSize="11"
+                  opacity={1 - slidePhase * 0.55}
+                >
+                  {superimposeTarget
+                    ? "Girado 180° tentando sobrepor..."
+                    : "Imagem especular (desvia para a esquerda)"}
+                </text>
 
-            <rect x={224} y={206} width={60} height={28} rx={14} fill="#064E3B" stroke="#6EE7B7" strokeWidth={1.8} />
-            <text x={254} y={220.5} textAnchor="middle" dominantBaseline="central" fill="#ECFDF5" fontSize={11.5} fontWeight={700}>
-              —CH₃
-            </text>
+                {/* Posições projetadas durante rotação 180° em torno do eixo vertical C*—COOH:
+                    Inicial (espelho do esquerdo):
+                      H está em x = -86 (voltado ao espelho) -> após 180° vai para x = +86 (ALINHA!)
+                      OH (frente) está em x = +78 -> após 180° vai para x = -78, MAS agora está no FUNDO (tracejado)!
+                      CH3 (fundo) está em x = +37 -> após 180° vai para x = -37, MAS agora está na FRENTE (cunha cheia)! */}
+                {/* Ligação topo COOH */}
+                <line x1="0" y1="0" x2="0" y2="-76" stroke="#F59E0B" strokeWidth="3.5" />
+                {/* Ligação H */}
+                <line x1="0" y1="0" x2={-86 * cosAngle} y2="12" stroke="#BAE6FD" strokeWidth="3.5" />
 
-            {/* Left Central Chiral Carbon */}
-            <circle cx={195} cy={160} r={19} fill="#1E293B" stroke="#E0E7FF" strokeWidth={2.2} />
-            <text x={195} y={160.5} textAnchor="middle" dominantBaseline="central" fill="#F2F4F8" fontSize={13} fontWeight={800}>
-              C*
-            </text>
-            <text x={115} y={248} fill="#6EE7B7" fontSize={10} fontWeight={600}>
-              Cunha cheia = frente (—CH₃)
-            </text>
-            <text x={115} y={263} fill="#7DD3FC" fontSize={10} fontWeight={600}>
-              Tracejada = trás (—H)
-            </text>
-
-            {/* RIGHT MOLECULE (Mirror -> Rotates 180 deg around C*—COOH axis) */}
-            {/* Vertical rotation axis hint */}
-            <line
-              x1={rightCenterX}
-              y1={56}
-              x2={rightCenterX}
-              y2={244}
-              stroke="#38BDF8"
-              strokeWidth={1.2}
-              strokeDasharray="3 4"
-              strokeOpacity={rotProgress > 0.05 ? 0.65 : 0.25}
-            />
-
-            {/* Top COOH (fixed on vertical axis) */}
-            <line x1={rightCenterX} y1={rightCenterY} x2={rightCenterX} y2={88} stroke="#FBBF24" strokeWidth={2.8} />
-            <rect x={rightCenterX - 35} y={66} width={70} height={28} rx={14} fill="#78350F" stroke="#FBBF24" strokeWidth={1.6} />
-            <text x={rightCenterX} y={80.5} textAnchor="middle" dominantBaseline="central" fill="#FDE68A" fontSize={11.5} fontWeight={700}>
-              —COOH
-            </text>
-
-            {/* Back groups drawn before C* */}
-            {rightGroupsSorted
-              .filter((g) => g.pos.z < 0)
-              .map((g) => (
-                <g key={g.id} opacity={0.85}>
+                {/* Ligação OH: frente quando cosAngle > 0, fundo quando cosAngle < 0 */}
+                {cosAngle >= 0 ? (
+                  <polygon
+                    points={`0,0 ${78 * cosAngle},56 ${64 * cosAngle},72`}
+                    fill="#10B981"
+                    opacity="0.92"
+                  />
+                ) : (
                   <line
-                    x1={rightCenterX}
-                    y1={rightCenterY}
-                    x2={g.pos.x}
-                    y2={g.pos.y}
-                    stroke={g.stroke}
-                    strokeWidth={2.4}
+                    x1="0"
+                    y1="0"
+                    x2={72 * cosAngle}
+                    y2="64"
+                    stroke="#10B981"
+                    strokeWidth="3"
                     strokeDasharray="4 4"
                   />
-                  <rect
-                    x={g.pos.x - 27}
-                    y={g.pos.y - 13}
-                    width={54}
-                    height={26}
-                    rx={13}
-                    fill={g.fill}
-                    stroke={g.stroke}
-                    strokeWidth={1.4}
+                )}
+
+                {/* Ligação CH3: fundo quando cosAngle > 0, frente quando cosAngle < 0 */}
+                {cosAngle >= 0 ? (
+                  <line
+                    x1="0"
+                    y1="0"
+                    x2={37 * cosAngle}
+                    y2="82"
+                    stroke="#A78BFA"
+                    strokeWidth="3"
+                    strokeDasharray="4 4"
                   />
-                  <text
-                    x={g.pos.x}
-                    y={g.pos.y + 0.5}
-                    textAnchor="middle"
-                    dominantBaseline="central"
-                    fill={g.textColor}
-                    fontSize={10.5}
-                    fontWeight={700}
-                  >
-                    {g.label}
+                ) : (
+                  <polygon
+                    points={`0,0 ${46 * cosAngle},78 ${30 * cosAngle},88`}
+                    fill="#A78BFA"
+                    opacity="0.92"
+                  />
+                )}
+
+                {/* Carbono Quiral C* */}
+                <circle cx="0" cy="0" r="21" fill="#1E293B" stroke="#FDE68A" strokeWidth="2.4" />
+                <text x="0" y="5" textAnchor="middle" fill="#FDE68A" fontSize="15" fontWeight="800">
+                  C*
+                </text>
+
+                {/* COOH */}
+                <rect x="-32" y="-102" width="64" height="28" rx="14" fill="#451A03" stroke="#F59E0B" strokeWidth="2" />
+                <text x="0" y="-84" textAnchor="middle" fill="#FDE68A" fontSize="12" fontWeight="800">
+                  COOH
+                </text>
+
+                {/* H */}
+                <circle cx={-96 * cosAngle} cy="14" r="16" fill="#0C4A6E" stroke="#38BDF8" strokeWidth="2" />
+                <text x={-96 * cosAngle} y="19" textAnchor="middle" fill="#BAE6FD" fontSize="13" fontWeight="800">
+                  H
+                </text>
+
+                {/* OH */}
+                <g transform={`translate(${86 * cosAngle}, 68)`}>
+                  <rect x="-26" y="-14" width="52" height="28" rx="14" fill="#064E3B" stroke="#10B981" strokeWidth="2" />
+                  <text x="0" y="4" textAnchor="middle" fill="#A7F3D0" fontSize="12.5" fontWeight="800">
+                    OH
+                  </text>
+                  <text x="0" y="28" textAnchor="middle" fill="#A7F3D0" fontSize="9.5" fontWeight="600">
+                    {cosAngle >= 0 ? "(frente)" : "(agora no fundo!)"}
                   </text>
                 </g>
-              ))}
 
-            {/* Right Central Chiral Carbon */}
-            <circle cx={rightCenterX} cy={rightCenterY} r={19} fill="#1E293B" stroke="#E0E7FF" strokeWidth={2.2} />
-            <text x={rightCenterX} y={rightCenterY + 0.5} textAnchor="middle" dominantBaseline="central" fill="#F2F4F8" fontSize={13} fontWeight={800}>
-              C*
-            </text>
-
-            {/* In-plane & front groups drawn after C* */}
-            {rightGroupsSorted
-              .filter((g) => g.pos.z >= 0)
-              .map((g) => {
-                const isFront = g.pos.z > 0.35;
-                return (
-                  <g key={g.id}>
-                    {isFront ? (
-                      <line
-                        x1={rightCenterX}
-                        y1={rightCenterY}
-                        x2={g.pos.x}
-                        y2={g.pos.y}
-                        stroke={g.stroke}
-                        strokeWidth={5.2}
-                        strokeLinecap="round"
-                        strokeOpacity={0.85}
-                      />
-                    ) : (
-                      <line
-                        x1={rightCenterX}
-                        y1={rightCenterY}
-                        x2={g.pos.x}
-                        y2={g.pos.y}
-                        stroke={g.stroke}
-                        strokeWidth={2.8}
-                      />
-                    )}
-                    <rect
-                      x={g.pos.x - 29}
-                      y={g.pos.y - 14}
-                      width={58}
-                      height={28}
-                      rx={14}
-                      fill={g.fill}
-                      stroke={g.stroke}
-                      strokeWidth={isFront ? 2 : 1.6}
-                    />
-                    <text
-                      x={g.pos.x}
-                      y={g.pos.y + 0.5}
-                      textAnchor="middle"
-                      dominantBaseline="central"
-                      fill={g.textColor}
-                      fontSize={11}
-                      fontWeight={700}
-                    >
-                      {g.label}
-                    </text>
-                  </g>
-                );
-              })}
-
-            {/* Result badges after 180° rotation */}
-            {rotProgress > 0.85 ? (
-              <g>
-                <rect x={426} y={240} width={296} height={48} rx={10} fill="#7F1D1D" fillOpacity={0.35} stroke="#F87171" strokeOpacity={0.7} />
-                <text x={574} y={258} textAnchor="middle" fill="#FECACA" fontSize={11.5} fontWeight={700}>
-                  ✗ NÃO SOBREPONÍVEL! (Molécula Quiral)
-                </text>
-                <text x={574} y={276} textAnchor="middle" fill="#FCA5A5" fontSize={10}>
-                  ✓ COOH e OH alinham · ✗ CH₃ foi para trás e H veio para frente!
-                </text>
+                {/* CH3 */}
+                <g transform={`translate(${37 * cosAngle}, 95)`}>
+                  <rect x="-27" y="-13" width="54" height="26" rx="13" fill="#2E1065" stroke="#A78BFA" strokeWidth="2" />
+                  <text x="0" y="4" textAnchor="middle" fill="#DDD6FE" fontSize="12" fontWeight="800">
+                    CH₃
+                  </text>
+                  <text x="0" y="26" textAnchor="middle" fill="#DDD6FE" fontSize="9.5" fontWeight="600">
+                    {cosAngle >= 0 ? "(fundo)" : "(agora na frente!)"}
+                  </text>
+                </g>
               </g>
-            ) : (
-              <g>
-                <rect x={426} y={240} width={296} height={48} rx={10} fill="#171B24" stroke="#262B36" />
-                <text x={574} y={258} textAnchor="middle" fill="#BAE6FD" fontSize={11.5} fontWeight={700}>
-                  Carbono assimétrico (C*): 4 ligantes distintos
-                </text>
-                <text x={574} y={276} textAnchor="middle" fill="#A7AFBF" fontSize={10}>
-                  Clique em &ldquo;Tentar sobrepor (girar 180°)&rdquo; acima para testar!
-                </text>
-              </g>
-            )}
 
-            {/* Bottom footer rule */}
-            <text x={380} y={310} textAnchor="middle" fill="#8A93A6" fontSize={10.5}>
-              Regra de ouro: Assim como mão esquerda e mão direita, enantiômeros são imagens no espelho que nunca se sobrepõem.
-            </text>
-          </svg>
+              {/* Alerta de Não Sobreposição */}
+              {showMismatch && (
+                <g>
+                  <rect
+                    x="456"
+                    y="108"
+                    width="342"
+                    height="128"
+                    rx="14"
+                    fill="rgba(248,113,113,0.12)"
+                    stroke="#F87171"
+                    strokeWidth="1.8"
+                  />
+                  <text x="476" y="136" fill="#FECACA" fontSize="14" fontWeight="800">
+                    ✕ NÃO SE SOBREPÕEM!
+                  </text>
+                  <text x="476" y="160" fill="#F2F4F8" fontSize="12">
+                    Mesmo alinhando —COOH e —H no plano:
+                  </text>
+                  <text x="476" y="182" fill="#A7F3D0" fontSize="11.5">
+                    • No (+), —OH aponta para FRENTE e —CH₃ para o FUNDO.
+                  </text>
+                  <text x="476" y="202" fill="#DDD6FE" fontSize="11.5">
+                    • No (−) girado, —OH ficou no FUNDO e —CH₃ na FRENTE!
+                  </text>
+                  <text x="476" y="224" fill="#FDE68A" fontSize="11" fontWeight="600">
+                    Igual às suas mãos: imagens no espelho, mas não idênticas.
+                  </text>
+                </g>
+              )}
+
+              {/* Legenda inferior */}
+              <rect x="20" y="310" width="780" height="26" rx="8" fill="#12151C" stroke="#262B36" />
+              <text x="410" y="327" textAnchor="middle" fill="#A7AFBF" fontSize="11">
+                Cunha cheia (▲) = ligante saindo da tela (frente) · Linha tracejada (---) = ligante entrando na tela (fundo) · Regra de 2ⁿ: 1 carbono quiral → 2 isômeros opticamente ativos.
+              </text>
+            </svg>
+          </div>
         )}
       </div>
 
-      {/* Concise Didactic Summary */}
-      <div className="mt-3 rounded-xl border border-line bg-surface-2/70 px-3.5 py-2.5 text-xs sm:text-sm text-text-soft leading-relaxed">
-        {tab === "funcao" && (
+      {/* Nota pedagógica contextual */}
+      <div className="mt-3 rounded-xl border border-line bg-surface-2 px-3.5 py-2.5 text-xs sm:text-sm text-text-soft">
+        {activeTab === "funcao" && (
           <p>
-            <strong className="text-emerald-300">Por que o P.E. muda tanto (+78 °C vs −24 °C)?</strong>{" "}
-            No etanol, o hidrogênio está ligado diretamente ao oxigênio (<code className="text-text">O—H</code>), gerando{" "}
-            <strong className="text-text">ligações de hidrogênio</strong> muito fortes. No éter dimetílico, o oxigênio fica entre dois carbonos (<code className="text-text">C—O—C</code>), restando apenas interações dipolo-dipolo mais fracas.
+            <strong className="text-[#A7F3D0]">Resumo de vestibular:</strong> Etanol e éter dimetílico possuem exatamente{" "}
+            <span className="font-mono text-text">C₂H₆O</span>, mas funções distintas. A hidroxila{" "}
+            <span className="font-mono text-text">—OH</span> permite ligações de hidrogênio, elevando o ponto de ebulição em mais de 100 °C.
           </p>
         )}
-        {tab === "cadeia-posicao" && chainPosMode === "cadeia" && (
+        {activeTab === "cadeia-posicao" && (
           <p>
-            <strong className="text-sky-300">Mesma função (alcano), esqueleto diferente:</strong>{" "}
-            o butano tem cadeia normal (4 carbonos em linha), enquanto o metilpropano (isobutano) tem cadeia ramificada (3 na principal + 1 metil no C2). Ramificar reduz a superfície de contato e baixa o ponto de ebulição.
+            <strong className="text-[#BAE6FD]">Como diferenciar rápido:</strong> Na{" "}
+            <strong className="text-text">isomeria de cadeia</strong> muda o formato do esqueleto (normal vs ramificada). Na{" "}
+            <strong className="text-text">isomeria de posição</strong> a cadeia e a função são iguais — muda apenas o número do carbono (locante) do grupo funcional ou insaturação.
           </p>
         )}
-        {tab === "cadeia-posicao" && chainPosMode === "posicao" && (
+        {activeTab === "geometrica" && (
           <p>
-            <strong className="text-sky-300">Mesma função e mesma cadeia, muda o endereço:</strong>{" "}
-            tanto no propan-1-ol quanto no propan-2-ol há 3 carbonos sem ramificação e o grupo álcool (<code className="text-text">—OH</code>), mas a hidroxila troca de posição (<strong className="text-text">C1 → C2</strong>), mudando o produto de oxidação e o ponto de ebulição.
+            <strong className="text-[#DDD6FE]">Condição obrigatória da Cis/Trans:</strong> Ligação dupla{" "}
+            <span className="font-mono text-text">C=C</span> (ou anel fechado) impedindo rotação + dois ligantes diferentes em cada carbono da dupla (<span className="font-mono text-text">R₁ ≠ R₂</span> e <span className="font-mono text-text">R₃ ≠ R₄</span>).
           </p>
         )}
-        {tab === "geometrica" && (
+        {activeTab === "optica" && (
           <p>
-            <strong className="text-purple-300">Condição para isomeria Cis/Trans:</strong>{" "}
-            precisa de <strong className="text-text">rotação impedida</strong> (dupla <code className="text-text">C=C</code> ou cadeia fechada) e de <strong className="text-text">ligantes diferentes em cada carbono</strong> da dupla (<code className="text-text">R₁ ≠ R₂</code> e <code className="text-text">R₃ ≠ R₄</code>). No isômero <em>cis</em>, os dipolos se somam; no <em>trans</em>, se cancelam.
-          </p>
-        )}
-        {tab === "optica" && (
-          <p>
-            <strong className="text-emerald-300">O que gera atividade óptica?</strong>{" "}
-            Um <strong className="text-text">carbono quiral (C*)</strong> ligado a 4 grupos diferentes produz dois enantiômeros (dextrogiro e levogiro) que desviam a luz plano-polarizada em sentidos opostos. Uma mistura 50%/50% chama-se <strong className="text-text">mistura racêmica</strong> (opticamente inativa).
+            <strong className="text-[#FDE68A]">Por que isso importa em fármacos?</strong> Enantiômeros têm mesmas propriedades físicas (P.F., P.E.), mas interagem de modo diferente com receptores biológicos quirais — um pode curar e o espelho ser inativo ou tóxico.
           </p>
         )}
       </div>
@@ -1192,497 +1264,588 @@ export function ChemicalIsomerismInlineVisual({ className }: InlineVisualProps):
 }
 
 /* ============================================================================
-   2. HIBRIDIZAÇÃO DO CARBONO: sp³, sp² E sp
+   2. HIBRIDIZAÇÃO DO CARBONO (sp³ · sp² · sp)
    ============================================================================ */
 
-type HybridKey = "sp3" | "sp2" | "sp";
+type HybridModeKey = "sp3" | "sp2" | "sp";
 
-type HybridSpec = {
-  id: HybridKey;
-  badge: string;
-  example: string;
+interface HybridSpec {
+  id: HybridModeKey;
+  label: string;
+  molecule: string;
   formula: string;
   geometry: string;
   angle: string;
-  sigmaCount: number;
-  piCount: number;
-  bondType: string;
-  bondLengthPm: number;
-  sCharacter: string;
+  orbitalsText: string;
+  bondsText: string;
+  bondLength: string;
   rotation: string;
-  accent: string;
   summary: string;
-};
+  accentHex: string;
+  accentSoft: string;
+}
 
-const HYBRID_SPECS: Record<HybridKey, HybridSpec> = {
+const HYBRID_SPECS: Record<HybridModeKey, HybridSpec> = {
   sp3: {
     id: "sp3",
-    badge: "sp³",
-    example: "Metano",
+    label: "sp³",
+    molecule: "Metano",
     formula: "CH₄",
     geometry: "Tetraédrica",
     angle: "109,5°",
-    sigmaCount: 4,
-    piCount: 0,
-    bondType: "4 ligações simples (σ)",
-    bondLengthPm: 154,
-    sCharacter: "25% s · 75% p",
-    rotation: "Rotação livre no eixo σ",
-    accent: "#34D399",
+    orbitalsText: "1 s + 3 p → 4 orbitais híbridos sp³",
+    bondsText: "4 ligações σ (simples) · 0 π",
+    bondLength: "C—C: 154 pm (mais longa)",
+    rotation: "Giro livre em torno do eixo σ",
     summary:
-      "O carbono mistura 1 orbital s com 3 orbitais p, gerando 4 orbitais híbridos sp³ equivalentes apontados para os vértices de um tetraedro (109,5°). Como só há ligações sigma (σ), a ligação C—C gira livremente.",
+      "Cada carbono saturado faz 4 ligações simples (σ) apontando para os vértices de um tetraedro regular, maximizando a distância entre os pares de elétrons.",
+    accentHex: "#10B981",
+    accentSoft: "#A7F3D0",
   },
   sp2: {
     id: "sp2",
-    badge: "sp²",
-    example: "Eteno",
+    label: "sp²",
+    molecule: "Eteno (Etileno)",
     formula: "C₂H₄",
     geometry: "Trigonal Plana",
     angle: "120°",
-    sigmaCount: 3,
-    piCount: 1,
-    bondType: "3 σ + 1 π (dupla C=C)",
-    bondLengthPm: 134,
-    sCharacter: "33% s · 67% p",
-    rotation: "Rotação travada pela nuvem π!",
-    accent: "#A78BFA",
+    orbitalsText: "1 s + 2 p → 3 orbitais sp² + 1 p puro",
+    bondsText: "3 ligações σ + 1 ligação π (dupla)",
+    bondLength: "C=C: 134 pm (intermediária)",
+    rotation: "Giro travado pela nuvem π",
     summary:
-      "Três orbitais sp² ficam no mesmo plano a 120° formando ligações σ. O orbital p puro restante fica perpendicular ao plano e sobrepõe-se lateralmente formando a ligação π (acima e abaixo), que trava a rotação e permite isomeria cis/trans.",
+      "Os 3 orbitais sp² formam um triângulo plano (120°). O orbital p puro perpendicular sobrepõe-se lateralmente formando a ligação π acima e abaixo do plano, travando a rotação.",
+    accentHex: "#A78BFA",
+    accentSoft: "#DDD6FE",
   },
   sp: {
     id: "sp",
-    badge: "sp",
-    example: "Etino (Acetileno)",
+    label: "sp",
+    molecule: "Etino (Acetileno)",
     formula: "C₂H₂",
     geometry: "Linear",
     angle: "180°",
-    sigmaCount: 2,
-    piCount: 2,
-    bondType: "2 σ + 2 π (tripla C≡C)",
-    bondLengthPm: 120,
-    sCharacter: "50% s · 50% p",
-    rotation: "Eixo linear rígido",
-    accent: "#38BDF8",
+    orbitalsText: "1 s + 1 p → 2 orbitais sp + 2 p puros",
+    bondsText: "2 ligações σ + 2 ligações π (tripla)",
+    bondLength: "C≡C: 120 pm (mais curta e forte)",
+    rotation: "Estrutura rígida e linear",
     summary:
-      "Apenas 1 orbital s e 1 orbital p se hibridizam, formando 2 orbitais sp alinhados a 180°. Os 2 orbitais p puros restantes formam duas nuvens π perpendiculares entre si, aproximando muito os núcleos (120 pm).",
+      "Os 2 orbitais sp alinham-se a 180°. Os 2 orbitais p puros ortogonais entre si formam duas nuvens π perpendiculares envolvendo a ligação σ central.",
+    accentHex: "#38BDF8",
+    accentSoft: "#BAE6FD",
   },
 };
 
-export function CarbonHybridizationInlineVisual({ className }: InlineVisualProps): ReactNode {
+export function CarbonHybridizationInlineVisual({
+  className,
+}: InlineVisualProps): ReactNode {
   const uid = useId().replace(/:/g, "");
   const reducedMotion = usePrefersReducedMotion();
-  const [mode, setMode] = useState<HybridKey>("sp2");
-  const [playing, setPlaying] = useState(true);
+  const [mode, setMode] = useState<HybridModeKey>("sp3");
+  const [isPlaying, setIsPlaying] = useState(true);
+  const [userToggledPlay, setUserToggledPlay] = useState(false);
 
-  const animateActive = playing && !reducedMotion;
-  const phase = useAnimationPhase(animateActive, 4200);
-  const pulse = 0.86 + 0.14 * Math.sin(phase * Math.PI * 2);
-  const rotDeg = animateActive ? phase * 360 : 35;
-
+  const effectivePlaying = userToggledPlay ? isPlaying : !reducedMotion;
+  const t = useAnimationClock(effectivePlaying);
+  const pulse = effectivePlaying ? 0.5 + 0.5 * Math.sin(t * 2.4) : 0.6;
   const spec = HYBRID_SPECS[mode];
 
   return (
     <section
-      aria-label="Estúdio interativo de hibridização do carbono: sp3, sp2 e sp"
-      className={`my-6 rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card ${className ?? ""}`}
+      className={cn(
+        "rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card my-6",
+        className,
+      )}
+      aria-label="Estúdio Interativo de Hibridização do Carbono"
     >
-      {/* Header */}
-      <div className="flex flex-wrap items-start justify-between gap-3">
+      {/* Cabeçalho */}
+      <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
         <div>
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-naturezas">
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-naturezas/30 bg-naturezas/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#A7F3D0]">
             <Atom className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Estrutura Molecular · Orbitais Híbridos</span>
+            Química do Carbono · Geometria Molecular
           </div>
-          <h3 className="mt-1 text-base sm:text-lg font-semibold text-text">
+          <h3 className="mt-1.5 font-display text-lg sm:text-xl font-semibold text-text">
             Hibridização do Carbono: sp³, sp² e sp
           </h3>
+          <p className="mt-0.5 text-sm text-text-soft">
+            Veja como a mistura dos orbitais <span className="font-mono text-text">2s</span> e{" "}
+            <span className="font-mono text-text">2p</span> define ângulos, ligações{" "}
+            <span className="text-[#A7F3D0] font-semibold">σ</span> /{" "}
+            <span className="text-[#DDD6FE] font-semibold">π</span> e liberdade de rotação.
+          </p>
         </div>
 
         <button
           type="button"
-          onClick={() => setPlaying((p) => !p)}
-          aria-pressed={!playing}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-medium text-text-soft transition-colors hover:border-line-strong hover:text-text focus-visible:shadow-focus"
+          onClick={() => {
+            setUserToggledPlay(true);
+            setIsPlaying(!effectivePlaying);
+          }}
+          aria-pressed={effectivePlaying}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-semibold text-text-soft transition hover:border-line-strong hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
         >
-          {animateActive ? (
+          {effectivePlaying ? (
             <>
-              <Pause className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Pausar nuvens</span>
+              <Pause className="h-3.5 w-3.5 text-[#A7F3D0]" aria-hidden="true" />
+              Pausar
             </>
           ) : (
             <>
-              <Play className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Animar</span>
+              <Play className="h-3.5 w-3.5 text-[#A7F3D0]" aria-hidden="true" />
+              Animar
             </>
           )}
         </button>
       </div>
 
-      {/* Mode Switcher */}
-      <div role="tablist" aria-label="Hibridização do carbono" className="mt-4 grid grid-cols-3 gap-2">
-        {(["sp3", "sp2", "sp"] as HybridKey[]).map((key) => {
+      {/* Seletor de 3 modos */}
+      <div
+        role="tablist"
+        aria-label="Modos de hibridização do carbono"
+        className="grid grid-cols-3 gap-2 mb-4"
+      >
+        {(["sp3", "sp2", "sp"] as const).map((key) => {
           const item = HYBRID_SPECS[key];
-          const active = mode === key;
+          const selected = mode === key;
           return (
             <button
               key={key}
               type="button"
               role="tab"
-              aria-selected={active}
+              aria-selected={selected}
               onClick={() => setMode(key)}
-              className={`rounded-xl border px-3 py-2 text-left transition-colors focus-visible:shadow-focus ${
-                active
-                  ? "border-emerald-400/60 bg-emerald-500/15 text-text"
-                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
-              }`}
+              className={cn(
+                "flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 rounded-xl border px-3 py-2.5 text-left transition focus-visible:outline-none focus-visible:shadow-focus",
+                selected
+                  ? "border-naturezas/60 bg-naturezas/15 text-text"
+                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text",
+              )}
             >
-              <div className="flex items-center justify-between gap-1">
-                <span className="text-sm sm:text-base font-bold font-mono" style={{ color: active ? item.accent : undefined }}>
-                  {item.badge}
+              <div>
+                <span className="font-mono text-sm sm:text-base font-bold" style={{ color: item.accentSoft }}>
+                  {item.label}
                 </span>
-                <span className="text-[11px] font-mono text-text-muted">{item.formula}</span>
+                <span className="ml-2 text-xs text-text-muted">{item.formula}</span>
               </div>
-              <div className="mt-0.5 text-[11px] text-text-muted truncate">
-                {item.geometry} · {item.angle}
-              </div>
+              <span className="text-[11px] sm:text-xs font-medium text-text-soft">
+                {item.angle} · {item.geometry}
+              </span>
             </button>
           );
         })}
       </div>
 
-      {/* SVG Canvas */}
-      <div className="mt-4 overflow-hidden rounded-xl border border-line bg-bg p-2 sm:p-3">
+      {/* Ilustração SVG */}
+      <div className="rounded-xl border border-line bg-[#0B0D12] p-2 sm:p-3 overflow-hidden">
         <svg
-          viewBox="0 0 760 292"
-          className="h-auto w-full"
+          viewBox="0 0 820 330"
+          className="w-full h-auto block"
           role="img"
-          aria-label={`Diagrama da hibridização ${spec.badge} no ${spec.example} (${spec.formula}), geometria ${spec.geometry}, ângulo ${spec.angle}, com ${spec.sigmaCount} ligações sigma e ${spec.piCount} ligações pi`}
+          aria-label={`Diagrama de hibridização ${spec.label} na molécula de ${spec.molecule} (${spec.formula}): geometria ${spec.geometry}, ângulo ${spec.angle}, ${spec.bondsText}.`}
         >
           <defs>
-            <radialGradient id={`pi-purple-${uid}`} cx="50%" cy="50%" r="55%">
-              <stop offset="0%" stopColor="#C4B5FD" stopOpacity="0.62" />
-              <stop offset="65%" stopColor="#8B5CF6" stopOpacity="0.28" />
-              <stop offset="100%" stopColor="#8B5CF6" stopOpacity="0.04" />
+            <radialGradient id={`${uid}-pi-violet`} cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#A78BFA" stopOpacity={0.38 + pulse * 0.22} />
+              <stop offset="100%" stopColor="#A78BFA" stopOpacity="0.04" />
             </radialGradient>
-            <radialGradient id={`pi-cyan-${uid}`} cx="50%" cy="50%" r="55%">
-              <stop offset="0%" stopColor="#BAE6FD" stopOpacity="0.6" />
-              <stop offset="65%" stopColor="#0EA5E9" stopOpacity="0.24" />
-              <stop offset="100%" stopColor="#0EA5E9" stopOpacity="0.04" />
-            </radialGradient>
-            <radialGradient id={`sigma-emerald-${uid}`} cx="50%" cy="50%" r="55%">
-              <stop offset="0%" stopColor="#6EE7B7" stopOpacity="0.45" />
-              <stop offset="100%" stopColor="#10B981" stopOpacity="0.06" />
+            <radialGradient id={`${uid}-pi-sky`} cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#38BDF8" stopOpacity={0.34 + pulse * 0.22} />
+              <stop offset="100%" stopColor="#38BDF8" stopOpacity="0.04" />
             </radialGradient>
           </defs>
 
-          {/* Left Visual Area (0..495) + Right Telemetry Panel (510..746) */}
-          <rect x={12} y={12} width={484} height={268} rx={14} fill="#12151C" stroke="#262B36" />
+          {/* Painel Esquerdo: Modelo Molecular & Orbitais */}
+          <rect x="14" y="14" width="520" height="302" rx="16" fill="#12151C" stroke="#262B36" />
+          <text x="34" y="42" fill={spec.accentSoft} fontSize="14.5" fontWeight="700">
+            {spec.molecule} ({spec.formula}) · Geometria {spec.geometry}
+          </text>
+          <text x="34" y="60" fill="#8A93A6" fontSize="11.5">
+            {spec.bondsText} · Ângulo: {spec.angle}
+          </text>
 
-          {/* === MODE sp3: METANO === */}
+          {/* MODO sp³: CH4 Tetraédrico */}
           {mode === "sp3" && (
-            <g>
-              <text x={28} y={36} fill="#34D399" fontSize={13.5} fontWeight={700}>
-                Metano (CH₄) — Tetraedro Regular 3D
-              </text>
-              <text x={28} y={53} fill="#8A93A6" fontSize={11}>
-                4 orbitais híbridos sp³ · apenas ligações σ (simples)
-              </text>
+            <g transform="translate(268, 182)">
+              {/* Guias sutis do tetraedro */}
+              <polygon
+                points="0,-96 -96,46 86,58"
+                fill="rgba(16,185,129,0.04)"
+                stroke="#262B36"
+                strokeDasharray="4 4"
+              />
+              <line x1="0" y1="-96" x2="70" y2="-22" stroke="#262B36" strokeDasharray="3 4" />
+              <line x1="-96" y1="46" x2="70" y2="-22" stroke="#262B36" strokeDasharray="3 4" />
+              <line x1="86" y1="58" x2="70" y2="-22" stroke="#262B36" strokeDasharray="3 4" />
 
-              {/* Dashed tetrahedral wireframe */}
-              <g stroke="#3A4152" strokeWidth={1.1} strokeDasharray="4 4" fill="none">
-                <polygon points="248,66 142,212 326,232" />
-                <line x1={248} y1={66} x2={342} y2={176} />
-                <line x1={142} y1={212} x2={342} y2={176} />
-                <line x1={326} y1={232} x2={342} y2={176} />
+              {/* Lóbulos híbridos sp³ translúcidos */}
+              <ellipse cx="0" cy="-48" rx="16" ry="38" fill="rgba(16,185,129,0.18)" stroke="#10B981" strokeWidth="1.2" />
+              <ellipse
+                cx="-48"
+                cy="24"
+                rx="16"
+                ry="38"
+                transform="rotate(62 -48 24)"
+                fill="rgba(16,185,129,0.18)"
+                stroke="#10B981"
+                strokeWidth="1.2"
+              />
+              <ellipse
+                cx="42"
+                cy="28"
+                rx="16"
+                ry="38"
+                transform="rotate(-56 42 28)"
+                fill="rgba(16,185,129,0.22)"
+                stroke="#10B981"
+                strokeWidth="1.2"
+              />
+
+              {/* Ligações: topo (plano), fundo-dir (tracejada), esq-baixo (plano), frente-dir (cunha) */}
+              <line x1="0" y1="0" x2="0" y2="-94" stroke="#34D399" strokeWidth="4" strokeLinecap="round" />
+              <line x1="0" y1="0" x2="-94" y2="46" stroke="#34D399" strokeWidth="4" strokeLinecap="round" />
+              <line x1="0" y1="0" x2="70" y2="-22" stroke="#64748B" strokeWidth="3" strokeDasharray="5 4" />
+              <polygon points="0,0 80,64 92,48" fill="#10B981" opacity="0.92" />
+
+              {/* Indicador de giro livre no eixo superior */}
+              <g transform="translate(0, -56)">
+                <ellipse
+                  cx="0"
+                  cy="0"
+                  rx="24"
+                  ry="8"
+                  fill="none"
+                  stroke="#38BDF8"
+                  strokeWidth="1.8"
+                  strokeDasharray="24 12"
+                  strokeDashoffset={effectivePlaying ? -t * 36 : 0}
+                />
+                <text x="32" y="4" fill="#BAE6FD" fontSize="10.5" fontWeight="600">
+                  giro livre (σ)
+                </text>
               </g>
 
-              {/* Translucent sp3 lobes */}
-              <ellipse cx={248} cy={120} rx={14} ry={34} fill={`url(#sigma-emerald-${uid})`} opacity={pulse} />
-              <ellipse cx={198} cy={184} rx={36} ry={13} transform="rotate(-38 198 184)" fill={`url(#sigma-emerald-${uid})`} opacity={pulse} />
-              <ellipse cx={288} cy={196} rx={36} ry={14} transform="rotate(34 288 196)" fill={`url(#sigma-emerald-${uid})`} opacity={pulse} />
-
-              {/* Angle arc 109,5° */}
-              <path d="M 248 118 A 42 42 0 0 0 214 185" fill="none" stroke="#FBBF24" strokeWidth={2} />
-              <text x={182} y={132} fill="#FDE68A" fontSize={12.5} fontWeight={800}>
+              {/* Arco de ângulo 109,5° */}
+              <path
+                d="M 0,-36 A 36,36 0 0,0 -32,16"
+                fill="none"
+                stroke="#F59E0B"
+                strokeWidth="2.2"
+              />
+              <text x="-58" y="-22" fill="#FDE68A" fontSize="12.5" fontWeight="800">
                 109,5°
               </text>
 
-              {/* Free rotation ring around top bond */}
-              <g transform={`translate(248, 102)`}>
-                <ellipse cx={0} cy={0} rx={24} ry={7} fill="none" stroke="#34D399" strokeWidth={1.5} strokeDasharray="5 3" />
-                <circle
-                  cx={24 * Math.cos((rotDeg * Math.PI) / 180)}
-                  cy={7 * Math.sin((rotDeg * Math.PI) / 180)}
-                  r={3.5}
-                  fill="#6EE7B7"
-                />
-                <text x={32} y={3} fill="#A7F3D0" fontSize={10} fontWeight={600}>
-                  Rotação livre (σ)
-                </text>
-              </g>
+              {/* Etiquetas σ */}
+              <text x="-60" y="16" fill="#A7F3D0" fontSize="11" fontWeight="700">σ</text>
+              <text x="54" y="20" fill="#A7F3D0" fontSize="11" fontWeight="700">σ</text>
 
-              {/* Back dashed wedge to H4 */}
-              <g stroke="#94A3B8" strokeWidth={2.4} strokeLinecap="round">
-                <line x1={266} y1={164} x2={270} y2={169} />
-                <line x1={282} y1={166} x2={286} y2={173} />
-                <line x1={298} y1={168} x2={303} y2={177} />
-                <line x1={314} y1={170} x2={320} y2={181} />
-              </g>
-              {/* In-plane bonds */}
-              <line x1={248} y1={160} x2={248} y2={68} stroke="#34D399" strokeWidth={3.2} />
-              <line x1={248} y1={160} x2={144} y2={212} stroke="#34D399" strokeWidth={3.2} />
-              {/* Front solid wedge to H3 */}
-              <polygon points="252,165 316,238 332,223" fill="#34D399" fillOpacity={0.9} />
-
-              {/* Sigma labels */}
-              <text x={260} y={128} fill="#6EE7B7" fontSize={11} fontWeight={700}>σ</text>
-              <text x={196} y={199} fill="#6EE7B7" fontSize={11} fontWeight={700}>σ</text>
-              <text x={294} y={214} fill="#052E16" fontSize={11} fontWeight={800}>σ</text>
-
-              {/* Atoms */}
-              <AtomSphere cx={340} cy={176} r={13} label="H" fill="#CBD5E1" stroke="#64748B" textColor="#0B0D12" fontSize={10} />
-              <AtomSphere cx={248} cy={160} r={20} label="C" fill="#1E293B" stroke="#34D399" fontSize={13} />
-              <AtomSphere cx={248} cy={66} r={14} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={11} />
-              <AtomSphere cx={142} cy={212} r={14} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={11} />
-              <AtomSphere cx={326} cy={232} r={16} label="H" fill="#F8FAFC" stroke="#34D399" textColor="#0B0D12" fontSize={11.5} />
-
-              <text x={28} y={266} fill="#8A93A6" fontSize={10.5}>
-                Cunha cheia = saindo do plano (frente) · Tracejada = entrando no plano (trás)
+              {/* Carbono central */}
+              <circle cx="0" cy="0" r="22" fill="#1E293B" stroke="#10B981" strokeWidth="2.5" />
+              <text x="0" y="5" textAnchor="middle" fill="#F2F4F8" fontSize="16" fontWeight="800">
+                C
               </text>
+
+              {/* Hidrogênios */}
+              {[
+                { x: 0, y: -96, tag: "plano" },
+                { x: -96, y: 46, tag: "plano" },
+                { x: 86, y: 58, tag: "frente" },
+                { x: 70, y: -22, tag: "fundo" },
+              ].map((h, idx) => (
+                <g key={idx}>
+                  <circle
+                    cx={h.x}
+                    cy={h.y}
+                    r={h.tag === "fundo" ? 13 : 16}
+                    fill="#171B24"
+                    stroke={h.tag === "frente" ? "#A7F3D0" : "#94A3B8"}
+                    strokeWidth="2"
+                    opacity={h.tag === "fundo" ? 0.8 : 1}
+                  />
+                  <text
+                    x={h.x}
+                    y={h.y + 4.5}
+                    textAnchor="middle"
+                    fill="#F2F4F8"
+                    fontSize={h.tag === "fundo" ? "11" : "13"}
+                    fontWeight="700"
+                  >
+                    H
+                  </text>
+                </g>
+              ))}
             </g>
           )}
 
-          {/* === MODE sp2: ETENO === */}
+          {/* MODO sp²: C2H4 Trigonal Plana + Nuvem π */}
           {mode === "sp2" && (
-            <g>
-              <text x={28} y={36} fill="#C4B5FD" fontSize={13.5} fontWeight={700}>
-                Eteno (C₂H₄) — Trigonal Plana + Nuvem π
-              </text>
-              <text x={28} y={53} fill="#8A93A6" fontSize={11}>
-                Cada carbono faz 3 ligações σ no plano (120°) e 1 ligação π perpendicular
-              </text>
+            <g transform="translate(274, 180)">
+              {/* Nuvens π acima e abaixo do plano */}
+              <ellipse cx="0" cy="-54" rx="96" ry="26" fill={`url(#${uid}-pi-violet)`} stroke="#A78BFA" strokeWidth="1.5" strokeDasharray="4 3" />
+              <ellipse cx="0" cy="54" rx="96" ry="26" fill={`url(#${uid}-pi-violet)`} stroke="#A78BFA" strokeWidth="1.5" strokeDasharray="4 3" />
 
-              {/* Molecular horizontal tilted plane */}
-              <polygon
-                points="68,178 160,126 436,126 350,178"
-                fill="#10B981"
-                fillOpacity={0.07}
-                stroke="#34D399"
-                strokeOpacity={0.35}
-                strokeDasharray="5 3"
-              />
-              <text x={358} y={139} fill="#6EE7B7" fontSize={9.5} fontWeight={600}>
-                Plano trigonal (σ)
+              {/* Orbitais p puros verticais */}
+              <ellipse cx="-62" cy="-38" rx="14" ry="34" fill="rgba(167,139,250,0.22)" stroke="#A78BFA" strokeWidth="1.3" />
+              <ellipse cx="-62" cy="38" rx="14" ry="34" fill="rgba(167,139,250,0.22)" stroke="#A78BFA" strokeWidth="1.3" />
+              <ellipse cx="62" cy="-38" rx="14" ry="34" fill="rgba(167,139,250,0.22)" stroke="#A78BFA" strokeWidth="1.3" />
+              <ellipse cx="62" cy="38" rx="14" ry="34" fill="rgba(167,139,250,0.22)" stroke="#A78BFA" strokeWidth="1.3" />
+
+              {/* Ligação σ central (frontal) */}
+              <line x1="-62" y1="0" x2="62" y2="0" stroke="#10B981" strokeWidth="5" />
+              <rect x="-22" y="-11" width="44" height="22" rx="11" fill="#064E3B" stroke="#10B981" />
+              <text x="0" y="4" textAnchor="middle" fill="#A7F3D0" fontSize="11.5" fontWeight="800">
+                1 σ
               </text>
 
-              {/* Top & Bottom Pi clouds (translucent purple bridges) */}
-              <path
-                d="M 190 120 C 190 66, 314 66, 314 120 C 282 114, 222 114, 190 120 Z"
-                fill={`url(#pi-purple-${uid})`}
-                stroke="#A78BFA"
-                strokeWidth={1.6}
-                opacity={pulse}
-              />
-              <path
-                d="M 190 184 C 190 238, 314 238, 314 184 C 282 190, 222 190, 190 184 Z"
-                fill={`url(#pi-purple-${uid})`}
-                stroke="#A78BFA"
-                strokeWidth={1.6}
-                opacity={pulse}
-              />
-
-              {/* Unhybridized p orbital vertical lobes */}
-              <ellipse cx={202} cy={112} rx={12} ry={28} fill="#8B5CF6" fillOpacity={0.22} stroke="#C4B5FD" strokeDasharray="3 2" />
-              <ellipse cx={202} cy={192} rx={12} ry={28} fill="#8B5CF6" fillOpacity={0.22} stroke="#C4B5FD" strokeDasharray="3 2" />
-              <ellipse cx={302} cy={112} rx={12} ry={28} fill="#8B5CF6" fillOpacity={0.22} stroke="#C4B5FD" strokeDasharray="3 2" />
-              <ellipse cx={302} cy={192} rx={12} ry={28} fill="#8B5CF6" fillOpacity={0.22} stroke="#C4B5FD" strokeDasharray="3 2" />
-
-              {/* Pi cloud labels */}
-              <text x={252} y={92} textAnchor="middle" fill="#EDE9FE" fontSize={12} fontWeight={800}>
-                Nuvem π (½ acima)
+              {/* Rótulos nuvem π */}
+              <text x="0" y="-86" textAnchor="middle" fill="#DDD6FE" fontSize="11.5" fontWeight="700">
+                Nuvem π (sobreposição lateral de p puros) · Trava o giro!
               </text>
-              <text x={252} y={217} textAnchor="middle" fill="#EDE9FE" fontSize={12} fontWeight={800}>
-                Nuvem π (½ abaixo)
+              <text x="0" y="-50" textAnchor="middle" fill="#DDD6FE" fontSize="12" fontWeight="800">
+                π (acima)
+              </text>
+              <text x="0" y="59" textAnchor="middle" fill="#DDD6FE" fontSize="12" fontWeight="800">
+                π (abaixo)
               </text>
 
-              {/* Sigma C-C & C-H bonds */}
-              <line x1={202} y1={152} x2={302} y2={152} stroke="#34D399" strokeWidth={4.5} strokeLinecap="round" />
-              <text x={252} y={145} textAnchor="middle" fill="#A7F3D0" fontSize={11} fontWeight={800}>
-                σ (sp²–sp²)
-              </text>
-
-              <g stroke="#34D399" strokeWidth={2.8} strokeLinecap="round">
-                <line x1={202} y1={152} x2={136} y2={132} />
-                <line x1={202} y1={152} x2={122} y2={176} />
-                <line x1={302} y1={152} x2={372} y2={132} />
-                <line x1={302} y1={152} x2={382} y2={176} />
+              {/* Ligações C-H (120°) */}
+              <g stroke="#34D399" strokeWidth="3.5" strokeLinecap="round">
+                <line x1="-62" y1="0" x2="-132" y2="-56" />
+                <line x1="-62" y1="0" x2="-132" y2="56" />
+                <line x1="62" y1="0" x2="132" y2="-56" />
+                <line x1="62" y1="0" x2="132" y2="56" />
               </g>
 
-              {/* 120° angle arc */}
-              <path d="M 164 140 A 38 38 0 0 0 159 166" fill="none" stroke="#FBBF24" strokeWidth={2} />
-              <text x={135} y={156} textAnchor="end" fill="#FDE68A" fontSize={12} fontWeight={800}>
+              {/* Arco 120° */}
+              <path
+                d="M -94,-26 A 40,40 0 0,0 -94,26"
+                fill="none"
+                stroke="#F59E0B"
+                strokeWidth="2.2"
+              />
+              <text x="-136" y="4" textAnchor="middle" fill="#FDE68A" fontSize="12.5" fontWeight="800">
                 120°
               </text>
 
-              {/* Atoms */}
-              <AtomSphere cx={202} cy={152} r={18} label="C" fill="#1E293B" stroke="#C4B5FD" fontSize={12.5} />
-              <AtomSphere cx={302} cy={152} r={18} label="C" fill="#1E293B" stroke="#C4B5FD" fontSize={12.5} />
-              <AtomSphere cx={134} cy={131} r={13} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10.5} />
-              <AtomSphere cx={120} cy={176} r={14} label="H" fill="#F8FAFC" stroke="#34D399" textColor="#0B0D12" fontSize={11} />
-              <AtomSphere cx={374} cy={131} r={13} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={10.5} />
-              <AtomSphere cx={384} cy={176} r={14} label="H" fill="#F8FAFC" stroke="#34D399" textColor="#0B0D12" fontSize={11} />
+              {/* Carbonos sp² */}
+              {[-62, 62].map((cx) => (
+                <g key={cx}>
+                  <circle cx={cx} cy="0" r="20" fill="#1E293B" stroke="#A78BFA" strokeWidth="2.4" />
+                  <text x={cx} y="5" textAnchor="middle" fill="#F2F4F8" fontSize="15" fontWeight="800">
+                    C
+                  </text>
+                </g>
+              ))}
 
-              <rect x={28} y={244} width={452} height={26} rx={8} fill="#4C1D95" fillOpacity={0.35} stroke="#A78BFA" strokeOpacity={0.5} />
-              <text x={254} y={257.5} textAnchor="middle" dominantBaseline="central" fill="#EDE9FE" fontSize={11} fontWeight={600}>
-                Trava de rotação: girar a dupla romperia a sobreposição lateral da nuvem π!
-              </text>
+              {/* Hidrogênios */}
+              {[
+                { x: -136, y: -58 },
+                { x: -136, y: 58 },
+                { x: 136, y: -58 },
+                { x: 136, y: 58 },
+              ].map((h, i) => (
+                <g key={i}>
+                  <circle cx={h.x} cy={h.y} r="15" fill="#171B24" stroke="#94A3B8" strokeWidth="2" />
+                  <text x={h.x} y={h.y + 4.5} textAnchor="middle" fill="#F2F4F8" fontSize="12.5" fontWeight="700">
+                    H
+                  </text>
+                </g>
+              ))}
             </g>
           )}
 
-          {/* === MODE sp: ETINO === */}
+          {/* MODO sp: C2H2 Linear + 2 Nuvens π */}
           {mode === "sp" && (
-            <g>
-              <text x={28} y={36} fill="#38BDF8" fontSize={13.5} fontWeight={700}>
-                Etino / Acetileno (C₂H₂) — Linear com 2 Nuvens π
-              </text>
-              <text x={28} y={53} fill="#8A93A6" fontSize={11}>
-                1 ligação σ central + 2 ligações π perpendiculares (π₁ vertical e π₂ frente/trás)
-              </text>
+            <g transform="translate(274, 180)">
+              {/* Nuvem π1 vertical (violeta) */}
+              <ellipse cx="0" cy="-50" rx="82" ry="22" fill={`url(#${uid}-pi-violet)`} stroke="#A78BFA" strokeWidth="1.5" strokeDasharray="4 3" />
+              <ellipse cx="0" cy="50" rx="82" ry="22" fill={`url(#${uid}-pi-violet)`} stroke="#A78BFA" strokeWidth="1.5" strokeDasharray="4 3" />
 
-              {/* Pi_2 perpendicular (front/back cyan cloud) */}
+              {/* Nuvem π2 horizontal / frontal-traseira (azul-celeste em perspectiva) */}
               <ellipse
-                cx={252}
-                cy={152}
-                rx={76}
-                ry={34}
-                fill={`url(#pi-cyan-${uid})`}
+                cx="0"
+                cy="-18"
+                rx="78"
+                ry="15"
+                fill={`url(#${uid}-pi-sky)`}
                 stroke="#38BDF8"
-                strokeWidth={1.6}
-                strokeDasharray="6 3"
-                opacity={pulse}
+                strokeWidth="1.4"
+                strokeDasharray="4 3"
+              />
+              <ellipse
+                cx="0"
+                cy="18"
+                rx="78"
+                ry="15"
+                fill={`url(#${uid}-pi-sky)`}
+                stroke="#38BDF8"
+                strokeWidth="1.4"
+                strokeDasharray="4 3"
               />
 
-              {/* Pi_1 vertical (top/bottom purple clouds) */}
+              {/* Eixo linear H—C≡C—H */}
+              <line x1="-168" y1="0" x2="168" y2="0" stroke="#10B981" strokeWidth="4.5" />
+
+              {/* Rótulos π1, π2 e σ */}
+              <text x="0" y="-82" textAnchor="middle" fill="#DDD6FE" fontSize="11.5" fontWeight="700">
+                2 nuvens π perpendiculares (π₁ vertical + π₂ horizontal)
+              </text>
+              <text x="0" y="-46" textAnchor="middle" fill="#DDD6FE" fontSize="11" fontWeight="800">
+                π₁ (eixo y)
+              </text>
+              <text x="0" y="54" textAnchor="middle" fill="#DDD6FE" fontSize="11" fontWeight="800">
+                π₁
+              </text>
+              <text x="0" y="-14" textAnchor="middle" fill="#BAE6FD" fontSize="10.5" fontWeight="800">
+                π₂ (eixo z)
+              </text>
+
+              <rect x="-24" y="-10" width="48" height="20" rx="10" fill="#064E3B" stroke="#10B981" />
+              <text x="0" y="4" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="800">
+                1 σ
+              </text>
+
+              {/* Arco 180° */}
               <path
-                d="M 196 126 C 196 72, 308 72, 308 126 C 278 120, 226 120, 196 126 Z"
-                fill={`url(#pi-purple-${uid})`}
-                stroke="#A78BFA"
-                strokeWidth={1.6}
-                opacity={pulse}
+                d="M -112,26 A 48,24 0 0,0 -24,26"
+                fill="none"
+                stroke="#F59E0B"
+                strokeWidth="2"
               />
-              <path
-                d="M 196 178 C 196 232, 308 232, 308 178 C 278 184, 226 184, 196 178 Z"
-                fill={`url(#pi-purple-${uid})`}
-                stroke="#A78BFA"
-                strokeWidth={1.6}
-                opacity={pulse}
-              />
-
-              {/* Labels for the two perpendicular pi clouds */}
-              <text x={252} y={96} textAnchor="middle" fill="#EDE9FE" fontSize={11.5} fontWeight={800}>
-                Nuvem π₁ (eixo vertical)
-              </text>
-              <text x={252} y={214} textAnchor="middle" fill="#EDE9FE" fontSize={11.5} fontWeight={800}>
-                Nuvem π₁ (abaixo)
-              </text>
-              <text x={352} y={118} fill="#BAE6FD" fontSize={10.5} fontWeight={700}>
-                Nuvem π₂ (90° frente/trás)
-              </text>
-              <line x1={322} y1={134} x2={348} y2={122} stroke="#38BDF8" strokeWidth={1.2} />
-
-              {/* Linear sigma backbone H - C - C - H */}
-              <line x1={96} y1={152} x2={408} y2={152} stroke="#34D399" strokeWidth={4.2} strokeLinecap="round" />
-              <text x={252} y={145} textAnchor="middle" fill="#A7F3D0" fontSize={10.5} fontWeight={800}>
-                σ (sp–sp)
-              </text>
-              <text x={148} y={144} textAnchor="middle" fill="#A7F3D0" fontSize={10} fontWeight={700}>σ</text>
-              <text x={356} y={144} textAnchor="middle" fill="#A7F3D0" fontSize={10} fontWeight={700}>σ</text>
-
-              {/* 180° angle arc */}
-              <path d="M 164 152 A 34 34 0 0 1 232 152" fill="none" stroke="#FBBF24" strokeWidth={1.8} strokeDasharray="3 2" />
-              <text x={152} y={192} textAnchor="middle" fill="#FDE68A" fontSize={12.5} fontWeight={800}>
+              <text x="-112" y="54" textAnchor="middle" fill="#FDE68A" fontSize="12.5" fontWeight="800">
                 180° (Linear)
               </text>
 
-              {/* Atoms */}
-              <AtomSphere cx={96} cy={152} r={14} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={11} />
-              <AtomSphere cx={198} cy={152} r={18} label="C" fill="#1E293B" stroke="#38BDF8" fontSize={12.5} />
-              <AtomSphere cx={306} cy={152} r={18} label="C" fill="#1E293B" stroke="#38BDF8" fontSize={12.5} />
-              <AtomSphere cx={408} cy={152} r={14} label="H" fill="#E2E8F0" stroke="#94A3B8" textColor="#0B0D12" fontSize={11} />
+              {/* Carbonos sp */}
+              {[-56, 56].map((cx) => (
+                <g key={cx}>
+                  <circle cx={cx} cy="0" r="20" fill="#1E293B" stroke="#38BDF8" strokeWidth="2.4" />
+                  <text x={cx} y="5" textAnchor="middle" fill="#F2F4F8" fontSize="15" fontWeight="800">
+                    C
+                  </text>
+                </g>
+              ))}
 
-              <rect x={28} y={244} width={452} height={26} rx={8} fill="#0C4A6E" fillOpacity={0.35} stroke="#38BDF8" strokeOpacity={0.5} />
-              <text x={254} y={257.5} textAnchor="middle" dominantBaseline="central" fill="#BAE6FD" fontSize={11} fontWeight={600}>
-                Tripla C≡C = 1 ligação σ + 2 ligações π → ligação mais curta (120 pm) e mais energética!
-              </text>
+              {/* Hidrogênios */}
+              {[-168, 168].map((hx) => (
+                <g key={hx}>
+                  <circle cx={hx} cy="0" r="15" fill="#171B24" stroke="#94A3B8" strokeWidth="2" />
+                  <text x={hx} y="4.5" textAnchor="middle" fill="#F2F4F8" fontSize="12.5" fontWeight="700">
+                    H
+                  </text>
+                </g>
+              ))}
             </g>
           )}
 
-          {/* RIGHT TELEMETRY CARD */}
-          <rect x={510} y={12} width={238} height={268} rx={14} fill="#12151C" stroke="#262B36" />
-          <text x={526} y={36} fill="#8A93A6" fontSize={10.5} fontWeight={700}>
-            FICHA DO CARBONO {spec.badge.toUpperCase()}
+          {/* Painel Direito: Diagrama de Caixas dos Orbitais Hibridizados */}
+          <rect x="548" y="14" width="258" height="302" rx="16" fill="#12151C" stroke="#262B36" />
+          <text x="566" y="42" fill="#F2F4F8" fontSize="13.5" fontWeight="700">
+            Camada de Valência (C)
+          </text>
+          <text x="566" y="60" fill="#8A93A6" fontSize="11">
+            Estado hibridizado (4 elétrons desemparelhados)
           </text>
 
-          {/* Metrics rows */}
-          <g>
-            <rect x={524} y={48} width={210} height={36} rx={8} fill="#171B24" stroke="#262B36" />
-            <text x={534} y={62} fill="#8A93A6" fontSize={9.5}>Geometria / Ângulo</text>
-            <text x={534} y={77} fill="#F2F4F8" fontSize={12} fontWeight={700}>
-              {spec.geometry} ({spec.angle})
-            </text>
-
-            <rect x={524} y={91} width={210} height={36} rx={8} fill="#171B24" stroke="#262B36" />
-            <text x={534} y={105} fill="#8A93A6" fontSize={9.5}>Ligações por carbono</text>
-            <text x={534} y={120} fill={spec.accent} fontSize={12} fontWeight={700}>
-              {spec.bondType}
-            </text>
-
-            <rect x={524} y={134} width={210} height={36} rx={8} fill="#171B24" stroke="#262B36" />
-            <text x={534} y={148} fill="#8A93A6" fontSize={9.5}>Caráter s / Rotação</text>
-            <text x={534} y={163} fill="#F2F4F8" fontSize={11} fontWeight={600}>
-              {spec.sCharacter}
-            </text>
-          </g>
-
-          {/* Bond length comparison bars */}
-          <text x={526} y={191} fill="#8A93A6" fontSize={10} fontWeight={700}>
-            COMPRIMENTO C—C (pm)
+          {/* Caixas de orbitais híbridos */}
+          <text x="566" y="96" fill="#A7F3D0" fontSize="11.5" fontWeight="700">
+            Orbitais Híbridos (fazem ligações σ):
           </text>
-          {[
-            { id: "sp3" as HybridKey, label: "C—C (sp³)", pm: 154, w: 154, color: "#34D399" },
-            { id: "sp2" as HybridKey, label: "C=C (sp²)", pm: 134, w: 134, color: "#A78BFA" },
-            { id: "sp" as HybridKey, label: "C≡C (sp)", pm: 120, w: 120, color: "#38BDF8" },
-          ].map((bar, idx) => {
-            const y = 200 + idx * 24;
-            const active = bar.id === mode;
+          {Array.from({ length: mode === "sp3" ? 4 : mode === "sp2" ? 3 : 2 }).map((_, i) => {
+            const x = 566 + i * 56;
             return (
-              <g key={bar.id}>
-                <text x={526} y={y + 12} fill={active ? "#F2F4F8" : "#8A93A6"} fontSize={10} fontWeight={active ? 700 : 500}>
-                  {bar.label}
-                </text>
-                <rect x={586} y={y + 3} width={118} height={11} rx={5.5} fill="#0B0D12" stroke="#262B36" />
+              <g key={`hyb-${i}`}>
                 <rect
-                  x={586}
-                  y={y + 3}
-                  width={(bar.w / 160) * 118}
-                  height={11}
-                  rx={5.5}
-                  fill={bar.color}
-                  fillOpacity={active ? 0.95 : 0.35}
+                  x={x}
+                  y="106"
+                  width="46"
+                  height="46"
+                  rx="8"
+                  fill="rgba(16,185,129,0.14)"
+                  stroke="#10B981"
+                  strokeWidth="1.8"
                 />
-                <text x={734} y={y + 12} textAnchor="end" fill={active ? bar.color : "#8A93A6"} fontSize={10} fontWeight={700}>
-                  {bar.pm}
+                <text x={x + 23} y="136" textAnchor="middle" fill="#A7F3D0" fontSize="22" fontWeight="700">
+                  ↑
+                </text>
+                <text x={x + 23} y="167" textAnchor="middle" fill="#A7AFBF" fontSize="10.5" fontWeight="600">
+                  {spec.label}
                 </text>
               </g>
             );
           })}
+
+          {/* Caixas de orbitais p puros */}
+          <text x="566" y="200" fill="#DDD6FE" fontSize="11.5" fontWeight="700">
+            Orbitais p puros (fazem ligações π):
+          </text>
+          {mode === "sp3" ? (
+            <g>
+              <rect x="566" y="210" width="222" height="44" rx="8" fill="#171B24" stroke="#262B36" strokeDasharray="4 3" />
+              <text x="677" y="236" textAnchor="middle" fill="#8A93A6" fontSize="11.5">
+                Nenhum orbital p puro (0 ligações π)
+              </text>
+            </g>
+          ) : (
+            Array.from({ length: mode === "sp2" ? 1 : 2 }).map((_, i) => {
+              const x = 566 + i * 64;
+              return (
+                <g key={`pure-${i}`}>
+                  <rect
+                    x={x}
+                    y="210"
+                    width="50"
+                    height="46"
+                    rx="8"
+                    fill="rgba(167,139,250,0.16)"
+                    stroke="#A78BFA"
+                    strokeWidth="1.8"
+                  />
+                  <text x={x + 25} y="240" textAnchor="middle" fill="#DDD6FE" fontSize="22" fontWeight="700">
+                    ↑
+                  </text>
+                  <text x={x + 25} y="271" textAnchor="middle" fill="#DDD6FE" fontSize="10.5" fontWeight="600">
+                    2p {i === 0 ? "(π₁)" : "(π₂)"}
+                  </text>
+                </g>
+              );
+            })
+          )}
+
+          {/* Resumo da fórmula de mistura */}
+          <rect x="566" y="280" width="222" height="24" rx="8" fill="#171B24" stroke="#262B36" />
+          <text x="677" y="296" textAnchor="middle" fill="#FDE68A" fontSize="10.5" fontWeight="600">
+            {spec.orbitalsText}
+          </text>
         </svg>
       </div>
 
-      {/* Summary Footer */}
-      <div className="mt-3 rounded-xl border border-line bg-surface-2/70 px-3.5 py-2.5 text-xs sm:text-sm text-text-soft leading-relaxed">
-        <strong style={{ color: spec.accent }}>{spec.badge} ({spec.example}):</strong> {spec.summary}
+      {/* Grade de Propriedades */}
+      <div className="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+        <div className="rounded-xl border border-line bg-surface-2 px-3 py-2.5">
+          <div className="text-text-muted uppercase tracking-wider text-[10px] font-semibold">
+            Ligações no Carbono
+          </div>
+          <div className="mt-1 font-semibold text-text">{spec.bondsText}</div>
+        </div>
+        <div className="rounded-xl border border-line bg-surface-2 px-3 py-2.5">
+          <div className="text-text-muted uppercase tracking-wider text-[10px] font-semibold">
+            Comprimento da Ligação
+          </div>
+          <div className="mt-1 font-semibold text-text">{spec.bondLength}</div>
+        </div>
+        <div className="rounded-xl border border-line bg-surface-2 px-3 py-2.5">
+          <div className="text-text-muted uppercase tracking-wider text-[10px] font-semibold">
+            Liberdade de Rotação
+          </div>
+          <div className="mt-1 font-semibold text-text">{spec.rotation}</div>
+        </div>
       </div>
+
+      <p className="mt-3 text-xs sm:text-sm text-text-soft leading-relaxed">
+        <strong style={{ color: spec.accentSoft }}>Por que isso importa:</strong> {spec.summary}
+      </p>
     </section>
   );
 }
@@ -1693,181 +1856,211 @@ export function CarbonHybridizationInlineVisual({ className }: InlineVisualProps
 
 type PerturbationKey = "inicial" | "n2" | "pressao" | "temperatura" | "catalisador";
 
-type PerturbationSpec = {
+interface PerturbationSpec {
   id: PerturbationKey;
   label: string;
-  shiftLabel: string;
-  shiftColor: string;
-  tiltDeg: number;
-  vForwardWidth: number;
-  vReverseWidth: number;
-  speedMultiplier: number;
-  nh3Effect: string;
-  kcEffect: string;
+  shiftTitle: string;
+  shiftDirection: "none" | "right" | "left";
+  beamTiltDeg: number; // positivo = inclina para direita (mais NH3)
+  vForwardSpeed: number;
+  vReverseSpeed: number;
+  kcStatus: string;
+  nh3Yield: string;
+  accentHex: string;
+  accentSoft: string;
   explanation: string;
-};
+}
 
 const PERTURBATIONS: Record<PerturbationKey, PerturbationSpec> = {
   inicial: {
     id: "inicial",
     label: "Equilíbrio Inicial",
-    shiftLabel: "Equilíbrio Dinâmico (v_dir = v_inv)",
-    shiftColor: "#34D399",
-    tiltDeg: 0,
-    vForwardWidth: 3.2,
-    vReverseWidth: 3.2,
-    speedMultiplier: 1,
-    nh3Effect: "Constante",
-    kcEffect: "Constante",
+    shiftTitle: "Equilíbrio Dinâmico (v₁ = v₂)",
+    shiftDirection: "none",
+    beamTiltDeg: 0,
+    vForwardSpeed: 1,
+    vReverseSpeed: 1,
+    kcStatus: "Constante",
+    nh3Yield: "Estável",
+    accentHex: "#10B981",
+    accentSoft: "#A7F3D0",
     explanation:
-      "No equilíbrio químico, as reações direta e inversa não param — elas continuam ocorrendo na mesma velocidade (v_direta = v_inversa), mantendo constantes as concentrações de N₂, H₂ e NH₃.",
+      "As reações direta e inversa continuam ocorrendo sem parar, porém com velocidades iguais (v₁ = v₂). Por isso as concentrações de N₂, H₂ e NH₃ permanecem constantes.",
   },
   n2: {
     id: "n2",
     label: "+ Concentração de N₂",
-    shiftLabel: "Desloca → Direita (Produtos)",
-    shiftColor: "#34D399",
-    tiltDeg: 7,
-    vForwardWidth: 6.2,
-    vReverseWidth: 2.2,
-    speedMultiplier: 1.35,
-    nh3Effect: "↑ Aumenta [NH₃]",
-    kcEffect: "Inalterado (T fixa)",
+    shiftTitle: "Desloca para a DIREITA (→ NH₃)",
+    shiftDirection: "right",
+    beamTiltDeg: 9,
+    vForwardSpeed: 2.1,
+    vReverseSpeed: 0.85,
+    kcStatus: "Não muda",
+    nh3Yield: "Aumenta ↑",
+    accentHex: "#38BDF8",
+    accentSoft: "#BAE6FD",
     explanation:
-      "Ao injetar mais N₂ (reagente), o sistema reage consumindo o excesso de N₂ e H₂: a velocidade direta dispara temporariamente, deslocando o equilíbrio para a direita e produzindo mais amônia (NH₃).",
+      "Ao injetar mais N₂, o sistema reage consumindo o excesso de reagente (v₁ > v₂) até atingir novo equilíbrio com mais NH₃ e menos H₂. Como a temperatura não mudou, Kc permanece igual.",
   },
   pressao: {
     id: "pressao",
     label: "↑ Pressão (↓ Volume)",
-    shiftLabel: "Desloca → Direita (4 mols → 2 mols)",
-    shiftColor: "#38BDF8",
-    tiltDeg: 7.5,
-    vForwardWidth: 6.2,
-    vReverseWidth: 2.2,
-    speedMultiplier: 1.4,
-    nh3Effect: "↑ Aumenta [NH₃]",
-    kcEffect: "Inalterado (T fixa)",
+    shiftTitle: "Desloca para a DIREITA (4 mol → 2 mol)",
+    shiftDirection: "right",
+    beamTiltDeg: 10,
+    vForwardSpeed: 2.2,
+    vReverseSpeed: 0.8,
+    kcStatus: "Não muda",
+    nh3Yield: "Aumenta ↑",
+    accentHex: "#10B981",
+    accentSoft: "#A7F3D0",
     explanation:
-      "Aumentar a pressão (comprimir o volume) desloca o equilíbrio para o lado de menor número de mols gasosos. Como 1 N₂ + 3 H₂ somam 4 mols de gás e 2 NH₃ somam apenas 2 mols, o equilíbrio desloca-se para a direita!",
+      "Aumentar a pressão empurra o equilíbrio para o lado com MENOR número de mols de gás (menor volume): 1 N₂ + 3 H₂ = 4 mols nos reagentes contra apenas 2 mols de NH₃ nos produtos!",
   },
   temperatura: {
     id: "temperatura",
-    label: "↑ Temperatura (Aquecer)",
-    shiftLabel: "Desloca ← Esquerda (Endotérmica)",
-    shiftColor: "#FBBF24",
-    tiltDeg: -7.5,
-    vForwardWidth: 2.2,
-    vReverseWidth: 6.2,
-    speedMultiplier: 1.5,
-    nh3Effect: "↓ Diminui [NH₃]",
-    kcEffect: "↓ K_c diminui!",
+    label: "↑ Temperatura (+ Calor)",
+    shiftTitle: "Desloca para a ESQUERDA (← Endotérmica)",
+    shiftDirection: "left",
+    beamTiltDeg: -10,
+    vForwardSpeed: 0.75,
+    vReverseSpeed: 2.15,
+    kcStatus: "DIMINUI ↓",
+    nh3Yield: "Diminui ↓",
+    accentHex: "#F87171",
+    accentSoft: "#FECACA",
     explanation:
-      "A síntese da amônia é exotérmica (ΔH = −92 kJ/mol, libera calor nos produtos). Aquecer o sistema favorece a absorção desse calor, ou seja, o sentido endotérmico (← esquerda), decompondo NH₃ e diminuindo o valor de K_c.",
+      "Como ΔH = −92 kJ/mol, a reação direta libera calor (exotérmica) e a inversa absorve calor (endotérmica). Aquecer favorece o sentido endotérmico (esquerda) e é o ÚNICO fator que altera o valor de Kc!",
   },
   catalisador: {
     id: "catalisador",
     label: "Adicionar Catalisador",
-    shiftLabel: "NÃO desloca o equilíbrio!",
-    shiftColor: "#A78BFA",
-    tiltDeg: 0,
-    vForwardWidth: 5.4,
-    vReverseWidth: 5.4,
-    speedMultiplier: 2.3,
-    nh3Effect: "Inalterado (atinge mais rápido)",
-    kcEffect: "Inalterado",
+    shiftTitle: "NÃO desloca o equilíbrio! (v₁↑ = v₂↑)",
+    shiftDirection: "none",
+    beamTiltDeg: 0,
+    vForwardSpeed: 2.4,
+    vReverseSpeed: 2.4,
+    kcStatus: "Não muda",
+    nh3Yield: "Igual (mais rápido)",
+    accentHex: "#F59E0B",
+    accentSoft: "#FDE68A",
     explanation:
-      "Pegadinha clássica do ENEM! O catalisador (como Fe poroso no processo Haber-Bosch) reduz a energia de ativação (Eₐ) igualmente para a reação direta e para a inversa. Ele acelera ambos os sentidos na mesma proporção — não altera o rendimento final nem desloca o equilíbrio!",
+      "Pegadinha clássica do ENEM: o catalisador diminui a energia de ativação (Ea) igualmente para os dois sentidos. Logo, v₁ e v₂ aumentam na mesma proporção — o equilíbrio chega mais cedo, mas NÃO muda de posição nem gera mais NH₃!",
   },
 };
 
-export function LeChatelierInlineVisual({ className }: InlineVisualProps): ReactNode {
+export function LeChatelierInlineVisual({
+  className,
+}: InlineVisualProps): ReactNode {
   const uid = useId().replace(/:/g, "");
   const reducedMotion = usePrefersReducedMotion();
-  const [perturbation, setPerturbation] = useState<PerturbationKey>("inicial");
-  const [playing, setPlaying] = useState(true);
+  const [stateKey, setStateKey] = useState<PerturbationKey>("inicial");
+  const [isPlaying, setIsPlaying] = useState(true);
+  const [userToggledPlay, setUserToggledPlay] = useState(false);
 
-  const spec = PERTURBATIONS[perturbation];
-  const animateActive = playing && !reducedMotion;
-  const phase = useAnimationPhase(animateActive, Math.round(2800 / spec.speedMultiplier));
+  const effectivePlaying = userToggledPlay ? isPlaying : !reducedMotion;
+  const t = useAnimationClock(effectivePlaying);
+  const spec = PERTURBATIONS[stateKey];
 
-  const forwardDotX = 324 + phase * 112;
-  const reverseDotX = 436 - phase * 112;
-  const bob = animateActive ? Math.sin(phase * Math.PI * 2) * 3.5 : 0;
-  const isCompressed = perturbation === "pressao";
-  const isHeated = perturbation === "temperatura";
+  // Oscilação sutil da balança apenas quando em movimento
+  const microOsc = effectivePlaying ? Math.sin(t * 2.2) * 1.1 : 0;
+  const tilt = spec.beamTiltDeg + microOsc;
+
+  // Partículas animadas nas setas direta (topo) e inversa (baixo)
+  const forwardDots = [0, 0.33, 0.66].map((offset) => {
+    const phase = ((effectivePlaying ? t * 0.42 * spec.vForwardSpeed : 0.25) + offset) % 1;
+    return 338 + phase * 144;
+  });
+  const reverseDots = [0, 0.33, 0.66].map((offset) => {
+    const phase = ((effectivePlaying ? t * 0.42 * spec.vReverseSpeed : 0.25) + offset) % 1;
+    return 482 - phase * 144;
+  });
+
+  // Quantidade visual de esferas nos pratos da balança
+  const reactantCount =
+    stateKey === "temperatura" ? 6 : stateKey === "n2" || stateKey === "pressao" ? 3 : 4;
+  const productCount =
+    stateKey === "n2" || stateKey === "pressao" ? 5 : stateKey === "temperatura" ? 2 : 3;
 
   return (
     <section
-      aria-label="Simulador interativo do Princípio de Le Chatelier na síntese da amônia"
-      className={`my-6 rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card ${className ?? ""}`}
+      className={cn(
+        "rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card my-6",
+        className,
+      )}
+      aria-label="Simulador Interativo de Equilíbrio Químico e Princípio de Le Chatelier"
     >
-      {/* Header */}
-      <div className="flex flex-wrap items-start justify-between gap-3">
+      {/* Cabeçalho */}
+      <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
         <div>
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-naturezas">
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-naturezas/30 bg-naturezas/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#A7F3D0]">
             <Scale className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Físico-Química · Equilíbrio Químico</span>
+            Físico-Química · Princípio de Le Chatelier
           </div>
-          <h3 className="mt-1 text-base sm:text-lg font-semibold text-text">
-            Princípio de Le Chatelier — Síntese da Amônia (Haber-Bosch)
+          <h3 className="mt-1.5 font-display text-lg sm:text-xl font-semibold text-text">
+            Simulador de Deslocamento de Equilíbrio
           </h3>
+          <p className="mt-0.5 text-sm text-text-soft font-mono">
+            N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g){" "}
+            <span className="ml-2 text-[#FECACA] font-sans font-semibold text-xs">
+              ΔH = −92 kJ/mol (Direta Exotérmica)
+            </span>
+          </p>
         </div>
 
         <button
           type="button"
-          onClick={() => setPlaying((p) => !p)}
-          aria-pressed={!playing}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-medium text-text-soft transition-colors hover:border-line-strong hover:text-text focus-visible:shadow-focus"
+          onClick={() => {
+            setUserToggledPlay(true);
+            setIsPlaying(!effectivePlaying);
+          }}
+          aria-pressed={effectivePlaying}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-semibold text-text-soft transition hover:border-line-strong hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
         >
-          {animateActive ? (
+          {effectivePlaying ? (
             <>
-              <Pause className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Pausar</span>
+              <Pause className="h-3.5 w-3.5 text-[#A7F3D0]" aria-hidden="true" />
+              Pausar
             </>
           ) : (
             <>
-              <Play className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Animar</span>
+              <Play className="h-3.5 w-3.5 text-[#A7F3D0]" aria-hidden="true" />
+              Animar
             </>
           )}
         </button>
       </div>
 
-      {/* Equation Banner */}
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface-2 px-3.5 py-2">
-        <div className="font-mono text-xs sm:text-sm font-semibold text-text">
-          N₂(g) + 3 H₂(g) <span className="text-emerald-300">⇌</span> 2 NH₃(g) + calor
-        </div>
-        <div className="flex flex-wrap items-center gap-2 text-[11px]">
-          <span className="rounded-md bg-amber-500/15 px-2 py-0.5 font-medium text-amber-200">
-            ΔH = −92 kJ/mol (Exotérmica)
-          </span>
-          <span className="rounded-md bg-sky-500/15 px-2 py-0.5 font-medium text-sky-200">
-            4 mols gás ⇌ 2 mols gás
-          </span>
-        </div>
-      </div>
-
-      {/* Perturbation Buttons */}
+      {/* Botões de Perturbação */}
       <div
         role="group"
         aria-label="Perturbações no equilíbrio químico"
-        className="mt-3 flex flex-wrap gap-2"
+        className="flex flex-wrap gap-2 mb-4"
       >
         {(Object.keys(PERTURBATIONS) as PerturbationKey[]).map((key) => {
           const item = PERTURBATIONS[key];
-          const active = perturbation === key;
+          const active = stateKey === key;
           return (
             <button
               key={key}
               type="button"
               aria-pressed={active}
-              onClick={() => setPerturbation(key)}
-              className={`rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors focus-visible:shadow-focus ${
+              onClick={() => setStateKey(key)}
+              className={cn(
+                "rounded-xl border px-3 py-2 text-xs sm:text-sm font-medium transition focus-visible:outline-none focus-visible:shadow-focus",
                 active
-                  ? "border-emerald-400/60 bg-emerald-500/15 text-emerald-200"
-                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
-              }`}
+                  ? "border-naturezas/60 bg-naturezas/15 text-text"
+                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text",
+              )}
+              style={
+                active
+                  ? {
+                      borderColor: `${item.accentHex}99`,
+                      backgroundColor: `${item.accentHex}22`,
+                      color: item.accentSoft,
+                    }
+                  : undefined
+              }
             >
               {item.label}
             </button>
@@ -1875,393 +2068,479 @@ export function LeChatelierInlineVisual({ className }: InlineVisualProps): React
         })}
       </div>
 
-      {/* SVG Simulation Stage */}
-      <div className="mt-4 overflow-hidden rounded-xl border border-line bg-bg p-2 sm:p-3">
+      {/* Palco SVG */}
+      <div className="rounded-xl border border-line bg-[#0B0D12] p-2 sm:p-3 overflow-hidden">
         <svg
-          viewBox="0 0 760 326"
-          className="h-auto w-full"
+          viewBox="0 0 820 345"
+          className="w-full h-auto block"
           role="img"
-          aria-label={`Simulação de Le Chatelier no estado ${spec.label}: ${spec.shiftLabel}`}
+          aria-label={`Simulação de Le Chatelier na síntese da amônia para o estado ${spec.label}: ${spec.shiftTitle}. Valor de Kc: ${spec.kcStatus}. Rendimento de NH3: ${spec.nh3Yield}.`}
         >
           <defs>
-            <marker id={`lc-dir-${uid}`} viewBox="0 0 10 10" refX={7} refY={5} markerWidth={5.5} markerHeight={5.5} orient="auto">
-              <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399" />
+            <marker
+              id={`${uid}-fwd`}
+              viewBox="0 0 10 10"
+              refX="7"
+              refY="5"
+              markerWidth="6"
+              markerHeight="6"
+              orient="auto"
+            >
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981" />
             </marker>
-            <marker id={`lc-inv-${uid}`} viewBox="0 0 10 10" refX={7} refY={5} markerWidth={5.5} markerHeight={5.5} orient="auto">
-              <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24" />
+            <marker
+              id={`${uid}-rev`}
+              viewBox="0 0 10 10"
+              refX="7"
+              refY="5"
+              markerWidth="6"
+              markerHeight="6"
+              orient="auto"
+            >
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B" />
             </marker>
           </defs>
 
-          {/* Status Banner */}
-          <rect
-            x={198}
-            y={10}
-            width={364}
-            height={28}
-            rx={14}
-            fill="#171B24"
-            stroke={spec.shiftColor}
-            strokeOpacity={0.7}
-          />
-          <text x={380} y={24.5} textAnchor="middle" dominantBaseline="central" fill={spec.shiftColor} fontSize={12.5} fontWeight={700}>
-            {spec.shiftLabel}
+          {/* Barra de Status Superior */}
+          <rect x="16" y="12" width="788" height="44" rx="12" fill="#12151C" stroke="#262B36" />
+          <text x="34" y="39" fill={spec.accentSoft} fontSize="14" fontWeight="800">
+            {spec.shiftTitle}
           </text>
+          <g transform="translate(520, 21)">
+            <rect width="124" height="26" rx="8" fill="#171B24" stroke="#262B36" />
+            <text x="62" y="17" textAnchor="middle" fill="#A7AFBF" fontSize="11" fontWeight="700">
+              Kc:{" "}
+              <tspan fill={stateKey === "temperatura" ? "#FECACA" : "#A7F3D0"}>
+                {spec.kcStatus}
+              </tspan>
+            </text>
+          </g>
+          <g transform="translate(654, 21)">
+            <rect width="136" height="26" rx="8" fill="#171B24" stroke="#262B36" />
+            <text x="68" y="17" textAnchor="middle" fill="#A7AFBF" fontSize="11" fontWeight="700">
+              NH₃:{" "}
+              <tspan fill={spec.accentSoft}>{spec.nh3Yield}</tspan>
+            </text>
+          </g>
 
-          {/* LEFT CHAMBER: REAGENTES (4 mols gás) */}
+          {/* Câmara Esquerda: Reagentes (N2 + 3 H2) */}
           <rect
-            x={28}
-            y={52}
-            width={272}
-            height={148}
-            rx={14}
+            x="24"
+            y="72"
+            width="286"
+            height="104"
+            rx="14"
             fill="#12151C"
-            stroke={perturbation === "n2" ? "#38BDF8" : "#262B36"}
-            strokeWidth={perturbation === "n2" ? 2 : 1.4}
+            stroke={
+              stateKey === "n2" || stateKey === "temperatura"
+                ? spec.accentHex
+                : "#262B36"
+            }
+            strokeWidth={stateKey === "n2" || stateKey === "temperatura" ? "2" : "1.2"}
           />
-          <text x={44} y={73} fill="#BAE6FD" fontSize={12.5} fontWeight={700}>
-            Reagentes: N₂ + 3 H₂
+          <text x="42" y="96" fill="#BAE6FD" fontSize="13.5" fontWeight="700">
+            REAGENTES: N₂ + 3 H₂
           </text>
-          <text x={286} y={73} textAnchor="end" fill="#8A93A6" fontSize={10.5} fontWeight={600}>
-            4 mols gás
+          <text x="42" y="114" fill="#8A93A6" fontSize="11">
+            4 mols de gás (maior volume) · Sentido ← Endotérmico
           </text>
-
-          {/* Compression Piston when ↑ Pressão */}
-          {isCompressed && (
-            <g>
-              <rect x={36} y={82} width={256} height={18} rx={4} fill="#38BDF8" fillOpacity={0.28} stroke="#38BDF8" />
-              <text x={164} y={91.5} textAnchor="middle" dominantBaseline="central" fill="#E0F2FE" fontSize={9.5} fontWeight={700}>
-                ↓ Êmbolo comprimindo (↑ Pressão) ↓
-              </text>
-            </g>
-          )}
-
-          {/* Reactant gas molecules */}
-          {/* N2 dumbbells (blue) */}
-          {[
-            { x: 78, y: isCompressed ? 132 : 118, extra: false },
-            { x: 162, y: isCompressed ? 168 : 162, extra: false },
-            ...(perturbation === "n2"
-              ? [
-                  { x: 122, y: 112, extra: true },
-                  { x: 242, y: 126, extra: true },
-                ]
-              : []),
-          ].map((m, idx) => (
-            <g key={`n2-${idx}`} transform={`translate(${m.x}, ${m.y + (idx % 2 === 0 ? bob : -bob)})`}>
-              {m.extra && (
-                <circle cx={0} cy={0} r={22} fill="#38BDF8" fillOpacity={0.14} stroke="#38BDF8" strokeDasharray="3 2" />
-              )}
-              <circle cx={-8} cy={0} r={9} fill="#0284C7" stroke="#BAE6FD" strokeWidth={1.3} />
-              <circle cx={8} cy={0} r={9} fill="#0284C7" stroke="#BAE6FD" strokeWidth={1.3} />
-              <text x={0} y={0.5} textAnchor="middle" dominantBaseline="central" fill="#F0F9FF" fontSize={8.5} fontWeight={800}>
-                N₂
-              </text>
-            </g>
-          ))}
-
-          {/* H2 dumbbells (silver) */}
-          {[
-            { x: 236, y: isCompressed ? 156 : 114 },
-            { x: 84, y: 170 },
-            { x: 242, y: 176 },
-            { x: 158, y: isCompressed ? 128 : 114 },
-          ].map((m, idx) => (
-            <g key={`h2-${idx}`} transform={`translate(${m.x}, ${m.y + (idx % 2 === 0 ? -bob : bob)})`}>
-              <circle cx={-5.5} cy={0} r={6.5} fill="#CBD5E1" stroke="#94A3B8" strokeWidth={1.1} />
-              <circle cx={5.5} cy={0} r={6.5} fill="#CBD5E1" stroke="#94A3B8" strokeWidth={1.1} />
-              <text x={0} y={0.5} textAnchor="middle" dominantBaseline="central" fill="#0B0D12" fontSize={7.5} fontWeight={800}>
+          {/* Moléculas N2 e H2 ilustrativas */}
+          <g transform="translate(58, 146)">
+            <circle cx="0" cy="0" r="10" fill="#0369A1" stroke="#38BDF8" strokeWidth="1.5" />
+            <circle cx="15" cy="0" r="10" fill="#0369A1" stroke="#38BDF8" strokeWidth="1.5" />
+            <text x="7.5" y="4" textAnchor="middle" fill="#E0F2FE" fontSize="9.5" fontWeight="800">
+              N₂
+            </text>
+          </g>
+          {[126, 174, 222].map((hx, idx) => (
+            <g key={idx} transform={`translate(${hx}, 146)`}>
+              <circle cx="0" cy="0" r="7.5" fill="#1E293B" stroke="#94A3B8" strokeWidth="1.5" />
+              <circle cx="11" cy="0" r="7.5" fill="#1E293B" stroke="#94A3B8" strokeWidth="1.5" />
+              <text x="5.5" y="3.5" textAnchor="middle" fill="#E2E8F0" fontSize="8.5" fontWeight="700">
                 H₂
               </text>
             </g>
           ))}
+          {stateKey === "n2" && (
+            <g transform="translate(262, 134)">
+              <rect x="-24" y="-12" width="48" height="22" rx="8" fill="rgba(56,189,248,0.22)" stroke="#38BDF8" />
+              <text x="0" y="3" textAnchor="middle" fill="#BAE6FD" fontSize="10.5" fontWeight="800">
+                + N₂!
+              </text>
+            </g>
+          )}
+          {stateKey === "temperatura" && (
+            <g transform="translate(256, 134)">
+              <rect x="-32" y="-12" width="66" height="22" rx="8" fill="rgba(248,113,113,0.22)" stroke="#F87171" />
+              <text x="1" y="3" textAnchor="middle" fill="#FECACA" fontSize="10" fontWeight="800">
+                Absorve calor
+              </text>
+            </g>
+          )}
 
-          {/* CENTER DYNAMIC ARROWS */}
+          {/* Setas Centrais de Fluxo (Direta v1 / Inversa v2) */}
           <g>
-            {/* Forward arrow (v_direta) */}
-            <text x={380} y={96} textAnchor="middle" fill="#6EE7B7" fontSize={10.5} fontWeight={700}>
-              v_direta (exotérmica)
+            {/* Seta Direta (v1) */}
+            <text x="410" y="96" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="700">
+              v₁ (Direta · Exo){" "}
+              {spec.vForwardSpeed > 1.5 ? "⚡ RÁPIDA" : ""}
             </text>
             <line
-              x1={314}
-              y1={112}
-              x2={440}
-              y2={112}
-              stroke="#34D399"
-              strokeWidth={spec.vForwardWidth}
-              strokeLinecap="round"
-              markerEnd={`url(#lc-dir-${uid})`}
+              x1="330"
+              y1="110"
+              x2="486"
+              y2="110"
+              stroke="#10B981"
+              strokeWidth={spec.vForwardSpeed > 1.5 ? 4.5 : 2.5}
+              markerEnd={`url(#${uid}-fwd)`}
             />
-            <circle cx={forwardDotX} cy={112} r={4} fill="#A7F3D0" />
+            {forwardDots.map((cx, i) => (
+              <circle
+                key={`f-${i}`}
+                cx={cx}
+                cy="110"
+                r={spec.vForwardSpeed > 1.5 ? 4.5 : 3.2}
+                fill="#A7F3D0"
+              />
+            ))}
 
-            {/* Reverse arrow (v_inversa) */}
+            {/* Seta Inversa (v2) */}
             <line
-              x1={446}
-              y1={146}
-              x2={320}
-              y2={146}
-              stroke="#FBBF24"
-              strokeWidth={spec.vReverseWidth}
-              strokeLinecap="round"
-              markerEnd={`url(#lc-inv-${uid})`}
+              x1="490"
+              y1="142"
+              x2="334"
+              y2="142"
+              stroke="#F59E0B"
+              strokeWidth={spec.vReverseSpeed > 1.5 ? 4.5 : 2.5}
+              markerEnd={`url(#${uid}-rev)`}
             />
-            <circle cx={reverseDotX} cy={146} r={4} fill="#FDE68A" />
-            <text x={380} y={166} textAnchor="middle" fill="#FDE68A" fontSize={10.5} fontWeight={700}>
-              v_inversa (endotérmica)
+            {reverseDots.map((cx, i) => (
+              <circle
+                key={`r-${i}`}
+                cx={cx}
+                cy="142"
+                r={spec.vReverseSpeed > 1.5 ? 4.5 : 3.2}
+                fill="#FDE68A"
+              />
+            ))}
+            <text x="410" y="164" textAnchor="middle" fill="#FDE68A" fontSize="11" fontWeight="700">
+              v₂ (Inversa · Endo){" "}
+              {spec.vReverseSpeed > 1.5 ? "⚡ RÁPIDA" : ""}
             </text>
 
-            {/* Catalyst badge */}
-            {perturbation === "catalisador" && (
-              <g>
-                <rect x={318} y={176} width={124} height={24} rx={12} fill="#4C1D95" fillOpacity={0.5} stroke="#A78BFA" />
-                <text x={380} y={188.5} textAnchor="middle" dominantBaseline="central" fill="#EDE9FE" fontSize={10} fontWeight={700}>
-                  ⚡ Catalisador (2×)
+            {/* Badge especial de Catalisador */}
+            {stateKey === "catalisador" && (
+              <g transform="translate(342, 174)">
+                <rect width="136" height="22" rx="11" fill="rgba(245,158,11,0.18)" stroke="#F59E0B" />
+                <text x="68" y="14.5" textAnchor="middle" fill="#FDE68A" fontSize="10.5" fontWeight="800">
+                  ↓ Eₐ nos 2 sentidos!
                 </text>
               </g>
             )}
           </g>
 
-          {/* RIGHT CHAMBER: PRODUTOS (2 mols gás) */}
+          {/* Câmara Direita: Produtos (2 NH3 + calor) */}
           <rect
-            x={460}
-            y={52}
-            width={272}
-            height={148}
-            rx={14}
+            x="510"
+            y="72"
+            width="286"
+            height="104"
+            rx="14"
             fill="#12151C"
-            stroke={spec.tiltDeg > 0 ? "#34D399" : "#262B36"}
-            strokeWidth={spec.tiltDeg > 0 ? 2 : 1.4}
+            stroke={
+              stateKey === "pressao" || stateKey === "n2"
+                ? spec.accentHex
+                : "#262B36"
+            }
+            strokeWidth={stateKey === "pressao" || stateKey === "n2" ? "2" : "1.2"}
           />
-          <text x={476} y={73} fill="#A7F3D0" fontSize={12.5} fontWeight={700}>
-            Produto: 2 NH₃ + calor
+          <text x="528" y="96" fill="#A7F3D0" fontSize="13.5" fontWeight="700">
+            PRODUTOS: 2 NH₃ + Calor
           </text>
-          <text x={718} y={73} textAnchor="end" fill="#8A93A6" fontSize={10.5} fontWeight={600}>
-            2 mols gás
+          <text x="528" y="114" fill="#8A93A6" fontSize="11">
+            2 mols de gás (menor volume) · Sentido → Exotérmico
           </text>
-
-          {/* Compression Piston right */}
-          {isCompressed && (
-            <g>
-              <rect x={468} y={82} width={256} height={18} rx={4} fill="#38BDF8" fillOpacity={0.28} stroke="#38BDF8" />
-              <text x={596} y={91.5} textAnchor="middle" dominantBaseline="central" fill="#E0F2FE" fontSize={9.5} fontWeight={700}>
-                Menor volume → cabe melhor aqui!
-              </text>
-            </g>
-          )}
-
-          {/* NH3 molecules */}
-          {[
-            { x: 528, y: 126 },
-            { x: 650, y: 158 },
-            ...(spec.tiltDeg > 0
-              ? [
-                  { x: 644, y: 118 },
-                  { x: 540, y: 170 },
-                ]
-              : []),
-          ].map((m, idx) => (
-            <g key={`nh3-${idx}`} transform={`translate(${m.x}, ${m.y + (idx % 2 === 0 ? bob : -bob)})`}>
-              <circle cx={-10} cy={9} r={5.5} fill="#E2E8F0" stroke="#94A3B8" />
-              <circle cx={10} cy={9} r={5.5} fill="#E2E8F0" stroke="#94A3B8" />
-              <circle cx={0} cy={12} r={5.5} fill="#E2E8F0" stroke="#94A3B8" />
-              <circle cx={0} cy={-2} r={10.5} fill="#059669" stroke="#6EE7B7" strokeWidth={1.4} />
-              <text x={0} y={-1.5} textAnchor="middle" dominantBaseline="central" fill="#ECFDF5" fontSize={8} fontWeight={800}>
+          {[562, 636].map((nx, idx) => (
+            <g key={idx} transform={`translate(${nx}, 148)`}>
+              <circle cx="0" cy="-4" r="11" fill="#065F46" stroke="#10B981" strokeWidth="1.6" />
+              <circle cx="-13" cy="8" r="5.5" fill="#1E293B" stroke="#94A3B8" strokeWidth="1.2" />
+              <circle cx="0" cy="12" r="5.5" fill="#1E293B" stroke="#94A3B8" strokeWidth="1.2" />
+              <circle cx="13" cy="8" r="5.5" fill="#1E293B" stroke="#94A3B8" strokeWidth="1.2" />
+              <text x="0" y="0" textAnchor="middle" fill="#A7F3D0" fontSize="9.5" fontWeight="800">
                 NH₃
               </text>
             </g>
           ))}
-
-          {/* Heat waves if ↑ Temperatura */}
-          {isHeated && (
-            <g>
-              {[110, 164, 218, 540, 596, 652].map((hx, i) => (
-                <path
-                  key={`heat-${i}`}
-                  d={`M ${hx} 214 Q ${hx - 5} 206 ${hx} 200 Q ${hx + 5} 194 ${hx} 188`}
-                  fill="none"
-                  stroke="#F59E0B"
-                  strokeWidth={2.2}
-                  strokeLinecap="round"
-                  opacity={0.75 + 0.25 * Math.sin(phase * Math.PI * 2 + i)}
-                />
-              ))}
-              <text x={380} y={214} textAnchor="middle" fill="#FDE68A" fontSize={10} fontWeight={700}>
-                🔥 Aquecimento favorece ← endotérmica
+          {stateKey === "pressao" && (
+            <g transform="translate(734, 146)">
+              <rect x="-46" y="-12" width="92" height="24" rx="8" fill="rgba(16,185,129,0.22)" stroke="#10B981" />
+              <text x="0" y="4" textAnchor="middle" fill="#A7F3D0" fontSize="10.5" fontWeight="800">
+                Menor volume!
               </text>
             </g>
           )}
 
-          {/* DYNAMIC TILTING BALANCE BEAM */}
-          <g transform="translate(380, 276)">
-            {/* Fulcrum triangle */}
-            <polygon points="0,0 -20,34 20,34" fill="#1E232E" stroke="#64748B" strokeWidth={1.8} />
-            <circle cx={0} cy={0} r={5.5} fill={spec.shiftColor} />
+          {/* BALANÇA DINÂMICA DO EQUILÍBRIO */}
+          <g transform="translate(410, 294)">
+            {/* Base / Fulcro */}
+            <polygon points="0,-32 -26,30 26,30" fill="#171B24" stroke="#3A4152" strokeWidth="2" />
+            <rect x="-56" y="30" width="112" height="10" rx="5" fill="#262B36" />
+            <circle cx="0" cy="-32" r="7" fill={spec.accentHex} />
 
-            {/* Tilting beam */}
+            {/* Travessão inclinável */}
             <g
-              style={{
-                transform: `rotate(${spec.tiltDeg}deg)`,
-                transition: reducedMotion ? "none" : "transform 520ms cubic-bezier(0.22, 1, 0.36, 1)",
-              }}
+              transform={`translate(0, -32) rotate(${tilt})`}
+              style={{ transition: "transform 420ms cubic-bezier(0.2,0,0,1)" }}
             >
-              <rect x={-230} y={-5} width={460} height={10} rx={5} fill="#262B36" stroke={spec.shiftColor} strokeWidth={1.6} />
-              {/* Left pan label */}
-              <rect x={-238} y={-28} width={118} height={22} rx={8} fill="#171B24" stroke="#3A4152" />
-              <text x={-179} y={-16.5} textAnchor="middle" dominantBaseline="central" fill="#BAE6FD" fontSize={10.5} fontWeight={700}>
-                Reagentes (N₂, H₂)
-              </text>
-              {/* Right pan label */}
-              <rect x={120} y={-28} width={118} height={22} rx={8} fill="#171B24" stroke="#3A4152" />
-              <text x={179} y={-16.5} textAnchor="middle" dominantBaseline="central" fill="#A7F3D0" fontSize={10.5} fontWeight={700}>
-                Produto (NH₃)
-              </text>
+              <line x1="-220" y1="0" x2="220" y2="0" stroke="#94A3B8" strokeWidth="5" strokeLinecap="round" />
+
+              {/* Prato Esquerdo: Reagentes */}
+              <g transform={`translate(-205, 0) rotate(${-tilt})`}>
+                <line x1="0" y1="0" x2="-30" y2="34" stroke="#64748B" strokeWidth="1.6" />
+                <line x1="0" y1="0" x2="30" y2="34" stroke="#64748B" strokeWidth="1.6" />
+                <path d="M -54,34 Q 0,48 54,34 Z" fill="#1E293B" stroke="#38BDF8" strokeWidth="2" />
+                {Array.from({ length: reactantCount }).map((_, idx) => (
+                  <circle
+                    key={idx}
+                    cx={-30 + idx * (60 / Math.max(1, reactantCount - 1))}
+                    cy={25 - (idx % 2) * 8}
+                    r="6"
+                    fill="#38BDF8"
+                  />
+                ))}
+                <text x="0" y="56" textAnchor="middle" fill="#BAE6FD" fontSize="11" fontWeight="700">
+                  [N₂ · H₂]
+                </text>
+              </g>
+
+              {/* Prato Direito: Produtos */}
+              <g transform={`translate(205, 0) rotate(${-tilt})`}>
+                <line x1="0" y1="0" x2="-30" y2="34" stroke="#64748B" strokeWidth="1.6" />
+                <line x1="0" y1="0" x2="30" y2="34" stroke="#64748B" strokeWidth="1.6" />
+                <path d="M -54,34 Q 0,48 54,34 Z" fill="#1E293B" stroke="#10B981" strokeWidth="2" />
+                {Array.from({ length: productCount }).map((_, idx) => (
+                  <circle
+                    key={idx}
+                    cx={-26 + idx * (52 / Math.max(1, productCount - 1))}
+                    cy={25 - (idx % 2) * 8}
+                    r="6.5"
+                    fill="#10B981"
+                  />
+                ))}
+                <text x="0" y="56" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="700">
+                  [NH₃]
+                </text>
+              </g>
             </g>
           </g>
         </svg>
       </div>
 
-      {/* Live Telemetry Chips */}
-      <div className="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-2">
-        <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
-          <div className="text-[11px] font-medium text-text-muted">Sentido favorecido</div>
-          <div className="mt-0.5 text-xs sm:text-sm font-semibold" style={{ color: spec.shiftColor }}>
-            {spec.shiftLabel}
-          </div>
-        </div>
-        <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
-          <div className="text-[11px] font-medium text-text-muted">Efeito na amônia [NH₃]</div>
-          <div className="mt-0.5 text-xs sm:text-sm font-semibold text-text">{spec.nh3Effect}</div>
-        </div>
-        <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
-          <div className="text-[11px] font-medium text-text-muted">Constante de equilíbrio (K_c)</div>
-          <div className="mt-0.5 text-xs sm:text-sm font-semibold text-text">{spec.kcEffect}</div>
-        </div>
-      </div>
-
-      {/* Explanation */}
-      <div className="mt-3 rounded-xl border border-line bg-surface-2/70 px-3.5 py-2.5 text-xs sm:text-sm text-text-soft leading-relaxed">
-        <strong className="text-text">{spec.label}:</strong> {spec.explanation}
+      {/* Explicação da Perturbação Selecionada */}
+      <div className="mt-3 rounded-xl border border-line bg-surface-2 px-3.5 py-2.5 text-xs sm:text-sm text-text-soft leading-relaxed">
+        <span className="font-semibold" style={{ color: spec.accentSoft }}>
+          {spec.label}:
+        </span>{" "}
+        {spec.explanation}
       </div>
     </section>
   );
 }
 
 /* ============================================================================
-   4. PILHA DE DANIELL — ELETROQUÍMICA ANIMADA (Zn / Zn²⁺ || Cu²⁺ / Cu)
+   4. PILHA DE DANIELL ANIMADA (Zn / Zn²⁺ || Cu²⁺ / Cu)
    ============================================================================ */
 
-type DaniellFocus = "global" | "anodo" | "catodo" | "ponte";
+type DaniellInspectorKey = "geral" | "anodo" | "fio" | "ponte" | "catodo";
 
-const DANIELL_TABS: { id: DaniellFocus; label: string }[] = [
-  { id: "global", label: "Reação Global & ΔE°" },
-  { id: "anodo", label: "Ânodo (−) Zn" },
-  { id: "catodo", label: "Cátodo (+) Cu" },
-  { id: "ponte", label: "Ponte Salina (KCl)" },
-];
-
-function pointAlongWire(t: number): { x: number; y: number } {
-  // Path: (158, 128) -> (158, 48) -> (380, 48) -> (602, 48) -> (602, 128)
-  // Total length = 80 + 444 + 80 = 604
-  const dist = (t % 1) * 604;
-  if (dist < 80) {
-    return { x: 158, y: 128 - dist };
+const DANIELL_INSPECTOR: Record<
+  DaniellInspectorKey,
+  {
+    label: string;
+    title: string;
+    equation: string;
+    detail: string;
+    accentSoft: string;
   }
-  if (dist < 524) {
-    return { x: 158 + (dist - 80), y: 48 };
-  }
-  return { x: 602, y: 48 + (dist - 524) };
-}
+> = {
+  geral: {
+    label: "Visão Geral",
+    title: "Reação Global Espontânea (ΔE° = +1,10 V)",
+    equation: "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)   |   Notação IUPAC: Zn(s) / Zn²⁺(aq) || Cu²⁺(aq) / Cu(s)",
+    detail:
+      "Lembre do mnemônico CRAO: Cátodo Reduz (ganha elétrons e engrossa), Ânodo Oxida (perde elétrons e corrói). A energia química vira corrente elétrica espontaneamente.",
+    accentSoft: "#A7F3D0",
+  },
+  anodo: {
+    label: "Ânodo (−) Zn",
+    title: "Semicélula de Oxidação · Polo Negativo",
+    equation: "Zn(s) → Zn²⁺(aq) + 2 e⁻   (E°red = −0,76 V)",
+    detail:
+      "O zinco tem menor potencial de redução, portanto oxida-se com facilidade. A placa de Zn perde massa (corrói) liberando cátions Zn²⁺ na solução e enviando elétrons pelo fio.",
+    accentSoft: "#BAE6FD",
+  },
+  fio: {
+    label: "Fio & Voltímetro",
+    title: "Fluxo de Elétrons (e⁻) & Diferença de Potencial",
+    equation: "ΔE° = E°(cátodo) − E°(ânodo) = (+0,34 V) − (−0,76 V) = +1,10 V",
+    detail:
+      "Os elétrons fluem sempre do Ânodo (−) para o Cátodo (+) pelo circuito externo. Como ΔE° > 0, o processo é espontâneo (pilha / célula galvânica).",
+    accentSoft: "#FDE68A",
+  },
+  ponte: {
+    label: "Ponte Salina (KCl)",
+    title: "Equilíbrio de Cargas Elétricas nas Soluções",
+    equation: "Cl⁻ migra → Ânodo (Zn²⁺)   |   K⁺ migra → Cátodo (SO₄²⁻)",
+    detail:
+      "Sem a ponte salina, o béquer do zinco ficaria carregado positivamente e o do cobre negativamente, interrompendo a pilha em frações de segundo! Os íons do KCl neutralizam esse desbalanço.",
+    accentSoft: "#DDD6FE",
+  },
+  catodo: {
+    label: "Cátodo (+) Cu",
+    title: "Semicélula de Redução · Polo Positivo",
+    equation: "Cu²⁺(aq) + 2 e⁻ → Cu(s)   (E°red = +0,34 V)",
+    detail:
+      "Os elétrons que chegam pelo fio reduzem os íons Cu²⁺ (que dão a cor azul à solução) a cobre metálico. A placa de Cu ganha massa (engrossa) e o azul da solução vai clareando.",
+    accentSoft: "#FDE68A",
+  },
+};
 
-export function DaniellCellInlineVisual({ className }: InlineVisualProps): ReactNode {
+export function DaniellCellInlineVisual({
+  className,
+}: InlineVisualProps): ReactNode {
   const uid = useId().replace(/:/g, "");
   const reducedMotion = usePrefersReducedMotion();
-  const [focus, setFocus] = useState<DaniellFocus>("global");
-  const [playing, setPlaying] = useState(true);
+  const [inspect, setInspect] = useState<DaniellInspectorKey>("geral");
+  const [isPlaying, setIsPlaying] = useState(true);
+  const [userToggledPlay, setUserToggledPlay] = useState(false);
 
-  const animateActive = playing && !reducedMotion;
-  const phase = useAnimationPhase(animateActive, 4400);
+  const effectivePlaying = userToggledPlay ? isPlaying : !reducedMotion;
+  const t = useAnimationClock(effectivePlaying);
 
-  // Subtle cyclic wear/deposit visual (0.2 -> 1.0 smooth oscillation when playing, 0.72 static when paused)
-  const wear = animateActive ? 0.35 + 0.65 * (0.5 - 0.5 * Math.cos(phase * Math.PI * 2)) : 0.72;
-  const znCorrodePx = wear * 7.5;
-  const cuDepositPx = wear * 7.5;
-
-  // Electron positions along external wire
-  const electrons = [0, 0.25, 0.5, 0.75].map((offset) => pointAlongWire((phase + offset) % 1));
-
-  // Salt bridge ion positions:
-  // Cl- migrates LEFT: (380, 114) -> (262, 114) -> (262, 224)
-  const clPos = (offset: number) => {
-    const p = (phase + offset) % 1;
-    if (p < 0.52) {
-      return { x: 380 - (p / 0.52) * 118, y: 114 };
-    }
-    return { x: 262, y: 114 + ((p - 0.52) / 0.48) * 106 };
+  // Calcula posição (x, y) de um elétron ao longo do caminho retangular do fio externo:
+  // (178, 170) -> (178, 48) -> (662, 48) -> (662, 170)
+  const getElectronPos = (phase: number): { x: number; y: number } => {
+    const p = ((phase % 1) + 1) % 1;
+    const seg1 = 122; // subir
+    const seg2 = 484; // cruzar o topo
+    const seg3 = 122; // descer
+    const total = seg1 + seg2 + seg3;
+    const d = p * total;
+    if (d <= seg1) return { x: 178, y: 170 - d };
+    if (d <= seg1 + seg2) return { x: 178 + (d - seg1), y: 48 };
+    return { x: 662, y: 48 + (d - seg1 - seg2) };
   };
 
-  // K+ migrates RIGHT: (380, 114) -> (498, 114) -> (498, 224)
-  const kPos = (offset: number) => {
-    const p = (phase + offset) % 1;
-    if (p < 0.52) {
-      return { x: 380 + (p / 0.52) * 118, y: 114 };
+  const electronPhases = [0, 0.16, 0.33, 0.5, 0.66, 0.83].map(
+    (offset) => offset + (effectivePlaying ? t * 0.24 : 0.08),
+  );
+
+  // Íons na ponte salina (alinhados exatamente ao eixo central do tubo em U: y = 130):
+  // Cl⁻ sai do topo central (404, 130) -> esquerda (286, 130) -> desce até (286, 246)
+  const getClPos = (phase: number): { x: number; y: number } => {
+    const p = ((phase % 1) + 1) % 1;
+    if (p < 0.5) return { x: 404 - (p / 0.5) * 98, y: 130 };
+    if (p < 0.62) {
+      const a = ((p - 0.5) / 0.12) * (Math.PI / 2);
+      return { x: 306 - Math.sin(a) * 20, y: 150 - Math.cos(a) * 20 };
     }
-    return { x: 498, y: 114 + ((p - 0.52) / 0.48) * 106 };
+    return { x: 286, y: 150 + ((p - 0.62) / 0.38) * 96 };
   };
 
-  const dimZone = (zone: DaniellFocus) => (focus === "global" || focus === zone ? 1 : 0.36);
+  // K⁺ sai do topo central (436, 130) -> direita (554, 130) -> desce até (554, 246)
+  const getKPos = (phase: number): { x: number; y: number } => {
+    const p = ((phase % 1) + 1) % 1;
+    if (p < 0.5) return { x: 436 + (p / 0.5) * 98, y: 130 };
+    if (p < 0.62) {
+      const a = ((p - 0.5) / 0.12) * (Math.PI / 2);
+      return { x: 534 + Math.sin(a) * 20, y: 150 - Math.cos(a) * 20 };
+    }
+    return { x: 554, y: 150 + ((p - 0.62) / 0.38) * 96 };
+  };
+
+  const clPhases = [0.1, 0.6].map((o) => o + (effectivePlaying ? t * 0.22 : 0.2));
+  const kPhases = [0.25, 0.75].map((o) => o + (effectivePlaying ? t * 0.22 : 0.2));
+
+  // Íons Zn2+ desprendendo-se da placa esquerda e Cu2+ depositando-se na placa direita
+  const znDrift = effectivePlaying ? (t * 0.35) % 1 : 0.45;
+  const cuDrift = effectivePlaying ? (t * 0.35) % 1 : 0.45;
+
+  const isHighlighted = (zone: Exclude<DaniellInspectorKey, "geral">) =>
+    inspect === "geral" || inspect === zone;
+
+  const activeInfo = DANIELL_INSPECTOR[inspect];
 
   return (
     <section
-      aria-label="Ilustração animada da Pilha de Daniell com eletrodos de zinco e cobre e ponte salina"
-      className={`my-6 rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card ${className ?? ""}`}
+      className={cn(
+        "rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-card my-6",
+        className,
+      )}
+      aria-label="Ilustração Animada da Pilha de Daniell"
     >
-      {/* Header */}
-      <div className="flex flex-wrap items-start justify-between gap-3">
+      {/* Cabeçalho */}
+      <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
         <div>
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-naturezas">
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-naturezas/30 bg-naturezas/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#A7F3D0]">
             <Zap className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Eletroquímica · Célula Galvânica</span>
+            Eletroquímica · Célula Galvânica
           </div>
-          <h3 className="mt-1 text-base sm:text-lg font-semibold text-text">
-            Pilha de Daniell: Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)
+          <h3 className="mt-1.5 font-display text-lg sm:text-xl font-semibold text-text">
+            Pilha de Daniell: Zn / Zn²⁺ || Cu²⁺ / Cu
           </h3>
+          <p className="mt-0.5 text-sm text-text-soft">
+            Acompanhe o caminho dos <span className="text-[#FDE68A] font-semibold">elétrons (e⁻)</span> no fio, a corrosão do{" "}
+            <span className="text-[#BAE6FD] font-semibold">Zn</span>, o depósito de{" "}
+            <span className="text-[#F59E0B] font-semibold">Cu</span> e os íons na{" "}
+            <span className="text-[#DDD6FE] font-semibold">ponte salina</span>.
+          </p>
         </div>
 
         <button
           type="button"
-          onClick={() => setPlaying((p) => !p)}
-          aria-pressed={!playing}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-medium text-text-soft transition-colors hover:border-line-strong hover:text-text focus-visible:shadow-focus"
+          onClick={() => {
+            setUserToggledPlay(true);
+            setIsPlaying(!effectivePlaying);
+          }}
+          aria-pressed={effectivePlaying}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-xs font-semibold text-text-soft transition hover:border-line-strong hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
         >
-          {animateActive ? (
+          {effectivePlaying ? (
             <>
-              <Pause className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Pausar fluxo</span>
+              <Pause className="h-3.5 w-3.5 text-[#A7F3D0]" aria-hidden="true" />
+              Pausar
             </>
           ) : (
             <>
-              <Play className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Animar pilha</span>
+              <Play className="h-3.5 w-3.5 text-[#A7F3D0]" aria-hidden="true" />
+              Animar
             </>
           )}
         </button>
       </div>
 
-      {/* Inspection Tabs */}
-      <div role="tablist" aria-label="Inspecionar componentes da Pilha de Daniell" className="mt-4 flex flex-wrap gap-2">
-        {DANIELL_TABS.map((item) => {
-          const active = focus === item.id;
+      {/* Abas Inspetoras de Componentes */}
+      <div
+        role="tablist"
+        aria-label="Inspecionar partes da Pilha de Daniell"
+        className="flex flex-wrap gap-2 mb-4"
+      >
+        {(Object.keys(DANIELL_INSPECTOR) as DaniellInspectorKey[]).map((key) => {
+          const item = DANIELL_INSPECTOR[key];
+          const selected = inspect === key;
           return (
             <button
-              key={item.id}
+              key={key}
               type="button"
               role="tab"
-              aria-selected={active}
-              onClick={() => setFocus(item.id)}
-              className={`rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors focus-visible:shadow-focus ${
-                active
-                  ? "border-emerald-400/60 bg-emerald-500/15 text-emerald-200"
-                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
-              }`}
+              aria-selected={selected}
+              onClick={() => setInspect(key)}
+              className={cn(
+                "rounded-xl border px-3 py-1.5 text-xs sm:text-sm font-medium transition focus-visible:outline-none focus-visible:shadow-focus",
+                selected
+                  ? "border-naturezas/60 bg-naturezas/15 text-[#A7F3D0]"
+                  : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text",
+              )}
             >
               {item.label}
             </button>
@@ -2269,259 +2548,306 @@ export function DaniellCellInlineVisual({ className }: InlineVisualProps): React
         })}
       </div>
 
-      {/* Main SVG Stage */}
-      <div className="mt-4 overflow-hidden rounded-xl border border-line bg-bg p-2 sm:p-3">
+      {/* Palco SVG da Pilha */}
+      <div className="rounded-xl border border-line bg-[#0B0D12] p-2 sm:p-3 overflow-hidden">
         <svg
-          viewBox="0 0 760 356"
-          className="h-auto w-full"
+          viewBox="0 0 840 390"
+          className="w-full h-auto block"
           role="img"
-          aria-label="Diagrama animado da Pilha de Daniell: ânodo negativo de zinco sofrendo oxidação à esquerda, fluxo de elétrons pelo fio externo e voltímetro de +1,10 volts para o cátodo positivo de cobre à direita, e ponte salina de KCl no centro"
+          aria-label="Diagrama animado da Pilha de Daniell mostrando o ânodo negativo de zinco sofrendo oxidação à esquerda, fluxo de elétrons pelo fio externo passando por um voltímetro marcando mais 1,10 volt, ponte salina de cloreto de potássio no centro com migração de cloreto para a esquerda e potássio para a direita, e cátodo positivo de cobre recebendo deposição metálica à direita."
         >
           <defs>
-            <linearGradient id={`zn-metal-${uid}`} x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stopColor="#94A3B8" />
-              <stop offset="50%" stopColor="#CBD5E1" />
-              <stop offset="100%" stopColor="#64748B" />
+            <linearGradient id={`${uid}-zn-metal`} x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="#64748B" />
+              <stop offset="55%" stopColor="#94A3B8" />
+              <stop offset="100%" stopColor="#475569" />
             </linearGradient>
-            <linearGradient id={`cu-metal-${uid}`} x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stopColor="#D97706" />
-              <stop offset="50%" stopColor="#FBBF24" />
+            <linearGradient id={`${uid}-cu-metal`} x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="#B45309" />
+              <stop offset="50%" stopColor="#F59E0B" />
               <stop offset="100%" stopColor="#92400E" />
             </linearGradient>
-            <linearGradient id={`zn-sol-${uid}`} x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#94A3B8" stopOpacity="0.16" />
-              <stop offset="100%" stopColor="#64748B" stopOpacity="0.26" />
+            <linearGradient id={`${uid}-zn-sol`} x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.14" />
+              <stop offset="100%" stopColor="#0EA5E9" stopOpacity="0.24" />
             </linearGradient>
-            <linearGradient id={`cu-sol-${uid}`} x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.28" />
-              <stop offset="100%" stopColor="#0284C7" stopOpacity="0.44" />
+            <linearGradient id={`${uid}-cu-sol`} x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stopColor="#0284C7" stopOpacity="0.34" />
+              <stop offset="100%" stopColor="#0369A1" stopOpacity="0.56" />
             </linearGradient>
           </defs>
 
-          {/* EXTERNAL WIRE + VOLTMETER */}
-          <g>
+          {/* CIRCUITO EXTERNO + VOLTÍMETRO */}
+          <g opacity={isHighlighted("fio") ? 1 : 0.32}>
+            {/* Fio condutor */}
             <path
-              d="M 158 128 L 158 48 L 602 48 L 602 128"
+              d="M 178,170 L 178,48 L 662,48 L 662,170"
               fill="none"
               stroke="#64748B"
-              strokeWidth={4}
+              strokeWidth="4.5"
               strokeLinejoin="round"
             />
-            <text x={256} y={34} textAnchor="middle" fill="#BAE6FD" fontSize={11.5} fontWeight={700}>
+            <path
+              d="M 178,170 L 178,48 L 662,48 L 662,170"
+              fill="none"
+              stroke="#F59E0B"
+              strokeWidth="1.5"
+              strokeDasharray="6 8"
+              strokeDashoffset={effectivePlaying ? -t * 38 : 0}
+              opacity="0.7"
+            />
+
+            {/* Direção dos elétrons */}
+            <text x="278" y="34" textAnchor="middle" fill="#FDE68A" fontSize="11.5" fontWeight="700">
               Fluxo de elétrons (e⁻) →
             </text>
-            <text x={504} y={34} textAnchor="middle" fill="#BAE6FD" fontSize={11.5} fontWeight={700}>
-              → Do Ânodo para o Cátodo
+            <text x="562" y="34" textAnchor="middle" fill="#FDE68A" fontSize="11.5" fontWeight="700">
+              → Chegam ao Cátodo
             </text>
 
-            {/* Animated electrons */}
-            {electrons.map((pt, idx) => (
-              <g key={`el-${idx}`} transform={`translate(${pt.x}, ${pt.y})`}>
-                <circle cx={0} cy={0} r={9} fill="#0EA5E9" fillOpacity={0.28} />
-                <circle cx={0} cy={0} r={6} fill="#38BDF8" stroke="#E0F2FE" strokeWidth={1.2} />
-                <text x={0} y={0.5} textAnchor="middle" dominantBaseline="central" fill="#082F49" fontSize={7.5} fontWeight={900}>
-                  e⁻
-                </text>
-              </g>
-            ))}
+            {/* Elétrons animados */}
+            {electronPhases.map((ph, idx) => {
+              const pos = getElectronPos(ph);
+              // Esconde elétron exatamente atrás do visor do voltímetro
+              const behindVoltmeter = pos.y < 60 && pos.x > 362 && pos.x < 478;
+              if (behindVoltmeter) return null;
+              return (
+                <g key={idx} transform={`translate(${pos.x}, ${pos.y})`}>
+                  <circle r="9" fill="#F59E0B" stroke="#FEF3C7" strokeWidth="1.4" />
+                  <text y="3.5" textAnchor="middle" fill="#0B0D12" fontSize="9.5" fontWeight="900">
+                    e⁻
+                  </text>
+                </g>
+              );
+            })}
 
-            {/* Voltmeter */}
-            <rect x={324} y={24} width={112} height={46} rx={12} fill="#12151C" stroke="#34D399" strokeWidth={2} />
-            <text x={380} y={40} textAnchor="middle" fill="#8A93A6" fontSize={9.5} fontWeight={700}>
-              VOLTÍMETRO
-            </text>
-            <text x={380} y={58} textAnchor="middle" fill="#34D399" fontSize={15} fontWeight={800} fontFamily="monospace">
-              +1,10 V
-            </text>
+            {/* Voltímetro Digital Central */}
+            <g transform="translate(362, 16)">
+              <rect
+                width="116"
+                height="62"
+                rx="12"
+                fill="#12151C"
+                stroke={inspect === "fio" ? "#F59E0B" : "#3A4152"}
+                strokeWidth={inspect === "fio" ? "2.4" : "1.8"}
+              />
+              <rect x="10" y="10" width="96" height="30" rx="6" fill="#07080C" stroke="#262B36" />
+              <text x="58" y="31" textAnchor="middle" fill="#10B981" fontSize="17" fontWeight="800" fontFamily="monospace">
+                +1,10 V
+              </text>
+              <text x="58" y="54" textAnchor="middle" fill="#A7AFBF" fontSize="9.5" fontWeight="700">
+                VOLTÍMETRO (ddp)
+              </text>
+            </g>
           </g>
 
-          {/* LEFT BEAKER: ÂNODO (−) ZINCO */}
-          <g opacity={dimZone("anodo")}>
-            {focus === "anodo" && (
-              <rect x={44} y={114} width={250} height={224} rx={16} fill="none" stroke="#34D399" strokeWidth={2} strokeDasharray="6 4" />
+          {/* BÉQUER ESQUERDO: ÂNODO (−) ZINCO */}
+          <g opacity={isHighlighted("anodo") ? 1 : 0.32}>
+            {inspect === "anodo" && (
+              <rect
+                x="72"
+                y="148"
+                width="270"
+                height="226"
+                rx="16"
+                fill="rgba(56,189,248,0.06)"
+                stroke="#38BDF8"
+                strokeWidth="1.8"
+                strokeDasharray="5 4"
+              />
             )}
-            {/* Beaker solution ZnSO4 */}
-            <rect x={60} y={182} width={220} height={116} rx={8} fill={`url(#zn-sol-${uid})`} />
-            {/* Beaker glass walls */}
-            <path d="M 58 148 L 58 294 Q 58 302 66 302 L 274 302 Q 282 302 282 294 L 282 148" fill="none" stroke="#64748B" strokeWidth={2.4} />
 
-            {/* Zinc electrode (upper intact + submerged corroding/thinning part) */}
-            <rect x={140} y={124} width={36} height={60} rx={4} fill={`url(#zn-metal-${uid})`} stroke="#CBD5E1" strokeWidth={1.2} />
-            {/* Submerged corroded electrode */}
-            <rect
-              x={140 + znCorrodePx}
-              y={184}
-              width={36 - znCorrodePx * 2}
-              height={94}
-              rx={3}
-              fill={`url(#zn-metal-${uid})`}
-              stroke="#94A3B8"
-              strokeWidth={1.2}
-            />
-            {/* Dashed ghost outline showing original mass lost */}
-            <rect
-              x={140}
-              y={184}
-              width={36}
-              height={94}
-              rx={3}
+            {/* Solução ZnSO4 */}
+            <rect x="96" y="218" width="224" height="114" rx="8" fill={`url(#${uid}-zn-sol)`} />
+            <line x1="96" y1="218" x2="320" y2="218" stroke="#38BDF8" strokeWidth="1.4" opacity="0.55" />
+
+            {/* Parede de vidro do béquer */}
+            <path
+              d="M 92,188 L 92,328 Q 92,336 102,336 L 314,336 Q 324,336 324,328 L 324,188"
               fill="none"
-              stroke="#F87171"
-              strokeWidth={1.2}
-              strokeDasharray="3 3"
-              strokeOpacity={0.75}
+              stroke="#64748B"
+              strokeWidth="2.8"
             />
-            <text x={158} y={154} textAnchor="middle" fill="#0B0D12" fontSize={12} fontWeight={800}>
+
+            {/* Placa de Zinco (com borda corroída na parte submersa) */}
+            <path
+              d="M 156,162 L 200,162 L 200,224 L 193,234 L 198,248 L 191,264 L 197,279 L 192,298 L 196,312 L 160,312 L 164,296 L 158,278 L 164,260 L 158,244 L 163,228 L 156,218 Z"
+              fill={`url(#${uid}-zn-metal)`}
+              stroke="#CBD5E1"
+              strokeWidth="1.5"
+            />
+            <text x="178" y="200" textAnchor="middle" fill="#0B0D12" fontSize="13.5" fontWeight="900">
               Zn
             </text>
-
-            {/* Pole badge (−) */}
-            <circle cx={116} cy={136} r={13} fill="#7F1D1D" stroke="#FCA5A5" strokeWidth={1.6} />
-            <text x={116} y={136.5} textAnchor="middle" dominantBaseline="central" fill="#FEE2E2" fontSize={16} fontWeight={900}>
-              −
+            <text x="130" y="294" textAnchor="middle" fill="#FECACA" fontSize="9.5" fontWeight="700">
+              Corrói
+            </text>
+            <text x="130" y="306" textAnchor="middle" fill="#FECACA" fontSize="9">
+              (perde massa)
             </text>
 
-            {/* Detaching Zn2+ ions moving into solution */}
-            {[0, 0.5].map((off, idx) => {
-              const p = (phase + off) % 1;
-              const ix = 142 - p * 48;
-              const iy = 212 + idx * 34 + Math.sin(p * Math.PI) * 8;
+            {/* Íons Zn²⁺ saindo da placa para a solução */}
+            {[0, 0.5].map((off, i) => {
+              const p = (znDrift + off) % 1;
+              const x = 198 + p * 54;
+              const y = 248 + i * 32 + Math.sin(p * Math.PI) * 6;
               return (
-                <g key={`znion-${idx}`} transform={`translate(${ix}, ${iy})`} opacity={1 - p * 0.35}>
-                  <circle cx={0} cy={0} r={12} fill="#334155" stroke="#94A3B8" strokeWidth={1.3} />
-                  <text x={0} y={0.5} textAnchor="middle" dominantBaseline="central" fill="#F2F4F8" fontSize={8.5} fontWeight={700}>
+                <g key={i} transform={`translate(${x}, ${y})`} opacity={1 - p * 0.35}>
+                  <circle r="13" fill="#0C4A6E" stroke="#38BDF8" strokeWidth="1.5" />
+                  <text y="3.5" textAnchor="middle" fill="#E0F2FE" fontSize="9.5" fontWeight="800">
                     Zn²⁺
                   </text>
                 </g>
               );
             })}
 
-            <text x={170} y={291} textAnchor="middle" fill="#CBD5E1" fontSize={10} fontWeight={600}>
-              Solução ZnSO₄(aq) · [Zn²⁺] ↑
+            {/* Rótulos Ânodo */}
+            <rect x="92" y="346" width="232" height="32" rx="8" fill="#12151C" stroke="#262B36" />
+            <text x="208" y="360" textAnchor="middle" fill="#BAE6FD" fontSize="11.5" fontWeight="800">
+              ÂNODO (−) · Oxidação · Zn → Zn²⁺ + 2e⁻
             </text>
-            <text x={170} y={322} textAnchor="middle" fill="#FCA5A5" fontSize={12.5} fontWeight={700}>
-              ÂNODO (−) · Oxidação
-            </text>
-            <text x={170} y={339} textAnchor="middle" fill="#A7AFBF" fontSize={10.5} fontFamily="monospace">
-              Zn(s) → Zn²⁺ + 2e⁻ (placa corrói ↓)
+            <text x="208" y="373" textAnchor="middle" fill="#8A93A6" fontSize="9.5">
+              Solução ZnSO₄(aq) · E°red = −0,76 V
             </text>
           </g>
 
-          {/* RIGHT BEAKER: CÁTODO (+) COBRE */}
-          <g opacity={dimZone("catodo")}>
-            {focus === "catodo" && (
-              <rect x={466} y={114} width={250} height={224} rx={16} fill="none" stroke="#FBBF24" strokeWidth={2} strokeDasharray="6 4" />
+          {/* BÉQUER DIREITO: CÁTODO (+) COBRE */}
+          <g opacity={isHighlighted("catodo") ? 1 : 0.32}>
+            {inspect === "catodo" && (
+              <rect
+                x="498"
+                y="148"
+                width="270"
+                height="226"
+                rx="16"
+                fill="rgba(245,158,11,0.06)"
+                stroke="#F59E0B"
+                strokeWidth="1.8"
+                strokeDasharray="5 4"
+              />
             )}
-            {/* Beaker solution CuSO4 (blue) */}
-            <rect x={480} y={182} width={220} height={116} rx={8} fill={`url(#cu-sol-${uid})`} />
-            {/* Beaker glass walls */}
-            <path d="M 478 148 L 478 294 Q 478 302 486 302 L 694 302 Q 702 302 702 294 L 702 148" fill="none" stroke="#64748B" strokeWidth={2.4} />
 
-            {/* Copper electrode + visibly thickening copper deposit */}
-            <rect x={584} y={124} width={36} height={154} rx={4} fill={`url(#cu-metal-${uid})`} stroke="#FDE68A" strokeWidth={1.2} />
-            {/* Thickening Cu deposit layer on submerged portion */}
-            <rect
-              x={584 - cuDepositPx}
-              y={184}
-              width={36 + cuDepositPx * 2}
-              height={94}
-              rx={5}
-              fill="#F59E0B"
-              fillOpacity={0.55}
-              stroke="#FDE68A"
-              strokeWidth={1.4}
+            {/* Solução azul de CuSO4 */}
+            <rect x="520" y="218" width="224" height="114" rx="8" fill={`url(#${uid}-cu-sol)`} />
+            <line x1="520" y1="218" x2="744" y2="218" stroke="#38BDF8" strokeWidth="1.6" opacity="0.7" />
+
+            {/* Parede de vidro do béquer */}
+            <path
+              d="M 516,188 L 516,328 Q 516,336 526,336 L 738,336 Q 748,336 748,328 L 748,188"
+              fill="none"
+              stroke="#64748B"
+              strokeWidth="2.8"
             />
-            <text x={602} y={154} textAnchor="middle" fill="#451A03" fontSize={12} fontWeight={800}>
+
+            {/* Placa de Cobre + camada espessa de cobre depositado */}
+            <rect
+              x="640"
+              y="162"
+              width="44"
+              height="150"
+              rx="4"
+              fill={`url(#${uid}-cu-metal)`}
+              stroke="#FDE68A"
+              strokeWidth="1.5"
+            />
+            {/* Depósito rugoso crescendo na parte submersa */}
+            <path
+              d="M 634,224 Q 630,248 634,274 Q 630,296 636,315 L 688,315 Q 694,296 690,274 Q 694,248 690,224 Z"
+              fill="rgba(245,158,11,0.38)"
+              stroke="#F59E0B"
+              strokeWidth="1.8"
+            />
+            <text x="662" y="200" textAnchor="middle" fill="#0B0D12" fontSize="13.5" fontWeight="900">
               Cu
             </text>
-
-            {/* Pole badge (+) */}
-            <circle cx={644} cy={136} r={13} fill="#064E3B" stroke="#6EE7B7" strokeWidth={1.6} />
-            <text x={644} y={136.5} textAnchor="middle" dominantBaseline="central" fill="#ECFDF5" fontSize={15} fontWeight={900}>
-              +
+            <text x="716" y="294" textAnchor="middle" fill="#A7F3D0" fontSize="9.5" fontWeight="700">
+              Engrossa
+            </text>
+            <text x="716" y="306" textAnchor="middle" fill="#A7F3D0" fontSize="9">
+              (ganha massa)
             </text>
 
-            {/* Cu2+ ions migrating toward the Cu electrode to deposit */}
-            {[0, 0.5].map((off, idx) => {
-              const p = (phase + off) % 1;
-              const ix = 674 - p * 50;
-              const iy = 212 + idx * 34 - Math.sin(p * Math.PI) * 6;
+            {/* Íons Cu²⁺ migrando da solução e se depositando no eletrodo */}
+            {[0, 0.5].map((off, i) => {
+              const p = (cuDrift + off) % 1;
+              const x = 576 + p * 54;
+              const y = 248 + i * 32 - Math.sin(p * Math.PI) * 5;
               return (
-                <g key={`cuion-${idx}`} transform={`translate(${ix}, ${iy})`} opacity={1 - p * 0.25}>
-                  <circle cx={0} cy={0} r={12} fill="#0284C7" stroke="#BAE6FD" strokeWidth={1.3} />
-                  <text x={0} y={0.5} textAnchor="middle" dominantBaseline="central" fill="#F0F9FF" fontSize={8.5} fontWeight={700}>
+                <g key={i} transform={`translate(${x}, ${y})`} opacity={1 - p * 0.2}>
+                  <circle r="13" fill="#0369A1" stroke="#7DD3FC" strokeWidth="1.5" />
+                  <text y="3.5" textAnchor="middle" fill="#F0F9FF" fontSize="9.5" fontWeight="800">
                     Cu²⁺
                   </text>
                 </g>
               );
             })}
 
-            <text x={590} y={291} textAnchor="middle" fill="#BAE6FD" fontSize={10} fontWeight={600}>
-              Solução CuSO₄(aq) · [Cu²⁺] ↓
+            {/* Rótulos Cátodo */}
+            <rect x="516" y="346" width="232" height="32" rx="8" fill="#12151C" stroke="#262B36" />
+            <text x="632" y="360" textAnchor="middle" fill="#FDE68A" fontSize="11.5" fontWeight="800">
+              CÁTODO (+) · Redução · Cu²⁺ + 2e⁻ → Cu
             </text>
-            <text x={590} y={322} textAnchor="middle" fill="#FDE68A" fontSize={12.5} fontWeight={700}>
-              CÁTODO (+) · Redução
-            </text>
-            <text x={590} y={339} textAnchor="middle" fill="#A7AFBF" fontSize={10.5} fontFamily="monospace">
-              Cu²⁺ + 2e⁻ → Cu(s) (placa engrossa ↑)
+            <text x="632" y="373" textAnchor="middle" fill="#8A93A6" fontSize="9.5">
+              Solução CuSO₄(aq) azul · E°red = +0,34 V
             </text>
           </g>
 
-          {/* CENTRAL INVERTED U-TUBE: PONTE SALINA (KCl) */}
-          <g opacity={dimZone("ponte")}>
-            {/* Outer glass tube */}
+          {/* PONTE SALINA CENTRAL (KCl) */}
+          <g opacity={isHighlighted("ponte") ? 1 : 0.32}>
+            {/* Tubo em U invertido */}
             <path
-              d="M 262 232 L 262 114 Q 262 100 276 100 L 484 100 Q 498 100 498 114 L 498 232"
+              d="M 286,262 L 286,156 Q 286,130 312,130 L 528,130 Q 554,130 554,156 L 554,262"
               fill="none"
-              stroke={focus === "ponte" ? "#34D399" : "#94A3B8"}
-              strokeWidth={28}
+              stroke={inspect === "ponte" ? "#A78BFA" : "#475569"}
+              strokeWidth="34"
               strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeOpacity={0.28}
             />
-            {/* Inner agar/KCl channel */}
             <path
-              d="M 262 232 L 262 114 Q 262 100 276 100 L 484 100 Q 498 100 498 114 L 498 232"
+              d="M 286,262 L 286,156 Q 286,130 312,130 L 528,130 Q 554,130 554,156 L 554,262"
               fill="none"
-              stroke="#171B24"
-              strokeWidth={22}
+              stroke="#1E232E"
+              strokeWidth="26"
               strokeLinecap="round"
-              strokeLinejoin="round"
             />
-            {/* Cotton plugs */}
-            <rect x={251} y={224} width={22} height={10} rx={4} fill="#E2E8F0" fillOpacity={0.75} />
-            <rect x={487} y={224} width={22} height={10} rx={4} fill="#E2E8F0" fillOpacity={0.75} />
 
-            <text x={380} y={91} textAnchor="middle" fill="#E0E7FF" fontSize={11} fontWeight={700}>
-              Ponte Salina (KCl)
-            </text>
-            <text x={332} y={136} textAnchor="middle" fill="#6EE7B7" fontSize={9.5} fontWeight={700}>
-              ← Cl⁻ (ânion)
-            </text>
-            <text x={428} y={136} textAnchor="middle" fill="#DDD6FE" fontSize={9.5} fontWeight={700}>
-              K⁺ (cátion) →
+            {/* Tampões de algodão nas pontas */}
+            <rect x="273" y="254" width="26" height="12" rx="4" fill="#CBD5E1" opacity="0.7" />
+            <rect x="541" y="254" width="26" height="12" rx="4" fill="#CBD5E1" opacity="0.7" />
+
+            {/* Etiqueta Ponte Salina */}
+            <rect x="348" y="96" width="144" height="24" rx="12" fill="#171B24" stroke="#A78BFA" />
+            <text x="420" y="112" textAnchor="middle" fill="#DDD6FE" fontSize="11" fontWeight="800">
+              PONTE SALINA (KCl)
             </text>
 
-            {/* Animated Cl- migrating left toward Anode */}
-            {[0, 0.5].map((off, idx) => {
-              const pt = clPos(off);
+            {/* Setinhas de direção dos íons */}
+            <text x="348" y="176" textAnchor="middle" fill="#A7F3D0" fontSize="10.5" fontWeight="700">
+              ← Ânions Cl⁻
+            </text>
+            <text x="492" y="176" textAnchor="middle" fill="#DDD6FE" fontSize="10.5" fontWeight="700">
+              Cátions K⁺ →
+            </text>
+
+            {/* Cl⁻ migrando para a esquerda (ânodo) */}
+            {clPhases.map((ph, idx) => {
+              const pos = getClPos(ph);
               return (
-                <g key={`cl-${idx}`} transform={`translate(${pt.x}, ${pt.y})`}>
-                  <circle cx={0} cy={0} r={9.5} fill="#059669" stroke="#A7F3D0" strokeWidth={1.2} />
-                  <text x={0} y={0.5} textAnchor="middle" dominantBaseline="central" fill="#ECFDF5" fontSize={8} fontWeight={800}>
+                <g key={`cl-${idx}`} transform={`translate(${pos.x}, ${pos.y})`}>
+                  <circle r="11" fill="#064E3B" stroke="#34D399" strokeWidth="1.5" />
+                  <text y="3.5" textAnchor="middle" fill="#A7F3D0" fontSize="9.5" fontWeight="800">
                     Cl⁻
                   </text>
                 </g>
               );
             })}
 
-            {/* Animated K+ migrating right toward Cathode */}
-            {[0, 0.5].map((off, idx) => {
-              const pt = kPos(off);
+            {/* K⁺ migrando para a direita (cátodo) */}
+            {kPhases.map((ph, idx) => {
+              const pos = getKPos(ph);
               return (
-                <g key={`k-${idx}`} transform={`translate(${pt.x}, ${pt.y})`}>
-                  <circle cx={0} cy={0} r={9.5} fill="#7C3AED" stroke="#DDD6FE" strokeWidth={1.2} />
-                  <text x={0} y={0.5} textAnchor="middle" dominantBaseline="central" fill="#F5F3FF" fontSize={8} fontWeight={800}>
+                <g key={`k-${idx}`} transform={`translate(${pos.x}, ${pos.y})`}>
+                  <circle r="11" fill="#2E1065" stroke="#A78BFA" strokeWidth="1.5" />
+                  <text y="3.5" textAnchor="middle" fill="#DDD6FE" fontSize="9.5" fontWeight="800">
                     K⁺
                   </text>
                 </g>
@@ -2531,47 +2857,21 @@ export function DaniellCellInlineVisual({ className }: InlineVisualProps): React
         </svg>
       </div>
 
-      {/* Contextual Formula & Explanation Panel */}
-      <div className="mt-3 rounded-xl border border-line bg-surface-2/80 p-3.5 text-xs sm:text-sm text-text-soft leading-relaxed">
-        {focus === "global" && (
-          <div className="space-y-1.5">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2 py-0.5 font-mono text-xs font-bold text-emerald-200">
-                <Sparkles className="h-3 w-3" aria-hidden="true" />
-                Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)
-              </span>
-              <span className="rounded-md bg-bg px-2 py-0.5 font-mono text-xs font-semibold text-amber-200">
-                ΔE° = E°_cat − E°_an = (+0,34) − (−0,76) = +1,10 V
-              </span>
-            </div>
-            <p>
-              Como <strong className="text-emerald-300">ΔE° &gt; 0 (+1,10 V)</strong>, a reação redox é{" "}
-              <strong className="text-text">espontânea</strong> e converte energia química em energia elétrica. Dica mnemônica:{" "}
-              <strong className="text-text">CRAO</strong> (Cátodo Reduz, Ânodo Oxida).
-            </p>
+      {/* Cartão Inspetor Inferior */}
+      <div className="mt-3 rounded-xl border border-line bg-surface-2 p-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold" style={{ color: activeInfo.accentSoft }}>
+            <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+            {activeInfo.title}
           </div>
-        )}
-
-        {focus === "anodo" && (
-          <p>
-            <strong className="text-red-300">Ânodo (−) — Oxidação do Zinco (E°_red = −0,76 V):</strong>{" "}
-            Por ter menor potencial de redução, o zinco perde elétrons (<code className="text-text">Zn(s) → Zn²⁺(aq) + 2e⁻</code>). A placa metálica <strong className="text-text">sofre corrosão (perde massa)</strong> enquanto os elétrons sobem pelo fio externo em direção ao cobre.
-          </p>
-        )}
-
-        {focus === "catodo" && (
-          <p>
-            <strong className="text-amber-200">Cátodo (+) — Redução do Cobre (E°_red = +0,34 V):</strong>{" "}
-            Por ter maior potencial de redução, os íons <code className="text-text">Cu²⁺</code> da solução capturam os elétrons que chegam (<code className="text-text">Cu²⁺(aq) + 2e⁻ → Cu(s)</code>). A placa de cobre <strong className="text-text">aumenta de massa</strong> e a solução azul de <code className="text-text">CuSO₄</code> fica progressivamente mais clara.
-          </p>
-        )}
-
-        {focus === "ponte" && (
-          <p>
-            <strong className="text-purple-300">Ponte Salina (KCl) — Eletroneutralidade:</strong>{" "}
-            Sem ela, o acúmulo de cargas <code className="text-text">Zn²⁺</code> no ânodo e a falta de <code className="text-text">Cu²⁺</code> no cátodo travariam a pilha em frações de segundo. Os ânions <strong className="text-emerald-300">Cl⁻ migram para o ânodo</strong> e os cátions <strong className="text-purple-200">K⁺ migram para o cátodo</strong>, mantendo as soluções eletricamente neutras!
-          </p>
-        )}
+          <span className="inline-flex items-center gap-1 rounded-md bg-bg/80 border border-line px-2 py-0.5 font-mono text-[11px] text-text-soft">
+            <ArrowRightLeft className="h-3 w-3 text-[#A7F3D0]" aria-hidden="true" />
+            {activeInfo.equation}
+          </span>
+        </div>
+        <p className="mt-1.5 text-xs sm:text-sm text-text-soft leading-relaxed">
+          {activeInfo.detail}
+        </p>
       </div>
     </section>
   );
