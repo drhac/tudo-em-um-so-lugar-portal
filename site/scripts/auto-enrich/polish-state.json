@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T06:21:24.487Z",
+  "lastRunAt": "2026-12-07T06:36:22.688Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -486,6 +486,35 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T06:21:24.487Z"
+    },
+    "chemistry-content/reacoes-organicas": {
+      "subject": "Química",
+      "slug": "reacoes-organicas",
+      "addedChars": 7306,
+      "h2Count": 4,
+      "chapterTitles": [
+        "Oxidação de Álcoois e o Teste do Bafômetro",
+        "Oxidação e Ozonólise de Alcenos",
+        "Tabela Comparativa: Oxidação de Álcoois e de Alcenos",
+        "Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T06:36:26.206Z"
+    },
+    "geography-content/globalizacao-e-comercio": {
+      "subject": "Geografia",
+      "slug": "globalizacao-e-comercio",
+      "addedChars": 9650,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Globalização: conceito, dimensões e principais características",
+        "Divisão Internacional do Trabalho: estrutura, funções e papéis dos países",
+        "Meio Técnico-Científico-Informacional: bases, atores e impactos no território",
+        "Tabela comparativa: conceitos-chave da globalização",
+        "Exemplos aplicados e questões resolvidas passo a passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T06:36:22.688Z"
     }
   }
 }

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T06:22:35.963Z",
+  "generatedAt": "2026-12-07T06:37:23.549Z",
   "summary": {
-    "generatedAt": "2026-12-07T06:22:35.963Z",
+    "generatedAt": "2026-12-07T06:37:23.549Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 533,
-    "shallow": 12,
+    "covered": 535,
+    "shallow": 10,
     "missing": 2,
-    "coveragePct": 97
+    "coveragePct": 98
   },
   "disciplines": [
     {
@@ -15,10 +15,10 @@
       "subjectName": "Geografia",
       "areaId": "humanas",
       "totalTopics": 65,
-      "covered": 62,
-      "shallow": 2,
+      "covered": 63,
+      "shallow": 1,
       "missing": 1,
-      "coveragePct": 95
+      "coveragePct": 97
     },
     {
       "subjectSlug": "historia",
@@ -115,10 +115,10 @@
       "subjectName": "Química",
       "areaId": "naturezas",
       "totalTopics": 56,
-      "covered": 55,
-      "shallow": 1,
+      "covered": 56,
+      "shallow": 0,
       "missing": 0,
-      "coveragePct": 98
+      "coveragePct": 100
     },
     {
       "subjectSlug": "fisica",
@@ -161,7 +161,7 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 14,
+  "lessonsWithGaps": 12,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -226,71 +226,6 @@
       ],
       "shallow": [],
       "priorityScore": 5
-    },
-    {
-      "key": "chemistry-content/reacoes-organicas",
-      "subjectSlug": "quimica",
-      "subject": "Química",
-      "areaId": "naturezas",
-      "dir": "chemistry-content",
-      "slug": "reacoes-organicas",
-      "targetFile": "site/lib/topics/chemistry-content/reacoes-organicas.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "qui-oxidacao-alcoois-alcenos",
-          "label": "Oxidação de Álcoois (Teste do Bafômetro) e Oxidação/Ozonólise de Alcenos",
-          "terms": [
-            "oxidacao de alcoois",
-            "ozonolise",
-            "bafometro",
-            "oxidacao energetica",
-            "oxidacao branda"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 2
-    },
-    {
-      "key": "geography-content/globalizacao-e-comercio",
-      "subjectSlug": "geografia",
-      "subject": "Geografia",
-      "areaId": "humanas",
-      "dir": "geography-content",
-      "slug": "globalizacao-e-comercio",
-      "targetFile": "site/lib/topics/geography-content/globalizacao-e-comercio.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "geo-globalizacao-dit",
-          "label": "Globalização, Divisão Internacional do Trabalho (DIT) e Meio Técnico-Científico-Informacional",
-          "terms": [
-            "Divisão Internacional do Trabalho",
-            "meio técnico-científico-informacional",
-            "neoliberalismo"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 2
     },
     {
       "key": "math-content/conjuntos-e-intervalos",

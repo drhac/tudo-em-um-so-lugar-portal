@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T06:21:24.487Z",
+  "lastRunAt": "2026-12-07T06:36:22.688Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8513,6 +8513,53 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T06:21:24.487Z"
+    },
+    {
+      "id": "chemistry-content/reacoes-organicas-p3b-2026-12-07T06:36:26.206Z",
+      "phase": 4,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "reacoes-organicas",
+      "href": "/naturezas/quimica/reacoes-organicas/",
+      "beforeChars": 62898,
+      "addedChars": 7306,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 4,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Oxidação de Álcoois e o Teste do Bafômetro",
+        "Oxidação e Ozonólise de Alcenos",
+        "Tabela Comparativa: Oxidação de Álcoois e de Alcenos",
+        "Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T06:36:26.206Z"
+    },
+    {
+      "id": "geography-content/globalizacao-e-comercio-p3b-2026-12-07T06:36:22.688Z",
+      "phase": 4,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "globalizacao-e-comercio",
+      "href": "/humanas/geografia/globalizacao-e-comercio/",
+      "beforeChars": 5690,
+      "addedChars": 9650,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Globalização: conceito, dimensões e principais características",
+        "Divisão Internacional do Trabalho: estrutura, funções e papéis dos países",
+        "Meio Técnico-Científico-Informacional: bases, atores e impactos no território",
+        "Tabela comparativa: conceitos-chave da globalização",
+        "Exemplos aplicados e questões resolvidas passo a passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T06:36:22.688Z"
     }
   ]
 }
