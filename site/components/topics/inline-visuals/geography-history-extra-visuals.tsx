@@ -1,7 +1,8 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { CloudRain, Globe2, Pause, Play, Users } from "lucide-react";
+import { useSmoothPhase } from "./use-smooth-animation";
 
 export type GeoExtraTab = "atmosfera" | "hidrologia" | "piramide";
 
@@ -35,16 +36,19 @@ export function AtmosphereClimateInlineVisual({
   initialTab?: GeoExtraTab;
   className?: string;
 }): ReactNode {
+  const sectionRef = useRef<HTMLElement | null>(null);
   const [tab, setTab] = useState<GeoExtraTab>(initialTab);
   const [stageIdx, setStageIdx] = useState(1);
   const [playingHydro, setPlayingHydro] = useState(false);
+  const { phase: hydroPhase } = useSmoothPhase(playingHydro && tab === "hidrologia", 2.8, sectionRef);
 
   const stage = PYRAMID_STAGES[stageIdx] ?? PYRAMID_STAGES[1];
 
   return (
     <section
+      ref={sectionRef}
       aria-label="Laboratório visual de Geografia Física e Demografia"
-      className={`overflow-hidden rounded-2xl border border-[#8B5CF6]/35 bg-[#0F1219] p-4 text-[#F2F4F8] shadow-card sm:p-5 ${className}`}
+      className={`lab-dark-surface overflow-hidden rounded-2xl border border-[#8B5CF6]/35 bg-[#0A0E17] p-4 text-[#F2F4F8] shadow-card sm:p-5 ${className}`}
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <span className="inline-flex items-center gap-1.5 rounded-full border border-[#8B5CF6]/40 bg-[#8B5CF6]/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-[#C4B5FD]">
@@ -135,29 +139,24 @@ export function AtmosphereClimateInlineVisual({
             <text x="120" y="176" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="600">
               4. Infiltração / Aquíferos
             </text>
-            {/* Setas */}
+            {/* Setas 60fps via requestAnimationFrame */}
             <path
               d="M 480 150 Q 465 92 315 54"
               fill="none"
               stroke="#38BDF8"
-              strokeWidth="2.5"
-              strokeDasharray="6 5"
-            >
-              {playingHydro ? (
-                <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.2s" repeatCount="indefinite" />
-              ) : null}
-            </path>
+              strokeWidth="2.8"
+              strokeDasharray="7 5"
+              strokeDashoffset={-hydroPhase * 36}
+            />
             <text x="452" y="96" fill="#BAE6FD" fontSize="11" fontWeight="700">1. Evapotranspiração</text>
             <path
               d="M 190 78 L 170 120 M 220 78 L 200 124 M 250 78 L 230 126"
               stroke="#60A5FA"
-              strokeWidth="2.5"
-              strokeDasharray="5 4"
-            >
-              {playingHydro ? (
-                <animate attributeName="stroke-dashoffset" from="18" to="0" dur="0.9s" repeatCount="indefinite" />
-              ) : null}
-            </path>
+              strokeWidth="2.8"
+              strokeLinecap="round"
+              strokeDasharray="6 4"
+              strokeDashoffset={-hydroPhase * 30}
+            />
             <text x="95" y="102" fill="#93C5FD" fontSize="11" fontWeight="700">3. Precipitação</text>
           </svg>
           <p className="inline-flex items-center gap-1.5 text-xs text-[#A7AFBF]">
@@ -199,7 +198,7 @@ export function AtmosphereClimateInlineVisual({
                 <div key={ageLabel} className="grid grid-cols-[1fr_3.2rem_1fr] items-center gap-2">
                   <div className="flex justify-end">
                     <div
-                      className="h-3.5 rounded-l-full transition-all duration-300"
+                      className="h-3.5 rounded-l-full transition-[width,background-color] duration-500 ease-out"
                       style={{ width: `${widthPct}%`, backgroundColor: stage.color, opacity: 0.85 }}
                     />
                   </div>
@@ -208,7 +207,7 @@ export function AtmosphereClimateInlineVisual({
                   </span>
                   <div className="flex justify-start">
                     <div
-                      className="h-3.5 rounded-r-full transition-all duration-300"
+                      className="h-3.5 rounded-r-full transition-[width,background-color] duration-500 ease-out"
                       style={{ width: `${Math.min(100, widthPct + 3)}%`, backgroundColor: stage.color }}
                     />
                   </div>

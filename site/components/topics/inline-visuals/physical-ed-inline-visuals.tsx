@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { Activity, Pause, Play } from "lucide-react";
+import { useSmoothPhase } from "./use-smooth-animation";
 
 export type PeVisualId =
   | "musculos-planos"
@@ -178,207 +179,443 @@ export function PhysicalEdInlineVisual({
   kind: PeVisualId;
   className?: string;
 }): ReactNode {
+  const figureRef = useRef<HTMLElement | null>(null);
   const [playing, setPlaying] = useState(false); // Sempre inicia pausado!
-  const [tick, setTick] = useState(0);
   const [activeIdx, setActiveIdx] = useState(0);
   const [muscleMode, setMuscleMode] = useState<"concentrica" | "excentrica" | "isometrica">("concentrica");
 
-  useEffect(() => {
-    if (!playing) return;
-    if (typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
-    }
-    const id = window.setInterval(() => setTick((t) => (t + 1) % 120), 65);
-    return () => window.clearInterval(id);
-  }, [playing]);
-
+  const { phase: p } = useSmoothPhase(playing, 3.2, figureRef);
   const spec = PE_SPECS[kind];
   const current = spec.items[activeIdx] ?? spec.items[0];
-  const p = (tick % 40) / 40;
-  const contract = 0.5 - 0.5 * Math.cos(p * Math.PI * 2); // 0..1..0
+  const contract = 0.5 - 0.5 * Math.cos(p * Math.PI * 2); // 0..1..0 suave
+  const wave = Math.sin(p * Math.PI * 2);
 
   const renderSvg = (): ReactNode => {
-    if (kind === "sarcomero-energia") {
-      const slide = contract * 36; // Actina desliza para dentro encurtando a distância entre discos Z
-      return (
-        <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Animação do Sarcômero (Actina e Miosina) e Sistemas de ATP">
-          <rect width="460" height="220" rx="14" fill="#0b1220" />
-          <text x="230" y="24" textAnchor="middle" fill="#fde68a" fontSize="11.5" fontWeight="700">
-            Sarcômero · Deslizamento de Actina (azul) sobre Miosina (rosa)
-          </text>
-          {/* Discos Z (aproximam-se na contração!) */}
-          <line x1={62 + slide} y1="46" x2={62 + slide} y2="144" stroke="#f59e0b" strokeWidth="6" strokeLinecap="round" />
-          <line x1={398 - slide} y1="46" x2={398 - slide} y2="144" stroke="#f59e0b" strokeWidth="6" strokeLinecap="round" />
-          {/* Linha M central */}
-          <line x1="230" y1="52" x2="230" y2="138" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 3" />
-          {/* Filamentos finos de Actina ancorados nos Discos Z */}
-          {[62, 95, 128].map((y) => (
-            <g key={y}>
-              <line x1={64 + slide} y1={y} x2={182 + slide} y2={y} stroke="#38bdf8" strokeWidth="3.6" strokeLinecap="round" />
-              <line x1={396 - slide} y1={y} x2={278 - slide} y2={y} stroke="#38bdf8" strokeWidth="3.6" strokeLinecap="round" />
+    switch (kind) {
+      case "sarcomero-energia": {
+        const slide = contract * 36;
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Animação do Sarcômero (Actina e Miosina) e Sistemas de ATP">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="24" textAnchor="middle" fill="#fde68a" fontSize="11.2" fontWeight="700">
+              Sarcômero · Deslizamento de Actina (azul) sobre Miosina (rosa)
+            </text>
+            {/* Discos Z */}
+            <line x1={62 + slide} y1="46" x2={62 + slide} y2="144" stroke="#f59e0b" strokeWidth="6" strokeLinecap="round" />
+            <line x1={398 - slide} y1="46" x2={398 - slide} y2="144" stroke="#f59e0b" strokeWidth="6" strokeLinecap="round" />
+            <line x1="230" y1="50" x2="230" y2="140" stroke="#64748b" strokeWidth="1.8" strokeDasharray="4 3" />
+            {/* Filamentos finos de Actina */}
+            {[62, 95, 128].map((y) => (
+              <g key={y}>
+                <line x1={64 + slide} y1={y} x2={182 + slide} y2={y} stroke="#38bdf8" strokeWidth="3.6" strokeLinecap="round" />
+                <line x1={396 - slide} y1={y} x2={278 - slide} y2={y} stroke="#38bdf8" strokeWidth="3.6" strokeLinecap="round" />
+              </g>
+            ))}
+            {/* Filamentos grossos de Miosina com pontes cruzadas */}
+            {[78, 112].map((y) => (
+              <g key={y}>
+                <line x1="146" y1={y} x2="314" y2={y} stroke="#f43f5e" strokeWidth="6.5" strokeLinecap="round" />
+                {[162, 188, 272, 298].map((hx) => (
+                  <path
+                    key={hx}
+                    d={`M${hx} ${y} L${hx + (hx < 230 ? -4 : 4)} ${y - 9 + contract * 3}`}
+                    stroke="#fda4af"
+                    strokeWidth="2.4"
+                    strokeLinecap="round"
+                  />
+                ))}
+              </g>
+            ))}
+            <text x={62 + slide} y="160" textAnchor="middle" fill="#fbbf24" fontSize="10" fontWeight="700">Disco Z</text>
+            <text x={398 - slide} y="160" textAnchor="middle" fill="#fbbf24" fontSize="10" fontWeight="700">Disco Z</text>
+            <text x="230" y="160" textAnchor="middle" fill="#cbd5e1" fontSize="9.8">Linha M (Zona H diminui na contração)</text>
+            <rect x="36" y="178" width="122" height="30" rx="9" fill="#f43f5e" fillOpacity={activeIdx === 1 ? "0.38" : "0.2"} stroke="#fb7185" />
+            <text x="97" y="197" textAnchor="middle" fill="#fecdd3" fontSize="9.8" fontWeight="700">ATP-CP · 0–10s</text>
+            <rect x="169" y="178" width="122" height="30" rx="9" fill="#f59e0b" fillOpacity={activeIdx === 2 ? "0.38" : "0.2"} stroke="#fbbf24" />
+            <text x="230" y="197" textAnchor="middle" fill="#fde68a" fontSize="9.8" fontWeight="700">Glicolítico · 15s–2m</text>
+            <rect x="302" y="178" width="122" height="30" rx="9" fill="#10b981" fillOpacity={activeIdx === 3 ? "0.38" : "0.2"} stroke="#34d399" />
+            <text x="363" y="197" textAnchor="middle" fill="#a7f3d0" fontSize="9.8" fontWeight="700">Aeróbio · &gt; 2 min</text>
+          </svg>
+        );
+      }
+
+      case "musculos-planos": {
+        const angle =
+          muscleMode === "isometrica"
+            ? -48
+            : muscleMode === "concentrica"
+              ? -14 - contract * 76
+              : -90 + contract * 76;
+        const rad = (angle * Math.PI) / 180;
+        const elbowX = 292;
+        const elbowY = 148;
+        const handX = elbowX + Math.cos(rad) * 78;
+        const handY = elbowY + Math.sin(rad) * 78;
+        const bicepsBulge = muscleMode === "isometrica" ? 16 : 11 + ((-angle) / 90) * 10;
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Anatomia muscular orgânica e contração do bíceps">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            {/* Silhueta anatômica orgânica esculpida (sem blocos quadrados!) */}
+            <g transform="translate(90, 22)">
+              <circle cx="0" cy="14" r="11" fill="#334155" stroke="#94a3b8" strokeWidth="1.6" />
+              {/* Ombros + Peitoral anatômico */}
+              <path d="M-24 34 C-22 26 22 26 24 34 L18 54 Q0 58 -18 54 Z" fill="#f43f5e" fillOpacity={activeIdx === 1 ? "0.68" : "0.42"} stroke="#fb7185" strokeWidth="1.6" />
+              {/* Abdome / Core */}
+              <path d="M-15 56 L15 56 L12 90 Q0 94 -12 90 Z" fill="#f59e0b" fillOpacity="0.34" stroke="#fbbf24" strokeWidth="1.4" />
+              {/* Braços esculpidos (Bíceps) */}
+              <path d="M-24 34 C-34 46 -34 64 -26 78 C-20 68 -18 52 -20 42 Z" fill="#38bdf8" fillOpacity={activeIdx === 0 ? "0.7" : "0.42"} stroke="#7dd3fc" strokeWidth="1.4" />
+              <path d="M24 34 C34 46 34 64 26 78 C20 68 18 52 20 42 Z" fill="#38bdf8" fillOpacity={activeIdx === 0 ? "0.7" : "0.42"} stroke="#7dd3fc" strokeWidth="1.4" />
+              {/* Quadríceps esculpidos */}
+              <path d="M-16 92 C-20 112 -18 130 -10 142 C-4 130 -3 110 -4 92 Z" fill="#10b981" fillOpacity={activeIdx === 2 ? "0.72" : "0.44"} stroke="#34d399" strokeWidth="1.5" />
+              <path d="M16 92 C20 112 18 130 10 142 C4 130 3 110 4 92 Z" fill="#10b981" fillOpacity={activeIdx === 2 ? "0.72" : "0.44"} stroke="#34d399" strokeWidth="1.5" />
+              {/* Panturrilhas */}
+              <path d="M-14 144 C-16 156 -12 168 -8 176 C-4 166 -4 154 -7 144 Z" fill="#a78bfa" fillOpacity="0.45" stroke="#c4b5fd" strokeWidth="1.3" />
+              <path d="M14 144 C16 156 12 168 8 176 C4 166 4 154 7 144 Z" fill="#a78bfa" fillOpacity="0.45" stroke="#c4b5fd" strokeWidth="1.3" />
+              <line x1="0" y1="0" x2="0" y2="180" stroke="#64748b" strokeDasharray="3 3" />
             </g>
-          ))}
-          {/* Filamentos grossos de Miosina centrais (tamanho fixo!) */}
-          {[78, 112].map((y) => (
-            <g key={y}>
-              <line x1="146" y1={y} x2="314" y2={y} stroke="#f43f5e" strokeWidth="6.5" strokeLinecap="round" />
-              {[162, 188, 272, 298].map((hx) => (
-                <circle key={hx} cx={hx} cy={y - 6} r="3" fill="#fda4af" />
-              ))}
+            <text x="90" y="214" textAnchor="middle" fill="#cbd5e1" fontSize="9.6">Grupos musculares · Plano sagital</text>
+
+            {/* Articulação do cotovelo + Bíceps fusiforme */}
+            <text x="312" y="26" textAnchor="middle" fill="#fde68a" fontSize="11.2" fontWeight="700">
+              Contração {muscleMode === "concentrica" ? "Concêntrica (encurta)" : muscleMode === "excentrica" ? "Excêntrica (freia alongando)" : "Isométrica (tensão fixa)"}
+            </text>
+            <line x1="292" y1="54" x2={elbowX} y2={elbowY} stroke="#e2e8f0" strokeWidth="9.5" strokeLinecap="round" />
+            {/* Bíceps com tendões superior e inferior */}
+            <path
+              d={`M290 62 C${282 - bicepsBulge} 84 ${282 - bicepsBulge} 122 292 140 C296 122 294 84 290 62 Z`}
+              fill="#ef4444"
+              fillOpacity="0.68"
+              stroke="#fca5a5"
+              strokeWidth="2"
+            />
+            {/* Tríceps antagonista */}
+            <path d="M294 64 C314 86 314 122 294 140 Z" fill="#38bdf8" fillOpacity="0.32" stroke="#7dd3fc" strokeWidth="1.6" />
+            <line x1={elbowX} y1={elbowY} x2={handX} y2={handY} stroke="#cbd5e1" strokeWidth="8.5" strokeLinecap="round" />
+            <circle cx={elbowX} cy={elbowY} r="7" fill="#fbbf24" stroke="#080e1a" strokeWidth="1.5" />
+            <circle cx={handX} cy={handY} r="12" fill="#8b5cf6" stroke="#ddd6fe" strokeWidth="2" />
+            <text x={handX} y={handY + 3.5} textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="700">kg</text>
+            <text x="234" y="106" textAnchor="middle" fill="#fca5a5" fontSize="10" fontWeight="700">Bíceps</text>
+            <text x="348" y="106" textAnchor="middle" fill="#7dd3fc" fontSize="10">Tríceps</text>
+            <text x="312" y="212" textAnchor="middle" fill="#94a3b8" fontSize="9.8">Fulcro articular · Agonista × Antagonista</text>
+          </svg>
+        );
+      }
+
+      case "rcp-socorros": {
+        const push = playing ? Math.max(0, Math.sin(p * Math.PI * 6)) * 11 : 0;
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Protocolo visual RCP 30:2 e PRICE">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="24" textAnchor="middle" fill="#fda4af" fontSize="11.2" fontWeight="700">
+              Suporte Básico de Vida · RCP (100–120 compressões/min · 5–6 cm)
+            </text>
+            <line x1="60" y1="164" x2="400" y2="164" stroke="#334155" strokeWidth="3" />
+            {/* Perfil anatômico de tronco supino + costelas */}
+            <path
+              d={`M96 164 C112 108 192 ${104 + push} 252 ${114 + push} C312 122 350 132 372 164 Z`}
+              fill="#ef4444"
+              fillOpacity="0.2"
+              stroke="#fca5a5"
+              strokeWidth="2.4"
+            />
+            {/* Coração anatômico sendo comprimido entre esterno e coluna */}
+            <g transform={`translate(216, ${138 + push * 0.55}) scale(${1 - push * 0.015}) translate(-216, -138)`}>
+              <path d="M216 126 C210 118 196 120 198 134 C200 146 210 152 216 156 C222 152 232 146 234 134 C236 120 222 118 216 126 Z" fill="#ef4444" fillOpacity="0.82" stroke="#fecaca" strokeWidth="1.6" />
             </g>
-          ))}
-          <text x={62 + slide} y="160" textAnchor="middle" fill="#fbbf24" fontSize="10" fontWeight="700">Disco Z</text>
-          <text x={398 - slide} y="160" textAnchor="middle" fill="#fbbf24" fontSize="10" fontWeight="700">Disco Z</text>
-          <text x="230" y="160" textAnchor="middle" fill="#cbd5e1" fontSize="10">Linha M (Zona H diminui!)</text>
-          {/* Barras dos 3 sistemas energéticos abaixo */}
-          <rect x="36" y="176" width="122" height="28" rx="8" fill="#f43f5e" fillOpacity="0.22" stroke="#fb7185" />
-          <text x="97" y="194" textAnchor="middle" fill="#fecdd3" fontSize="9.8" fontWeight="700">ATP-CP · 0–10s</text>
-          <rect x="169" y="176" width="122" height="28" rx="8" fill="#f59e0b" fillOpacity="0.22" stroke="#fbbf24" />
-          <text x="230" y="194" textAnchor="middle" fill="#fde68a" fontSize="9.8" fontWeight="700">Glicolítico · 15s–2m</text>
-          <rect x="302" y="176" width="122" height="28" rx="8" fill="#10b981" fillOpacity="0.22" stroke="#34d399" />
-          <text x="363" y="194" textAnchor="middle" fill="#a7f3d0" fontSize="9.8" fontWeight="700">Aeróbio · &gt; 2 min</text>
-        </svg>
-      );
-    }
-
-    if (kind === "musculos-planos") {
-      // Braço flexionando (concêntrica / excêntrica / isométrica) + silhueta muscular
-      const angle =
-        muscleMode === "isometrica"
-          ? -45
-          : muscleMode === "concentrica"
-            ? -15 - contract * 75
-            : -90 + contract * 75;
-      const rad = (angle * Math.PI) / 180;
-      const elbowX = 292;
-      const elbowY = 148;
-      const handX = elbowX + Math.cos(rad) * 78;
-      const handY = elbowY + Math.sin(rad) * 78;
-      const bicepsBulge = muscleMode === "isometrica" ? 16 : 12 + ((-angle) / 90) * 10;
-      return (
-        <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Anatomia muscular e contração do bíceps">
-          <rect width="460" height="220" rx="14" fill="#0b1220" />
-          {/* Silhueta humana com grupos musculares destacados à esquerda */}
-          <g transform="translate(88, 22)">
-            <circle cx="0" cy="14" r="11" fill="#334155" stroke="#94a3b8" strokeWidth="1.6" />
-            {/* Peitoral */}
-            <rect x="-20" y="30" width="40" height="22" rx="8" fill="#f43f5e" fillOpacity="0.45" stroke="#fb7185" strokeWidth="1.6" />
-            {/* Core / Abdome */}
-            <rect x="-14" y="54" width="28" height="34" rx="6" fill="#f59e0b" fillOpacity="0.32" stroke="#fbbf24" strokeWidth="1.4" />
-            {/* Braços (bíceps) */}
-            <rect x="-32" y="32" width="10" height="44" rx="5" fill="#38bdf8" fillOpacity="0.45" stroke="#7dd3fc" />
-            <rect x="22" y="32" width="10" height="44" rx="5" fill="#38bdf8" fillOpacity="0.45" stroke="#7dd3fc" />
-            {/* Quadríceps */}
-            <rect x="-16" y="92" width="13" height="48" rx="6" fill="#10b981" fillOpacity="0.45" stroke="#34d399" strokeWidth="1.6" />
-            <rect x="3" y="92" width="13" height="48" rx="6" fill="#10b981" fillOpacity="0.45" stroke="#34d399" strokeWidth="1.6" />
-            {/* Panturrilhas */}
-            <rect x="-14" y="143" width="10" height="30" rx="5" fill="#a78bfa" fillOpacity="0.4" stroke="#c4b5fd" />
-            <rect x="4" y="143" width="10" height="30" rx="5" fill="#a78bfa" fillOpacity="0.4" stroke="#c4b5fd" />
-            {/* Eixo sagital */}
-            <line x1="0" y1="0" x2="0" y2="178" stroke="#64748b" strokeDasharray="3 3" />
-          </g>
-          <text x="88" y="210" textAnchor="middle" fill="#cbd5e1" fontSize="9.8">Principais grupos musculares</text>
-
-          {/* Zoom mecânico da articulação do cotovelo à direita */}
-          <text x="315" y="26" textAnchor="middle" fill="#fde68a" fontSize="11.5" fontWeight="700">
-            Contração {muscleMode === "concentrica" ? "Concêntrica (encurta)" : muscleMode === "excentrica" ? "Excêntrica (freia alongando)" : "Isométrica (tensão fixa)"}
-          </text>
-          {/* Úmero */}
-          <line x1="292" y1="56" x2={elbowX} y2={elbowY} stroke="#e2e8f0" strokeWidth="10" strokeLinecap="round" />
-          {/* Bíceps (agonista contraindo) */}
-          <ellipse cx="276" cy="102" rx={bicepsBulge} ry="34" fill="#ef4444" fillOpacity="0.58" stroke="#fca5a5" strokeWidth="2" />
-          {/* Tríceps (antagonista) */}
-          <ellipse cx="308" cy="102" rx="10" ry="32" fill="#38bdf8" fillOpacity="0.3" stroke="#7dd3fc" strokeWidth="1.6" />
-          {/* Antebraço + Halter */}
-          <line x1={elbowX} y1={elbowY} x2={handX} y2={handY} stroke="#cbd5e1" strokeWidth="8.5" strokeLinecap="round" />
-          <circle cx={elbowX} cy={elbowY} r="7" fill="#fbbf24" />
-          <circle cx={handX} cy={handY} r="12" fill="#8b5cf6" stroke="#ddd6fe" strokeWidth="2" />
-          <text x={handX} y={handY + 3.5} textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="700">kg</text>
-          <text x="234" y="106" textAnchor="middle" fill="#fca5a5" fontSize="10" fontWeight="700">Bíceps</text>
-          <text x="348" y="106" textAnchor="middle" fill="#7dd3fc" fontSize="10">Tríceps</text>
-          <text x="315" y="206" textAnchor="middle" fill="#94a3b8" fontSize="10">Articulação = fulcro · Bíceps (agonista) × Tríceps (antagonista)</text>
-        </svg>
-      );
-    }
-
-    if (kind === "rcp-socorros") {
-      const push = playing ? Math.max(0, Math.sin(p * Math.PI * 4)) * 10 : 0;
-      return (
-        <svg viewBox="0 0 460 210" className="h-auto w-full" role="img" aria-label="Protocolo visual RCP 30:2 e PRICE">
-          <rect width="460" height="210" rx="14" fill="#0b1220" />
-          <text x="230" y="26" textAnchor="middle" fill="#fda4af" fontSize="11.5" fontWeight="700">
-            Suporte Básico de Vida · RCP (100–120 compressões/min · 5–6 cm)
-          </text>
-          {/* Tórax em perfil */}
-          <path d="M70 156 L390 156" stroke="#334155" strokeWidth="3" />
-          <path d={`M110 156 C125 104 205 ${104 + push} 255 ${112 + push} C310 120 345 130 365 156 Z`} fill="#ef4444" fillOpacity="0.22" stroke="#fca5a5" strokeWidth="2.4" />
-          {/* Coração sendo comprimido */}
-          <circle cx="215" cy={132 + push * 0.6} r={14 - push * 0.25} fill="#ef4444" fillOpacity="0.7" stroke="#fecaca" strokeWidth="2" />
-          {/* Mãos sobrepostas no esterno */}
-          <g transform={`translate(0, ${push})`}>
-            <rect x="192" y="88" width="46" height="16" rx="7" fill="#38bdf8" stroke="#bae6fd" strokeWidth="2" />
-            <path d="M215 48 L215 84 M207 74 L215 84 L223 74" stroke="#fde047" strokeWidth="3" strokeLinecap="round" fill="none" />
-          </g>
-          <text x="215" y="42" textAnchor="middle" fill="#fde68a" fontSize="10" fontWeight="700">Braços estendidos (90°)</text>
-          <text x="230" y="186" textAnchor="middle" fill="#a7f3d0" fontSize="10.5" fontWeight="600">
-            1. Cena segura → 2. SAMU 192 + DEA → 3. Compressões fortes e contínuas (30:2)
-          </text>
-        </svg>
-      );
-    }
-
-    // Visual estrutural interativo e animado para os demais tópicos de Educação Física
-    const colors = ["#fbbf24", "#38bdf8", "#34d399", "#c084fc"];
-    const boxW = Math.floor(404 / spec.items.length) - 10;
-    return (
-      <svg viewBox="0 0 460 205" className="h-auto w-full" role="img" aria-label={spec.title}>
-        <rect width="460" height="205" rx="14" fill="#0b1220" />
-        <text x="230" y="28" textAnchor="middle" fill="#fde68a" fontSize="11.5" fontWeight="700">
-          {spec.title.slice(0, 62)}
-        </text>
-        {spec.items.map((it, idx) => {
-          const x = 28 + idx * (boxW + 14);
-          const col = colors[idx % colors.length];
-          const sel = idx === activeIdx;
-          const dy = playing ? Math.sin(p * Math.PI * 2 + idx * 1.2) * 4 : 0;
-          return (
-            <g key={it.label} transform={`translate(0, ${dy})`} onClick={() => setActiveIdx(idx)} style={{ cursor: "pointer" }}>
-              <rect
-                x={x}
-                y="56"
-                width={boxW}
-                height="96"
-                rx="12"
-                fill={col}
-                fillOpacity={sel ? 0.25 : 0.12}
-                stroke={col}
-                strokeWidth={sel ? 2.5 : 1.5}
-              />
-              <circle cx={x + boxW / 2} cy="80" r="14" fill={col} fillOpacity="0.3" stroke={col} strokeWidth="1.6" />
-              <text x={x + boxW / 2} y="84" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="700">
-                {idx + 1}
-              </text>
-              <text x={x + boxW / 2} y="114" textAnchor="middle" fill="#f8fafc" fontSize="9.8" fontWeight="700">
-                {it.label.slice(0, 19)}
-              </text>
-              {it.label.length > 19 ? (
-                <text x={x + boxW / 2} y="128" textAnchor="middle" fill="#cbd5e1" fontSize="9">
-                  {it.label.slice(19, 38)}
-                </text>
-              ) : null}
+            {/* Mãos sobrepostas e seta de força vertical */}
+            <g transform={`translate(0, ${push})`}>
+              <rect x="192" y="88" width="48" height="16" rx="8" fill="#38bdf8" stroke="#bae6fd" strokeWidth="2" />
+              <path d="M216 48 L216 84 M208 74 L216 84 L224 74" stroke="#fde047" strokeWidth="3" strokeLinecap="round" fill="none" />
             </g>
-          );
-        })}
-        <text x="230" y="182" textAnchor="middle" fill="#94a3b8" fontSize="10">
-          Clique nos blocos para explorar a estrutura biomecânica e conceitual
-        </text>
-      </svg>
-    );
+            {/* Medidor de profundidade 5–6 cm */}
+            <line x1="274" y1="106" x2="274" y2="124" stroke="#fde047" strokeWidth="2" />
+            <text x="320" y="118" fill="#fde68a" fontSize="9.5" fontWeight="700">5–6 cm (retorno total!)</text>
+            <text x="216" y="42" textAnchor="middle" fill="#fde68a" fontSize="9.8" fontWeight="700">Braços estendidos (90°)</text>
+            <text x="230" y="198" textAnchor="middle" fill="#a7f3d0" fontSize="10.2" fontWeight="600">
+              1. Cena segura → 2. SAMU 192 + DEA → 3. Compressões contínuas (30:2)
+            </text>
+          </svg>
+        );
+      }
+
+      /* ============ 11 NOVAS ILUSTRAÇÕES BIOMECÂNICAS & TÁTICAS (ZERO BLOCOS GENÉRICOS!) ============ */
+
+      case "capacidades-alavancas": {
+        const tilt = wave * 7;
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="As 3 classes de alavancas biomecânicas no corpo humano">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="22" textAnchor="middle" fill="#fde68a" fontSize="11.2" fontWeight="700">
+              Alavancas no Corpo Humano: Fulcro (▲) · Força Potente (F) · Resistência (R)
+            </text>
+            {/* 1ª Classe: Interfixa (Pescoço) */}
+            <g transform="translate(82, 118)">
+              <g transform={`rotate(${tilt})`}>
+                <line x1="-54" y1="0" x2="54" y2="0" stroke="#e2e8f0" strokeWidth="4.5" strokeLinecap="round" />
+                <path d="M-42 0 L-42 26" stroke="#38bdf8" strokeWidth="3" strokeLinecap="round" />
+                <text x="-42" y="40" textAnchor="middle" fill="#7dd3fc" fontSize="9.5" fontWeight="700">F</text>
+                <circle cx="42" cy="-14" r="10" fill="#f43f5e" fillOpacity="0.6" stroke="#fda4af" strokeWidth="1.6" />
+                <text x="42" y="-11" textAnchor="middle" fill="#fff" fontSize="9" fontWeight="700">R</text>
+              </g>
+              <polygon points="0,4 -11,22 11,22" fill="#fbbf24" />
+              <text y="66" textAnchor="middle" fill="#fde68a" fontSize="10" fontWeight="700">1ª Classe (Pescoço)</text>
+              <text y="80" textAnchor="middle" fill="#94a3b8" fontSize="8.6">Fulcro no meio</text>
+            </g>
+            {/* 2ª Classe: Inter-resistente (Panturrilha / Ponta do pé) */}
+            <g transform="translate(230, 118)">
+              <g transform={`rotate(${-Math.abs(tilt) * 0.8}, -52, 0)`}>
+                <line x1="-52" y1="0" x2="52" y2="0" stroke="#e2e8f0" strokeWidth="4.5" strokeLinecap="round" />
+                <circle cx="0" cy="-14" r="10" fill="#f43f5e" fillOpacity="0.6" stroke="#fda4af" strokeWidth="1.6" />
+                <text x="0" y="-11" textAnchor="middle" fill="#fff" fontSize="9" fontWeight="700">R</text>
+                <path d="M44 0 L44 -30" stroke="#34d399" strokeWidth="3" strokeLinecap="round" />
+                <text x="44" y="-36" textAnchor="middle" fill="#6ee7b7" fontSize="9.5" fontWeight="700">F ↑</text>
+              </g>
+              <polygon points="-52,4 -62,22 -42,22" fill="#fbbf24" />
+              <text y="66" textAnchor="middle" fill="#6ee7b7" fontSize="10" fontWeight="700">2ª Classe (Panturrilha)</text>
+              <text y="80" textAnchor="middle" fill="#94a3b8" fontSize="8.6">Resistência no meio</text>
+            </g>
+            {/* 3ª Classe: Interpotente (Bíceps - mais comum!) */}
+            <g transform="translate(378, 118)">
+              <g transform={`rotate(${-Math.abs(tilt) * 1.1}, -52, 0)`}>
+                <line x1="-52" y1="0" x2="52" y2="0" stroke="#e2e8f0" strokeWidth="4.5" strokeLinecap="round" />
+                <path d="M-16 0 L-16 -30" stroke="#38bdf8" strokeWidth="3" strokeLinecap="round" />
+                <text x="-16" y="-36" textAnchor="middle" fill="#7dd3fc" fontSize="9.5" fontWeight="700">F ↑</text>
+                <circle cx="44" cy="-14" r="10" fill="#f43f5e" fillOpacity="0.6" stroke="#fda4af" strokeWidth="1.6" />
+                <text x="44" y="-11" textAnchor="middle" fill="#fff" fontSize="9" fontWeight="700">R</text>
+              </g>
+              <polygon points="-52,4 -62,22 -42,22" fill="#fbbf24" />
+              <text y="66" textAnchor="middle" fill="#7dd3fc" fontSize="10" fontWeight="700">3ª Classe (Bíceps)</text>
+              <text y="80" textAnchor="middle" fill="#94a3b8" fontSize="8.6">Força no meio (velocidade)</text>
+            </g>
+          </svg>
+        );
+      }
+
+      case "quadras-taticas": {
+        const shift = contract * 38;
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Geometria tática em quadra: amplitude, profundidade e compactação">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="22" textAnchor="middle" fill="#a7f3d0" fontSize="11.2" fontWeight="700">
+              Lógica Tática: Amplitude &amp; Profundidade (Ataque) × Compactação (Defesa)
+            </text>
+            {/* Quadra esportiva vista de cima */}
+            <rect x="44" y="38" width="372" height="152" rx="10" fill="#064e3b" fillOpacity="0.38" stroke="#34d399" strokeWidth="2" />
+            <line x1="230" y1="38" x2="230" y2="190" stroke="#34d399" strokeOpacity="0.6" strokeWidth="1.6" />
+            <circle cx="230" cy="114" r="24" fill="none" stroke="#34d399" strokeOpacity="0.6" strokeWidth="1.6" />
+            <rect x="44" y="76" width="46" height="76" fill="none" stroke="#34d399" strokeOpacity="0.6" strokeWidth="1.6" />
+            <rect x="370" y="76" width="46" height="76" fill="none" stroke="#34d399" strokeOpacity="0.6" strokeWidth="1.6" />
+
+            {/* Bloco defensivo azul compacto */}
+            <ellipse cx={308 + shift * 0.4} cy="114" rx="34" ry="44" fill="#38bdf8" fillOpacity="0.16" stroke="#38bdf8" strokeDasharray="4 3" />
+            {[[294, 88], [294, 114], [294, 140], [326, 100], [326, 128]].map(([x, y], i) => (
+              <circle key={i} cx={x + shift * 0.4} cy={y} r="7" fill="#0ea5e9" stroke="#e0f2fe" strokeWidth="1.6" />
+            ))}
+            {/* Atacantes âmbar abrindo amplitude e infiltrando */}
+            {[[164, 58], [164, 170], [218, 114], [252, 82]].map(([x, y], i) => (
+              <circle key={i} cx={x + shift} cy={y} r="7.5" fill="#f59e0b" stroke="#fef3c7" strokeWidth="1.6" />
+            ))}
+            {/* Linha de passe em profundidade */}
+            <path d={`M${218 + shift} 114 Q${262 + shift} 70 ${344} 64`} fill="none" stroke="#fde047" strokeWidth="2.4" strokeDasharray="5 3" strokeDashoffset={-p * 32} />
+            <circle cx={218 + shift + p * 120} cy={114 - p * 48} r="4.5" fill="#ffffff" />
+            <text x="148" y="210" textAnchor="middle" fill="#fde68a" fontSize="9.6" fontWeight="700">Ataque abre espaço (Amplitude)</text>
+            <text x="330" y="210" textAnchor="middle" fill="#7dd3fc" fontSize="9.6" fontWeight="700">Defesa fecha corredor central</text>
+          </svg>
+        );
+      }
+
+      case "biomecanica-gesto": {
+        const jumpX = 76 + p * 308;
+        const jumpY = 160 - Math.sin(p * Math.PI) * 84;
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Biomecânica da corrida e salto: apoio, impulsão e trajetória parabólica">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="22" textAnchor="middle" fill="#fde68a" fontSize="11.2" fontWeight="700">
+              Cinemática do Salto: Amortecimento → Tripla Extensão → Voo Parabólico
+            </text>
+            <line x1="36" y1="172" x2="424" y2="172" stroke="#475569" strokeWidth="2.6" />
+            {/* Trajetória parabólica do Centro de Massa */}
+            <path d="M76 160 Q230 -8 384 160" fill="none" stroke="#38bdf8" strokeWidth="2.4" strokeDasharray="5 4" />
+            {/* Vetor de força de reação do solo na impulsão (3ª Lei de Newton) */}
+            <line x1="76" y1="172" x2="112" y2="118" stroke="#34d399" strokeWidth="3.2" strokeLinecap="round" />
+            <text x="128" y="136" fill="#6ee7b7" fontSize="9.5" fontWeight="700">Força Reação (F)</text>
+            {/* Centro de massa animado no voo */}
+            <circle cx={jumpX} cy={jumpY} r="10" fill="#f59e0b" stroke="#fef3c7" strokeWidth="2" />
+            <text x={jumpX} y={jumpY + 3.5} textAnchor="middle" fill="#080e1a" fontSize="8.5" fontWeight="800">CG</text>
+            <text x="86" y="198" textAnchor="middle" fill="#6ee7b7" fontSize="9.8" fontWeight="700">1. Impulsão (Tripla Ext.)</text>
+            <text x="230" y="198" textAnchor="middle" fill="#7dd3fc" fontSize="9.8" fontWeight="700">2. Fase Aérea (Parábola)</text>
+            <text x="376" y="198" textAnchor="middle" fill="#fda4af" fontSize="9.8" fontWeight="700">3. Amortecimento</text>
+          </svg>
+        );
+      }
+
+      case "ginastica-equilibrio": {
+        const sway = wave * 18;
+        const stable = Math.abs(sway) < 16;
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Centro de gravidade, base de apoio e conservação do momento angular">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="22" textAnchor="middle" fill="#a7f3d0" fontSize="11.2" fontWeight="700">
+              Equilíbrio (Linha do CG na Base) &amp; Conservação do Momento Angular (I·ω)
+            </text>
+            {/* Esquerda: Equilíbrio sobre base de apoio */}
+            <rect x="66" y="168" width="112" height="10" rx="5" fill="#34d399" fillOpacity="0.45" stroke="#34d399" />
+            <circle cx={122 + sway} cy="88" r="12" fill={stable ? "#34d399" : "#f43f5e"} />
+            <text x={122 + sway} y="92" textAnchor="middle" fill="#080e1a" fontSize="9" fontWeight="800">CG</text>
+            <line x1={122 + sway} y1="100" x2={122 + sway} y2="168" stroke={stable ? "#6ee7b7" : "#fb7185"} strokeWidth="2.4" strokeDasharray="4 3" />
+            <text x="122" y="198" textAnchor="middle" fill="#a7f3d0" fontSize="9.6" fontWeight="700">Base de Apoio Estável</text>
+
+            <line x1="230" y1="42" x2="230" y2="200" stroke="#1e293b" strokeDasharray="4 4" />
+
+            {/* Direita: Giro estendido (lento) vs Grupado (rápido!) */}
+            <g transform={`translate(344, 114) rotate(${p * 360 * (activeIdx === 1 ? 2 : 1)})`}>
+              <circle r={activeIdx === 1 ? "22" : "40"} fill="#8b5cf6" fillOpacity="0.22" stroke="#c4b5fd" strokeWidth="2.4" strokeDasharray="8 4" />
+              <line x1={activeIdx === 1 ? -14 : -34} y1="0" x2={activeIdx === 1 ? 14 : 34} y2="0" stroke="#fde047" strokeWidth="4" strokeLinecap="round" />
+            </g>
+            <text x="344" y="176" textAnchor="middle" fill="#fde68a" fontSize="10" fontWeight="700">
+              {activeIdx === 1 ? "Grupado: Raio ↓ → Rotação ω ↑↑" : "Estendido: Raio ↑ → Rotação ω ↓"}
+            </text>
+            <text x="344" y="198" textAnchor="middle" fill="#c4b5fd" fontSize="9.2">L = I · ω = constante</text>
+          </svg>
+        );
+      }
+
+      case "lutas-alavanca":
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Zonas de distância de combate e desequilíbrio Kuzushi">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="22" textAnchor="middle" fill="#fde68a" fontSize="11.2" fontWeight="700">
+              Zonas de Distância de Combate &amp; Princípio do Desequilíbrio (Kuzushi)
+            </text>
+            {/* 3 anéis concêntricos de distância */}
+            <circle cx="144" cy="118" r="72" fill="#38bdf8" fillOpacity="0.1" stroke="#38bdf8" strokeWidth="1.6" strokeDasharray="4 3" />
+            <circle cx="144" cy="118" r="48" fill="#f59e0b" fillOpacity="0.16" stroke="#fbbf24" strokeWidth="1.8" />
+            <circle cx="144" cy="118" r="24" fill="#f43f5e" fillOpacity="0.32" stroke="#fb7185" strokeWidth="2" />
+            <text x="144" y="122" textAnchor="middle" fill="#fff" fontSize="8.8" fontWeight="800">Curta</text>
+            <text x="144" y="84" textAnchor="middle" fill="#fde68a" fontSize="8.8" fontWeight="700">Média</text>
+            <text x="144" y="60" textAnchor="middle" fill="#7dd3fc" fontSize="8.8" fontWeight="700">Longa</text>
+
+            {/* Vetor de Torque / Desequilíbrio à direita */}
+            <g transform="translate(342, 126)">
+              <line x1="-54" y1="42" x2="54" y2="42" stroke="#475569" strokeWidth="2.5" />
+              <g transform={`rotate(${14 + contract * 22}, 0, 42)`}>
+                <line x1="0" y1="42" x2="0" y2="-36" stroke="#c4b5fd" strokeWidth="5" strokeLinecap="round" />
+                <circle cx="0" cy="-46" r="10" fill="#8b5cf6" stroke="#ddd6fe" strokeWidth="2" />
+              </g>
+              <path d="M-36 -18 Q0 -34 38 -16" fill="none" stroke="#fde047" strokeWidth="2.8" strokeLinecap="round" />
+              <text x="0" y="-44" textAnchor="middle" fill="#fde68a" fontSize="9.5" fontWeight="700">Kuzushi (Torque)</text>
+              <text x="0" y="66" textAnchor="middle" fill="#cbd5e1" fontSize="9.5">Desloca o CG fora da base</text>
+            </g>
+          </svg>
+        );
+
+      case "ritmo-espaco": {
+        const beatIdx = Math.floor(p * 4) % 4;
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Compasso rítmico 4/4 e Níveis Espaciais da Cinesfera de Laban">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="22" textAnchor="middle" fill="#f9a8d4" fontSize="11.2" fontWeight="700">
+              Pulso Rítmico (Compasso 4/4) &amp; Níveis Espaciais da Cinesfera (Laban)
+            </text>
+            {/* Metrônomo visual de 4 tempos à esquerda */}
+            {[0, 1, 2, 3].map((b) => {
+              const lit = playing ? b === beatIdx : b === 0;
+              return (
+                <g key={b} transform={`translate(${54 + b * 46}, 106)`}>
+                  <circle r={b === 0 ? "18" : "14"} fill={lit ? "#f472b6" : "#1e293b"} fillOpacity={lit ? "0.75" : "0.9"} stroke="#f9a8d4" strokeWidth={lit ? "2.6" : "1.4"} />
+                  <text y="4" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="800">{b + 1}</text>
+                  <text y="34" textAnchor="middle" fill="#cbd5e1" fontSize="8.5">{b === 0 ? "Forte" : "Fraco"}</text>
+                </g>
+              );
+            })}
+            {/* Cinesfera com 3 níveis espaciais à direita */}
+            <circle cx="348" cy="116" r="66" fill="#8b5cf6" fillOpacity="0.12" stroke="#a78bfa" strokeWidth="1.8" strokeDasharray="5 3" />
+            <line x1="286" y1="84" x2="410" y2="84" stroke="#fde047" strokeWidth="1.6" strokeDasharray="3 3" />
+            <line x1="282" y1="118" x2="414" y2="118" stroke="#34d399" strokeWidth="1.6" strokeDasharray="3 3" />
+            <line x1="292" y1="152" x2="404" y2="152" stroke="#38bdf8" strokeWidth="1.6" strokeDasharray="3 3" />
+            <circle cx="348" cy={118 + wave * 34} r="8" fill="#fde047" />
+            <text x="348" y="76" textAnchor="middle" fill="#fde68a" fontSize="9.2" fontWeight="700">Nível Alto (saltos)</text>
+            <text x="348" y="112" textAnchor="middle" fill="#6ee7b7" fontSize="9.2" fontWeight="700">Nível Médio (em pé)</text>
+            <text x="348" y="168" textAnchor="middle" fill="#7dd3fc" fontSize="9.2" fontWeight="700">Nível Baixo (solo)</text>
+            <text x="230" y="206" textAnchor="middle" fill="#94a3b8" fontSize="9.6">
+              Tempo (pulso/andamento) + Espaço (níveis) + Fluência = Movimento Expressivo
+            </text>
+          </svg>
+        );
+      }
+
+      case "postura-saude":
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Comparação postural: Coluna Neutra 5kg vs Pescoço de Texto 20kg">
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="22" textAnchor="middle" fill="#a7f3d0" fontSize="11.2" fontWeight="700">
+              Ergonomia da Coluna: Alinhamento Neutro (~5 kg) × Inclinação 45° (&gt; 20 kg)
+            </text>
+            {/* Esquerda: Coluna Neutra em S suave */}
+            <g transform="translate(122, 46)">
+              <circle cx="0" cy="14" r="14" fill="#10b981" fillOpacity="0.32" stroke="#34d399" strokeWidth="2.2" />
+              <path d="M0 28 C4 48 -10 74 -4 102 C2 122 -2 134 0 144" fill="none" stroke="#34d399" strokeWidth="6" strokeLinecap="round" />
+              <line x1="0" y1="0" x2="0" y2="148" stroke="#6ee7b7" strokeDasharray="3 3" opacity="0.6" />
+              <text y="166" textAnchor="middle" fill="#6ee7b7" fontSize="10.2" fontWeight="700">Neutra (0° · ~5 kg)</text>
+            </g>
+            {/* Direita: Pescoço de texto (cabeça inclinada 45°) */}
+            <g transform="translate(328, 46)">
+              <circle cx={26 + contract * 10} cy={22 + contract * 4} r="14" fill="#f43f5e" fillOpacity="0.38" stroke="#fb7185" strokeWidth="2.2" />
+              <path d={`M${20 + contract * 8} ${34 + contract * 3} C10 58 -16 78 -8 106 C0 124 -2 134 0 144`} fill="none" stroke="#fb7185" strokeWidth="6" strokeLinecap="round" />
+              <text x="58" y="42" fill="#fda4af" fontSize="10.5" fontWeight="800">&gt; 20 kg!</text>
+              <text y="166" textAnchor="middle" fill="#fda4af" fontSize="10.2" fontWeight="700">Sobrecarga Cervical (45°)</text>
+            </g>
+          </svg>
+        );
+
+      case "jogos-cultura":
+      case "corpo-identidade":
+      case "esporte-midia":
+      case "inclusao-adaptacao": {
+        const palette = ["#f59e0b", "#38bdf8", "#34d399"];
+        return (
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label={spec.title}>
+            <rect width="460" height="226" rx="14" fill="#080e1a" />
+            <text x="230" y="24" textAnchor="middle" fill="#fde68a" fontSize="11.2" fontWeight="700">
+              {spec.title.slice(0, 62)}
+            </text>
+            {/* Diagrama em tríade conectada circular (orgânico, nunca caixas 1-2-3!) */}
+            <circle cx="230" cy="118" r="56" fill="none" stroke="#334155" strokeWidth="2" strokeDasharray="6 4" />
+            {[
+              { cx: 230, cy: 62, col: palette[0] },
+              { cx: 136, cy: 152, col: palette[1] },
+              { cx: 324, cy: 152, col: palette[2] },
+            ].map((node, idx) => {
+              const item = spec.items[idx];
+              if (!item) return null;
+              const sel = idx === activeIdx;
+              const bob = playing ? Math.sin(p * Math.PI * 2 + idx * 2.1) * 4 : 0;
+              return (
+                <g
+                  key={item.label}
+                  transform={`translate(${node.cx}, ${node.cy + bob})`}
+                  onClick={() => setActiveIdx(idx)}
+                  style={{ cursor: "pointer" }}
+                >
+                  <circle r={sel ? "32" : "26"} fill={node.col} fillOpacity={sel ? "0.34" : "0.16"} stroke={node.col} strokeWidth={sel ? "2.6" : "1.6"} />
+                  <circle r="6" fill={node.col} />
+                  <text y="44" textAnchor="middle" fill="#f8fafc" fontSize="9.6" fontWeight="700">
+                    {item.label}
+                  </text>
+                </g>
+              );
+            })}
+            <circle cx={230 + Math.cos(p * Math.PI * 2) * 56} cy={118 + Math.sin(p * Math.PI * 2) * 56} r="4.5" fill="#fde047" />
+          </svg>
+        );
+      }
+    }
   };
 
   return (
     <figure
-      className={`lab-dark-surface my-5 overflow-hidden rounded-2xl border border-line-strong/80 bg-[#0b1220] p-4 shadow-card sm:p-5 ${className}`}
+      ref={figureRef}
+      className={`lab-dark-surface my-5 overflow-hidden rounded-2xl border border-line-strong/80 bg-[#080e1a] p-4 shadow-card sm:p-5 ${className}`}
     >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <div>
@@ -392,7 +629,7 @@ export function PhysicalEdInlineVisual({
         <button
           type="button"
           onClick={() => setPlaying((v) => !v)}
-          className="inline-flex h-8 items-center gap-1.5 rounded-full border border-amber-400/40 bg-amber-500/15 px-3 text-xs font-semibold text-amber-200 transition-colors hover:bg-amber-500/25 focus-visible:outline-none focus-visible:shadow-focus"
+          className="inline-flex h-8 items-center gap-1.5 rounded-full border border-amber-400/45 bg-amber-500/15 px-3.5 text-xs font-semibold text-amber-200 transition-colors hover:bg-amber-500/25 focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97]"
         >
           {playing ? <Pause size={13} aria-hidden="true" /> : <Play size={13} aria-hidden="true" />}
           {playing ? "Pausar" : "Animar"}
@@ -412,9 +649,10 @@ export function PhysicalEdInlineVisual({
               key={m}
               type="button"
               onClick={() => setMuscleMode(m)}
+              aria-pressed={muscleMode === m}
               className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
                 muscleMode === m
-                  ? "border-rose-400/60 bg-rose-500/20 text-rose-200"
+                  ? "border-rose-400/65 bg-rose-500/20 text-rose-100"
                   : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
               }`}
             >
@@ -432,9 +670,10 @@ export function PhysicalEdInlineVisual({
             key={it.label}
             type="button"
             onClick={() => setActiveIdx(idx)}
+            aria-pressed={idx === activeIdx}
             className={`rounded-lg border px-2.5 py-1 text-xs font-medium transition-colors ${
               idx === activeIdx
-                ? "border-amber-400/60 bg-amber-500/20 text-amber-100"
+                ? "border-amber-400/65 bg-amber-500/20 text-amber-100"
                 : "border-white/10 bg-white/5 text-slate-300 hover:bg-white/10"
             }`}
           >

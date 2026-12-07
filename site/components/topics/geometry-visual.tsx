@@ -310,9 +310,9 @@ const specs: Record<string, Spec> = {
     },
   },
   "prismas-e-piramides": {
-    title: "Prismas e pirâmides em 3D",
-    hint: "Arraste o sólido para girar, ative o modo Raio-X para ver a altura h = 4 e compare o volume (a pirâmide tem 1/3 do prisma).",
-    label: "Lado da base s",
+    title: "Estúdio 3D: Poliedros, Planificação & Corte",
+    hint: "Arraste para orbitar em WebGL, use Corte 3D para fatiar o sólido ao vivo, Planificar para abrir as faces e Volume para ver a razão exata de 1/3.",
+    label: "Aresta da base s",
     unit: " u",
     min: 2,
     max: 7,
@@ -323,11 +323,57 @@ const specs: Record<string, Spec> = {
       { label: "s = 4", value: 4 },
       { label: "s = 6", value: 6 },
     ],
-    formula: (x, sub) =>
-      sub === "Pirâmide"
-        ? `V = (s² · h) / 3 = (${x}² × 4) / 3 ≈ ${((x * x * 4) / 3).toFixed(2)} u³`
-        : `V = s² · h = ${x}² × 4 = ${(x * x * 4).toFixed(1).replace(/\.0$/, "")} u³`,
+    formula: (x, sub) => {
+      if (sub === "Cubo") {
+        return `V = s³ = ${x}³ = ${(x ** 3).toFixed(1).replace(/\.0$/, "")} u³ · A_total = 6s² = ${(6 * x * x).toFixed(1).replace(/\.0$/, "")} u² · D = s√3 ≈ ${(x * Math.sqrt(3)).toFixed(2)} u`;
+      }
+      if (sub === "Prisma Tri.") {
+        const ab = (Math.sqrt(3) / 4) * x * x;
+        return `A_base = (s²√3)/4 ≈ ${ab.toFixed(2)} u² · V = A_base · h ≈ ${(ab * 4).toFixed(2)} u³`;
+      }
+      if (sub === "Pirâmide") {
+        return `V = (A_base · h) / 3 = (${x}² × 4) / 3 ≈ ${((x * x * 4) / 3).toFixed(2)} u³ (1/3 do prisma equivalente)`;
+      }
+      if (sub === "Octaedro") {
+        return `V = (s³√2)/3 ≈ ${((x ** 3 * Math.SQRT2) / 3).toFixed(2)} u³ · A_total = 2√3·s² ≈ ${(2 * Math.sqrt(3) * x * x).toFixed(1)} u²`;
+      }
+      if (sub === "Comparar 1/3") {
+        const vp = x * x * 4;
+        return `V_prisma = ${vp.toFixed(1).replace(/\.0$/, "")} u³ · V_pirâmide = ${(vp / 3).toFixed(2)} u³ → cabem exatamente 3 pirâmides no prisma!`;
+      }
+      return `V = s² · h = ${x}² × 4 = ${(x * x * 4).toFixed(1).replace(/\.0$/, "")} u³ · A_total = 2s² + 4sh = ${(2 * x * x + 16 * x).toFixed(1).replace(/\.0$/, "")} u²`;
+    },
     metrics: (x, sub) => {
+      if (sub === "Cubo") {
+        return [
+          { label: "Área total", value: `${(6 * x * x).toFixed(1).replace(/\.0$/, "")} u²`, tone: "emerald" },
+          { label: "Diagonal D", value: `${(x * Math.sqrt(3)).toFixed(2)} u`, tone: "amber" },
+          { label: "Volume s³", value: `${(x ** 3).toFixed(1).replace(/\.0$/, "")} u³`, tone: "sky" },
+        ];
+      }
+      if (sub === "Prisma Tri.") {
+        const ab = (Math.sqrt(3) / 4) * x * x;
+        return [
+          { label: "Base (Ab)", value: `${ab.toFixed(1)} u²`, tone: "emerald" },
+          { label: "Altura h", value: "4 u", tone: "amber" },
+          { label: "Volume", value: `${(ab * 4).toFixed(1)} u³`, tone: "sky" },
+        ];
+      }
+      if (sub === "Octaedro") {
+        return [
+          { label: "Faces", value: "8 triâng.", tone: "emerald" },
+          { label: "Área total", value: `${(2 * Math.sqrt(3) * x * x).toFixed(1)} u²`, tone: "amber" },
+          { label: "Volume", value: `${((x ** 3 * Math.SQRT2) / 3).toFixed(1)} u³`, tone: "sky" },
+        ];
+      }
+      if (sub === "Comparar 1/3") {
+        const vp = x * x * 4;
+        return [
+          { label: "V (Prisma)", value: `${vp.toFixed(1).replace(/\.0$/, "")} u³`, tone: "sky" },
+          { label: "V (Pirâmide)", value: `${(vp / 3).toFixed(1)} u³`, tone: "emerald" },
+          { label: "Razão", value: "1 : 3", tone: "amber" },
+        ];
+      }
       const ab = x * x;
       const v = sub === "Pirâmide" ? (ab * 4) / 3 : ab * 4;
       return [
@@ -338,8 +384,8 @@ const specs: Record<string, Spec> = {
     },
   },
   "cilindros-cones-e-esferas": {
-    title: "Sólidos de revolução em 3D",
-    hint: "Proporção clássica de Arquimedes (h = 2r): V_cone : V_esfera : V_cilindro = 1 : 2 : 3.",
+    title: "Estúdio 3D: Sólidos de Revolução",
+    hint: "Proporção clássica de Arquimedes (h = 2r): V_cone : V_esfera : V_cilindro = 1 : 2 : 3. Teste Corte 3D, Explodir e Volume líquido!",
     label: "Raio r",
     unit: " u",
     min: 2,
@@ -353,17 +399,33 @@ const specs: Record<string, Spec> = {
     ],
     formula: (x, sub) =>
       sub === "Cone"
-        ? `V = πr²h / 3 = ${(2 * x ** 3 / 3).toFixed(2)}π u³ (h = 2r = ${2 * x})`
+        ? `V = πr²h / 3 = ${((2 * x ** 3) / 3).toFixed(2)}π u³ (h = 2r = ${2 * x})`
         : sub === "Esfera"
-          ? `V = 4πr³ / 3 = ${(4 * x ** 3 / 3).toFixed(2)}π u³ · A = 4πr² = ${(4 * x * x).toFixed(1).replace(/\.0$/, "")}π`
-          : `V = πr²h = ${(2 * x ** 3).toFixed(1).replace(/\.0$/, "")}π u³ (h = 2r = ${2 * x})`,
+          ? `V = 4πr³ / 3 = ${((4 * x ** 3) / 3).toFixed(2)}π u³ · A = 4πr² = ${(4 * x * x).toFixed(1).replace(/\.0$/, "")}π`
+          : sub === "Tronco"
+            ? `V = (πh/3)(R² + Rr + r²) ≈ ${(((2 * x) / 3) * (x * x + x * (0.52 * x) + (0.52 * x) ** 2)).toFixed(2)}π u³ (r = 0,52R)`
+            : `V = πr²h = ${(2 * x ** 3).toFixed(1).replace(/\.0$/, "")}π u³ (h = 2r = ${2 * x})`,
     metrics: (x, sub) => {
-      const vPi = sub === "Cone" ? (2 * x ** 3) / 3 : sub === "Esfera" ? (4 * x ** 3) / 3 : 2 * x ** 3;
-      const ratio = sub === "Cone" ? "1/3 do cil." : sub === "Esfera" ? "2/3 do cil." : "Referência (3/3)";
+      const vPi =
+        sub === "Cone"
+          ? (2 * x ** 3) / 3
+          : sub === "Esfera"
+            ? (4 * x ** 3) / 3
+            : sub === "Tronco"
+              ? ((2 * x) / 3) * (x * x + x * (0.52 * x) + (0.52 * x) ** 2)
+              : 2 * x ** 3;
+      const ratio =
+        sub === "Cone"
+          ? "1/3 do cil."
+          : sub === "Esfera"
+            ? "2/3 do cil."
+            : sub === "Tronco"
+              ? "r = 0,52R"
+              : "Referência (3/3)";
       return [
         { label: "Raio r", value: `${x} u`, tone: "emerald" },
         { label: "Volume", value: `${vPi.toFixed(1)}π u³`, tone: "sky" },
-        { label: "Arquimedes", value: ratio, tone: "amber" },
+        { label: "Relação", value: ratio, tone: "amber" },
       ];
     },
   },
@@ -1252,7 +1314,8 @@ export function GeometryVisual({ slug, className = "" }: GeometryVisualProps) {
   const [value, setValue] = useState(spec?.defaultValue ?? spec?.min ?? 1);
   const [playing, setPlaying] = useState(false);
   const [solid, setSolid] = useState("Cilindro");
-  const [polyhedron, setPolyhedron] = useState("Prisma");
+  const [polyhedron, setPolyhedron] = useState("Cubo");
+  const [pyramidSides, setPyramidSides] = useState(4);
   const [conic, setConic] = useState("Circunferência");
   const dirRef = useRef(1);
   const animValRef = useRef(value);
@@ -1408,17 +1471,40 @@ export function GeometryVisual({ slug, className = "" }: GeometryVisualProps) {
       </div>
 
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1.18fr)_minmax(15rem,0.82fr)]">
-        {/* Palco Visual (2D Blueprint ou Motor 3D) */}
+        {/* Palco Visual (2D Blueprint ou Motor 3D WebGL) */}
         <div className="min-w-0">
           {slug === "prismas-e-piramides" ? (
             <Solid3D
-              solid={polyhedron === "Prisma" ? "prism" : "pyramid"}
-              dimensions={{ width: value, depth: value, height: 4 }}
+              solid={
+                polyhedron === "Cubo"
+                  ? "cube"
+                  : polyhedron === "Prisma Tri."
+                    ? "tri-prism"
+                    : polyhedron === "Pirâmide"
+                      ? "pyramid"
+                      : polyhedron === "Octaedro"
+                        ? "octahedron"
+                        : polyhedron === "Comparar 1/3"
+                          ? "compare-third"
+                          : "prism"
+              }
+              dimensions={{
+                width: value,
+                depth: value,
+                height: polyhedron === "Cubo" ? value : 4,
+                sides: pyramidSides,
+              }}
             />
           ) : slug === "cilindros-cones-e-esferas" ? (
             <Solid3D
               solid={
-                solid === "Cilindro" ? "cylinder" : solid === "Cone" ? "cone" : "sphere"
+                solid === "Cilindro"
+                  ? "cylinder"
+                  : solid === "Cone"
+                    ? "cone"
+                    : solid === "Tronco"
+                      ? "frustum"
+                      : "sphere"
               }
               dimensions={{ radius: value, height: 2 * value }}
             />
@@ -1434,10 +1520,42 @@ export function GeometryVisual({ slug, className = "" }: GeometryVisualProps) {
           </p>
 
           {slug === "prismas-e-piramides"
-            ? renderSegmented("Tipo de sólido", ["Prisma", "Pirâmide"], polyhedron, setPolyhedron, "poly")
+            ? renderSegmented(
+                "Tipo de sólido",
+                ["Cubo", "Prisma", "Prisma Tri.", "Pirâmide", "Octaedro", "Comparar 1/3"],
+                polyhedron,
+                setPolyhedron,
+                "poly",
+              )
             : null}
+          {slug === "prismas-e-piramides" && polyhedron === "Pirâmide" ? (
+            <div className="rounded-xl border border-line bg-surface-2/75 px-3.5 py-2.5">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-semibold uppercase tracking-[0.06em] text-text-muted">
+                  Lados da base (n)
+                </span>
+                <span className="font-mono font-semibold text-[#BAE6FD]">{pyramidSides} lados</span>
+              </div>
+              <input
+                type="range"
+                min={3}
+                max={8}
+                step={1}
+                value={pyramidSides}
+                onChange={(e) => setPyramidSides(Number(e.target.value))}
+                aria-label="Número de lados da base da pirâmide"
+                className="mt-1.5 w-full cursor-pointer accent-exatas"
+              />
+            </div>
+          ) : null}
           {slug === "cilindros-cones-e-esferas"
-            ? renderSegmented("Sólido de revolução", ["Cilindro", "Cone", "Esfera"], solid, setSolid, "solid")
+            ? renderSegmented(
+                "Sólido de revolução",
+                ["Cilindro", "Cone", "Esfera", "Tronco"],
+                solid,
+                setSolid,
+                "solid",
+              )
             : null}
           {slug === "circunferencia-e-conicas"
             ? renderSegmented(

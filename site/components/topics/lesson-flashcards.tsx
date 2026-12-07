@@ -205,7 +205,7 @@ export function LessonFlashcards({
             className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-surface-3"
           >
             <div
-              className="h-full rounded-full bg-[var(--accent)] transition-all duration-slow motion-reduce:transition-none"
+              className="h-full rounded-full bg-[var(--accent)] transition-[width] duration-slow motion-reduce:transition-none"
               style={{
                 width: `${
                   sessionDone ? 100 : Math.round(((currentIndex + 1) / deck.length) * 100)

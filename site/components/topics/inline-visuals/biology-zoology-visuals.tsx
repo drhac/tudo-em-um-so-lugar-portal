@@ -1,7 +1,13 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useId, useRef, useState, type ReactNode } from "react";
 import { Dna, Pause, Play, Sparkles } from "lucide-react";
+import {
+  cardiacPulse,
+  cubicBezierPoint,
+  useSmoothPhase,
+  wrapTextLines,
+} from "./use-smooth-animation";
 
 export type ZoologyPhylumId =
   | "poriferos"
@@ -32,6 +38,15 @@ const CLADOGRAM_ORDER: CladogramStep[] = [
   { id: "equinodermos", short: "Equinodermos", milestone: "Deuterostomia · Sistema ambulacrário" },
   { id: "cordados", short: "Cordados", milestone: "Notocorda · Tubo neural dorsal" },
   { id: "vertebrados", short: "Vertebrados", milestone: "Crânio · Coluna · Coração 2→4 câmaras" },
+];
+
+type VertebrateStage = "peixes" | "anfibios" | "repteis" | "aves" | "mamiferos";
+const VERTEBRATE_ORDER: readonly VertebrateStage[] = [
+  "peixes",
+  "anfibios",
+  "repteis",
+  "aves",
+  "mamiferos",
 ];
 
 type PhylumMeta = {
@@ -207,25 +222,54 @@ const PHYLUM_META: Record<ZoologyPhylumId, PhylumMeta> = {
       { label: "Termorregulação", value: "Ectotérmicos → Endotérmicos (Aves/Mamíferos)" },
       { label: "Independência da água", value: "Alcançada com ovo amniótico e fecundação interna (Répteis)" },
     ],
+    // 1-para-1 sincronizado com VERTEBRATE_ORDER!
     parts: [
-      { id: "peixes", label: "Peixes (2 câmaras)", detail: "1 átrio + 1 ventrículo; circulação simples e completa (só sangue venoso passa pelo coração)." },
-      { id: "anfibios", label: "Anfíbios (3 câmaras)", detail: "2 átrios + 1 ventrículo; circulação dupla incompleta; respiração pulmonar + cutânea." },
-      { id: "repteis", label: "Répteis (3½ / 4 câmaras)", detail: "Ovo amniótico com casca, pele queratinizada seca; septo ventricular parcial (completo em crocodilianos)." },
-      { id: "aves-mamiferos", label: "Aves & Mamíferos (4 câmaras)", detail: "Separação total sangue venoso × arterial sustentando alto metabolismo e endotermia." },
+      {
+        id: "peixes",
+        label: "Peixes (2 câmaras)",
+        detail: "1 átrio + 1 ventrículo; circulação simples e completa (apenas sangue venoso passa pelo coração em direção às brânquias).",
+      },
+      {
+        id: "anfibios",
+        label: "Anfíbios (3 câmaras)",
+        detail: "2 átrios + 1 ventrículo sem septo; circulação dupla e incompleta com mistura parcial; respiração cutânea + pulmonar.",
+      },
+      {
+        id: "repteis",
+        label: "Répteis (3½ / 4 câmaras)",
+        detail: "Septo ventricular parcial (completo em crocodilianos), pele queratinizada seca e ovo amniótico com casca (independência da água!).",
+      },
+      {
+        id: "aves",
+        label: "Aves (4 câmaras · arco direito)",
+        detail: "Separação total sangue venoso × arterial com arco aórtico voltado para a direita, sacos aéreos, ossos pneumáticos e endotermia.",
+      },
+      {
+        id: "mamiferos",
+        label: "Mamíferos (4 câmaras · arco esquerdo)",
+        detail: "Separação total em 4 câmaras com arco aórtico voltado para a esquerda, diafragma muscular, pelos, glândulas mamárias e endotermia.",
+      },
     ],
   },
 };
 
-type VertebrateStage = "peixes" | "anfibios" | "repteis" | "aves" | "mamiferos";
 const VERTEBRATE_STAGES: Record<
   VertebrateStage,
-  { label: string; chambers: string; circ: string; innovation: string; resp: string; temp: string; color: string }
+  {
+    label: string;
+    chambers: string;
+    circ: string;
+    innovation: string;
+    resp: string;
+    temp: string;
+    color: string;
+  }
 > = {
   peixes: {
     label: "Peixes",
     chambers: "2 câmaras (1A + 1V)",
     circ: "Simples e completa",
-    innovation: "Coluna vertebral, mandíbulas e nadadeiras",
+    innovation: "Coluna vertebral, crânio, mandíbulas e nadadeiras",
     resp: "Branquial",
     temp: "Ectotérmicos",
     color: "#38bdf8",
@@ -234,16 +278,16 @@ const VERTEBRATE_STAGES: Record<
     label: "Anfíbios",
     chambers: "3 câmaras (2A + 1V)",
     circ: "Dupla e incompleta",
-    innovation: "Tetrápodes (patas) e pulmões simples (ainda dependem da água p/ reprodução)",
+    innovation: "Tetrápodes com patas e pulmões (reprodução ligada à água)",
     resp: "Cutânea + pulmonar",
     temp: "Ectotérmicos",
     color: "#34d399",
   },
   repteis: {
     label: "Répteis",
-    chambers: "3 câmaras (septo parcial) · 4 em crocodilos",
-    circ: "Dupla incompleta (completa em crocodilianos)",
-    innovation: "Ovo amniótico + pele queratinizada → conquista definitiva da terra seca",
+    chambers: "3½ câmaras (septo parcial) · 4 em crocodilos",
+    circ: "Dupla incompleta",
+    innovation: "Ovo amniótico com casca e pele queratinizada (terra seca)",
     resp: "Pulmonar eficiente",
     temp: "Ectotérmicos",
     color: "#f59e0b",
@@ -251,7 +295,7 @@ const VERTEBRATE_STAGES: Record<
   aves: {
     label: "Aves",
     chambers: "4 câmaras (2A + 2V)",
-    circ: "Dupla e completa (arco aórtico direito)",
+    circ: "Dupla e completa (arco direito)",
     innovation: "Penas, ossos pneumáticos, sacos aéreos e endotermia",
     resp: "Pulmonar + sacos aéreos",
     temp: "Endotérmicos",
@@ -260,7 +304,7 @@ const VERTEBRATE_STAGES: Record<
   mamiferos: {
     label: "Mamíferos",
     chambers: "4 câmaras (2A + 2V)",
-    circ: "Dupla e completa (arco aórtico esquerdo)",
+    circ: "Dupla e completa (arco esquerdo)",
     innovation: "Pelos, glândulas mamárias, diafragma, hemácias anucleadas e placenta",
     resp: "Pulmonar alveolar + diafragma",
     temp: "Endotérmicos",
@@ -275,27 +319,36 @@ export function ZoologyPhylumVisual({
   phylum: ZoologyPhylumId;
   className?: string;
 }): ReactNode {
+  const uid = useId().replace(/:/g, "");
+  const figureRef = useRef<HTMLElement | null>(null);
   const [playing, setPlaying] = useState(false); // Sempre inicia pausado por padrão!
-  const [tick, setTick] = useState(0);
   const [activePart, setActivePart] = useState(0);
   const [cnidariaForm, setCnidariaForm] = useState<"polipo" | "medusa">("polipo");
   const [arthropodGroup, setArthropodGroup] = useState<"inseto" | "aracnideo" | "crustaceo">("inseto");
-  const [vertStage, setVertStage] = useState<VertebrateStage>("peixes");
+  const [vertStage, setVertStage] = useState<VertebrateStage>("mamiferos");
 
-  useEffect(() => {
-    if (!playing) return;
-    if (typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
-    }
-    const id = window.setInterval(() => {
-      setTick((t) => (t + 1) % 120);
-    }, 65);
-    return () => window.clearInterval(id);
-  }, [playing]);
+  const { phase } = useSmoothPhase(playing, 3.4, figureRef);
 
   const meta = PHYLUM_META[phylum];
-  const currentPart = meta.parts[activePart] ?? meta.parts[0];
-  const phase = (tick % 40) / 40; // 0..1 loop suave
+  // Em Vertebrados, activePart e vertStage estão 100% sincronizados!
+  const syncedVertIndex = VERTEBRATE_ORDER.indexOf(vertStage);
+  const effectivePartIdx = phylum === "vertebrados" ? syncedVertIndex : activePart;
+  const currentPart = meta.parts[effectivePartIdx] ?? meta.parts[0];
+
+  const selectVertebrate = (stKey: VertebrateStage) => {
+    setVertStage(stKey);
+    const idx = VERTEBRATE_ORDER.indexOf(stKey);
+    if (idx >= 0) setActivePart(idx);
+  };
+
+  const handlePartSelect = (idx: number) => {
+    setActivePart(idx);
+    if (phylum === "vertebrados") {
+      const stage = VERTEBRATE_ORDER[idx];
+      if (stage) setVertStage(stage);
+    }
+  };
+
   const wave = Math.sin(phase * Math.PI * 2);
   const cladoIdx = CLADOGRAM_ORDER.findIndex((s) => s.id === phylum);
 
@@ -303,86 +356,213 @@ export function ZoologyPhylumVisual({
     switch (phylum) {
       case "poriferos":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Anatomia interativa de um Porífero (esponja)">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
-            {/* Fundo marinho */}
-            <path d="M0 192 Q115 184 230 192 T460 190 L460 220 L0 220 Z" fill="#132238" />
-            {/* Corpo da esponja em corte */}
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Anatomia interativa de um Porífero (esponja)">
+            <defs>
+              <radialGradient id={`${uid}-bg`} cx="50%" cy="40%" r="70%">
+                <stop offset="0%" stopColor="#122138" />
+                <stop offset="100%" stopColor="#070d18" />
+              </radialGradient>
+              <linearGradient id={`${uid}-sp`} x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#fbbf24" stopOpacity="0.48" />
+                <stop offset="100%" stopColor="#d97706" stopOpacity="0.22" />
+              </linearGradient>
+              <linearGradient id={`${uid}-atrium`} x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stopColor="#0284c7" stopOpacity="0.34" />
+                <stop offset="100%" stopColor="#0f172a" stopOpacity="0.92" />
+              </linearGradient>
+              <filter id={`${uid}-glow`} x="-25%" y="-25%" width="150%" height="150%">
+                <feGaussianBlur stdDeviation="2.4" result="b" />
+                <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+            </defs>
+            <rect width="460" height="226" rx="14" fill={`url(#${uid}-bg)`} />
+            <path d="M0 194 Q115 185 230 194 T460 192 L460 226 L0 226 Z" fill="#132238" />
+            {/* Parede orgânica da esponja */}
             <path
-              d="M178 190 C152 162 150 96 172 48 L194 48 C182 96 184 148 198 176 L262 176 C276 148 278 96 266 48 L288 48 C310 96 308 162 282 190 Z"
-              fill="#f59e0b"
-              fillOpacity="0.28"
+              d="M174 192 C146 160 144 96 170 46 L195 46 C183 96 185 150 200 176 L260 176 C275 150 277 96 265 46 L290 46 C316 96 314 160 286 192 Z"
+              fill={`url(#${uid}-sp)`}
               stroke="#fbbf24"
-              strokeWidth="2.4"
+              strokeWidth="2.2"
+              strokeLinejoin="round"
             />
             {/* Espongiocele (átrio) */}
-            <path d="M194 52 C186 98 188 148 202 174 L258 174 C272 148 274 98 266 52 Z" fill="#0f2942" stroke="#38bdf8" strokeWidth="1.3" strokeDasharray="4 3" />
+            <path
+              d="M195 50 C186 98 188 150 202 175 L258 175 C272 150 274 98 265 50 Z"
+              fill={`url(#${uid}-atrium)`}
+              stroke={activePart === 2 ? "#7dd3fc" : "#38bdf8"}
+              strokeWidth={activePart === 2 ? "2.4" : "1.2"}
+              strokeDasharray="4 3"
+            />
             {/* Óstios laterais */}
             {[86, 122, 156].map((y, idx) => (
               <g key={y}>
-                <rect x="155" y={y - 5} width="32" height="10" rx="4" fill="#0ea5e9" fillOpacity="0.65" />
-                <rect x="273" y={y - 5} width="32" height="10" rx="4" fill="#0ea5e9" fillOpacity="0.65" />
-                {/* Partículas de água entrando */}
-                <circle cx={128 + ((phase * 62 + idx * 14) % 62)} cy={y} r="3.4" fill="#7dd3fc" />
-                <circle cx={332 - ((phase * 62 + idx * 14) % 62)} cy={y} r="3.4" fill="#7dd3fc" />
+                <rect
+                  x="154"
+                  y={y - 5}
+                  width="34"
+                  height="10"
+                  rx="5"
+                  fill="#0ea5e9"
+                  fillOpacity={activePart === 0 ? "0.85" : "0.52"}
+                />
+                <rect
+                  x="272"
+                  y={y - 5}
+                  width="34"
+                  height="10"
+                  rx="5"
+                  fill="#0ea5e9"
+                  fillOpacity={activePart === 0 ? "0.85" : "0.52"}
+                />
+                <circle
+                  cx={126 + ((phase * 66 + idx * 20) % 66)}
+                  cy={y}
+                  r="3.2"
+                  fill="#bae6fd"
+                  filter={`url(#${uid}-glow)`}
+                />
+                <circle
+                  cx={334 - ((phase * 66 + idx * 20) % 66)}
+                  cy={y}
+                  r="3.2"
+                  fill="#bae6fd"
+                  filter={`url(#${uid}-glow)`}
+                />
               </g>
             ))}
-            {/* Fluxo subindo e saindo pelo ósculo */}
-            {[0, 1, 2].map((i) => {
-              const py = 168 - ((phase * 145 + i * 48) % 145);
-              return <circle key={i} cx={230 + Math.sin(py * 0.08) * 10} cy={py} r="4" fill="#38bdf8" />;
+            {/* Corrente subindo e saindo pelo ósculo */}
+            {[0, 1, 2, 3].map((i) => {
+              const u = (phase + i * 0.25) % 1;
+              const py = 170 - u * 144;
+              return (
+                <circle
+                  key={i}
+                  cx={230 + Math.sin(u * Math.PI * 3) * 9}
+                  cy={py}
+                  r="3.8"
+                  fill="#38bdf8"
+                  opacity={1 - Math.max(0, (u - 0.85) / 0.15)}
+                  filter={`url(#${uid}-glow)`}
+                />
+              );
             })}
-            {/* Coanócitos batendo flagelo na parede interna */}
-            {[95, 130, 160].map((y) => (
+            {/* Coanócitos flagelados */}
+            {[94, 128, 158].map((y) => (
               <g key={`c-${y}`}>
-                <circle cx="195" cy={y} r="4.5" fill="#34d399" />
-                <path d={`M199 ${y} Q210 ${y + wave * 6} 219 ${y - wave * 5}`} stroke="#6ee7b7" strokeWidth="1.8" fill="none" />
-                <circle cx="265" cy={y} r="4.5" fill="#34d399" />
-                <path d={`M261 ${y} Q250 ${y - wave * 6} 241 ${y + wave * 5}`} stroke="#6ee7b7" strokeWidth="1.8" fill="none" />
+                <circle
+                  cx="196"
+                  cy={y}
+                  r={activePart === 1 ? "5.2" : "4.2"}
+                  fill="#34d399"
+                  stroke="#a7f3d0"
+                  strokeWidth="1.2"
+                />
+                <path
+                  d={`M200 ${y} Q211 ${y + wave * 6.5} 220 ${y - wave * 5}`}
+                  stroke="#6ee7b7"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  fill="none"
+                />
+                <circle
+                  cx="264"
+                  cy={y}
+                  r={activePart === 1 ? "5.2" : "4.2"}
+                  fill="#34d399"
+                  stroke="#a7f3d0"
+                  strokeWidth="1.2"
+                />
+                <path
+                  d={`M260 ${y} Q249 ${y - wave * 6.5} 240 ${y + wave * 5}`}
+                  stroke="#6ee7b7"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  fill="none"
+                />
               </g>
             ))}
-            {/* Rótulos */}
-            <text x="230" y="28" textAnchor="middle" fill="#7dd3fc" fontSize="11.5" fontWeight="700">Ósculo (saída de água ↑)</text>
-            <text x="78" y="122" textAnchor="middle" fill="#bae6fd" fontSize="10.5" fontWeight="600">Óstios (entrada →)</text>
-            <text x="382" y="102" textAnchor="middle" fill="#6ee7b7" fontSize="10.5" fontWeight="600">Coanócitos</text>
-            <text x="382" y="116" textAnchor="middle" fill="#94a3b8" fontSize="9.5">(flagelo + fagocitose)</text>
-            <text x="230" y="208" textAnchor="middle" fill="#fde68a" fontSize="10.5">Átrio (espongiocele) · Fixo no substrato (séssil)</text>
+            {/* Rótulos limpos */}
+            <text x="230" y="24" textAnchor="middle" fill={activePart === 3 ? "#ffffff" : "#7dd3fc"} fontSize="11.5" fontWeight="700">
+              Ósculo (saída de água ↑)
+            </text>
+            <text x="72" y="124" textAnchor="middle" fill={activePart === 0 ? "#ffffff" : "#bae6fd"} fontSize="10.5" fontWeight="600">
+              Óstios (entrada →)
+            </text>
+            <text x="386" y="106" textAnchor="middle" fill={activePart === 1 ? "#ffffff" : "#6ee7b7"} fontSize="10.5" fontWeight="700">
+              Coanócitos
+            </text>
+            <text x="386" y="121" textAnchor="middle" fill="#94a3b8" fontSize="9.5">
+              (flagelo + fagocitose)
+            </text>
+            <text x="230" y="212" textAnchor="middle" fill="#fde68a" fontSize="10.2">
+              Átrio (espongiocele) · Animal séssil filtrador
+            </text>
           </svg>
         );
 
       case "cnidarios":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Anatomia de Cnidários: pólipo e medusa">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Anatomia de Cnidários: pólipo e medusa">
+            <defs>
+              <radialGradient id={`${uid}-cbg`} cx="50%" cy="35%" r="72%">
+                <stop offset="0%" stopColor="#1b1436" />
+                <stop offset="100%" stopColor="#070a14" />
+              </radialGradient>
+              <linearGradient id={`${uid}-bell`} x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stopColor="#c084fc" stopOpacity="0.6" />
+                <stop offset="100%" stopColor="#6d28d9" stopOpacity="0.22" />
+              </linearGradient>
+            </defs>
+            <rect width="460" height="226" rx="14" fill={`url(#${uid}-cbg)`} />
             {cnidariaForm === "polipo" ? (
               <g>
-                <path d="M0 194 L460 194 L460 220 L0 220 Z" fill="#132238" />
-                {/* Corpo do pólipo */}
-                <path d="M196 194 L196 105 C196 90 264 90 264 105 L264 194 Z" fill="#8b5cf6" fillOpacity="0.28" stroke="#c4b5fd" strokeWidth="2.4" />
-                <path d="M210 186 L210 110 L250 110 L250 186 Z" fill="#1e1b4b" stroke="#a78bfa" strokeDasharray="4 3" />
-                {/* Tentáculos ondulando */}
+                <path d="M0 194 L460 194 L460 226 L0 226 Z" fill="#132238" />
+                <path
+                  d="M196 194 L196 106 C196 90 264 90 264 106 L264 194 Z"
+                  fill={`url(#${uid}-bell)`}
+                  stroke="#c4b5fd"
+                  strokeWidth="2.2"
+                />
+                <path
+                  d="M210 186 L210 112 L250 112 L250 186 Z"
+                  fill="#1e1b4b"
+                  stroke={activePart === 2 ? "#f8fafc" : "#a78bfa"}
+                  strokeWidth={activePart === 2 ? "2.2" : "1.3"}
+                  strokeDasharray="4 3"
+                />
                 {[-36, -18, 0, 18, 36].map((dx, i) => (
                   <path
                     key={dx}
-                    d={`M${230 + dx * 0.7} 98 Q${230 + dx * 1.4 + wave * (8 + i)} 62 ${230 + dx * 1.7 + wave * 12} 34`}
-                    stroke="#f472b6"
+                    d={`M${230 + dx * 0.72} 98 Q${230 + dx * 1.45 + wave * (8 + i)} 64 ${230 + dx * 1.75 + wave * 12} 36`}
+                    stroke={activePart === 0 ? "#fbcfe8" : "#f472b6"}
                     strokeWidth="4"
                     strokeLinecap="round"
                     fill="none"
                   />
                 ))}
-                <ellipse cx="230" cy="99" rx="14" ry="5" fill="#fb7185" />
-                <text x="230" y="22" textAnchor="middle" fill="#f9a8d4" fontSize="11.5" fontWeight="700">Forma PÓLIPO (séssil · ex.: anêmona, coral, hidra)</text>
-                <text x="92" y="138" textAnchor="middle" fill="#c4b5fd" fontSize="10.5">Cavidade gastrovascular</text>
-                <text x="366" y="70" textAnchor="middle" fill="#f9a8d4" fontSize="10.5">Tentáculos + cnidócitos</text>
-                <text x="230" y="210" textAnchor="middle" fill="#94a3b8" fontSize="10">Boca voltada para cima · Reprodução assexuada/sexuada</text>
+                <ellipse cx="230" cy="100" rx="14" ry="5" fill="#fb7185" />
+                <text x="230" y="22" textAnchor="middle" fill="#f9a8d4" fontSize="11.5" fontWeight="700">
+                  Forma PÓLIPO (séssil · ex.: anêmona, coral, hidra)
+                </text>
+                <text x="92" y="142" textAnchor="middle" fill="#c4b5fd" fontSize="10.2">Cavidade gastrovascular</text>
+                <text x="368" y="72" textAnchor="middle" fill="#f9a8d4" fontSize="10.2">Tentáculos + cnidócitos</text>
+                <text x="230" y="213" textAnchor="middle" fill="#94a3b8" fontSize="10">Boca voltada para cima · Reprodução assexuada/sexuada</text>
               </g>
             ) : (
               <g>
-                {/* Medusa nadando */}
                 <g transform={`translate(0, ${wave * 8})`}>
-                  <path d="M150 112 C150 48 310 48 310 112 Q270 100 230 112 Q190 100 150 112 Z" fill="#a855f7" fillOpacity="0.34" stroke="#d8b4fe" strokeWidth="2.5" />
-                  <path d="M180 104 C188 74 272 74 280 104 Z" fill="#312e81" stroke="#a78bfa" strokeDasharray="3 3" />
+                  <path
+                    d="M148 112 C148 44 312 44 312 112 Q272 98 230 112 Q188 98 148 112 Z"
+                    fill={`url(#${uid}-bell)`}
+                    stroke="#d8b4fe"
+                    strokeWidth="2.4"
+                  />
+                  <path
+                    d="M180 104 C188 72 272 72 280 104 Z"
+                    fill="#312e81"
+                    stroke="#a78bfa"
+                    strokeDasharray="3 3"
+                  />
                   {[-50, -25, 0, 25, 50].map((dx, i) => (
                     <path
                       key={dx}
@@ -395,10 +575,12 @@ export function ZoologyPhylumVisual({
                   ))}
                   <ellipse cx="230" cy="112" rx="14" ry="5" fill="#fb7185" />
                 </g>
-                <text x="230" y="24" textAnchor="middle" fill="#e9d5ff" fontSize="11.5" fontWeight="700">Forma MEDUSA (livre-natante · ex.: água-viva)</text>
-                <text x="368" y="88" textAnchor="middle" fill="#c4b5fd" fontSize="10.5">Mesogleia espessa</text>
-                <text x="95" y="156" textAnchor="middle" fill="#f9a8d4" fontSize="10.5">Cnidócitos urticantes</text>
-                <text x="230" y="208" textAnchor="middle" fill="#94a3b8" fontSize="10">Boca voltada para baixo · Jato-propulsão muscular</text>
+                <text x="230" y="24" textAnchor="middle" fill="#e9d5ff" fontSize="11.5" fontWeight="700">
+                  Forma MEDUSA (livre-natante · ex.: água-viva)
+                </text>
+                <text x="372" y="88" textAnchor="middle" fill="#c4b5fd" fontSize="10.2">Mesogleia espessa</text>
+                <text x="90" y="158" textAnchor="middle" fill="#f9a8d4" fontSize="10.2">Cnidócitos urticantes</text>
+                <text x="230" y="212" textAnchor="middle" fill="#94a3b8" fontSize="10">Boca voltada para baixo · Jato-propulsão muscular</text>
               </g>
             )}
           </svg>
@@ -406,187 +588,181 @@ export function ZoologyPhylumVisual({
 
       case "platelmintos":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Anatomia de uma Planária (Platelminto)">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
-            <g transform={`translate(${wave * 10}, 0)`}>
-              {/* Corpo achatado dorsoventralmente da planária */}
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Anatomia de uma Planária (Platelminto)">
+            <defs>
+              <linearGradient id={`${uid}-plan`} x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#34d399" stopOpacity="0.42" />
+                <stop offset="100%" stopColor="#059669" stopOpacity="0.18" />
+              </linearGradient>
+            </defs>
+            <rect width="460" height="226" rx="14" fill="#08111f" />
+            <g transform={`translate(${wave * 8}, 0)`}>
               <path
-                d="M72 110 C92 72 132 76 175 82 C250 86 335 88 394 110 C335 132 250 134 175 138 C132 144 92 148 72 110 Z"
-                fill="#10b981"
-                fillOpacity="0.25"
+                d="M70 112 C90 72 132 76 175 82 C250 86 335 88 396 112 C335 136 250 138 175 142 C132 148 90 152 70 112 Z"
+                fill={`url(#${uid}-plan)`}
                 stroke="#34d399"
-                strokeWidth="2.4"
+                strokeWidth="2.3"
               />
-              {/* Intestino ramificado (3 ramos) */}
-              <path d="M132 110 L218 110 M218 110 L352 98 M218 110 L352 122 M170 110 L170 90 M170 110 L170 130 M265 104 L265 92 M265 116 L265 128" stroke="#fbbf24" strokeWidth="2.6" strokeLinecap="round" fill="none" />
-              {/* Ocelos e gânglios cerebrais (cefalização) */}
-              <circle cx="106" cy="100" r="6" fill="#0f172a" stroke="#f8fafc" strokeWidth="1.5" />
-              <circle cx="106" cy="120" r="6" fill="#0f172a" stroke="#f8fafc" strokeWidth="1.5" />
-              <circle cx="104" cy="100" r="2.2" fill="#38bdf8" />
-              <circle cx="104" cy="120" r="2.2" fill="#38bdf8" />
-              {/* Faringe ventral */}
-              <rect x="206" y="104" width="26" height="12" rx="6" fill="#fb7185" />
-              {/* Cordões nervosos longitudinais */}
-              <path d="M114 102 L340 105 M114 118 L340 115" stroke="#38bdf8" strokeWidth="1.2" strokeDasharray="4 3" />
+              <path
+                d="M132 112 L218 112 M218 112 L352 100 M218 112 L352 124 M170 112 L170 92 M170 112 L170 132 M265 106 L265 94 M265 118 L265 130"
+                stroke="#fbbf24"
+                strokeWidth="2.6"
+                strokeLinecap="round"
+                fill="none"
+              />
+              <circle cx="106" cy="102" r="6" fill="#0f172a" stroke="#f8fafc" strokeWidth="1.5" />
+              <circle cx="106" cy="122" r="6" fill="#0f172a" stroke="#f8fafc" strokeWidth="1.5" />
+              <circle cx="104" cy="102" r="2.2" fill="#38bdf8" />
+              <circle cx="104" cy="122" r="2.2" fill="#38bdf8" />
+              <rect x="206" y="106" width="26" height="12" rx="6" fill="#fb7185" />
+              <path d="M114 104 L340 107 M114 120 L340 117" stroke="#38bdf8" strokeWidth="1.2" strokeDasharray="4 3" />
             </g>
-            {/* Corte transversal mostrando acelomado (3 folhetos preenchidos) */}
-            <g transform="translate(362, 146)">
-              <ellipse cx="44" cy="30" rx="38" ry="18" fill="#10b981" fillOpacity="0.28" stroke="#34d399" strokeWidth="2" />
-              <ellipse cx="44" cy="30" rx="26" ry="11" fill="#f59e0b" fillOpacity="0.35" stroke="#fbbf24" strokeWidth="1.4" />
-              <ellipse cx="44" cy="30" rx="10" ry="5" fill="#0b1220" stroke="#fb7185" strokeWidth="1.5" />
-              <text x="44" y="60" textAnchor="middle" fill="#a7f3d0" fontSize="9.5" fontWeight="600">Corte: Acelomado</text>
+            <g transform="translate(358, 152)">
+              <ellipse cx="44" cy="28" rx="38" ry="17" fill="#10b981" fillOpacity="0.28" stroke="#34d399" strokeWidth="2" />
+              <ellipse cx="44" cy="28" rx="25" ry="10.5" fill="#f59e0b" fillOpacity="0.38" stroke="#fbbf24" strokeWidth="1.4" />
+              <ellipse cx="44" cy="28" rx="10" ry="5" fill="#08111f" stroke="#fb7185" strokeWidth="1.5" />
+              <text x="44" y="58" textAnchor="middle" fill="#a7f3d0" fontSize="9.5" fontWeight="600">Corte: Acelomado</text>
             </g>
-            <text x="112" y="48" textAnchor="middle" fill="#7dd3fc" fontSize="11" fontWeight="700">Cefalização (ocelos + gânglios)</text>
-            <text x="235" y="168" textAnchor="middle" fill="#fda4af" fontSize="10.5">Boca/faringe ventral (sem ânus)</text>
-            <text x="230" y="26" textAnchor="middle" fill="#6ee7b7" fontSize="11.5" fontWeight="700">Simetria Bilateral + Triblásticos (ecto · meso · endo)</text>
+            <text x="115" y="50" textAnchor="middle" fill="#7dd3fc" fontSize="10.8" fontWeight="700">Cefalização (ocelos + gânglios)</text>
+            <text x="225" y="176" textAnchor="middle" fill="#fda4af" fontSize="10.5">Boca/faringe ventral (sem ânus)</text>
+            <text x="230" y="24" textAnchor="middle" fill="#6ee7b7" fontSize="11.5" fontWeight="700">Simetria Bilateral + Triblásticos (ecto · meso · endo)</text>
           </svg>
         );
 
       case "nematodeos":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Anatomia de Nematódeo com tubo digestório completo e pseudoceloma">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
-            {/* Corpo cilíndrico */}
-            <path d="M54 110 C54 78 90 74 230 74 C370 74 406 78 406 110 C406 142 370 146 230 146 C90 146 54 142 54 110 Z" fill="#38bdf8" fillOpacity="0.16" stroke="#38bdf8" strokeWidth="2.6" />
-            {/* Pseudoceloma preenchido por fluido */}
-            <rect x="78" y="84" width="304" height="52" rx="22" fill="#0ea5e9" fillOpacity="0.18" stroke="#7dd3fc" strokeDasharray="4 3" />
-            {/* Tubo digestório completo reto (boca -> ânus) */}
-            <rect x="54" y="102" width="352" height="16" rx="8" fill="#f59e0b" fillOpacity="0.4" stroke="#fbbf24" strokeWidth="2" />
-            {/* Alimento percorrendo em sentido único */}
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Anatomia de Nematódeo com tubo digestório completo e pseudoceloma">
+            <rect width="460" height="226" rx="14" fill="#08111f" />
+            <path d="M54 112 C54 78 90 74 230 74 C370 74 406 78 406 112 C406 146 370 150 230 150 C90 150 54 146 54 112 Z" fill="#38bdf8" fillOpacity="0.16" stroke="#38bdf8" strokeWidth="2.5" />
+            <rect x="78" y="86" width="304" height="52" rx="22" fill="#0ea5e9" fillOpacity="0.2" stroke="#7dd3fc" strokeDasharray="4 3" />
+            <rect x="54" y="104" width="352" height="16" rx="8" fill="#f59e0b" fillOpacity="0.42" stroke="#fbbf24" strokeWidth="2" />
             {[0, 1, 2, 3].map((i) => (
-              <circle key={i} cx={66 + ((phase * 320 + i * 82) % 326)} cy="110" r="4.5" fill="#fde047" />
+              <circle key={i} cx={66 + ((phase * 326 + i * 82) % 326)} cy="112" r="4.5" fill="#fde047" />
             ))}
             <text x="64" y="64" textAnchor="middle" fill="#fde68a" fontSize="11" fontWeight="700">BOCA →</text>
             <text x="396" y="64" textAnchor="middle" fill="#fca5a5" fontSize="11" fontWeight="700">→ ÂNUS</text>
-            <text x="230" y="34" textAnchor="middle" fill="#bae6fd" fontSize="11.5" fontWeight="700">Fluxo Unidirecional (1º Tubo Digestório Completo)</text>
-            <text x="230" y="176" textAnchor="middle" fill="#7dd3fc" fontSize="10.5">Pseudoceloma = esqueleto hidrostático (entre mesoderma e endoderma)</text>
-            <text x="230" y="196" textAnchor="middle" fill="#94a3b8" fontSize="10">Cutícula protetora · Sem sistema circulatório nem respiratório</text>
+            <text x="230" y="32" textAnchor="middle" fill="#bae6fd" fontSize="11.5" fontWeight="700">Fluxo Unidirecional (1º Tubo Digestório Completo)</text>
+            <text x="230" y="180" textAnchor="middle" fill="#7dd3fc" fontSize="10.5">Pseudoceloma = esqueleto hidrostático (entre mesoderma e endoderma)</text>
+            <text x="230" y="202" textAnchor="middle" fill="#94a3b8" fontSize="10">Cutícula protetora · Sem sistema circulatório nem respiratório</text>
           </svg>
         );
 
       case "anelideos":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Anatomia de Anelídeo (minhoca) com metameria e circulação fechada">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
-            {/* Segmentos metamerizados com contração peristáltica */}
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Anatomia de Anelídeo (minhoca) com metameria e circulação fechada">
+            <rect width="460" height="226" rx="14" fill="#08111f" />
             {Array.from({ length: 12 }).map((_, i) => {
-              const x = 58 + i * 29;
-              const pinch = Math.sin(phase * Math.PI * 2 - i * 0.65) * 4;
+              const x = 56 + i * 29;
+              const pinch = Math.sin(phase * Math.PI * 2 - i * 0.65) * 4.2;
               const isClitelo = i === 3 || i === 4;
               return (
                 <g key={i}>
                   <rect
                     x={x}
-                    y={82 - pinch * 0.5}
+                    y={84 - pinch * 0.5}
                     width="27"
                     height={56 + pinch}
                     rx="11"
                     fill={isClitelo ? "#fb7185" : "#f43f5e"}
-                    fillOpacity={isClitelo ? 0.45 : 0.25}
+                    fillOpacity={isClitelo ? 0.5 : 0.25}
                     stroke={isClitelo ? "#fda4af" : "#fb7185"}
                     strokeWidth="2"
                   />
-                  {/* Septo interno */}
-                  <line x1={x + 27} y1={85} x2={x + 27} y2={135} stroke="#fda4af" strokeOpacity="0.45" strokeDasharray="3 2" />
+                  <line x1={x + 27} y1={88} x2={x + 27} y2={136} stroke="#fda4af" strokeOpacity="0.4" strokeDasharray="3 2" />
                 </g>
               );
             })}
-            {/* Vaso dorsal e ventral (circulação fechada) + 5 corações laterais */}
-            <line x1="68" y1="96" x2="394" y2="96" stroke="#ef4444" strokeWidth="3.2" />
-            <line x1="68" y1="124" x2="394" y2="124" stroke="#dc2626" strokeWidth="2.6" />
-            {[95, 108, 121, 134].map((x) => (
-              <line key={x} x1={x} y1="96" x2={x} y2="124" stroke="#fca5a5" strokeWidth="3" />
+            <line x1="66" y1="98" x2="394" y2="98" stroke="#ef4444" strokeWidth="3.2" strokeLinecap="round" />
+            <line x1="66" y1="126" x2="394" y2="126" stroke="#dc2626" strokeWidth="2.6" strokeLinecap="round" />
+            {[94, 107, 120, 133].map((x) => (
+              <line key={x} x1={x} y1="98" x2={x} y2="126" stroke="#fca5a5" strokeWidth="3" />
             ))}
-            {/* Fluxo sanguíneo fechado */}
-            <circle cx={390 - ((phase * 310) % 310)} cy="96" r="3.8" fill="#fecaca" />
-            <circle cx={75 + ((phase * 310) % 310)} cy="124" r="3.8" fill="#fecaca" />
-            <text x="172" y="64" textAnchor="middle" fill="#fda4af" fontSize="11" fontWeight="700">Clitelo</text>
-            <text x="115" y="160" textAnchor="middle" fill="#fca5a5" fontSize="10">Arcos aórticos (circulação fechada)</text>
-            <text x="315" y="160" textAnchor="middle" fill="#fde68a" fontSize="10">Metâmeros (anéis + celoma verdadeiro)</text>
-            <text x="230" y="30" textAnchor="middle" fill="#fda4af" fontSize="11.5" fontWeight="700">Eucelomados · Metameria · Respiração Cutânea</text>
-            <text x="230" y="196" textAnchor="middle" fill="#94a3b8" fontSize="10">Cada segmento possui par de metanefrídios e cavidade celômica própria</text>
+            {[0, 1].map((k) => (
+              <g key={k}>
+                <circle cx={392 - ((phase * 320 + k * 160) % 320)} cy="98" r="4" fill="#fecaca" />
+                <circle cx={72 + ((phase * 320 + k * 160) % 320)} cy="126" r="4" fill="#fecaca" />
+              </g>
+            ))}
+            <text x="171" y="64" textAnchor="middle" fill="#fda4af" fontSize="11" fontWeight="700">Clitelo</text>
+            <text x="118" y="164" textAnchor="middle" fill="#fca5a5" fontSize="10">Arcos aórticos (circulação fechada)</text>
+            <text x="320" y="164" textAnchor="middle" fill="#fde68a" fontSize="10">Metâmeros (anéis + celoma)</text>
+            <text x="230" y="28" textAnchor="middle" fill="#fda4af" fontSize="11.5" fontWeight="700">Eucelomados · Metameria · Respiração Cutânea</text>
+            <text x="230" y="202" textAnchor="middle" fill="#94a3b8" fontSize="10">Cada segmento possui par de metanefrídios e cavidade celômica própria</text>
           </svg>
         );
 
       case "moluscos":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Plano corporal tripartido de um Molusco (caracol)">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
-            <g transform={`translate(${wave * 8}, 0)`}>
-              {/* Pé muscular */}
-              <path d="M88 164 Q120 140 185 142 L340 150 Q358 164 335 168 L94 168 Q78 168 88 164 Z" fill="#34d399" fillOpacity="0.32" stroke="#6ee7b7" strokeWidth="2.4" />
-              {/* Cabeça + tentáculos oculares */}
-              <path d="M108 144 Q92 114 82 96" stroke="#6ee7b7" strokeWidth="3.2" strokeLinecap="round" fill="none" />
-              <path d="M126 142 Q122 112 128 96" stroke="#6ee7b7" strokeWidth="3.2" strokeLinecap="round" fill="none" />
-              <circle cx="81" cy="94" r="4" fill="#fde047" />
-              <circle cx="128" cy="94" r="4" fill="#fde047" />
-              {/* Rádula na boca */}
-              <path d="M98 156 L112 152 L116 158 Z" fill="#fb7185" />
-              {/* Concha espiral + Manto + Massa visceral */}
-              <circle cx="238" cy="108" r="54" fill="#f59e0b" fillOpacity="0.22" stroke="#fbbf24" strokeWidth="3" />
-              <circle cx="242" cy="108" r="38" fill="#8b5cf6" fillOpacity="0.26" stroke="#c4b5fd" strokeWidth="2" strokeDasharray="4 3" />
-              <path d="M242 108 m-18 0 a18 18 0 1 1 36 0 a12 12 0 1 1 -24 0" fill="none" stroke="#fde68a" strokeWidth="2.2" />
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Plano corporal tripartido de um Molusco (caracol)">
+            <defs>
+              <radialGradient id={`${uid}-shell`} cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stopColor="#fde68a" stopOpacity="0.45" />
+                <stop offset="100%" stopColor="#b45309" stopOpacity="0.22" />
+              </radialGradient>
+            </defs>
+            <rect width="460" height="226" rx="14" fill="#08111f" />
+            <g transform={`translate(${wave * 7}, 0)`}>
+              <path d="M88 166 Q120 142 185 144 L340 152 Q358 166 335 170 L94 170 Q78 170 88 166 Z" fill="#34d399" fillOpacity="0.34" stroke="#6ee7b7" strokeWidth="2.4" />
+              <path d="M108 146 Q92 116 82 98" stroke="#6ee7b7" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+              <path d="M126 144 Q122 114 128 98" stroke="#6ee7b7" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+              <circle cx="81" cy="96" r="4" fill="#fde047" />
+              <circle cx="128" cy="96" r="4" fill="#fde047" />
+              <path d="M98 158 L112 154 L116 160 Z" fill="#fb7185" />
+              <circle cx="238" cy="109" r="54" fill={`url(#${uid}-shell)`} stroke="#fbbf24" strokeWidth="2.8" />
+              <circle cx="242" cy="109" r="38" fill="#8b5cf6" fillOpacity="0.26" stroke="#c4b5fd" strokeWidth="2" strokeDasharray="4 3" />
+              <path d="M242 109 m-18 0 a18 18 0 1 1 36 0 a12 12 0 1 1 -24 0" fill="none" stroke="#fde68a" strokeWidth="2.2" />
             </g>
-            <text x="230" y="28" textAnchor="middle" fill="#fde68a" fontSize="11.5" fontWeight="700">Plano Tripartido: Cabeça-Pé · Massa Visceral · Manto</text>
+            <text x="230" y="26" textAnchor="middle" fill="#fde68a" fontSize="11.5" fontWeight="700">Plano Tripartido: Cabeça-Pé · Massa Visceral · Manto</text>
             <text x="366" y="88" textAnchor="middle" fill="#fbbf24" fontSize="10.5" fontWeight="600">Concha calcária</text>
             <text x="366" y="104" textAnchor="middle" fill="#c4b5fd" fontSize="10">(secretada pelo Manto)</text>
-            <text x="88" y="186" textAnchor="middle" fill="#fda4af" fontSize="10">Rádula (língua raspadora)</text>
-            <text x="255" y="196" textAnchor="middle" fill="#6ee7b7" fontSize="10.5">Pé muscular locomotor</text>
+            <text x="90" y="192" textAnchor="middle" fill="#fda4af" fontSize="10">Rádula (língua raspadora)</text>
+            <text x="260" y="202" textAnchor="middle" fill="#6ee7b7" fontSize="10.5">Pé muscular locomotor</text>
           </svg>
         );
 
       case "artropodes":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Anatomia comparada de Artrópodes">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Anatomia comparada de Artrópodes">
+            <rect width="460" height="226" rx="14" fill="#08111f" />
             {arthropodGroup === "inseto" ? (
               <g>
-                {/* Cabeça, Tórax, Abdome */}
-                <ellipse cx="136" cy="116" rx="22" ry="18" fill="#f59e0b" fillOpacity="0.34" stroke="#fbbf24" strokeWidth="2.4" />
-                <ellipse cx="198" cy="116" rx="34" ry="22" fill="#10b981" fillOpacity="0.32" stroke="#34d399" strokeWidth="2.4" />
-                <ellipse cx="296" cy="118" rx="64" ry="24" fill="#38bdf8" fillOpacity="0.24" stroke="#7dd3fc" strokeWidth="2.4" />
-                {/* Asas batendo */}
-                <path d={`M190 96 Q230 ${42 + wave * 14} 290 78 Q242 94 198 98 Z`} fill="#e0f2fe" fillOpacity="0.28" stroke="#bae6fd" strokeWidth="1.8" />
-                {/* 3 pares de patas articuladas no tórax */}
+                <ellipse cx="136" cy="118" rx="22" ry="18" fill="#f59e0b" fillOpacity="0.34" stroke="#fbbf24" strokeWidth="2.4" />
+                <ellipse cx="198" cy="118" rx="34" ry="22" fill="#10b981" fillOpacity="0.32" stroke="#34d399" strokeWidth="2.4" />
+                <ellipse cx="296" cy="120" rx="64" ry="24" fill="#38bdf8" fillOpacity="0.24" stroke="#7dd3fc" strokeWidth="2.4" />
+                <path d={`M190 98 Q230 ${42 + wave * 14} 290 80 Q242 96 198 100 Z`} fill="#e0f2fe" fillOpacity="0.28" stroke="#bae6fd" strokeWidth="1.8" />
                 {[178, 198, 218].map((x, idx) => (
-                  <path key={x} d={`M${x} 136 L${x - 10 + idx * 8} 162 L${x - 18 + idx * 14} ${180 + wave * (idx === 1 ? -4 : 4)}`} stroke="#fde68a" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+                  <path key={x} d={`M${x} 138 L${x - 10 + idx * 8} 164 L${x - 18 + idx * 14} ${182 + wave * (idx === 1 ? -4 : 4)}`} stroke="#fde68a" strokeWidth="2.6" fill="none" strokeLinecap="round" />
                 ))}
-                {/* Antenas */}
-                <path d="M118 106 Q92 84 74 88 M120 112 Q92 100 72 108" stroke="#fbbf24" strokeWidth="2.2" fill="none" />
-                <text x="230" y="26" textAnchor="middle" fill="#fde68a" fontSize="11.5" fontWeight="700">INSETOS · 3 tagmas (Cabeça · Tórax · Abdome) · 6 patas · 1 par de antenas</text>
-                <text x="136" y="152" textAnchor="middle" fill="#fbbf24" fontSize="9.5">Cabeça</text>
-                <text x="198" y="200" textAnchor="middle" fill="#6ee7b7" fontSize="10">Tórax (3 pares patas articuladas)</text>
-                <text x="304" y="160" textAnchor="middle" fill="#7dd3fc" fontSize="10">Abdome (espiráculos/traqueias)</text>
+                <path d="M118 108 Q92 86 74 90 M120 114 Q92 102 72 110" stroke="#fbbf24" strokeWidth="2.2" fill="none" />
+                <text x="230" y="26" textAnchor="middle" fill="#fde68a" fontSize="11.2" fontWeight="700">INSETOS · Cabeça · Tórax · Abdome · 6 patas · 1 par de antenas</text>
+                <text x="136" y="156" textAnchor="middle" fill="#fbbf24" fontSize="9.5">Cabeça</text>
+                <text x="198" y="206" textAnchor="middle" fill="#6ee7b7" fontSize="10">Tórax (3 pares patas articuladas)</text>
+                <text x="306" y="164" textAnchor="middle" fill="#7dd3fc" fontSize="10">Abdome (traqueias)</text>
               </g>
             ) : arthropodGroup === "aracnideo" ? (
               <g>
-                {/* Cefalotórax + Abdome */}
-                <ellipse cx="182" cy="116" rx="38" ry="24" fill="#a855f7" fillOpacity="0.32" stroke="#c4b5fd" strokeWidth="2.4" />
-                <ellipse cx="274" cy="116" rx="54" ry="34" fill="#8b5cf6" fillOpacity="0.24" stroke="#a78bfa" strokeWidth="2.4" />
-                {/* 4 pares de patas articuladas */}
+                <ellipse cx="182" cy="118" rx="38" ry="24" fill="#a855f7" fillOpacity="0.32" stroke="#c4b5fd" strokeWidth="2.4" />
+                <ellipse cx="274" cy="118" rx="54" ry="34" fill="#8b5cf6" fillOpacity="0.24" stroke="#a78bfa" strokeWidth="2.4" />
                 {[156, 172, 188, 204].map((x, i) => (
                   <g key={x}>
-                    <path d={`M${x} 95 L${x - 16 + i * 8} 60 L${x - 32 + i * 16} ${48 + wave * 3}`} stroke="#e9d5ff" strokeWidth="2.4" fill="none" />
-                    <path d={`M${x} 137 L${x - 16 + i * 8} 172 L${x - 32 + i * 16} ${184 - wave * 3}`} stroke="#e9d5ff" strokeWidth="2.4" fill="none" />
+                    <path d={`M${x} 97 L${x - 16 + i * 8} 62 L${x - 32 + i * 16} ${50 + wave * 3}`} stroke="#e9d5ff" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+                    <path d={`M${x} 139 L${x - 16 + i * 8} 174 L${x - 32 + i * 16} ${186 - wave * 3}`} stroke="#e9d5ff" strokeWidth="2.4" fill="none" strokeLinecap="round" />
                   </g>
                 ))}
-                {/* Quelíceras */}
-                <path d="M144 110 L126 104 M144 122 L126 128" stroke="#fb7185" strokeWidth="3" strokeLinecap="round" />
-                <text x="230" y="26" textAnchor="middle" fill="#e9d5ff" fontSize="11.5" fontWeight="700">ARACNÍDEOS · Cefalotórax + Abdome · 8 patas · Quelíceras · SEM antenas</text>
-                <text x="230" y="206" textAnchor="middle" fill="#94a3b8" fontSize="10">Respiração filotraqueal (pulmões foliáceos) · Exoesqueleto quitinoso</text>
+                <path d="M144 112 L126 106 M144 124 L126 130" stroke="#fb7185" strokeWidth="3" strokeLinecap="round" />
+                <text x="230" y="26" textAnchor="middle" fill="#e9d5ff" fontSize="11.2" fontWeight="700">ARACNÍDEOS · Cefalotórax + Abdome · 8 patas · SEM antenas</text>
+                <text x="230" y="210" textAnchor="middle" fill="#94a3b8" fontSize="10">Respiração filotraqueal (pulmões foliáceos) · Quelíceras</text>
               </g>
             ) : (
               <g>
-                {/* Crustáceo: Cefalotórax calcificado + Abdome + 2 pares antenas + 5 pares patas */}
-                <ellipse cx="195" cy="114" rx="54" ry="26" fill="#0ea5e9" fillOpacity="0.3" stroke="#38bdf8" strokeWidth="2.5" />
-                <path d="M248 102 L348 108 L368 94 L374 114 L368 134 L348 122 L248 128 Z" fill="#0284c7" fillOpacity="0.28" stroke="#7dd3fc" strokeWidth="2.2" />
-                {/* 2 pares de antenas */}
-                <path d="M142 104 Q100 72 64 78 M142 110 Q106 94 82 96 M142 118 Q106 130 82 134 M142 124 Q100 152 64 148" stroke="#7dd3fc" strokeWidth="2" fill="none" />
+                <ellipse cx="195" cy="116" rx="54" ry="26" fill="#0ea5e9" fillOpacity="0.3" stroke="#38bdf8" strokeWidth="2.5" />
+                <path d="M248 104 L348 110 L368 96 L374 116 L368 136 L348 124 L248 130 Z" fill="#0284c7" fillOpacity="0.28" stroke="#7dd3fc" strokeWidth="2.2" />
+                <path d="M142 106 Q100 74 64 80 M142 112 Q106 96 82 98 M142 120 Q106 132 82 136 M142 126 Q100 154 64 150" stroke="#7dd3fc" strokeWidth="2" fill="none" />
                 {[166, 180, 194, 208, 222].map((x, idx) => (
-                  <path key={x} d={`M${x} 138 L${x - 6} 166 L${x - 14} ${182 + wave * (idx % 2 === 0 ? 3 : -3)}`} stroke="#bae6fd" strokeWidth="2.4" fill="none" />
+                  <path key={x} d={`M${x} 140 L${x - 6} 168 L${x - 14} ${184 + wave * (idx % 2 === 0 ? 3 : -3)}`} stroke="#bae6fd" strokeWidth="2.4" fill="none" strokeLinecap="round" />
                 ))}
-                <text x="230" y="26" textAnchor="middle" fill="#bae6fd" fontSize="11.5" fontWeight="700">CRUSTÁCEOS · Cefalotórax + Abdome · 10+ patas · 2 pares de antenas</text>
-                <text x="230" y="206" textAnchor="middle" fill="#94a3b8" fontSize="10">Exoesqueleto quitinoso impregnado com CaCO₃ · Respiração branquial</text>
+                <text x="230" y="26" textAnchor="middle" fill="#bae6fd" fontSize="11.2" fontWeight="700">CRUSTÁCEOS · Cefalotórax + Abdome · 10+ patas · 2 pares de antenas</text>
+                <text x="230" y="210" textAnchor="middle" fill="#94a3b8" fontSize="10">Exoesqueleto quitinoso calcificado (CaCO₃) · Respiração branquial</text>
               </g>
             )}
           </svg>
@@ -594,17 +770,16 @@ export function ZoologyPhylumVisual({
 
       case "equinodermos":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="Estrela-do-mar e Sistema Ambulacrário (Equinodermo)">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
-            {/* Estrela pentarradial */}
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="Estrela-do-mar e Sistema Ambulacrário (Equinodermo)">
+            <rect width="460" height="226" rx="14" fill="#08111f" />
             <polygon
               points="230,36 250,90 308,92 262,126 278,182 230,148 182,182 198,126 152,92 210,90"
               fill="#f97316"
-              fillOpacity="0.26"
+              fillOpacity="0.28"
               stroke="#fb923c"
-              strokeWidth="2.6"
+              strokeWidth="2.5"
+              strokeLinejoin="round"
             />
-            {/* Canal anelar central + 5 canais radiais (Sistema Ambulacrário) */}
             <circle cx="230" cy="114" r="18" fill="none" stroke="#38bdf8" strokeWidth="3.2" />
             {[
               [230, 50],
@@ -613,113 +788,320 @@ export function ZoologyPhylumVisual({
               [190, 168],
               [166, 96],
             ].map(([x2, y2], idx) => {
-              const px = 230 + (x2 - 230) * ((phase + idx * 0.2) % 1);
-              const py = 114 + (y2 - 114) * ((phase + idx * 0.2) % 1);
+              const u = (phase + idx * 0.2) % 1;
+              const px = 230 + (x2 - 230) * u;
+              const py = 114 + (y2 - 114) * u;
               return (
                 <g key={idx}>
-                  <line x1="230" y1="114" x2={x2} y2={y2} stroke="#38bdf8" strokeWidth="2.4" />
-                  <circle cx={px} cy={py} r="3.8" fill="#bae6fd" />
+                  <line x1="230" y1="114" x2={x2} y2={y2} stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" />
+                  <circle cx={px} cy={py} r="4" fill="#bae6fd" />
                 </g>
               );
             })}
-            {/* Placa madrepórica */}
-            <circle cx="242" cy="102" r="6" fill="#fde047" stroke="#0b1220" strokeWidth="1.4" />
-            <text x="92" y="64" textAnchor="middle" fill="#fdba74" fontSize="10.5" fontWeight="600">Simetria pentarradial</text>
-            <text x="92" y="78" textAnchor="middle" fill="#94a3b8" fontSize="9.5">(larva bilateral!)</text>
-            <text x="372" y="66" textAnchor="middle" fill="#fde047" fontSize="10.5" fontWeight="600">Placa madrepórica</text>
-            <text x="372" y="138" textAnchor="middle" fill="#7dd3fc" fontSize="10.5" fontWeight="600">Sistema Ambulacrário</text>
-            <text x="372" y="152" textAnchor="middle" fill="#94a3b8" fontSize="9.5">(pressão de água → pés)</text>
-            <text x="230" y="206" textAnchor="middle" fill="#fed7aa" fontSize="10.5">Deuterostômios + Endoesqueleto calcário mesodérmico · 100% marinhos</text>
+            <circle cx="242" cy="102" r="6" fill="#fde047" stroke="#08111f" strokeWidth="1.4" />
+            <text x="86" y="64" textAnchor="middle" fill="#fdba74" fontSize="10.5" fontWeight="600">Simetria pentarradial</text>
+            <text x="86" y="79" textAnchor="middle" fill="#94a3b8" fontSize="9.5">(larva bilateral!)</text>
+            <text x="376" y="66" textAnchor="middle" fill="#fde047" fontSize="10.5" fontWeight="600">Placa madrepórica</text>
+            <text x="376" y="138" textAnchor="middle" fill="#7dd3fc" fontSize="10.5" fontWeight="600">Sistema Ambulacrário</text>
+            <text x="376" y="153" textAnchor="middle" fill="#94a3b8" fontSize="9.5">(pressão de água → pés)</text>
+            <text x="230" y="210" textAnchor="middle" fill="#fed7aa" fontSize="10.5">Deuterostômios + Endoesqueleto calcário mesodérmico · 100% marinhos</text>
           </svg>
         );
 
       case "cordados":
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label="As 4 sinapomorfias dos Cordados no plano corporal do Anfioxo">
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
-            {/* Silhueta do anfioxo */}
-            <path d="M52 118 C82 72 240 66 392 106 L422 118 L392 130 C240 166 82 158 52 118 Z" fill="#1e293b" stroke="#94a3b8" strokeWidth="2.2" />
-            {/* 1. Tubo neural dorsal oco */}
-            <path d="M74 96 Q220 82 378 110" stroke="#38bdf8" strokeWidth="5.5" strokeLinecap="round" fill="none" />
-            {/* 2. Notocorda logo abaixo */}
-            <path d="M64 108 Q220 96 396 116" stroke="#fbbf24" strokeWidth="6.5" strokeLinecap="round" fill="none" />
-            {/* 3. Fendas faringianas */}
+          <svg viewBox="0 0 460 226" className="h-auto w-full" role="img" aria-label="As 4 sinapomorfias dos Cordados no plano corporal do Anfioxo">
+            <rect width="460" height="226" rx="14" fill="#08111f" />
+            <path d="M52 120 C82 74 240 68 392 108 L422 120 L392 132 C240 168 82 160 52 120 Z" fill="#1e293b" stroke="#94a3b8" strokeWidth="2.2" />
+            <path d="M74 98 Q220 84 378 112" stroke="#38bdf8" strokeWidth="5.5" strokeLinecap="round" fill="none" />
+            <path d="M64 110 Q220 98 396 118" stroke="#fbbf24" strokeWidth="6.5" strokeLinecap="round" fill="none" />
             {[114, 128, 142, 156, 170].map((x) => (
-              <rect key={x} x={x} y="118" width="6" height="20" rx="2.5" fill="#34d399" />
+              <rect key={x} x={x} y="120" width="6" height="20" rx="2.5" fill="#34d399" />
             ))}
-            {/* Intestino até o ânus */}
-            <path d="M180 128 L334 128" stroke="#f472b6" strokeWidth="4.5" strokeLinecap="round" />
-            <circle cx="336" cy="130" r="4.5" fill="#fb7185" />
-            {/* 4. Cauda pós-anal destacada */}
-            <path d={`M340 116 L418 ${118 + wave * 6}`} stroke="#a78bfa" strokeWidth="4" strokeDasharray="5 3" />
-            {/* Rótulos das 4 sinapomorfias */}
-            <text x="195" y="42" textAnchor="middle" fill="#7dd3fc" fontSize="11" fontWeight="700">1. Tubo neural dorsal oco</text>
-            <line x1="195" y1="48" x2="195" y2="85" stroke="#38bdf8" strokeWidth="1.2" />
-            <text x="328" y="64" textAnchor="middle" fill="#fde68a" fontSize="11" fontWeight="700">2. Notocorda</text>
-            <line x1="312" y1="69" x2="294" y2="100" stroke="#fbbf24" strokeWidth="1.2" />
-            <text x="142" y="180" textAnchor="middle" fill="#6ee7b7" fontSize="11" fontWeight="700">3. Fendas faringianas</text>
-            <line x1="142" y1="166" x2="142" y2="140" stroke="#34d399" strokeWidth="1.2" />
-            <text x="382" y="176" textAnchor="middle" fill="#c4b5fd" fontSize="11" fontWeight="700">4. Cauda pós-anal</text>
-            <line x1="382" y1="162" x2="382" y2="128" stroke="#a78bfa" strokeWidth="1.2" />
-            <text x="230" y="208" textAnchor="middle" fill="#94a3b8" fontSize="10">Todas presentes ao menos na fase embrionária de qualquer Cordado</text>
+            <path d="M180 130 L334 130" stroke="#f472b6" strokeWidth="4.5" strokeLinecap="round" />
+            <circle cx="336" cy="132" r="4.5" fill="#fb7185" />
+            <path d={`M340 118 L418 ${120 + wave * 6}`} stroke="#a78bfa" strokeWidth="4" strokeDasharray="5 3" strokeLinecap="round" />
+            <text x="195" y="40" textAnchor="middle" fill="#7dd3fc" fontSize="11" fontWeight="700">1. Tubo neural dorsal oco</text>
+            <line x1="195" y1="47" x2="195" y2="86" stroke="#38bdf8" strokeWidth="1.2" />
+            <text x="330" y="64" textAnchor="middle" fill="#fde68a" fontSize="11" fontWeight="700">2. Notocorda</text>
+            <line x1="312" y1="69" x2="294" y2="102" stroke="#fbbf24" strokeWidth="1.2" />
+            <text x="142" y="182" textAnchor="middle" fill="#6ee7b7" fontSize="11" fontWeight="700">3. Fendas faringianas</text>
+            <line x1="142" y1="168" x2="142" y2="142" stroke="#34d399" strokeWidth="1.2" />
+            <text x="382" y="178" textAnchor="middle" fill="#c4b5fd" fontSize="11" fontWeight="700">4. Cauda pós-anal</text>
+            <line x1="382" y1="164" x2="382" y2="130" stroke="#a78bfa" strokeWidth="1.2" />
+            <text x="230" y="212" textAnchor="middle" fill="#94a3b8" fontSize="10">Todas presentes ao menos na fase embrionária de qualquer Cordado</text>
           </svg>
         );
 
       case "vertebrados": {
         const st = VERTEBRATE_STAGES[vertStage];
-        const beat = playing ? 1 + Math.sin(phase * Math.PI * 4) * 0.055 : 1;
+        const pulse = playing ? cardiacPulse(phase * 2) : { atrial: 0, ventricular: 0 };
+        const heartScale = 1 + pulse.ventricular * 0.055 + pulse.atrial * 0.02;
+        const valveGap = playing ? (pulse.ventricular > 0.25 ? 0 : 4.5) : 3;
+        const innovationLines = wrapTextLines(st.innovation, 32, 3);
+
+        // Smooth blood-cell points strictly along anatomical heart curves
+        const venPt1 = cubicBezierPoint(
+          phase,
+          { x: 86, y: 66 },
+          { x: 88, y: 92 },
+          { x: 96, y: 122 },
+          { x: 106, y: 152 },
+        );
+        const venPt2 = cubicBezierPoint(
+          (phase + 0.5) % 1,
+          { x: 102, y: 148 },
+          { x: 106, y: 112 },
+          { x: 110, y: 80 },
+          { x: 106, y: 48 },
+        );
+        const artPt1 = cubicBezierPoint(
+          phase,
+          { x: 148, y: 82 },
+          { x: 146, y: 114 },
+          { x: 138, y: 142 },
+          { x: 128, y: 162 },
+        );
+        const artPt2 = cubicBezierPoint(
+          (phase + 0.45) % 1,
+          { x: 134, y: 148 },
+          { x: 132, y: 112 },
+          { x: 126, y: 74 },
+          { x: vertStage === "aves" ? 156 : 94, y: 46 },
+        );
+
         return (
-          <svg viewBox="0 0 460 220" className="h-auto w-full" role="img" aria-label={`Evolução do coração e fisiologia de ${st.label}`}>
-            <rect width="460" height="220" rx="14" fill="#0b1220" />
-            <text x="230" y="26" textAnchor="middle" fill={st.color} fontSize="12" fontWeight="700">
+          <svg
+            viewBox="0 0 460 236"
+            className="h-auto w-full"
+            role="img"
+            aria-label={`Coração anatômico interativo e fisiologia de ${st.label}`}
+          >
+            <defs>
+              <radialGradient id={`${uid}-hbg`} cx="30%" cy="50%" r="70%">
+                <stop offset="0%" stopColor="#141e35" />
+                <stop offset="100%" stopColor="#070c17" />
+              </radialGradient>
+              <linearGradient id={`${uid}-ven`} x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.88" />
+                <stop offset="100%" stopColor="#1e3a8a" stopOpacity="0.96" />
+              </linearGradient>
+              <linearGradient id={`${uid}-art`} x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#f43f5e" stopOpacity="0.92" />
+                <stop offset="100%" stopColor="#991b1b" stopOpacity="0.96" />
+              </linearGradient>
+              <linearGradient id={`${uid}-mix`} x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.82" />
+                <stop offset="50%" stopColor="#7c3aed" stopOpacity="0.86" />
+                <stop offset="100%" stopColor="#e11d48" stopOpacity="0.84" />
+              </linearGradient>
+              <filter id={`${uid}-hglow`} x="-25%" y="-25%" width="150%" height="150%">
+                <feGaussianBlur stdDeviation="2.8" result="b" />
+                <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+            </defs>
+
+            <rect width="460" height="236" rx="14" fill={`url(#${uid}-hbg)`} />
+
+            {/* Título superior colorido pelo grupo selecionado */}
+            <text x="230" y="24" textAnchor="middle" fill={st.color} fontSize="12" fontWeight="700">
               {st.label} · {st.chambers} · {st.circ}
             </text>
-            {/* Diagrama esquemático do coração à esquerda */}
-            <g transform={`translate(115, 118) scale(${beat}) translate(-115, -118)`}>
+
+            {/* CORAÇÃO ANATÔMICO ORGÂNICO À ESQUERDA (sem blocos quadrados!) */}
+            <g transform={`translate(116, 126) scale(${heartScale}) translate(-116, -126)`}>
+              {/* Aura suave pulsando com a sístole */}
+              <ellipse
+                cx="116"
+                cy="126"
+                rx="64"
+                ry="62"
+                fill={st.color}
+                fillOpacity={0.07 + pulse.ventricular * 0.08}
+              />
+
               {vertStage === "peixes" ? (
-                <>
-                  <rect x="74" y="64" width="82" height="44" rx="14" fill="#1d4ed8" fillOpacity="0.55" stroke="#60a5fa" strokeWidth="2.4" />
-                  <rect x="74" y="114" width="82" height="50" rx="16" fill="#1e40af" fillOpacity="0.7" stroke="#93c5fd" strokeWidth="2.4" />
-                  <text x="115" y="90" textAnchor="middle" fill="#e0f2fe" fontSize="11" fontWeight="700">1 Átrio (CO₂)</text>
-                  <text x="115" y="143" textAnchor="middle" fill="#e0f2fe" fontSize="11" fontWeight="700">1 Ventrículo</text>
-                </>
-              ) : vertStage === "anfibios" || vertStage === "repteis" ? (
-                <>
-                  <rect x="64" y="62" width="48" height="44" rx="12" fill="#1d4ed8" fillOpacity="0.6" stroke="#60a5fa" strokeWidth="2.2" />
-                  <rect x="118" y="62" width="48" height="44" rx="12" fill="#dc2626" fillOpacity="0.6" stroke="#fca5a5" strokeWidth="2.2" />
-                  <rect x="64" y="112" width="102" height="52" rx="16" fill="#7c3aed" fillOpacity="0.5" stroke="#c4b5fd" strokeWidth="2.4" />
-                  {vertStage === "repteis" ? (
-                    <line x1="115" y1="132" x2="115" y2="164" stroke="#fde68a" strokeWidth="3" />
-                  ) : null}
-                  <text x="88" y="88" textAnchor="middle" fill="#dbeafe" fontSize="10" fontWeight="700">AD</text>
-                  <text x="142" y="88" textAnchor="middle" fill="#fee2e2" fontSize="10" fontWeight="700">AE</text>
-                  <text x="115" y="138" textAnchor="middle" fill="#f3e8ff" fontSize="10" fontWeight="700">
-                    {vertStage === "repteis" ? "V (septo parcial)" : "1 Ventrículo (mistura)"}
-                  </text>
-                </>
+                /* PEIXES: Coração anatômico em S (2 câmaras venosas: Átrio + Ventrículo muscular + Cone arterial) */
+                <g>
+                  {/* Veia hepática / Seio venoso entrando por baixo-esquerda */}
+                  <path d="M74 148 C68 122 72 94 94 84" stroke="#60a5fa" strokeWidth="10" strokeLinecap="round" fill="none" />
+                  {/* Artéria aorta ventral saindo para brânquias no topo */}
+                  <path d="M128 84 C132 62 126 52 116 44" stroke="#93c5fd" strokeWidth="10" strokeLinecap="round" fill="none" />
+                  {/* Átrio orgânico (saco arredondado) */}
+                  <path
+                    d="M78 108 C64 88 76 62 104 66 C122 68 126 88 114 106 C102 118 86 118 78 108 Z"
+                    fill={`url(#${uid}-ven)`}
+                    stroke="#93c5fd"
+                    strokeWidth="2.2"
+                  />
+                  {/* Ventrículo muscular piriforme */}
+                  <path
+                    d="M90 116 C80 132 88 164 114 176 C140 166 154 138 144 112 C136 92 108 98 90 116 Z"
+                    fill={`url(#${uid}-ven)`}
+                    stroke="#60a5fa"
+                    strokeWidth="2.5"
+                  />
+                  {/* Fluxo venoso puro (azul) */}
+                  <circle cx={venPt1.x} cy={venPt1.y} r="4" fill="#bae6fd" filter={`url(#${uid}-hglow)`} />
+                  <circle cx={venPt2.x + 12} cy={venPt2.y} r="3.8" fill="#7dd3fc" filter={`url(#${uid}-hglow)`} />
+                  <text x="95" y="92" textAnchor="middle" fill="#eff6ff" fontSize="10" fontWeight="800">1 Átrio</text>
+                  <text x="118" y="144" textAnchor="middle" fill="#eff6ff" fontSize="10" fontWeight="800">1 Ventrículo</text>
+                  <text x="118" y="157" textAnchor="middle" fill="#bae6fd" fontSize="8.5">(só CO₂)</text>
+                </g>
               ) : (
-                <>
-                  <rect x="64" y="62" width="48" height="44" rx="12" fill="#1d4ed8" fillOpacity="0.65" stroke="#60a5fa" strokeWidth="2.2" />
-                  <rect x="118" y="62" width="48" height="44" rx="12" fill="#dc2626" fillOpacity="0.65" stroke="#fca5a5" strokeWidth="2.2" />
-                  <rect x="64" y="112" width="48" height="52" rx="12" fill="#1e3a8a" fillOpacity="0.78" stroke="#60a5fa" strokeWidth="2.2" />
-                  <rect x="118" y="112" width="48" height="52" rx="12" fill="#991b1b" fillOpacity="0.78" stroke="#fca5a5" strokeWidth="2.2" />
-                  <text x="88" y="88" textAnchor="middle" fill="#dbeafe" fontSize="10" fontWeight="700">AD</text>
-                  <text x="142" y="88" textAnchor="middle" fill="#fee2e2" fontSize="10" fontWeight="700">AE</text>
-                  <text x="88" y="142" textAnchor="middle" fill="#dbeafe" fontSize="10" fontWeight="700">VD</text>
-                  <text x="142" y="142" textAnchor="middle" fill="#fee2e2" fontSize="10" fontWeight="700">VE</text>
-                </>
+                /* ANFÍBIOS, RÉPTEIS, AVES E MAMÍFEROS: Silhueta anatômica verdadeira de coração! */
+                <g>
+                  {/* Grandes vasos no topo do coração */}
+                  {/* Veia Cava Superior (azul, entra no AD) */}
+                  <path d="M84 50 L84 82" stroke="#3b82f6" strokeWidth="11" strokeLinecap="round" />
+                  <path d="M84 50 L84 82" stroke="#93c5fd" strokeWidth="1.5" strokeLinecap="round" opacity="0.55" />
+                  {/* Artéria Pulmonar (sai do VD em direção aos pulmões) */}
+                  <path d="M106 86 C106 60 112 52 132 48" stroke="#60a5fa" strokeWidth="9" strokeLinecap="round" fill="none" />
+                  {/* Arco Aórtico (Direito em Aves · Esquerdo em Mamíferos/Répteis/Anfíbios!) */}
+                  <path
+                    d={
+                      vertStage === "aves"
+                        ? "M124 88 C124 52 152 44 162 66"
+                        : "M122 88 C122 50 96 42 84 64"
+                    }
+                    stroke="#ef4444"
+                    strokeWidth="10.5"
+                    strokeLinecap="round"
+                    fill="none"
+                  />
+                  {/* Veias Pulmonares (vermelho, entram no AE) */}
+                  <path d="M168 86 L146 92" stroke="#f87171" strokeWidth="7.5" strokeLinecap="round" />
+
+                  {/* Silhueta externa do miocárdio (forma anatômica real com ápice inclinado à esquerda!) */}
+                  <path
+                    d="M116 86 C104 66 72 68 68 98 C64 134 94 166 122 184 C150 166 168 134 164 98 C160 68 128 66 116 86 Z"
+                    fill="#0f172a"
+                    stroke="#334155"
+                    strokeWidth="4"
+                  />
+
+                  {/* Metade Direita do Átrio (AD - Venoso Azul) */}
+                  <path
+                    d="M115 86 C104 68 74 70 70 98 C69 108 72 114 78 118 L114 118 Z"
+                    fill={`url(#${uid}-ven)`}
+                    stroke="#93c5fd"
+                    strokeWidth="1.6"
+                  />
+                  {/* Metade Esquerda do Átrio (AE - Arterial Vermelho) */}
+                  <path
+                    d="M117 86 C128 68 158 70 162 98 C163 108 160 114 154 118 L118 118 Z"
+                    fill={`url(#${uid}-art)`}
+                    stroke="#fda4af"
+                    strokeWidth="1.6"
+                  />
+
+                  {vertStage === "anfibios" || vertStage === "repteis" ? (
+                    /* Ventrículo único orgânico (roxo mesclado em anfíbios; com septo parcial dourado em répteis) */
+                    <g>
+                      <path
+                        d="M78 120 L154 120 C158 142 144 166 122 182 C98 166 74 142 78 120 Z"
+                        fill={`url(#${uid}-mix)`}
+                        stroke="#c4b5fd"
+                        strokeWidth="1.9"
+                      />
+                      {vertStage === "repteis" ? (
+                        /* Septo ventricular incompleto (Sabatier) */
+                        <path
+                          d="M120 181 C118 164 117 152 116 140"
+                          stroke="#fde047"
+                          strokeWidth="4.5"
+                          strokeLinecap="round"
+                          fill="none"
+                        />
+                      ) : null}
+                      <text x="118" y="140" textAnchor="middle" fill="#faf5ff" fontSize="9.5" fontWeight="800">
+                        {vertStage === "repteis" ? "V (septo parcial)" : "1 Ventrículo"}
+                      </text>
+                      {vertStage === "anfibios" ? (
+                        <text x="118" y="153" textAnchor="middle" fill="#e9d5ff" fontSize="8.5">(mistura parcial)</text>
+                      ) : null}
+                    </g>
+                  ) : (
+                    /* 2 Ventrículos totalmente separados por septo muscular completo (Aves e Mamíferos!) */
+                    <g>
+                      {/* VD (Venoso Azul) */}
+                      <path
+                        d="M78 120 L114 120 L116 178 C95 162 74 142 78 120 Z"
+                        fill={`url(#${uid}-ven)`}
+                        stroke="#60a5fa"
+                        strokeWidth="1.7"
+                      />
+                      {/* VE (Arterial Vermelho - parede mais espessa!) */}
+                      <path
+                        d="M118 120 L154 120 C158 144 144 168 122 182 L119 178 Z"
+                        fill={`url(#${uid}-art)`}
+                        stroke="#fb7185"
+                        strokeWidth="2.4"
+                      />
+                      {/* Septo interventricular muscular completo */}
+                      <line x1="116" y1="88" x2="118" y2="179" stroke="#e2e8f0" strokeWidth="3.2" strokeLinecap="round" />
+                      <text x="97" y="148" textAnchor="middle" fill="#eff6ff" fontSize="10" fontWeight="800">VD</text>
+                      <text x="137" y="148" textAnchor="middle" fill="#fff1f2" fontSize="10" fontWeight="800">VE</text>
+                    </g>
+                  )}
+
+                  {/* Valvas atrioventriculares animadas (tricúspide e mitral) */}
+                  <line x1="88" y1="119" x2={98} y2={119 + valveGap} stroke="#e0f2fe" strokeWidth="2.2" strokeLinecap="round" />
+                  <line x1="144" y1="119" x2={134} y2={119 + valveGap} stroke="#ffe4e6" strokeWidth="2.2" strokeLinecap="round" />
+
+                  {/* Rótulos limpos dos átrios */}
+                  <text x="93" y="102" textAnchor="middle" fill="#eff6ff" fontSize="10" fontWeight="800">AD</text>
+                  <text x="140" y="102" textAnchor="middle" fill="#fff1f2" fontSize="10" fontWeight="800">AE</text>
+
+                  {/* Hemácias fluindo suavemente pelas curvas internas */}
+                  <circle cx={venPt1.x} cy={venPt1.y} r="3.4" fill="#bae6fd" filter={`url(#${uid}-hglow)`} />
+                  <circle cx={artPt1.x} cy={artPt1.y} r="3.4" fill="#fecdd3" filter={`url(#${uid}-hglow)`} />
+                  {vertStage === "aves" || vertStage === "mamiferos" ? (
+                    <circle cx={artPt2.x} cy={artPt2.y} r="3.2" fill="#fda4af" filter={`url(#${uid}-hglow)`} />
+                  ) : null}
+                </g>
               )}
             </g>
-            {/* Ficha evolutiva à direita */}
-            <rect x="200" y="54" width="242" height="122" rx="12" fill="#111b2e" stroke="#334155" strokeWidth="1.4" />
-            <text x="214" y="76" fill="#94a3b8" fontSize="10" fontWeight="700">SALTO EVOLUTIVO:</text>
-            <text x="214" y="94" fill="#f8fafc" fontSize="10.5" fontWeight="600">{st.innovation.slice(0, 38)}</text>
-            {st.innovation.length > 38 ? (
-              <text x="214" y="109" fill="#f8fafc" fontSize="10.5" fontWeight="600">{st.innovation.slice(38)}</text>
-            ) : null}
-            <text x="214" y="134" fill="#7dd3fc" fontSize="10.5">Respiração: {st.resp}</text>
-            <text x="214" y="154" fill="#fde68a" fontSize="10.5">Termorregulação: {st.temp}</text>
-            <text x="115" y="192" textAnchor="middle" fill="#94a3b8" fontSize="9.5">Azul = venoso (CO₂) · Vermelho = arterial (O₂)</text>
+
+            {/* Ficha fisiológica e evolutiva à direita (com quebra de palavra limpa!) */}
+            <rect
+              x="198"
+              y="52"
+              width="244"
+              height="140"
+              rx="13"
+              fill="#0f182a"
+              stroke={st.color}
+              strokeOpacity="0.45"
+              strokeWidth="1.4"
+            />
+            <text x="214" y="74" fill="#94a3b8" fontSize="9.8" fontWeight="700" letterSpacing="0.06em">
+              SALTO EVOLUTIVO · {st.label.toUpperCase()}
+            </text>
+            {innovationLines.map((line, i) => (
+              <text key={i} x="214" y={94 + i * 15} fill="#f8fafc" fontSize="10.8" fontWeight="600">
+                {line}
+              </text>
+            ))}
+            <line x1="214" y1="142" x2="426" y2="142" stroke="#1e293b" strokeWidth="1" />
+            <text x="214" y="160" fill="#7dd3fc" fontSize="10.5" fontWeight="600">
+              Respiração: {st.resp}
+            </text>
+            <text x="214" y="179" fill="#fde68a" fontSize="10.5" fontWeight="600">
+              Termorregulação: {st.temp}
+            </text>
+
+            {/* Legenda cromática limpa */}
+            <text x="116" y="216" textAnchor="middle" fill="#94a3b8" fontSize="9.5">
+              Azul = venoso (CO₂) · Vermelho = arterial (O₂)
+            </text>
+            <text x="320" y="216" textAnchor="middle" fill="#cbd5e1" fontSize="9.5">
+              {vertStage === "aves"
+                ? "Arco aórtico → Direita"
+                : vertStage === "mamiferos"
+                  ? "Arco aórtico → Esquerda"
+                  : "Clique acima ou abaixo para sincronizar"}
+            </text>
           </svg>
         );
       }
@@ -728,7 +1110,8 @@ export function ZoologyPhylumVisual({
 
   return (
     <figure
-      className={`lab-dark-surface my-5 overflow-hidden rounded-2xl border border-line-strong/80 bg-[#0b1220] p-4 shadow-card sm:p-5 ${className}`}
+      ref={figureRef}
+      className={`lab-dark-surface my-5 overflow-hidden rounded-2xl border border-line-strong/80 bg-[#080e1a] p-4 shadow-card sm:p-5 ${className}`}
     >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <div>
@@ -741,14 +1124,14 @@ export function ZoologyPhylumVisual({
         <button
           type="button"
           onClick={() => setPlaying((p) => !p)}
-          className="inline-flex h-8 items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-3 text-xs font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25 focus-visible:outline-none focus-visible:shadow-focus"
+          className="inline-flex h-8 items-center gap-1.5 rounded-full border border-emerald-400/45 bg-emerald-500/15 px-3.5 text-xs font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25 focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97]"
         >
           {playing ? <Pause size={13} aria-hidden="true" /> : <Play size={13} aria-hidden="true" />}
           {playing ? "Pausar" : "Animar"}
         </button>
       </div>
 
-      {/* Sub-controles específicos de Cnidários, Artrópodes e Vertebrados */}
+      {/* Sub-controles específicos (100% sincronizados com os chips de baixo em Vertebrados!) */}
       {phylum === "cnidarios" ? (
         <div className="mb-3 flex flex-wrap gap-1.5">
           {(["polipo", "medusa"] as const).map((f) => (
@@ -756,9 +1139,10 @@ export function ZoologyPhylumVisual({
               key={f}
               type="button"
               onClick={() => setCnidariaForm(f)}
+              aria-pressed={cnidariaForm === f}
               className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
                 cnidariaForm === f
-                  ? "border-fuchsia-400/60 bg-fuchsia-500/20 text-fuchsia-200"
+                  ? "border-fuchsia-400/65 bg-fuchsia-500/20 text-fuchsia-100"
                   : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
               }`}
             >
@@ -781,9 +1165,10 @@ export function ZoologyPhylumVisual({
               key={id}
               type="button"
               onClick={() => setArthropodGroup(id)}
+              aria-pressed={arthropodGroup === id}
               className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
                 arthropodGroup === id
-                  ? "border-amber-400/60 bg-amber-500/20 text-amber-200"
+                  ? "border-amber-400/65 bg-amber-500/20 text-amber-100"
                   : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
               }`}
             >
@@ -794,21 +1179,26 @@ export function ZoologyPhylumVisual({
       ) : null}
 
       {phylum === "vertebrados" ? (
-        <div className="mb-3 flex flex-wrap gap-1.5">
-          {(Object.keys(VERTEBRATE_STAGES) as VertebrateStage[]).map((stKey) => (
-            <button
-              key={stKey}
-              type="button"
-              onClick={() => setVertStage(stKey)}
-              className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
-                vertStage === stKey
-                  ? "border-emerald-400/60 bg-emerald-500/20 text-emerald-200"
-                  : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
-              }`}
-            >
-              {VERTEBRATE_STAGES[stKey].label}
-            </button>
-          ))}
+        <div className="mb-3 flex flex-wrap gap-1.5" role="tablist" aria-label="Selecionar classe de Vertebrados">
+          {VERTEBRATE_ORDER.map((stKey) => {
+            const active = vertStage === stKey;
+            return (
+              <button
+                key={stKey}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => selectVertebrate(stKey)}
+                className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+                  active
+                    ? "border-emerald-400/65 bg-emerald-500/20 text-emerald-100"
+                    : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
+                }`}
+              >
+                {VERTEBRATE_STAGES[stKey].label}
+              </button>
+            );
+          })}
         </div>
       ) : null}
 
@@ -830,16 +1220,17 @@ export function ZoologyPhylumVisual({
         ))}
       </div>
 
-      {/* Partes anatômicas clicáveis */}
+      {/* Partes anatômicas / grupos clicáveis (sincronizados bidirecionalmente em Vertebrados!) */}
       <div className="mt-3 flex flex-wrap gap-1.5">
         {meta.parts.map((part, idx) => (
           <button
             key={part.id}
             type="button"
-            onClick={() => setActivePart(idx)}
+            onClick={() => handlePartSelect(idx)}
+            aria-pressed={idx === effectivePartIdx}
             className={`rounded-lg border px-2.5 py-1 text-xs font-medium transition-colors ${
-              idx === activePart
-                ? "border-sky-400/60 bg-sky-500/20 text-sky-100"
+              idx === effectivePartIdx
+                ? "border-sky-400/65 bg-sky-500/20 text-sky-100"
                 : "border-white/10 bg-white/5 text-slate-300 hover:bg-white/10"
             }`}
           >
@@ -852,25 +1243,28 @@ export function ZoologyPhylumVisual({
         <strong className="text-sky-300">{currentPart.label}:</strong> {currentPart.detail}
       </figcaption>
 
-      {/* Mini trilha evolutiva (Cladograma de posição) */}
-      <div className="mt-3 flex flex-wrap items-center gap-1 border-t border-white/10 pt-2.5 text-[10px]">
+      {/* Mini trilha evolutiva (Cladograma compacto e limpo, sem quebra órfã) */}
+      <div className="mt-3 flex flex-wrap items-center gap-x-1 gap-y-1.5 border-t border-white/10 pt-2.5 text-[10px]">
         {CLADOGRAM_ORDER.map((step, i) => {
           const isCurrent = i === cladoIdx;
           const isPassed = i < cladoIdx;
           return (
-            <span
-              key={step.id}
-              title={step.milestone}
-              className={`rounded px-1.5 py-0.5 ${
-                isCurrent
-                  ? "bg-emerald-500/25 font-bold text-emerald-200 ring-1 ring-emerald-400/50"
-                  : isPassed
-                    ? "bg-white/5 text-slate-300"
-                    : "text-slate-500"
-              }`}
-            >
-              {step.short}
-              {i < CLADOGRAM_ORDER.length - 1 ? " →" : ""}
+            <span key={step.id} className="inline-flex items-center gap-1">
+              <span
+                title={step.milestone}
+                className={`rounded px-1.5 py-0.5 whitespace-nowrap ${
+                  isCurrent
+                    ? "bg-emerald-500/25 font-bold text-emerald-200 ring-1 ring-emerald-400/50"
+                    : isPassed
+                      ? "bg-white/5 text-slate-300"
+                      : "text-slate-500"
+                }`}
+              >
+                {step.short}
+              </span>
+              {i < CLADOGRAM_ORDER.length - 1 ? (
+                <span aria-hidden="true" className="text-slate-600">→</span>
+              ) : null}
             </span>
           );
         })}

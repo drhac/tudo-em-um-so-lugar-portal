@@ -1631,7 +1631,7 @@ export function LessonReader({
             type="button"
             onClick={handleToggleComplete}
             aria-pressed={completed}
-            className={`inline-flex h-9 items-center gap-2 rounded-full border px-3.5 text-xs font-semibold transition-all duration-base focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.96] ${
+            className={`inline-flex h-9 items-center gap-2 rounded-full border px-3.5 text-xs font-semibold transition-[transform,background-color,border-color,color,box-shadow] duration-base focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.96] ${
               justRewarded ? "reward-pop" : ""
             } ${
               completed
@@ -1946,7 +1946,7 @@ export function LessonReader({
               type="button"
               onClick={handleToggleComplete}
               aria-pressed={completed}
-              className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-md border px-5 text-sm font-semibold transition-all duration-base focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] ${
+              className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-md border px-5 text-sm font-semibold transition-[transform,background-color,border-color,color] duration-base focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] ${
                 justRewarded ? "reward-pop" : ""
               } ${
                 completed

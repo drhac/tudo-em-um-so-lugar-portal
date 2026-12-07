@@ -403,7 +403,7 @@ export function PageIntuitionCheckpoint({
           type="button"
           onClick={handleReveal}
           aria-expanded={revealed}
-          className={`inline-flex min-h-10 items-center gap-2 rounded-lg border px-4 py-2 text-xs font-semibold transition-all duration-base focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.98] ${
+          className={`inline-flex min-h-10 items-center gap-2 rounded-lg border px-4 py-2 text-xs font-semibold transition-[transform,background-color,border-color,color] duration-base focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.98] ${
             revealed
               ? "border-line-strong bg-surface-2 text-text-soft hover:text-text"
               : "border-[var(--accent)]/50 bg-[var(--accent)]/15 text-text hover:bg-[var(--accent)]/25"

@@ -43,6 +43,9 @@
   --gutter-x: clamp(1rem, 4vw, 2.5rem);
   --section-gap: clamp(2rem, 3.5vw, 3rem);
   --container: 72rem;
+  --ease-out-ui: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out-ui: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 /* Tema Sépia Quente (pergaminho confortável para leitura longa) */

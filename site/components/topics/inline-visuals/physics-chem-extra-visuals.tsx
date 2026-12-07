@@ -51,7 +51,28 @@ export function ElectromagneticSpectrumInlineVisual({
         ))}
       </div>
 
-      <div className="mt-3 flex items-center justify-between text-[10px] font-mono text-[#8A93A6]">
+      <div className="mt-3 overflow-hidden rounded-xl border border-[#262B36] bg-[#080d18] p-2">
+        <svg viewBox="0 0 560 54" className="h-12 w-full" role="img" aria-label={`Onda eletromagnética ilustrativa de ${band.name}`}>
+          <path
+            d={(() => {
+              const cycles = [2, 3.5, 5.5, 8.5, 13, 19, 26][idx] ?? 8;
+              const pts: string[] = [];
+              for (let x = 8; x <= 552; x += 4) {
+                const u = (x - 8) / 544;
+                const y = 27 - Math.sin(u * Math.PI * 2 * cycles) * 18;
+                pts.push(`${x === 8 ? "M" : "L"}${x} ${y.toFixed(1)}`);
+              }
+              return pts.join(" ");
+            })()}
+            fill="none"
+            stroke={band.color}
+            strokeWidth="2.8"
+            strokeLinecap="round"
+          />
+        </svg>
+      </div>
+
+      <div className="mt-2.5 flex items-center justify-between text-[10px] font-mono text-[#8A93A6]">
         <span>← Maior λ · Menor energia</span>
         <span>Menor λ · Maior f e Energia (E = h·f) →</span>
       </div>
@@ -142,10 +163,15 @@ export function OpticsMirrorsLensesInlineVisual({
         aria-label="Traçado de raios em lente convergente"
       >
         <line x1="20" y1="95" x2="620" y2="95" stroke="#334155" strokeDasharray="4 4" />
-        {/* Lente */}
-        <line x1={lensX} y1="18" x2={lensX} y2="172" stroke="#38BDF8" strokeWidth="3" />
-        <polygon points={`${lensX},14 ${lensX - 6},24 ${lensX + 6},24`} fill="#38BDF8" />
-        <polygon points={`${lensX},176 ${lensX - 6},166 ${lensX + 6},166`} fill="#38BDF8" />
+        {/* Lente Biconvexa de vidro translúcido */}
+        <path
+          d={`M ${lensX} 18 Q ${lensX + 16} 95 ${lensX} 172 Q ${lensX - 16} 95 ${lensX} 18 Z`}
+          fill="#38BDF8"
+          fillOpacity="0.2"
+          stroke="#7DD3FC"
+          strokeWidth="2.2"
+        />
+        <line x1={lensX} y1="18" x2={lensX} y2="172" stroke="#38BDF8" strokeOpacity="0.45" strokeWidth="1.2" strokeDasharray="3 3" />
         {/* Focos */}
         {[lensX - fPx, lensX + fPx, lensX - 2 * fPx, lensX + 2 * fPx].map((fx, i) => (
           <g key={fx}>
@@ -254,6 +280,14 @@ export function PhScaleInlineVisual({
       </div>
 
       <div className="mt-3">
+        {/* Barra cromática contínua de pH 0 a 14 com agulha indicadora */}
+        <div className="relative mb-2 h-3.5 w-full rounded-full bg-gradient-to-r from-[#DC2626] via-[#10B981] to-[#7C3AED] shadow-inner">
+          <span
+            aria-hidden="true"
+            className="absolute top-1/2 h-5 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-[#0b1220] shadow transition-[left] duration-150 ease-out"
+            style={{ left: `${(ph / 14) * 100}%` }}
+          />
+        </div>
         <input
           type="range"
           min={0}
@@ -262,7 +296,7 @@ export function PhScaleInlineVisual({
           value={ph}
           onChange={(e) => setPh(Number(e.target.value))}
           aria-label="Selecionar valor de pH de 0 a 14"
-          className="w-full accent-[#10B981]"
+          className="w-full cursor-pointer accent-[#10B981]"
         />
         <div className="mt-1 flex justify-between font-mono text-[10px] text-[#8A93A6]">
           <span>0 (Ácido)</span>

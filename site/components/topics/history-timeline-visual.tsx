@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import {
   ArrowUpRight,
   ChevronDown,
@@ -549,6 +550,7 @@ function TrackCard({
 export function HistoryTimelineVisual() {
   const [isOpen, setIsOpen] = useState(false);
   const [selectedEra, setSelectedEra] = useState<EraId>("todas");
+  const reduceMotion = useReducedMotion();
 
   const visibleMilestones = useMemo(() => {
     if (selectedEra === "todas") return MILESTONES;
@@ -623,117 +625,139 @@ export function HistoryTimelineVisual() {
         </span>
       </button>
 
-      {isOpen ? (
-        <div
-          id="timeline-paralela-body"
-          className="border-t border-line p-5 pt-4 sm:p-6 sm:pt-5"
-        >
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="max-w-2xl text-sm text-text-soft">
-              Filtre por era histórica e navegue diretamente para a aula correspondente —
-              essencial para questões interdisciplinares do ENEM, UFPR e UEM.
-            </p>
-            <div className="flex items-center gap-2 text-xs text-text-muted">
-              <Compass className="h-4 w-4 text-[var(--accent-text)]" aria-hidden="true" />
-              <span>
-                Exibindo <strong className="text-text">{visibleMilestones.length}</strong> de{" "}
-                {MILESTONES.length} marcos
-              </span>
-            </div>
-          </div>
-
-          {/* Filtros por era */}
-          <div
-            role="tablist"
-            aria-label="Filtrar linha do tempo por era histórica"
-            className="mt-4 flex flex-wrap gap-2"
+      <AnimatePresence initial={false}>
+        {isOpen ? (
+          <motion.div
+            key="timeline-body"
+            id="timeline-paralela-body"
+            initial={reduceMotion ? { opacity: 1 } : { opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={reduceMotion ? { opacity: 0 } : { opacity: 0, height: 0 }}
+            transition={reduceMotion ? { duration: 0.1 } : { duration: 0.34, ease: [0.23, 1, 0.32, 1] }}
+            className="overflow-hidden border-t border-line"
           >
-            {ERAS.map((era) => {
-              const isActive = selectedEra === era.id;
-              return (
-                <button
-                  key={era.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isActive}
-                  onClick={() => setSelectedEra(era.id)}
-                  className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors duration-fast focus-visible:outline-none focus-visible:shadow-focus motion-reduce:transition-none ${
-                    isActive
-                      ? "border-[var(--accent)]/55 bg-[var(--accent)]/18 text-[var(--accent-text)]"
-                      : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
-                  }`}
-                >
-                  {era.label}
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Cabeçalho das 3 trilhas em desktop */}
-          <div
-            aria-hidden="true"
-            className="mt-5 hidden grid-cols-3 gap-3 px-4 text-[11px] font-semibold uppercase tracking-[0.08em] text-text-muted lg:grid"
-          >
-            <div className="flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#8B5CF6]" />
-              <span>História Geral</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#10B981]" />
-              <span>História do Brasil</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#F59E0B]" />
-              <span>Paraná / Contexto Regional</span>
-            </div>
-          </div>
-
-          {/* Lista de marcos sincronizados */}
-          <ol className="relative mt-4 space-y-4 before:pointer-events-none before:absolute before:bottom-4 before:left-3 before:top-4 before:w-px before:bg-line sm:pl-2">
-            {visibleMilestones.map((milestone) => (
-              <li key={milestone.id} className="relative pl-7 sm:pl-8">
-                {/* Marcador na haste vertical */}
-                <span
-                  aria-hidden="true"
-                  className="absolute left-[7px] top-5 h-2.5 w-2.5 rounded-full border-2 border-bg bg-[var(--accent-soft)] shadow-[0_0_0_3px_rgba(139,92,246,0.2)]"
-                />
-
-                <div className="rounded-lg border border-line bg-bg/60 p-4">
-                  <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                    <span className="font-display text-sm font-semibold text-[var(--accent-text)] sm:text-base">
-                      {milestone.period}
-                    </span>
-                    <span className="rounded-full border border-line bg-surface-2 px-2.5 py-0.5 text-[11px] font-medium text-text-soft">
-                      {milestone.tag}
-                    </span>
-                  </div>
-
-                  <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
-                    <TrackCard
-                      columnLabel="História Geral"
-                      accentHex="#8B5CF6"
-                      icon="geral"
-                      track={milestone.geral}
-                    />
-                    <TrackCard
-                      columnLabel="Brasil"
-                      accentHex="#10B981"
-                      icon="brasil"
-                      track={milestone.brasil}
-                    />
-                    <TrackCard
-                      columnLabel="Paraná / Regional"
-                      accentHex="#F59E0B"
-                      icon="parana"
-                      track={milestone.parana}
-                    />
-                  </div>
+            <div className="p-5 pt-4 sm:p-6 sm:pt-5">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <p className="max-w-2xl text-sm text-text-soft">
+                  Filtre por era histórica e navegue diretamente para a aula correspondente —
+                  essencial para questões interdisciplinares do ENEM, UFPR e UEM.
+                </p>
+                <div className="flex items-center gap-2 text-xs text-text-muted">
+                  <Compass className="h-4 w-4 text-[var(--accent-text)]" aria-hidden="true" />
+                  <span>
+                    Exibindo <strong className="text-text">{visibleMilestones.length}</strong> de{" "}
+                    {MILESTONES.length} marcos
+                  </span>
                 </div>
-              </li>
-            ))}
-          </ol>
-        </div>
-      ) : null}
+              </div>
+
+              {/* Filtros por era com pill animado */}
+              <div
+                role="tablist"
+                aria-label="Filtrar linha do tempo por era histórica"
+                className="mt-4 flex flex-wrap gap-2"
+              >
+                {ERAS.map((era) => {
+                  const isActive = selectedEra === era.id;
+                  return (
+                    <button
+                      key={era.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={isActive}
+                      onClick={() => setSelectedEra(era.id)}
+                      className={`relative isolate rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors duration-fast focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] motion-reduce:transition-none ${
+                        isActive
+                          ? "border-transparent text-[var(--accent-text)]"
+                          : "border-line bg-surface-2 text-text-soft hover:border-line-strong hover:text-text"
+                      }`}
+                    >
+                      {isActive ? (
+                        <motion.span
+                          layoutId="history-era-pill"
+                          transition={reduceMotion ? { duration: 0 } : { type: "spring", duration: 0.42, bounce: 0.16 }}
+                          aria-hidden="true"
+                          className="absolute inset-0 -z-10 rounded-full border border-[var(--accent)]/55 bg-[var(--accent)]/18"
+                        />
+                      ) : null}
+                      {era.label}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Cabeçalho das 3 trilhas em desktop */}
+              <div
+                aria-hidden="true"
+                className="mt-5 hidden grid-cols-3 gap-3 px-4 text-[11px] font-semibold uppercase tracking-[0.08em] text-text-muted lg:grid"
+              >
+                <div className="flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-[#8B5CF6]" />
+                  <span>História Geral</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-[#10B981]" />
+                  <span>História do Brasil</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-[#F59E0B]" />
+                  <span>Paraná / Contexto Regional</span>
+                </div>
+              </div>
+
+              {/* Lista de marcos sincronizados com haste em gradiente */}
+              <ol className="relative mt-4 space-y-4 before:pointer-events-none before:absolute before:bottom-4 before:left-3 before:top-4 before:w-[2px] before:bg-gradient-to-b before:from-[#8B5CF6]/70 before:via-[#10B981]/60 before:to-[#F59E0B]/70 sm:pl-2">
+                {visibleMilestones.map((milestone, idx) => (
+                  <motion.li
+                    key={milestone.id}
+                    initial={reduceMotion ? { opacity: 1 } : { opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={reduceMotion ? { duration: 0 } : { duration: 0.24, delay: Math.min(idx * 0.035, 0.25), ease: [0.23, 1, 0.32, 1] }}
+                    className="relative pl-7 sm:pl-8"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="absolute left-[7px] top-5 h-2.5 w-2.5 rounded-full border-2 border-bg bg-[var(--accent-soft)] shadow-[0_0_0_3px_rgba(139,92,246,0.25)]"
+                    />
+
+                    <div className="rounded-lg border border-line bg-bg/60 p-4 transition-colors hover:border-line-strong">
+                      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                        <span className="font-display text-sm font-semibold text-[var(--accent-text)] sm:text-base">
+                          {milestone.period}
+                        </span>
+                        <span className="rounded-full border border-line bg-surface-2 px-2.5 py-0.5 text-[11px] font-medium text-text-soft">
+                          {milestone.tag}
+                        </span>
+                      </div>
+
+                      <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
+                        <TrackCard
+                          columnLabel="História Geral"
+                          accentHex="#8B5CF6"
+                          icon="geral"
+                          track={milestone.geral}
+                        />
+                        <TrackCard
+                          columnLabel="Brasil"
+                          accentHex="#10B981"
+                          icon="brasil"
+                          track={milestone.brasil}
+                        />
+                        <TrackCard
+                          columnLabel="Paraná / Regional"
+                          accentHex="#F59E0B"
+                          icon="parana"
+                          track={milestone.parana}
+                        />
+                      </div>
+                    </div>
+                  </motion.li>
+                ))}
+              </ol>
+            </div>
+          </motion.div>
+        ) : null}
+      </AnimatePresence>
     </section>
   );
 }

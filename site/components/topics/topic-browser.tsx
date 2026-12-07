@@ -138,7 +138,7 @@ export function TopicBrowser({ groups, basePath }: TopicBrowserProps) {
                 </span>
                 <span className="hidden h-1.5 w-16 overflow-hidden rounded-full bg-surface-3 sm:inline-block">
                   <span
-                    className="block h-full rounded-full transition-all duration-slow ease-out-expo"
+                    className="block h-full rounded-full transition-[width] duration-slow ease-out-expo"
                     style={{
                       width: `${masteryPct}%`,
                       backgroundColor: "var(--accent)",
