@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T18:24:49.194Z",
+  "lastRunAt": "2026-12-07T18:39:29.607Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10130,6 +10130,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T18:24:49.194Z"
+    },
+    {
+      "id": "history-content/entreguerras-e-nazifascismo-p3-2026-12-07T18:40:01.612Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "entreguerras-e-nazifascismo",
+      "href": "/humanas/historia/entreguerras-e-nazifascismo/",
+      "beforeChars": 54562,
+      "addedChars": -49,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T18:40:01.612Z"
+    },
+    {
+      "id": "portuguese-content/sintaxe-do-periodo-simples-p3-2026-12-07T18:39:29.607Z",
+      "phase": 3,
+      "subject": "Português",
+      "areaId": "outros",
+      "slug": "sintaxe-do-periodo-simples",
+      "href": "/outros/portugues/sintaxe-do-periodo-simples/",
+      "beforeChars": 56830,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T18:39:29.607Z"
     }
   ]
 }

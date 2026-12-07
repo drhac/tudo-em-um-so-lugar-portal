@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:24:49.194Z",
+  "updatedAt": "2026-12-07T18:39:29.607Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5621,6 +5621,124 @@
         {
           "front": "Como o preconceito linguístico se relaciona com o preconceito social?",
           "back": "É um julgamento negativo disfarçado de defesa da língua, que na verdade reflete preconceito social, regional ou de classe contra falantes de variedades não-padrão.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/entreguerras-e-nazifascismo": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "entreguerras-e-nazifascismo",
+      "updatedAt": "2026-12-07T18:40:01.612Z",
+      "cards": [
+        {
+          "front": "Qual a diferença central entre fascismo italiano e nazismo alemão quanto à raça?",
+          "back": "O fascismo italiano enfatizava o nacionalismo e o Estado corporativo, sem fazer da raça o eixo ideológico inicial. O nazismo alemão baseava-se na superioridade da raça ariana, antissemitismo biológico e espaço vital.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que foi o Bienio Rosso na Itália e qual sua relação com o fascismo?",
+          "back": "O Bienio Rosso (1919-1920) foi um período de ocupações de fábricas e greves inspiradas na Revolução Russa. O medo da revolução levou industriais e agrários a financiar as squads negras de Mussolini, facilitando a ascensão fascista.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o marco simbólico da ruptura entre o Estado liberal italiano e o fascismo?",
+          "back": "O assassinato do deputado socialista Giacomo Matteotti em 1924, denunciado por ele como resultado de fraudes eleitorais e intimidações fascistas, marcou a ruptura e o endurecimento do regime de Mussolini.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o objetivo da Frente Popular segundo a III Internacional Comunista?",
+          "back": "A Frente Popular buscava a unidade tática entre comunistas, social-democratas, liberais e outras forças antifascistas para conter o avanço do fascismo e do nazismo na Europa, especialmente na França e na Espanha.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o efeito das Leis de Nuremberg (1935) na Alemanha nazista?",
+          "back": "As Leis de Nuremberg retiraram a cidadania e os direitos políticos dos judeus, proibiram casamentos e relações sexuais entre judeus e alemães e institucionalizaram a discriminação racial antes do Holocausto.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o ponto de ruptura que levou à Segunda Guerra Mundial?",
+          "back": "A assinatura do Pacto Molotov-Ribbentrop (agosto de 1939), com protocolo secreto dividindo a Polônia, seguida da invasão alemã da Polônia em 1º de setembro de 1939, levou à declaração de guerra da França e do Reino Unido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a consequência da Intentona Comunista de 1935 no Brasil?",
+          "back": "A Intentona Comunista de 1935 foi usada por Getúlio Vargas para suspender garantias constitucionais, intensificar a repressão e preparar o terreno para o golpe do Estado Novo em 1937.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi a principal característica do Estado Novo de Getúlio Vargas?",
+          "back": "O Estado Novo (1937-1945) foi um regime autoritário e centralizador que fechou o Congresso, suspendeu garantias individuais, nomeou interventores nos estados e combinou nacionalismo, trabalhismo e repressão à oposição.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a falha da Liga das Nações nas crises da Manchúria e da Etiópia?",
+          "back": "A Liga das Nações não conseguiu impedir a invasão japonesa da Manchúria (1931) nem a italiana da Etiópia (1935), revelando a ineficácia da segurança coletiva sem força militar própria e sem adesão de potências-chave.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o resultado da política de apaziguamento na crise dos Sudetos?",
+          "back": "O apaziguamento na Conferência de Munique (1938) permitiu a anexação dos Sudetos pela Alemanha, mas não evitou a guerra; em março de 1939, Hitler ocupou o restante da Tchecoslováquia, mostrando a inutilidade de concessões.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/portugues/sintaxe-do-periodo-simples": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "sintaxe-do-periodo-simples",
+      "updatedAt": "2026-12-07T18:39:29.607Z",
+      "cards": [
+        {
+          "front": "Em \"Faltaram recursos técnicos aos laboratórios\", qual é o sujeito e por que o verbo está na 3ª pessoa do plural?",
+          "back": "O sujeito é o termo posposto \"recursos técnicos\", núcleo plural que concorda com o verbo \"faltaram\". A ordem inversa sujeito pós-verbal é comum com verbos existenciais ou impessoais pessoais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual teste pronominal substitui o objeto direto e qual substitui o objeto indireto de pessoa?",
+          "back": "O objeto direto se substitui por o, a, os, as ou -lo, -la, -no, -na. O objeto indireto de pessoa se substitui por lhe ou lhes, com preposição a quando há pronome tônico.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em \"Viver uma vida digna\", qual é a função sintática de \"uma vida digna\" e por que é objeto direto interno?",
+          "back": "É objeto direto interno ou cognato, pois repete a ideia do verbo intransitivo \"viver\" sem preposição, completando o sentido da ação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a diferença entre complemento nominal e adjunto adnominal introduzidos por \"de\"?",
+          "back": "O complemento nominal é obrigatório e completa nomes abstratos, adjetivos ou advérbios. O adjunto adnominal é opcional e determina ou qualifica substantivos comuns.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em \"A leitura dos candidatos durou quatro horas\", qual é a função de \"dos candidatos\" e por quê?",
+          "back": "É adjunto adnominal, pois \"dos candidatos\" pratica a ação do substantivo deverbal \"leitura\" (sentido ativo), determinando o núcleo substantivo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é sujeito acusativo e em quais construções verbais ocorre?",
+          "back": "É exceção com verbos causativos (mandar, deixar, fazer) e sensitivos (ver, ouvir, sentir) seguidos de infinitivo ou gerúndio, onde o pronome oblíquo átono assume função de objeto direto do verbo principal.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a diferença entre aposto explicativo e especificativo quanto ao uso de vírgulas?",
+          "back": "O aposto explicativo fica entre vírgulas e acrescenta informação não essencial. O especificativo não usa vírgulas e individualiza um nome comum por um nome próprio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em \"Os candidatos, não lhes faltou tempo\", qual é a função de \"aos candidatos\" e de \"lhes\"?",
+          "back": "\"Aos candidatos\" é objeto indireto preposicionado em posição anteposta; \"lhes\" é objeto indireto pleonástico, retomada enfática do mesmo termo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença entre frase e oração na análise sintática?",
+          "back": "Frase é todo enunciado de sentido completo, com ou sem verbo. Oração é a unidade organizada em torno de um verbo ou locução verbal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em \"Divulgaram ontem a lista de aprovados\", como classificar o sujeito e por quê?",
+          "back": "É sujeito indeterminado, pois o verbo está na 3ª pessoa do plural sem antecedente identificável que realize a ação.",
           "tag": "Pegadinha"
         }
       ]

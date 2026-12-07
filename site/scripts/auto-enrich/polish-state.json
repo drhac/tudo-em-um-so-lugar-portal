@@ -1151,9 +1151,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T18:24:49.194Z"
+    },
+    "history-content/entreguerras-e-nazifascismo": {
+      "subject": "História",
+      "slug": "entreguerras-e-nazifascismo",
+      "deckKey": "humanas/historia/entreguerras-e-nazifascismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": -49,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T18:40:01.612Z"
+    },
+    "portuguese-content/sintaxe-do-periodo-simples": {
+      "subject": "Português",
+      "slug": "sintaxe-do-periodo-simples",
+      "deckKey": "outros/portugues/sintaxe-do-periodo-simples",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T18:39:29.607Z"
     }
   },
-  "lastRunAt": "2026-12-07T18:24:49.194Z",
+  "lastRunAt": "2026-12-07T18:39:29.607Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
