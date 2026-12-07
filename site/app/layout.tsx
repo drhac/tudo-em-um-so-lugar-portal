@@ -68,6 +68,9 @@ export const metadata: Metadata = {
   },
   description:
     "Acesse todas as matérias do ensino médio em um só painel: Humanas, Exatas, Naturezas e Outros. Busque, filtre e comece a estudar.",
+  authors: [{ name: "Gabriel Ruiz" }],
+  creator: "Gabriel Ruiz",
+  publisher: "Gabriel Ruiz",
   keywords: [
     "matérias do ensino médio",
     "estudar ensino médio",

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUp } from "lucide-react";
+import { ArrowUp, ArrowUpRight, BookMarked, Scale } from "lucide-react";
 
 import { TOTAL_CATALOG_LESSONS } from "@/lib/catalog-index";
 import { totalSubjects } from "@/lib/subjects";
@@ -19,6 +19,7 @@ export function Footer() {
         className="h-px bg-gradient-to-r from-transparent via-humanas/45 to-transparent"
       />
       <div className="container-page py-10">
+        {/* Linha superior: marca + atalhos de áreas */}
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <div>
             <p className="font-display text-base font-semibold text-text">
@@ -49,6 +50,60 @@ export function Footer() {
             </a>
           </nav>
         </div>
+
+        {/* Espaço dedicado ao criador: Gabriel Ruiz · Autoria, Propósito e Copyright */}
+        <section
+          aria-label="Sobre o criador e direitos autorais"
+          className="relative mt-8 overflow-hidden rounded-2xl border border-line-strong bg-surface/75 p-5 shadow-card sm:p-6"
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-outros/50 to-transparent"
+          />
+
+          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+            <div className="max-w-2xl">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-outros/40 bg-outros/12 px-2.5 py-0.5 text-[11px] font-semibold text-text">
+                <BookMarked size={12} aria-hidden="true" className="text-outros" />
+                Autoria &amp; Propósito
+              </div>
+
+              <p className="mt-3 font-display text-base leading-relaxed text-text sm:text-[17px]">
+                Projeto idealizado e criado por{" "}
+                <strong className="font-semibold text-text underline decoration-outros/60 decoration-2 underline-offset-4">
+                  Gabriel Ruiz
+                </strong>
+                , com a intenção de criar um caderno virtual com conteúdos profundos, organizados e acessíveis em um só lugar.
+              </p>
+
+              <p className="mt-2 text-xs leading-relaxed text-text-soft sm:text-sm">
+                Sinta-se livre para estudar, revisar, consultar e utilizar os conteúdos deste portal de boa-fé para o seu aprendizado pessoal e acadêmico.
+              </p>
+            </div>
+
+            <div className="flex shrink-0 flex-col items-start gap-2.5 border-t border-line/80 pt-4 lg:items-end lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
+              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-text">
+                <Scale size={13} aria-hidden="true" className="text-focus" />
+                <span>© 2026 Gabriel Ruiz · Todos os direitos reservados</span>
+              </div>
+
+              <p className="text-[11px] leading-relaxed text-text-muted lg:text-right">
+                Código, design e marca protegidos (Lei nº 9.610/1998).
+                <br />
+                Uso educacional de boa-fé sob licença{" "}
+                <span className="font-medium text-text-soft">CC BY-NC-ND 4.0</span>.
+              </p>
+
+              <Link
+                href="/licenca/"
+                className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line-ui bg-surface-2 px-3.5 text-xs font-medium text-text transition-colors hover:border-outros/55 hover:bg-surface-3 focus-visible:outline-none focus-visible:shadow-focus"
+              >
+                Licença e Direitos Autorais
+                <ArrowUpRight size={13} aria-hidden="true" className="text-outros" />
+              </Link>
+            </div>
+          </div>
+        </section>
       </div>
     </footer>
   );
