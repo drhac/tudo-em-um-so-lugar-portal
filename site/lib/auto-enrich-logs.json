@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T05:36:26.206Z",
+  "lastRunAt": "2026-12-07T05:51:14.622Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8371,6 +8371,53 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T05:36:26.206Z"
+    },
+    {
+      "id": "sociology-content/cultura-e-identidade-p3b-2026-12-07T05:51:24.864Z",
+      "phase": 4,
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "slug": "cultura-e-identidade",
+      "href": "/humanas/sociologia/cultura-e-identidade/",
+      "beforeChars": 53713,
+      "addedChars": 7468,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 4,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Zygmunt Bauman e a modernidade líquida",
+        "Relações de consumo na sociedade líquida",
+        "Vínculos fracos e a sociedade de indivíduos",
+        "Aplicação ao Brasil, ao Paraná e aos vestibulares"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T05:51:24.864Z"
+    },
+    {
+      "id": "statistics-content/interpretacao-critica-de-pesquisas-p3b-2026-12-07T05:51:14.622Z",
+      "phase": 4,
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "slug": "interpretacao-critica-de-pesquisas",
+      "href": "/exatas/estatistica/interpretacao-critica-de-pesquisas/",
+      "beforeChars": 55456,
+      "addedChars": 5395,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Quartis, percentis e amplitude interquartil: dividindo os dados em partes iguais",
+        "Amplitude interquartil: medindo a dispersão do centro dos dados",
+        "Gráfico boxplot: visualizando quartis e outliers de um só olhar",
+        "Tabela comparativa: quartis, percentis, amplitude interquartil e boxplot",
+        "Exemplos aplicados e resolução passo a passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T05:51:14.622Z"
     }
   ]
 }

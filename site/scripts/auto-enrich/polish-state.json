@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T05:36:26.206Z",
+  "lastRunAt": "2026-12-07T05:51:14.622Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -398,6 +398,35 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T05:36:26.206Z"
+    },
+    "sociology-content/cultura-e-identidade": {
+      "subject": "Sociologia",
+      "slug": "cultura-e-identidade",
+      "addedChars": 7468,
+      "h2Count": 4,
+      "chapterTitles": [
+        "Zygmunt Bauman e a modernidade líquida",
+        "Relações de consumo na sociedade líquida",
+        "Vínculos fracos e a sociedade de indivíduos",
+        "Aplicação ao Brasil, ao Paraná e aos vestibulares"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T05:51:24.864Z"
+    },
+    "statistics-content/interpretacao-critica-de-pesquisas": {
+      "subject": "Estatística",
+      "slug": "interpretacao-critica-de-pesquisas",
+      "addedChars": 5395,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Quartis, percentis e amplitude interquartil: dividindo os dados em partes iguais",
+        "Amplitude interquartil: medindo a dispersão do centro dos dados",
+        "Gráfico boxplot: visualizando quartis e outliers de um só olhar",
+        "Tabela comparativa: quartis, percentis, amplitude interquartil e boxplot",
+        "Exemplos aplicados e resolução passo a passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T05:51:14.622Z"
     }
   }
 }

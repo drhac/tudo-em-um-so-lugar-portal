@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T05:37:31.764Z",
+  "generatedAt": "2026-12-07T05:52:22.001Z",
   "summary": {
-    "generatedAt": "2026-12-07T05:37:31.764Z",
+    "generatedAt": "2026-12-07T05:52:22.001Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 527,
+    "covered": 529,
     "shallow": 15,
-    "missing": 5,
-    "coveragePct": 96
+    "missing": 3,
+    "coveragePct": 97
   },
   "disciplines": [
     {
@@ -35,10 +35,10 @@
       "subjectName": "Sociologia",
       "areaId": "humanas",
       "totalTopics": 28,
-      "covered": 27,
+      "covered": 28,
       "shallow": 0,
-      "missing": 1,
-      "coveragePct": 96
+      "missing": 0,
+      "coveragePct": 100
     },
     {
       "subjectSlug": "filosofia",
@@ -155,13 +155,13 @@
       "subjectName": "Estatística",
       "areaId": "exatas",
       "totalTopics": 15,
-      "covered": 14,
+      "covered": 15,
       "shallow": 0,
-      "missing": 1,
-      "coveragePct": 93
+      "missing": 0,
+      "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 20,
+  "lessonsWithGaps": 18,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -218,70 +218,6 @@
             "UFPR",
             "UEM",
             "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "sociology-content/cultura-e-identidade",
-      "subjectSlug": "sociologia",
-      "subject": "Sociologia",
-      "areaId": "humanas",
-      "dir": "sociology-content",
-      "slug": "cultura-e-identidade",
-      "targetFile": "site/lib/topics/sociology-content/cultura-e-identidade.ts",
-      "missing": [
-        {
-          "id": "soc-bauman-modernidade-liquida",
-          "label": "Zygmunt Bauman: Modernidade Líquida e Relações de Consumo",
-          "terms": [
-            "modernidade líquida",
-            "Bauman",
-            "consumismo"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "statistics-content/interpretacao-critica-de-pesquisas",
-      "subjectSlug": "estatistica",
-      "subject": "Estatística",
-      "areaId": "exatas",
-      "dir": "statistics-content",
-      "slug": "interpretacao-critica-de-pesquisas",
-      "targetFile": "site/lib/topics/statistics-content/interpretacao-critica-de-pesquisas.ts",
-      "missing": [
-        {
-          "id": "est-quartis-boxplot-percentis",
-          "label": "Quartis, Amplitude Interquartil, Percentis e Gráfico Boxplot",
-          "terms": [
-            "quartis",
-            "boxplot",
-            "box-plot",
-            "diagrama de caixa",
-            "amplitude interquartil",
-            "percentis"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
             "FUVEST",
             "UNICAMP"
           ],
