@@ -5,6 +5,7 @@ import { CommandPalette } from "@/components/layout/command-palette";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { StudyRewardToast } from "@/components/layout/study-reward-toast";
+import { READING_THEME_BOOT_SCRIPT } from "@/lib/reading-preferences";
 import { SITE_URL } from "@/lib/site";
 import "katex/dist/katex.min.css";
 import "./globals.css";
@@ -112,6 +113,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="pt-BR" suppressHydrationWarning className={`${fraunces.variable} ${inter.variable}`}>
       <body className="flex min-h-dvh flex-col bg-bg font-sans text-text antialiased">
+        <script dangerouslySetInnerHTML={{ __html: READING_THEME_BOOT_SCRIPT }} />
         <a href="#conteudo" className="skip-link">
           Pular para o conteúdo
         </a>

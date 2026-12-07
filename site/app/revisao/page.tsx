@@ -1,15 +1,18 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
   ArrowUpRight,
   BookOpen,
   Brain,
+  Check,
   CheckCircle2,
   Clock,
+  Copy,
   Flame,
+  Highlighter,
   Layers,
   RotateCcw,
   Sparkles,
@@ -22,6 +25,10 @@ import {
   type ReviewQuality,
   type StoredFlashcard,
 } from "@/lib/flashcards-sm2";
+import {
+  useUserHighlights,
+  type HighlightColor,
+} from "@/lib/user-highlights";
 
 const POPULAR_SUBJECTS = [
   {
@@ -118,6 +125,39 @@ export default function RevisaoPage() {
     resetCard,
   } = useFlashcardsStore();
 
+  const {
+    highlights,
+    hydrated: highlightsHydrated,
+    remove: removeHighlight,
+    clearAll: clearAllHighlights,
+  } = useUserHighlights();
+
+  const [activeTab, setActiveTab] = useState<"flashcards" | "grifos">("flashcards");
+  const [hlSubjectFilter, setHlSubjectFilter] = useState<string>("Todas");
+  const [hlColorFilter, setHlColorFilter] = useState<HighlightColor | "todas">("todas");
+  const [copiedId, setCopiedId] = useState<string | null>(null);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("tab") === "grifos") {
+      setActiveTab("grifos");
+    }
+  }, []);
+
+  const hlSubjects = useMemo(() => {
+    const set = new Set<string>();
+    for (const h of highlights) set.add(h.subjectName);
+    return ["Todas", ...Array.from(set).sort((a, b) => a.localeCompare(b, "pt-BR"))];
+  }, [highlights]);
+
+  const filteredHighlights = useMemo(() => {
+    return highlights.filter((h) => {
+      if (hlSubjectFilter !== "Todas" && h.subjectName !== hlSubjectFilter) return false;
+      if (hlColorFilter !== "todas" && h.color !== hlColorFilter) return false;
+      return true;
+    });
+  }, [highlights, hlSubjectFilter, hlColorFilter]);
+
   const [subjectFilter, setSubjectFilter] = useState<string>("Todas");
   const [practiceMode, setPracticeMode] = useState<"due" | "free">("due");
   const [cardIndex, setCardIndex] = useState(0);
@@ -188,10 +228,212 @@ export default function RevisaoPage() {
           Central de Revisão Diária
         </h1>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-text-soft sm:text-base">
-          Revise seus flashcards no momento exato antes da curva do esquecimento. Tudo fica
-          salvo localmente no seu navegador, sem precisar de conta.
+          Revise seus flashcards no momento exato antes da curva do esquecimento ou consulte seu
+          caderno de grifos pessoais. Tudo fica salvo localmente no navegador, sem precisar de conta.
         </p>
+
+        {/* Abas principais: Flashcards SM-2 | Meus Grifos */}
+        <div
+          role="tablist"
+          aria-label="Seções da central de revisão"
+          className="mt-5 inline-flex items-center gap-1.5 rounded-full border border-line bg-surface p-1"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === "flashcards"}
+            onClick={() => setActiveTab("flashcards")}
+            className={`inline-flex h-9 items-center gap-2 rounded-full px-4 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+              activeTab === "flashcards"
+                ? "bg-text text-inverse shadow-hair"
+                : "text-text-soft hover:bg-surface-2 hover:text-text"
+            }`}
+          >
+            <Brain className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Flashcards SM-2</span>
+            {hydrated ? (
+              <span className="rounded-full bg-bg/20 px-1.5 py-0.5 font-mono text-[10px] tabular-nums">
+                {dueCount}
+              </span>
+            ) : null}
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === "grifos"}
+            onClick={() => setActiveTab("grifos")}
+            className={`inline-flex h-9 items-center gap-2 rounded-full px-4 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+              activeTab === "grifos"
+                ? "bg-text text-inverse shadow-hair"
+                : "text-text-soft hover:bg-surface-2 hover:text-text"
+            }`}
+          >
+            <Highlighter className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Meus Grifos</span>
+            {highlightsHydrated ? (
+              <span className="rounded-full bg-bg/20 px-1.5 py-0.5 font-mono text-[10px] tabular-nums">
+                {highlights.length}
+              </span>
+            ) : null}
+          </button>
+        </div>
       </header>
+
+      {activeTab === "grifos" ? (
+        <section aria-label="Caderno de grifos pessoais" className="mt-6 space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-surface p-4 shadow-hair">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-semibold text-text-muted">Cor:</span>
+              {(
+                [
+                  { id: "todas", label: "Todas" },
+                  { id: "yellow", label: "Amarelo" },
+                  { id: "green", label: "Verde" },
+                  { id: "purple", label: "Roxo" },
+                ] as const
+              ).map((c) => (
+                <button
+                  key={c.id}
+                  type="button"
+                  onClick={() => setHlColorFilter(c.id)}
+                  aria-pressed={hlColorFilter === c.id}
+                  className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+                    hlColorFilter === c.id
+                      ? "border-outros/50 bg-outros/15 text-[#fde68a]"
+                      : "border-line bg-surface-2 text-text-soft hover:text-text"
+                  }`}
+                >
+                  {c.label}
+                </button>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              {hlSubjects.length > 2 ? (
+                <select
+                  aria-label="Filtrar grifos por matéria"
+                  value={hlSubjectFilter}
+                  onChange={(e) => setHlSubjectFilter(e.target.value)}
+                  className="h-8 rounded-lg border border-line bg-surface-2 px-2.5 text-xs text-text focus-visible:outline-none focus-visible:shadow-focus"
+                >
+                  {hlSubjects.map((s) => (
+                    <option key={s} value={s}>
+                      {s}
+                    </option>
+                  ))}
+                </select>
+              ) : null}
+              {highlights.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={clearAllHighlights}
+                  className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-danger/35 bg-danger/10 px-3 text-xs font-semibold text-[#fca5a5] transition-colors hover:bg-danger/20 focus-visible:outline-none focus-visible:shadow-focus"
+                >
+                  <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                  Limpar todos
+                </button>
+              ) : null}
+            </div>
+          </div>
+
+          {!highlightsHydrated ? (
+            <div className="rounded-xl border border-line bg-surface p-8 text-center text-sm text-text-soft">
+              Carregando seu caderno de grifos…
+            </div>
+          ) : filteredHighlights.length === 0 ? (
+            <div className="rounded-xl border border-line bg-surface p-8 text-center shadow-card">
+              <Highlighter className="mx-auto h-8 w-8 text-outros" aria-hidden="true" />
+              <h2 className="mt-3 font-display text-xl font-semibold text-text">
+                {highlights.length === 0
+                  ? "Nenhum grifo salvo ainda"
+                  : "Nenhum grifo corresponde a este filtro"}
+              </h2>
+              <p className="mx-auto mt-1.5 max-w-md text-sm text-text-soft">
+                Abra qualquer aula, selecione uma frase importante com o mouse ou dedo e clique em{" "}
+                <strong className="text-text">Grifar</strong> para montar seu caderno de revisão
+                rápida.
+              </p>
+              <Link
+                href="/"
+                className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-text px-5 py-2.5 text-xs font-semibold text-inverse transition-colors hover:bg-text/90 focus-visible:outline-none focus-visible:shadow-focus"
+              >
+                Explorar aulas <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+          ) : (
+            <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
+              {filteredHighlights.map((item) => {
+                const borderColor =
+                  item.color === "green"
+                    ? "border-l-emerald-400"
+                    : item.color === "purple"
+                      ? "border-l-violet-400"
+                      : "border-l-amber-400";
+                return (
+                  <li
+                    key={item.id}
+                    className={`flex flex-col justify-between gap-3 rounded-xl border border-line border-l-4 ${borderColor} bg-surface p-4 shadow-hair`}
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2 text-[11px] text-text-muted">
+                        <span className="font-semibold text-[var(--accent-text)]">
+                          {item.subjectName} · {item.topicTitle}
+                        </span>
+                        <span className="font-mono tabular-nums">Pág. {item.pageIndex + 1}</span>
+                      </div>
+                      <blockquote className="mt-2 text-sm leading-relaxed text-text">
+                        &ldquo;{item.quote}&rdquo;
+                      </blockquote>
+                    </div>
+
+                    <div className="flex items-center justify-between gap-2 border-t border-line pt-2.5">
+                      <Link
+                        href={`${item.href}?page=${item.pageIndex}`}
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-text)] hover:underline"
+                      >
+                        Abrir na aula <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                      </Link>
+                      <div className="flex items-center gap-1">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            navigator.clipboard?.writeText(item.quote).catch(() => {});
+                            setCopiedId(item.id);
+                            window.setTimeout(() => setCopiedId(null), 1800);
+                          }}
+                          aria-label="Copiar grifo"
+                          className="inline-flex h-7 items-center gap-1 rounded-md border border-line bg-surface-2 px-2 text-[11px] text-text-soft hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+                        >
+                          {copiedId === item.id ? (
+                            <>
+                              <Check className="h-3 w-3 text-naturezas" aria-hidden="true" />
+                              Copiado
+                            </>
+                          ) : (
+                            <>
+                              <Copy className="h-3 w-3" aria-hidden="true" />
+                              Copiar
+                            </>
+                          )}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => removeHighlight(item.id)}
+                          aria-label="Excluir grifo"
+                          className="grid h-7 w-7 place-items-center rounded-md border border-line bg-surface-2 text-text-muted hover:text-danger focus-visible:outline-none focus-visible:shadow-focus"
+                        >
+                          <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                        </button>
+                      </div>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </section>
+      ) : (
+        <>
 
       {/* Cards de Telemetria */}
       <section
@@ -531,6 +773,8 @@ export default function RevisaoPage() {
             </section>
           )}
         </div>
+      )}
+        </>
       )}
     </div>
   );

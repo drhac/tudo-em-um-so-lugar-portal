@@ -355,7 +355,7 @@ export function HeroDashboard() {
               className="reveal mt-5 max-w-[14ch] font-display text-[clamp(2.85rem,2.1rem+3.6vw,4.5rem)] font-semibold leading-[1.01] tracking-[-0.035em] [text-wrap:balance]"
               style={{ animationDelay: "40ms" }}
             >
-              <span className="bg-gradient-to-b from-[#FFFFFF] via-[#F2F4F8] to-[#B8C0D0] bg-clip-text text-transparent">
+              <span className="hero-title-ink">
                 Tudo em um{" "}
               </span>
               <span className="relative inline-block">
@@ -370,7 +370,7 @@ export function HeroDashboard() {
                   }}
                 />
               </span>
-              <span className="bg-gradient-to-b from-[#FFFFFF] via-[#F2F4F8] to-[#B8C0D0] bg-clip-text text-transparent">
+              <span className="hero-title-ink">
                 {" "}
                 lugar
               </span>

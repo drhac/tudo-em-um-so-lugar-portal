@@ -30,6 +30,7 @@ import {
   type CatalogLessonItem,
 } from "@/lib/catalog-index";
 import { renderFormulaKatex, splitFormulaAndNote } from "@/lib/katex-formula";
+import { useReadingPreferences } from "@/lib/reading-preferences";
 import {
   readLessonPageProgress,
   recordPageRead,
@@ -37,6 +38,7 @@ import {
   recordVisualExplored,
   useStudyProgress,
 } from "@/lib/study-progress";
+import { useUserHighlights, type UserHighlight } from "@/lib/user-highlights";
 import {
   InlineConceptVisual,
   matchContextualVisual,
@@ -48,6 +50,12 @@ import {
   type LessonOutlinePill,
 } from "./lesson-dopamine-cards";
 import { LessonFlashcards } from "./lesson-flashcards";
+import { PassiveAudioPlayer } from "./passive-audio-player";
+import { ReadingComfortBar } from "./reading-comfort-bar";
+import {
+  LessonHighlightsDrawer,
+  SelectionHighlighterTooltip,
+} from "./selection-highlighter";
 import { triggerSparkBurst } from "./spark-burst";
 
 type LessonReaderProps = {
@@ -60,9 +68,69 @@ type LessonReaderProps = {
   previousTopic?: { href: string; title: string };
 };
 
-const highlightPlainText = (text: string, highlightTerm?: string): ReactNode => {
+const applyUserHighlightsToText = (
+  text: string,
+  userHighlights?: readonly UserHighlight[],
+): ReactNode => {
+  if (!userHighlights || userHighlights.length === 0 || text.length < 6) return text;
+
+  const lowerText = text.toLowerCase();
+  type MatchSpan = { start: number; end: number; hl: UserHighlight };
+  const spans: MatchSpan[] = [];
+
+  for (const hl of userHighlights) {
+    const q = hl.quote.trim();
+    if (q.length < 6) continue;
+    const idx = lowerText.indexOf(q.toLowerCase());
+    if (idx !== -1) {
+      spans.push({ start: idx, end: idx + q.length, hl });
+      continue;
+    }
+    // Se o grifo cruzar fronteira de negrito (**), marca o maior fragmento contínuo presente neste nó
+    const words = q.split(/\s+/);
+    if (words.length >= 4) {
+      const prefix = words.slice(0, Math.min(6, words.length)).join(" ");
+      const pIdx = lowerText.indexOf(prefix.toLowerCase());
+      if (pIdx !== -1 && prefix.length >= 16) {
+        spans.push({ start: pIdx, end: pIdx + prefix.length, hl });
+      }
+    }
+  }
+
+  if (spans.length === 0) return text;
+  spans.sort((a, b) => a.start - b.start || b.end - a.end);
+
+  const nodes: ReactNode[] = [];
+  let cursor = 0;
+  let k = 0;
+  for (const sp of spans) {
+    if (sp.start < cursor) continue;
+    if (sp.start > cursor) nodes.push(text.slice(cursor, sp.start));
+    nodes.push(
+      <mark
+        key={`uhl-${sp.hl.id}-${k++}`}
+        data-user-hl={sp.hl.id}
+        data-hl-color={sp.hl.color}
+        className="user-highlight-mark"
+      >
+        {text.slice(sp.start, sp.end)}
+      </mark>,
+    );
+    cursor = sp.end;
+  }
+  if (cursor < text.length) nodes.push(text.slice(cursor));
+  return nodes;
+};
+
+const highlightPlainText = (
+  text: string,
+  highlightTerm?: string,
+  userHighlights?: readonly UserHighlight[],
+): ReactNode => {
   const cleanTerm = highlightTerm?.trim() ?? "";
-  if (cleanTerm.length < 2) return text;
+  if (cleanTerm.length < 2) {
+    return applyUserHighlightsToText(text, userHighlights);
+  }
 
   // Mapeia índices do texto normalizado (sem acentos, minúsculas) de volta ao texto original
   const normChars: string[] = [];
@@ -83,7 +151,9 @@ const highlightPlainText = (text: string, highlightTerm?: string): ReactNode => 
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase();
 
-  if (!normQuery || !normText.includes(normQuery)) return text;
+  if (!normQuery || !normText.includes(normQuery)) {
+    return applyUserHighlightsToText(text, userHighlights);
+  }
 
   const nodes: ReactNode[] = [];
   let searchFrom = 0;
@@ -98,7 +168,9 @@ const highlightPlainText = (text: string, highlightTerm?: string): ReactNode => 
     const origEnd = (origIndices[lastNormPos] ?? origStart) + 1;
 
     if (origStart > lastOrigEnd) {
-      nodes.push(text.slice(lastOrigEnd, origStart));
+      nodes.push(
+        applyUserHighlightsToText(text.slice(lastOrigEnd, origStart), userHighlights),
+      );
     }
     nodes.push(
       <mark
@@ -114,12 +186,16 @@ const highlightPlainText = (text: string, highlightTerm?: string): ReactNode => 
   }
 
   if (lastOrigEnd < text.length) {
-    nodes.push(text.slice(lastOrigEnd));
+    nodes.push(applyUserHighlightsToText(text.slice(lastOrigEnd), userHighlights));
   }
   return nodes.length > 0 ? nodes : text;
 };
 
-const inline = (text: string, highlightTerm?: string): ReactNode[] => {
+const inline = (
+  text: string,
+  highlightTerm?: string,
+  userHighlights?: readonly UserHighlight[],
+): ReactNode[] => {
   const result: ReactNode[] = [];
   // Markdown links (external https:// and safe internal /path) are recognized before bare URLs, avoiding nested anchors.
   const pattern =
@@ -130,12 +206,14 @@ const inline = (text: string, highlightTerm?: string): ReactNode[] => {
   let match: RegExpExecArray | null;
   while ((match = pattern.exec(text))) {
     if (match.index > offset) {
-      result.push(highlightPlainText(text.slice(offset, match.index), highlightTerm));
+      result.push(
+        highlightPlainText(text.slice(offset, match.index), highlightTerm, userHighlights),
+      );
     }
     if (match[1]) {
       result.push(
         <strong key={match.index} className="font-semibold text-text">
-          {highlightPlainText(match[1], highlightTerm)}
+          {highlightPlainText(match[1], highlightTerm, userHighlights)}
         </strong>,
       );
     } else if (match[2]) {
@@ -143,13 +221,13 @@ const inline = (text: string, highlightTerm?: string): ReactNode[] => {
       if (targetHref.startsWith("/") && !targetHref.startsWith("//")) {
         result.push(
           <Link key={match.index} href={targetHref} className={linkClass}>
-            {highlightPlainText(match[2], highlightTerm)}
+            {highlightPlainText(match[2], highlightTerm, userHighlights)}
           </Link>,
         );
       } else {
         result.push(
           <a key={match.index} href={targetHref} className={linkClass}>
-            {highlightPlainText(match[2], highlightTerm)}
+            {highlightPlainText(match[2], highlightTerm, userHighlights)}
           </a>,
         );
       }
@@ -216,7 +294,7 @@ const inline = (text: string, highlightTerm?: string): ReactNode[] => {
     offset = pattern.lastIndex;
   }
   if (offset < text.length) {
-    result.push(highlightPlainText(text.slice(offset), highlightTerm));
+    result.push(highlightPlainText(text.slice(offset), highlightTerm, userHighlights));
   }
   return result;
 };
@@ -251,12 +329,14 @@ function LessonText({
   subjectSlug,
   topicSlug,
   highlightTerm,
+  userHighlights,
 }: {
   source: string;
   pageIndex?: number;
   subjectSlug?: string;
   topicSlug?: string;
   highlightTerm?: string;
+  userHighlights?: readonly UserHighlight[];
 }) {
   const blocks = source
     .trim()
@@ -327,7 +407,7 @@ function LessonText({
   }
 
   return (
-    <div className="space-y-5 text-body leading-relaxed text-text-soft">
+    <div className="lesson-prose-root space-y-5 text-text-soft">
       {blocks.map((block, i) => {
         const lines = block.split("\n");
         const contextualVisualId = visualAfterBlock.get(i);
@@ -335,7 +415,10 @@ function LessonText({
           contextualVisualId ? (
             <div key={i} className="space-y-5">
               {node}
-              <div onClickCapture={() => recordVisualExplored(`inline:${contextualVisualId}`)}>
+              <div
+                className="lab-dark-surface rounded-2xl"
+                onClickCapture={() => recordVisualExplored(`inline:${contextualVisualId}`)}
+              >
                 <InlineConceptVisual id={contextualVisualId} />
               </div>
             </div>
@@ -498,7 +581,7 @@ function LessonText({
             >
               {lines.map((line, j) => (
                 <li key={j} className="pl-1">
-                  {inline(line.replace(/^\d+\.\s/, ""), highlightTerm)}
+                  {inline(line.replace(/^\d+\.\s/, ""), highlightTerm, userHighlights)}
                 </li>
               ))}
             </ol>,
@@ -512,14 +595,16 @@ function LessonText({
             >
               {lines.map((line, j) => (
                 <li key={j} className="pl-1">
-                  {inline(line.slice(2), highlightTerm)}
+                  {inline(line.slice(2), highlightTerm, userHighlights)}
                 </li>
               ))}
             </ul>,
           );
         }
         return renderWithVisual(
-          <p key={i}>{inline(lines.join(" ").replace(/\s+$/, ""), highlightTerm)}</p>,
+          <p key={i}>
+            {inline(lines.join(" ").replace(/\s+$/, ""), highlightTerm, userHighlights)}
+          </p>,
         );
       })}
     </div>
@@ -786,6 +871,8 @@ export function LessonReader({
   const pathname = usePathname() ?? "";
   const reduceMotion = useReducedMotion();
   const { isCompleted, toggle, totalCompleted, getLessonPageProgress } = useStudyProgress();
+  const { prefs, updatePrefs } = useReadingPreferences();
+  const { highlights: lessonHighlights } = useUserHighlights(pathname);
   const completed = isCompleted(pathname);
   const lessonPageProgress = getLessonPageProgress(pathname);
   const [justRewarded, setJustRewarded] = useState(false);
@@ -795,7 +882,18 @@ export function LessonReader({
   const [subtopicQuery, setSubtopicQuery] = useState("");
   const [showLabOnLaterPage, setShowLabOnLaterPage] = useState(false);
   const [resumePageOffer, setResumePageOffer] = useState<number | null>(null);
+  const [audioOpen, setAudioOpen] = useState(false);
+  const [highlightsOpen, setHighlightsOpen] = useState(false);
+  const [activeTocId, setActiveTocId] = useState("");
   const toastTimer = useRef<number | null>(null);
+
+  const isContinuous = prefs.layoutMode === "continuous" && pages.length > 1;
+  const currentMeta = useMemo(() => getCatalogLessonByHref(pathname), [pathname]);
+  const cleanKey = pathname.replace(/^\/+|\/+$/g, "");
+  const resolvedHref =
+    currentMeta?.href ?? (pathname.endsWith("/") ? pathname : `${pathname}/`);
+  const resolvedSubject = currentMeta?.subjectName ?? "Estudo";
+  const resolvedTitle = currentMeta?.title ?? "Aula atual";
 
   const readingMinutes = useMemo(() => {
     const words = pages.join(" ").trim().split(/\s+/).filter(Boolean).length;
@@ -886,6 +984,50 @@ export function LessonReader({
     recordPageRead(pathname, page, pages.length);
   }, [pathname, page, pages.length]);
 
+  // No modo Leitura Contínua, observa qual página e qual seção (##) estão visíveis na tela
+  useEffect(() => {
+    if (!isContinuous) return;
+    const container = lessonBodyRef.current;
+    if (!container) return;
+
+    const pageNodes = Array.from(
+      container.querySelectorAll<HTMLElement>("[data-continuous-page]"),
+    );
+    const headingNodes = Array.from(container.querySelectorAll<HTMLElement>("h2[id]"));
+
+    const pageObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const idx = Number((entry.target as HTMLElement).dataset.continuousPage);
+          if (Number.isInteger(idx) && idx >= 0 && idx < pages.length) {
+            setPage(idx);
+            if (pathname) recordPageRead(pathname, idx, pages.length);
+          }
+        }
+      },
+      { rootMargin: "-20% 0px -65% 0px", threshold: 0.01 },
+    );
+    pageNodes.forEach((n) => pageObserver.observe(n));
+
+    const tocObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting && entry.target.id) {
+            setActiveTocId(entry.target.id);
+          }
+        }
+      },
+      { rootMargin: "-15% 0px -70% 0px", threshold: 0.01 },
+    );
+    headingNodes.forEach((n) => tocObserver.observe(n));
+
+    return () => {
+      pageObserver.disconnect();
+      tocObserver.disconnect();
+    };
+  }, [isContinuous, pages.length, pathname]);
+
   // Rola exatamente até a linha marcada pelo marca-texto quando vindo da busca
   useEffect(() => {
     if (!highlightTerm) {
@@ -966,6 +1108,16 @@ export function LessonReader({
     setChanged(true);
     setPage(safeNext);
     setResumePageOffer(null);
+    if (isContinuous) {
+      const target = lessonBodyRef.current?.querySelector<HTMLElement>(
+        `[data-continuous-page="${safeNext}"]`,
+      );
+      target?.scrollIntoView({
+        behavior: reduceMotion ? "auto" : "smooth",
+        block: "start",
+      });
+      return;
+    }
     if (window.location.hash) {
       window.history.replaceState(
         window.history.state,
@@ -1174,7 +1326,12 @@ export function LessonReader({
                 </button>
               </div>
             ) : null}
-            <div onClickCapture={() => { if (pathname) recordVisualExplored(`lab:${pathname}`); }}>
+            <div
+              className="lab-dark-surface rounded-2xl"
+              onClickCapture={() => {
+                if (pathname) recordVisualExplored(`lab:${pathname}`);
+              }}
+            >
               {visualLab}
             </div>
           </div>
@@ -1191,6 +1348,33 @@ export function LessonReader({
             </button>
           </div>
         )
+      ) : null}
+
+      <ReadingComfortBar
+        prefs={prefs}
+        onUpdate={updatePrefs}
+        totalPages={pages.length}
+        audioOpen={audioOpen}
+        onToggleAudio={() => setAudioOpen((prev) => !prev)}
+        highlightsCount={lessonHighlights.length}
+        highlightsOpen={highlightsOpen}
+        onToggleHighlights={() => setHighlightsOpen((prev) => !prev)}
+      />
+
+      {audioOpen ? (
+        <PassiveAudioPlayer
+          containerRef={lessonBodyRef}
+          contentKey={`${pathname}:${isContinuous ? "all" : page}`}
+          onClose={() => setAudioOpen(false)}
+        />
+      ) : null}
+
+      {highlightsOpen ? (
+        <LessonHighlightsDrawer
+          highlights={lessonHighlights}
+          onJumpPage={(idx) => navigate(idx)}
+          onClose={() => setHighlightsOpen(false)}
+        />
       ) : null}
 
       <div className="mb-6 rounded-xl border border-line bg-surface/70 p-4 shadow-hair">
@@ -1361,7 +1545,7 @@ export function LessonReader({
         </div>
       ) : null}
 
-      {page === 0 ? (
+      {page === 0 || isContinuous ? (
         <LessonQuickSummaryCard
           pages={pages}
           outlinePills={subtopics}
@@ -1371,26 +1555,58 @@ export function LessonReader({
         />
       ) : null}
 
-      <div key={page} ref={lessonBodyRef} className="lesson-page-enter">
-        <LessonText
-          source={pages[page]}
-          pageIndex={page}
-          subjectSlug={subjectSlug}
-          topicSlug={topicSlug}
-          highlightTerm={highlightTerm}
-        />
-      </div>
+      {isContinuous ? (
+        <div ref={lessonBodyRef} className="space-y-12">
+          {pages.map((pageSource, idx) => (
+            <div
+              key={idx}
+              data-continuous-page={idx}
+              className={idx > 0 ? "scroll-mt-24 border-t border-line pt-10" : "scroll-mt-24"}
+            >
+              {idx > 0 ? (
+                <div className="mb-5 flex items-center gap-3">
+                  <span className="rounded-full border border-line-strong bg-surface-2 px-3 py-1 font-mono text-[11px] font-semibold tabular-nums text-[var(--accent-text)]">
+                    Página {idx + 1} de {pages.length}
+                  </span>
+                  <span aria-hidden="true" className="h-px flex-1 bg-line" />
+                </div>
+              ) : null}
+              <LessonText
+                source={pageSource}
+                pageIndex={idx}
+                subjectSlug={subjectSlug}
+                topicSlug={topicSlug}
+                highlightTerm={highlightTerm}
+                userHighlights={lessonHighlights}
+              />
+              {cleanKey ? (
+                <PageIntuitionCheckpoint
+                  lessonKey={cleanKey}
+                  subjectName={resolvedSubject}
+                  topicTitle={resolvedTitle}
+                  href={resolvedHref}
+                  pages={pages}
+                  pageIndex={idx}
+                  onGoNextPage={idx < pages.length - 1 ? () => navigate(idx + 1) : undefined}
+                />
+              ) : null}
+            </div>
+          ))}
+        </div>
+      ) : (
+        <>
+          <div key={page} ref={lessonBodyRef} className="lesson-page-enter">
+            <LessonText
+              source={pages[page]}
+              pageIndex={page}
+              subjectSlug={subjectSlug}
+              topicSlug={topicSlug}
+              highlightTerm={highlightTerm}
+              userHighlights={lessonHighlights}
+            />
+          </div>
 
-      {(() => {
-        const currentMeta = getCatalogLessonByHref(pathname);
-        const cleanKey = pathname.replace(/^\/+|\/+$/g, "");
-        if (!cleanKey) return null;
-        const resolvedHref =
-          currentMeta?.href ?? (pathname.endsWith("/") ? pathname : `${pathname}/`);
-        const resolvedSubject = currentMeta?.subjectName ?? "Estudo";
-        const resolvedTitle = currentMeta?.title ?? "Aula atual";
-        return (
-          <>
+          {cleanKey ? (
             <PageIntuitionCheckpoint
               lessonKey={cleanKey}
               subjectName={resolvedSubject}
@@ -1400,18 +1616,63 @@ export function LessonReader({
               pageIndex={page}
               onGoNextPage={page < pages.length - 1 ? () => navigate(page + 1) : undefined}
             />
-            <div className="mt-6">
-              <LessonFlashcards
-                lessonKey={cleanKey}
-                subjectName={resolvedSubject}
-                topicTitle={resolvedTitle}
-                href={resolvedHref}
-                pages={pages}
-              />
-            </div>
-          </>
-        );
-      })()}
+          ) : null}
+        </>
+      )}
+
+      <SelectionHighlighterTooltip
+        containerRef={lessonBodyRef}
+        href={resolvedHref}
+        subjectName={resolvedSubject}
+        topicTitle={resolvedTitle}
+        activePageIndex={page}
+      />
+
+      {isContinuous && subtopics.length > 0 ? (
+        <aside
+          aria-label="Índice sincronizado da aula"
+          className="fixed right-5 top-24 z-30 hidden max-h-[68vh] w-52 overflow-y-auto rounded-xl border border-line bg-surface/90 p-3 shadow-card backdrop-blur-md min-[1360px]:block"
+        >
+          <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.08em] text-[var(--accent-text)]">
+            Nesta aula
+          </p>
+          <ol className="space-y-1">
+            {subtopics.map((item) => {
+              const active = activeTocId === item.id;
+              return (
+                <li key={item.id}>
+                  <a
+                    href={"#" + item.id}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      jumpToOutlineItem(item);
+                    }}
+                    className={`block truncate rounded-md px-2 py-1 text-[11px] leading-snug transition-colors ${
+                      active
+                        ? "bg-surface-2 font-semibold text-[var(--accent-text)]"
+                        : "text-text-muted hover:bg-surface-2/60 hover:text-text"
+                    }`}
+                  >
+                    {item.title}
+                  </a>
+                </li>
+              );
+            })}
+          </ol>
+        </aside>
+      ) : null}
+
+      {cleanKey ? (
+        <div className="mt-6">
+          <LessonFlashcards
+            lessonKey={cleanKey}
+            subjectName={resolvedSubject}
+            topicTitle={resolvedTitle}
+            href={resolvedHref}
+            pages={pages}
+          />
+        </div>
+      ) : null}
 
       <div className="mt-10 border-t border-line pt-6">
         <div className="flex flex-wrap items-center gap-3">
@@ -1423,7 +1684,7 @@ export function LessonReader({
             <BookOpen size={17} aria-hidden="true" /> Créditos
           </button>
 
-          {page > 0 && (
+          {!isContinuous && page > 0 && (
             <button
               type="button"
               onClick={() => navigate(page - 1)}
@@ -1433,7 +1694,7 @@ export function LessonReader({
             </button>
           )}
 
-          {page < pages.length - 1 ? (
+          {!isContinuous && page < pages.length - 1 ? (
             <button
               type="button"
               onClick={() => navigate(page + 1)}
