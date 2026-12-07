@@ -71,23 +71,26 @@ export function Header() {
         <Link
           href="/"
           aria-current={isHome ? "page" : undefined}
-          className="group flex min-h-11 items-center gap-2.5 rounded-sm focus-visible:outline-none focus-visible:shadow-focus"
+          className="group flex min-h-11 shrink-0 items-center gap-2 rounded-sm focus-visible:outline-none focus-visible:shadow-focus sm:gap-2.5"
         >
           <span
             aria-hidden="true"
-            className="grid h-7 w-7 grid-cols-2 place-items-center gap-0.5 rounded-xs border border-line-strong bg-surface-2 p-1 transition-transform duration-base ease-snap group-hover:scale-110 group-hover:rotate-3"
+            className="grid h-7 w-7 shrink-0 grid-cols-2 place-items-center gap-0.5 rounded-xs border border-line-strong bg-surface-2 p-1 transition-transform duration-base ease-snap group-hover:scale-110 group-hover:rotate-3"
           >
             <span className="h-2 w-2 rounded-full bg-humanas shadow-[0_0_6px_rgba(139,92,246,0.6)]" />
             <span className="h-2 w-2 rounded-full bg-exatas shadow-[0_0_6px_rgba(14,165,233,0.6)]" />
             <span className="h-2 w-2 rounded-full bg-naturezas shadow-[0_0_6px_rgba(16,185,129,0.6)]" />
             <span className="h-2 w-2 rounded-full bg-outros shadow-[0_0_6px_rgba(245,158,11,0.6)]" />
           </span>
-          <span className="font-display text-[15px] font-semibold tracking-[-0.02em] text-text">
+          <span className="hidden whitespace-nowrap font-display text-[15px] font-semibold tracking-[-0.02em] text-text min-[440px]:inline">
             Tudo em um <em className="font-normal italic text-focus">só</em> lugar
+          </span>
+          <span className="whitespace-nowrap font-display text-[14px] font-semibold tracking-[-0.02em] text-text min-[440px]:hidden">
+            Portal
           </span>
         </Link>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           {streak > 0 ? (
             <span
               title={`Sequência ativa: ${streak} ${streak === 1 ? "dia estudando" : "dias seguidos estudando"}`}
@@ -101,7 +104,7 @@ export function Header() {
           {totalCompleted > 0 ? (
             <span
               title={`${totalCompleted} de ${TOTAL_CATALOG_LESSONS} aulas concluídas`}
-              className="inline-flex h-8 items-center gap-1.5 rounded-full border border-naturezas/40 bg-naturezas/12 px-2.5 text-xs font-medium tabular-nums text-[#a7f3d0]"
+              className="hidden h-8 items-center gap-1.5 rounded-full border border-naturezas/40 bg-naturezas/12 px-2.5 text-xs font-medium tabular-nums text-[#a7f3d0] md:inline-flex"
               style={{ backgroundColor: "rgba(16, 185, 129, 0.12)" }}
             >
               <CheckCircle2 size={13} aria-hidden="true" className="text-naturezas" />
@@ -116,11 +119,10 @@ export function Header() {
             type="button"
             onClick={openCommandPalette}
             aria-label="Abrir busca rápida em todas as matérias e aulas (Ctrl+K)"
-            className="inline-flex h-9 items-center gap-2 rounded-full border border-line-ui bg-surface-2/85 px-3 text-xs font-medium text-text-soft transition-[background-color,border-color,color,transform] duration-base ease-standard hover:border-focus/60 hover:bg-surface-3 hover:text-text focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97]"
+            className="inline-flex h-9 items-center gap-2 rounded-full border border-line-ui bg-surface-2/85 px-2.5 text-xs font-medium text-text-soft transition-[background-color,border-color,color,transform] duration-base ease-standard hover:border-focus/60 hover:bg-surface-3 hover:text-text focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3"
           >
             <Search aria-hidden="true" focusable="false" size={14} strokeWidth={2} className="text-focus" />
             <span className="hidden sm:inline">Buscar aula</span>
-            <span className="sm:hidden">Buscar</span>
             <kbd className="hidden rounded-xs border border-line-strong bg-surface px-1.5 py-0.5 font-mono text-[10px] text-text-muted md:inline-block">
               Ctrl K
             </kbd>
@@ -144,7 +146,7 @@ export function Header() {
             href="/revisao/"
             aria-current={pathname?.startsWith("/revisao") ? "page" : undefined}
             title="Central de Revisão Diária (Flashcards SM-2)"
-            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] ${
+            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3 ${
               pathname?.startsWith("/revisao")
                 ? "border-exatas/50 bg-exatas/15 text-[#BAE6FD]"
                 : "border-line-strong bg-surface/80 text-text-soft hover:border-line-ui hover:bg-surface-2 hover:text-text"
@@ -163,7 +165,7 @@ export function Header() {
             href="/controle-de-logs/"
             aria-current={pathname?.startsWith("/controle-de-logs") ? "page" : undefined}
             title="Controle de Logs da automação 24h"
-            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] ${
+            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3 ${
               pathname?.startsWith("/controle-de-logs")
                 ? "border-naturezas/50 bg-naturezas/15 text-[#A7F3D0]"
                 : "border-line-strong bg-surface/80 text-text-soft hover:border-line-ui hover:bg-surface-2 hover:text-text"
@@ -176,7 +178,8 @@ export function Header() {
           {!isHome ? (
             <Link
               href="/"
-              className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line-strong bg-surface/80 px-3 text-xs font-medium text-text-soft transition-[background-color,border-color,color,transform] duration-base ease-standard hover:border-line-ui hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97]"
+              aria-label="Voltar ao Painel inicial"
+              className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line-strong bg-surface/80 px-2.5 text-xs font-medium text-text-soft transition-[background-color,border-color,color,transform] duration-base ease-standard hover:border-line-ui hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3"
             >
               <LayoutGrid aria-hidden="true" focusable="false" size={14} strokeWidth={1.75} />
               <span className="hidden sm:inline">Painel</span>

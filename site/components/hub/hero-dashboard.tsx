@@ -461,8 +461,8 @@ export function HeroDashboard() {
                         : "var(--line-strong)",
                       backgroundColor: focused
                         ? `color-mix(in srgb, ${st.hex} 16%, var(--surface))`
-                        : "rgba(18, 21, 28, 0.78)",
-                      color: focused ? st.textHex : "var(--text-soft)",
+                        : "color-mix(in srgb, var(--surface) 88%, transparent)",
+                      color: focused ? "var(--text)" : "var(--text-soft)",
                     }}
                   >
                     <span
