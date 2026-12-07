@@ -875,9 +875,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T15:10:31.158Z"
+    },
+    "geography-content/regioes-brasileiras": {
+      "subject": "Geografia",
+      "slug": "regioes-brasileiras",
+      "deckKey": "humanas/geografia/regioes-brasileiras",
+      "pagesChecked": 1,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T15:22:00.438Z"
+    },
+    "literature-content/poesia-romantica": {
+      "subject": "Literatura",
+      "slug": "poesia-romantica",
+      "deckKey": "outros/literatura/poesia-romantica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -5,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T15:25:02.033Z"
     }
   },
-  "lastRunAt": "2026-12-07T15:10:31.158Z",
+  "lastRunAt": "2026-12-07T15:25:02.033Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

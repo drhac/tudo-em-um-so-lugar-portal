@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:10:31.158Z",
+  "updatedAt": "2026-12-07T15:25:02.033Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -4264,6 +4264,124 @@
         {
           "front": "Qual é o papel de Blau Nunes nos Contos Gauchescos de João Simões Lopes Neto?",
           "back": "Blau Nunes é o narrador oral que renova o regionalismo sulista, dignificando a cultura do pampa gaúcho e seu código ético, superando o olhar exótico do romantismo.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/regioes-brasileiras": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "regioes-brasileiras",
+      "updatedAt": "2026-12-07T15:22:00.438Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre região natural e região funcional na geografia brasileira?",
+          "back": "Região natural se baseia em elementos físicos como relevo, clima e vegetação. Região funcional se baseia em conexões, fluxos e redes de bens, serviços e gestão entre localidades.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais critérios o IBGE utiliza para definir as cinco Grandes Regiões do Brasil?",
+          "back": "Critérios socioeconômicos: geografia física, infraestrutura, produção econômica, cultura e condições de vida da população, respeitando limites estaduais para planejamento e estatística.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual autor propôs os complexos geoeconômicos Amazônia, Nordeste e Centro-Sul no Brasil?",
+          "back": "Pedro Pinchas Geiger propôs essas regionalizações naturais e socioeconômicas que atravessam limites estaduais e interpretam a formação do território brasileiro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o foco da teoria de Milton Santos sobre o espaço geográfico?",
+          "back": "Espaço geográfico como produto da sociedade, enfatizando redes urbanas, fluxos e a divisão técnica do trabalho na organização do território.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre regiões geográficas imediatas e intermediárias do IBGE de 2017?",
+          "back": "Imediatas agrupam municípios por fluxos locais de bens e serviços. Intermediárias são formadas por regiões imediatas com maior centralidade e oferta de serviços especializados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que as cinco Grandes Regiões do IBGE não são consideradas blocos homogêneos?",
+          "back": "Porque apresentam diferenças internas, áreas de transição e redes que atravessam suas fronteiras, mas são usadas para divulgação estatística e planejamento público.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual regionalização brasileira atravessa limites estaduais e não substitui a divisão oficial do IBGE?",
+          "back": "Os complexos geoeconômicos de Pedro Pinchas Geiger: Amazônia, Nordeste e Centro-Sul, que respondem a perguntas diferentes da divisão político-administrativa.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual pegadinha comum em vestibulares sobre as regiões brasileiras?",
+          "back": "Confundir a divisão oficial do IBGE em cinco regiões com regionalizações de autores como Geiger e Milton Santos, que usam critérios físicos ou de redes e não respeitam limites estaduais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual região brasileira reúne a maior parte da Amazônia, mas não é homogênea?",
+          "back": "Região Norte, que contém floresta, cidades, áreas de transição e lavoura, apresentando forte diversidade interna apesar da imagem de uniformidade.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o objetivo principal da regionalização do IBGE em cinco Grandes Regiões?",
+          "back": "Facilitar o planejamento de políticas públicas, distribuição de recursos e comparação de indicadores socioeconômicos entre diferentes partes do território nacional.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/literatura/poesia-romantica": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "poesia-romantica",
+      "updatedAt": "2026-12-07T15:25:02.033Z",
+      "cards": [
+        {
+          "front": "Qual geração romântica brasileira une indianismo heroico, natureza tropical e saudade em \"Canção do Exílio\"?",
+          "back": "1ª geração (nacionalista/indianista), representada por Gonçalves de Magalhães e Gonçalves Dias, com exaltação da pátria e religiosidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais marcas da 2ª geração romântica aparecem em Álvares de Azevedo além de morte e tristeza?",
+          "back": "Ironia e humor autocrítico, especialmente na segunda parte de \"Lira dos Vinte Anos\", além de byronismo, tédio e subjetivismo exacerbado.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual poeta da 3ª geração romântica une denúncia abolicionista, erotismo concreto e tom oratório grandiloquente?",
+          "back": "Castro Alves, expoente da poesia condoreira/social, que rompe com a mulher etérea ultrarromântica ao apresentar desejo sensual e engajamento político.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual autor romântico brasileiro é conhecido por poesia abolicionista e interseção entre literatura e ativismo negro?",
+          "back": "Luís Gama, figura da 3ª geração, cuja obra combina denúncia da escravidão e luta pela liberdade humana com engajamento social e político.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual poeta romântica brasileira enfrentou marginalização histórica por ser mulher e hoje é redescoberta pela crítica?",
+          "back": "Narcisa Amália, que inseriu a mulher no espaço público literário através de poesia e jornalismo, criando um eu lírico feminino em tensão com a idealização romântica.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual verso é veículo do grandiloquismo condoreiro de Castro Alves, com pausas e cesuras de efeito oratório?",
+          "back": "O alexandrino, verso de 13 sílabas poéticas, usado para produzir solenidade, amplidão e impacto retórico na poesia engajada da 3ª geração.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual verso simples e musical marca a transição de Casimiro de Abreu para o realismo na poesia romântica?",
+          "back": "O verso livre e a prosa poética, que flexibilizam a métrica fixa neoclássica e priorizam a musicalidade e a subjetividade do eu lírico.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual movimento alemão do século XVIII é considerado proto-romantismo e exalta sentimento, intuição e gênio individual?",
+          "back": "Sturm und Drang (Tempestade e Impulso), reação ao racionalismo iluminista, com destaque para Goethe e Os sofrimentos do jovem Werther.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro comum ao enquadrar o eu lírico das três gerações românticas brasileiras?",
+          "back": "Confundir o eu coletivo e patriota da 1ª geração com o eu melancólico e interior da 2ª e com o eu político e combativo da 3ª geração.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual corrente romântica reconstrói o passado colonial sob o código do \"selvagem nobre\" e topônimos tupis?",
+          "back": "O indianismo, corrente da 1ª geração que idealiza a natureza virgem e contrasta o índio puro com o colonizador corrupto, presente em Gonçalves Dias.",
           "tag": "Conceito"
         }
       ]
