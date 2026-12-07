@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:40:11.334Z",
+  "updatedAt": "2026-12-07T13:55:30.472Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -3567,6 +3567,124 @@
           "front": "Segundo Bakhtin, o gênero textual é uma estrutura fechada e imutável?",
           "back": "Não. É uma forma estável de enunciação socialmente significativa, relativamente estável e aberta a variações conforme a situação de comunicação.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/geografia/geopolitica-e-conflitos": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "geopolitica-e-conflitos",
+      "updatedAt": "2026-12-07T13:52:18.426Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre geografia física e geopolítica ao analisar um território?",
+          "back": "Geografia física estuda elementos naturais; geopolítica analisa como poder, fronteiras, recursos e escolhas políticas mediam a influência do espaço sobre relações entre Estados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os cinco tipos de poder considerados na geopolítica?",
+          "back": "Poder militar, econômico, diplomático, informacional e cultural.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a bipolaridade da Guerra Fria?",
+          "back": "Rivalidade entre Estados Unidos e União Soviética, com blocos ideológicos, militares e tecnológicos opostos, além de guerras indiretas e intervenções.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o desfecho da proposta da ONU de 1947 para a Palestina?",
+          "back": "A ONU aprovou a partilha em Estado judeu e árabe com Jerusalém internacional, mas líderes árabes rejeitaram o plano.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que a Faixa de Gaza e a Cisjordânia são pontos críticos no conflito Israel-Palestina?",
+          "back": "São territórios ocupados ou disputados, com assentamentos israelenses, restrições de soberania palestina e tensões sobre o direito ao retorno de refugiados.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a importância estratégica do Oriente Médio na geopolítica global?",
+          "back": "Concentra grandes reservas de petróleo e fica no cruzamento de rotas comerciais entre Ásia, África e Europa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal exigência da Rússia na disputa com a OTAN sobre a Ucrânia?",
+          "back": "A Rússia exige que a Ucrânia não entre na OTAN, considerando a expansão da aliança uma ameaça à sua segurança nacional.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é a Nova Rota da Seda na disputa China-EUA?",
+          "back": "Iniciativa chinesa de infraestrutura e rotas comerciais que amplia a influência econômica e geopolítica da China na Ásia, África e Europa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual erro comum ao interpretar mapas de alianças ou bases militares?",
+          "back": "Tratar o mapa como representação neutra e completa, ignorando data, autoria, contexto e a seletividade das informações exibidas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como a soberania de um Estado se relaciona com tratados internacionais?",
+          "back": "A soberania convive com tratados e organismos que os Estados aceitam voluntariamente para coordenar problemas comuns, sem anular a autonomia estatal.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/coesao-e-progressao": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "coesao-e-progressao",
+      "updatedAt": "2026-12-07T13:55:30.472Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre coesão e coerência na Competência 4 do ENEM?",
+          "back": "Coesão é a costura linguística na superfície do texto, usando conectivos, pronomes, sinônimos e elipses para ligar frases e parágrafos. Coerência é a lógica interna de sentido, ausência de contradições e progressão temática entre tese, argumentos e conclusão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os dois níveis obrigatórios da Competência 4 no ENEM para garantir 200 pontos?",
+          "back": "Coesão intraparágrafo, dentro de cada parágrafo, e coesão interparágrafo, entre parágrafos, com operadores argumentativos iniciando pelo menos dois parágrafos após a introdução, idealmente em D1, D2 e conclusão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quando usar onde e quando usar em que ou na qual na norma padrão?",
+          "back": "Onde retoma exclusivamente lugar físico. Para ideias, tempo ou situações abstratas, use em que ou na qual. Exemplo errado: Na sociedade onde vivemos. Correto: Na sociedade em que vivemos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual demonstrativo usar na retomada anafórica de algo já dito no texto?",
+          "back": "Use esse, essa ou isso para retomar o que acabou de ser dito, como em Nesse sentido ou Dessa forma. Reserve este, esta e isto para anunciar o que ainda será dito, cátáfora, ou contrastar o elemento mais próximo em enumeração de dois termos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que a expressão o mesmo como pronome pessoal é condenada na norma culta?",
+          "back": "Em O governo criou a lei, mas o mesmo não fiscalizou, o mesmo funciona como pronome pessoal, construção rejeitada. Substitua por elipse, mas não a fiscalizou, ou por pronome ou sinônimo, mas o Estado não a fiscalizou.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza a progressão linear simples na progressão temática?",
+          "back": "O rema, informação nova de uma enunciação, é retomado como tema da enunciação seguinte, formando cadeia temática contínua e fazendo o texto avançar por saltos sucessivos de sentido sem retornar repetidamente ao mesmo ponto de partida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as cinco categorias de coesão de Halliday e Hasan?",
+          "back": "Coesão referencial, substitutiva, elíptica, conjuntiva e léxica. Permitem retomar elementos, evitar repetições, omitir termos recuperáveis, conectar orações e organizar campos de sentido no texto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre anáfora e cátáfora na referência endopófora?",
+          "back": "Anáfora remete a termo já mencionado anteriormente, como Ela simplificará a arrecadação retomando a reforma tributária. Cátáfora antecipa termo que será mencionado adiante, criando expectativa e coesão prospectiva no texto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é estagnação temática controlada e quando ela se torna erro?",
+          "back": "É a retomada deliberada do mesmo tema para enfatizar ideia ou fazer transição. Torna-se regressão temática não justificada quando o texto para de avançar, repete informações sem acrescentar novidade e prejudica a progressão argumentativa exigida nas bancas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como evitar repetição viciosa usando substituição nominal e verbal?",
+          "back": "Use um, outro, mesmo, tal ou substitua predicados por elipse ou sinônimo. Exemplo: O governo anunciou medidas. Tal iniciativa exige fiscalização. Evite o mesmo como pronome pessoal e mantenha a função sintática do termo substituído.",
+          "tag": "Fórmula"
         }
       ]
     }
