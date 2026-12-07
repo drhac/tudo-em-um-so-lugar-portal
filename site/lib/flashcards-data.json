@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:40:40.014Z",
+  "updatedAt": "2026-12-07T09:54:49.993Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -1699,6 +1699,124 @@
           "front": "Por que o treinamento de força é importante para idosos, não apenas fisiculturistas?",
           "back": "Preserva massa muscular, densidade óssea prevenindo osteoporose, estabilidade articular e autonomia funcional, reduzindo risco de quedas e perda de independência na terceira idade.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "naturezas/biologia/origem-da-vida-e-classificacao": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "origem-da-vida-e-classificacao",
+      "updatedAt": "2026-12-07T09:55:17.704Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre origem da vida e evolução biológica?",
+          "back": "Origem da vida investiga como sistemas não vivos geraram os primeiros seres capazes de se reproduzir; evolução explica mudanças em populações de seres vivos já existentes. A teoria evolutiva não explica o surgimento inicial da vida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O experimento de Miller-Urey produziu aminoácidos, mas não criou vida. O que isso demonstra e o que não demonstra?",
+          "back": "Demonstra que moléculas orgânicas podem surgir abioticamente a partir de compostos inorgânicos sob certas condições. Não cria seres vivos nem compõe a atmosfera primitiva exata da Terra.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que o grupo Protista exige cuidado na classificação moderna?",
+          "back": "Protista é um grupo de conveniência, parafilético, que reúne eucariontes unicelulares diversos sem ancestral comum exclusivo. Não reflete relações filogenéticas reais e foi abandonado em sistemas modernos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a base molecular usada por Carl Woese para propor o sistema de três domínios?",
+          "back": "Woese comparou sequências do RNA ribossômico 16S, molécula conservada em todos os seres vivos, e demonstrou que Bactérias e Arqueias são linhagens distintas e profundas, justificando a categoria domínio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são sinapomorfias derivadas na cladística de Willi Hennig?",
+          "back": "São caracteres compartilhados por dois ou mais táxons e herdados de seu ancestral comum mais recente, usados para definir clados monofiléticos. Diferenciam-se de sinapomorfias ancestrais (simplesiomorfias).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre cladograma, filograma e dendrograma?",
+          "back": "Cladograma mostra apenas relações de parentesco (topologia). Filograma adiciona comprimento de ramo proporcional à mudança evolutiva. Dendrograma é termo geral para árvores de agrupamento, nem sempre filogenéticas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que grupos parafiléticos e polifiléticos são rejeitados na sistemática filogenética?",
+          "back": "Parafiléticos excluem alguns descendentes do ancestral comum; polifiléticos agrupam táxons sem ancestral comum imediato. A cladística aceita apenas clados monofiléticos, com ancestral e todos os descendentes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são as principais características distintivas de Archaea em relação a Bacteria?",
+          "back": "Archaea possuem lipídios de membrana com éteres e ligações isoprenoides, parede celular sem peptidoglicano e maquinário de transcrição/translação mais semelhante a Eukarya. Muitos são extremófilos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o papel da endossimbiose na origem das organelas eucariontes?",
+          "back": "Mitocôndrias e cloroplastos originaram-se de procariontes englobados por uma célula hospedeira. Possuem DNA próprio, ribossomos 70S e se dividem por binária, evidenciando origem simbiótica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que vírus, viroides e prions não são classificados nos três domínios da vida?",
+          "back": "Não possuem estrutura celular, metabolismo próprio nem capacidade de reprodução independente. São partículas infecciosas que dependem de células hospedeiras, ficando fora da classificação celular de Woese.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/redacao/treino-cronometrado": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "treino-cronometrado",
+      "updatedAt": "2026-12-07T09:54:49.993Z",
+      "cards": [
+        {
+          "front": "No ENEM, qual o tempo ideal total para a redação completa, da leitura da proposta à transcrição final, sem comprometer as questões objetivas?",
+          "back": "Entre 1h10 e 1h30. Mais de 2 horas compromete Linguagens e Humanas; menos de 35 minutos sem planejamento gera lacunas na C3 e desvios na C1.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro de quem escreve direto no rascunho sem fazer o projeto de texto (esqueleto em tópicos)?",
+          "back": "Parece economizar 10 minutos, mas faz o candidato travar no meio do D2, fugir do recorte e perder 25 minutos reescrevendo tudo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que passar a limpo nos últimos 8 minutos da prova é arriscado na redação do ENEM?",
+          "back": "Gera letra ilegível, omissão de acentos e palavras, estouro de margem e conclusão incompleta, podendo perder 120 a 200 pontos na C5.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual procedimento correto se o candidato errar uma palavra na folha definitiva do ENEM?",
+          "back": "Passe um risco fino horizontal sobre a palavra e escreva a forma correta ao lado. Corretivo é proibido; não use parênteses nem rabiscos escuros.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a frequência mínima recomendada de redação cronometrada por semana e em que condições deve ser feita?",
+          "back": "Pelo menos 1 redação cronometrada por semana, em folha pautada de 30 linhas, com caneta preta, sem cronômetro em casa e sem acesso à internet.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três componentes da carga cognitiva na redação cronometrada segundo a Teoria da Carga Cognitiva?",
+          "back": "Carga intrínseca (complexidade da proposta), carga extrínseca (contexto da prova: cronômetro, sala, folha) e carga germane (esforço para construir o esquema mental do texto).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as três fases do ciclo metacognitivo aplicado à redação cronometrada?",
+          "back": "Planejamento prévio à escrita, monitoramento contínuo durante a produção e avaliação posterior ao rascunho ou à versão final.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre prática espaçada e prática massificada na aquisição de fluência em redação cronometrada?",
+          "back": "Prática espaçada distribui os treinos ao longo do tempo e consolida a fluência; prática massificada concentra o estudo em poucas sessões e é menos eficaz para retenção a longo prazo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a distribuição sugerida de linhas para os 4 parágrafos da redação do ENEM no rascunho?",
+          "back": "6 linhas na introdução, 8 no primeiro parágrafo de desenvolvimento, 8 no segundo e 6 na conclusão, totalizando 28 linhas dentro do limite de 30.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que o candidato deve fazer nos primeiros 10 minutos da prova de redação?",
+          "back": "Ler e decodificar a proposta, sublinhar os 4 núcleos da frase-tema, ler os textos motivadores e anotar ideias-chave nas margens.",
+          "tag": "Fórmula"
         }
       ]
     }

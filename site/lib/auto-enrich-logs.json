@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T09:40:40.014Z",
+  "lastRunAt": "2026-12-07T09:54:49.993Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8991,6 +8991,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T09:40:40.014Z"
+    },
+    {
+      "id": "biology-content/origem-da-vida-e-classificacao-p3-2026-12-07T09:55:17.704Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "origem-da-vida-e-classificacao",
+      "href": "/naturezas/biologia/origem-da-vida-e-classificacao/",
+      "beforeChars": 57067,
+      "addedChars": -8,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T09:55:17.704Z"
+    },
+    {
+      "id": "redacao-content/treino-cronometrado-p3-2026-12-07T09:54:49.993Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "treino-cronometrado",
+      "href": "/outros/redacao/treino-cronometrado/",
+      "beforeChars": 52373,
+      "addedChars": 1,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T09:54:49.993Z"
     }
   ]
 }

@@ -347,9 +347,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T09:40:40.014Z"
+    },
+    "biology-content/origem-da-vida-e-classificacao": {
+      "subject": "Biologia",
+      "slug": "origem-da-vida-e-classificacao",
+      "deckKey": "naturezas/biologia/origem-da-vida-e-classificacao",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -8,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T09:55:17.704Z"
+    },
+    "redacao-content/treino-cronometrado": {
+      "subject": "Redação",
+      "slug": "treino-cronometrado",
+      "deckKey": "outros/redacao/treino-cronometrado",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T09:54:49.993Z"
     }
   },
-  "lastRunAt": "2026-12-07T09:40:40.014Z",
+  "lastRunAt": "2026-12-07T09:54:49.993Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
