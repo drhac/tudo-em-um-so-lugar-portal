@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:39:59.574Z",
+  "updatedAt": "2026-12-07T15:54:54.647Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -4501,6 +4501,124 @@
           "front": "Qual técnica de paronomásia satiriza a sociedade de consumo na poesia concreta?",
           "back": "O trocadilho visual de Décio Pignatari entre Beba Coca-Cola e babe cola / cloaca, expondo o consumo alienado.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/geografia/urbanizacao": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "urbanizacao",
+      "updatedAt": "2026-12-07T15:52:15.788Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre urbanização e crescimento urbano segundo o Censo 2022 do Brasil?",
+          "back": "Urbanização é o aumento da proporção da população vivendo em áreas urbanas, enquanto crescimento urbano é apenas o aumento populacional da cidade. O Brasil teve 87,41% de população urbana em 2022, mas uma cidade pode crescer sem alterar esse percentual nacional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que os percentuais de urbanização do Censo 2022 brasileiro não são comparáveis automaticamente aos da ONU?",
+          "back": "Porque o Brasil usa critério censitário próprio e a ONU adota categorias harmonizadas para comparação internacional, gerando metodologias e percentuais distintos para o mesmo fenômeno.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que caracteriza a macrocefalia urbana em um estado ou país?",
+          "back": "É a concentração desproporcional de funções políticas, econômicas, culturais e de serviços em uma única cidade, geralmente a capital ou maior metrópole, enquanto cidades menores permanecem dependentes dela para acessar hospitais, universidades e órgãos públicos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual cidade exemplifica a macrocefalia estadual no Paraná segundo a aula?",
+          "back": "Curitiba, que concentra a maior parte dos serviços especializados, universidades públicas, hospitais de alta complexidade e órgãos do governo estadual, enquanto cidades menores do interior dependem dela para questões mais complexas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os problemas gerados pela macrocefalia urbana na cidade superconcentrada e nas cidades do interior?",
+          "back": "Na cidade superconcentrada: superlotação, trânsito intenso, poluição e valorização imobiliária excessiva. No interior: falta de investimentos e fuga de cérebros, com dependência da metrópole para serviços complexos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é favelização no contexto da urbanização acelerada brasileira?",
+          "back": "É o crescimento informal de assentamentos precários decorrente da urbanização acelerada sem oferta suficiente de habitação e serviços, ampliando desigualdades e segregação no espaço urbano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao confundir segregação socioespacial com simples desigualdade de renda?",
+          "back": "Segregação socioespacial não é apenas diferença de renda, mas a separação física no espaço urbano entre bairros ricos e pobres, produzida por acesso desigual à moradia, serviços e infraestrutura, reforçando exclusão territorial.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como a gentrificação difere de uma simples renovação urbana positiva?",
+          "back": "Gentrificação é a renovação urbana que valoriza o solo e atrai população de renda mais alta, expulsando moradores originais por aumento de aluguéis e custo de vida, transformando áreas populares em espaços elitizados.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o mecanismo central da especulação imobiliária no solo urbano?",
+          "back": "Consiste em reter ou adquirir terrenos e imóveis esperando sua valorização por fatores como localização e obras públicas, lucrando com a diferença de preço sem necessariamente produzir ou usar o imóvel.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a relação entre mobilidade urbana e qualidade de vida nas metrópoles brasileiras?",
+          "back": "Mobilidade urbana envolve deslocamentos e trânsito; sistemas ineficientes geram longos tempos de deslocamento, estresse, poluição e redução do tempo de lazer, impactando diretamente a qualidade de vida da população.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/literatura/parnasianismo-e-simbolismo": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "parnasianismo-e-simbolismo",
+      "updatedAt": "2026-12-07T15:54:54.647Z",
+      "cards": [
+        {
+          "front": "Qual é o lema estético do Parnasianismo e quem o sintetizou?",
+          "back": "Arte pela arte, lema de Théophile Gautier. O poeta deve ser ourives da palavra, priorizando a forma perfeita e a impessoalidade, desvinculada de compromissos morais ou sociais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três poetas da Tríade Parnasiana brasileira?",
+          "back": "Olavo Bilac, Raimundo Correia e Alberto de Oliveira. São os principais expoentes do Parnasianismo no Brasil, marcados pelo rigor formal e objetividade descritiva.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a chave de ouro no soneto parnasiano?",
+          "back": "Último verso do soneto, de grande impacto sintético e sonoro, que fecha o poema com precisão métrica e efeito sonoro marcante, típico do rigor formal parnasiano.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual métrica é preferida no Parnasianismo e quantas sílabas poéticas tem o alexandrino?",
+          "back": "Decassílabos e alexandrinos. O alexandrino tem 12 sílabas poéticas, com pausa obrigatória na sexta sílaba, favorecendo a arquitetura clássica do verso.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a principal diferença entre Parnasianismo e Simbolismo quanto à forma?",
+          "back": "Não é a ausência de forma: ambos usam sonetos. O Simbolismo se diferencia pela atmosfera sugestiva, mística e musical, enquanto o Parnasianismo preza a objetividade descritiva.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais duas figuras de linguagem aparecem em Vozes veladas, veludosas vozes de Cruz e Sousa?",
+          "back": "Aliteração (repetição do fonema /v/) e sinestesia (fusão de audição em vozes com tato em veludosas), típicas da sugestão sensorial simbolista.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual autor brasileiro é marco inicial do Parnasianismo no país e com qual obra?",
+          "back": "Teófilo Dias, com Fanfarras (1882), considerada o marco inicial do Parnasianismo brasileiro, antecipando a preocupação com a forma perfeita.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual poeta simbolista escreveu Vida obscura e Acrobata da dor?",
+          "back": "Cruz e Sousa. Seus poemas dialogam com o sofrimento e a exclusão racial do Brasil pós-1888, não sendo mera fuga da realidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o papel de Baudelaire entre Parnasianismo e Simbolismo?",
+          "back": "Ponte entre os movimentos: mantém o cuidado métrico parnasiano, mas explora o irracional, o mórbido e o onírico em As Flores do Mal (1857).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro comum ao avaliar Olavo Bilac?",
+          "back": "Reduzi-lo a frieza impessoal. Poemas como In Extremis e Nel mezzo del camin mostram paixão, erotismo e angústia diante do tempo, contrariando a imagem de frio intelectual.",
+          "tag": "Pegadinha"
         }
       ]
     }

@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T15:39:59.574Z",
+  "lastRunAt": "2026-12-07T15:54:54.647Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9807,6 +9807,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T15:39:59.574Z"
+    },
+    {
+      "id": "geography-content/urbanizacao-p3-2026-12-07T15:52:15.788Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "urbanizacao",
+      "href": "/humanas/geografia/urbanizacao/",
+      "beforeChars": 18610,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T15:52:15.788Z"
+    },
+    {
+      "id": "literature-content/parnasianismo-e-simbolismo-p3-2026-12-07T15:54:54.647Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "parnasianismo-e-simbolismo",
+      "href": "/outros/literatura/parnasianismo-e-simbolismo/",
+      "beforeChars": 45716,
+      "addedChars": -3,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T15:54:54.647Z"
     }
   ]
 }

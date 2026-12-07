@@ -923,9 +923,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T15:39:59.574Z"
+    },
+    "geography-content/urbanizacao": {
+      "subject": "Geografia",
+      "slug": "urbanizacao",
+      "deckKey": "humanas/geografia/urbanizacao",
+      "pagesChecked": 1,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T15:52:15.788Z"
+    },
+    "literature-content/parnasianismo-e-simbolismo": {
+      "subject": "Literatura",
+      "slug": "parnasianismo-e-simbolismo",
+      "deckKey": "outros/literatura/parnasianismo-e-simbolismo",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -3,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T15:54:54.647Z"
     }
   },
-  "lastRunAt": "2026-12-07T15:39:59.574Z",
+  "lastRunAt": "2026-12-07T15:54:54.647Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
