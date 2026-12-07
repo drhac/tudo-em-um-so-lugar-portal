@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:54:56.897Z",
+  "updatedAt": "2026-12-07T17:10:05.774Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5032,6 +5032,124 @@
           "front": "Qual é o papel dos saraus de periferia na literatura contemporânea?",
           "back": "Espaços de circulação de poesia oral e escrita a partir dos anos 1990 e 2000 que desafiam o monopólio das grandes editoras sobre o reconhecimento literário.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/america-pre-colombiana": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "america-pre-colombiana",
+      "updatedAt": "2026-12-07T17:10:12.774Z",
+      "cards": [
+        {
+          "front": "Qual o erro de interpretar o termo pré-colombiano como uma divisão histórica neutra dos povos americanos?",
+          "back": "É um termo prático e eurocêntrico que organiza a história americana a partir da chegada de Colombo, ignorando que as sociedades americanas tiveram desenvolvimentos próprios por milhares de anos antes de 1492.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o colapso das cidades maias das terras baixas no século IX não significa o desaparecimento dos maias?",
+          "back": "Porque cidades do norte e comunidades maias continuaram existindo após o século IX, e descendentes dos maias vivem atualmente em vários países da América Central.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual era a função política da Tríplice Aliança formada pelos mexicas?",
+          "back": "Era uma aliança política e militar entre Tenochtitlan, Texcoco e Tlacopan que permitiu aos mexicas expandir seu domínio sobre outros povos da Mesoamérica, formando a base do Império Asteca.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a principal diferença entre o quipu inca e os sistemas de escrita europeus da mesma época?",
+          "back": "O quipu era um sistema de cordões e nós usado para registrar informações numéricas e administrativas, não sendo um alfabeto escrito capaz de registrar linguagem falada como os sistemas europeus.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o fator interno que enfraqueceu o Império Inca antes da chegada de Francisco Pizarro em 1532?",
+          "back": "A guerra de sucessão entre Atahualpa e Huáscar dividiu o império e enfraqueceu sua estrutura política, facilitando a conquista espanhola.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os cinco haplogrupos fundadores principais do DNA mitocondrial indígena americano?",
+          "back": "Os haplogrupos A, B, C, D e X são os cinco principais identificados na arqueogenética das populações indígenas americanas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual rota de povoamento da América é associada a recursos marinhos ao longo da costa do Pacífico?",
+          "back": "A rota kelp highway propõe a migração humana ao longo da costa do Pacífico, utilizando ecossistemas de florestas de algas como fonte de sustento e navegação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual sítio pré-Clovis no Chile desafiou a datação de 13 mil anos atrás para o povoamento americano?",
+          "back": "Monte Verde, no sul do Chile, apresentou evidências de ocupação humana anteriores à cultura Clovis, contribuindo para revisar a data do povoamento original da América.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre os calendários maias Tzolk'in e Haab'?",
+          "back": "O Tzolk'in é um calendário ritual de 260 dias, enquanto o Haab' é um calendário solar de 365 dias usado para atividades agrícolas e civis.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a importância de Caral-Supe para a cronologia das civilizações andinas?",
+          "back": "Datações por carbono-14 situam Caral entre aproximadamente 3000 e 2600 a.C., tornando-o um dos mais antigos centros urbanos das Américas e referência para o período Arcaico Tardio.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "outros/literatura/literatura-afro-brasileira-e-indigena": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "literatura-afro-brasileira-e-indigena",
+      "updatedAt": "2026-12-07T17:10:05.774Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre literatura indianista e literatura indígena segundo as Leis 10.639/2003 e 11.645/2008?",
+          "back": "Literatura indianista é escrita por autores não indígenas que idealizam o índio a serviço do projeto nacional. Literatura indígena é produzida por autores pertencentes a povos indígenas, com autoria, lugar de enunciação próprio e memória ancestral.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o marco legal que tornou obrigatório o estudo da história e cultura afro-brasileira e indígena no ensino fundamental e médio?",
+          "back": "Lei nº 10.639/2003, ampliada pela Lei nº 11.645/2008, que incluiu explicitamente a cultura indígena no currículo escolar obrigatório.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é escrevivência, segundo Conceição Evaristo, e por que não deve ser reduzida a diário pessoal?",
+          "back": "É ficção literária enraizada na experiência histórica coletiva negra, que une escrita e vivência. Não é mero relato íntimo, mas produção estética com memória coletiva e crítica social.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual autor afro-brasileiro escreveu Úrsula (1859), considerado primeiro romance abolicionista brasileiro por uma mulher negra?",
+          "back": "Maria Firmina dos Reis. A obra dá humanidade e memória africana aos escravizados, rompendo com a visão branca do indianismo romântico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que Quarto de despejo, de Carolina Maria de Jesus, não deve ser tratado apenas como documento sociológico mal escrito?",
+          "back": "A crítica contemporânea reconhece seu alto domínio retórico, metáforas precisas e tensão consciente entre oralidade e norma culta, além do relato direto da favela.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais autores integram os Cadernos Negros, antologia organizada pelo Quilombhoje desde 1978?",
+          "back": "Cuti, Oliveira Silveira, Miriam Alves e outros autores negros que afirmam a escrita negra como produção contínua e não como exceção momentânea.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento poético afro-brasileiro dos anos 1930 está ligado à cultura popular e ao terreiro, fundado por Solano Trindade?",
+          "back": "Poesia negra de engajamento social, que articula escrita literária com a cultura popular negra e os espaços de sociabilidade afro-brasileira.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais autores indígenas contemporâneos são exemplos de sujeitos da própria enunciação na literatura brasileira?",
+          "back": "Eliane Potiguara, Daniel Munduruku, Ailton Krenak, Márcia Wayna Kambeba, Kaká Werá e Julie Dorrico, que escrevem a partir de suas próprias identidades e territórios.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual autor afro-brasileiro simbolista introduziu melancolia e crítica social no Parnasianismo a partir da experiência negra?",
+          "back": "Cruz e Sousa, poeta negro que trouxe ao simbolismo brasileiro uma perspectiva marcada pela experiência racial e pela crítica às desigualdades sociais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o risco de confundir literatura afro-brasileira com literatura africana de língua portuguesa?",
+          "back": "São tradições distintas: a afro-brasileira nasce no Brasil com autores como Maria Firmina dos Reis e Lima Barreto; a africana de língua portuguesa inclui autores como Mia Couto, Paulina Chiziane e Pepetela, com contextos históricos e geográficos próprios.",
+          "tag": "Pegadinha"
         }
       ]
     }
