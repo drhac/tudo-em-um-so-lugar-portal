@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import katex from "katex";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import {
   ArrowLeft,
@@ -17,6 +16,7 @@ import {
   Circle,
   Clock,
   Compass,
+  FlaskConical,
   ListTree,
   Search,
   Sparkles,
@@ -29,13 +29,22 @@ import {
   TOTAL_CATALOG_LESSONS,
   type CatalogLessonItem,
 } from "@/lib/catalog-index";
+import { renderFormulaKatex, splitFormulaAndNote } from "@/lib/katex-formula";
 import { recordVisitedLesson, useStudyProgress } from "@/lib/study-progress";
+import {
+  InlineConceptVisual,
+  matchContextualVisual,
+  type InlineVisualId,
+} from "./inline-visuals";
 import { LessonFlashcards } from "./lesson-flashcards";
 import { triggerSparkBurst } from "./spark-burst";
 
 type LessonReaderProps = {
   pages: readonly string[];
   credits: string;
+  subjectSlug?: string;
+  topicSlug?: string;
+  visualLab?: ReactNode;
   nextTopic?: { href: string; title: string };
   previousTopic?: { href: string; title: string };
 };
@@ -162,89 +171,17 @@ function getSubtopics(pages: readonly string[]): LessonSubtopic[] {
   });
 }
 
-function tryRenderFormulaKatex(rawExpr: string): string | null {
-  const expr = rawExpr.trim();
-  if (!expr || expr.length > 150) return null;
-  // Evita converter frases longas em português (ex.: "Fórmula: energia igual a massa vezes...")
-  const ptProseWords = expr.match(/\b[a-záéíóúâêôãõç]{5,}\b/gi) || [];
-  if (ptProseWords.length >= 4) return null;
-  if (!/[=→⇌^_√πΔλθ±×·÷≤≥≠≈∞/]/.test(expr)) return null;
-
-  let latex = expr
-    .replace(/\*\*/g, "")
-    .replace(/\.$/, "")
-    .replace(/−/g, "-")
-    .replace(/;\s+/g, " \\quad ")
-    .replace(/√\(([^)]+)\)/g, "\\sqrt{$1}")
-    .replace(/√([A-Za-z0-9]+)/g, "\\sqrt{$1}")
-    .replace(/([A-Za-z0-9)\]])²/g, "$1^{2}")
-    .replace(/([A-Za-z0-9)\]])³/g, "$1^{3}")
-    .replace(/([A-Za-z0-9)\]])⁴/g, "$1^{4}")
-    .replace(/⁻¹/g, "^{-1}")
-    .replace(/₀/g, "_{0}")
-    .replace(/₁/g, "_{1}")
-    .replace(/₂/g, "_{2}")
-    .replace(/₃/g, "_{3}")
-    .replace(/₄/g, "_{4}")
-    .replace(/₅/g, "_{5}")
-    .replace(/₆/g, "_{6}")
-    .replace(/₇/g, "_{7}")
-    .replace(/₈/g, "_{8}")
-    .replace(/₉/g, "_{9}")
-    .replace(/([A-Za-zΔλρφτ])_([A-Za-z0-9]+)/g, "$1_{$2}")
-    .replace(/\^([0-9n-]+)/g, "^{$1}")
-    .replace(/⇌/g, " \\rightleftharpoons ")
-    .replace(/→/g, " \\rightarrow ")
-    .replace(/π/g, "\\pi ")
-    .replace(/Δ/g, "\\Delta ")
-    .replace(/λ/g, "\\lambda ")
-    .replace(/ω/g, "\\omega ")
-    .replace(/θ/g, "\\theta ")
-    .replace(/α/g, "\\alpha ")
-    .replace(/β/g, "\\beta ")
-    .replace(/γ/g, "\\gamma ")
-    .replace(/μ/g, "\\mu ")
-    .replace(/ρ/g, "\\rho ")
-    .replace(/τ/g, "\\tau ")
-    .replace(/σ/g, "\\sigma ")
-    .replace(/Ω/g, "\\Omega ")
-    .replace(/±/g, " \\pm ")
-    .replace(/×/g, " \\times ")
-    .replace(/·/g, " \\cdot ")
-    .replace(/÷/g, " \\div ")
-    .replace(/≤/g, " \\le ")
-    .replace(/≥/g, " \\ge ")
-    .replace(/≠/g, " \\ne ")
-    .replace(/≈/g, " \\approx ")
-    .replace(/∞/g, "\\infty ");
-
-  // Converte frações simples (ex.: "d / D" ou "ΔS / Δt") quando houver apenas um "/" limpo
-  if ((latex.match(/\//g) || []).length === 1 && !latex.includes("\\frac")) {
-    latex = latex.replace(
-      /([A-Za-z0-9\\_{}^()·+\- ]+?)\s*\/\s*([A-Za-z0-9\\_{}^()·+\- ]+)/,
-      (_, num: string, den: string) => {
-        const eqIdx = num.lastIndexOf("=");
-        if (eqIdx !== -1) {
-          return `${num.slice(0, eqIdx + 1)} \\frac{${num.slice(eqIdx + 1).trim()}}{${den.trim()}}`;
-        }
-        return `\\frac{${num.trim()}}{${den.trim()}}`;
-      },
-    );
-  }
-
-  try {
-    return katex.renderToString(latex, {
-      displayMode: true,
-      throwOnError: false,
-      strict: false,
-      trust: false,
-    });
-  } catch {
-    return null;
-  }
-}
-
-function LessonText({ source, pageIndex }: { source: string; pageIndex?: number }) {
+function LessonText({
+  source,
+  pageIndex,
+  subjectSlug,
+  topicSlug,
+}: {
+  source: string;
+  pageIndex?: number;
+  subjectSlug?: string;
+  topicSlug?: string;
+}) {
   const blocks = source
     .trim()
     .replace(/^(#{1,3} [^\n]+)\n(?!\s*\n)/gm, "$1\n\n")
@@ -253,13 +190,62 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
     .split(/\n\s*\n/);
   let headingIndex = 0;
 
+  // Mapeia cada seção (## / ###) para uma ilustração interativa contextual (inserida logo após o primeiro parágrafo explicativo da seção).
+  const visualAfterBlock = new Map<number, InlineVisualId>();
+  if (pageIndex !== undefined && subjectSlug) {
+    const usedIds = new Set<InlineVisualId>();
+    for (let idx = 0; idx < blocks.length; idx++) {
+      const b = blocks[idx];
+      if (!/^#{2,3} /.test(b)) continue;
+      const headingText = b.replace(/^#{2,3} /, "").trim();
+      const sectionParts: string[] = [];
+      let insertTarget = idx;
+      let foundFirstParagraph = false;
+      for (let j = idx + 1; j < blocks.length; j++) {
+        const nextBlock = blocks[j];
+        if (/^#{1,3} /.test(nextBlock)) break;
+        sectionParts.push(nextBlock);
+        if (
+          !foundFirstParagraph &&
+          !nextBlock.startsWith("Fórmula: ") &&
+          !nextBlock.startsWith("OBRA: ") &&
+          !nextBlock.startsWith("|")
+        ) {
+          insertTarget = j;
+          foundFirstParagraph = true;
+        }
+      }
+      const matched = matchContextualVisual({
+        subjectSlug,
+        topicSlug,
+        headingText,
+        sectionBody: sectionParts.join(" "),
+        usedIds,
+      });
+      if (matched) {
+        visualAfterBlock.set(insertTarget, matched);
+      }
+    }
+  }
+
   return (
     <div className="space-y-5 text-body leading-relaxed text-text-soft">
       {blocks.map((block, i) => {
         const lines = block.split("\n");
+        const contextualVisualId = visualAfterBlock.get(i);
+        const renderWithVisual = (node: ReactNode) =>
+          contextualVisualId ? (
+            <div key={i} className="space-y-5">
+              {node}
+              <InlineConceptVisual id={contextualVisualId} />
+            </div>
+          ) : (
+            node
+          );
+
         if (block.startsWith("OBRA: ")) {
           const [title, ...description] = lines;
-          return (
+          return renderWithVisual(
             <article
               key={i}
               className="rounded-r-xl border-l-[3px] px-5 py-4 transition-colors"
@@ -276,7 +262,7 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
               <p className="mt-2 text-body leading-relaxed text-text-soft">
                 {inline(description.join(" ").replace(/^Resumo:\s*/, ""))}
               </p>
-            </article>
+            </article>,
           );
         }
         if (/^# /.test(block)) return null;
@@ -286,7 +272,7 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
             pageIndex === undefined
               ? undefined
               : subtopicId(pageIndex, headingIndex++);
-          return (
+          return renderWithVisual(
             <h2
               id={id}
               tabIndex={-1}
@@ -302,7 +288,7 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
                 }}
               />
               <span>{inline(title)}</span>
-            </h2>
+            </h2>,
           );
         }
         if (/^### /.test(block)) {
@@ -311,7 +297,7 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
             pageIndex === undefined
               ? undefined
               : subtopicId(pageIndex, headingIndex++);
-          return (
+          return renderWithVisual(
             <h3
               id={id}
               tabIndex={-1}
@@ -319,13 +305,14 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
               className="scroll-mt-28 pt-2 text-h3 text-text focus:outline-none"
             >
               {inline(title)}
-            </h3>
+            </h3>,
           );
         }
         if (block.startsWith("Fórmula: ")) {
           const rawFormula = block.slice(9);
-          const katexHtml = tryRenderFormulaKatex(rawFormula);
-          return (
+          const { expr, note } = splitFormulaAndNote(rawFormula);
+          const katexHtml = renderFormulaKatex(expr);
+          return renderWithVisual(
             <div
               key={i}
               className="relative overflow-x-auto rounded-xl border bg-surface-2 px-5 py-4 text-center text-lg leading-relaxed text-text shadow-card"
@@ -343,9 +330,14 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
                   dangerouslySetInnerHTML={{ __html: katexHtml }}
                 />
               ) : (
-                <div>{inline(rawFormula)}</div>
+                <div className="font-medium text-text">{inline(expr)}</div>
               )}
-            </div>
+              {note ? (
+                <p className="mt-2 border-t border-line/60 pt-2 text-xs leading-relaxed text-text-muted">
+                  {inline(note)}
+                </p>
+              ) : null}
+            </div>,
           );
         }
         if (lines.every((line) => /^\|/.test(line))) {
@@ -357,7 +349,7 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
                 .slice(1, -1)
                 .map((cell) => cell.trim()),
             );
-          return (
+          return renderWithVisual(
             <div
               key={i}
               className="overflow-x-auto rounded-xl border border-line-strong/80 bg-surface shadow-card"
@@ -395,11 +387,11 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
                   ))}
                 </tbody>
               </table>
-            </div>
+            </div>,
           );
         }
         if (lines.every((line) => /^\d+\.\s/.test(line))) {
-          return (
+          return renderWithVisual(
             <ol
               key={i}
               className="list-decimal space-y-2.5 pl-6 marker:font-semibold marker:text-[var(--accent-text)]"
@@ -409,11 +401,11 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
                   {inline(line.replace(/^\d+\.\s/, ""))}
                 </li>
               ))}
-            </ol>
+            </ol>,
           );
         }
         if (lines.every((line) => /^-\s/.test(line))) {
-          return (
+          return renderWithVisual(
             <ul
               key={i}
               className="list-disc space-y-2.5 pl-5 marker:text-[var(--accent-soft)]"
@@ -423,10 +415,10 @@ function LessonText({ source, pageIndex }: { source: string; pageIndex?: number 
                   {inline(line.slice(2))}
                 </li>
               ))}
-            </ul>
+            </ul>,
           );
         }
-        return <p key={i}>{inline(lines.join(" ").replace(/\s+$/, ""))}</p>;
+        return renderWithVisual(<p key={i}>{inline(lines.join(" ").replace(/\s+$/, ""))}</p>);
       })}
     </div>
   );
@@ -683,6 +675,9 @@ function findRelatedLessons(
 export function LessonReader({
   pages,
   credits,
+  subjectSlug,
+  topicSlug,
+  visualLab,
   nextTopic,
   previousTopic,
 }: LessonReaderProps) {
@@ -695,6 +690,7 @@ export function LessonReader({
   const [showDock, setShowDock] = useState(false);
   const [subtopicsOpen, setSubtopicsOpen] = useState(true);
   const [subtopicQuery, setSubtopicQuery] = useState("");
+  const [showLabOnLaterPage, setShowLabOnLaterPage] = useState(false);
   const toastTimer = useRef<number | null>(null);
 
   const readingMinutes = useMemo(() => {
@@ -813,11 +809,11 @@ export function LessonReader({
   const progressPct = Math.round(((page + 1) / Math.max(1, pages.length)) * 100);
 
   return (
-    <section className="mt-8 max-w-[46rem]" aria-labelledby="lesson-title">
+    <section className="mt-8 w-full" aria-labelledby="lesson-title">
       {subtopics.length > 0 && (
         <nav
           aria-labelledby="lesson-subtopics-title"
-          className="mb-7 max-w-[46rem] rounded-xl border border-line-strong/80 bg-surface-2/90 p-4 shadow-card md:p-5"
+          className="mb-7 w-full rounded-xl border border-line-strong/80 bg-surface-2/90 p-4 shadow-card md:p-5"
         >
           <div className="flex items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-2">
@@ -959,6 +955,37 @@ export function LessonReader({
         </nav>
       )}
 
+      {visualLab ? (
+        page === 0 || showLabOnLaterPage ? (
+          <div className="mb-7 w-full space-y-2">
+            {page > 0 ? (
+              <div className="flex justify-end">
+                <button
+                  type="button"
+                  onClick={() => setShowLabOnLaterPage(false)}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface-2 px-3 py-1 text-xs font-medium text-text-muted transition-colors hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+                >
+                  Ocultar laboratório geral <ChevronUp size={13} aria-hidden="true" />
+                </button>
+              </div>
+            ) : null}
+            {visualLab}
+          </div>
+        ) : (
+          <div className="mb-6 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowLabOnLaterPage(true)}
+              className="inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface-2 px-4 py-2 text-xs font-semibold text-[var(--accent-text)] transition-colors hover:bg-surface-3 focus-visible:outline-none focus-visible:shadow-focus"
+            >
+              <FlaskConical size={14} aria-hidden="true" />
+              Reabrir laboratório interativo deste tema
+              <ChevronDown size={13} aria-hidden="true" />
+            </button>
+          </div>
+        )
+      ) : null}
+
       <div className="mb-6 rounded-xl border border-line bg-surface/70 p-4 shadow-hair">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
@@ -1045,7 +1072,12 @@ export function LessonReader({
       </div>
 
       <div key={page} className="lesson-page-enter">
-        <LessonText source={pages[page]} pageIndex={page} />
+        <LessonText
+          source={pages[page]}
+          pageIndex={page}
+          subjectSlug={subjectSlug}
+          topicSlug={topicSlug}
+        />
       </div>
 
       {(() => {

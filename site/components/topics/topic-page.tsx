@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -130,15 +131,59 @@ export async function TopicPage({ slug, topico }: { slug: string; topico: string
   const previousSlug = previousTopicSlug(slug, topico);
   const previousTopic = previousSlug ? getTopicOf(slug, previousSlug) : undefined;
 
+  const ARTWORK_SLUGS = new Set([
+    "elementos-das-artes-visuais",
+    "renascimento-e-barroco",
+    "leitura-de-obras",
+    "arte-brasileira",
+  ]);
+  const CHEMISTRY_LAB_SLUGS = new Set([
+    "estrutura-atomica",
+    "tabela-periodica",
+    "ligacoes-quimicas",
+    "solucoes-e-concentracao",
+    "funcoes-inorganicas",
+  ]);
+  const PHYSICS_LAB_SLUGS = new Set([
+    "cinematica",
+    "circuitos-eletricos",
+    "optica-geometrica",
+    "ondulatoria",
+  ]);
+  const BIOLOGY_LAB_SLUGS = new Set(["celulas-e-organelas", "divisao-celular"]);
+  const GEOGRAPHY_LAB_SLUGS = new Set(["biomas-e-dominios", "cartografia"]);
+
+  let visualLab: ReactNode = null;
+  if (lesson) {
+    if (slug === "artes" && ARTWORK_SLUGS.has(topico)) {
+      visualLab = <ArtworkFigure slug={topico} />;
+    } else if (slug === "estatistica") {
+      visualLab = <StatisticsVisual key={topico} slug={topico} className="w-full" />;
+    } else if (slug === "geometria") {
+      visualLab = <GeometryVisual key={topico} slug={topico} className="w-full" />;
+    } else if (slug === "quimica" && CHEMISTRY_LAB_SLUGS.has(topico)) {
+      visualLab = <ChemistryVisual key={topico} slug={topico} className="w-full" />;
+    } else if (slug === "fisica" && PHYSICS_LAB_SLUGS.has(topico)) {
+      visualLab = <PhysicsVisual key={topico} slug={topico} className="w-full" />;
+    } else if (slug === "biologia" && BIOLOGY_LAB_SLUGS.has(topico)) {
+      visualLab = <BiologyVisual key={topico} slug={topico} className="w-full" />;
+    } else if (slug === "geografia" && GEOGRAPHY_LAB_SLUGS.has(topico)) {
+      visualLab = <GeographyVisual key={topico} slug={topico} className="w-full" />;
+    } else if (slug === "literatura") {
+      visualLab = <LiteratureWorksPanel key={topico} topicSlug={topico} />;
+    }
+  }
+
   return (
     <div data-area={subject.area} className="relative isolate overflow-hidden">
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-80 overflow-hidden">
         <div
-          className="absolute left-1/4 -top-28 h-64 w-96 -translate-x-1/2 rounded-full opacity-20 blur-[100px]"
+          className="absolute left-1/2 -top-28 h-64 w-96 -translate-x-1/2 rounded-full opacity-20 blur-[100px]"
           style={{ backgroundColor: "var(--accent)" }}
         />
       </div>
       <div className="container-page pb-16 pt-8 md:pt-12">
+      <div className="mx-auto w-full max-w-[52rem]">
       <nav aria-label="Você está aqui">
         <ol className="flex flex-wrap items-center gap-1.5 text-xs text-text-muted">
           <li>
@@ -174,7 +219,7 @@ export async function TopicPage({ slug, topico }: { slug: string; topico: string
         </ol>
       </nav>
 
-      <div className="mt-6 max-w-[46rem]">
+      <div className="mt-6 w-full">
         <div className="flex flex-wrap items-center gap-2">
           {topic.year ? (
             <span
@@ -215,33 +260,20 @@ export async function TopicPage({ slug, topico }: { slug: string; topico: string
 
       <SubjectSearch hits={articleSearchIndex(slug)} topics={allTopicsOf(slug)} basePath={`/${subject.area}/${subject.slug}`} subject={subject.name} />
 
-      {slug === "artes" && lesson && <ArtworkFigure slug={topico} />}
-
-      {slug === "estatistica" && lesson && <StatisticsVisual key={topico} slug={topico} className="mt-8 max-w-[46rem]" />}
-
-      {slug === "geometria" && lesson && <GeometryVisual key={topico} slug={topico} className="mt-8 max-w-[46rem]" />}
-
-      {slug === "quimica" && lesson && <ChemistryVisual key={topico} slug={topico} className="mt-8 max-w-[46rem]" />}
-
-      {slug === "fisica" && lesson && <PhysicsVisual key={topico} slug={topico} className="mt-8 max-w-[46rem]" />}
-
-      {slug === "biologia" && lesson && <BiologyVisual key={topico} slug={topico} className="mt-8 max-w-[46rem]" />}
-
-      {slug === "geografia" && lesson && <GeographyVisual key={topico} slug={topico} className="mt-8 max-w-[46rem]" />}
-
-      {slug === "literatura" && lesson && <LiteratureWorksPanel key={topico} topicSlug={topico} />}
-
       {lesson ? (
         <LessonReader
           pages={lessonPages ?? lesson.pages}
           credits={lessonCredits ?? lesson.credits}
+          subjectSlug={slug}
+          topicSlug={topico}
+          visualLab={visualLab}
           previousTopic={previousTopic ? { href: `/${subject.area}/${subject.slug}/${previousTopic.slug}/`, title: previousTopic.name } : undefined}
           nextTopic={followingTopic ? { href: `/${subject.area}/${subject.slug}/${followingTopic.slug}/`, title: followingTopic.name } : undefined}
         />
       ) : (
       <section
         aria-labelledby="conteudo-titulo"
-        className="mt-8 max-w-[46rem] rounded-xl border border-line bg-surface p-6 shadow-card"
+        className="mt-8 w-full rounded-xl border border-line bg-surface p-6 shadow-card"
       >
         <div className="flex items-start gap-3">
           <span
@@ -267,12 +299,12 @@ export async function TopicPage({ slug, topico }: { slug: string; topico: string
       </section>
       )}
 
-      {!lesson && (previousTopic || followingTopic) && <nav aria-label="Navegação entre tópicos" className="mt-6 flex max-w-[46rem] flex-wrap justify-between gap-4">
+      {!lesson && (previousTopic || followingTopic) && <nav aria-label="Navegação entre tópicos" className="mt-6 flex w-full flex-wrap justify-between gap-4">
         {previousTopic && <Link href={`/${subject.area}/${subject.slug}/${previousTopic.slug}/`} className="inline-flex min-h-11 items-center gap-2 rounded-md border border-line-ui px-4 text-sm font-semibold text-text hover:bg-surface-2"><ArrowLeft size={17} aria-hidden="true" /> Tópico anterior: {previousTopic.name}</Link>}
         {followingTopic && <Link href={`/${subject.area}/${subject.slug}/${followingTopic.slug}/`} className="ml-auto inline-flex min-h-11 items-center gap-2 rounded-md bg-text px-4 text-sm font-semibold text-inverse">Próximo tópico: {followingTopic.name} <ArrowUpRight size={17} aria-hidden="true" /></Link>}
       </nav>}
       {related.length > 0 ? (
-        <section aria-labelledby="relacionados-titulo" className="mt-10 max-w-[46rem]">
+        <section aria-labelledby="relacionados-titulo" className="mt-10 w-full">
           <h2 id="relacionados-titulo" className="text-h3 text-text">
             Outros tópicos deste bloco
           </h2>
@@ -320,6 +352,7 @@ export async function TopicPage({ slug, topico }: { slug: string; topico: string
         >
           Voltar ao painel
         </Link>
+      </div>
       </div>
       </div>
     </div>

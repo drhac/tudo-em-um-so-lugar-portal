@@ -19,7 +19,7 @@ export function SubjectSearch({ topics, basePath, subject, hits }: { topics: Sea
     const body = hits.filter((hit) => normalize(`${hit.topicName} ${hit.section} ${hit.text}`).includes(term));
     return [...headings, ...body].slice(0, 30);
   }, [term, topics, hits, basePath]);
-  return <section className="relative mt-6 max-w-[46rem]" aria-label={`Pesquisa em ${subject}`}>
+  return <section className="relative mt-6 w-full" aria-label={`Pesquisa em ${subject}`}>
     <label htmlFor="subject-topic-search" className="mb-2 block text-sm font-semibold text-text">Pesquisar em {subject}</label>
     <input id="subject-topic-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Tópico, nome, obra ou trecho" autoComplete="off" aria-controls="subject-search-results" className="min-h-11 w-full rounded-md border border-line-ui bg-surface px-4 text-text placeholder:text-text-muted focus-visible:outline-none focus-visible:shadow-focus" />
     {term.length >= 2 && <div id="subject-search-results" className="relative z-30 mt-2 rounded-lg border border-line bg-surface p-2 shadow-card" aria-live="polite">

@@ -95,6 +95,7 @@ export default async function HistoryTopicPage({ params }: PageProps) {
         />
       </div>
       <div className="container-page pb-16 pt-8 md:pt-12">
+      <div className="mx-auto w-full max-w-[52rem]">
       <nav aria-label="Você está aqui">
         <ol className="flex flex-wrap items-center gap-1.5 text-xs text-text-muted">
           <li>
@@ -130,7 +131,7 @@ export default async function HistoryTopicPage({ params }: PageProps) {
         </ol>
       </nav>
 
-      <div className="mt-6 max-w-[46rem]">
+      <div className="mt-6 w-full">
         <div className="flex flex-wrap items-center gap-2">
           <span
             className="inline-flex h-6 items-center rounded-full px-2.5 text-xs font-semibold"
@@ -170,14 +171,21 @@ export default async function HistoryTopicPage({ params }: PageProps) {
       <SubjectSearch hits={articleSearchIndex("historia")} topics={allHistoryTopics} basePath="/humanas/historia" subject="História" />
 
       {lesson ? (
-        <LessonReader previousTopic={previousTopic ? { href: `/humanas/historia/${previousTopic.slug}/`, title: previousTopic.name } : undefined} pages={finalPages ?? lesson.pages} credits={finalCredits ?? lesson.credits} nextTopic={followingTopic ? { href: `/humanas/historia/${followingTopic.slug}/`, title: followingTopic.name } : undefined} />
+        <LessonReader
+          subjectSlug="historia"
+          topicSlug={topico}
+          previousTopic={previousTopic ? { href: `/humanas/historia/${previousTopic.slug}/`, title: previousTopic.name } : undefined}
+          pages={finalPages ?? lesson.pages}
+          credits={finalCredits ?? lesson.credits}
+          nextTopic={followingTopic ? { href: `/humanas/historia/${followingTopic.slug}/`, title: followingTopic.name } : undefined}
+        />
       ) : (
-        <section className="mt-8 max-w-[46rem] rounded-xl border border-line bg-surface p-6" aria-labelledby="conteudo-titulo">
+        <section className="mt-8 w-full rounded-xl border border-line bg-surface p-6" aria-labelledby="conteudo-titulo">
           <h2 id="conteudo-titulo" className="text-h3 text-text">Conteúdo em breve</h2>
         </section>
       )}
       {related.length > 0 ? (
-        <section aria-labelledby="relacionados-titulo" className="mt-10 max-w-[46rem]">
+        <section aria-labelledby="relacionados-titulo" className="mt-10 w-full">
           <h2 id="relacionados-titulo" className="text-h3 text-text">
             Outros tópicos deste bloco
           </h2>
@@ -225,6 +233,7 @@ export default async function HistoryTopicPage({ params }: PageProps) {
         >
           Voltar ao painel
         </Link>
+      </div>
       </div>
       </div>
     </div>

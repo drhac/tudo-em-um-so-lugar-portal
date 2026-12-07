@@ -76,7 +76,7 @@ export function LiteratureWorksPanel({ topicSlug }: { topicSlug: string }) {
   return (
     <section
       aria-labelledby="obras-vestibulares-titulo"
-      className="mt-8 max-w-[46rem] rounded-xl border border-line bg-surface p-5 shadow-card md:p-6"
+      className="w-full rounded-xl border border-line bg-surface p-5 shadow-card md:p-6"
     >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex items-start gap-2.5">
