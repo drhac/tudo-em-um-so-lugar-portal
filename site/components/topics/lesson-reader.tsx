@@ -30,12 +30,23 @@ import {
   type CatalogLessonItem,
 } from "@/lib/catalog-index";
 import { renderFormulaKatex, splitFormulaAndNote } from "@/lib/katex-formula";
-import { recordVisitedLesson, useStudyProgress } from "@/lib/study-progress";
+import {
+  readLessonPageProgress,
+  recordPageRead,
+  recordVisitedLesson,
+  recordVisualExplored,
+  useStudyProgress,
+} from "@/lib/study-progress";
 import {
   InlineConceptVisual,
   matchContextualVisual,
   type InlineVisualId,
 } from "./inline-visuals";
+import {
+  LessonQuickSummaryCard,
+  PageIntuitionCheckpoint,
+  type LessonOutlinePill,
+} from "./lesson-dopamine-cards";
 import { LessonFlashcards } from "./lesson-flashcards";
 import { triggerSparkBurst } from "./spark-burst";
 
@@ -324,7 +335,9 @@ function LessonText({
           contextualVisualId ? (
             <div key={i} className="space-y-5">
               {node}
-              <InlineConceptVisual id={contextualVisualId} />
+              <div onClickCapture={() => recordVisualExplored(`inline:${contextualVisualId}`)}>
+                <InlineConceptVisual id={contextualVisualId} />
+              </div>
             </div>
           ) : (
             node
@@ -772,14 +785,16 @@ export function LessonReader({
 }: LessonReaderProps) {
   const pathname = usePathname() ?? "";
   const reduceMotion = useReducedMotion();
-  const { isCompleted, toggle, totalCompleted } = useStudyProgress();
+  const { isCompleted, toggle, totalCompleted, getLessonPageProgress } = useStudyProgress();
   const completed = isCompleted(pathname);
+  const lessonPageProgress = getLessonPageProgress(pathname);
   const [justRewarded, setJustRewarded] = useState(false);
   const [rewardToastOpen, setRewardToastOpen] = useState(false);
   const [showDock, setShowDock] = useState(false);
   const [subtopicsOpen, setSubtopicsOpen] = useState(true);
   const [subtopicQuery, setSubtopicQuery] = useState("");
   const [showLabOnLaterPage, setShowLabOnLaterPage] = useState(false);
+  const [resumePageOffer, setResumePageOffer] = useState<number | null>(null);
   const toastTimer = useRef<number | null>(null);
 
   const readingMinutes = useMemo(() => {
@@ -852,7 +867,24 @@ export function LessonReader({
         hash: decodeURIComponent(window.location.hash.slice(1)),
       });
     }
+
+    if (rawPage === null && rawQ.length < 2 && !window.location.hash && pathname) {
+      const saved = readLessonPageProgress(pathname);
+      if (saved && saved.lastPage > 0 && saved.lastPage < pages.length) {
+        setResumePageOffer(saved.lastPage);
+      } else {
+        setResumePageOffer(null);
+      }
+    } else {
+      setResumePageOffer(null);
+    }
   }, [pages, pathname]);
+
+  // Registra leitura página a página e concede +5 XP na primeira leitura de cada página
+  useEffect(() => {
+    if (!pathname || pages.length === 0) return;
+    recordPageRead(pathname, page, pages.length);
+  }, [pathname, page, pages.length]);
 
   // Rola exatamente até a linha marcada pelo marca-texto quando vindo da busca
   useEffect(() => {
@@ -933,6 +965,7 @@ export function LessonReader({
     const safeNext = Math.max(0, Math.min(pages.length - 1, next));
     setChanged(true);
     setPage(safeNext);
+    setResumePageOffer(null);
     if (window.location.hash) {
       window.history.replaceState(
         window.history.state,
@@ -944,6 +977,24 @@ export function LessonReader({
       behavior: reduceMotion ? "auto" : "smooth",
       block: "start",
     });
+  };
+
+  const jumpToOutlineItem = (item: LessonOutlinePill) => {
+    setChanged(true);
+    setPage(item.page);
+    setResumePageOffer(null);
+    window.requestAnimationFrame(() =>
+      window.requestAnimationFrame(() => {
+        const target = document.getElementById(item.id);
+        if (!target) return;
+        window.history.replaceState(window.history.state, "", "#" + item.id);
+        target.scrollIntoView({
+          behavior: reduceMotion ? "auto" : "smooth",
+          block: "start",
+        });
+        target.focus({ preventScroll: true });
+      }),
+    );
   };
 
   const handleToggleComplete = (event?: React.MouseEvent<HTMLButtonElement>) => {
@@ -1123,7 +1174,9 @@ export function LessonReader({
                 </button>
               </div>
             ) : null}
-            {visualLab}
+            <div onClickCapture={() => { if (pathname) recordVisualExplored(`lab:${pathname}`); }}>
+              {visualLab}
+            </div>
           </div>
         ) : (
           <div className="mb-6 flex justify-center">
@@ -1273,6 +1326,51 @@ export function LessonReader({
         </div>
       ) : null}
 
+      {resumePageOffer !== null && resumePageOffer !== page ? (
+        <div
+          role="status"
+          className="mb-5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[var(--accent)]/40 bg-[var(--accent)]/10 px-4 py-2.5 text-xs text-text shadow-hair"
+        >
+          <span className="inline-flex items-center gap-2">
+            <Sparkles size={14} aria-hidden="true" className="text-[var(--accent-text)]" />
+            <span>
+              Você parou na{" "}
+              <strong className="font-semibold text-[var(--accent-text)]">
+                página {resumePageOffer + 1} de {pages.length}
+              </strong>
+              .
+            </span>
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => navigate(resumePageOffer)}
+              className="inline-flex h-7 items-center gap-1 rounded-md bg-text px-2.5 text-[11px] font-semibold text-inverse transition-colors hover:bg-text/90 focus-visible:outline-none focus-visible:shadow-focus"
+            >
+              Retomar agora <ArrowRight size={12} aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              onClick={() => setResumePageOffer(null)}
+              aria-label="Dispensar aviso de retomada"
+              className="grid h-7 w-7 place-items-center rounded-md text-text-muted hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
+            >
+              <X size={13} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      ) : null}
+
+      {page === 0 ? (
+        <LessonQuickSummaryCard
+          pages={pages}
+          outlinePills={subtopics}
+          readPagesCount={Math.max(1, lessonPageProgress?.readPages.length ?? 1)}
+          readingMinutes={readingMinutes}
+          onJumpToSection={jumpToOutlineItem}
+        />
+      ) : null}
+
       <div key={page} ref={lessonBodyRef} className="lesson-page-enter">
         <LessonText
           source={pages[page]}
@@ -1287,16 +1385,31 @@ export function LessonReader({
         const currentMeta = getCatalogLessonByHref(pathname);
         const cleanKey = pathname.replace(/^\/+|\/+$/g, "");
         if (!cleanKey) return null;
+        const resolvedHref =
+          currentMeta?.href ?? (pathname.endsWith("/") ? pathname : `${pathname}/`);
+        const resolvedSubject = currentMeta?.subjectName ?? "Estudo";
+        const resolvedTitle = currentMeta?.title ?? "Aula atual";
         return (
-          <div className="mt-8">
-            <LessonFlashcards
+          <>
+            <PageIntuitionCheckpoint
               lessonKey={cleanKey}
-              subjectName={currentMeta?.subjectName ?? "Estudo"}
-              topicTitle={currentMeta?.title ?? "Aula atual"}
-              href={currentMeta?.href ?? (pathname.endsWith("/") ? pathname : `${pathname}/`)}
+              subjectName={resolvedSubject}
+              topicTitle={resolvedTitle}
+              href={resolvedHref}
               pages={pages}
+              pageIndex={page}
+              onGoNextPage={page < pages.length - 1 ? () => navigate(page + 1) : undefined}
             />
-          </div>
+            <div className="mt-6">
+              <LessonFlashcards
+                lessonKey={cleanKey}
+                subjectName={resolvedSubject}
+                topicTitle={resolvedTitle}
+                href={resolvedHref}
+                pages={pages}
+              />
+            </div>
+          </>
         );
       })()}
 

@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import { CommandPalette } from "@/components/layout/command-palette";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
+import { StudyRewardToast } from "@/components/layout/study-reward-toast";
 import { SITE_URL } from "@/lib/site";
 import "katex/dist/katex.min.css";
 import "./globals.css";
@@ -116,6 +117,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <Header />
         <CommandPalette />
+        <StudyRewardToast />
         <main id="conteudo" className="flex-1">
           {children}
         </main>

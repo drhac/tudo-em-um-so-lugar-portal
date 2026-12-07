@@ -11,13 +11,19 @@ import {
   BookMarked,
   Box,
   Calculator,
+  CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Compass,
   Dices,
   Flame,
+  Lock,
   PenLine,
   Search,
   Sparkles,
   Target,
+  Trophy,
+  Zap,
 } from "lucide-react";
 
 import {
@@ -27,7 +33,13 @@ import {
   TOTAL_CATALOG_LESSONS,
 } from "@/lib/catalog-index";
 import { areas, totalSubjects, type AreaId } from "@/lib/subjects";
-import { getMasteryRank, useStudyProgress } from "@/lib/study-progress";
+import {
+  getMasteryRank,
+  normalizeStudyPath,
+  setDailyGoalXp,
+  STUDY_ACHIEVEMENTS,
+  useStudyProgress,
+} from "@/lib/study-progress";
 import { openCommandPalette } from "@/components/layout/command-palette";
 
 type HeroTab = "progress" | "roulette" | "highlights";
@@ -120,18 +132,83 @@ const HERO_TABS: { id: HeroTab; label: string }[] = [
 
 export function HeroDashboard() {
   const reduceMotion = useReducedMotion();
-  const { totalCompleted, lastVisited, streak, isCompleted } = useStudyProgress();
+  const {
+    totalCompleted,
+    lastVisited,
+    streak,
+    isCompleted,
+    xpState,
+    unlockedAchievements,
+    pageProgressMap,
+  } = useStudyProgress();
   const [tab, setTab] = useState<HeroTab>("progress");
   const [activeMood, setActiveMood] = useState<AreaId | null>(null);
   const [rouletteArea, setRouletteArea] = useState<AreaId | "todas">("todas");
   const [pickSeed, setPickSeed] = useState(0);
   const [diceSpin, setDiceSpin] = useState(0);
   const [pointer, setPointer] = useState({ x: 50, y: 38, inside: false });
+  const [masteryMapOpen, setMasteryMapOpen] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
 
   const lastLesson = useMemo(
     () => (lastVisited ? getCatalogLessonByHref(lastVisited.href) : undefined),
     [lastVisited],
+  );
+
+  const lastLessonPageInfo = useMemo(() => {
+    if (!lastLesson) return null;
+    const info = pageProgressMap[normalizeStudyPath(lastLesson.href)];
+    if (!info || info.totalPages <= 1) return null;
+    return info;
+  }, [lastLesson, pageProgressMap]);
+
+  const subjectMastery = useMemo(() => {
+    return SUBJECT_CATALOG.filter((s) => s.kind === "lessons").map((subject) => {
+      const total = subject.lessonHrefs.length;
+      let done = 0;
+      let explored = 0;
+      for (const href of subject.lessonHrefs) {
+        if (isCompleted(href)) {
+          done += 1;
+          explored += 1;
+        } else {
+          const prog = pageProgressMap[normalizeStudyPath(href)];
+          if (prog && prog.readPages.length > 0) {
+            explored += 1;
+          }
+        }
+      }
+      // Mostra progresso real: aulas concluídas valem 100%, aulas exploradas parcialmente valem 35%
+      const weightedPct =
+        total > 0
+          ? Math.min(100, Math.round(((done + (explored - done) * 0.35) / total) * 100))
+          : 0;
+      return {
+        slug: subject.slug,
+        name: subject.name,
+        href: subject.href,
+        areaId: subject.areaId,
+        done,
+        explored,
+        total,
+        pct: weightedPct,
+      };
+    });
+  }, [isCompleted, pageProgressMap]);
+
+  const unlockedCount = useMemo(
+    () => STUDY_ACHIEVEMENTS.filter((a) => Boolean(unlockedAchievements[a.id])).length,
+    [unlockedAchievements],
+  );
+
+  const startedSubjectsCount = useMemo(
+    () => subjectMastery.filter((s) => s.explored > 0).length,
+    [subjectMastery],
+  );
+
+  const dailyGoalPct = Math.min(
+    100,
+    Math.round((xpState.dailyXp / Math.max(1, xpState.dailyGoal)) * 100),
   );
 
   const areaStats = useMemo(
@@ -322,6 +399,11 @@ export function HeroDashboard() {
                   <span className="max-w-[22ch] truncate sm:max-w-[28ch]">
                     Retomar: {lastLesson.title}
                   </span>
+                  {lastLessonPageInfo ? (
+                    <span className="rounded-full bg-bg/20 px-2 py-0.5 font-mono text-[11px] tabular-nums">
+                      P.{lastLessonPageInfo.lastPage + 1}/{lastLessonPageInfo.totalPages}
+                    </span>
+                  ) : null}
                   <ArrowRight
                     size={16}
                     aria-hidden="true"
@@ -545,6 +627,59 @@ export function HeroDashboard() {
                             ? `Faltam ${Math.max(1, rank.nextAt - totalCompleted)} aulas para evoluir.`
                             : "Você completou 100% do painel!"}
                       </p>
+                    </div>
+                  </div>
+
+                  {/* Barra de Meta Diária de XP + Conquistas */}
+                  <div className="mt-4 rounded-xl border border-line bg-deep/75 p-3">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-text">
+                        <Zap size={13} aria-hidden="true" className="text-outros" />
+                        Meta diária: {xpState.dailyXp} / {xpState.dailyGoal} XP
+                      </span>
+                      <div className="flex items-center gap-1">
+                        {[30, 50, 100].map((goalOpt) => (
+                          <button
+                            key={goalOpt}
+                            type="button"
+                            onClick={() => setDailyGoalXp(goalOpt)}
+                            aria-pressed={xpState.dailyGoal === goalOpt}
+                            className={`rounded-full px-2 py-0.5 font-mono text-[10px] font-semibold tabular-nums transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
+                              xpState.dailyGoal === goalOpt
+                                ? "border border-outros/50 bg-outros/15 text-[#FDE68A]"
+                                : "border border-line bg-surface-2 text-text-muted hover:text-text"
+                            }`}
+                          >
+                            {goalOpt}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                    <div
+                      role="progressbar"
+                      aria-label="Progresso da meta diária de XP"
+                      aria-valuenow={dailyGoalPct}
+                      aria-valuemin={0}
+                      aria-valuemax={100}
+                      className="mt-2 h-2 w-full overflow-hidden rounded-full bg-surface-3"
+                    >
+                      <div
+                        className="h-full rounded-full bg-gradient-to-r from-outros via-[#FBBF24] to-naturezas transition-[width] duration-300"
+                        style={{
+                          width: `${xpState.dailyXp > 0 ? Math.max(6, dailyGoalPct) : 0}%`,
+                        }}
+                      />
+                    </div>
+                    <div className="mt-1.5 flex items-center justify-between text-[11px] tabular-nums text-text-muted">
+                      <span>{xpState.totalXp.toLocaleString("pt-BR")} XP acumulados</span>
+                      <button
+                        type="button"
+                        onClick={() => setMasteryMapOpen(true)}
+                        className="inline-flex items-center gap-1 font-medium text-[#FDE68A] hover:underline focus-visible:outline-none focus-visible:shadow-focus"
+                      >
+                        <Trophy size={11} aria-hidden="true" />
+                        {unlockedCount}/{STUDY_ACHIEVEMENTS.length} conquistas
+                      </button>
                     </div>
                   </div>
 
@@ -777,6 +912,176 @@ export function HeroDashboard() {
               </div>
             ) : null}
           </div>
+        </div>
+
+        {/* Painel expansível: Mapa de Domínio das 15 Matérias + Conquistas */}
+        <div className="mt-6 overflow-hidden rounded-2xl border border-line-strong bg-surface/85 shadow-hair backdrop-blur-xl">
+          <button
+            type="button"
+            onClick={() => setMasteryMapOpen((prev) => !prev)}
+            aria-expanded={masteryMapOpen}
+            className="flex w-full flex-wrap items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-surface-2/70 focus-visible:outline-none focus-visible:shadow-focus sm:px-5"
+          >
+            <div className="flex flex-wrap items-center gap-2.5">
+              <span
+                aria-hidden="true"
+                className="grid h-7 w-7 place-items-center rounded-lg border border-outros/35 bg-outros/12 text-[#FDE68A]"
+              >
+                <Trophy size={14} />
+              </span>
+              <span className="text-xs font-semibold text-text sm:text-sm">
+                Mapa de Domínio das {subjectMastery.length} Matérias &amp; Conquistas
+              </span>
+              <span className="rounded-full border border-line bg-surface-2 px-2.5 py-0.5 font-mono text-[11px] tabular-nums text-text-soft">
+                {startedSubjectsCount}/{subjectMastery.length} iniciadas · {unlockedCount}/{STUDY_ACHIEVEMENTS.length} conquistas · {xpState.totalXp} XP
+              </span>
+            </div>
+            <span className="inline-flex items-center gap-1 text-xs font-medium text-text-muted">
+              {masteryMapOpen ? (
+                <>
+                  Recolher <ChevronUp size={15} aria-hidden="true" />
+                </>
+              ) : (
+                <>
+                  Ver mapa completo <ChevronDown size={15} aria-hidden="true" />
+                </>
+              )}
+            </span>
+          </button>
+
+          <AnimatePresence initial={false}>
+            {masteryMapOpen ? (
+              <motion.div
+                initial={reduceMotion ? { opacity: 1 } : { opacity: 0, height: 0 }}
+                animate={{ opacity: 1, height: "auto" }}
+                exit={reduceMotion ? { opacity: 0 } : { opacity: 0, height: 0 }}
+                transition={{ duration: 0.2 }}
+                className="overflow-hidden border-t border-line"
+              >
+                <div className="space-y-6 p-4 sm:p-5">
+                  <div>
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <h2 className="text-xs font-semibold uppercase tracking-[0.08em] text-text-soft">
+                        Progresso por matéria (aulas concluídas e páginas exploradas)
+                      </h2>
+                      <span className="text-[11px] text-text-muted">
+                        Clique em qualquer disciplina para estudar
+                      </span>
+                    </div>
+                    <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+                      {subjectMastery.map((item) => {
+                        const st = AREA_STYLES[item.areaId];
+                        return (
+                          <Link
+                            key={item.slug}
+                            href={item.href}
+                            className="group rounded-xl border border-line bg-surface-2/75 p-3 transition-[border-color,background-color,transform] duration-base hover:-translate-y-0.5 hover:border-line-strong hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus"
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="inline-flex min-w-0 items-center gap-1.5 text-xs font-semibold text-text">
+                                <span
+                                  aria-hidden="true"
+                                  className={`h-2 w-2 shrink-0 rounded-full ${st.dotClass}`}
+                                />
+                                <span className="truncate">{item.name}</span>
+                              </span>
+                              <span className="shrink-0 font-mono text-[11px] tabular-nums text-text-muted">
+                                {item.pct}%
+                              </span>
+                            </div>
+                            <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-surface-3">
+                              <div
+                                className="h-full rounded-full transition-[width] duration-300"
+                                style={{
+                                  width: `${item.pct > 0 ? Math.max(8, item.pct) : 0}%`,
+                                  backgroundColor: st.hex,
+                                }}
+                              />
+                            </div>
+                            <p className="mt-1.5 flex items-center justify-between text-[10px] tabular-nums text-text-muted">
+                              <span>
+                                {item.done}/{item.total} concluídas
+                              </span>
+                              {item.explored > item.done ? (
+                                <span style={{ color: st.textHex }}>
+                                  +{item.explored - item.done} em curso
+                                </span>
+                              ) : null}
+                            </p>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  <div className="border-t border-line pt-5">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <h2 className="text-xs font-semibold uppercase tracking-[0.08em] text-text-soft">
+                        Conquistas de Estudo ({unlockedCount}/{STUDY_ACHIEVEMENTS.length})
+                      </h2>
+                      <span className="text-[11px] text-text-muted">
+                        +5 XP por página · +10 XP por intuição · +15 XP por laboratório · +25 XP por aula
+                      </span>
+                    </div>
+                    <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+                      {STUDY_ACHIEVEMENTS.map((ach) => {
+                        const isUnlocked = Boolean(unlockedAchievements[ach.id]);
+                        const st = AREA_STYLES[ach.accent];
+                        return (
+                          <div
+                            key={ach.id}
+                            className={`rounded-xl border p-3 transition-colors ${
+                              isUnlocked
+                                ? "bg-surface-2/90"
+                                : "border-line bg-deep/60 opacity-75"
+                            }`}
+                            style={{
+                              borderColor: isUnlocked
+                                ? `color-mix(in srgb, ${st.hex} 45%, var(--line))`
+                                : undefined,
+                            }}
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span
+                                className={`inline-flex items-center gap-1.5 text-xs font-semibold ${
+                                  isUnlocked ? "text-text" : "text-text-muted"
+                                }`}
+                              >
+                                {isUnlocked ? (
+                                  <CheckCircle2
+                                    size={13}
+                                    aria-hidden="true"
+                                    style={{ color: st.hex }}
+                                  />
+                                ) : (
+                                  <Lock size={12} aria-hidden="true" className="text-text-muted" />
+                                )}
+                                {ach.title}
+                              </span>
+                              <span
+                                className="rounded-full border px-1.5 py-0.5 font-mono text-[10px] font-semibold tabular-nums"
+                                style={{
+                                  borderColor: isUnlocked
+                                    ? `color-mix(in srgb, ${st.hex} 40%, var(--line))`
+                                    : "var(--line)",
+                                  color: isUnlocked ? st.textHex : "var(--text-muted)",
+                                }}
+                              >
+                                +{ach.xpBonus} XP
+                              </span>
+                            </div>
+                            <p className="mt-1 text-[11px] leading-snug text-text-muted">
+                              {ach.description}
+                            </p>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            ) : null}
+          </AnimatePresence>
         </div>
       </div>
     </section>
