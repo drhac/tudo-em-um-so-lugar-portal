@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:24:40.794Z",
+  "updatedAt": "2026-12-07T21:39:58.803Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -6919,6 +6919,124 @@
         {
           "front": "Qual a exigência da Competência III do ENEM na redação?",
           "back": "Selecionar, relacionar, organizar e interpretar informações, fatos, opiniões e argumentos em defesa de um ponto de vista, com projeto de texto estratégico.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/independencia-do-brasil": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "independencia-do-brasil",
+      "updatedAt": "2026-12-07T21:39:47.189Z",
+      "cards": [
+        {
+          "front": "Qual medida de 1808 encerrou na prática o exclusivo colonial brasileiro?",
+          "back": "A abertura dos portos às nações amigas, decretada com a transferência da corte portuguesa para o Rio de Janeiro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em que ano o Brasil foi elevado a Reino Unido a Portugal e Algarves?",
+          "back": "1815, elevando o Brasil ao mesmo status político do reino português dentro da monarquia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a data do Fico e qual seu significado político?",
+          "back": "9 de janeiro de 1822, quando D. Pedro I recusou retornar a Portugal, desafiando as Cortes de Lisboa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o significado do Grito do Ipiranga em 7 de setembro de 1822?",
+          "back": "Proclamação da Independência pelo príncipe regente D. Pedro I, rompendo os vínculos políticos com Portugal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais quatro poderes foram criados pela Constituição de 1824 outorgada por D. Pedro I?",
+          "back": "Executivo, Legislativo, Judiciário e Moderador, este último atribuído ao imperador com ampla capacidade de intervenção.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento republicano e federalista foi reprimido em Pernambuco em 1824?",
+          "back": "A Confederação do Equador, cuja repressão e execuções expuseram a violência da consolidação do Estado imperial.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual província foi o principal teatro de operações terrestres da Guerra da Independência?",
+          "back": "A Bahia, onde Salvador abrigava a maior guarnição portuguesa fora da metrópole e resistiu até 2 de julho de 1823.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quem comandou as forças brasileiras no cerco de Salvador?",
+          "back": "O general Pierre Labatut, oficial francês que havia servido nas tropas napoleônicas e chegou ao Brasil em 1822.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o valor da indenização paga pelo Brasil a Portugal no Tratado de 1825?",
+          "back": "Dois milhões de libras esterlinas, pagas em duas parcelas, como condição para o reconhecimento português da independência.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a imagem de D. Pedro no Ipiranga não deve substituir a análise documental da Independência?",
+          "back": "Porque foi consolidada por representações posteriores e oculta conflitos regionais, grupos sociais e disputas pelo controle das províncias.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/portugues/crase-e-pontuacao": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "crase-e-pontuacao",
+      "updatedAt": "2026-12-07T21:39:58.803Z",
+      "cards": [
+        {
+          "front": "Qual teste operacional confirma a existência de crase em uma frase?",
+          "back": "Substituir o termo feminino por masculino equivalente. Se surgir \"ao(s)\", há crase no feminino. Exemplo: fui à biblioteca (fui ao museu).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em qual caso a crase é obrigatória com topônimo feminino?",
+          "back": "Quando o topônimo feminino é especificado por modificador, admitindo artigo. Exemplo: vou à Curitiba dos pinheirais. Sem modificador: vou a Curitiba.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "A crase ocorre antes de verbos no infinitivo?",
+          "back": "Não. A crase exige preposição \"a\" mais termo com artigo definido feminino. Verbos não admitem artigo. Exemplo: começou a chover, sem crase.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Pronomes pessoais como objeto direto admitem crase?",
+          "back": "Não. Pronomes pessoais rejeitam artigo definido feminino. Exemplo correto: falei a ela, sem crase.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o tratamento da crase com pronomes de tratamento como Vossa Senhoria?",
+          "back": "Rejeitam artigo definido feminino. Usa-se apenas a preposição \"a\", sem crase. Exemplo: encaminhei cópia a Vossa Senhoria.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "É permitido usar vírgula entre sujeito e verbo quando o sujeito é longo?",
+          "back": "Não. Proibição estrutural absoluta: nunca se separa sujeito do verbo por vírgula, independentemente do tamanho do sujeito.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "A vírgula pode separar o verbo de seu objeto direto?",
+          "back": "Não. Proibição estrutural absoluta: não se separa verbo de seus complementos, nem nome de complemento nominal, nem oração substantiva da principal.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quando a vírgula é obrigatória com termos deslocados?",
+          "back": "Quando adjunto adverbial anteposto ou intercalado é longo. Se curto, a vírgula é facultativa, mas recomendável para evitar ambiguidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função das reticências em relação ao ponto final?",
+          "back": "Sinalizam suspensão, hesitação ou omissão sem encerrar definitivamente o período, deixando conclusão implícita ao leitor. Diferem do ponto final, que declara completude.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como se pontua aposto explicativo e vocativo?",
+          "back": "Isolam-se obrigatoriamente por vírgulas (ou travessão/parênteses). Exemplo: Machado de Assis, escritor brasileiro, nasceu no Rio. Alunos, revisem o enunciado.",
           "tag": "Conceito"
         }
       ]

@@ -1415,9 +1415,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T21:24:40.794Z"
+    },
+    "history-content/independencia-do-brasil": {
+      "subject": "História",
+      "slug": "independencia-do-brasil",
+      "deckKey": "humanas/historia/independencia-do-brasil",
+      "pagesChecked": 4,
+      "pagesPolished": 4,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 1880,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T21:39:47.189Z"
+    },
+    "portuguese-content/crase-e-pontuacao": {
+      "subject": "Português",
+      "slug": "crase-e-pontuacao",
+      "deckKey": "outros/portugues/crase-e-pontuacao",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T21:39:58.803Z"
     }
   },
-  "lastRunAt": "2026-12-07T21:24:40.794Z",
+  "lastRunAt": "2026-12-07T21:39:58.803Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
