@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:09:42.439Z",
+  "updatedAt": "2026-12-07T02:24:50.399Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -293,6 +293,114 @@
           "front": "Qual a conduta correta em engasgo de adulto consciente?",
           "back": "Realizar manobra de Heimlich com compressões abdominais até desobstruir a via aérea. Se perder a consciência, iniciar RCP e acionar o SAMU 192.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "naturezas/biologia/celulas-e-organelas": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "celulas-e-organelas",
+      "updatedAt": "2026-12-07T02:24:54.998Z",
+      "cards": [
+        {
+          "front": "Quais são os três postulados da teoria celular e por que vírus não são considerados células?",
+          "back": "Seres vivos são feitos de células; a célula é unidade básica de estrutura e função; células vêm de outras células. Vírus não são células porque não possuem membrana plasmática, citoplasma, ribossomos nem metabolismo próprio, dependendo de células hospedeiras para se replicar.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal diferença estrutural entre procariontes e eucariontes em relação ao material genético?",
+          "back": "Procariontes não possuem núcleo membranoso; seu DNA fica livre no citoplasma em uma região chamada nucleoide. Eucariontes possuem núcleo delimitado por envoltório nuclear duplo com poros, separando o carioplasma do citoplasma.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais estruturas são comuns a toda célula, independentemente de ser procarionte ou eucarionte?",
+          "back": "Toda célula possui membrana plasmática, citoplasma, material genético e ribossomos. Essas estruturas são essenciais para a delimitação celular, suporte ao citosol, armazenamento da informação genética e síntese proteica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre microscopia de luz e eletrônica em termos de resolução e preparação da amostra?",
+          "back": "Microscopia de luz permite observar células inteiras, mas tem resolução limitada, podendo fazer objetos próximos parecerem um só. Microscopia eletrônica revela detalhes menores, mas exige preparação que pode alterar ou matar a amostra, não mostrando a célula viva em funcionamento.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais organelas são de dupla membrana e quais são de membrana simples em eucariontes?",
+          "back": "Dupla membrana: núcleo, mitocôndrias e cloroplastos. Membrana simples: retículo endoplasmático, complexo de Golgi, lisossomos, peroxissomos, vacúolos e vesículas. Essa classificação é importante para entender a biogênese e o tráfico de proteínas entre organelas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a função do retículo endoplasmático rugoso e liso, e para onde são destinadas as proteínas sintetizadas no RER?",
+          "back": "RER possui ribossomos fixos e sintetiza proteínas destinadas à secreção, membrana plasmática ou lisossomos. REL não possui ribossomos e participa da síntese de lipídios, detoxificação e armazenamento de cálcio. As proteínas do RER seguem para o complexo de Golgi via vesículas de transporte.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a principal evidência da teoria endossimbiótica para a origem de mitocôndrias e cloroplastos?",
+          "back": "Mitocôndrias e cloroplastos possuem DNA próprio, ribossomos 70S semelhantes a bactérias, se reproduzem por divisão binária e possuem membranas duplas. Essas características apoiam a teoria de Lynn Margulis de que descendem de bactérias livremente viventes internalizadas por uma célula hospedeira ancestral.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são mitossomos e hidrossomos, e em que tipo de organismo são encontrados?",
+          "back": "São mitocôndrias reduzidas encontradas em eucariontes anaeróbios, como Giardia lamblia e Entamoeba histolytica. Perderam o genoma próprio, a cadeia de transporte de elétrons e a fosforilação oxidativa, realizando apenas funções metabólicas residuais adaptadas à ausência de oxigênio.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que ribossomos, centríolos e citoesqueleto são classificados como organelas não membranosas?",
+          "back": "Não possuem envelope lipídico que delimite um compartimento. Ocorrem tanto em procariontes quanto em eucariontes (exceto centríolos, ausentes em procariontes) e realizam funções como síntese proteica, organização do citoesqueleto e divisão celular sem necessidade de membrana delimitadora.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre organela e organelo, e em qual contexto o termo organelo surgiu?",
+          "back": "Organela é o termo geral para estruturas subcelulares com função específica, derivado de organulum. Organelo surgiu por volta de 1920 para descrever estruturas de propulsão de protozoários, especificamente o complexo motor compreendendo flagelos e seus sistemas de ancoragem.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/educacao-fisica/lutas-e-artes-marciais": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "lutas-e-artes-marciais",
+      "updatedAt": "2026-12-07T02:24:50.399Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre luta e briga segundo o ENEM?",
+          "back": "Luta possui regras claras, ética, arbitragem e finalidade pedagógica ou esportiva. Briga carece de regras, envolve descontrole emocional e intenção de ferir ou humilhar o outro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual princípio técnico explica o nome Judô, criado por Jigoro Kano?",
+          "back": "Máxima eficiência com mínimo esforço. Usa o desequilíbrio e a própria força do oponente para projetá-lo, priorizando técnica sobre força bruta e desenvolvimento moral.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a Capoeira não deve ser reduzida a apenas dança ou apenas luta?",
+          "back": "Por sua hibridez: combina luta, jogo, dança, música, oralidade e resistência histórica afro-brasileira, sendo reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade em 2014.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual luta indígena é praticada no ritual do Kuarup pelos povos do Alto Xingu?",
+          "back": "Huka-huka. É exemplo recorrente em vestibulares sobre diversidade corporal e está vinculado à Lei nº 11.645/2008, que obriga o ensino de história e cultura afro-brasileira e indígena.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o código ético dos samurais e suas virtudes centrais?",
+          "back": "Bushido, o caminho do guerreiro. Articula-se em torno de oito virtudes: retidão, coragem, benevolência, respeito, honestidade, honra, lealdade e autocontrole.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que significam Do e Jutsu nas artes marciais japonesas?",
+          "back": "Jutsu é a técnica ou arte de combater. Do é o caminho ou via de desenvolvimento espiritual e moral. Exemplo: Jiu-jutsu (técnica) versus Judô (caminho suave).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual conceito biomecânico determina a estabilidade estática de um lutador em pé?",
+          "back": "A projeção vertical do centro de massa deve cair dentro da base de suporte. Quanto maior a base e mais baixo o centro de massa, maior a resistência ao tombamento.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual erro pedagógico deve ser evitado ao ensinar lutas na escola?",
+          "back": "Associar o ensino de lutas ao incentivo à violência. Pelo contrário, a prática escolar trabalha autocontrole, disciplina, respeito às regras e prevenção à violência, distinguindo luta de briga.",
+          "tag": "Pegadinha"
         }
       ]
     }

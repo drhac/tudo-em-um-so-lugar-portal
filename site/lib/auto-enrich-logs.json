@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T02:09:42.439Z",
+  "lastRunAt": "2026-12-07T02:24:50.399Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -7883,6 +7883,34 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T02:09:42.439Z"
+    },
+    {
+      "id": "biology-content/celulas-e-organelas-p3-2026-12-07T02:24:54.998Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "celulas-e-organelas",
+      "href": "/naturezas/biologia/celulas-e-organelas/",
+      "beforeChars": 44713,
+      "addedChars": 1,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T02:24:54.998Z"
+    },
+    {
+      "id": "physical-education-content/lutas-e-artes-marciais-p3-2026-12-07T02:24:50.399Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "lutas-e-artes-marciais",
+      "href": "/outros/educacao-fisica/lutas-e-artes-marciais/",
+      "beforeChars": 58894,
+      "addedChars": -13,
+      "pagesPolished": 2,
+      "flashcardsCount": 8,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T02:24:50.399Z"
     }
   ]
 }

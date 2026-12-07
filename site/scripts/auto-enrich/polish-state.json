@@ -59,7 +59,31 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T02:09:42.439Z"
+    },
+    "biology-content/celulas-e-organelas": {
+      "subject": "Biologia",
+      "slug": "celulas-e-organelas",
+      "deckKey": "naturezas/biologia/celulas-e-organelas",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T02:24:54.998Z"
+    },
+    "physical-education-content/lutas-e-artes-marciais": {
+      "subject": "Educação Física",
+      "slug": "lutas-e-artes-marciais",
+      "deckKey": "outros/educacao-fisica/lutas-e-artes-marciais",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -13,
+      "flashcardsCount": 8,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T02:24:50.399Z"
     }
   },
-  "lastRunAt": "2026-12-07T02:09:42.439Z"
+  "lastRunAt": "2026-12-07T02:24:50.399Z"
 }
