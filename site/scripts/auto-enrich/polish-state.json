@@ -1367,9 +1367,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T20:54:30.310Z"
+    },
+    "history-content/imperadores-romanos": {
+      "subject": "História",
+      "slug": "imperadores-romanos",
+      "deckKey": "humanas/historia/imperadores-romanos",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 626,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T21:10:22.975Z"
+    },
+    "portuguese-content/fonologia-e-ortografia": {
+      "subject": "Português",
+      "slug": "fonologia-e-ortografia",
+      "deckKey": "outros/portugues/fonologia-e-ortografia",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T21:09:50.908Z"
     }
   },
-  "lastRunAt": "2026-12-07T20:54:30.310Z",
+  "lastRunAt": "2026-12-07T21:09:50.908Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

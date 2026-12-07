@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T20:54:30.310Z",
+  "lastRunAt": "2026-12-07T21:09:50.908Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10436,6 +10436,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T20:54:30.310Z"
+    },
+    {
+      "id": "history-content/imperadores-romanos-p3-2026-12-07T21:10:22.975Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "imperadores-romanos",
+      "href": "/humanas/historia/imperadores-romanos/",
+      "beforeChars": 61928,
+      "addedChars": 626,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T21:10:22.975Z"
+    },
+    {
+      "id": "portuguese-content/fonologia-e-ortografia-p3-2026-12-07T21:09:50.908Z",
+      "phase": 3,
+      "subject": "Português",
+      "areaId": "outros",
+      "slug": "fonologia-e-ortografia",
+      "href": "/outros/portugues/fonologia-e-ortografia/",
+      "beforeChars": 52003,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T21:09:50.908Z"
     }
   ]
 }

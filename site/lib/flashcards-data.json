@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:54:30.310Z",
+  "updatedAt": "2026-12-07T21:09:50.908Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -6684,6 +6684,124 @@
           "front": "Por que afirmações que usam somente uma função em questões de vestibular costumam ser falsas?",
           "back": "Porque as seis funções coexistem em hierarquia em qualquer texto. A predominância não significa exclusividade, sendo comum a articulação entre função principal e funções auxiliares.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/imperadores-romanos": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "imperadores-romanos",
+      "updatedAt": "2026-12-07T21:10:22.975Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre o Principado e o Dominato quanto à imagem do imperador?",
+          "back": "No Principado o imperador se apresenta como princeps, primeiro entre os senadores, mantendo a ficção republicana. No Dominato assume a postura de dominus, senhor absoluto, com monarquia aberta e cerimonial rígido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual mecanismo de sucessão caracterizou as dinastias Nerva-Antonina entre 96 e 180 d.C.?",
+          "back": "A adoção de adultos maduros e capazes, em vez da transmissão hereditária direta, garantindo estabilidade institucional e escolha por mérito entre Nerva e Marco Aurélio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o significado do Edito de Milão de 313 d.C. para o cristianismo?",
+          "back": "Concedeu tolerância religiosa ao cristianismo, encerrando perseguições e restituindo propriedades, mas não o tornou religião oficial do Estado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual imperador tornou o cristianismo religião oficial do Estado romano?",
+          "back": "Teodósio I, no final do século IV, estabeleceu o cristianismo como religião oficial do Império Romano, proibindo cultos pagãos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a data e o significado da divisão definitiva do Império Romano?",
+          "back": "395 d.C., com a morte de Teodósio I, quando o Império foi dividido definitivamente entre Ocidente e Oriente, nunca mais se reunindo sob um único imperador.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o destino do Império Romano do Ocidente e em que data?",
+          "back": "Colapsou politicamente em 476 d.C., com a deposição de Rômulo Augústulo pelo líder germânico Odoacro, marcando o fim do Império Ocidental.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel do exército na escolha de imperadores a partir do século III?",
+          "back": "O exército passou a aclamar imperadores, tornando a escolha militar decisiva e gerando instabilidade, guerras civis e a progressiva militarização do poder imperial.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que era a damnatio memoriae e quando era aplicada?",
+          "back": "Pena de apagamento da memória aplicada a imperadores depostos ou considerados indignos, removendo nomes, imagens e inscrições oficiais após a morte ou usurpação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que o título rex era considerado tabu em Roma?",
+          "back": "Rex evocava a monarquia expulsa em 509 a.C. e era rejeitado pelos imperadores, que preferiam princeps e imperator para evitar a imagem de rei absoluto.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi a importância de Constantinopla, fundada por Constantino em 330 d.C.?",
+          "back": "Nova capital do Império Romano do Oriente, estrategicamente localizada, tornou-se centro político, econômico e religioso, sobrevivendo até 1453.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/portugues/fonologia-e-ortografia": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "fonologia-e-ortografia",
+      "updatedAt": "2026-12-07T21:09:50.908Z",
+      "cards": [
+        {
+          "front": "Quantos fonemas tem a palavra \"chuva\" e por que não são 5?",
+          "back": "Tem 4 fonemas porque \"ch\" é dígrafo consonantal, representando um único fonema /ʃ/, não dois sons separados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em \"também\", quantos fonemas finais o sufixo \"-em\" produz e por que é pegadinha?",
+          "back": "Produz dois fonemas: ditongo nasal /ẽj̃/, não um único som. O dígrafo vocálico final realiza ditongo nasal, não dígrafo simples.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre ortoépia e prosódia segundo a norma culta?",
+          "back": "Ortoépia estuda a correta articulação dos fonemas e timbre vocálico. Prosódia estuda a posição correta da sílaba tônica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em que casos o hífen é obrigatório entre prefixo e palavra segundo o Acordo Ortográfico?",
+          "back": "Obrigatório com letras iguais (anti-inflamatório), vogal+r ou s (antirrábico), diante de h (anti-higiênico) e prefixos ex-, vice-, pré-, pós-, pró-, recém-, sem-.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que \"ideia\" não leva acento gráfico, mas \"papéis\" leva?",
+          "back": "Ideia é paroxítona com ditongo aberto ei, que perdeu o acento pelo Acordo. Papéis é oxítona terminada em ditongo aberto eis, que conserva o acento.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é dífono e dê um exemplo com a letra x?",
+          "back": "É uma única letra que representa dois fonemas. A letra x em táxi representa /ks/, totalizando 5 fonemas em 4 letras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a regra de acentuação para paroxítonas terminadas em ditongo oral crescente?",
+          "back": "Não recebem acento gráfico, como em série e feiura, porque a tonicidade recai na penúltima sílaba e o ditongo crescente não exige marcação.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que caracteriza um encontro consonantal perfeito?",
+          "back": "É a sequência de duas ou mais consoantes na mesma sílaba que podem ser pronunciadas juntas, como pr em praia e tr em trato.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre fonema e alofone?",
+          "back": "Fonema é a unidade abstrata distintiva de significado. Alofone é a realização fonética variável do fonema que não altera o significado, como /d/ realizado como [d͡ʒ] diante de i.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quando o u em qu e gu é pronunciado e não muda?",
+          "back": "É pronunciado quando seguido de a ou o, como em água e frequente, formando semivogal. É mudo antes de e e i, como em queijo e guerra.",
+          "tag": "Exceção"
         }
       ]
     }
