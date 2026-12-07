@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T08:39:43.786Z",
+  "lastRunAt": "2026-12-07T08:55:49.882Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8855,6 +8855,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T08:39:43.786Z"
+    },
+    {
+      "id": "biology-content/genetica-molecular-e-biotecnologia-p3-2026-12-07T08:55:31.650Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "genetica-molecular-e-biotecnologia",
+      "href": "/naturezas/biologia/genetica-molecular-e-biotecnologia/",
+      "beforeChars": 67549,
+      "addedChars": 0,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T08:55:31.650Z"
+    },
+    {
+      "id": "physical-education-content/dancas-e-atividades-ritmicas-p3-2026-12-07T08:55:49.882Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "dancas-e-atividades-ritmicas",
+      "href": "/outros/educacao-fisica/dancas-e-atividades-ritmicas/",
+      "beforeChars": 54638,
+      "addedChars": -2,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T08:55:49.882Z"
     }
   ]
 }

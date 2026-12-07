@@ -251,9 +251,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T08:39:43.786Z"
+    },
+    "biology-content/genetica-molecular-e-biotecnologia": {
+      "subject": "Biologia",
+      "slug": "genetica-molecular-e-biotecnologia",
+      "deckKey": "naturezas/biologia/genetica-molecular-e-biotecnologia",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T08:55:31.650Z"
+    },
+    "physical-education-content/dancas-e-atividades-ritmicas": {
+      "subject": "Educação Física",
+      "slug": "dancas-e-atividades-ritmicas",
+      "deckKey": "outros/educacao-fisica/dancas-e-atividades-ritmicas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -2,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T08:55:49.882Z"
     }
   },
-  "lastRunAt": "2026-12-07T08:39:43.786Z",
+  "lastRunAt": "2026-12-07T08:55:49.882Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

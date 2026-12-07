@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:39:43.786Z",
+  "updatedAt": "2026-12-07T08:55:49.882Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -1227,6 +1227,124 @@
           "front": "Como as redes sociais transformam a figura do atleta na mídia esportiva?",
           "back": "Atletas tornam-se produtores de conteúdo direto, sem mediação jornalística, criando a figura do atleta-influenciador e ampliando sua autonomia comunicativa.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/genetica-molecular-e-biotecnologia": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "genetica-molecular-e-biotecnologia",
+      "updatedAt": "2026-12-07T08:55:31.650Z",
+      "cards": [
+        {
+          "front": "Qual molécula Griffith concluiu ser o princípio transformador em seu experimento com pneumococos?",
+          "back": "Griffith não identificou a natureza química; apenas observou que algo das bactérias III-S mortas transformava II-R vivas em virulentas. Avery, MacLeod e McCarty comprovaram depois que esse princípio era o DNA.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual técnica de blotting detecta RNA mensageiro para avaliar expressão gênica?",
+          "back": "Northern Blot separa RNA por eletroforese, transfere para membrana e hibrida com sonda complementar de DNA ou RNA para detectar transcritos específicos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No operon lac, o que ocorre na presença de lactose e ausência de glicose?",
+          "back": "A lactose inativa o repressor LacI e o baixo nível de glicose eleva o cAMP, que se liga ao CAP; o complexo CAP-cAMP se liga ao DNA e estimula fortemente a transcrição do operon.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença fundamental entre terapia gênica somática e germinativa?",
+          "back": "A somática altera células não reprodutivas do paciente, com efeitos restritos ao indivíduo; a germinativa altera gametas ou embriões, transmitindo a modificação para descendentes e sendo proibida em humanos por razões éticas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual enzima une fragmentos de DNA de origens diferentes na tecnologia de DNA recombinante?",
+          "back": "DNA-ligase forma ligações fosfodiéster entre extremidades de DNA, selando fragmentos inseridos em vetores como plasmídeos após corte por enzimas de restrição.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre PCR e quantidade de DNA inicial?",
+          "back": "PCR amplifica sequências específicas mesmo a partir de pouquíssimo DNA, mas não cria informação nova; contaminação pode gerar falsos positivos e qPCR quantifica, não apenas detecta.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são prions e por que são exceção ao dogma central da biologia molecular?",
+          "back": "Prions são proteínas infecciosas dobradas de forma anormal que induzem outras proteínas a adotarem a mesma conformação, causando doenças como a Creutzfeldt-Jakob, sem material genético próprio.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual técnica detecta proteínas específicas usando anticorpos após eletroforese?",
+          "back": "Western Blot separa proteínas por SDS-PAGE, transfere para membrana e utiliza anticorpos primário e secundário para detectar a proteína alvo por reação antígeno-anticorpo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha do sistema ABO quanto aos genótipos do fenótipo sangue tipo A?",
+          "back": "O fenótipo A pode ser genótipo AA ou AO, pois o alelo A é dominante sobre O; apenas o sangue tipo O revela univocamente o genótipo OO.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a aplicação da biotecnologia verde com genes de Bacillus thuringiensis?",
+          "back": "Plantas transgênicas Bt produzem proteínas tóxicas a certos insetos-praga, reduzindo a necessidade de inseticidas químicos na agricultura.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/educacao-fisica/dancas-e-atividades-ritmicas": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "dancas-e-atividades-ritmicas",
+      "updatedAt": "2026-12-07T08:55:49.882Z",
+      "cards": [
+        {
+          "front": "Quais são os quatro fatores expressivos do movimento sistematizados por Rudolf Laban para analisar a dança?",
+          "back": "Peso, tempo, espaço e fluência. São os elementos fundamentais que permitem analisar qualquer gesto dançante segundo a teoria de Laban.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual dança popular brasileira foi reconhecida como modalidade olímpica nos Jogos de Paris 2024?",
+          "back": "Breaking. É uma dança urbana que exige domínio acrobático, musicalidade, força, coordenação e improviso, não sendo considerada modinha sem técnica.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual plano anatômico divide o corpo em porções superior e inferior e abriga giros e piruetas na dança?",
+          "back": "Plano transversal (ou horizontal). Nele ocorrem rotações internas e externas, com rotação em torno do eixo vertical do corpo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual dança do litoral do Paraná e São Paulo é patrimônio cultural vivo com raízes afro, indígena e ibérica?",
+          "back": "Fandango Caiçara. Dança popular e folclórica brasileira reconhecida pelo IPHAN e UNESCO como patrimônio cultural imaterial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro comum ao considerar a dança como exigindo corpo magro e padrão de balé clássico?",
+          "back": "Visão eurocêntrica e excludente. Dança contemporânea, populares e urbanas afirmam a potência expressiva de qualquer corpo, incluindo corpos com deficiência na dança inclusiva.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual dança indígena do Alto Xingu possui dimensão sagrada e comunitária em rituais de passagem?",
+          "back": "Kuarup. Dança ritual indígena com forte componente espiritual, comunitário e de transformação social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre dança folclórica e dança popular no contexto brasileiro?",
+          "back": "Folclórica preserva tradições transmitidas oralmente com caráter coletivo e anônimo; popular surge nas cidades, tem grande adesão popular e pode ser comercializada, como o samba e o forró.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual órgão brasileiro é responsável pelo registro de bens culturais imateriais, como danças populares?",
+          "back": "IPHAN. Instituto do Patrimônio Histórico e Artístico Nacional, que realiza o registro e proteção do patrimônio cultural imaterial brasileiro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o eixo de rotação associado ao plano sagital nos movimentos de dança?",
+          "back": "Eixo frontal (mediolateral). É perpendicular ao plano sagital e ao redor dele ocorrem rotações anteroposteriores, como em pliês e saltos verticais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual dança afro-brasileira do Recife dialoga com passos da capoeira e carrega memória de resistência negra?",
+          "back": "Frevo. Dança pernambucana de alta intensidade, reconhecida como patrimônio cultural, com origem em manifestações de resistência e celebração popular.",
+          "tag": "Pegadinha"
         }
       ]
     }
