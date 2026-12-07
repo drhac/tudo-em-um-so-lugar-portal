@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:54:48.758Z",
+  "updatedAt": "2026-12-07T02:09:42.439Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -174,6 +174,124 @@
         {
           "front": "Qual a recomendação diária de atividade física para crianças e adolescentes de 5 a 17 anos?",
           "back": "Média de 60 minutos por dia de atividade física moderada a vigorosa, predominantemente aeróbia, mais fortalecimento muscular e ósseo 3 dias por semana.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "naturezas/biologia/botanica-plantas": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "botanica-plantas",
+      "updatedAt": "2026-12-07T02:10:13.592Z",
+      "cards": [
+        {
+          "front": "Qual grupo de plantas terrestres possui gametófito como fase dominante e depende de água livre para fecundação por espermatozoides flagelados?",
+          "back": "Briófitas. São não vasculares, sem xilema e floema verdadeiros, sem raízes, caules e folhas verdadeiros, apresentando rizoides. O gametófito é a fase dominante e visível, e a água é essencial para o encontro dos gametas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o tecido condutor responsável pelo transporte de água e sais minerais das raízes para as partes aéreas, geralmente em fluxo ascendente?",
+          "back": "Xilema. Conduz água e sais minerais absorvidos pelas raízes em direção às partes aéreas, impulsionado principalmente pela transpiração foliar e pela coesão-adesão das moléculas de água.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual hormônio vegetal é sintetizado principalmente a partir do triptofano e apresenta transporte polar do ápice para a base do órgão?",
+          "back": "Auxina, especificamente o ácido indol-3-acético (AIA). É produzida em pontas de coleóptilos, folhas jovens e sementes, movendo-se de célula para célula no sentido basal, independente da gravidade.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual fotorreceptor vegetal é responsável pela percepção de luz vermelha e vermelho distante, regulando fotoperiodismo e floração?",
+          "back": "Fitocromo. Existe nas formas Pr (absorve vermelho) e Pfr (absorve vermelho distante), sendo a forma Pfr a ativa que desencadeia respostas como germinação, alongamento e floração.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o mecanismo molecular central da sinalização de giberelinas envolvendo a degradação de proteínas repressoras?",
+          "back": "Proteínas DELLA. A ligação da giberelina ao receptor GID1 promove a degradação das proteínas DELLA via ubiquitina-proteassoma, liberando fatores de transcrição que ativam genes de crescimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em plantas CAM, quando ocorre a fixação inicial de CO2 por PEP carboxilase e qual é a vantagem dessa adaptação?",
+          "back": "Durante a noite. Os estômatos abrem à noite para fixar CO2 como ácidos orgânicos (malato), armazenados nos vacúolos, reduzindo perda hídrica em ambientes áridos e permitindo fotossíntese diurna com estômatos fechados.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual estrutura protege o meristema apical da raiz e é substituída continuamente devido ao atrito com o solo?",
+          "back": "Caliptra. É uma estrutura de células diferenciadas que protege o meristema apical radicular contra abrasão mecânica ao penetrar no solo, sendo constantemente desgastada e reposta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal diferença anatômica entre o xilema primário e o secundário quanto à origem e função?",
+          "back": "O xilema primário origina-se do meristema apical e participa do crescimento em comprimento; o secundário origina-se do câmbio vascular (meristema lateral) e promove crescimento em espessura, aumentando a condução e suporte.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual hormônio vegetal é sintetizado via via do ácido mevalônico a partir do ACC e promove amadurecimento e senescência?",
+          "back": "Etileno. É um hormônio gasoso sintetizado a partir do ACC (1-aminociclopropano-1-carboxílico) pela enzima ACC oxidase, atuando em amadurecimento de frutos, abscisão e senescência.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum em vestibulares sobre fotossíntese em células vegetais?",
+          "back": "Nem toda célula vegetal realiza fotossíntese. Apenas células com cloroplastos, como as do parênquima clorofiliano foliar, são fotossintéticas; células da raiz, xilema maduro e floema não possuem cloroplastos funcionais.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/educacao-fisica/primeiros-socorros-e-prevencao": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "primeiros-socorros-e-prevencao",
+      "updatedAt": "2026-12-07T02:09:42.439Z",
+      "cards": [
+        {
+          "front": "Qual o protocolo inicial correto para entorse aguda de tornozelo segundo PRICE/PEACE?",
+          "back": "Interromper a atividade, proteção e repouso relativo, gelo envolto em pano por 15 a 20 minutos, elevação do membro e avaliação médica. Nunca aplicar gelo direto na pele nem calor nas primeiras 48 horas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a conduta correta em luxação de ombro ou fratura exposta?",
+          "back": "Imobilizar como está, sem tentar recolocar o osso ou a articulação no lugar, para evitar lesão irreversível de vasos e nervos, e encaminhar ao hospital.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o número de emergência do SAMU e dos Bombeiros no Brasil?",
+          "back": "SAMU: 192. Bombeiros: 193. Acionamento imediato após garantir a segurança da cena.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre macrotrauma e microtrauma em lesões esportivas?",
+          "back": "Macrotrauma é lesão aguda por único evento de alta energia, como queda ou colisão. Microtrauma resulta de forças repetitivas sublesivas ao longo do tempo, como tendinopatias e fraturas por estresse.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os sinais de insolação e por que é emergência médica?",
+          "back": "Temperatura corporal elevada, pele quente e seca, confusão mental e possível perda de consciência. É potencialmente fatal por falha da termorregulação e requer resfriamento rápido e atendimento médico urgente.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a sequência dos primeiros elos da cadeia de sobrevivência?",
+          "back": "Reconhecimento precoce da parada cardíaca, acionamento imediato do serviço de emergência (SAMU 192) e início precoce de RCP com desfibrilação por DEA.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a contraindicação ao oferecer água ou álcool a pessoa desmaiada?",
+          "back": "Risco de broncoaspiração e asfixia. Não oferecer água, comida ou cheirar álcool; deitar em local arejado, soltar roupas apertadas e avaliar sinais vitais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a conduta em suspeita de trauma na coluna cervical?",
+          "back": "Estabilizar cabeça e pescoço na posição neutra, não movimentar a vítima e aguardar equipe especializada, salvo risco iminente de morte como incêndio ou explosão.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre parada cardíaca, síncope e convulsão?",
+          "back": "Parada cardíaca: inconsciência e ausência de respiração normal/pulso. Síncope: perda de consciência transitória com recuperação rápida. Convulsão: contrações musculares involuntárias, possivelmente com perda de consciência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a conduta correta em engasgo de adulto consciente?",
+          "back": "Realizar manobra de Heimlich com compressões abdominais até desobstruir a via aérea. Se perder a consciência, iniciar RCP e acionar o SAMU 192.",
           "tag": "Fórmula"
         }
       ]

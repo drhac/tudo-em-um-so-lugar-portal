@@ -35,7 +35,31 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T01:54:48.758Z"
+    },
+    "biology-content/botanica-plantas": {
+      "subject": "Biologia",
+      "slug": "botanica-plantas",
+      "deckKey": "naturezas/biologia/botanica-plantas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T02:10:13.592Z"
+    },
+    "physical-education-content/primeiros-socorros-e-prevencao": {
+      "subject": "Educação Física",
+      "slug": "primeiros-socorros-e-prevencao",
+      "deckKey": "outros/educacao-fisica/primeiros-socorros-e-prevencao",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T02:09:42.439Z"
     }
   },
-  "lastRunAt": "2026-12-07T01:54:48.758Z"
+  "lastRunAt": "2026-12-07T02:09:42.439Z"
 }
