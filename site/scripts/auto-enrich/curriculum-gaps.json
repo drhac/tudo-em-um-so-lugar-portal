@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T06:37:23.549Z",
+  "generatedAt": "2026-12-07T06:52:25.609Z",
   "summary": {
-    "generatedAt": "2026-12-07T06:37:23.549Z",
+    "generatedAt": "2026-12-07T06:52:25.609Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 535,
-    "shallow": 10,
+    "covered": 536,
+    "shallow": 9,
     "missing": 2,
     "coveragePct": 98
   },
@@ -135,10 +135,10 @@
       "subjectName": "Matemática",
       "areaId": "exatas",
       "totalTopics": 32,
-      "covered": 29,
-      "shallow": 2,
+      "covered": 30,
+      "shallow": 1,
       "missing": 1,
-      "coveragePct": 91
+      "coveragePct": 94
     },
     {
       "subjectSlug": "geometria",
@@ -161,7 +161,7 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 12,
+  "lessonsWithGaps": 11,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -255,38 +255,6 @@
             "UEL",
             "UNIOESTE",
             "FUVEST"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 2
-    },
-    {
-      "key": "math-content/funcao-exponencial",
-      "subjectSlug": "matematica",
-      "subject": "Matemática",
-      "areaId": "exatas",
-      "dir": "math-content",
-      "slug": "funcao-exponencial",
-      "targetFile": "site/lib/topics/math-content/funcao-exponencial.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "mat-equacoes-inequacoes-exponenciais",
-          "label": "Equações e Inequações Exponenciais",
-          "terms": [
-            "equacao exponencial",
-            "inequacao exponencial",
-            "propriedades das potencias"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
           ],
           "occurrences": 1
         }

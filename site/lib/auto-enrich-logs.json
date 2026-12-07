@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T06:36:22.688Z",
+  "lastRunAt": "2026-12-07T06:51:13.783Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8560,6 +8560,30 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T06:36:22.688Z"
+    },
+    {
+      "id": "math-content/funcao-exponencial-p3b-2026-12-07T06:51:13.783Z",
+      "phase": 4,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "funcao-exponencial",
+      "href": "/exatas/matematica/funcao-exponencial/",
+      "beforeChars": 37831,
+      "addedChars": 4338,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Equações Exponenciais: Resolução Passo a Passo",
+        "Inequações Exponenciais: Sinal da Base e Senso de Variação",
+        "Resolução de Equações e Inequações com o Mesmo Expoente",
+        "Glossário das Lacunas Complementares",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T06:51:13.783Z"
     }
   ]
 }
