@@ -80,6 +80,12 @@ type IntuitionPrompt = {
   answer: string;
 };
 
+const SKIP_PROMPT_HEADING_RE =
+  /^(verifique se entendeu|exerc[íi]cios|quest[õo]es|pratique|gabarito|respostas|cr[ée]ditos|fontes|refer[êe]ncias|obras relacionadas)/i;
+
+const SKIP_BOLD_TERM_RE =
+  /^(sim|n[ãa]o|verdadeiro|falso|certo|errado|correto|incorreto|exemplo|exemplos|nota|aten[çc][ãa]o|dica|dicas|resumo|fonte|obs|observa[çc][ãa]o|f[óo]rmula|passo|etapa|conclus[ãa]o|resposta|gabarito|pegadinha|cuidado|importante|lembre-se|alternativa|[a-e])\b/i;
+
 function extractPageBoldPrompt(
   lessonKey: string,
   pageText: string,
@@ -87,6 +93,7 @@ function extractPageBoldPrompt(
 ): IntuitionPrompt | null {
   const lines = pageText.split(/\r?\n/);
   let currentHeading = "";
+  let inSkipSection = false;
   const candidates: Array<{ term: string; explanation: string; heading: string }> = [];
 
   for (const rawLine of lines) {
@@ -94,23 +101,29 @@ function extractPageBoldPrompt(
     if (!line) continue;
     if (/^#{2,3}\s+/.test(line)) {
       currentHeading = stripInlineMarkdown(line.replace(/^#{2,3}\s+/, ""));
+      inSkipSection = SKIP_PROMPT_HEADING_RE.test(currentHeading);
       continue;
     }
-    if (line.startsWith("|") || line.startsWith("```") || /^Fórmula\s*:/i.test(line)) {
+    if (
+      inSkipSection ||
+      line.startsWith("|") ||
+      line.startsWith("```") ||
+      /^\d+\.\s/.test(line) ||
+      /^Fórmula\s*:/i.test(line)
+    ) {
       continue;
     }
 
     // Padrão 1: "- **Termo**: explicação..." ou "**Termo**: explicação..."
-    const colonMatch = line.match(/^(?:[-*•]\s+)?\*\*([^*]{3,75})\*\*\s*[:—–-]\s+(.{28,})$/);
+    const colonMatch = line.match(/^(?:[-*•]\s+)?\*\*([^*]{4,75})\*\*\s*[:—–-]\s+(.{28,})$/);
     if (colonMatch) {
-      const term = stripInlineMarkdown(colonMatch[1]);
+      const term = stripInlineMarkdown(colonMatch[1]).replace(/[:?!.;,]+$/, "").trim();
       const explanation = truncateClean(stripInlineMarkdown(colonMatch[2]), 260);
       if (
-        term.length >= 3 &&
-        !/^(exemplo|nota|atenção|dica|resumo|fonte|obs|observação|fórmula|passo|etapa)\b/i.test(
-          term,
-        ) &&
-        explanation.length >= 28
+        term.length >= 5 &&
+        !term.includes("?") &&
+        !SKIP_BOLD_TERM_RE.test(term) &&
+        explanation.length >= 30
       ) {
         candidates.push({ term, explanation, heading: currentHeading });
         continue;
@@ -118,15 +131,19 @@ function extractPageBoldPrompt(
     }
 
     // Padrão 2: Frase definindo um **termo** ("A **osmose** é o processo...")
-    const sentenceBold = line.match(/\*\*([^*]{4,60})\*\*/);
-    if (sentenceBold && line.length >= 75 && line.length <= 420 && !line.startsWith("-")) {
-      const term = stripInlineMarkdown(sentenceBold[1]);
+    const sentenceBold = line.match(/\*\*([^*]{5,60})\*\*/);
+    if (
+      sentenceBold &&
+      line.length >= 75 &&
+      line.length <= 420 &&
+      !line.startsWith("-") &&
+      !line.includes("?")
+    ) {
+      const term = stripInlineMarkdown(sentenceBold[1]).replace(/[:?!.;,]+$/, "").trim();
       const cleanLine = truncateClean(stripInlineMarkdown(line), 260);
       if (
-        term.length >= 4 &&
-        !/^(exemplo|nota|atenção|dica|resumo|fonte|obs|observação|fórmula|conclusão)\b/i.test(
-          term,
-        ) &&
+        term.length >= 5 &&
+        !SKIP_BOLD_TERM_RE.test(term) &&
         cleanLine.length >= 55
       ) {
         candidates.push({ term, explanation: cleanLine, heading: currentHeading });
