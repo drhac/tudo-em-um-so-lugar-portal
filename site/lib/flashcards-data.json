@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:55:49.882Z",
+  "updatedAt": "2026-12-07T09:10:05.586Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -1345,6 +1345,124 @@
           "front": "Qual dança afro-brasileira do Recife dialoga com passos da capoeira e carrega memória de resistência negra?",
           "back": "Frevo. Dança pernambucana de alta intensidade, reconhecida como patrimônio cultural, com origem em manifestações de resistência e celebração popular.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/biologia/imunologia-e-vacinas": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "imunologia-e-vacinas",
+      "updatedAt": "2026-12-07T09:06:21.742Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre imunidade inata e adaptativa quanto à especificidade e memória imunológica?",
+          "back": "A inata é inespecífica, não possui memória e age rapidamente. A adaptativa é específica para cada antígeno, gera células de memória e resposta secundária mais intensa e rápida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as principais barreiras físicas e químicas da imunidade inata?",
+          "back": "Pele, mucosas, secreções como lágrimas, suor e muco, além da microbiota que compete com patógenos, impedindo ou dificultando a entrada de microrganismos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são antígenos e como os anticorpos agem sobre eles?",
+          "back": "Antígenos são estruturas reconhecidas pelo sistema imune. Anticorpos, produzidos por plasmócitos, ligam-se a antígenos podendo neutralizá-los, facilitar sua captura por fagócitos ou ativar o sistema do complemento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função dos linfócitos T auxiliares e citotóxicos na resposta imune adaptativa?",
+          "back": "T auxiliares coordenam a resposta imune liberando citocinas. T citotóxicas reconhecem e eliminam diretamente células do corpo infectadas por vírus ou alteradas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são células de memória e qual sua importância nas vacinas?",
+          "back": "São linfócitos B e T que persistem após a primeira exposição ao antígeno. Permitem resposta imune secundária mais rápida e intensa, base da proteção conferida pelas vacinas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Inflamação sempre indica infecção bacteriana? Explique.",
+          "back": "Não. Inflamação é resposta inata a lesão ou infecção, podendo ser causada por vírus, fungos, trauma ou substâncias químicas, não sendo prova exclusiva de bactérias.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Anticorpos sozinhos destroem todo agente infeccioso? Justifique.",
+          "back": "Não. Eles neutralizam, opsonizam ou ativam o complemento, mas a eliminação completa depende de fagócitos, células T citotóxicas e outros mecanismos imunes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre imunidade ativa e passiva? Dê exemplo de cada uma.",
+          "back": "Ativa ocorre quando o próprio organismo produz anticorpos após infecção ou vacina. Passiva é a transferência de anticorpos prontos, como da mãe para o feto pela placenta ou soroterapia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como a vacinação contribui para a saúde coletiva?",
+          "back": "Reduz a circulação de patógenos na população, protege indivíduos não vacinados por imunidade de rebanho e pode levar à erradicação de doenças, como ocorreu com a varíola.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que vacinas de vírus inativados podem exigir doses de reforço?",
+          "back": "Como o vírus não se replica, a estimulação imune é mais fraca, podendo gerar menor quantidade de células de memória e anticorpos, exigindo reforços para manter a proteção.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/educacao-fisica/corpo-genero-e-identidade": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "corpo-genero-e-identidade",
+      "updatedAt": "2026-12-07T09:10:05.586Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre sexo biológico e gênero segundo a aula?",
+          "back": "Sexo biológico refere-se a características anatômicas, cromossômicas e hormonais. Gênero é o conjunto de papéis, comportamentos e identidades socialmente construídos e historicamente atribuídos a homens e mulheres.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual decreto proibiu mulheres de praticar futebol no Brasil e até quando valeu?",
+          "back": "O Decreto-Lei nº 3.199/1941, do Estado Novo, proibiu legalmente mulheres de praticar esportes considerados incompatíveis com sua natureza, incluindo futebol. A proibição foi revogada em 1979.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o traço central da vigorexia (dismorfia muscular)?",
+          "back": "Obsessão patológica por aumentar a massa muscular, com a pessoa se enxergando sempre como pequena ou fraca, mesmo já estando musculosa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Judith Butler entende por performatividade de gênero?",
+          "back": "Gênero não é uma essência prévia, mas algo que se faz repetidamente através de atos corporais, gestos e comportamentos regulados por normas sociais, criando a ilusão de identidade natural e estável.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual lei brasileira permite a alteração do nome e gênero no registro civil?",
+          "back": "A Lei nº 13.465/2017 alterou o Decreto-Lei nº 3.199/1941 e permite a mudança de nome e gênero no registro civil de pessoas transgêneras, sem necessidade de cirurgia de redesignação sexual.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o cariótipo e a causa mais frequente dos DSDs 46,XX?",
+          "back": "O cariótipo é 46,XX (feminino). A causa mais frequente é a hiperplasia adrenal congênita por deficiência de 21-hidroxilase, que viriliza a genitalia externa do feto geneticamente feminino.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o erro comum ao classificar esportes por gênero?",
+          "back": "Achar que existem esportes de menino e de menina por natureza biológica. Essa divisão é uma construção cultural, não uma limitação natural.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença clínica entre anorexia nervosa e bulimia nervosa?",
+          "back": "Anorexia: restrição alimentar extrema e medo intenso de ganhar peso. Bulimia: episódios de compulsão alimentar seguidos de comportamentos compensatórios, como vômito induzido ou uso de laxantes.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o dispositivo legal que garante o uso do nome social no ensino público federal?",
+          "back": "O Decreto nº 8.727/2016 institui o uso do nome social de pessoas transgêneras no âmbito do Poder Executivo Federal, com reflexos no ensino e no ambiente escolar.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são pessoas não binárias segundo a aula?",
+          "back": "São pessoas cuja identidade de gênero não se encaixa exclusivamente nas categorias masculina ou feminina, podendo fluir entre elas ou estar fora desse binarismo.",
+          "tag": "Conceito"
         }
       ]
     }

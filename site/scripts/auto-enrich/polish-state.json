@@ -275,9 +275,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T08:55:49.882Z"
+    },
+    "biology-content/imunologia-e-vacinas": {
+      "subject": "Biologia",
+      "slug": "imunologia-e-vacinas",
+      "deckKey": "naturezas/biologia/imunologia-e-vacinas",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T09:06:21.742Z"
+    },
+    "physical-education-content/corpo-genero-e-identidade": {
+      "subject": "Educação Física",
+      "slug": "corpo-genero-e-identidade",
+      "deckKey": "outros/educacao-fisica/corpo-genero-e-identidade",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 4,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T09:10:05.586Z"
     }
   },
-  "lastRunAt": "2026-12-07T08:55:49.882Z",
+  "lastRunAt": "2026-12-07T09:10:05.586Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
