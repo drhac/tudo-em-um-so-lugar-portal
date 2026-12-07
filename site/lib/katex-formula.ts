@@ -350,7 +350,7 @@ export function renderRawLatexDisplay(rawLatex: string): string | null {
     .replace(/\r?\n/g, " ")
     .replace(/−/g, "-")
     .trim();
-  if (!latex || latex.length > 600 || !isBalanced(latex)) return null;
+  if (!latex || latex.length > 1200 || !isBalanced(latex)) return null;
 
   try {
     const html = katex.renderToString(latex, {
@@ -376,7 +376,7 @@ export function renderRawLatexInline(rawLatex: string): string | null {
     .replace(/\$$/, "")
     .replace(/−/g, "-")
     .trim();
-  if (!latex || latex.length > 220 || !isBalanced(latex)) return null;
+  if (!latex || latex.length > 480 || !isBalanced(latex)) return null;
 
   // Bloqueia valores monetários (ex.: 50,00 reais, 1.200,00, 100 mil)
   if (/^\d[\d.,]*\s*(?:reais|real|mil|milh(?:ão|ões)|bilh(?:ão|ões)|%)/i.test(latex)) {
