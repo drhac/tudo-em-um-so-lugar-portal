@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:54:53.147Z",
+  "updatedAt": "2026-12-07T23:10:04.228Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7617,6 +7617,124 @@
         {
           "front": "Qual é a pegada comum ao comparar dois grupos usando intervalos de confiança separados?",
           "back": "Não se deve concluir diferença apenas por sobreposição visual dos intervalos individuais; deve-se construir o intervalo para a diferença entre os parâmetros e verificar se contém zero.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/periodo-regencial": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "periodo-regencial",
+      "updatedAt": "2026-12-07T23:09:44.791Z",
+      "cards": [
+        {
+          "front": "Qual regente substituiu Diogo Antônio Feijó na Regência Una em 1837?",
+          "back": "Pedro de Araújo Lima, o Marquês de Olinda, conservador, governou até 1840.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual ato criou as Assembleias Legislativas Provinciais e o Município Neutro do Rio?",
+          "back": "O Ato Adicional de 1834 descentralizou o poder, criou as ALPs e transformou a Câmara do Rio em Município Neutro.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual revolta regencial envolveu indígenas, mestiços, negros e pobres e tomou Belém?",
+          "back": "A Cabanagem no Pará, entre 1835 e 1840, foi duramente reprimida após ocupar a capital provincial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual revolta regencial durou de 1835 a 1845 e envolveu estancieiros e charqueadores?",
+          "back": "A Revolução Farroupilha no Rio Grande do Sul, encerrada apenas em 1845, durante o Segundo Reinado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual lei de 1840 refez o arranjo do Ato Adicional e fortaleceu a centralização?",
+          "back": "A Lei Interpretativa do Ato Adicional de 1840 reverteu parte da descentralização provincial.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que a maioridade antecipada de Pedro II em 1840 não encerrou automaticamente os conflitos?",
+          "back": "Recomposeu o centro político, mas a pacificação exigiu alianças, repressão e negociação; a Farroupilha só terminou em 1845.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quem podia votar nas eleições diretas criadas pelo Ato Adicional de 1834?",
+          "back": "Homens com renda ou profissão, excluindo mulheres, escravizados e muitos pobres do corpo eleitoral.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual tratado regencial firmou amizade, comércio e navegação com a Inglaterra?",
+          "back": "O Tratado de Amizade, Comércio e Navegação com a Inglaterra, marco da política externa regencial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o efeito da Cabanagem sobre a integridade territorial do Império?",
+          "back": "Apesar de tomar Belém, a revolta foi reprimida e o Pará permaneceu integrado ao Império Brasileiro.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual regência centralizou o poder em uma única pessoa, mas manteve o Poder Moderador?",
+          "back": "A Regência Una, criada pelo Ato Adicional de 1834, exercida primeiro por Feijó e depois por Araújo Lima.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/estatistica/interpretacao-critica-de-pesquisas": {
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "subjectSlug": "estatistica",
+      "slug": "interpretacao-critica-de-pesquisas",
+      "updatedAt": "2026-12-07T23:10:04.228Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre reprodutibilidade e replicabilidade em pesquisa estatística?",
+          "back": "Reprodutibilidade é obter mesmos resultados com mesmos dados e procedimentos. Replicabilidade é obter resultados compatíveis com novos dados e mesma hipótese.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Uma pesquisa telefônica exclui quem só tem celular pré-pago. Qual viés caracteriza isso?",
+          "back": "Viés de cobertura, pois o frame amostral exclui parte da população-alvo.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Risco cai de 5% para 3% em estudo de dieta. Qual a redução relativa e absoluta?",
+          "back": "Redução relativa de 40% e absoluta de 2 pontos percentuais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Link aberto recebe 600 cliques e 82% apoiam proposta. Pode-se concluir que 82% da população apoia?",
+          "back": "Não. Apenas 82% dos participantes que clicaram apoiam; sem seleção probabilística não se generaliza.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Casos passam de 20 para 30. Qual a variação percentual e o perigo da manchete?",
+          "back": "Variação de 50%, mas diferença absoluta é de 10 casos. Manchetes podem exagero omitindo denominador.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é falácia ecológica na interpretação de dados agregados?",
+          "back": "Inferir características individuais a partir de dados agregados de grupos, ignorando variabilidade interna.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que mede o risco relativo p1/p0 e quando não demonstra causalidade?",
+          "back": "Mede razão entre riscos de dois grupos. Não demonstra causalidade por si só, especialmente em estudos observacionais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual diferença entre viés de seleção e viés de não resposta?",
+          "back": "Seleção: amostra não reflete população por critério de inclusão. Não resposta: quem não responde difere sistematicamente dos que respondem.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é p-curve e p-uniform na crise da reprodutibilidade?",
+          "back": "Testes de viés de publicação que avaliam distribuição de valores-p para detectar p-hacking e seletividade de resultados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que média pode esconder distribuição e valores extremos em pesquisa?",
+          "back": "Média é sensível a outliers e não revela assimetria, dispersão ou concentração de dados; use mediana e boxplot.",
           "tag": "Pegadinha"
         }
       ]

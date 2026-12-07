@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T22:54:53.147Z",
+  "lastRunAt": "2026-12-07T23:10:04.228Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10708,6 +10708,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T22:54:53.147Z"
+    },
+    {
+      "id": "history-content/periodo-regencial-p3-2026-12-07T23:09:44.791Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "periodo-regencial",
+      "href": "/humanas/historia/periodo-regencial/",
+      "beforeChars": 42650,
+      "addedChars": 279,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T23:09:44.791Z"
+    },
+    {
+      "id": "statistics-content/interpretacao-critica-de-pesquisas-p3-2026-12-07T23:10:04.228Z",
+      "phase": 3,
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "slug": "interpretacao-critica-de-pesquisas",
+      "href": "/exatas/estatistica/interpretacao-critica-de-pesquisas/",
+      "beforeChars": 60851,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T23:10:04.228Z"
     }
   ]
 }

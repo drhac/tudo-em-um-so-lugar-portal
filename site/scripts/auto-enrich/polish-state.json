@@ -1559,9 +1559,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T22:54:53.147Z"
+    },
+    "history-content/periodo-regencial": {
+      "subject": "História",
+      "slug": "periodo-regencial",
+      "deckKey": "humanas/historia/periodo-regencial",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 279,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T23:09:44.791Z"
+    },
+    "statistics-content/interpretacao-critica-de-pesquisas": {
+      "subject": "Estatística",
+      "slug": "interpretacao-critica-de-pesquisas",
+      "deckKey": "exatas/estatistica/interpretacao-critica-de-pesquisas",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T23:10:04.228Z"
     }
   },
-  "lastRunAt": "2026-12-07T22:54:53.147Z",
+  "lastRunAt": "2026-12-07T23:10:04.228Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
