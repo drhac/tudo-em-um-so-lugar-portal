@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T20:09:58.628Z",
+  "lastRunAt": "2026-12-07T20:25:05.338Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10334,6 +10334,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T20:09:58.628Z"
+    },
+    {
+      "id": "history-content/grecia-antiga-p3-2026-12-07T20:25:15.945Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "grecia-antiga",
+      "href": "/humanas/historia/grecia-antiga/",
+      "beforeChars": 51784,
+      "addedChars": 0,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T20:25:15.945Z"
+    },
+    {
+      "id": "portuguese-content/interpretacao-de-texto-p3-2026-12-07T20:25:05.338Z",
+      "phase": 3,
+      "subject": "Português",
+      "areaId": "outros",
+      "slug": "interpretacao-de-texto",
+      "href": "/outros/portugues/interpretacao-de-texto/",
+      "beforeChars": 53713,
+      "addedChars": 631,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T20:25:05.338Z"
     }
   ]
 }

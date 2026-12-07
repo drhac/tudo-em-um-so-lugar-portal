@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:09:58.628Z",
+  "updatedAt": "2026-12-07T20:25:05.338Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -6330,6 +6330,124 @@
           "front": "Qual a regra de colocação do pronome átono no imperativo afirmativo e qual a exceção com “você”?",
           "back": "No imperativo afirmativo, o pronome átono é pós-verbal e hífenado (“cante-me”). Com “você”, usa-se “me” antes ou depois? Na norma culta, após o verbo: “diga-me”. Não se coloca antes no afirmativo.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/grecia-antiga": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "grecia-antiga",
+      "updatedAt": "2026-12-07T20:25:15.945Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre a democracia ateniense e o sufrágio universal moderno?",
+          "back": "A democracia ateniense era direta e restrita a cidadãos homens adultos, excluindo mulheres, escravizados e metecos, ao contrário do sufrágio universal moderno que amplia o voto a todos os adultos independentemente de gênero ou condição social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a medida econômica de Solon conhecida como seisáqueia e seu objetivo?",
+          "back": "A seisáqueia foi o cancelamento de dívidas agrárias e a proibição de usar a liberdade do cidadão como garantia de empréstimo, visando evitar a escravidão por dívida e conter a crise social em Atenas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual padrão monetário ateniense se tornou o mais difundido no Egeu e por quê?",
+          "back": "O padrão ático, especialmente o tetradracma de cerca de 17,2 gramas de prata, difundiu-se pelas minas de Laurion e pelo poder comercial ateniense, trazendo Atena na anversa e coruja no reverso.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual era a função dos éforos na organização política espartana?",
+          "back": "Os cinco éforos eram eleitos anualmente e exerciam controle sobre os reis, presidiam a Gerúsia e a Apela, podendo processar e depor monarcas, representando o elemento democrático do sistema espartano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quem eram os hilotas e qual sua função na economia espartana?",
+          "back": "Hilotas eram servos da gleba submetidos, originários de Messenia, que trabalhavam a terra para sustentar os espartiatas, permitindo que estes se dedicassem exclusivamente ao treinamento militar e à vida política.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o desfecho da Guerra do Peloponeso e em que ano ocorreu?",
+          "back": "A Guerra do Peloponeso terminou em 404 a.C. com a vitória de Esparta sobre Atenas, imposta após o bloqueio e fome na cidade, encerrando o império ateniense e a hegemonia do período clássico.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre o Código de Gortina e a legislação de Draco em Atenas?",
+          "back": "O Código de Gortina, de Creta, regulava família, propriedade e escravidão em inscrição em pedra, enquanto Draco codificou leis atenienses em 621 a.C., substituindo a vingança privada por procedimento público de acusação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o princípio do humoralismo de Hipócrates e sua relação com a saúde?",
+          "back": "O humoralismo explica a saúde pelo equilíbrio dos quatro humores sangue, fleuma, bile amarela e bile negra, associados aos elementos e ao meio ambiente, sendo a doença resultado de desequilíbrio entre eles.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a contribuição de Euclides para o método matemático grego?",
+          "back": "Euclides sistematizou a geometria nos Elementos, partindo de axiomas e postulados para deduzir teoremas por raciocínio dedutivo, estabelecendo o modelo de prova matemática ocidental.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o papel do ostracismo na democracia ateniense?",
+          "back": "O ostracismo permitia que a Assembleia exilasse temporariamente um cidadão por dez anos, sem perda de bens, como mecanismo preventivo contra o surgimento de tiranos e ameaças à estabilidade política.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/portugues/interpretacao-de-texto": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "interpretacao-de-texto",
+      "updatedAt": "2026-12-07T20:25:05.338Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre compreensão e interpretação de texto segundo a aula?",
+          "back": "Compreensão recupera fielmente o que está explicitamente inscrito na superfície do texto. Interpretação constrói inferências legítimas a partir de pistas linguísticas, discursivas e contextuais, exigindo ancoragem verificável no texto-base.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o pressuposto na teoria de Oswald Ducrot?",
+          "back": "Informação implícita inscrita na estrutura linguística por gatilhos formais, como verbos aspectuais. Sua marca decisiva é resistir à negação e à interrogação, permanecendo válida mesmo quando a frase é negada ou questionada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual verbo entre reconhecer e alegar é factivo e o que isso implica?",
+          "back": "Reconhecer é verbo factivo: mesmo sob negação, pressupõe como fato o conteúdo da oração subordinada. Alegar é não factivo: apenas relata declaração sem endossar sua veracidade.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual Máxima de Grice é violada em ironia como Que ótimo dia para esquecer o guarda-chuva, dito a um encharcado?",
+          "back": "Máxima da Qualidade. O locutor diz algo manifestamente falso diante do contexto, gerando implicatura conversacional: o sentido real é oposto ao literal, criticando o mau tempo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é negação polêmica na polifonia de Bakhtin e Ducrot?",
+          "back": "Marca pela qual o locutor convoca e refuta um enunciador anterior. Exemplo: A automação não eliminará toda a criatividade humana pressupõe uma voz que defendia essa eliminação, agora rejeitada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função das aspas de distanciamento em a neutralidade absoluta dos algoritmos?",
+          "back": "Sinalizam que o locutor encena uma voz alheia sem aderir a ela, revelando reserva crítica ou escárnio. O autor distancia-se do conteúdo entre aspas, não endossando a ideia.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são quadros modais em Oswald Ducrot?",
+          "back": "Estruturas de enunciação que organizam pontos de vista possíveis sobre um estado de coisas. Articulam ponto de vista do enunciador, ponto de vista do enunciatário, ponto de vista do conteúdo e ponto de vista do enunciador sobre o conteúdo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre paráfrase e paródia como intertextualidade implícita?",
+          "back": "Paráfrase mantém convergência ideológica com o texto-fonte, reescrevendo com o mesmo sentido. Paródia inverte criticamente, de forma irônica ou humorística, o sentido original do texto-fonte.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o futuro do pretérito de reserva no jornalismo?",
+          "back": "Modalizador que indica distanciamento do enunciador diante de dado não confirmado. Exemplo: O grupo teria desviado recursos sinaliza que a informação não foi comprovada pelo locutor.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais são os três níveis dos atos de fala?",
+          "back": "Locucionário: emissão do enunciado com sentido. Ilocucionário: força performativa da fala (prometer, ordenar, afirmar). Perlocucionário: efeito produzido no ouvinte (convencer, assustar, persuadir).",
+          "tag": "Conceito"
         }
       ]
     }
