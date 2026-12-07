@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:25:02.141Z",
+  "updatedAt": "2026-12-07T23:39:48.736Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7854,6 +7854,124 @@
           "front": "Qual é a pegadinha comum ao interpretar a esperança de uma variável aleatória?",
           "back": "A esperança é a média de longo prazo, não um resultado garantido em uma única realização. Pode ser um valor que a variável nunca assume.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/povos-originarios": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "povos-originarios",
+      "updatedAt": "2026-12-07T23:39:41.595Z",
+      "cards": [
+        {
+          "front": "Qual erro comum ao estudar povos indígenas na História do Brasil?",
+          "back": "Tratá-los como sociedades do passado, ignorando que são contemporâneos, com línguas, instituições e projetos políticos próprios, conforme o Censo 2022.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quantas etnias e línguas indígenas o Censo Demográfico de 2022 identificou no Brasil?",
+          "back": "391 etnias, povos ou grupos indígenas e 295 línguas indígenas faladas em domicílio, com autodeclaração e possibilidade de até duas etnias por pessoa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tronco linguístico era mais difundido no litoral e grandes rios no contato europeu?",
+          "back": "O tronco Tupi, incluindo tupinambá, tupiniquim, potiguara e temiminó, base da língua geral usada por jesuítas e bandeirantes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tronco linguístico concentra-se principalmente no Planalto Central e interior do Brasil?",
+          "back": "O tronco Jê, presente em Goiás, Minas Gerais, Maranhão, Piauí, Tocantins e parte do Mato Grosso, com grupos como kayapó, xavante, xerente, kaingang e guajajara.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o principal problema dos documentos coloniais como fontes para a história indígena?",
+          "back": "Eles podem registrar observações, mas também justificam conquista e catequese, exigindo interpretação crítica quanto à autoria e condições de produção.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que a Constituição de 1988 garantiu aos povos indígenas no Brasil?",
+          "back": "Direitos originários aos territórios tradicionalmente ocupados e às práticas culturais próprias, impulsionando a demarcação de terras e a participação indígena na constituinte.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel e destino do Serviço de Proteção ao Índio (SPI)?",
+          "back": "Órgão criado para proteger indígenas, envolvido em denúncias de maus-tratos e corrupção, sendo extinto e substituído pela FUNAI.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é a tese do marco temporal nos conflitos fundiários indígenas?",
+          "back": "Tese que restringe o direito à terra indígena à ocupação em 5 de outubro de 1988, data da Constituição, sendo contestada pelos povos originários.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são as principais articulações do movimento indígena contemporâneo no Brasil?",
+          "back": "União das Nações Indígenas (UNI) e Articulação dos Povos Indígenas do Brasil (APIB), organizações que promovem mobilizações como o Acampamento Terra Livre.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a etnogênese entre povos indígenas?",
+          "back": "Processos de formação, transformação e ressurgimento de identidades indígenas, mostrando que as identidades são dinâmicas e não estáticas ou puras.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/estatistica/correlacao-e-regressao": {
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "subjectSlug": "estatistica",
+      "slug": "correlacao-e-regressao",
+      "updatedAt": "2026-12-07T23:39:48.736Z",
+      "cards": [
+        {
+          "front": "Qual o intervalo de valores do coeficiente de correlação de Pearson r e o que r=0 indica?",
+          "back": "r varia de -1 a 1. r=0 indica ausência de associação linear, mas não exclui relação não linear perfeita.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fórmula calcula a inclinação b da reta de regressão linear simples por mínimos quadrados?",
+          "back": "b = Σ(xi - x̄)(yi - ȳ) / Σ(xi - x̄)², onde x̄ e ȳ são as médias amostrais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a interpretação correta do intercepto a na regressão ŷ = a + bx?",
+          "back": "a = ȳ - b x̄ é o valor previsto de y quando x=0, mas pode não ter significado prático se x=0 estiver fora da faixa observada.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a relação entre coeficiente de determinação R² e correlação de Pearson r na regressão linear simples com intercepto?",
+          "back": "R² = r². Mede a proporção da variação de y explicada pelo modelo, não estabelece causalidade.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que não se pode concluir causalidade apenas pela forte correlação entre sorvete e afogamentos?",
+          "back": "Ambos podem ser influenciados por uma variável de confusão, como a temperatura alta no verão, gerando associação espúria.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o estimador OLS do vetor de parâmetros β na regressão linear múltipla?",
+          "back": "β̂ = (XᵀX)⁻¹Xᵀy, desde que XᵀX seja não singular (posto completo).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que mede a distância de Cook no diagnóstico de regressão?",
+          "back": "Mede a influência de uma observação nos coeficientes estimados; valores grandes indicam ponto influente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre intervalo de confiança para a média de Y e intervalo de predição para Y em x0?",
+          "back": "O intervalo de predição é mais largo porque inclui a variabilidade do erro individual além da estimativa da média.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual pressuposto de Gauss-Markov é violado se a variância dos erros não é constante entre os valores de x?",
+          "back": "Homoscedasticidade. A violação é chamada heterocedasticidade e invalida os erros padrão usuais do OLS.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é regressão em direção à média segundo Galton?",
+          "back": "Filhos de pais muito altos ou baixos tendem a ter estatura mais próxima da média da população, ilustrando regressão, não causalidade direta.",
+          "tag": "Conceito"
         }
       ]
     }

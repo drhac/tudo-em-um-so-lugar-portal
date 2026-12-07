@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T23:25:02.141Z",
+  "lastRunAt": "2026-12-07T23:39:48.736Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10776,6 +10776,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T23:25:02.141Z"
+    },
+    {
+      "id": "history-content/povos-originarios-p3-2026-12-07T23:39:41.595Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "povos-originarios",
+      "href": "/humanas/historia/povos-originarios/",
+      "beforeChars": 51357,
+      "addedChars": 627,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T23:39:41.595Z"
+    },
+    {
+      "id": "statistics-content/correlacao-e-regressao-p3-2026-12-07T23:39:48.736Z",
+      "phase": 3,
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "slug": "correlacao-e-regressao",
+      "href": "/exatas/estatistica/correlacao-e-regressao/",
+      "beforeChars": 38412,
+      "addedChars": 71,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T23:39:48.736Z"
     }
   ]
 }

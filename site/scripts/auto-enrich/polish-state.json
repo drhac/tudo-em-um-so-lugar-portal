@@ -1607,9 +1607,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T23:25:02.141Z"
+    },
+    "history-content/povos-originarios": {
+      "subject": "História",
+      "slug": "povos-originarios",
+      "deckKey": "humanas/historia/povos-originarios",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 627,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T23:39:41.595Z"
+    },
+    "statistics-content/correlacao-e-regressao": {
+      "subject": "Estatística",
+      "slug": "correlacao-e-regressao",
+      "deckKey": "exatas/estatistica/correlacao-e-regressao",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 71,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T23:39:48.736Z"
     }
   },
-  "lastRunAt": "2026-12-07T23:25:02.141Z",
+  "lastRunAt": "2026-12-07T23:39:48.736Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
