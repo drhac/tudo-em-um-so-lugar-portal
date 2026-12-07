@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T12:10:03.612Z",
+  "lastRunAt": "2026-12-07T12:25:03.785Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9331,6 +9331,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T12:10:03.612Z"
+    },
+    {
+      "id": "geography-content/biomas-e-dominios-p3-2026-12-07T12:24:45.586Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "biomas-e-dominios",
+      "href": "/humanas/geografia/biomas-e-dominios/",
+      "beforeChars": 41079,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T12:24:45.586Z"
+    },
+    {
+      "id": "redacao-content/leitura-da-proposta-p3-2026-12-07T12:25:03.785Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "leitura-da-proposta",
+      "href": "/outros/redacao/leitura-da-proposta/",
+      "beforeChars": 55072,
+      "addedChars": -3,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T12:25:03.785Z"
     }
   ]
 }

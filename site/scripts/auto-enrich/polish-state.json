@@ -587,9 +587,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T12:10:03.612Z"
+    },
+    "geography-content/biomas-e-dominios": {
+      "subject": "Geografia",
+      "slug": "biomas-e-dominios",
+      "deckKey": "humanas/geografia/biomas-e-dominios",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T12:24:45.586Z"
+    },
+    "redacao-content/leitura-da-proposta": {
+      "subject": "Redação",
+      "slug": "leitura-da-proposta",
+      "deckKey": "outros/redacao/leitura-da-proposta",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -3,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T12:25:03.785Z"
     }
   },
-  "lastRunAt": "2026-12-07T12:10:03.612Z",
+  "lastRunAt": "2026-12-07T12:25:03.785Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:10:03.612Z",
+  "updatedAt": "2026-12-07T12:25:03.785Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2879,6 +2879,124 @@
           "front": "Qual a regra de crase antes de verbo no infinitivo?",
           "back": "Não há crase antes de verbo no infinitivo. Exemplo correto: “Frente aos problemas, visa reduzir desigualdades”, sem crase antes de “reduzir”.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/geografia/biomas-e-dominios": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "biomas-e-dominios",
+      "updatedAt": "2026-12-07T12:24:45.586Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre bioma e domínio morfoclimático de Ab'Sáber?",
+          "back": "Bioma recorta conjuntos ecológicos e biogeográficos definidos por vegetação e clima; domínio morfoclimático integra relevo, clima, hidrografia, solos e vegetação em unidades paisagísticas de grande escala, admitindo heterogeneidade interna e enclaves.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os seis biomas continentais reconhecidos pelo IBGE?",
+          "back": "Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são ecótonos nos limites dos biomas?",
+          "back": "Zonas de transição entre biomas onde ocorrem combinações de espécies e formações vegetais vizinhas, sem fronteiras naturais abruptas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre pirofitas e pirofitos no Cerrado?",
+          "back": "Pirofitas dependem do fogo para completar seu ciclo vital; pirofitos toleram queimas recorrentes e sobrevivem ao fogo, mas não necessitam dele para se reproduzir.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais adaptações xerofíticas são típicas da Caatinga?",
+          "back": "Suculência no caule ou folhas, caducifólia (perda de folhas na seca) e fotossíntese CAM, que abre os estômatos à noite para reduzir perda hídrica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o pulso de inundação no Pantanal?",
+          "back": "Ciclo hidrológico sazonal de cheias e secas que determina a distribuição da biota, com adaptações de plantas e animais às variações do nível da água.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o solo predominante no Cerrado e sua característica de fertilidade?",
+          "back": "Latossolo vermelho distrófico, profundamente intemperizado, com baixa fertilidade natural, acidez e baixa disponibilidade de nutrientes.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a principal pegadinha ao comparar bioma e domínio morfoclimático?",
+          "back": "Não são sinônimos: bioma enfatiza conjuntos ecológicos e biogeográficos; domínio morfoclimático enfatiza a integração dos elementos físicos da paisagem, podendo conter enclaves de outras províncias fitogeográficas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais formações vegetais compõem o Cerrado segundo o IBGE?",
+          "back": "Campo limpo, campo sujo, campo rupestre, cerrado sensu stricto, cerrado ralo, cerrado denso, mata de galeria e veredas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são capões e vazantes no Pantanal?",
+          "back": "Capões são ilhas de floresta em meio aos campos alagáveis; vazantes são áreas de drenagem onde a água escoa após a cheia, formando corredores de vegetação.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/leitura-da-proposta": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "leitura-da-proposta",
+      "updatedAt": "2026-12-07T12:25:03.785Z",
+      "cards": [
+        {
+          "front": "Quais são os quatro núcleos da leitura cirúrgica da frase-tema na redação vestibular?",
+          "back": "Núcleo do assunto (macrotema), núcleo problematizador (desafios, obstáculos, caminhos), núcleo delimitador (recorte específico do grupo ou fenômeno) e núcleo espacial e temporal (no Brasil, sociedade contemporânea).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o tangenciamento do tema na redação do ENEM?",
+          "back": "É quando o candidato aborda o assunto geral, mas foge do recorte específico exigido pela proposta, resultando em perda severa na Competência 2.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o erro de considerar os textos motivadores proibidos na redação?",
+          "back": "Não são proibidos, mas copiá-los ou depender exclusivamente deles trava a Competência 2 no ENEM; podem ser parafraseados como ponto de partida com repertório externo.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a penalização por esquecer o recorte \"no Brasil\" na redação do ENEM?",
+          "back": "Redações que generalizam para \"a humanidade\" ou \"o mundo todo\" sem ancorar na realidade brasileira perdem pontos na Competência 2 e na Competência 3.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual gênero textual é exigido pela UEM, UNICAMP ou UFPR em vez da dissertação-argumentativa do ENEM?",
+          "back": "Gêneros específicos como carta aberta ao secretário municipal ou artigo de opinião; entregar modelo ENEM gera penalização grave por inadequação ao gênero.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a operação cognitiva exigida pelo verbo de comando \"discutir\" na redação?",
+          "back": "Exposição de pontos de vista contrários ou complementares, confronto de teses e antíteses, com posicionamento fundamentado e embate racional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os elementos obrigatórios da proposta de intervenção na redação?",
+          "back": "Agente, ação, meio e finalidade, devendo estar alinhados aos direitos humanos e à diversidade.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença entre citação, paráfrase e referência sem plágio no diálogo intertextual?",
+          "back": "Citação reproduz trecho entre aspas com autoria; paráfrase reescreve com outras palavras mantendo o sentido; referência menciona a fonte sem copiar, evitando plágio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que fazer quando os textos motivadores são contraditórios, ausentes ou multimodais?",
+          "back": "Identificar a tensão entre os textos, buscar repertório externo se ausentes e interpretar imagens, infográficos ou vídeos como parte do corpus argumentativo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença entre interlocutor real e imaginário na redação vestibular?",
+          "back": "O interlocutor real é a banca examinadora; o imaginário é o destinatário do gênero exigido, como secretário ou leitor de jornal, determinando o registro de linguagem.",
+          "tag": "Conceito"
         }
       ]
     }
