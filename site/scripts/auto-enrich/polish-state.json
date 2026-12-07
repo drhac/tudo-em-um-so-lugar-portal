@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T04:51:22.782Z",
+  "lastRunAt": "2026-12-07T05:06:14.675Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -319,6 +319,22 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T04:51:22.782Z"
+    },
+    "geography-content/regioes-brasileiras": {
+      "subject": "Geografia",
+      "slug": "regioes-brasileiras",
+      "addedChars": 6460,
+      "h2Count": 6,
+      "chapterTitles": [
+        "Regionalizações do Brasil: como dividir o território com critérios diferentes",
+        "A regionalização do IBGE: cinco regiões por critérios socioeconômicos",
+        "Pedro Pinchas Geiger: regiões naturais e a base física do território",
+        "Milton Santos: espaço geográfico, redes e a divisão técnica do trabalho",
+        "Tabela comparativa das principais regionalizações do Brasil",
+        "Exemplos aplicados e resolução passo a passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T05:06:14.675Z"
     }
   }
 }

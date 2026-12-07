@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T04:51:22.782Z",
+  "lastRunAt": "2026-12-07T05:06:14.675Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8247,6 +8247,31 @@
       "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T04:51:22.782Z"
+    },
+    {
+      "id": "geography-content/regioes-brasileiras-p3b-2026-12-07T05:06:14.675Z",
+      "phase": 4,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "regioes-brasileiras",
+      "href": "/humanas/geografia/regioes-brasileiras/",
+      "beforeChars": 4725,
+      "addedChars": 6460,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 6,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Regionalizações do Brasil: como dividir o território com critérios diferentes",
+        "A regionalização do IBGE: cinco regiões por critérios socioeconômicos",
+        "Pedro Pinchas Geiger: regiões naturais e a base física do território",
+        "Milton Santos: espaço geográfico, redes e a divisão técnica do trabalho",
+        "Tabela comparativa das principais regionalizações do Brasil",
+        "Exemplos aplicados e resolução passo a passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T05:06:14.675Z"
     }
   ]
 }
