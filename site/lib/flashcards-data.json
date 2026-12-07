@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:10:07.484Z",
+  "updatedAt": "2026-12-07T13:24:45.498Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -3341,6 +3341,114 @@
           "front": "Quais são os componentes do modelo de Toulmin aplicado aos conectivos de prova?",
           "back": "Dados, garantia, qualificador e respaldo constituem os elementos que estruturam a argumentação e orientam a escolha dos conectivos de prova.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/geografia/formacao-territorial-do-brasil": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "formacao-territorial-do-brasil",
+      "updatedAt": "2026-12-07T13:21:09.706Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre território e fronteira segundo a aula?",
+          "back": "Território é espaço apropriado e organizado por relações de poder. Fronteira é limite político, mas também zona de contato e circulação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que o Tratado de Tordesilhas não representava geograficamente?",
+          "back": "Não correspondia a um levantamento preciso do interior continental, traçando apenas uma linha de partilha entre as coroas ibéricas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o primeiro produto de exportação da colonização portuguesa no Brasil?",
+          "back": "O pau-brasil, explorado inicialmente no litoral antes da implantação dos engenhos de açúcar.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais grupos foram escravizados para sustentar a extração e a agricultura colonial?",
+          "back": "Indígenas e, em escala crescente, africanos traficados, sustentados pela violência colonial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a colonização não encontrou um vazio demográfico no Brasil?",
+          "back": "Povos indígenas já ocupavam e transformavam ambientes com diversidade linguística, redes de troca e manejo próprio.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que a formação do território brasileiro envolve além da história de mapas?",
+          "back": "Envolve quem controlava a terra, o trabalho e os caminhos, refletindo relações de poder e interesses mercantis e imperiais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a base econômica inicial da ocupação portuguesa no litoral?",
+          "back": "A exploração do pau-brasil e a implantação de engenhos de açúcar, sustentadas por trabalho escravo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual erro comum ao interpretar o Tratado de Tordesilhas?",
+          "back": "Acreditar que ele definia com precisão o interior continental, quando na verdade traçava apenas uma linha de partilha sem levantamento detalhado.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/redacao/conclusao-e-proposta-de-intervencao": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "conclusao-e-proposta-de-intervencao",
+      "updatedAt": "2026-12-07T13:24:45.498Z",
+      "cards": [
+        {
+          "front": "Quais são os cinco elementos obrigatórios da proposta de intervenção na Competência 5 do ENEM?",
+          "back": "Agente, ação, meio ou modo, finalidade e detalhamento. Todos devem estar presentes em ao menos uma proposta para pontuar integralmente na C5.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a consequência de propor censura prévia, pena de morte ou tortura na redação do ENEM?",
+          "back": "Desrespeitar os direitos humanos zera a Competência 5, segundo a matriz vigente do INEP desde 2018, sem anular necessariamente a redação inteira.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que apresentar duas propostas incompletas não soma cinco elementos na Competência 5 do ENEM?",
+          "back": "O corretor avalia a proposta mais completa. Dois esboços com três elementos cada não atingem o requisito de uma proposta com todos os cinco elementos válidos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais agentes são considerados nulos e não pontuam na proposta de intervenção do ENEM?",
+          "back": "Agentes genéricos como alguem, todos, a gente e nos nao sao aceitos. Deve-se nomear instituicao especifica, esfera governamental ou ministerio competente.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual conectivo conclusivo e adequado para iniciar a conclusao com proposta de intervencao no ENEM?",
+          "back": "Conectivos como Portanto, Logo ou Diante do exposto, seguidos da retomada da tese e apresentacao da proposta de intervencao.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de conclusao e comum em FUVEST e UNESP quando o genero nao exige proposta de acao?",
+          "back": "Conclusao por sintese, que retoma as ideias principais desenvolvidas no corpo do texto sem introduzir novas informacoes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a conclusao circular em redação de vestibular?",
+          "back": "Retorna elementos da introducao, como repertorio, imagem, citacao ou problema, criando simetria estrutural e coesao ao texto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual e a diferenca entre meio e modo na proposta de intervencao da Competencia 5?",
+          "back": "Meio e o instrumento ou recurso usado, enquanto modo e a forma como a ação e executada. Ambos exigem preposicoes como por meio de, mediante ou atraves de.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual e o risco de usar apenas o Governo como agente na proposta de intervencao do ENEM?",
+          "back": "E aceito, mas nomear o ministerio, esfera ou instituicao especifica demonstra maior repertorio e seguranca argumentativa ao corretor.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como o detalhamento da finalidade deve ser construido na proposta de intervencao?",
+          "back": "Deve apresentar o efeito do efeito, ou seja, a consequencia esperada da acao, vinculando-a aos problemas levantados no desenvolvimento.",
+          "tag": "Conceito"
         }
       ]
     }

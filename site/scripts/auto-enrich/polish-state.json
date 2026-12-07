@@ -683,9 +683,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T13:10:07.484Z"
+    },
+    "geography-content/formacao-territorial-do-brasil": {
+      "subject": "Geografia",
+      "slug": "formacao-territorial-do-brasil",
+      "deckKey": "humanas/geografia/formacao-territorial-do-brasil",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 8,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T13:21:09.706Z"
+    },
+    "redacao-content/conclusao-e-proposta-de-intervencao": {
+      "subject": "Redação",
+      "slug": "conclusao-e-proposta-de-intervencao",
+      "deckKey": "outros/redacao/conclusao-e-proposta-de-intervencao",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T13:24:45.498Z"
     }
   },
-  "lastRunAt": "2026-12-07T13:10:07.484Z",
+  "lastRunAt": "2026-12-07T13:24:45.498Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

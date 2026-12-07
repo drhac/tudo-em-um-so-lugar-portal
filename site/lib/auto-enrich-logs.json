@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T13:10:07.484Z",
+  "lastRunAt": "2026-12-07T13:24:45.498Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9467,6 +9467,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T13:10:07.484Z"
+    },
+    {
+      "id": "geography-content/formacao-territorial-do-brasil-p3-2026-12-07T13:21:09.706Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "formacao-territorial-do-brasil",
+      "href": "/humanas/geografia/formacao-territorial-do-brasil/",
+      "beforeChars": 4517,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 8,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T13:21:09.706Z"
+    },
+    {
+      "id": "redacao-content/conclusao-e-proposta-de-intervencao-p3-2026-12-07T13:24:45.498Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "conclusao-e-proposta-de-intervencao",
+      "href": "/outros/redacao/conclusao-e-proposta-de-intervencao/",
+      "beforeChars": 47474,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T13:24:45.498Z"
     }
   ]
 }
