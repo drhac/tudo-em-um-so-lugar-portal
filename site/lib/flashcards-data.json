@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:55:30.472Z",
+  "updatedAt": "2026-12-07T14:10:07.194Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -3685,6 +3685,124 @@
           "front": "Como evitar repetição viciosa usando substituição nominal e verbal?",
           "back": "Use um, outro, mesmo, tal ou substitua predicados por elipse ou sinônimo. Exemplo: O governo anunciou medidas. Tal iniciativa exige fiscalização. Evite o mesmo como pronome pessoal e mantenha a função sintática do termo substituído.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/geografia/globalizacao-e-comercio": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "globalizacao-e-comercio",
+      "updatedAt": "2026-12-07T14:07:02.751Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre globalização e compressão espaço-tempo segundo David Harvey?",
+          "back": "Globalização é a intensificação desigual de conexões entre lugares. Compressão espaço-tempo é a experiência de aceleração das circulações sob o capitalismo, não o desaparecimento do espaço nem das distâncias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as quatro dimensões da globalização citadas na aula?",
+          "back": "Dimensões econômica, política, cultural e tecnológica, entrelaçadas no processo de intensificação das conexões entre regiões do planeta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é Divisão Internacional do Trabalho na globalização?",
+          "back": "Distribuição desigual de tarefas produtivas entre países: sedes, P&D, patentes e finanças concentram poder e renda, enquanto regiões fornecedoras enfrentam especialização e vulnerabilidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o Meio Técnico-Científico-Informacional (MTCI)?",
+          "back": "Conjunto de infraestruturas e atividades de alta tecnologia, P&D, serviços avançados e comunicação que sustentam a globalização e geram desigualdades territoriais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre MTCI e desigualdade regional?",
+          "back": "O MTCI concentra-se em regiões já desenvolvidas, acentuando desigualdades, pois áreas periféricas têm menor acesso a tecnologia, inovação e qualificação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o papel da OMC na dimensão política da globalização?",
+          "back": "Organismo internacional que regula o comércio entre Estados, estabelecendo regras e resolvendo disputas comerciais no âmbito global.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha sobre a vantagem comparativa no comércio internacional?",
+          "back": "Não significa que um país seja melhor em tudo, mas que deve especializar-se no bem de menor custo de oportunidade e comerciar com outros.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que a globalização não aboliu a distância geográfica?",
+          "back": "Infraestrutura, fronteiras, renda e poder determinam quem acessa as redes de transporte, comunicação e finanças, mantendo desigualdades de acesso.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são cadeias de valor globais?",
+          "back": "Redes de produção coordenadas por empresas transnacionais que distribuem projeto, componentes, montagem e distribuição por diferentes países.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual risco cultural associado à globalização?",
+          "back": "Homogeneização cultural, com difusão de hábitos, línguas e valores dominantes que podem sufocar culturas locais e diversidade.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/redacao/citacao-e-parafrase": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "citacao-e-parafrase",
+      "updatedAt": "2026-12-07T14:10:07.194Z",
+      "cards": [
+        {
+          "front": "No ENEM, por que nunca escrever \"segundo o texto motivador 2\" ao usar dados da coletânea?",
+          "back": "O leitor presumido da redação do ENEM não está lendo a coletânea da prova. Cite a fonte real mencionada no texto, como IBGE ou OMS, para evitar erro de referência e perda de pontos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o risco de trocar \"cerca de 40% dos jovens\" por \"aproximadamente 40% dos adolescentes\" mantendo a mesma estrutura sintática?",
+          "back": "Configura paráfrase mecânica, ou cópia maquiada. Mesmo com sinônimos, a estrutura idêntica é detectada como cópia pela banca e pode gerar penalidade por plágio.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Se você não lembra palavra por palavra de uma citação, o que deve fazer em vez de usar aspas?",
+          "back": "Tire as aspas e faça uma paráfrase indireta, atribuindo a ideia ao autor com suas próprias palavras, por exemplo: Conforme defendia Paulo Freire, a educação deve estimular a consciência crítica.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o limite máximo recomendado para citação direta curta na redação de vestibular?",
+          "back": "Prefira trechos curtos, de no máximo 1 a 2 linhas, entre aspas duplas. Citações longas consomem linhas preciosas e podem comprometer a Competência 3 do ENEM, que avalia a autoria do texto.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são reticências entre colchetes [...] em uma citação parcial e quando podem ser usadas?",
+          "back": "Sinalizam omissão de palavras, frases ou períodos não essenciais. Só podem ser usadas se não alterarem o significado nem descontextualizarem o autor; suprimir conectivos adversativos pode inverter a argumentação.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual tipo de citação é mais recomendado em provas de elite como FUVEST e UNICAMP para demonstrar autonomia intelectual?",
+          "back": "A paráfrase livre, que reconstrói a ideia a partir da própria linha de raciocínio do redator e a integra à tese da redação, demonstrando domínio conceitual sem depender de transcrição literal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em síntese fiel no estilo UFPR, o que é obrigatório ao apresentar argumentos de autores distintos?",
+          "back": "Atribuir corretamente cada argumento ao autor original, evitando confundir a voz do texto-base com a opinião do candidato e garantindo fidelidade ao sentido de cada enunciador.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como citar uma ideia acessada apenas por meio de um autor secundário em redação acadêmica?",
+          "back": "Indique o autor primário acessado via autor secundário, citando a fonte secundária como intermediária. Isso evita atribuir ao autor primário uma leitura que você não consultou diretamente.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o erro de usar aspas para uma frase aproximada de um autor?",
+          "back": "As aspas exigem reprodução fiel e exata das palavras. Se a frase é aproximada, não use aspas; faça paráfrase indireta atribuindo a ideia ao autor com suas próprias palavras.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza alusão histórica, literária ou cultural na redação e qual cuidado é indispensável?",
+          "back": "Remete sinteticamente a evento, obra ou conceito reconhecido sem transcrever frases. Deve ser acompanhada de explicação clara para que o argumento não fique obscuro ou descontextualizado.",
+          "tag": "Conceito"
         }
       ]
     }

@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T13:55:30.472Z",
+  "lastRunAt": "2026-12-07T14:10:07.194Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9569,6 +9569,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T13:55:30.472Z"
+    },
+    {
+      "id": "geography-content/globalizacao-e-comercio-p3-2026-12-07T14:07:02.751Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "globalizacao-e-comercio",
+      "href": "/humanas/geografia/globalizacao-e-comercio/",
+      "beforeChars": 15340,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T14:07:02.751Z"
+    },
+    {
+      "id": "redacao-content/citacao-e-parafrase-p3-2026-12-07T14:10:07.194Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "citacao-e-parafrase",
+      "href": "/outros/redacao/citacao-e-parafrase/",
+      "beforeChars": 45771,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T14:10:07.194Z"
     }
   ]
 }

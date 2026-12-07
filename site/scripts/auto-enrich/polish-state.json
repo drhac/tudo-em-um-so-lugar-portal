@@ -755,9 +755,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T13:55:30.472Z"
+    },
+    "geography-content/globalizacao-e-comercio": {
+      "subject": "Geografia",
+      "slug": "globalizacao-e-comercio",
+      "deckKey": "humanas/geografia/globalizacao-e-comercio",
+      "pagesChecked": 1,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T14:07:02.751Z"
+    },
+    "redacao-content/citacao-e-parafrase": {
+      "subject": "Redação",
+      "slug": "citacao-e-parafrase",
+      "deckKey": "outros/redacao/citacao-e-parafrase",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T14:10:07.194Z"
     }
   },
-  "lastRunAt": "2026-12-07T13:55:30.472Z",
+  "lastRunAt": "2026-12-07T14:10:07.194Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
