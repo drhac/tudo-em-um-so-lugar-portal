@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:24:45.498Z",
+  "updatedAt": "2026-12-07T13:40:11.334Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -3449,6 +3449,124 @@
           "front": "Como o detalhamento da finalidade deve ser construido na proposta de intervencao?",
           "back": "Deve apresentar o efeito do efeito, ou seja, a consequencia esperada da acao, vinculando-a aos problemas levantados no desenvolvimento.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/geomorfologia-e-relevo": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "geomorfologia-e-relevo",
+      "updatedAt": "2026-12-07T13:39:47.676Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre intemperismo e erosão na geomorfologia?",
+          "back": "Intemperismo é a alteração ou fragmentação da rocha no próprio local, sem transporte de material. Erosão envolve a remoção e o transporte dos materiais intemperizados por agentes como água, vento, gelo ou gravidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que não ocorrem fiordes no território brasileiro?",
+          "back": "Fiordes resultam da modelagem glaciar de vales em U seguida de transgressão marinha. O Brasil não sofreu glaciação quaternária de grande porte, estando fora das áreas afetadas por geleiras continentais.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual agente modelador forma fiordes e qual a forma transversal do vale escavado?",
+          "back": "Fiordes são esculpidos por geleiras continentais durante eras glaciais e invadidos pelo mar após o degelo. O vale glaciar tem seção transversal em U, com paredes íngremes e fundo amplo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são soleiras rochosas ou morrenas terminais submersas em fiordes?",
+          "back": "São elevações no fundo dos fiordes que tornam a embocadura mais rasa do que as partes internas profundas, resultantes de depósitos glaciais ou resistência diferencial da rocha.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre frente e reverso de uma cuesta?",
+          "back": "A frente da cuesta é a encosta íngreme formada por camada de rocha resistente; o reverso é o lado mais suave, correspondente ao declive original das camadas sedimentares inclinadas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como se calcula o índice de bifurcação (Rb) em redes de drenagem de Horton e Strahler?",
+          "back": "Rb é a razão entre o número de segmentos de uma ordem e o número de segmentos da ordem imediatamente inferior. Valores altos indicam redes densamente ramificadas, comuns em solos impermeáveis ou rochas pouco permeáveis.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o erro comum ao classificar deltas e estuários como feições semelhantes?",
+          "back": "Deltas são depósitos sedimentares na foz de rios, com acúmulo de material; estuários são entradas de mar submersas em vales fluviais, dominadas pela ação marítima e mistura de águas, sem acúmulo significativo de sedimento.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são paleossuperfícies no Planalto Brasileiro e por que são relevantes?",
+          "back": "São superfícies de erosão relíquias, antigas e planificadas, preservadas no Planalto Brasileiro. Indicam episódios antigos de estabilidade geomorfológica e intemperismo prolongado, sendo formas fossilizadas do relevo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais processos predominam em ambientes periglaciais e quais formas geram?",
+          "back": "Predominam processos criogênicos como congelamento e descongelamento (gelifração), solifluxão e crioturbação. Geram formas como polígonos de wedges de gelo, pingos e depressões periglaciais, comuns no sul do Brasil.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como a impermeabilização urbana afeta a resposta hidrológica de bacias?",
+          "back": "A impermeabilização reduz a infiltração, aumenta o escoamento superficial e o pico de enchentes, diminui o tempo de concentração e altera a conectividade de sedimentos, elevando o risco de inundações e deslizamentos.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/competencias-do-enem": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "competencias-do-enem",
+      "updatedAt": "2026-12-07T13:40:11.334Z",
+      "cards": [
+        {
+          "front": "Qual o número de corretores e a escala de notas por competência na redação do ENEM?",
+          "back": "Dois corretores independentes atribuem notas de 0 a 200 pontos em cada uma das cinco competências, totalizando até 1.000 pontos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os limites de discrepância que acionam o terceiro corretor no ENEM?",
+          "back": "Diferença superior a 100 pontos na nota total ou superior a 80 pontos em qualquer competência isolada aciona o terceiro corretor.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O desrespeito aos direitos humanos zera toda a redação do ENEM?",
+          "back": "Não. Conforme regras vigentes do INEP, zera apenas a Competência 5 (0/200), não toda a redação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O título é obrigatório na redação do ENEM?",
+          "back": "Não. É opcional, conta como linha usada no limite de 30 linhas e não dá pontos extras.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os requisitos para obter 200 pontos na Competência 1 do ENEM?",
+          "back": "Estrutura sintática excelente, no máximo 1 falha e até 2 desvios leves não recorrentes.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais erros travam a nota da Competência 1 entre 120 e 160 pontos?",
+          "back": "Truncamentos, vírgula entre sujeito e verbo e desvios recorrentes de crase ou concordância.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que significa repertório legitimado, pertinente e produtivo na Competência 2?",
+          "back": "É um repertório externo reconhecido (autor, obra, lei, fato), diretamente conectado ao tema e que gera análise causal própria do candidato.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os quatro elementos obrigatórios da proposta de intervenção na Competência 5?",
+          "back": "Agente, ação, meio/modo e finalidade, detalhados em 6 a 8 linhas na conclusão.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre prova lógica e persuasão retórica no texto dissertativo-argumentativo?",
+          "back": "A prova lógica (logos) busca validade interna por raciocínio; a persuasão retórica mobiliza crenças, valores e emoções do público.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo Bakhtin, o gênero textual é uma estrutura fechada e imutável?",
+          "back": "Não. É uma forma estável de enunciação socialmente significativa, relativamente estável e aberta a variações conforme a situação de comunicação.",
+          "tag": "Exceção"
         }
       ]
     }

@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T13:24:45.498Z",
+  "lastRunAt": "2026-12-07T13:40:11.334Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9501,6 +9501,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T13:24:45.498Z"
+    },
+    {
+      "id": "geography-content/geomorfologia-e-relevo-p3-2026-12-07T13:39:47.676Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "geomorfologia-e-relevo",
+      "href": "/humanas/geografia/geomorfologia-e-relevo/",
+      "beforeChars": 56738,
+      "addedChars": -2,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T13:39:47.676Z"
+    },
+    {
+      "id": "redacao-content/competencias-do-enem-p3-2026-12-07T13:40:11.334Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "competencias-do-enem",
+      "href": "/outros/redacao/competencias-do-enem/",
+      "beforeChars": 45180,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T13:40:11.334Z"
     }
   ]
 }
