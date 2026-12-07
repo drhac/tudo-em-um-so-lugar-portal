@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:39:50.715Z",
+  "updatedAt": "2026-12-07T22:54:53.147Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7500,6 +7500,124 @@
           "front": "Qual a fórmula do teorema de Bayes na forma discreta?",
           "back": "P(A|B)=P(B|A)P(A)/P(B), com P(B) obtido pela regra da probabilidade total. Serve para inverter o condicionamento e atualizar hipóteses.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/historia/nova-republica": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "nova-republica",
+      "updatedAt": "2026-12-07T22:55:09.908Z",
+      "cards": [
+        {
+          "front": "Qual presidente assumiu a presidência em 1985 após a morte de Tancredo Neves e foi eleito indiretamente?",
+          "back": "José Sarney assumiu em 1985 após a morte de Tancredo Neves, eleito indiretamente pelo Colégio Eleitoral, marcando o início da Nova República.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual mecanismo do Plano Real conteve a hiperinflação sem confisco de poupança?",
+          "back": "O Plano Real utilizou a Unidade Real de Valor (URV) como unidade de conta indexada para estabilizar preços antes da emissão do real, evitando confisco de poupanças.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual presidente foi afastado em 2016 por pedaladas fiscais e crime de responsabilidade?",
+          "back": "Dilma Rousseff foi afastada da presidência em 2016 após processo de impeachment concluído no Senado, baseado em pedaladas fiscais e crime de responsabilidade.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o primeiro presidente eleito diretamente após o regime militar e sofreu impeachment em 1992?",
+          "back": "Fernando Collor de Mello foi o primeiro presidente eleito diretamente após o regime militar em 1989 e sofreu impeachment em 1992 por crime de responsabilidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o presidencialismo de coalizão segundo Sérgio Abranches?",
+          "back": "É a necessidade do presidente formar base aliada no Congresso com múltiplos partidos, sustentada por cargos no Executivo e emendas parlamentares ao Orçamento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual emenda constitucional aprovada no governo FHC instituiu controle de gastos e responsabilidade fiscal?",
+          "back": "A Lei de Responsabilidade Fiscal de 2000, aprovada no governo FHC, estabeleceu regras de transparência e responsabilidade na gestão das contas públicas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual plano econômico de Collor confiscou poupanças e controlou preços em 1990?",
+          "back": "O Plano Collor I, lançado em 1990, confiscou poupanças acima de certo limite e congelou preços e salários para combater a inflação, gerando forte rejeição.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual direito foi ampliado pela Constituição de 1988 para analfabetos e jovens de 16 a 17 anos?",
+          "back": "A Constituição de 1988 ampliou o voto facultativo para analfabetos e jovens de 16 a 17 anos, fortalecendo a participação política no Estado Democrático de Direito.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual presidente implementou o Plano Real como ministro da Fazenda de Itamar Franco?",
+          "back": "Fernando Henrique Cardoso, como ministro da Fazenda de Itamar Franco, criou o Plano Real que estabilizou a economia brasileira em 1994.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro comum ao chamar a Constituição de 1988 de cidadã?",
+          "back": "O erro é pensar que o título cidadã implica realização imediata e universal de todos os direitos; a Constituição ampliou garantias, mas sua efetividade depende de políticas públicas.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/estatistica/intervalo-de-confianca": {
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "subjectSlug": "estatistica",
+      "slug": "intervalo-de-confianca",
+      "updatedAt": "2026-12-07T22:54:53.147Z",
+      "cards": [
+        {
+          "front": "Qual a interpretação frequentista correta de um intervalo de confiança de 95% para uma média populacional?",
+          "back": "Se repetíssemos a amostragem inúmeras vezes sob as mesmas condições, cerca de 95% dos intervalos construídos conteriam o parâmetro fixo. Para um intervalo já calculado, o parâmetro está ou não nele; não há probabilidade de 95% sobre θ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fórmula usar para IC de média populacional com desvio padrão populacional σ conhecido?",
+          "back": "IC = x̄ ± z* × σ/√n, onde x̄ é a média amostral, z* o valor crítico da normal padrão para o nível de confiança e σ/√n o erro padrão.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual fórmula usar para IC de média populacional com σ desconhecido e população aproximadamente normal?",
+          "back": "IC = x̄ ± t* × s/√n, com t* da distribuição t de Student com n−1 graus de liberdade e s o desvio padrão amostral.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o erro padrão da proporção amostral p̂ no intervalo de confiança aproximado de Wald?",
+          "back": "Erro padrão = √[p̂(1−p̂)/n], onde p̂ = x/n é a proporção amostral e n o tamanho da amostra.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em que situação a aproximação normal de Wald para proporção pode falhar?",
+          "back": "Falha com n pequeno ou proporções próximas de 0 ou 1, pois a distribuição amostral não se aproxima bem da normal; nesses casos prefere-se o intervalo exato de Clopper-Pearson.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença fundamental entre intervalo de confiança e intervalo de credibilidade?",
+          "back": "O intervalo de confiança é frequentista: o parâmetro é fixo e o intervalo é aleatório. O intervalo de credibilidade é bayesiano: o parâmetro é aleatório e o intervalo é fixo, com interpretação de probabilidade direta sobre θ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como o tamanho da amostra n afeta a margem de erro de um intervalo de confiança?",
+          "back": "Aumentar n reduz o erro padrão aproximadamente como 1/√n, diminuindo a margem de erro e deixando o intervalo mais estreito, desde que a amostra não seja enviesada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a dualidade entre intervalo de confiança bilateral e teste de hipótese bilateral?",
+          "back": "Um valor do parâmetro fora do IC de nível 1−α é rejeitado pelo teste bilateral de nível α; um valor dentro do IC não é rejeitado. Os procedimentos são equivalentes sob condições de regularidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é um pivô na construção de intervalos de confiança exatos?",
+          "back": "É uma função da amostra e do parâmetro cuja distribuição não depende de parâmetros desconhecidos, como T=(X̄−μ)/(S/√n) ~ t(n−1). Permite isolar o parâmetro e obter limites exatos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegada comum ao comparar dois grupos usando intervalos de confiança separados?",
+          "back": "Não se deve concluir diferença apenas por sobreposição visual dos intervalos individuais; deve-se construir o intervalo para a diferença entre os parâmetros e verificar se contém zero.",
+          "tag": "Pegadinha"
         }
       ]
     }

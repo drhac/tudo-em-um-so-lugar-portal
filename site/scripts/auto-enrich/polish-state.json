@@ -1535,9 +1535,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T22:39:50.715Z"
+    },
+    "history-content/nova-republica": {
+      "subject": "História",
+      "slug": "nova-republica",
+      "deckKey": "humanas/historia/nova-republica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 299,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T22:55:09.908Z"
+    },
+    "statistics-content/intervalo-de-confianca": {
+      "subject": "Estatística",
+      "slug": "intervalo-de-confianca",
+      "deckKey": "exatas/estatistica/intervalo-de-confianca",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 228,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T22:54:53.147Z"
     }
   },
-  "lastRunAt": "2026-12-07T22:39:50.715Z",
+  "lastRunAt": "2026-12-07T22:54:53.147Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
