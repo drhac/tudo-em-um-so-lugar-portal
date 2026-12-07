@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T23:39:48.736Z",
+  "lastRunAt": "2026-12-07T23:55:05.800Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10810,6 +10810,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T23:39:48.736Z"
+    },
+    {
+      "id": "history-content/pre-historia-p3-2026-12-07T23:54:50.834Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "pre-historia",
+      "href": "/humanas/historia/pre-historia/",
+      "beforeChars": 44085,
+      "addedChars": 1331,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T23:54:50.834Z"
+    },
+    {
+      "id": "statistics-content/amostragem-e-vies-p3-2026-12-07T23:55:05.800Z",
+      "phase": 3,
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "slug": "amostragem-e-vies",
+      "href": "/exatas/estatistica/amostragem-e-vies/",
+      "beforeChars": 38344,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T23:55:05.800Z"
     }
   ]
 }

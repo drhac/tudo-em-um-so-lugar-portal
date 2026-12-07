@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:39:48.736Z",
+  "updatedAt": "2026-12-07T23:55:05.800Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7971,6 +7971,124 @@
         {
           "front": "O que é regressão em direção à média segundo Galton?",
           "back": "Filhos de pais muito altos ou baixos tendem a ter estatura mais próxima da média da população, ilustrando regressão, não causalidade direta.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/pre-historia": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "pre-historia",
+      "updatedAt": "2026-12-07T23:54:50.834Z",
+      "cards": [
+        {
+          "front": "Qual o critério arqueológico que define a proto-história, diferentemente da pré-história?",
+          "back": "A coexistência de sociedades sem escrita própria com registros escritos produzidos por outras culturas alfabetizadas que mencionam esses povos ágrafos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o fim da pré-história não tem data única global?",
+          "back": "Porque a escrita surgiu em épocas diferentes em cada região, variando conforme o surgimento de registros documentados por sociedade.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o impacto nem sempre positivo da transição para a agricultura no Neolítico?",
+          "back": "Gerou excedentes e sedentarização, mas também trabalho intenso, dependência de safras, doenças por concentração populacional e disputas por terra e água.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a principal diferença entre arte rupestre parietal e mobiliar?",
+          "back": "Parietal é executada diretamente sobre superfícies rochas como paredes de cavernas; mobiliar compreende objetos portáteis como estatuetas e plaquetas decoradas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual teoria explica o peopling das Américas pela exposição da ponte terrestre Beringia durante a glaciação?",
+          "back": "A teoria de que os primeiros povos chegaram às Américas atravessando Beringia, ponte terrestre entre Ásia e América exposta no Pleistoceno.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro comum ao associar Neolítico obrigatoriamente ao uso de metais?",
+          "back": "O Neolítico é definido por agricultura e pedra polida; os metais pertencem à Idade dos Metais, podendo coexistir com proto-história, mas não definem o Neolítico.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o significado de pré-história como convenção historiográfica?",
+          "back": "É o período anterior à documentação escrita de uma sociedade, não uma época sem história, pois povos ágrafos produziram conhecimentos e instituições.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual evidência aponta para o uso controlado do fogo por Homo erectus?",
+          "back": "Evidências arqueológicas discutidas, mas amplamente associadas a Homo erectus, indicando controle do fogo durante o Paleolítico Inferior.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o erro ao tratar a evolução humana como uma escada linear?",
+          "back": "A evolução humana foi ramificada, com coexistência de diferentes hominínios e cruzamentos entre grupos, não uma progressão inevitável rumo ao Homo sapiens.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o papel do DNA antigo na reconstrução da pré-história?",
+          "back": "Oferece indícios complementares a fósseis e ferramentas, ajudando a rastrear migrações e cruzamentos entre populações humanas antigas.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/estatistica/amostragem-e-vies": {
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "subjectSlug": "estatistica",
+      "slug": "amostragem-e-vies",
+      "updatedAt": "2026-12-07T23:55:05.800Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre erro amostral e viés quanto ao aumento do tamanho da amostra n?",
+          "back": "Erro amostral diminui com o aumento de n, pois reflete variação aleatória entre amostras. Viés é desvio sistemático causado por desenho defeituoso e persiste independentemente de n.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula do estimador pontual da proporção populacional e o que representam x e n?",
+          "back": "p̂ = x/n, onde x é o número de observações com o traço na amostra e n é o tamanho total da amostra. p̂ estima a proporção populacional p.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula da margem de erro E para uma proporção com nível de confiança aproximado de 95% e qual o valor de z?",
+          "back": "E ≈ 1,96 √[p̂(1−p̂)/n], com z ≈ 1,96. Pressupõe seleção probabilística e condições adequadas; não mede viés.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Uma enquete voluntária online com 4.000 votos registra 70% favoráveis. Pode-se generalizar esse resultado para a população geral?",
+          "back": "Não. Apenas 70% dos participantes votantes apoiaram a proposta. Amostra não probabilística e auto-selecionada inviabiliza inferência rigorosa e margem de erro convencional.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza o viés de amostragem por conveniência e por que ele persiste mesmo com n grande?",
+          "back": "Seleção de unidades acessíveis ou voluntárias, sem mecanismo probabilístico. Distorce a amostra em relação à população elegível e não se corrige com aumento de n.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o efeito de não-cobertura em amostragem?",
+          "back": "Ocorre quando parte da população-alvo não está incluída na moldura amostral, impedindo sua seleção e gerando viés sistemático nas estimativas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como se calcula a estimativa de proporção em amostragem estratificada e qual condição os pesos devem satisfazer?",
+          "back": "p̂ = Σ wᵢ p̂ᵢ, onde p̂ᵢ é a proporção no estrato i e wᵢ é o peso populacional desse estrato. Os pesos devem somar 1.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que significa dizer que um estimador é imparcial e qual é a fórmula de seu viés?",
+          "back": "Um estimador θ̂ é imparcial se E(θ̂) = θ, ou seja, seu viés Viés(θ̂) = E(θ̂) − θ é nulo. A média amostral X̄ é imparcial para μ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o viés de resposta socialmente desejável?",
+          "back": "Ocorre quando os respondentes tendem a dar respostas que consideram socialmente aceitáveis em vez de respostas verdadeiras, distorcendo a variável medida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal vantagem e desvantagem da amostragem por conglomerados (clusters)?",
+          "back": "Vantagem: reduz custos de deslocamento e listagem ao sortear grupos naturais. Desvantagem: aumenta o efeito de desenho por homogeneidade intra-grupo, reduzindo precisão.",
           "tag": "Conceito"
         }
       ]

@@ -1631,9 +1631,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T23:39:48.736Z"
+    },
+    "history-content/pre-historia": {
+      "subject": "História",
+      "slug": "pre-historia",
+      "deckKey": "humanas/historia/pre-historia",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1331,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T23:54:50.834Z"
+    },
+    "statistics-content/amostragem-e-vies": {
+      "subject": "Estatística",
+      "slug": "amostragem-e-vies",
+      "deckKey": "exatas/estatistica/amostragem-e-vies",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T23:55:05.800Z"
     }
   },
-  "lastRunAt": "2026-12-07T23:39:48.736Z",
+  "lastRunAt": "2026-12-07T23:55:05.800Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
