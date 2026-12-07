@@ -1,10 +1,9 @@
-/** Origem pública do site. Pendência: definir o domínio final em produção. */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(
-  /\/+$/,
-  "",
-);
+/** Origem pública do site em produção. */
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://tudo-em-um-so-lugar.pages.dev"
+).replace(/\/+$/, "");
 
-export const SITE_NAME = "Tudo em um só lugar";
+export const SITE_NAME = "Ômega StudyS — Tudo em um só lugar";
 
 export function absoluteUrl(path = "/"): string {
   const normalized = path.startsWith("/") ? path : `/${path}`;

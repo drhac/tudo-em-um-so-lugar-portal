@@ -82,29 +82,37 @@ export const metadata: Metadata = {
     "conteúdo ensino médio",
   ],
   robots: { index: true, follow: true },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/og/omega-logo-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    siteName: "Tudo em um só lugar",
-    title: "Tudo em um só lugar — Matérias do Ensino Médio",
+    siteName: "Ômega StudyS — Tudo em um só lugar",
+    title: "Ômega StudyS — Tudo em um só lugar",
     description:
-      "Todas as matérias do ensino médio em um painel: Humanas, Exatas, Naturezas e Outros.",
-    url: "/",
+      "Caderno virtual criado por Gabriel Ruiz: 19 matérias do Ensino Médio, 316 aulas aprofundadas e laboratórios visuais 3D.",
+    url: `${SITE_URL}/`,
     images: [
       {
-        url: "/og/home.png",
+        url: "/og/omega-share.png",
         width: 1200,
         height: 630,
-        alt: "Painel com as matérias do ensino médio agrupadas por área",
+        type: "image/png",
+        alt: "Logo Ômega StudyS — Tudo em um só lugar por Gabriel Ruiz",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tudo em um só lugar — Matérias do Ensino Médio",
+    title: "Ômega StudyS — Tudo em um só lugar",
     description:
-      "Todas as matérias do ensino médio em um painel: Humanas, Exatas, Naturezas e Outros.",
-    images: ["/og/home.png"],
+      "Caderno virtual criado por Gabriel Ruiz: 19 matérias do Ensino Médio, 316 aulas aprofundadas e laboratórios visuais 3D.",
+    images: ["/og/omega-share.png"],
   },
 };
 
