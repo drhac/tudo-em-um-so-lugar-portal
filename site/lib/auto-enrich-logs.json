@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T22:24:41.498Z",
+  "lastRunAt": "2026-12-07T22:39:50.715Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10640,6 +10640,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T22:24:41.498Z"
+    },
+    {
+      "id": "history-content/mineracao-e-interiorizacao-p3-2026-12-07T22:40:01.713Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "mineracao-e-interiorizacao",
+      "href": "/humanas/historia/mineracao-e-interiorizacao/",
+      "beforeChars": 58340,
+      "addedChars": 108,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T22:40:01.713Z"
+    },
+    {
+      "id": "statistics-content/probabilidade-condicional-p3-2026-12-07T22:39:50.715Z",
+      "phase": 3,
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "slug": "probabilidade-condicional",
+      "href": "/exatas/estatistica/probabilidade-condicional/",
+      "beforeChars": 34527,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T22:39:50.715Z"
     }
   ]
 }

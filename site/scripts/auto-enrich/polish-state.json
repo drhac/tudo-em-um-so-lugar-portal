@@ -1511,9 +1511,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T22:24:41.498Z"
+    },
+    "history-content/mineracao-e-interiorizacao": {
+      "subject": "História",
+      "slug": "mineracao-e-interiorizacao",
+      "deckKey": "humanas/historia/mineracao-e-interiorizacao",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 108,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T22:40:01.713Z"
+    },
+    "statistics-content/probabilidade-condicional": {
+      "subject": "Estatística",
+      "slug": "probabilidade-condicional",
+      "deckKey": "exatas/estatistica/probabilidade-condicional",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T22:39:50.715Z"
     }
   },
-  "lastRunAt": "2026-12-07T22:24:41.498Z",
+  "lastRunAt": "2026-12-07T22:39:50.715Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:24:41.498Z",
+  "updatedAt": "2026-12-07T22:39:50.715Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7382,6 +7382,124 @@
           "front": "Qual erro comum ao misturar pronomes de tratamento e 2ª pessoa?",
           "back": "Não misture tu/vós com Vossa Excelência. Mantenha a concordância integral na 3ª pessoa: seu, nunca vosso.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/mineracao-e-interiorizacao": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "mineracao-e-interiorizacao",
+      "updatedAt": "2026-12-07T22:40:01.713Z",
+      "cards": [
+        {
+          "front": "Qual a diferença técnica entre mineração aluvial e mineração de veios no Brasil colonial?",
+          "back": "Aluvial extrai ouro e diamantes de leitos de rios e superfície com pás e bateias, sazonal e de baixo investimento. Veios extrai minério de filões rochosos no subsolo, exigindo galerias, poços, suportes e maior capital.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que era o quinto na mineração colonial e por que a arrecadação nem sempre atingia 20% da produção?",
+          "back": "Era tributo legal de 20% sobre o ouro tributável cobrado pela Coroa. A receita efetiva era menor devido ao contrabando e falhas na fiscalização das Casas de Fundição.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o papel das Casas de Fundição na administração da produção aurífera?",
+          "back": "Eram órgãos estatais onde o ouro era fundido, purificado e transformado em barras cunhadas como ouro quintado, atestando o pagamento do quinto à Coroa e permitindo o controle régio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual conflito (1707-1709) opôs paulistas a recém-chegados nas minas e resultou em maior intervenção régia?",
+          "back": "Guerra dos Emboabas. O confronto entre paulistas e emboabas pela prioridade na exploração aurífera abriu espaço para a Coroa portuguesa intensificar o controle sobre o território mineiro.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que a transferência da capital para o Rio de Janeiro em 1763 está ligada ao ciclo do ouro?",
+          "back": "Sinalizou o deslocamento do eixo político e econômico do interior minerador para o litoral, conectando minas, portos e a estratégia imperial de escoamento da produção.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A Inconfidência Mineira (1789) propunha necessariamente a abolição da escravidão?",
+          "back": "Não. Expressou tensões fiscais e políticas entre setores letrados, mas não representava toda a população nem necessariamente defendia a abolição da escravidão.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais materiais da mineração de apoio foram essenciais para a expansão cafeeira no século XIX?",
+          "back": "Pedra, cal, areia e brita extraídos para construção de estradas, pontes, portos e ferrovias que ligavam os planaltos produtores de café aos portos de exportação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a principal diferença entre lavra a céu aberto e lavra subterrânea?",
+          "back": "Lavra a céu aberto expõe o minério na superfície, com maior escala e menor custo por tonelada. Subterrânea acessa depósitos profundos por galerias, com maior risco e custo operacional.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é ANFO e para que serve na mineração?",
+          "back": "Nitrato de amônio e óleo combustível, explosivo de alta velocidade usado para fragmentação de rochas em operações de lavra, especialmente a céu aberto.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os principais impactos ambientais da mineração e como são mitigados?",
+          "back": "Degradação do solo, alteração da topografia e contaminação hídrica. Mitigados por recuperação de áreas degradadas, fechamento de minas e regulação ambiental e fundiária contemporânea.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/estatistica/probabilidade-condicional": {
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "subjectSlug": "estatistica",
+      "slug": "probabilidade-condicional",
+      "updatedAt": "2026-12-07T22:39:50.715Z",
+      "cards": [
+        {
+          "front": "Qual a fórmula da probabilidade condicional P(A|B) e qual requisito sobre P(B)?",
+          "back": "P(A|B)=P(A∩B)/P(B), com P(B)>0. O denominador é o universo condicionado, ou seja, apenas os casos em que B ocorreu.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que P(A|B) e P(B|A) geralmente diferem, mesmo tendo o mesmo numerador P(A∩B)?",
+          "back": "Porque os denominadores diferem: P(A|B) divide por P(B) e P(B|A) divide por P(A). O exemplo dos alunos mostra 72/120 versus 72/104.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre independência e eventos mutuamente exclusivos com probabilidades positivas?",
+          "back": "Independentes satisfazem P(A∩B)=P(A)P(B). Mutuamente exclusivos têm P(A∩B)=0; se P(A)>0 e P(B)>0, não podem ser independentes.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o erro comum ao interpretar um teste médico com 90% de sensibilidade e 5% de falso positivo em população de 1% de prevalência?",
+          "back": "Acreditar que positivo implica 90% de chance de doença. Pela Bayes, entre 585 positivos apenas 90 são verdadeiros, ou seja, cerca de 15,4%.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que afirma a regra da probabilidade total para partição A₁,...,Aₙ?",
+          "back": "P(B)=Σᵢ P(B|Aᵢ)P(Aᵢ). Decompõe P(B) somando caminhos disjuntos ponderados pelas probabilidades prévias de cada Aᵢ.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como definir a função de massa condicional p_{Y|X}(y|x) para variáveis discretas?",
+          "back": "p_{Y|X}(y|x)=p_{X,Y}(x,y)/p_X(x), para p_X(x)>0. Para cada x fixo, soma sobre y igual a 1 e valores não negativos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é a propriedade de Markov em uma cadeia de tempo discreto?",
+          "back": "P(X_{n+1}=j|histórico,X_n=i)=P(X_{n+1}=j|X_n=i). Dado o presente, o futuro é condicionalmente independente do passado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o paradoxo de Simpson em probabilidade condicional?",
+          "back": "Ocorre quando uma associação observada nos dados agregados inverte ou desaparece ao separar a população em subgrupos com composições diferentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre densidade conjunta, marginal e densidade condicional no caso contínuo?",
+          "back": "f_{Y|X}(y|x)=f_{X,Y}(x,y)/f_X(x), para f_X(x)>0. Não se usa razões de contagens porque eventos unitários podem ter probabilidade zero.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a fórmula do teorema de Bayes na forma discreta?",
+          "back": "P(A|B)=P(B|A)P(A)/P(B), com P(B) obtido pela regra da probabilidade total. Serve para inverter o condicionamento e atualizar hipóteses.",
+          "tag": "Fórmula"
         }
       ]
     }
