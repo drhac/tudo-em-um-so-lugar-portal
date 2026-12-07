@@ -262,6 +262,7 @@ const PHYS_TOPIC_DEFAULT: Record<string, PhysStructId> = {
 export function matchContextualVisual({
   subjectSlug,
   topicSlug,
+  pageIndex = 0,
   headingText,
   sectionBody,
   usedIds,
@@ -269,6 +270,7 @@ export function matchContextualVisual({
 }: {
   subjectSlug?: string;
   topicSlug?: string;
+  pageIndex?: number;
   headingText: string;
   sectionBody: string;
   usedIds: Set<InlineVisualId>;
@@ -276,6 +278,7 @@ export function matchContextualVisual({
 }): InlineVisualId | null {
   if (!subjectSlug || !topicSlug) return null;
 
+  const isFirstPage = pageIndex === 0;
   const h = normalizeMatchText(headingText);
   if (!h || SKIP_HEADING_RE.test(h)) return null;
 
@@ -429,9 +432,9 @@ export function matchContextualVisual({
         return pick("plant-life-cycle");
       }
 
-      // 11. Fisiologia, Ecologia, Microbiologia e Evolução (heading direto)
+      // 11. Fisiologia, Ecologia, Microbiologia e Evolução (apenas na abertura da Página 1 para não poluir páginas seguintes)
       const defaultBio = BIO_TOPIC_DEFAULT[topicSlug];
-      if (defaultBio && usedIds.size === 0) {
+      if (isFirstPage && defaultBio && usedIds.size === 0) {
         return pick(`bio-struct:${defaultBio}`);
       }
     }
@@ -450,7 +453,7 @@ export function matchContextualVisual({
       ) {
         return pick("plant-life-cycle");
       }
-      if (topicSlug === "virus-bacterias-e-arqueas") {
+      if (isFirstPage && topicSlug === "virus-bacterias-e-arqueas") {
         if (!familyUsed("bio-struct:bacteria") && /procariot|peptideoglicano|nucleoide|plasmideo/.test(bodySample)) {
           return pick("bio-struct:bacteria");
         }
@@ -462,7 +465,7 @@ export function matchContextualVisual({
         }
       }
       const defaultBio = BIO_TOPIC_DEFAULT[topicSlug];
-      if (defaultBio && usedIds.size === 0) {
+      if (isFirstPage && defaultBio && usedIds.size === 0) {
         return pick(`bio-struct:${defaultBio}`);
       }
     }
@@ -473,7 +476,7 @@ export function matchContextualVisual({
   // =========================================================================
   if (subjectSlug === "educacao-fisica") {
     const defaultPe = PE_TOPIC_DEFAULT[topicSlug];
-    if (checkHeading) {
+    if (checkHeading && isFirstPage) {
       if (
         topicSlug === "corpo-e-movimento" &&
         /planos\s+e\s+eixos|sistema\s+musculo|tipos\s+de\s+contracao|cultura\s+corporal/.test(h)
@@ -490,7 +493,7 @@ export function matchContextualVisual({
         return pick(`pe-visual:${defaultPe}`);
       }
     }
-    if (checkBody && defaultPe && usedIds.size === 0) {
+    if (checkBody && isFirstPage && defaultPe && usedIds.size === 0) {
       return pick(`pe-visual:${defaultPe}`);
     }
   }
@@ -547,12 +550,12 @@ export function matchContextualVisual({
         return pick("periodic-trends");
       }
       const defaultChem = CHEM_TOPIC_DEFAULT[topicSlug];
-      if (defaultChem && usedIds.size === 0) {
+      if (isFirstPage && defaultChem && usedIds.size === 0) {
         return pick(`chem-struct:${defaultChem}`);
       }
     }
     if (checkBody) {
-      if (topicSlug === "ligacoes-quimicas" && !familyUsed("3d:molecules")) {
+      if (isFirstPage && topicSlug === "ligacoes-quimicas" && !familyUsed("3d:molecules")) {
         return pick("3d:molecules");
       }
       if (
@@ -568,7 +571,7 @@ export function matchContextualVisual({
         return pick("periodic-trends");
       }
       const defaultChem = CHEM_TOPIC_DEFAULT[topicSlug];
-      if (defaultChem && usedIds.size === 0) {
+      if (isFirstPage && defaultChem && usedIds.size === 0) {
         return pick(`chem-struct:${defaultChem}`);
       }
     }
@@ -623,7 +626,7 @@ export function matchContextualVisual({
         return pick("3d:kepler-orbit");
       }
       const defaultPhys = PHYS_TOPIC_DEFAULT[topicSlug];
-      if (defaultPhys && usedIds.size === 0) {
+      if (isFirstPage && defaultPhys && usedIds.size === 0) {
         return pick(`phys-struct:${defaultPhys}`);
       }
     }
@@ -640,11 +643,11 @@ export function matchContextualVisual({
       ) {
         return pick("optics-lens");
       }
-      if ((topicSlug === "gravitacao" || topicSlug === "magnetismo") && !familyUsed("3d:kepler-orbit")) {
+      if (isFirstPage && (topicSlug === "gravitacao" || topicSlug === "magnetismo") && !familyUsed("3d:kepler-orbit")) {
         return pick("3d:kepler-orbit");
       }
       const defaultPhys = PHYS_TOPIC_DEFAULT[topicSlug];
-      if (defaultPhys && usedIds.size === 0) {
+      if (isFirstPage && defaultPhys && usedIds.size === 0) {
         return pick(`phys-struct:${defaultPhys}`);
       }
     }
@@ -671,18 +674,18 @@ export function matchContextualVisual({
       if (topicSlug === "demografia" && /piramide\s+etaria|transicao\s+demografica|estrutura\s+etaria/.test(h)) {
         return pick("geo-extra:piramide");
       }
-      if (usedIds.size === 0) {
+      if (isFirstPage && usedIds.size === 0) {
         return pick(`geo-plate:${topicSlug}`);
       }
     }
     if (checkBody) {
-      if (topicSlug === "climatologia" && !familyUsed("geo-extra:atmosfera") && /troposfera|exosfera/.test(bodySample)) {
+      if (isFirstPage && topicSlug === "climatologia" && !familyUsed("geo-extra:atmosfera") && /troposfera|exosfera/.test(bodySample)) {
         return pick("geo-extra:atmosfera");
       }
-      if (topicSlug === "climatologia" && !familyUsed("3d:earth-layers") && /exosfera|estratosfera|ozonio/.test(bodySample)) {
+      if (isFirstPage && topicSlug === "climatologia" && !familyUsed("3d:earth-layers") && /exosfera|estratosfera|ozonio/.test(bodySample)) {
         return pick("3d:earth-layers");
       }
-      if (usedIds.size === 0) {
+      if (isFirstPage && usedIds.size === 0) {
         return pick(`geo-plate:${topicSlug}`);
       }
     }
@@ -710,15 +713,15 @@ export function matchContextualVisual({
       if (topicSlug === "guerra-fria" && /bipolar|otan|varsovia|marshall|truman|blocos/.test(h)) {
         return pick("history-structure:guerra-fria");
       }
-      if (usedIds.size === 0) {
+      if (isFirstPage && usedIds.size === 0) {
         return pick(`history-plate:${topicSlug}`);
       }
     }
     if (checkBody) {
-      if (topicSlug === "acucar-e-escravidao" && !familyUsed("history-plate:acucar-e-escravidao")) {
+      if (isFirstPage && topicSlug === "acucar-e-escravidao" && !familyUsed("history-plate:acucar-e-escravidao")) {
         return pick("history-plate:acucar-e-escravidao");
       }
-      if (usedIds.size === 0) {
+      if (isFirstPage && usedIds.size === 0) {
         return pick(`history-plate:${topicSlug}`);
       }
     }
@@ -829,13 +832,13 @@ export function matchContextualVisual({
   }
 
   // =========================================================================
-  // ARTES (14/14 aulas cobertas com pranchas verificadas) & LITERATURA
+  // ARTES (14/14 aulas cobertas com pranchas verificadas — apenas na Página 1) & LITERATURA
   // =========================================================================
   if (subjectSlug === "artes") {
-    if (checkHeading && usedIds.size === 0) {
+    if (checkHeading && isFirstPage && usedIds.size === 0) {
       return pick(`art-plate:${topicSlug}`);
     }
-    if (checkBody && usedIds.size === 0) {
+    if (checkBody && isFirstPage && usedIds.size === 0) {
       return pick(`art-plate:${topicSlug}`);
     }
   }

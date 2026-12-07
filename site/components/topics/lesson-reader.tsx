@@ -487,6 +487,7 @@ function LessonText({
       const matched = matchContextualVisual({
         subjectSlug,
         topicSlug,
+        pageIndex,
         headingText: sec.headingText,
         sectionBody: sec.sectionBody,
         usedIds,
@@ -501,6 +502,7 @@ function LessonText({
       const matched = matchContextualVisual({
         subjectSlug,
         topicSlug,
+        pageIndex,
         headingText: sec.headingText,
         sectionBody: sec.sectionBody,
         usedIds,
@@ -1294,7 +1296,7 @@ export function LessonReader({
       window.clearTimeout(fadeTimer);
       window.clearTimeout(clearTimer);
     };
-  }, [highlightTerm, activeHitIndex, page]);
+  }, [highlightTerm, activeHitIndex]);
 
   useEffect(() => {
     if (!destination || destination.page !== page) return;
