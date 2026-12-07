@@ -1,0 +1,17 @@
+{
+  "polished": {
+    "biology-content/protistas-e-fungos": {
+      "subject": "Biologia",
+      "slug": "protistas-e-fungos",
+      "deckKey": "naturezas/biologia/protistas-e-fungos",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T01:40:55.213Z"
+    }
+  },
+  "lastRunAt": "2026-12-07T01:40:55.213Z"
+}

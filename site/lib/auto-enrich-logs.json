@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-06T11:49:16.979Z",
+  "lastRunAt": "2026-12-07T01:40:55.213Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -7813,6 +7813,20 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-06T11:49:16.979Z"
+    },
+    {
+      "id": "biology-content/protistas-e-fungos-p3-2026-12-07T01:40:55.213Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "protistas-e-fungos",
+      "href": "/naturezas/biologia/protistas-e-fungos/",
+      "beforeChars": 47348,
+      "addedChars": 1,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T01:40:55.213Z"
     }
   ]
 }

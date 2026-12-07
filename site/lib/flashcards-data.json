@@ -1,4 +1,64 @@
 {
-  "updatedAt": null,
-  "decks": {}
+  "updatedAt": "2026-12-07T01:40:55.213Z",
+  "decks": {
+    "naturezas/biologia/protistas-e-fungos": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "protistas-e-fungos",
+      "updatedAt": "2026-12-07T01:40:55.213Z",
+      "cards": [
+        {
+          "front": "Por que o antigo reino Protista não é considerado um clado natural na classificação filogenética atual?",
+          "back": "Porque é parafilético: agrupa eucariontes diversos que não descendem de um único ancestral comum exclusivo, e dele emergiram separadamente os ancestrais de Animalia, Fungi e Plantae.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o marcador filogenético central usado para inferir relações evolutivas profundas entre eucariontes de aparência radicalmente diferente?",
+          "back": "O RNA ribossômico de subunidade pequena (18S rRNA), altamente conservado e presente em todos os eucariontes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual supergrupo SAR inclui diatomáceas e oomycetes, caracterizados por pelos flagelares tripartites?",
+          "back": "Stramenopiles.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual supergrupo inclui Plasmodium e Tetrahymena, caracterizados por alvéolos sob a membrana plasmática?",
+          "back": "Alveolata.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual supergrupo inclui foraminíferos e radiolários, conhecidos por pseudópodes filosos e testes minerais?",
+          "back": "Rhizaria.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual supergrupo inclui amebas, moldes de lama e apresenta locomoção por pseudópodes lobosos?",
+          "back": "Amoebozoa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual supergrupo inclui Euglena, Trypanosoma e Giardia, caracterizados por aparato alimentar ventral e mitocômodos reduzidos?",
+          "back": "Excavata.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre meiose zigótica, gamética e espórica quanto ao momento da redução cromossômica?",
+          "back": "Zigótica: após a formação do zigoto, que é o único estádio diploide. Gamética: durante a formação dos gametas, com organismo diploide predominante. Espórica: após a meiose produzir esporos haploides, com alternância de gerações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de meiose ocorre em Chlamydomonas e fungos quimíridos, onde o zigoto funciona como esporo resistente antes da meiose?",
+          "back": "Meiose zigótica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de meiose ocorre em animais e algumas algas, onde o organismo é diploide e produz gametas haploides por meiose?",
+          "back": "Meiose gamética.",
+          "tag": "Conceito"
+        }
+      ]
+    }
+  }
 }
