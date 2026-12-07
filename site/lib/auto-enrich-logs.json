@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T10:54:54.585Z",
+  "lastRunAt": "2026-12-07T11:09:50.242Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9161,6 +9161,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T10:54:54.585Z"
+    },
+    {
+      "id": "biology-content/sustentabilidade-e-impactos-p3-2026-12-07T11:09:27.540Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "sustentabilidade-e-impactos",
+      "href": "/naturezas/biologia/sustentabilidade-e-impactos/",
+      "beforeChars": 46558,
+      "addedChars": 5,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T11:09:27.540Z"
+    },
+    {
+      "id": "redacao-content/redacao-unioeste-p3-2026-12-07T11:09:50.242Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "redacao-unioeste",
+      "href": "/outros/redacao/redacao-unioeste/",
+      "beforeChars": 43110,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T11:09:50.242Z"
     }
   ]
 }

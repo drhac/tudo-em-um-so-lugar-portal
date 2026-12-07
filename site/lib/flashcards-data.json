@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:54:54.585Z",
+  "updatedAt": "2026-12-07T11:09:50.242Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2289,6 +2289,124 @@
           "front": "Qual é o impacto do cancelamento do ENEM de 2009 na credibilidade da redação?",
           "back": "O cancelamento da edição de 2009 devido a vazamento de questões impactou a credibilidade do exame, levando à criação do SISU em 2010 e à padronização da redação como critério nacional de acesso ao ensino superior.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/sustentabilidade-e-impactos": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "sustentabilidade-e-impactos",
+      "updatedAt": "2026-12-07T11:09:27.540Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre bioacumulação e biomagnificação em cadeias alimentares?",
+          "back": "Bioacumulação é o acúmulo de substância em um organismo ao longo do tempo, por absorção maior que elimção. Biomagnificação é o aumento da concentração do contaminante em cada nível trófico superior da cadeia alimentar.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os principais gases de efeito estufa citados e suas fontes humanas?",
+          "back": "CO2 queima de fósseis e desmatamento; CH4 pecuária, arrozais e resíduos; N2O fertilizantes e queima de biomassa; gases fluorados processos industriais e refrigeração.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a eutrofização pode levar à morte de peixes em um lago?",
+          "back": "Nutrientes em excesso causam proliferação de algas; sua decomposição consome oxigênio dissolvido, gerando hipóxia ou anoxia e mortandade de organismos aeróbios.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre mitigação e adaptação às mudanças climáticas?",
+          "back": "Mitigação reduz emissões de gases de efeito estufa ou aumenta sumidouros para atacar a causa. Adaptação ajusta sistemas humanos e naturais para lidar com os efeitos já esperados ou ocorridos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza um impacto ambiental cumulativo?",
+          "back": "Resulta da soma de múltiplas ações ao longo do tempo e espaço, mesmo que cada ação individual pareça pequena, como sucessivas queimadas reduzindo conectividade florestal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o erro comum ao confundir impacto direto e indireto?",
+          "back": "Impacto direto decorre imediatamente da atividade, como lançamento de esgoto. Indireto é consequência secundária, como perda de biodiversidade após o desmatamento, não a ação imediata.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que diz o Código Florestal sobre Áreas de Preservação Permanente?",
+          "back": "APP são áreas protegidas por função ambiental, como margens de rios e encostas, onde a supressão de vegetação nativa é proibida, exceto exceções legais previstas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o princípio do balanço de massa na ecologia industrial?",
+          "back": "Em estado estacionário, a soma das entradas de matéria deve ser igual à soma das saídas mais a variação de estoque acumulado, revelando perdas não contabilizadas como poluição.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é bioativação na biotransformação de xenobióticos?",
+          "back": "É a geração de metabólitos mais tóxicos, reativos ou persistentes do que o composto original durante reações enzimáticas, especialmente na fase I pelo citocromo P450.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a relação entre ecologia industrial e biosfera segundo a aula?",
+          "back": "A economia é um subsistema aberto da biosfera, sujeito às leis físicas dos ecossistemas, com trocas de matéria e energia entre processos industriais e o ambiente.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/redacao-unioeste": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "redacao-unioeste",
+      "updatedAt": "2026-12-07T11:09:50.242Z",
+      "cards": [
+        {
+          "front": "Qual é a consequência automática de tirar nota zero na redação da UNIOESTE pela BPR?",
+          "back": "A nota zero na redação elimina automaticamente o candidato do processo seletivo, independentemente do desempenho nas demais provas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o limite máximo de linhas da redação da UNIOESTE na prova presencial tradicional?",
+          "back": "O teto é de 30 linhas na folha oficial. Desrespeitar o piso (15 a 20 linhas) ou o teto acarreta penalização severa ou anulação.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual elemento é obrigatório na conclusão da redação do ENEM, mas opcional na da UNIOESTE?",
+          "back": "A proposta de intervenção com os cinco elementos da Competência 5 é obrigatória no ENEM e opcional na UNIOESTE, entrando apenas se fizer sentido natural ao tema.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o tipo de dissertação exigido como modelo central pela BPR-UNIOESTE?",
+          "back": "A dissertação-argumentativa clássica, que exige tese autoral explícita, fundamentação com repertório e contra-argumentação quando pertinente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a prova lógica como tipo de argumentação na BPR-UNIOESTE?",
+          "back": "Fundamenta-se na coerência interna do raciocínio e na validade das inferências entre premissas e conclusão, sem depender de dados empíricos externos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o risco de usar o esqueleto do ENEM na conclusão da redação da UNIOESTE?",
+          "back": "Encerrar com proposta de intervenção estatal mecânica, como verbas do MEC, quando o tema não pede, reduz a impressão de autoria e pensamento crítico.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a função dos conectivos lógicos na dissertação clássica da UNIOESTE?",
+          "back": "Articulam proposições dentro e entre parágrafos, indicando adição, oposição, consequência ou encerramento, sendo essenciais para a coesão e organização textual.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que acontece com a força probatória de um dado estatístico desatualizado na redação da UNIOESTE?",
+          "back": "Perde força probatória e pode ser considerado erro factual, prejudicando a validade da argumentação apresentada pelo candidato.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a diferença entre dissertação expositiva e argumentativa para a BPR-UNIOESTE?",
+          "back": "A expositiva apenas apresenta o tema objetivamente sem defender ponto de vista, enquanto a argumentativa exige tese autoral e defesa fundamentada da posição.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a estrutura recomendada para o desenvolvimento da dissertação clássica da UNIOESTE?",
+          "back": "Dois ou três parágrafos com tópico frasal, explicação de mecanismo, articulação com a realidade brasileira e, quando pertinente, concessão e refutação de objeção.",
+          "tag": "Fórmula"
         }
       ]
     }

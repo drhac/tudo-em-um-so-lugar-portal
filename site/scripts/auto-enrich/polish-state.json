@@ -467,9 +467,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T10:54:54.585Z"
+    },
+    "biology-content/sustentabilidade-e-impactos": {
+      "subject": "Biologia",
+      "slug": "sustentabilidade-e-impactos",
+      "deckKey": "naturezas/biologia/sustentabilidade-e-impactos",
+      "pagesChecked": 3,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 5,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T11:09:27.540Z"
+    },
+    "redacao-content/redacao-unioeste": {
+      "subject": "Redação",
+      "slug": "redacao-unioeste",
+      "deckKey": "outros/redacao/redacao-unioeste",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T11:09:50.242Z"
     }
   },
-  "lastRunAt": "2026-12-07T10:54:54.585Z",
+  "lastRunAt": "2026-12-07T11:09:50.242Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
