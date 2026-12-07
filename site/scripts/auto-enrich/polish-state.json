@@ -959,9 +959,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T16:10:32.526Z"
+    },
+    "history-content/abolicao-e-imigracao": {
+      "subject": "História",
+      "slug": "abolicao-e-imigracao",
+      "deckKey": "humanas/historia/abolicao-e-imigracao",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 205,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T16:25:33.214Z"
+    },
+    "literature-content/modernismo-primeira-fase": {
+      "subject": "Literatura",
+      "slug": "modernismo-primeira-fase",
+      "deckKey": "outros/literatura/modernismo-primeira-fase",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T16:25:35.113Z"
     }
   },
-  "lastRunAt": "2026-12-07T16:10:32.526Z",
+  "lastRunAt": "2026-12-07T16:25:35.113Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

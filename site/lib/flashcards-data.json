@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:10:32.526Z",
+  "updatedAt": "2026-12-07T16:25:35.113Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -4678,6 +4678,124 @@
           "front": "Qual é o conceito de Movimento Armorial de Ariano Suassuna?",
           "back": "Proposta de arte popular erudita que resgata as raízes ibéricas, árabes e judaicas da cultura nordestina, valorizando a tradição oral e o regionalismo.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/abolicao-e-imigracao": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "abolicao-e-imigracao",
+      "updatedAt": "2026-12-07T16:25:33.214Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre a Lei Eusébio de Queirós (1850) e a Lei do Ventre Livre (1871) quanto ao alvo da proibição?",
+          "back": "A Lei Eusébio proibiu o tráfico atlântico de africanos, enquanto a Lei do Ventre Livre declarou livres apenas os filhos de escravizadas nascidos após 1871, mantendo a tutela senhorial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a Lei Áurea (1888) não garantiu igualdade material aos libertos?",
+          "back": "Porque extinguiu a escravidão jurídica sem distribuir terras, indenizar libertos ou assegurar moradia e educação, perpetuando dependências.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o principal motivo econômico dos cafeicultores para apoiar o fim do tráfico atlântico em 1850?",
+          "back": "Temiam que a continuidade da importação de africanos desvalorizasse o trabalho escravo nacional e desestabilizasse o preço do escravo no mercado interno.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracterizava os contratos de imigração subsidiada a ponto de se assemelhar a vínculos servis?",
+          "back": "Cláusulas rígidas, prazos longos, multas por rescisão e obrigação de trabalho em fazendas ou colônias, limitando a liberdade do imigrante.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual grupo étnico foi central na substituição da mão de obra escrava no café paulista e paranaense?",
+          "back": "Italianos, seguidos por espanhóis, portugueses, alemães e, posteriormente, japoneses nos colonatos do Paraná.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual era o objetivo do branqueamento nas elites brasileiras do final do século XIX?",
+          "back": "Diluir a população negra e indígena por meio da imigração europeia e da mistura racial, visando a civilização e a modernização da nação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como a eugenia se relacionou com as políticas de imigração no Brasil?",
+          "back": "Justificou barreiras legais e diplomáticas à imigração não-branca, associando grupos étnicos a características biológicas indesejáveis para a nação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o destino dos libertos após a abolição imediata em 1888?",
+          "back": "Ficaram desamparados, sem terras ou apoio estatal, sendo excluídos do mercado formal e mantidos em relações de dependência com ex-senhores.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre o Decreto n.º 528 de 1850 e a Lei Eusébio de Queirós?",
+          "back": "Ambos de 1850, o decreto regulamentou a imigração subsidiada europeia enquanto a lei proibiu o tráfico atlântico, compondo a substituição da mão de obra escrava.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o papel dos quilombos na crise do sistema escravista?",
+          "back": "Foram núcleos de resistência negra formados por fugas coletivas, como Palmares, que desafiaram a autoridade senhorial e sustentaram a luta pela liberdade.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/literatura/modernismo-primeira-fase": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "modernismo-primeira-fase",
+      "updatedAt": "2026-12-07T16:25:35.113Z",
+      "cards": [
+        {
+          "front": "Qual o período, local e datas exatas da Semana de Arte Moderna de 1922?",
+          "back": "Primeira fase do Modernismo brasileiro (1922-1930). Semana realizada no Theatro Municipal de São Paulo, de 13 a 17 de fevereiro de 1922.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre Antropofagia de Oswald de Andrade e xenofobia?",
+          "back": "Antropofagia não rejeita a cultura estrangeira, mas a assimila criticamente e a devolve transformada em criação nacional original.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o objetivo do Manifesto da Poesia Pau-Brasil (1924) de Oswald de Andrade?",
+          "back": "Defender a poesia de exportação, baseada em matéria-prima nacional e língua falada brasileira, rompendo com a poesia de salão e o academicismo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a principal bandeira formal do poema \"Pronominais\" de Oswald de Andrade?",
+          "back": "Valorização da língua falada brasileira, incorporando a próclise espontânea e o uso oral contra a norma prescritiva lusitana.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre heterônimos de Fernando Pessoa e pseudônimos?",
+          "back": "Heterônimos possuem biografia, estilo métrico e visão filosófica próprios, não sendo apenas nomes falsos de um mesmo autor.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a data e o autor do Manifesto Antropófago?",
+          "back": "1928, de Oswald de Andrade. Propõe a antropofagia cultural como método de criação nacional.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a relação entre modernismo recifense e a Semana de 1922?",
+          "back": "O modernismo recifense já existia antes de 1922, com Vicente do Rego Monteiro, Manuel Bandeira e Gilberto Freyre, sendo apagado pelo mito de origem paulista.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais vanguardas europeias influenciaram a 1ª fase do Modernismo brasileiro?",
+          "back": "Futurismo, Cubismo, Expressionismo, Dadaísmo e Surrealismo, adaptadas para demolir o academicismo parnasiano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a obra de Mário de Andrade que sintetiza o herói sem caráter e a identidade brasileira?",
+          "back": "Macunaíma (1928), romance que apresenta o herói sem nenhum caráter e mistura oralidade, folclore e crítica social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o erro ao ler os poemas curtos de Oswald de Andrade como meras piadas?",
+          "back": "Sob a concisão irônica há crítica incisiva ao preconceito linguístico e à violência estrutural da escravidão.",
+          "tag": "Pegadinha"
         }
       ]
     }

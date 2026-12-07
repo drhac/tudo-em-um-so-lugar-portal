@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T16:10:32.526Z",
+  "lastRunAt": "2026-12-07T16:25:35.113Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9858,6 +9858,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T16:10:32.526Z"
+    },
+    {
+      "id": "history-content/abolicao-e-imigracao-p3-2026-12-07T16:25:33.214Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "abolicao-e-imigracao",
+      "href": "/humanas/historia/abolicao-e-imigracao/",
+      "beforeChars": 52184,
+      "addedChars": 205,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T16:25:33.214Z"
+    },
+    {
+      "id": "literature-content/modernismo-primeira-fase-p3-2026-12-07T16:25:35.113Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "modernismo-primeira-fase",
+      "href": "/outros/literatura/modernismo-primeira-fase/",
+      "beforeChars": 51487,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T16:25:35.113Z"
     }
   ]
 }
