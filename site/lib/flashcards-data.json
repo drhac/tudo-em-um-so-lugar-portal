@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:55:04.110Z",
+  "updatedAt": "2026-12-07T13:10:07.484Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -3232,6 +3232,114 @@
         {
           "front": "Quais são os três movimentos obrigatórios do parágrafo de fundamentação teórico-filosófica?",
           "back": "Nomeação precisa do autor/obra/corrente, extração do conceito-chave com definição enxuta e aplicação direta do conceito ao tema da redação.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/geografia/demografia": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "demografia",
+      "updatedAt": "2026-12-07T13:06:17.690Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre crescimento absoluto e taxa de crescimento populacional?",
+          "back": "Crescimento absoluto é a diferença entre população final e inicial. Taxa de crescimento compara esse acréscimo ao tamanho inicial e ao intervalo de tempo, expressando o ritmo relativo de variação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como calcular o crescimento vegetativo e o saldo migratório de uma população?",
+          "back": "Crescimento vegetativo é nascimentos menos óbitos. Saldo migratório é imigrações menos emigrações. Juntos explicam a variação demográfica total.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que uma população numerosa não implica necessariamente alta densidade demográfica?",
+          "back": "Densidade é população dividida por área. Um território muito extenso pode ter muitos habitantes, mas baixa densidade, enquanto áreas pequenas podem concentrar grande parte da população.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o erro ao calcular a taxa anual média de crescimento a partir de um acréscimo acumulado de 5% em cinco anos?",
+          "back": "Não se deve dividir simplesmente 5% por cinco anos. A taxa composta anual é ligeiramente menor que 1% ao ano, pois considera o efeito acumulativo sobre a população crescente.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que a geografia da população investiga além dos números demográficos?",
+          "back": "Investiga onde ocorrem nascimentos, mortes e deslocamentos, e como esses processos se relacionam com trabalho, políticas públicas, ambiente e desigualdades espaciais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal limitação de uma média nacional de indicadores demográficos?",
+          "back": "Pode esconder diferenças entre regiões, campo e cidade, grupos sociais e gerações, mascarando desigualdades e realidades locais distintas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que mede a estrutura etária de uma população?",
+          "back": "Mede a distribuição da população por faixas etárias, revelando se a população é jovem, adulta ou idosa, e influenciando demandas por educação, saúde e previdência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como a transição demográfica se relaciona com a estrutura etária ao longo do tempo?",
+          "back": "À medida que natalidade e mortalidade caem, a pirâmide etária se reconfigura: diminui a base jovem e aumenta a proporção de adultos e idosos, alterando a dependência demográfica.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/conectivos": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "conectivos",
+      "updatedAt": "2026-12-07T13:10:07.484Z",
+      "cards": [
+        {
+          "front": "Qual a consequência de escolher o conectivo errado em uma redação do ENEM?",
+          "back": "Inverte o argumento e penaliza simultaneamente a Competência 3 (coerência) e a Competência 4 (coesão), além de prejudicar a precisão argumentativa exigida por FUVEST, UNICAMP, UFPR, UEM e UEL.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual par de conectivos é recomendado para introduzir o primeiro e o segundo argumento no registro formal?",
+          "back": "Prefira o par equilibrado “Em primeiro plano” / “Em segundo plano” ou “Sob uma primeira perspectiva” / “Ademais”, evitando “Primeiramente” e “Segundamente”.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que não se deve usar “Portanto” no início de um parágrafo que não conclui nada?",
+          "back": "Conectivos conclusivos pertencem ao fechamento de parágrafo ou à conclusão geral do texto; usá-los sem conclusão cria incoerência lógica e prejudica a Competência 3.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o erro de repetir o mesmo conectivo em todos os parágrafos da redação?",
+          "back": "Compromete a exigência de repertório diversificado da Competência 4, tornando o texto monótono e tecnicamente fraco na coesão.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual modo verbal é exigido após “embora”, “a fim de que” e “para que”?",
+          "back": "Exigem o presente do subjuntivo, por exemplo: “embora o governo tenha avançado” e “a fim de que a população seja atendida”.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre conectivos de organização do discurso e conectivos de relação lógica?",
+          "back": "Os enunciativos organizam a sequência do discurso do autor, enquanto os de relação lógica estabelecem conexões de sentido entre ideias, como adição, oposição ou causa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como funciona a anáfora como mecanismo de coesão textual?",
+          "back": "O elemento de referência aponta para trás, retomando um termo já introduzido anteriormente, como pronomes ou advérbios que recuperam um antecedente mencionado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função dos conectivos de conformidade e citação na polifonia discursiva?",
+          "back": "Funcionam como portas de entrada para vozes alheias, sinalizando que determinado segmento expressa uma posição emprestada, reportada ou contestada, não diretamente a do autor.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o enthymeme nos conectivos argumentativos?",
+          "back": "É a premissa implícita não explicitada no texto, que o leitor deve inferir para completar o raciocínio argumentativo estabelecido pelos conectivos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os componentes do modelo de Toulmin aplicado aos conectivos de prova?",
+          "back": "Dados, garantia, qualificador e respaldo constituem os elementos que estruturam a argumentação e orientam a escolha dos conectivos de prova.",
           "tag": "Fórmula"
         }
       ]

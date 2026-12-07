@@ -659,9 +659,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T12:55:04.110Z"
+    },
+    "geography-content/demografia": {
+      "subject": "Geografia",
+      "slug": "demografia",
+      "deckKey": "humanas/geografia/demografia",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 8,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T13:06:17.690Z"
+    },
+    "redacao-content/conectivos": {
+      "subject": "Redação",
+      "slug": "conectivos",
+      "deckKey": "outros/redacao/conectivos",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T13:10:07.484Z"
     }
   },
-  "lastRunAt": "2026-12-07T12:55:04.110Z",
+  "lastRunAt": "2026-12-07T13:10:07.484Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
