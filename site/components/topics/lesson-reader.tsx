@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import {
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
   ArrowUp,
@@ -17,6 +18,7 @@ import {
   Clock,
   Compass,
   FlaskConical,
+  Lightbulb,
   ListTree,
   Search,
   Sparkles,
@@ -601,9 +603,73 @@ function LessonText({
             </ul>,
           );
         }
+        if (lines.every((line) => /^>\s?/.test(line))) {
+          const quoteText = lines.map((line) => line.replace(/^>\s?/, "")).join(" ").trim();
+          return renderWithVisual(
+            <blockquote
+              key={i}
+              className="rounded-r-xl border-l-[3px] border-[var(--accent)] bg-surface/80 px-5 py-3.5 font-display italic text-text shadow-hair"
+            >
+              {inline(quoteText, highlightTerm, userHighlights)}
+            </blockquote>,
+          );
+        }
+        const joinedParagraph = lines.join(" ").replace(/\s+$/, "");
+        const calloutMatch = joinedParagraph.match(
+          /^\*\*(Pegadinha[^*]{0,36}|Atenção[^*]{0,30}|Cuidado[^*]{0,30}|Erro comum[^*]{0,30}|Analogia[^*]{0,30}|Intuição[^*]{0,30}|Na prática[^*]{0,30}|Exemplo resolvido[^*]{0,36}|Exemplo[^*]{0,30}|Resumo[^*]{0,30}|Em síntese[^*]{0,30}|Dica[^*]{0,30})\s*:?\*\*\s*:?\s+([\s\S]+)$/i,
+        );
+        if (calloutMatch) {
+          const labelRaw = calloutMatch[1].replace(/:$/, "").trim();
+          const bodyRaw = calloutMatch[2].trim();
+          const normLabel = labelRaw
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .toLowerCase();
+          const isWarning = /^(pegadinha|atencao|cuidado|erro)/.test(normLabel);
+          const isAnalogy = /^(analogia|intuicao|na pratica)/.test(normLabel);
+          const isSummary = /^(resumo|em sintese|dica)/.test(normLabel);
+          const boxClass = isWarning
+            ? "border-danger/35 bg-danger/[0.07]"
+            : isAnalogy
+              ? "border-exatas/35 bg-exatas/[0.07]"
+              : isSummary
+                ? "border-naturezas/35 bg-naturezas/[0.07]"
+                : "border-humanas/35 bg-humanas/[0.07]";
+          const labelColor = isWarning
+            ? "text-[#fca5a5]"
+            : isAnalogy
+              ? "text-[#bae6fd]"
+              : isSummary
+                ? "text-[#a7f3d0]"
+                : "text-[#c4b5fd]";
+          return renderWithVisual(
+            <aside
+              key={i}
+              className={`rounded-xl border ${boxClass} px-4 py-3.5 shadow-hair`}
+            >
+              <p
+                className={`mb-1.5 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.07em] ${labelColor}`}
+              >
+                {isWarning ? (
+                  <AlertTriangle size={13} aria-hidden="true" />
+                ) : isAnalogy ? (
+                  <Lightbulb size={13} aria-hidden="true" />
+                ) : isSummary ? (
+                  <Sparkles size={13} aria-hidden="true" />
+                ) : (
+                  <FlaskConical size={13} aria-hidden="true" />
+                )}
+                <span>{labelRaw}</span>
+              </p>
+              <p className="leading-relaxed text-text-soft">
+                {inline(bodyRaw, highlightTerm, userHighlights)}
+              </p>
+            </aside>,
+          );
+        }
         return renderWithVisual(
           <p key={i}>
-            {inline(lines.join(" ").replace(/\s+$/, ""), highlightTerm, userHighlights)}
+            {inline(joinedParagraph, highlightTerm, userHighlights)}
           </p>,
         );
       })}

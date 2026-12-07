@@ -21,12 +21,32 @@ import {
 } from "./chemistry-inline-visuals";
 import { GeologicalLandformsInlineVisual } from "./geography-inline-visuals";
 import {
+  AtmosphereClimateInlineVisual,
+  HistoryStructuresInlineVisual,
+} from "./geography-history-extra-visuals";
+import { LiterarySchoolsInlineVisual } from "./literature-art-inline-visuals";
+import {
+  PhilosopherPortraitInlineVisual,
+  PhilosophyDiagramsInlineVisual,
+  type PhilosopherId,
+} from "./philosophy-inline-visuals";
+import {
+  ElectromagneticSpectrumInlineVisual,
+  OpticsMirrorsLensesInlineVisual,
+  PeriodicTrendsInlineVisual,
+  PhScaleInlineVisual,
+} from "./physics-chem-extra-visuals";
+import {
   HeatEngineCarnotInlineVisual,
   MathFunctionsInlineVisual,
   NewtonInclinedPlaneInlineVisual,
   PhotoelectricEffectInlineVisual,
   ThermodynamicsPvInlineVisual,
 } from "./physics-math-inline-visuals";
+import {
+  EssayAnatomyInlineVisual,
+  GrammarVisualInlineVisual,
+} from "./portuguese-redacao-inline-visuals";
 import {
   SociologistPortraitInlineVisual,
   type SociologistId,
@@ -67,6 +87,33 @@ export type InlineVisualId =
   | "geological-landforms:canion"
   | "geological-landforms:carstico"
   | "geological-landforms:placas"
+  | "geo-extra:atmosfera"
+  | "geo-extra:hidrologia"
+  | "geo-extra:piramide"
+  | "history-structure:feudalismo"
+  | "history-structure:estamental"
+  | "history-structure:guerra-fria"
+  | "philosophy-diagram:caverna"
+  | "philosophy-diagram:conhecimento"
+  | "philosophy-diagram:contrato"
+  | "philosophy-diagram:etica"
+  | "literary-schools:barroco"
+  | "literary-schools:arcadismo"
+  | "literary-schools:romantismo"
+  | "literary-schools:realismo"
+  | "literary-schools:modernismo"
+  | "essay-anatomy:intro"
+  | "essay-anatomy:d1"
+  | "essay-anatomy:d2"
+  | "essay-anatomy:conclusao"
+  | "grammar-visual:crase"
+  | "grammar-visual:funcoes"
+  | "grammar-visual:oracoes"
+  | "em-spectrum"
+  | "optics-lens"
+  | "ph-scale"
+  | "periodic-trends"
+  | `philosopher:${PhilosopherId}`
   | `sociologist:${SociologistId}`;
 
 function normalizeMatchText(value: string): string {
@@ -77,7 +124,7 @@ function normalizeMatchText(value: string): string {
 }
 
 function baseFamilyKey(id: InlineVisualId): string {
-  if (id.startsWith("sociologist:")) return id;
+  if (id.startsWith("sociologist:") || id.startsWith("philosopher:")) return id;
   return id.split(":")[0];
 }
 
@@ -450,6 +497,188 @@ export function matchContextualVisual({
     }
   }
 
+  // ===================== FILOSOFIA (Retratos + Diagramas) =====================
+  if (subjectSlug === "filosofia") {
+    if (checkHeading) {
+      if (topicSlug === "socrates-e-platao") {
+        if (/\bsocrates\b|maieutica|ironia/.test(h)) return pick("philosopher:socrates");
+        if (/\bplatao\b|teoria\s+das\s+ideias/.test(h)) return pick("philosopher:platao");
+        if (/caverna|mundo\s+sensivel|mundo\s+inteligivel/.test(h)) return pick("philosophy-diagram:caverna");
+      }
+      if (topicSlug === "aristoteles") {
+        if (/aristoteles|liceu|metafisica|etica/.test(h)) return pick("philosopher:aristoteles");
+        if (/virtude|eudaimonia|justa\s+medida/.test(h)) return pick("philosophy-diagram:etica");
+      }
+      if (topicSlug === "racionalismo") {
+        if (/descartes|cogito|duvida\s+metodica/.test(h)) return pick("philosopher:descartes");
+        if (/racionalismo|conhecimento|ideias\s+inatas/.test(h)) return pick("philosophy-diagram:conhecimento");
+      }
+      if (topicSlug === "empirismo" && /empirismo|locke|hume|experiencia|tabula/.test(h)) {
+        return pick("philosophy-diagram:conhecimento");
+      }
+      if (topicSlug === "kant-e-o-criticismo") {
+        if (/\bkant\b|criticismo|esclarecimento/.test(h)) return pick("philosopher:kant");
+        if (/imperativo\s+categorico|dever|autonomia/.test(h)) return pick("philosophy-diagram:etica");
+      }
+      if (topicSlug === "nietzsche" && /nietzsche|moral|niilismo|apolineo|dionisiaco/.test(h)) {
+        return pick("philosopher:nietzsche");
+      }
+      if (topicSlug === "existencialismo" && /sartre|existencialismo|liberdade|angustia/.test(h)) {
+        return pick("philosopher:sartre");
+      }
+      if (topicSlug === "etica-e-politica-contemporanea") {
+        if (/arendt|banalidade\s+do\s+mal|totalitarismo/.test(h)) return pick("philosopher:arendt");
+        if (/contratualis|hobbes|locke|rousseau|estado/.test(h)) return pick("philosophy-diagram:contrato");
+      }
+    }
+    if (checkBody) {
+      if (topicSlug === "socrates-e-platao" && /caverna/.test(bodySample)) return pick("philosophy-diagram:caverna");
+      if (topicSlug === "socrates-e-platao" && /\bsocrates\b/.test(bodySample)) return pick("philosopher:socrates");
+      if (topicSlug === "aristoteles" && /aristoteles/.test(bodySample)) return pick("philosopher:aristoteles");
+      if (topicSlug === "racionalismo" && /descartes/.test(bodySample)) return pick("philosopher:descartes");
+      if (topicSlug === "kant-e-o-criticismo" && /\bkant\b/.test(bodySample)) return pick("philosopher:kant");
+      if (topicSlug === "nietzsche" && /nietzsche/.test(bodySample)) return pick("philosopher:nietzsche");
+      if (topicSlug === "existencialismo" && /sartre/.test(bodySample)) return pick("philosopher:sartre");
+      if (topicSlug === "etica-e-politica-contemporanea" && /arendt/.test(bodySample)) return pick("philosopher:arendt");
+      if (topicSlug === "escolas-filosoficas" && /hobbes|locke|rousseau/.test(bodySample)) return pick("philosophy-diagram:contrato");
+    }
+  }
+
+  // ===================== LITERATURA & ARTES =====================
+  if (subjectSlug === "literatura" || subjectSlug === "artes") {
+    if (checkHeading || checkBody) {
+      if (topicSlug === "barroco-e-arcadismo" || topicSlug === "renascimento-e-barroco") {
+        if (/arcadismo|neoclassicismo/.test(h)) return pick("literary-schools:arcadismo");
+        if (/barroco|cultismo|conceptismo|claro[\s-]?escuro/.test(h) || /barroco/.test(bodySample)) {
+          return pick("literary-schools:barroco");
+        }
+      }
+      if (topicSlug === "romantismo-brasileiro" || topicSlug === "poesia-romantica") {
+        if (/romantismo|geracao|indianis|condoreir/.test(h) || /romantismo/.test(bodySample)) {
+          return pick("literary-schools:romantismo");
+        }
+      }
+      if (topicSlug === "realismo-e-naturalismo") {
+        if (/realismo|naturalismo|machado/.test(h) || /realismo/.test(bodySample)) {
+          return pick("literary-schools:realismo");
+        }
+      }
+      if (
+        topicSlug === "modernismo-primeira-fase" ||
+        topicSlug === "modernismo-segunda-e-terceira-fases" ||
+        topicSlug === "arte-brasileira"
+      ) {
+        if (/modernismo|semana\s+de\s+22|vanguarda|antropofagia/.test(h) || /modernismo/.test(bodySample)) {
+          return pick("literary-schools:modernismo");
+        }
+      }
+    }
+  }
+
+  // ===================== REDAÇÃO & PORTUGUÊS =====================
+  if (subjectSlug === "redacao") {
+    if (checkHeading || checkBody) {
+      if (topicSlug === "introducao" || topicSlug === "tese-e-argumentacao") {
+        if (/introducao|tese|estrutura|contextualizacao/.test(h) || /tese/.test(bodySample)) {
+          return pick("essay-anatomy:intro");
+        }
+      }
+      if (topicSlug === "desenvolvimento") {
+        if (/desenvolvimento|topico\s+frasal|argument/.test(h) || /topico\s+frasal/.test(bodySample)) {
+          return pick("essay-anatomy:d1");
+        }
+      }
+      if (
+        topicSlug === "conclusao-e-proposta-de-intervencao" ||
+        topicSlug === "competencias-do-enem" ||
+        topicSlug === "redacoes-nota-1000"
+      ) {
+        if (/proposta|intervencao|conclusao|competencia\s*5|elementos/.test(h) || /proposta\s+de\s+intervencao/.test(bodySample)) {
+          return pick("essay-anatomy:conclusao");
+        }
+      }
+    }
+  }
+
+  if (subjectSlug === "portugues") {
+    if (checkHeading || checkBody) {
+      if (topicSlug === "crase-e-pontuacao" && (/crase/.test(h) || /crase/.test(bodySample))) {
+        return pick("grammar-visual:crase");
+      }
+      if (topicSlug === "funcoes-da-linguagem" && (/funcao|funcoes|jakobson|referencial|poetica/.test(h) || /jakobson/.test(bodySample))) {
+        return pick("grammar-visual:funcoes");
+      }
+      if (topicSlug === "sintaxe-do-periodo-composto" && (/coordenad|subordinad|periodo\s+composto/.test(h) || /subordinad/.test(bodySample))) {
+        return pick("grammar-visual:oracoes");
+      }
+    }
+  }
+
+  // ===================== GEOGRAFIA (Clima, Hidrologia, Demografia) =====================
+  if (subjectSlug === "geografia") {
+    if (checkHeading || checkBody) {
+      if (topicSlug === "climatologia" && (/atmosfera|camadas|troposfera|ozonio|efeito\s+estufa/.test(h) || /troposfera|estratosfera/.test(bodySample))) {
+        return pick("geo-extra:atmosfera");
+      }
+      if (topicSlug === "hidrografia" && (/ciclo\s+hidrologico|ciclo\s+da\s+agua|evaporacao|bacia/.test(h) || /ciclo\s+hidrologico/.test(bodySample))) {
+        return pick("geo-extra:hidrologia");
+      }
+      if (topicSlug === "demografia" && (/piramide\s+etaria|transicao\s+demografica|envelhecimento|estrutura\s+etaria/.test(h) || /piramide\s+etaria/.test(bodySample))) {
+        return pick("geo-extra:piramide");
+      }
+    }
+  }
+
+  // ===================== HISTÓRIA (Estruturas Sociais & Guerra Fria) =====================
+  if (subjectSlug === "historia") {
+    if (checkHeading || checkBody) {
+      if (topicSlug === "feudalismo" && (/feudal|suserania|vassalagem|sociedade|estament/.test(h) || /suserania|corveia/.test(bodySample))) {
+        return pick("history-structure:feudalismo");
+      }
+      if (topicSlug === "revolucao-francesa" && (/estados|antigo\s+regime|clero|nobreza|terceiro\s+estado/.test(h) || /terceiro\s+estado/.test(bodySample))) {
+        return pick("history-structure:estamental");
+      }
+      if (topicSlug === "guerra-fria" && (/bipolar|otan|warsaw|varsovia|marshall|truman|blocos/.test(h) || /plano\s+marshall|pacto\s+de\s+varsovia/.test(bodySample))) {
+        return pick("history-structure:guerra-fria");
+      }
+    }
+  }
+
+  // ===================== FÍSICA & QUÍMICA (Espectro, Óptica, pH, Tabela) =====================
+  if (subjectSlug === "fisica") {
+    if (checkHeading || checkBody) {
+      if (
+        (topicSlug === "inducao-e-ondas-eletromagneticas" || topicSlug === "ondulatoria") &&
+        (/espectro\s+eletromagnetico|ondas\s+eletromagneticas|frequencia|comprimento\s+de\s+onda/.test(h) || /espectro\s+eletromagnetico/.test(bodySample))
+      ) {
+        return pick("em-spectrum");
+      }
+      if (
+        topicSlug === "optica-geometrica" &&
+        (/lente|espelho\s+esferico|equacao\s+de\s+gauss|formacao\s+de\s+imagens/.test(h) || /equacao\s+de\s+gauss|lente\s+convergente/.test(bodySample))
+      ) {
+        return pick("optics-lens");
+      }
+    }
+  }
+
+  if (subjectSlug === "quimica") {
+    if (checkHeading || checkBody) {
+      if (
+        (topicSlug === "equilibrio-quimico" || topicSlug === "funcoes-inorganicas") &&
+        (/\bph\b|\bpoh\b|acidez|basicidade|equilibrio\s+ionico/.test(h) || /escala\s+de\s+ph|poh/.test(bodySample))
+      ) {
+        return pick("ph-scale");
+      }
+      if (
+        topicSlug === "tabela-periodica" &&
+        (/propriedades\s+periodicas|raio\s+atomico|eletronegatividade|energia\s+de\s+ionizacao/.test(h) || /eletronegatividade|raio\s+atomico/.test(bodySample))
+      ) {
+        return pick("periodic-trends");
+      }
+    }
+  }
+
   return null;
 }
 
@@ -463,6 +692,10 @@ export function InlineConceptVisual({
   if (id.startsWith("sociologist:")) {
     const authorId = id.slice("sociologist:".length) as SociologistId;
     return <SociologistPortraitInlineVisual authorId={authorId} className={className} />;
+  }
+  if (id.startsWith("philosopher:")) {
+    const philId = id.slice("philosopher:".length) as PhilosopherId;
+    return <PhilosopherPortraitInlineVisual id={philId} className={className} />;
   }
 
   switch (id) {
@@ -536,6 +769,58 @@ export function InlineConceptVisual({
       return <GeologicalLandformsInlineVisual initialTab="carstico" className={className} />;
     case "geological-landforms:placas":
       return <GeologicalLandformsInlineVisual initialTab="placas" className={className} />;
+    case "geo-extra:atmosfera":
+      return <AtmosphereClimateInlineVisual initialTab="atmosfera" className={className} />;
+    case "geo-extra:hidrologia":
+      return <AtmosphereClimateInlineVisual initialTab="hidrologia" className={className} />;
+    case "geo-extra:piramide":
+      return <AtmosphereClimateInlineVisual initialTab="piramide" className={className} />;
+    case "history-structure:feudalismo":
+      return <HistoryStructuresInlineVisual initialTab="feudalismo" className={className} />;
+    case "history-structure:estamental":
+      return <HistoryStructuresInlineVisual initialTab="estamental" className={className} />;
+    case "history-structure:guerra-fria":
+      return <HistoryStructuresInlineVisual initialTab="guerra-fria" className={className} />;
+    case "philosophy-diagram:caverna":
+      return <PhilosophyDiagramsInlineVisual initialTab="caverna" className={className} />;
+    case "philosophy-diagram:conhecimento":
+      return <PhilosophyDiagramsInlineVisual initialTab="conhecimento" className={className} />;
+    case "philosophy-diagram:contrato":
+      return <PhilosophyDiagramsInlineVisual initialTab="contrato" className={className} />;
+    case "philosophy-diagram:etica":
+      return <PhilosophyDiagramsInlineVisual initialTab="etica" className={className} />;
+    case "literary-schools:barroco":
+      return <LiterarySchoolsInlineVisual initialSchool="barroco" className={className} />;
+    case "literary-schools:arcadismo":
+      return <LiterarySchoolsInlineVisual initialSchool="arcadismo" className={className} />;
+    case "literary-schools:romantismo":
+      return <LiterarySchoolsInlineVisual initialSchool="romantismo" className={className} />;
+    case "literary-schools:realismo":
+      return <LiterarySchoolsInlineVisual initialSchool="realismo" className={className} />;
+    case "literary-schools:modernismo":
+      return <LiterarySchoolsInlineVisual initialSchool="modernismo" className={className} />;
+    case "essay-anatomy:intro":
+      return <EssayAnatomyInlineVisual initialPart="intro" className={className} />;
+    case "essay-anatomy:d1":
+      return <EssayAnatomyInlineVisual initialPart="d1" className={className} />;
+    case "essay-anatomy:d2":
+      return <EssayAnatomyInlineVisual initialPart="d2" className={className} />;
+    case "essay-anatomy:conclusao":
+      return <EssayAnatomyInlineVisual initialPart="conclusao" className={className} />;
+    case "grammar-visual:crase":
+      return <GrammarVisualInlineVisual initialTab="crase" className={className} />;
+    case "grammar-visual:funcoes":
+      return <GrammarVisualInlineVisual initialTab="funcoes" className={className} />;
+    case "grammar-visual:oracoes":
+      return <GrammarVisualInlineVisual initialTab="oracoes" className={className} />;
+    case "em-spectrum":
+      return <ElectromagneticSpectrumInlineVisual className={className} />;
+    case "optics-lens":
+      return <OpticsMirrorsLensesInlineVisual className={className} />;
+    case "ph-scale":
+      return <PhScaleInlineVisual className={className} />;
+    case "periodic-trends":
+      return <PeriodicTrendsInlineVisual className={className} />;
     default:
       return null;
   }
