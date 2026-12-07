@@ -539,9 +539,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T11:39:55.788Z"
+    },
+    "geography-content/agricultura-e-agronegocio": {
+      "subject": "Geografia",
+      "slug": "agricultura-e-agronegocio",
+      "deckKey": "humanas/geografia/agricultura-e-agronegocio",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T11:51:21.170Z"
+    },
+    "redacao-content/redacao-uel": {
+      "subject": "Redação",
+      "slug": "redacao-uel",
+      "deckKey": "outros/redacao/redacao-uel",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T11:54:49.301Z"
     }
   },
-  "lastRunAt": "2026-12-07T11:39:55.788Z",
+  "lastRunAt": "2026-12-07T11:54:49.301Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

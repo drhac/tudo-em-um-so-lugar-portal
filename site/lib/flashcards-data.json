@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:39:55.788Z",
+  "updatedAt": "2026-12-07T11:54:49.301Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2642,6 +2642,124 @@
         {
           "front": "Qual é o núcleo comum obrigatório a todos os cinco gêneros da redação UEM?",
           "back": "15 a 22 linhas, norma-padrão, diálogo crítico com a coletânea sem cópia e tese fundamentada, independentemente do gênero exigido.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/agricultura-e-agronegocio": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "agricultura-e-agronegocio",
+      "updatedAt": "2026-12-07T11:51:21.170Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre agricultura intensiva e extensiva segundo o uso de fatores por hectare?",
+          "back": "Intensiva emprega mais trabalho ou insumos por unidade de área; extensiva ocupa áreas maiores com menor uso de fatores por hectare. Intensivo não significa moderno e extensivo não significa atrasado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Agricultura de subsistência pode vender parte da produção?",
+          "back": "Sim. Prioriza o consumo da própria unidade produtora, mas pode comercializar excedentes sem deixar de ser classificada como subsistência.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual risco ambiental e econômico da monocultura sem manejo adequado?",
+          "back": "Aumenta exposição a pragas, oscilações de preços e degradação do solo por falta de diversificação e rotação de culturas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que compreende o agronegócio além da produção na fazenda?",
+          "back": "Inclui insumos pré-fazenda (máquinas, sementes, crédito) e etapas pós-produção (armazenamento, processamento, transporte e comércio).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o objetivo central da Revolução Verde?",
+          "back": "Aumentar a produtividade agrícola por meio de sementes melhoradas, fertilizantes, agrotóxicos, irrigação e mecanização, especialmente em países em desenvolvimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual crítica comum à Revolução Verde relacionada à estrutura fundiária?",
+          "back": "Beneficiou grandes proprietários com acesso a crédito e tecnologia, enquanto pequenos agricultores enfrentaram endividamento, perda de terra e concentração fundiária.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual pensador associado à crítica do agronegócio e à soberania alimentar?",
+          "back": "Não há pensador único obrigatório; a crítica envolve autores da geografia crítica e da economia política que associam agronegócio à concentração de renda, dependência de insumos e perda de autonomia camponesa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que policultivo e agroflorestas podem ser vantajosos em comparação à monocultura?",
+          "back": "Combinam espécies, diversificam renda, reduzem riscos de pragas e preços e preservam funções ecológicas como biodiversidade e proteção do solo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A pecuária tecnificada em grandes áreas é sempre agricultura extensiva?",
+          "back": "Sim, se emprega poucos fatores por hectare apesar da tecnologia. Extensivo refere-se à baixa intensidade de uso de fatores por área, não ao atraso tecnológico.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual fator não determina por si só se um sistema agrícola é intensivo ou extensivo?",
+          "back": "O tamanho da propriedade. A classificação depende do volume de trabalho, insumos e capital aplicados por unidade de área, não apenas da extensão territorial.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/redacao/redacao-uel": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "redacao-uel",
+      "updatedAt": "2026-12-07T11:54:49.301Z",
+      "cards": [
+        {
+          "front": "Qual a extensão padrão exigida pela COPS-UEL para a redação e o que ocorre se o candidato ultrapassar 25 linhas ou escrever menos de 20?",
+          "back": "Tipicamente entre 20 e 25 linhas. Passar de 25 ou ficar abaixo de 20 gera perda severa de pontos ou anulação do texto, conforme edital.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o primeiro critério de desempate na classificação final da UEL e como funciona a correção dupla independente?",
+          "back": "A Redação é o primeiro critério de desempate. Dois corretores distintos avaliam o mesmo texto às cegas, sem saber a nota do outro, aplicando os cinco critérios centrais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A UEL exige proposta de intervenção com cinco elementos na conclusão, como o ENEM?",
+          "back": "Não. A UEL não exige proposta de intervenção com cinco elementos. Em temas filosóficos, culturais ou comportamentais, prefira conclusão por síntese crítica coerente com a tese.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os cinco critérios centrais de correção da redação na COPS-UEL?",
+          "back": "Atendimento ao tema e ao comando; projeto de texto e argumentação; leitura e uso produtivo da coletânea; coesão e sintaxe; norma-padrão e apresentação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é escrevivência, segundo Conceição Evaristo, e onde foi formulada sistematicamente pela primeira vez?",
+          "back": "Neologismo teórico que une escrever e vivência como extensão da experiência corporal e subjetiva de sujeitos silenciados. Primeira formulação sistemática em Ponciá Vicêncio (2003).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre escrevivência, autobiografia, autoficção e testimonio no contexto da redação da UEL?",
+          "back": "Escrevivência é escrita a partir da experiência corporal e subjetiva de sujeitos subalternizados, não mera narrativa de vida. Autobiografia é relato factual da própria vida; autoficção mistura fato e ficção; testimonio denuncia violações coletivas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual estrutura ideal de parágrafos e linhas para a dissertação da UEL (20 a 25 linhas)?",
+          "back": "Introdução (4 a 5 linhas) com contextualização, delimitação e tese autoral; Desenvolvimento 1 (6 a 7 linhas) com tópico frasal e análise causal; Desenvolvimento 2 com evidência e aprofundamento; Conclusão com conectivo e retomada sintética da tese.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual erro comum de candidatos do ENEM ao escrever a redação da UEL e como evitá-lo?",
+          "back": "Colar repertório de bolso do ENEM com citações genéricas desconectadas do tema. A UEL valoriza o sujeito real de leitura e escrita; use argumentos próprios e coerentes com a coletânea.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais subtipos de dissertação-argumentativa a COPS-UEL pode exigir e qual o mais exigente?",
+          "back": "Expositivo-argumentativo, analítico-argumentativo e crítico-argumentativo. O analítico-argumentativo é o mais exigente, pois pede desmembramento do problema, causas, consequências e relações entre os textos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza uma tese autoral na redação da UEL e qual é o erro de uma tese fraca?",
+          "back": "Afirmação declarativa que antecipa o posicionamento e anuncia os dois eixos do texto. Tese fraca repete o tema ou diz apenas que o assunto é um problema grave, sem tomada de posição.",
           "tag": "Conceito"
         }
       ]

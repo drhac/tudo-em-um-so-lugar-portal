@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T11:39:55.788Z",
+  "lastRunAt": "2026-12-07T11:54:49.301Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9263,6 +9263,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T11:39:55.788Z"
+    },
+    {
+      "id": "geography-content/agricultura-e-agronegocio-p3-2026-12-07T11:51:21.170Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "agricultura-e-agronegocio",
+      "href": "/humanas/geografia/agricultura-e-agronegocio/",
+      "beforeChars": 5437,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T11:51:21.170Z"
+    },
+    {
+      "id": "redacao-content/redacao-uel-p3-2026-12-07T11:54:49.301Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "redacao-uel",
+      "href": "/outros/redacao/redacao-uel/",
+      "beforeChars": 41966,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T11:54:49.301Z"
     }
   ]
 }
