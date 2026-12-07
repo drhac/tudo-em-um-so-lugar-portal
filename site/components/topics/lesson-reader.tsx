@@ -51,6 +51,7 @@ import {
   PageIntuitionCheckpoint,
   type LessonOutlinePill,
 } from "./lesson-dopamine-cards";
+import { GlossaryTermChip, type GlossaryEntry } from "./glossary-term-chip";
 import { LessonFlashcards } from "./lesson-flashcards";
 import { PassiveAudioPlayer } from "./passive-audio-player";
 import { ReadingComfortBar } from "./reading-comfort-bar";
@@ -70,11 +71,97 @@ type LessonReaderProps = {
   previousTopic?: { href: string; title: string };
 };
 
+type GlossaryMatchCtx = {
+  entries: readonly GlossaryEntry[];
+  used: Set<string>;
+  maxPerPage: number;
+};
+
+const isWordChar = (ch: string | undefined): boolean =>
+  Boolean(ch && /[a-z0-9]/.test(ch));
+
+const applyGlossaryLinksToText = (
+  text: string,
+  glossaryCtx?: GlossaryMatchCtx,
+): ReactNode => {
+  if (
+    !glossaryCtx ||
+    glossaryCtx.entries.length === 0 ||
+    glossaryCtx.used.size >= glossaryCtx.maxPerPage ||
+    text.length < 10
+  ) {
+    return text;
+  }
+
+  const normChars: string[] = [];
+  const origIndices: number[] = [];
+  for (let i = 0; i < text.length; i++) {
+    const base = text[i]
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+    for (const ch of base) {
+      normChars.push(ch);
+      origIndices.push(i);
+    }
+  }
+  const normText = normChars.join("");
+
+  type Hit = { start: number; end: number; entry: GlossaryEntry };
+  const hits: Hit[] = [];
+
+  for (const entry of glossaryCtx.entries) {
+    if (glossaryCtx.used.size + hits.length >= glossaryCtx.maxPerPage) break;
+    if (glossaryCtx.used.has(entry.norm)) continue;
+    let from = 0;
+    while (from < normText.length) {
+      const idx = normText.indexOf(entry.norm, from);
+      if (idx === -1) break;
+      const endNorm = idx + entry.norm.length;
+      if (!isWordChar(normText[idx - 1]) && !isWordChar(normText[endNorm])) {
+        const origStart = origIndices[idx];
+        const origEnd = (origIndices[endNorm - 1] ?? origStart) + 1;
+        const overlaps = hits.some((h) => origStart < h.end && origEnd > h.start);
+        if (!overlaps) {
+          hits.push({ start: origStart, end: origEnd, entry });
+          break;
+        }
+      }
+      from = idx + entry.norm.length;
+    }
+    if (hits.length >= 2) break;
+  }
+
+  if (hits.length === 0) return text;
+  hits.sort((a, b) => a.start - b.start);
+
+  const nodes: ReactNode[] = [];
+  let cursor = 0;
+  for (const h of hits) {
+    if (glossaryCtx.used.has(h.entry.norm)) continue;
+    glossaryCtx.used.add(h.entry.norm);
+    if (h.start > cursor) nodes.push(text.slice(cursor, h.start));
+    nodes.push(
+      <GlossaryTermChip
+        key={`gl-${h.entry.norm}-${h.start}`}
+        label={text.slice(h.start, h.end)}
+        entry={h.entry}
+      />,
+    );
+    cursor = h.end;
+  }
+  if (cursor < text.length) nodes.push(text.slice(cursor));
+  return nodes.length > 0 ? nodes : text;
+};
+
 const applyUserHighlightsToText = (
   text: string,
   userHighlights?: readonly UserHighlight[],
+  glossaryCtx?: GlossaryMatchCtx,
 ): ReactNode => {
-  if (!userHighlights || userHighlights.length === 0 || text.length < 6) return text;
+  if (!userHighlights || userHighlights.length === 0 || text.length < 6) {
+    return applyGlossaryLinksToText(text, glossaryCtx);
+  }
 
   const lowerText = text.toLowerCase();
   type MatchSpan = { start: number; end: number; hl: UserHighlight };
@@ -99,7 +186,7 @@ const applyUserHighlightsToText = (
     }
   }
 
-  if (spans.length === 0) return text;
+  if (spans.length === 0) return applyGlossaryLinksToText(text, glossaryCtx);
   spans.sort((a, b) => a.start - b.start || b.end - a.end);
 
   const nodes: ReactNode[] = [];
@@ -107,7 +194,9 @@ const applyUserHighlightsToText = (
   let k = 0;
   for (const sp of spans) {
     if (sp.start < cursor) continue;
-    if (sp.start > cursor) nodes.push(text.slice(cursor, sp.start));
+    if (sp.start > cursor) {
+      nodes.push(applyGlossaryLinksToText(text.slice(cursor, sp.start), glossaryCtx));
+    }
     nodes.push(
       <mark
         key={`uhl-${sp.hl.id}-${k++}`}
@@ -120,7 +209,9 @@ const applyUserHighlightsToText = (
     );
     cursor = sp.end;
   }
-  if (cursor < text.length) nodes.push(text.slice(cursor));
+  if (cursor < text.length) {
+    nodes.push(applyGlossaryLinksToText(text.slice(cursor), glossaryCtx));
+  }
   return nodes;
 };
 
@@ -128,10 +219,11 @@ const highlightPlainText = (
   text: string,
   highlightTerm?: string,
   userHighlights?: readonly UserHighlight[],
+  glossaryCtx?: GlossaryMatchCtx,
 ): ReactNode => {
   const cleanTerm = highlightTerm?.trim() ?? "";
   if (cleanTerm.length < 2) {
-    return applyUserHighlightsToText(text, userHighlights);
+    return applyUserHighlightsToText(text, userHighlights, glossaryCtx);
   }
 
   // Mapeia índices do texto normalizado (sem acentos, minúsculas) de volta ao texto original
@@ -154,7 +246,7 @@ const highlightPlainText = (
     .toLowerCase();
 
   if (!normQuery || !normText.includes(normQuery)) {
-    return applyUserHighlightsToText(text, userHighlights);
+    return applyUserHighlightsToText(text, userHighlights, glossaryCtx);
   }
 
   const nodes: ReactNode[] = [];
@@ -171,7 +263,7 @@ const highlightPlainText = (
 
     if (origStart > lastOrigEnd) {
       nodes.push(
-        applyUserHighlightsToText(text.slice(lastOrigEnd, origStart), userHighlights),
+        applyUserHighlightsToText(text.slice(lastOrigEnd, origStart), userHighlights, glossaryCtx),
       );
     }
     nodes.push(
@@ -188,7 +280,7 @@ const highlightPlainText = (
   }
 
   if (lastOrigEnd < text.length) {
-    nodes.push(applyUserHighlightsToText(text.slice(lastOrigEnd), userHighlights));
+    nodes.push(applyUserHighlightsToText(text.slice(lastOrigEnd), userHighlights, glossaryCtx));
   }
   return nodes.length > 0 ? nodes : text;
 };
@@ -197,6 +289,7 @@ const inline = (
   text: string,
   highlightTerm?: string,
   userHighlights?: readonly UserHighlight[],
+  glossaryCtx?: GlossaryMatchCtx,
 ): ReactNode[] => {
   const result: ReactNode[] = [];
   // Markdown links (external https:// and safe internal /path) are recognized before bare URLs, avoiding nested anchors.
@@ -209,7 +302,12 @@ const inline = (
   while ((match = pattern.exec(text))) {
     if (match.index > offset) {
       result.push(
-        highlightPlainText(text.slice(offset, match.index), highlightTerm, userHighlights),
+        highlightPlainText(
+          text.slice(offset, match.index),
+          highlightTerm,
+          userHighlights,
+          glossaryCtx,
+        ),
       );
     }
     if (match[1]) {
@@ -296,7 +394,7 @@ const inline = (
     offset = pattern.lastIndex;
   }
   if (offset < text.length) {
-    result.push(highlightPlainText(text.slice(offset), highlightTerm, userHighlights));
+    result.push(highlightPlainText(text.slice(offset), highlightTerm, userHighlights, glossaryCtx));
   }
   return result;
 };
@@ -332,6 +430,7 @@ function LessonText({
   topicSlug,
   highlightTerm,
   userHighlights,
+  glossaryEntries,
 }: {
   source: string;
   pageIndex?: number;
@@ -339,7 +438,12 @@ function LessonText({
   topicSlug?: string;
   highlightTerm?: string;
   userHighlights?: readonly UserHighlight[];
+  glossaryEntries?: readonly GlossaryEntry[];
 }) {
+  const glossaryCtx: GlossaryMatchCtx | undefined =
+    glossaryEntries && glossaryEntries.length > 0 && pageIndex !== undefined
+      ? { entries: glossaryEntries, used: new Set<string>(), maxPerPage: 7 }
+      : undefined;
   const blocks = source
     .trim()
     .replace(/^(#{1,3} [^\n]+)\n(?!\s*\n)/gm, "$1\n\n")
@@ -583,7 +687,7 @@ function LessonText({
             >
               {lines.map((line, j) => (
                 <li key={j} className="pl-1">
-                  {inline(line.replace(/^\d+\.\s/, ""), highlightTerm, userHighlights)}
+                  {inline(line.replace(/^\d+\.\s/, ""), highlightTerm, userHighlights, glossaryCtx)}
                 </li>
               ))}
             </ol>,
@@ -597,7 +701,7 @@ function LessonText({
             >
               {lines.map((line, j) => (
                 <li key={j} className="pl-1">
-                  {inline(line.slice(2), highlightTerm, userHighlights)}
+                  {inline(line.slice(2), highlightTerm, userHighlights, glossaryCtx)}
                 </li>
               ))}
             </ul>,
@@ -662,14 +766,14 @@ function LessonText({
                 <span>{labelRaw}</span>
               </p>
               <p className="leading-relaxed text-text-soft">
-                {inline(bodyRaw, highlightTerm, userHighlights)}
+                {inline(bodyRaw, highlightTerm, userHighlights, glossaryCtx)}
               </p>
             </aside>,
           );
         }
         return renderWithVisual(
           <p key={i}>
-            {inline(joinedParagraph, highlightTerm, userHighlights)}
+            {inline(joinedParagraph, highlightTerm, userHighlights, glossaryCtx)}
           </p>,
         );
       })}
@@ -951,6 +1055,7 @@ export function LessonReader({
   const [audioOpen, setAudioOpen] = useState(false);
   const [highlightsOpen, setHighlightsOpen] = useState(false);
   const [activeTocId, setActiveTocId] = useState("");
+  const [glossaryEntries, setGlossaryEntries] = useState<readonly GlossaryEntry[]>([]);
   const toastTimer = useRef<number | null>(null);
 
   const isContinuous = prefs.layoutMode === "continuous" && pages.length > 1;
@@ -960,6 +1065,26 @@ export function LessonReader({
     currentMeta?.href ?? (pathname.endsWith("/") ? pathname : `${pathname}/`);
   const resolvedSubject = currentMeta?.subjectName ?? "Estudo";
   const resolvedTitle = currentMeta?.title ?? "Aula atual";
+
+  // Carrega o índice do glossário sob demanda após a hidratação (0 KB de impacto no First Load JS)
+  useEffect(() => {
+    let alive = true;
+    import("@/lib/glossary-index.json")
+      .then((mod) => {
+        if (alive && Array.isArray(mod.default)) {
+          setGlossaryEntries(mod.default as GlossaryEntry[]);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  const crossGlossaryEntries = useMemo(
+    () => glossaryEntries.filter((entry) => entry.href !== resolvedHref),
+    [glossaryEntries, resolvedHref],
+  );
 
   const readingMinutes = useMemo(() => {
     const words = pages.join(" ").trim().split(/\s+/).filter(Boolean).length;
@@ -1644,6 +1769,7 @@ export function LessonReader({
                 topicSlug={topicSlug}
                 highlightTerm={highlightTerm}
                 userHighlights={lessonHighlights}
+                glossaryEntries={crossGlossaryEntries}
               />
               {cleanKey ? (
                 <PageIntuitionCheckpoint
@@ -1669,6 +1795,7 @@ export function LessonReader({
               topicSlug={topicSlug}
               highlightTerm={highlightTerm}
               userHighlights={lessonHighlights}
+              glossaryEntries={crossGlossaryEntries}
             />
           </div>
 

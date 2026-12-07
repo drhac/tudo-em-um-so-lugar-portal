@@ -559,7 +559,9 @@ async function executePolishForLesson({
 
     const userPrompt = [
       `Matéria: ${target.subject} | Tópico: ${target.slug} | Página ${idx + 1} de ${workingPages.length}`,
-      "Revise exclusivamente ortografia, terminologia científica, concordância, acentuação, unidades do SI e rigor factual pontual, preservando 100% da estrutura e do tamanho original:",
+      "Revise ortografia, terminologia científica, concordância, acentuação, unidades do SI e ritmo de leitura passiva, preservando 100% do rigor técnico, das fórmulas e do tamanho original (entre 90% e 112% dos caracteres):",
+      "- Se encontrar parágrafos muito densos (> 650 caracteres sem respiro), divida em 2 ou 3 parágrafos mais leves ou lista com marcadores curtos sem perder nenhum dado técnico.",
+      "- Onde for naturalmente didático, destaque intuições ou armadilhas clássicas de prova iniciando um parágrafo com **Analogia:**, **Pegadinha de prova:** ou **Em síntese:**.",
       "",
       originalPage,
     ].join("\n");
