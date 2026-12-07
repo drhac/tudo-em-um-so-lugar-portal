@@ -491,9 +491,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T11:09:50.242Z"
+    },
+    "biology-content/virus-bacterias-e-arqueas": {
+      "subject": "Biologia",
+      "slug": "virus-bacterias-e-arqueas",
+      "deckKey": "naturezas/biologia/virus-bacterias-e-arqueas",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 23,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T11:25:12.453Z"
+    },
+    "redacao-content/redacao-ufpr": {
+      "subject": "Redação",
+      "slug": "redacao-ufpr",
+      "deckKey": "outros/redacao/redacao-ufpr",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T11:24:53.816Z"
     }
   },
-  "lastRunAt": "2026-12-07T11:09:50.242Z",
+  "lastRunAt": "2026-12-07T11:24:53.816Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

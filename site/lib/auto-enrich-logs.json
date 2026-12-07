@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T11:09:50.242Z",
+  "lastRunAt": "2026-12-07T11:24:53.816Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9195,6 +9195,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T11:09:50.242Z"
+    },
+    {
+      "id": "biology-content/virus-bacterias-e-arqueas-p3-2026-12-07T11:25:12.453Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "virus-bacterias-e-arqueas",
+      "href": "/naturezas/biologia/virus-bacterias-e-arqueas/",
+      "beforeChars": 49936,
+      "addedChars": 23,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T11:25:12.453Z"
+    },
+    {
+      "id": "redacao-content/redacao-ufpr-p3-2026-12-07T11:24:53.816Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "redacao-ufpr",
+      "href": "/outros/redacao/redacao-ufpr/",
+      "beforeChars": 48690,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T11:24:53.816Z"
     }
   ]
 }

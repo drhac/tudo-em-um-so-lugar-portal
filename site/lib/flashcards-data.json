@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:09:50.242Z",
+  "updatedAt": "2026-12-07T11:24:53.816Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2407,6 +2407,124 @@
           "front": "Qual é a estrutura recomendada para o desenvolvimento da dissertação clássica da UNIOESTE?",
           "back": "Dois ou três parágrafos com tópico frasal, explicação de mecanismo, articulação com a realidade brasileira e, quando pertinente, concessão e refutação de objeção.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "naturezas/biologia/virus-bacterias-e-arqueas": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "virus-bacterias-e-arqueas",
+      "updatedAt": "2026-12-07T11:25:12.453Z",
+      "cards": [
+        {
+          "front": "Qual característica impede que antibióticos tratem infecções virais?",
+          "back": "Vírus são acelulares, não possuem ribossomos nem metabolismo autônomo e dependem da maquinaria da célula hospedeira para se replicar.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual vírus humano é um retrovírus de RNA de sentido positivo com transcriptase reversa?",
+          "back": "O HIV pertence à família Retroviridae, grupo VI de Baltimore, e utiliza transcriptase reversa para sintetizar DNA a partir de seu RNA genômico.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual vírus humano possui DNA circular de fita dupla e causa verrugas?",
+          "back": "O vírus do papiloma humano (HPV) pertence à família Papillomaviridae, grupo I de Baltimore, com DNA circular de fita dupla.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença fundamental entre ciclo lítico e lisógeno de bacteriófagos?",
+          "back": "No ciclo lítico há produção imediata de vírios e lise da célula hospedeira; no lisógeno o genoma viral se integra como profago e se replica com a célula.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal diferença estrutural entre arqueas e bactérias?",
+          "back": "Arqueas possuem membrana lipídica com éteres e isoprenoides, parede sem peptidoglicano e maquinaria molecular próxima à dos eucariontes.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o critério molecular mais usado na taxonomia procariótica moderna?",
+          "back": "A sequência do RNA ribossômico 16S é o marcador padrão para classificação e filogenia de bactérias e arqueas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é quorum sensing em biofilmes?",
+          "back": "É comunicação celular mediada por moléculas sinalizadoras que permite coordenação de comportamento grupal conforme a densidade populacional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual processo procariótico converte N2 atmosférico em amônia?",
+          "back": "Fixação biológica do nitrogênio, realizada por procariontes como cianobactérias e rizóbios, utilizando a enzima nitrogenase.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha sobre arqueas e ambientes extremos?",
+          "back": "Nem todas arqueas são extremófilas; muitas vivem em ambientes comuns, incluindo o trato gastrointestinal de animais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual vírus causa varíola e possui DNA de fita dupla?",
+          "back": "O vírus da varíola pertence à família Poxviridae, grupo I de Baltimore, com genoma de DNA de fita dupla.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/redacao-ufpr": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "redacao-ufpr",
+      "updatedAt": "2026-12-07T11:24:53.816Z",
+      "cards": [
+        {
+          "front": "Qual o limite de linhas da questão longa e da curta na CPT-UFPR a partir do Vestibular 2027?",
+          "back": "Questão longa: até 15 linhas. Questão curta: até 5 linhas. O que exceder o teto de 5 linhas não é corrigido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro grave ao responder um comando de Resumo ou Síntese fiel na UFPR?",
+          "back": "Inserir opinião própria, como concordar ou discordar do autor. O gênero exige fidelidade absoluta ao texto-base, sem juízos de valor ou interpretações pessoais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual estrutura de parágrafos é recomendada para uma dissertação curta de 15 linhas na UFPR?",
+          "back": "Três parágrafos equilibrados: introdução com tese (2-3 linhas), desenvolvimento com argumentos (8-9 linhas) e conclusão sintética. Evite quatro parágrafos nanicos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é proibido na síntese fiel da UFPR além da opinião pessoal?",
+          "back": "Cópia literal de trechos do texto-base. O candidato deve usar paráfrase fiel e reproduzir a tese, argumentos na ordem lógica e conclusão do autor com palavras próprias.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual gênero exige vocativo adequado, propósito declarado na abertura e despedida condizente na UFPR?",
+          "back": "Carta (argumentativa, de solicitação ou aberta). Deve respeitar convenções de registro linguístico conforme o destinatário, seja autoridade pública, empresa ou veículo de imprensa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o risco do argumento de autoridade na dissertação curta da UFPR?",
+          "back": "Citar autoridades sem indicar a natureza da fonte, transformando o argumento em apelo vazio. A força reside na credibilidade da fonte, não na repetição da opinião.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como tratar textos multissemióticos, como charges e infográficos, na CPT-UFPR?",
+          "back": "Traduzir em prosa precisa a relação entre imagem, dados e tese. Não basta dizer como mostra a charge; é necessário integrar os elementos visuais à argumentação escrita.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais são os três tipos de progressão temática para coesão textual no NC-UFPR?",
+          "back": "Tema constante, tema linear e tema derivado. Organizam a informação dada e a nova dentro do parágrafo, garantindo fluidez dentro do limite rígido de linhas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre parâfrase e resumo no contexto da UFPR?",
+          "back": "Paráfrase reescreve trechos isolados mantendo extensão aproximada. Resumo reduz o conteúdo a síntese objetiva, preservando tese, argumentos e conclusão do autor em menos espaço.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que acontece se o candidato fizer quatro parágrafos em uma dissertação de 15 linhas na UFPR?",
+          "back": "Deixa blocos nanicos de cerca de três linhas sem fôlego argumentativo. O ideal é três parágrafos equilibrados para desenvolver tese, argumentos e conclusão com coesão.",
+          "tag": "Pegadinha"
         }
       ]
     }
