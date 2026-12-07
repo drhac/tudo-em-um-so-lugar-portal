@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T08:10:11.472Z",
+  "lastRunAt": "2026-12-07T08:24:54.078Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8787,6 +8787,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T08:10:11.472Z"
+    },
+    {
+      "id": "biology-content/circulatorio-e-respiratorio-p3-2026-12-07T08:21:11.706Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "circulatorio-e-respiratorio",
+      "href": "/naturezas/biologia/circulatorio-e-respiratorio/",
+      "beforeChars": 3318,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T08:21:11.706Z"
+    },
+    {
+      "id": "physical-education-content/esportes-coletivos-p3-2026-12-07T08:24:54.078Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "esportes-coletivos",
+      "href": "/outros/educacao-fisica/esportes-coletivos/",
+      "beforeChars": 50888,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T08:24:54.078Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:10:11.472Z",
+  "updatedAt": "2026-12-07T08:24:54.078Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -990,6 +990,124 @@
         {
           "front": "Por que o sistema fosfogênico é o principal supridor de energia em provas de velocidade de até 400 m no atletismo?",
           "back": "Fornece ATP rapidamente por meio da fosfocreatina, sustentando esforços máximos de curta duração, típicos das provas de velocidade.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/circulatorio-e-respiratorio": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "circulatorio-e-respiratorio",
+      "updatedAt": "2026-12-07T08:21:11.706Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre ventilação pulmonar e respiração celular?",
+          "back": "Ventilação pulmonar é a movimentação do ar até os alvéolos para troca gasosa. Respiração celular é o uso de oxigênio pelas células para produzir energia, liberando dióxido de carbono.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais músculos geram a diferença de pressão na ventilação pulmonar?",
+          "back": "Diafragma e músculos intercostais. Na inspiração tranquila, o diafragma se contrai e desce, ampliando a caixa torácica e diminuindo a pressão intrapleural.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Na expiração tranquila, o que expulsa o ar dos pulmões?",
+          "back": "O recuo elástico dos pulmões e da parede torácica, com relaxamento do diafragma e músculos intercostais, que diminui o volume torácico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais características dos alvéolos favorecem a troca gasosa?",
+          "back": "Paredes finas, grande superfície, umidade e proximidade com capilares sanguíneos, permitindo difusão rápida de O2 e CO2 conforme gradientes de pressão parcial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O sangue que chega aos pulmões é rico ou pobre em oxigênio? E após a troca?",
+          "back": "Chega relativamente pobre em O2 e rico em CO2. Após a troca nos alvéolos, retorna ao coração oxigenado, rico em O2 e pobre em CO2.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A hemoglobina bombeia a difusão de gases nos alvéolos?",
+          "back": "Não. A difusão ocorre por gradientes de pressão parcial. A hemoglobina apenas liga o oxigênio no sangue e favorece seu transporte para os tecidos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quantas câmaras tem o coração humano e quais são elas?",
+          "back": "Quatro câmaras: dois átrios e dois ventrículos. Os átrios recebem o sangue e os ventrículos o bombeiam para os pulmões e para o resto do corpo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o caminho do ar desde as narinas até os alvéolos?",
+          "back": "Nariz ou boca, faringe, laringe, traqueia, brônquios, bronquíolos e, finalmente, alvéolos, onde ocorre a troca gasosa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que acontece com o volume torácico na inspiração tranquila?",
+          "back": "Aumenta, pois o diafragma se contrai e desce e os músculos intercostais elevam as costelas, reduzindo a pressão intrapleural e fazendo o ar entrar.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a função principal do sistema circulatório em relação aos gases?",
+          "back": "Transportar oxigênio dos pulmões para as células e dióxido de carbono das células para os pulmões, além de levar nutrientes e remover resíduos metabólicos.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/educacao-fisica/esportes-coletivos": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "esportes-coletivos",
+      "updatedAt": "2026-12-07T08:24:54.078Z",
+      "cards": [
+        {
+          "front": "Na BNCC, qual critério classifica futebol, basquete e handebol como esportes de invasão, diferentemente do voleibol?",
+          "back": "A lógica interna: esportes de invasão disputam a posse do objeto para invadir o território adversário e pontuar na meta, enquanto o voleibol é de rede/quadra dividida, sem invasão do espaço adversário.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No voleibol, o toque no bloqueio conta como um dos três toques permitidos à equipe?",
+          "back": "Não. Pela regra da FIVB, o toque no bloqueio não conta como um dos três toques da equipe.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "No voleibol, qual é o sentido do rodízio quando a equipe recupera o direito ao saque?",
+          "back": "O rodízio ocorre sempre no sentido horário quando a equipe recupera o direito ao saque; as posições são numeradas de 1 a 6 no sentido anti-horário, começando na zona de saque.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "No handebol, o atacante pode pisar na área de 6 metros para arremessar a bola?",
+          "back": "Não. Somente o goleiro pode permanecer na área; o atacante pode invadir apenas o espaço aéreo, soltando a bola antes de tocar o chão dentro da área.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os quatro esportes coletivos mais cobrados no quadro comparativo da aula?",
+          "back": "Futebol, voleibol, basquetebol e handebol.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No basquetebol, qual é o tempo máximo de posse da equipe para tentar arremesso?",
+          "back": "24 segundos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "No voleibol, qual é o número de jogadores em quadra por equipe e o sistema de pontuação por set?",
+          "back": "Seis jogadores por equipe; os sets são disputados até 25 pontos, com vantagem mínima de dois pontos, exceto o tie-break, que vai até 15 pontos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os exemplos de esportes de campo (striking/fielding) citados na aula?",
+          "back": "Beisebol, softbol e críquete, em que equipes alternam papéis de ataque e defesa sem contato direto entre os times.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre defesa zona e defesa individual no basquete e handebol?",
+          "back": "Na defesa zona, cada defensor cobre uma área específica da quadra; na individual, marca um oponente específico, com ajuda, rotação e fechamento de linhas de passe.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os princípios de criação e exploração de espaço nos esportes coletivos?",
+          "back": "Desmarcação, bloqueio, pick-and-roll e linhas de passe, visando desorganizar a defesa adversária e gerar oportunidades de finalização.",
           "tag": "Conceito"
         }
       ]

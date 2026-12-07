@@ -203,9 +203,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T08:10:11.472Z"
+    },
+    "biology-content/circulatorio-e-respiratorio": {
+      "subject": "Biologia",
+      "slug": "circulatorio-e-respiratorio",
+      "deckKey": "naturezas/biologia/circulatorio-e-respiratorio",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T08:21:11.706Z"
+    },
+    "physical-education-content/esportes-coletivos": {
+      "subject": "Educação Física",
+      "slug": "esportes-coletivos",
+      "deckKey": "outros/educacao-fisica/esportes-coletivos",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T08:24:54.078Z"
     }
   },
-  "lastRunAt": "2026-12-07T08:10:11.472Z",
+  "lastRunAt": "2026-12-07T08:24:54.078Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
