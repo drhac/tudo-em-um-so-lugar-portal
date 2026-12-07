@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T12:41:07.084Z",
+  "lastRunAt": "2026-12-07T12:55:04.110Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9399,6 +9399,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T12:41:07.084Z"
+    },
+    {
+      "id": "geography-content/climatologia-p3-2026-12-07T12:54:52.005Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "climatologia",
+      "href": "/humanas/geografia/climatologia/",
+      "beforeChars": 60116,
+      "addedChars": 2,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T12:54:52.005Z"
+    },
+    {
+      "id": "redacao-content/desenvolvimento-p3-2026-12-07T12:55:04.110Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "desenvolvimento",
+      "href": "/outros/redacao/desenvolvimento/",
+      "beforeChars": 54697,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T12:55:04.110Z"
     }
   ]
 }

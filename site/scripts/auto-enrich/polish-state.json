@@ -635,9 +635,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T12:41:07.084Z"
+    },
+    "geography-content/climatologia": {
+      "subject": "Geografia",
+      "slug": "climatologia",
+      "deckKey": "humanas/geografia/climatologia",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 2,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T12:54:52.005Z"
+    },
+    "redacao-content/desenvolvimento": {
+      "subject": "Redação",
+      "slug": "desenvolvimento",
+      "deckKey": "outros/redacao/desenvolvimento",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T12:55:04.110Z"
     }
   },
-  "lastRunAt": "2026-12-07T12:41:07.084Z",
+  "lastRunAt": "2026-12-07T12:55:04.110Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

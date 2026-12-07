@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:41:07.084Z",
+  "updatedAt": "2026-12-07T12:55:04.110Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -3115,6 +3115,124 @@
           "front": "Em quais gêneros textuais a introdução pode adiar ou omitir a tese por estratégia retórica deliberada?",
           "back": "Crônica, conto e ensaio literário, que podem usar in medias res, atmosfera e ausência de tese explícita, diferentemente da redação colegial que exige tese clara desde a abertura.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/geografia/climatologia": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "climatologia",
+      "updatedAt": "2026-12-07T12:54:52.005Z",
+      "cards": [
+        {
+          "front": "Qual a diferença conceitual entre tempo atmosférico e clima segundo a aula?",
+          "back": "Tempo é o estado momentâneo da atmosfera; clima é a síntese estatística de condições observadas por longos períodos, incluindo médias, variabilidade e extremos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como calcular a amplitude térmica anual e o que ela não revela por si só?",
+          "back": "A = Tmáx − Tmín (°C), usando valores mensais ou anuais. O total de precipitação anual não informa sazonalidade.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o albedo planetário médio e quais superfícies apresentam os maiores e menores valores?",
+          "back": "Albedo médio é cerca de 0,30. Neve e gelo têm albedo elevado (0,80–0,90); florestas tropicais, baixos (0,10–0,20).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o critério de temperatura para um clima do grupo A de Köppen?",
+          "back": "Temperatura média do mês mais frio igual ou superior a 18 °C.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual massa de ar traz frio e umidade ao litoral do Sul e Sudeste do Brasil no inverno?",
+          "back": "mPa (Polar Atlântica), originária do Atlântico Sul, traz temperaturas baixas e chuva nessas regiões.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o efeito do El Niño sobre as chuvas no Sul do Brasil?",
+          "back": "El Niño tende a aumentar as chuvas no Sul do Brasil, favorecendo eventos de precipitação acima da média.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Thornthwaite entende por potencial evapotranspiração (PET)?",
+          "back": "Quantidade máxima de água que poderia ser transferida da superfície para a atmosfera por evaporação e transpiração, assumindo umidade ilimitada no solo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal diferença entre Köppen e Thornthwaite?",
+          "back": "Köppen baseia-se em temperatura e precipitação com critérios vegetacionais; Thornthwaite coloca o balanço hídrico e o PET no centro da classificação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de chuva é causada pelo aquecimento superficial e ascensão de ar quente e úmido?",
+          "back": "Chuva convectiva, comum em regiões equatoriais e tropicais, especialmente à tarde.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha ao interpretar um único dia frio no contexto do aquecimento global?",
+          "back": "Um dia frio não refuta o aquecimento global, pois o clima trata de médias e tendências de longo prazo, não de eventos pontuais.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/redacao/desenvolvimento": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "desenvolvimento",
+      "updatedAt": "2026-12-07T12:55:04.110Z",
+      "cards": [
+        {
+          "front": "Quais são os quatro movimentos obrigatórios de um parágrafo argumentativo de desenvolvimento no ENEM?",
+          "back": "Tópico frasal, fundamentação/repertório, aprofundamento analítico/explicação de mecanismo e fechamento crítico. Cada movimento cumpre função distinta na prova da tese.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o tamanho recomendado para cada parágrafo de desenvolvimento (D1 e D2) na redação do ENEM?",
+          "back": "Cerca de 7 a 9 linhas cada, com unidade temática e progressão lógica em quatro movimentos internos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o erro de 'pontas soltas' em um parágrafo de desenvolvimento?",
+          "back": "Afirmar consequências vagas sem especificar quais problemas, como exclusão produtiva, adoecimento mental ou precarização do trabalho, deixando o argumento raso.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que o parágrafo-monobloco é penalizado na Competência 1 e 4 do ENEM?",
+          "back": "É um único período longo que dificulta a leitura, multiplica erros de pontuação e compromete a coesão e a estrutura gramatical do texto.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o erro de 'repertório solto' em um parágrafo de fundamentação teórico-filosófica?",
+          "back": "Citar autor ou conceito sem aplicar diretamente ao tema da redação, deixando a teoria desconectada do problema proposto.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a função do fechamento crítico em um parágrafo de desenvolvimento?",
+          "back": "Sintetiza a consequência do argumento e amarra o parágrafo de volta ao recorte da frase-tema, usando conectivos como Logo, Desse modo ou Portanto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Onde deve ser apresentada a proposta de intervenção detalhada na redação dissertativo-argumentativa do ENEM?",
+          "back": "Na conclusão, não no desenvolvimento. O desenvolvimento analisa causas e consequências; antecipar a solução aqui é erro comum.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os três tipos de progressão temática entre parágrafos de desenvolvimento?",
+          "back": "Linear, constante e com derivação, organizando a cadeia temática e a coesão lexical ao longo do texto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o papel do conectivo lógico na progressão argumentativa entre parágrafos?",
+          "back": "Sinaliza a natureza da relação entre ideias sucessivas, evitando justaposição de períodos sem direção e o descolamento interparágrafos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os três movimentos obrigatórios do parágrafo de fundamentação teórico-filosófica?",
+          "back": "Nomeação precisa do autor/obra/corrente, extração do conceito-chave com definição enxuta e aplicação direta do conceito ao tema da redação.",
+          "tag": "Fórmula"
         }
       ]
     }
