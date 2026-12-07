@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:25:35.113Z",
+  "updatedAt": "2026-12-07T16:39:47.309Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -4796,6 +4796,124 @@
           "front": "Qual o erro ao ler os poemas curtos de Oswald de Andrade como meras piadas?",
           "back": "Sob a concisão irônica há crítica incisiva ao preconceito linguístico e à violência estrutural da escravidão.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/acucar-e-escravidao": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "acucar-e-escravidao",
+      "updatedAt": "2026-12-07T16:40:01.345Z",
+      "cards": [
+        {
+          "front": "Qual unidade produtiva concentrava todo o ciclo do açúcar, do plantio à exportação, sob propriedade de um único senhor?",
+          "back": "Engenho de senhor de engenho, unidade completa que detinha canavial, moenda, caldeiras, casa de purga, armazéns e mão de obra escrava, controlando toda a produção e exportação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual engenho possuía canavial e parte da mão de obra, mas dependia da moenda e caldeiras de outro senhor para processar a cana?",
+          "back": "Engenho de lavrador, unidade menos integrada que pagava pelo serviço de moagem ou entregava parte da produção ao senhor de engenho dono dos equipamentos industriais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual etapa do processo produtivo exigia processamento rápido da cana após o corte para evitar perda de sacarose?",
+          "back": "Moa e fervura, pois a cana cortada deve ser moída e transformada em caldo rapidamente antes da deterioração, seguida de clarificação e purga para produzir o açúcar.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual era o principal destino de africanos escravizados no Novo Mundo durante o tráfico atlântico?",
+          "back": "O Brasil colônia, que recebeu o maior contingente de pessoas escravizadas da África, abastecido por feitorias na Guiné, Mina, Benin, Congo e Angola.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual rota conectava Europa, África e Américas no tráfico de escravos, com manufaturas indo para a África e produtos coloniais retornando à Europa?",
+          "back": "Triângulo comercial, sistema de trocas intercontinentais no qual o Brasil ocupava posição central como maior destino de africanos escravizados.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual trecho da viagem transatlântica transportava pessoas capturadas da África para as Américas em condições de superlotação e alta mortalidade?",
+          "back": "Passagem Média ou Middle Passage, segundo trecho do triângulo comercial, marcado por doenças, revoltas e elevada mortalidade durante a travessia.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual forma de resistência envolvia comunidades de escravos fugitivos que podiam negociar e comerciar com vizinhos, sem isolamento total?",
+          "back": "Quilombos, comunidades de autonomia variada que mantinham relações externas e representavam disputa por liberdade sob coerção extrema.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de crédito era concedido por senhores abastados, mercadores e clero para financiar instalação e safra do engenho-banguê?",
+          "back": "Crédito interno, canal estrutural de financiamento da produção açucareira, formalizado por letras de câmbio, promissórias ou contratos particulares.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual mão de obra executava atividades agrícolas, técnicas, domésticas e urbanas sob violência, separação familiar e negação da liberdade no engenho?",
+          "back": "Pessoas africanas escravizadas, substituindo progressivamente a mão de obra indígena e executando todas as funções produtivas e domésticas do sistema.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fenômeno reduziu a centralidade do açúcar nordestino sem encerrar a escravidão no Brasil, que persistiu na mineração e outros trabalhos?",
+          "back": "Concorrência caribenha, que causou declínio relativo do açúcar nordestino no século XVII, mas a escravidão continuou em outras regiões e atividades.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/literatura/literatura-no-enem": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "literatura-no-enem",
+      "updatedAt": "2026-12-07T16:39:47.309Z",
+      "cards": [
+        {
+          "front": "No ENEM, qual é a estratégia correta ao se deparar com uma alternativa que cita uma característica verdadeira do autor, mas não do trecho apresentado?",
+          "back": "Não marque apenas porque cita característica verdadeira do autor; a alternativa deve estar fundamentada no texto-base fornecido e no contexto da questão.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual habilidade da Competência de Área 5 do ENEM envolve situar aspectos do contexto histórico, social e político do texto literário?",
+          "back": "H15: estabelecer relações entre o texto literário e o momento de sua produção, situando aspectos do contexto histórico, social e político.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual habilidade da Competência de Área 5 do ENEM diz respeito a reconhecer valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional?",
+          "back": "H17: reconhecer a presença de valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual habilidade da Competência de Área 5 do ENEM envolve relacionar concepções artísticas e procedimentos de construção do texto literário, como estilo, foco narrativo e metalinguagem?",
+          "back": "H16: relacionar informações sobre concepções artísticas e procedimentos de construção do texto literário (estilo, foco narrativo, metalinguagem, figuras, ruptura formal).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em uma somatória do estilo UEM, o que basta para invalidar uma assertiva parcialmente verdadeira?",
+          "back": "Basta um erro de detalhe, como atribuir um verso ao poema errado ou confundir o narrador, para invalidar a assertiva na somatória.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual recurso textual sustenta um poema contemporâneo que recria ironicamente a Canção do Exílio de Gonçalves Dias para criticar o desmatamento ambiental?",
+          "back": "Paródia, recurso de intertextualidade crítica que dialoga com texto consagrado para inverter criticamente seu sentido original.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a principal diferença entre o ENEM e vestibulares como UEM, UEL, UFPR e UNIOESTE quanto à lista de obras literárias?",
+          "back": "O ENEM não adota lista fixa de livros e fornece o texto literário na prova, enquanto os vestibulares estaduais costumam exigir leitura prévia de obras obrigatórias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais períodos literários são de alta incidência no ENEM segundo a aula?",
+          "back": "Colonialismo, Arcadismo, Romantismo, Realismo e Naturalismo, Modernismo e Literatura Contemporânea.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro comum o candidato deve evitar ao estudar para UEM, UEL, UFPR e UNIOESTE?",
+          "back": "Estudar apenas resumos de enredo, pois as bancas cobram foco narrativo, estilo da linguagem, contexto histórico-ideológico e comparação entre obras.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza a Competência de Área 5 do ENEM segundo a Matriz de Referência do INEP?",
+          "back": "Analisar, interpretar e aplicar recursos expressivos das linguagens, relacionando textos com seus contextos, sem se restringir à identificação de autores ou títulos.",
+          "tag": "Conceito"
         }
       ]
     }
