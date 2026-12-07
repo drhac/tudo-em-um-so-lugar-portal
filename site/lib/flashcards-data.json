@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:10:00.349Z",
+  "updatedAt": "2026-12-07T10:24:53.776Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -1935,6 +1935,124 @@
           "front": "Como evitar defender duas causas idênticas com nomes diferentes nos parágrafos de desenvolvimento?",
           "back": "Use eixos complementares e distintos, como D1 estrutural/institucional e D2 cultural/midiático. Repetir mesma causa com sinônimos gera redundância e enfraquece o projeto de texto.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/biologia/reproducao-e-embriologia": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "reproducao-e-embriologia",
+      "updatedAt": "2026-12-07T10:21:08.332Z",
+      "cards": [
+        {
+          "front": "Qual o tipo de gameta liberado na ovulação humana e seu estado de meiose?",
+          "back": "Ovócito secundário, parado na metáfase II da meiose, completando a meiose apenas se houver fecundação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual hormônio hipofisário dispara a ovulação e qual estrutura ovariana se forma após ela?",
+          "back": "O pico de LH (hormônio luteinizante) desencadeia a ovulação; após ela, o folículo rompe se transforma no corpo lúteo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual hormônio é secretado pelo corpo lúteo e qual sua função no endométrio?",
+          "back": "Progesterona, que mantém e espessa o endométrio secretório, preparando-o para a implantação do embrião.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Onde ocorre normalmente a fecundação humana e qual gameta completa a meiose após a penetração do espermatozoide?",
+          "back": "Na tuba uterina (trompa de Falópio); o ovócito secundário completa a meiose II após a entrada do espermatozoide.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o primeiro estágio do embrião imediatamente após a fecundação e qual estrutura resulta da segmentação sucessiva?",
+          "back": "O zigoto é a primeira célula diploide; a segmentação sucessiva forma a mórula e depois a blástula.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é a implantação e em que estrutura do embrião ela ocorre aproximadamente?",
+          "back": "É a fixação do embrião no endométrio uterino, ocorrendo cerca de 6 a 7 dias após a fecundação, na fase de blástula.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença funcional entre uretra masculina e feminina no sistema reprodutor?",
+          "back": "Na mulher, a uretra é exclusivamente urinária; no homem, conduz tanto urina quanto sêmen, mas não simultaneamente.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual método contraceptivo também previne ISTs e qual hormônio é inibido pela pílula anticoncepcional combinada?",
+          "back": "A camisinha (preservativo masculino) previne ISTs; a pílula combinada inibe FSH e LH, impedindo a ovulação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual estrutura embrionária dá origem à placenta e qual ao embrião propriamente dito na blástula?",
+          "back": "O trofoblasto forma a placenta; o embrioblasto (massa celular interna) dá origem ao embrião.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a menstruação ocorre se não há gravidez?",
+          "back": "A regressão do corpo lúteo reduz progesterona e estrogênio, causando descamação do endométrio não implantado.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/revisao-e-autocorrecao": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "revisao-e-autocorrecao",
+      "updatedAt": "2026-12-07T10:24:53.776Z",
+      "cards": [
+        {
+          "front": "Qual o número máximo de passadas do método cirúrgico de revisão e o tempo total recomendado?",
+          "back": "Três passadas em 10 minutos: macroestrutura (3 min), coesão e estilo (3 min) e Norma Culta (4 min).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a ordem correta das três passadas de revisão da redação?",
+          "back": "Primeiro macroestrutura, tema e proposta; depois coesão e estilo; por fim caça cirúrgica a desvios de Norma Culta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Onde deve ocorrer a revisão pesada de lacunas argumentativas e reestruturação de períodos?",
+          "back": "No rascunho. Na folha definitiva faça apenas conferência rápida de ortografia, acentos e omissão de palavras.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o acento correto do verbo ter na 3ª pessoa do plural do presente do indicativo?",
+          "back": "Têm, com acento circunflexo. O singular é tem, sem acento. Exemplo: As escolas têm papel fundamental.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual erro de pontuação aparece em “Os investimentos em ciência no Brasil, ainda tem sido insuficientes”?",
+          "back": "Vírgula entre sujeito e verbo. Deve ser eliminada: Os investimentos em ciência no Brasil ainda têm sido insuficientes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a regência correta do verbo atender em redação dissertativo-argumentativa?",
+          "back": "Atender a demandas ou atender às demandas, com crase antes do artigo feminino plural. Nunca atender a demandas sem crase quando exigido.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os cinco elementos válidos da conclusão da redação do ENEM?",
+          "back": "Agente, Ação, Meio ou Modo, Finalidade e Detalhamento, respeitando os direitos humanos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são slips, lapses e mistakes na taxonomia de erros de escrita?",
+          "back": "Slips são falhas de execução, lapses de memória e mistakes são erros de conhecimento da regra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o efeito cognitivo que faz o candidato ler o que achou que escreveu e não o que está no papel?",
+          "back": "Efeito de familiaridade com o próprio texto, que prejudica a detecção de erros na revisão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o limite ético da revisão por IA em redações de vestibular?",
+          "back": "Respeitar a autonomia autoral, evitar viés, proteger privacidade e garantir validação humana.",
+          "tag": "Exceção"
         }
       ]
     }

@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T10:10:00.349Z",
+  "lastRunAt": "2026-12-07T10:24:53.776Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9059,6 +9059,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T10:10:00.349Z"
+    },
+    {
+      "id": "biology-content/reproducao-e-embriologia-p3-2026-12-07T10:21:08.332Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "reproducao-e-embriologia",
+      "href": "/naturezas/biologia/reproducao-e-embriologia/",
+      "beforeChars": 3274,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T10:21:08.332Z"
+    },
+    {
+      "id": "redacao-content/revisao-e-autocorrecao-p3-2026-12-07T10:24:53.776Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "revisao-e-autocorrecao",
+      "href": "/outros/redacao/revisao-e-autocorrecao/",
+      "beforeChars": 48283,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T10:24:53.776Z"
     }
   ]
 }

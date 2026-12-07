@@ -395,9 +395,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T10:10:00.349Z"
+    },
+    "biology-content/reproducao-e-embriologia": {
+      "subject": "Biologia",
+      "slug": "reproducao-e-embriologia",
+      "deckKey": "naturezas/biologia/reproducao-e-embriologia",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T10:21:08.332Z"
+    },
+    "redacao-content/revisao-e-autocorrecao": {
+      "subject": "Redação",
+      "slug": "revisao-e-autocorrecao",
+      "deckKey": "outros/redacao/revisao-e-autocorrecao",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T10:24:53.776Z"
     }
   },
-  "lastRunAt": "2026-12-07T10:10:00.349Z",
+  "lastRunAt": "2026-12-07T10:24:53.776Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
