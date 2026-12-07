@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T18:39:29.607Z",
+  "lastRunAt": "2026-12-07T18:54:41.764Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10164,6 +10164,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T18:39:29.607Z"
+    },
+    {
+      "id": "history-content/era-vargas-p3-2026-12-07T18:55:02.995Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "era-vargas",
+      "href": "/humanas/historia/era-vargas/",
+      "beforeChars": 28906,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T18:55:02.995Z"
+    },
+    {
+      "id": "portuguese-content/sintaxe-do-periodo-composto-p3-2026-12-07T18:54:41.764Z",
+      "phase": 3,
+      "subject": "Português",
+      "areaId": "outros",
+      "slug": "sintaxe-do-periodo-composto",
+      "href": "/outros/portugues/sintaxe-do-periodo-composto/",
+      "beforeChars": 51896,
+      "addedChars": 316,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T18:54:41.764Z"
     }
   ]
 }

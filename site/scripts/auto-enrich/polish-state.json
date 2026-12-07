@@ -1175,9 +1175,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T18:39:29.607Z"
+    },
+    "history-content/era-vargas": {
+      "subject": "História",
+      "slug": "era-vargas",
+      "deckKey": "humanas/historia/era-vargas",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T18:55:02.995Z"
+    },
+    "portuguese-content/sintaxe-do-periodo-composto": {
+      "subject": "Português",
+      "slug": "sintaxe-do-periodo-composto",
+      "deckKey": "outros/portugues/sintaxe-do-periodo-composto",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 316,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T18:54:41.764Z"
     }
   },
-  "lastRunAt": "2026-12-07T18:39:29.607Z",
+  "lastRunAt": "2026-12-07T18:54:41.764Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

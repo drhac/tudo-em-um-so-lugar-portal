@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:39:29.607Z",
+  "updatedAt": "2026-12-07T18:54:41.764Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5740,6 +5740,124 @@
           "front": "Em \"Divulgaram ontem a lista de aprovados\", como classificar o sujeito e por quê?",
           "back": "É sujeito indeterminado, pois o verbo está na 3ª pessoa do plural sem antecedente identificável que realize a ação.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/era-vargas": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "era-vargas",
+      "updatedAt": "2026-12-07T18:55:02.995Z",
+      "cards": [
+        {
+          "front": "Qual a sequência cronológica dos três governos de Vargas e o marco autoritário de 1937?",
+          "back": "Governo Provisório (1930-1934), Constitucional (1934-1937) e Estado Novo (1937-1945). Em 1937, Vargas fechou o Congresso e impôs nova Constituição, baseada no falso Plano Cohen, suprimindo partidos e censurando a imprensa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quem compôs a Junta Governativa Provisória que depôs Washington Luís em 24 de outubro de 1930 e por quanto tempo atuou?",
+          "back": "Generais Augusto Tasso Fragoso e João de Deus Mena Barreto e almirante Isaías de Noronha. Atuou por dez dias, até 3 de novembro de 1930, quando Vargas assumiu o Governo Provisório.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a principal inovação política da Constituição de 1934 e qual restrição ainda persistia no voto?",
+          "back": "Primeira Carta elaborada por Assembleia Constituinte eleita pelo voto direto e secreto, introduzindo voto feminino e justiça eleitoral. O voto ainda era restrito a homens alfabetizados, excluindo analfabetos e mulheres da elegibilidade em alguns cargos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais direitos trabalhistas foram criados na Constituição de 1934 e quais consolidados pela CLT de 1943?",
+          "back": "1934: jornada de oito horas, salário mínimo, descanso semanal remunerado, férias remuneradas e seguro de velhice e invalidez. 1943: CLT consolidou direitos, mas manteve controle corporativo dos sindicatos e excluiu trabalhadores rurais, domésticos e informais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o Estado Novo não foi uma continuação constitucional do regime de 1934?",
+          "back": "O golpe de 1937 cancelou a ordem representativa, fechou o Legislativo, extinguiu partidos políticos e concentrou todo o poder em Vargas, rompendo com a legalidade da Constituição de 1934.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o papel do DIP durante o Estado Novo e na Segunda Guerra Mundial?",
+          "back": "Departamento de Imprensa e Propaganda difundia a imagem oficial do governo, censurava críticos e controlava a informação, servindo ao autoritarismo interno e à mobilização durante o alinhamento aos Aliados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a contradição do Brasil na Segunda Guerra Mundial que fortaleceu pressões democratizantes?",
+          "back": "O Brasil combateu ditaduras no exterior ao lado dos Aliados e enviou a FEB à Itália, enquanto mantinha o autoritarismo do Estado Novo internamente, gerando pressão por redemocratização.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Em que ano Vargas foi deposto e qual evento marcou o fim do Estado Novo?",
+          "back": "Vargas foi deposto em 1945. O fim do Estado Novo marcou o retorno à ordem democrática, com a promulgação de nova Constituição em 1946 e eleições diretas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais setores da população foram excluídos dos direitos trabalhistas da Era Vargas?",
+          "back": "Trabalhadores rurais, domésticos e informais ficaram fora da cobertura da CLT e da Justiça do Trabalho, que beneficiaram principalmente o trabalho formal urbano e industrial.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi a política externa do Brasil no início da Segunda Guerra Mundial e quando ocorreu a ruptura com o Eixo?",
+          "back": "O Brasil adotou neutralidade formal em 1939, mas não foi equidistante. Rompeu relações diplomáticas com o Eixo e entrou na guerra em 1942, após ataques a navios brasileiros por submarinos alemães.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/portugues/sintaxe-do-periodo-composto": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "sintaxe-do-periodo-composto",
+      "updatedAt": "2026-12-07T18:54:41.764Z",
+      "cards": [
+        {
+          "front": "Em “Fale baixo, que o bebê dorme”, qual tipo de coordenação e função de “que”?",
+          "back": "Coordenação explicativa sindética. “Que” é conjunção coordenativa explicativa, justificando a ordem anterior.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em “O prazo expirou; não há, pois, recurso”, qual tipo e função de “pois”?",
+          "back": "Coordenação conclusiva sindética. “Pois” posposto ao verbo e entre vírgulas funciona como conjunção conclusiva.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Em “Faltou luz porque houve temporal”, qual tipo de subordinação adverbial?",
+          "back": "Subordinação adverbial causal. “Porque” introduz oração equivalente a adjunto adverbial causal da principal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em “Agiu conforme o regulamento previa”, qual tipo de subordinação adverbial?",
+          "back": "Subordinação adverbial conformativa. “Conforme” introduz oração que indica modo segundo o qual algo ocorre.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em “Espero que o edital tenha saído”, qual função sintática da oração substantiva?",
+          "back": "Objetiva direta. “Esperar” é transitivo direto e a substituição por “isso” confirma a função de objeto direto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em “Sabe-se que o edital saiu”, qual função sintática da oração substantiva?",
+          "back": "Subjetiva. Na voz passiva analítica equivale a “Que o edital saiu é sabido”, exercendo função de sujeito.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Compare “Os candidatos que se prepararam foram aprovados” e “Os candidatos, que se prepararam, foram aprovados”.",
+          "back": "Primeira: adjetiva restritiva, sem vírgulas, delimita o grupo. Segunda: adjetiva explicativa, entre vírgulas, acrescenta informação não delimitadora.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Em “Conversei com o diretor, o qual me orientou”, por que usar “o qual” em vez de “que”?",
+          "back": "Evita ambiguidade e clareia o antecedente distante. O relativo composto “o qual” retoma claramente “diretor”.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Em “Procuro alguém que possa ajudar”, por que subjuntivo na adjetiva?",
+          "back": "O antecedente “alguém” é inexistente ou duvidoso para o falante, exigindo subjuntivo na oração adjetiva.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre elipse e proforma na recuperação de termo omitido?",
+          "back": "Elipse omite o termo sem substituição explícita; proforma substitui o termo por palavra como “isso”, “isto”, “aquele”.",
+          "tag": "Conceito"
         }
       ]
     }
