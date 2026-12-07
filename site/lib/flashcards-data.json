@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:25:32.539Z",
+  "updatedAt": "2026-12-07T17:40:48.439Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5267,6 +5267,124 @@
         {
           "front": "Qual a importância de António Ferreira para o classicismo português?",
           "back": "Defensor da métrica clássica e da pureza da língua, autor da tragédia Inês de Castro e representante do classicismo rigoroso na primeira geração.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/descolonizacao-da-africa-e-asia": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "descolonizacao-da-africa-e-asia",
+      "updatedAt": "2026-12-07T17:40:22.344Z",
+      "cards": [
+        {
+          "front": "Qual foi o principal fator internacional que deu linguagem às reivindicações anticoloniais após 1945?",
+          "back": "A Carta da ONU e o princípio de autodeterminação dos povos, embora as potências coloniais nem sempre os aplicassem às próprias colônias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual conferência de 1955 reuniu 29 estados afro-asiáticos e defendeu soberania, não intervenção e não alinhamento automático?",
+          "back": "Conferência de Bandung, realizada na Indonésia, considerada marco da arquitetura jurídico-política do Terceiro Mundo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual país africano tornou-se independente em 1957 sob liderança de Kwame Nkrumah e serviu de referência para o pan-africanismo?",
+          "back": "Gana, primeira colônia africana subsaariana a conquistar independência no período pós-Segunda Guerra Mundial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença central entre descolonização por negociação e por conflito armado prolongado?",
+          "back": "Negociação envolve transferência de poder por acordos constitucionais, como Índia e Gana; conflito armado ocorre quando a metrópole se recusa a negociar, como Argélia e Indochina.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tratado ou acordo manteve bases militares francesas e influência política em ex-colônias africanas após a independência?",
+          "back": "Acordos de defesa e cooperação franco-africanos, base da chamada Françafrique, que limitou a soberania plena dos novos estados.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual moeda usada por ex-colônias francesas na África tem sua política monetária vinculada ao Banco da França?",
+          "back": "Franco CFA, instrumento de dependência econômica que restringe a autonomia monetária dos países membros.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o desfecho da partição da Índia britânica em 1947 além da criação de Índia e Paquistão?",
+          "back": "Deslocamento de milhões de pessoas e violência comunitária em larga escala, mostrando que a independência não foi isenta de conflitos internos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que a teoria da dependência afirma que a descolonização política não garantiu autonomia econômica na África e Ásia?",
+          "back": "Porque a estrutura centro-periferia se manteve, com economias voltadas à exportação de matérias-primas e extração de recursos sem industrialização local.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual evento de 1974 possibilitou a independência de Angola, Moçambique e Guiné-Bissau?",
+          "back": "Revolução dos Cravos em Portugal, que pôs fim ao regime autoritário e iniciou o processo de descolonização dos territórios portugueses.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao atribuir conflitos pós-coloniais apenas a fronteiras artificiais da Conferência de Berlim?",
+          "back": "Ignorar que disputas por poder, recursos, intervenção externa e decisões dos próprios governos independentes também explicam os conflitos.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/literatura/barroco-e-arcadismo": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "barroco-e-arcadismo",
+      "updatedAt": "2026-12-07T17:40:48.439Z",
+      "cards": [
+        {
+          "front": "Qual é a marca essencial do Barroco brasileiro segundo o dualismo existencial?",
+          "back": "O conflito incessante entre corpo e alma, prazer terreno e culpa religiosa, carne e espírito, efemeridade do tempo e busca da salvação, nascido sob a Contrarreforma católica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre cultismo e conceptismo na linguagem barroca?",
+          "back": "Cultismo é jogo formal de palavras com hipérbatos e metáforas engenhosas; conceptismo é jogo racional de ideias com silogismos e encadeamento lógico-retórico, típico dos sermões.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como diferenciar o carpe diem barroco do carpe diem árcade?",
+          "back": "O barroco é angustiado pelo medo da morte e do pecado; o árcade é sereno, racional e ligado ao equilíbrio natural.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que não se deve reduzir Gregório de Matos a um único registro poético?",
+          "back": "Ele escreve sátira virulenta, lirismo amoroso e súplica religiosa; o texto da prova deve ser lido sem estereótipos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre o sublime barroco e o belo clássico?",
+          "back": "O belo clássico repousa na harmonia, simetria e medida; o sublime barroco se funda no excesso, no desmedido e no que ultrapassa a compreensão, gerando espanto, terror e fascínio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os polos e gerações do Arcadismo brasileiro?",
+          "back": "Polo mineiro (Cláudio Manuel da Costa, Tomás Antônio Gonzaga, Basílio da Gama) e polo baiano (Santa Rita Durão). Três gerações: Primeira (1760-1770), Segunda (1780-1790) e Terceira (1790-1820).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são Dirceu e Marília na poesia de Tomás Antônio Gonzaga?",
+          "back": "Personas pastoris criadas dentro da convenção árcade, não mera biografia transparente, embora a prisão de Gonzaga na Inconfidência Mineira atravesse a segunda parte das liras.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais obras marcam a poesia épica de fundação do Arcadismo?",
+          "back": "Caramuru, de Santa Rita Durão, e O Uraguai, de Basílio da Gama, consolidam o ideal pastoral e a épica nacional na Segunda Geração.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a tensão interna do Arcadismo entre razão e sentimento?",
+          "back": "O movimento prega a razão iluminista e a convenção pastoral, mas carrega contradições internas que aproximam a Terceira Geração e o Neoarcadismo do romantismo que viria em seguida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como o Arcadismo transpos a Arcádia grega para o Brasil Colônia?",
+          "back": "Não reproduziu a paisagem grega literalmente, mas operou uma transposição simbólica filtrada por petrarquismo, Virgílio e Horácio, adaptada ao território colonial.",
           "tag": "Conceito"
         }
       ]

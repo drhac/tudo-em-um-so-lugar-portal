@@ -1079,9 +1079,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T17:25:32.539Z"
+    },
+    "history-content/descolonizacao-da-africa-e-asia": {
+      "subject": "História",
+      "slug": "descolonizacao-da-africa-e-asia",
+      "deckKey": "humanas/historia/descolonizacao-da-africa-e-asia",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 651,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T17:40:22.344Z"
+    },
+    "literature-content/barroco-e-arcadismo": {
+      "subject": "Literatura",
+      "slug": "barroco-e-arcadismo",
+      "deckKey": "outros/literatura/barroco-e-arcadismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 67,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T17:40:48.439Z"
     }
   },
-  "lastRunAt": "2026-12-07T17:25:32.539Z",
+  "lastRunAt": "2026-12-07T17:40:48.439Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
