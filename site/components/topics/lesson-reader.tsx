@@ -44,7 +44,7 @@ const inline = (text: string): ReactNode[] => {
   const result: ReactNode[] = [];
   // Markdown links (external https:// and safe internal /path) are recognized before bare URLs, avoiding nested anchors.
   const pattern =
-    /\*\*([^*]+)\*\*|\[([^\]]+)\]\(((?:https?:\/\/[^)]+|\/(?![/\\])[^)\s]*))\)|(https?:\/\/[^\s<>"']+)|([A-Za-z0-9τ])⃗(?:_([\p{L}\p{N}]+))?|(?<![\p{L}\p{N}_])([A-Za-zΔλρφτ])_([\p{L}\p{N}]+)|\^([0-9n])/gu;
+    /\*\*([^*]+)\*\*|\[([^\]]+)\]\(((?:https?:\/\/[^)]+|\/(?![/\\])[^)\s]*))\)|(https?:\/\/[^\s<>"']+)|([A-Za-z0-9τ])⃗(?:_([\p{L}\p{N}]+))?|(?<![\p{L}\p{N}_])([A-Za-zΔλρφτψ])_\{([^}]+)\}|(?<![\p{L}\p{N}_])([A-Za-zΔλρφτψ])_([\p{L}\p{N}]+)|\^([0-9n])/gu;
   const linkClass =
     "break-words text-[var(--accent-text)] underline decoration-[var(--accent-soft)]/50 underline-offset-4 transition-colors hover:decoration-[var(--accent-text)] hover:text-text focus-visible:outline-none focus-visible:shadow-focus";
   let offset = 0;
@@ -96,7 +96,14 @@ const inline = (text: string): ReactNode[] => {
         </span>,
       );
     } else if (match[9]) {
-      result.push(<sup key={match.index}>{match[9]}</sup>);
+      result.push(
+        <span key={match.index}>
+          {match[9]}
+          <sub>{match[10]}</sub>
+        </span>,
+      );
+    } else if (match[11]) {
+      result.push(<sup key={match.index}>{match[11]}</sup>);
     } else {
       let url = match[4];
       let suffix = "";
@@ -165,6 +172,9 @@ function tryRenderFormulaKatex(rawExpr: string): string | null {
 
   let latex = expr
     .replace(/\*\*/g, "")
+    .replace(/\.$/, "")
+    .replace(/−/g, "-")
+    .replace(/;\s+/g, " \\quad ")
     .replace(/√\(([^)]+)\)/g, "\\sqrt{$1}")
     .replace(/√([A-Za-z0-9]+)/g, "\\sqrt{$1}")
     .replace(/([A-Za-z0-9)\]])²/g, "$1^{2}")
@@ -225,7 +235,7 @@ function tryRenderFormulaKatex(rawExpr: string): string | null {
   try {
     return katex.renderToString(latex, {
       displayMode: true,
-      throwOnError: true,
+      throwOnError: false,
       strict: false,
       trust: false,
     });
