@@ -419,9 +419,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T10:24:53.776Z"
+    },
+    "biology-content/sistema-digestorio": {
+      "subject": "Biologia",
+      "slug": "sistema-digestorio",
+      "deckKey": "naturezas/biologia/sistema-digestorio",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T10:36:13.245Z"
+    },
+    "redacao-content/repertorio-sociocultural": {
+      "subject": "Redação",
+      "slug": "repertorio-sociocultural",
+      "deckKey": "outros/redacao/repertorio-sociocultural",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 4,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T10:40:24.660Z"
     }
   },
-  "lastRunAt": "2026-12-07T10:24:53.776Z",
+  "lastRunAt": "2026-12-07T10:40:24.660Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

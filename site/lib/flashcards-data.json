@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:24:53.776Z",
+  "updatedAt": "2026-12-07T10:40:24.660Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2053,6 +2053,124 @@
           "front": "Qual é o limite ético da revisão por IA em redações de vestibular?",
           "back": "Respeitar a autonomia autoral, evitar viés, proteger privacidade e garantir validação humana.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "naturezas/biologia/sistema-digestorio": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "sistema-digestorio",
+      "updatedAt": "2026-12-07T10:36:13.245Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre digestão e absorção no sistema digestório?",
+          "back": "Digestão é a transformação de macromoléculas em unidades menores, enquanto absorção é a passagem de nutrientes, água e sais do lúmen intestinal para o sangue ou linfa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual enzima inicia a digestão do amido e onde ela atua?",
+          "back": "A amilase salivar inicia a digestão do amido na boca, quebrando-o em açúcares mais simples.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a função do muco na parede do estômago?",
+          "back": "O muco protege a parede gástrica contra a ação do ácido clorídrico e da pepsina, evitando autodigestão e úlceras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é quimo e onde ele é formado?",
+          "back": "Quimo é a mistura semi-líquida de alimento e suco gástrico formada no estômago, liberada gradualmente no intestino delgado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A gravidade é a única força que move o bolo alimentar pelo esôfago?",
+          "back": "Não. Movimentos peristálticos do esôfago conduzem o bolo ao estômago independentemente da gravidade, permitindo deglutição mesmo de cabeça para baixo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os órgãos acessórios do sistema digestório?",
+          "back": "Glândulas salivares, fígado, vesícula biliar e pâncreas são órgãos acessórios que secretam substâncias para auxiliar a digestão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o papel do ácido gástrico na digestão de proteínas?",
+          "back": "O ácido clorídrico desnatura proteínas e cria pH favorável à atuação da pepsina, enzima que inicia a quebra proteica.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Onde ocorre a maior parte da absorção de nutrientes, água e sais?",
+          "back": "A absorção ocorre principalmente no intestino delgado, enquanto o intestino grosso absorve água e sais restantes e forma fezes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual órgão produz a bile e qual armazena e concentra?",
+          "back": "O fígado produz a bile e a vesícula biliar armazena e concentra a bile antes de liberá-la no duodeno.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A amilase salivar digere proteínas na boca?",
+          "back": "Não. A amilase salivar digere amido (carboidrato), não proteínas. A digestão de proteínas inicia no estômago com a pepsina.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/redacao/repertorio-sociocultural": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "repertorio-sociocultural",
+      "updatedAt": "2026-12-07T10:40:24.660Z",
+      "cards": [
+        {
+          "front": "Quais são os três requisitos técnicos para o repertório sociocultural valer 200 pontos na Competência 2 do ENEM?",
+          "back": "Legitimado, pertinente e produtivo. Legitimado pertence a área reconhecida do conhecimento; pertinente tem relação temática clara com o tema; produtivo é articulado ao argumento, ajudando a provar a tese do parágrafo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o risco de usar apenas dados dos textos motivadores na redação do ENEM?",
+          "back": "O candidato fica travado no nível 3 da Competência 2, correspondente a 120 pontos, mesmo que escreva bem, pois não há repertório sociocultural externo à coletânea.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que citar três nomes em um único parágrafo pode prejudicar a Competência 3?",
+          "back": "Transforma o texto em colcha de retalhos, enfraquecendo a coesão e a articulação das ideias, pois há acúmulo de citações sem voz autoral e sem desenvolvimento adequado.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o erro grave ao atribuir uma frase a Kant ou Paulo Freire sem certeza da autoria?",
+          "back": "Inventar citações compromete a legitimidade do repertório e a credibilidade do candidato; se não tem certeza absoluta, prefira o conceito ou fato histórico seguro.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual artigo da Constituição Federal de 1988 elenca direitos sociais como educação, saúde, alimentação, trabalho, moradia, transporte, lazer e segurança?",
+          "back": "Artigo 6º.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença entre fonte primária e secundária na hierarquia de fontes para redação dissertativa?",
+          "back": "Primária é documento ou produção originária sem intermediação interpretativa, como a CF/88 ou Pedagogia do Oprimido. Secundária é análise ou síntese a partir de primárias, como estudo acadêmico sobre recepção de uma teoria.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual conceito de Milton Santos explica a exclusão de populações sem registro civil no eixo Estado, cidadania e direitos?",
+          "back": "Cidadania mutilada, que expressa a distância entre a existência legal no papel e a efetivação dos direitos na prática social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a ponte obrigatória ao usar obras ficcionais como 1984 ou Vidas Secas na redação?",
+          "back": "Explicitar claramente a relação com a realidade, usando conectivos como de modo análogo à ficção ou fora da literatura, contudo, para não deixar a referência solta.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os três eixos temáticos do repertório sociocultural que incluem Paulo Freire, Anísio Teixeira e Karl Marx?",
+          "back": "Eixo educação, cultura e trabalho. Paulo Freire e Anísio Teixeira tratam de educação; Karl Marx aborda trabalho e relações sociais de produção.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais pensadores são centrais no eixo desigualdade, raça e gênero para repertório sociocultural de alto rendimento?",
+          "back": "Carolina Maria de Jesus, Conceição Evaristo, Lélia Gonzalez, Sueli Carneiro, Djamila Ribeiro e Florestan Fernandes, com obras e conceitos sobre racismo, gênero e desigualdade social.",
+          "tag": "Conceito"
         }
       ]
     }
