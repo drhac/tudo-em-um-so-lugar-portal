@@ -40,12 +40,6 @@ export function Footer() {
                 {area.label}
               </Link>
             ))}
-            <Link
-              href="/controle-de-logs/"
-              className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-surface px-3.5 text-xs font-medium text-text-muted transition-colors hover:border-line-strong hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus"
-            >
-              Controle de Logs
-            </Link>
             <a
               href="#conteudo"
               aria-label="Voltar ao topo da página"

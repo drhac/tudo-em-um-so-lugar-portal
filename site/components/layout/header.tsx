@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Activity, Brain, CheckCircle2, Compass, Flame, LayoutGrid, Search } from "lucide-react";
+import { Brain, CheckCircle2, Compass, Flame, LayoutGrid, Search, Shield } from "lucide-react";
 
 import { TOTAL_CATALOG_LESSONS } from "@/lib/catalog-index";
 import { useFlashcardsStore } from "@/lib/flashcards-sm2";
@@ -139,7 +139,7 @@ export function Header() {
             }`}
           >
             <Compass aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-humanas" />
-            <span className="hidden md:inline">Explorar</span>
+            <span className="hidden lg:inline">Explorar</span>
           </Link>
 
           <Link
@@ -153,26 +153,12 @@ export function Header() {
             }`}
           >
             <Brain aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-exatas" />
-            <span className="hidden sm:inline">Revisão</span>
+            <span className="hidden md:inline">Revisão</span>
             {dueCount > 0 ? (
               <span className="rounded-full bg-exatas/20 px-1.5 py-0.5 text-[10px] font-semibold tabular-nums text-[#BAE6FD]">
                 {dueCount}
               </span>
             ) : null}
-          </Link>
-
-          <Link
-            href="/controle-de-logs/"
-            aria-current={pathname?.startsWith("/controle-de-logs") ? "page" : undefined}
-            title="Controle de Logs da automação 24h"
-            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3 ${
-              pathname?.startsWith("/controle-de-logs")
-                ? "border-naturezas/50 bg-naturezas/15 text-[#A7F3D0]"
-                : "border-line-strong bg-surface/80 text-text-soft hover:border-line-ui hover:bg-surface-2 hover:text-text"
-            }`}
-          >
-            <Activity aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-naturezas" />
-            <span className="hidden sm:inline">Logs</span>
           </Link>
 
           {!isHome ? (
@@ -185,6 +171,21 @@ export function Header() {
               <span className="hidden sm:inline">Painel</span>
             </Link>
           ) : null}
+
+          <Link
+            href="/admin/"
+            aria-current={pathname?.startsWith("/admin") ? "page" : undefined}
+            aria-label="Acessar Painel Administrativo"
+            title="Painel Administrativo"
+            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3 ${
+              pathname?.startsWith("/admin")
+                ? "border-outros/55 bg-outros/15 text-[#FDE68A]"
+                : "border-line-strong bg-surface/80 text-text-soft hover:border-outros/45 hover:bg-surface-2 hover:text-text"
+            }`}
+          >
+            <Shield aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-outros" />
+            <span className="hidden sm:inline">Admin</span>
+          </Link>
         </div>
       </div>
 

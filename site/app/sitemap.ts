@@ -13,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "",
       "explorar/",
       "revisao/",
-      "controle-de-logs/",
       ...areas.map((area) => `${area.id}/`),
       ...allSubjects.flatMap((subject) => (subject.href ? [subject.href.replace(/^\//, "")] : [])),
       ...allHistoryTopics.map((topic) => `humanas/historia/${topic.slug}/`),

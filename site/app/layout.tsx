@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import { CommandPalette } from "@/components/layout/command-palette";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
+import { SiteAnnouncementBanner } from "@/components/layout/site-announcement-banner";
 import { StudyRewardToast } from "@/components/layout/study-reward-toast";
 import { READING_THEME_BOOT_SCRIPT } from "@/lib/reading-preferences";
 import { SITE_URL } from "@/lib/site";
@@ -118,6 +119,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Pular para o conteúdo
         </a>
         <Header />
+        <SiteAnnouncementBanner />
         <CommandPalette />
         <StudyRewardToast />
         <main id="conteudo" className="flex-1">
