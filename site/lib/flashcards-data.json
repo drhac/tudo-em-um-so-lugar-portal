@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:24:57.965Z",
+  "updatedAt": "2026-12-07T09:40:40.014Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -1581,6 +1581,124 @@
           "front": "Quais são os mecanismos de fadiga muscular periférica e central?",
           "back": "Periférica ocorre no músculo por acúmulo de metabólitos, depleção de substratos e alterações na liberação de cálcio. Central ocorre no sistema nervoso central por redução do impulso motor e alterações de neurotransmissores, como serotonina e dopamina.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/nervoso-e-endocrino": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "nervoso-e-endocrino",
+      "updatedAt": "2026-12-07T09:36:10.429Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre a coordenação do sistema nervoso e a do sistema endócrino em termos de velocidade e duração da resposta?",
+          "back": "O sistema nervoso produz respostas rápidas e localizadas, enquanto o endócrino age mais lentamente e por mais tempo, pois os hormônios viajam pelo sangue até células com receptores compatíveis.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual estrutura forma a ligação central entre a atividade neural e a hormonal no corpo humano?",
+          "back": "O hipotálamo e a hipófise formam a interface entre os sistemas nervoso e endócrino, integrando sinais elétricos e hormonais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais estruturas compõem o sistema nervoso periférico e qual sua função básica?",
+          "back": "O periférico reúne nervos e gânglios e conduz informações sensoriais ao SNC e comandos motores a músculos e glândulas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é potencial de ação e como ele se propaga no neurônio?",
+          "back": "É uma mudança elétrica na membrana neuronal desencadeada por estímulo suficiente, propagando-se ao longo do axônio como sinal elétrico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na maioria das sinapses, como o sinal elétrico é transmitido de um neurônio para a célula seguinte?",
+          "back": "O potencial de ação provoca liberação de neurotransmissores no espaço sináptico, que se ligam a receptores da célula pós-sináptica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual hormônio reduz a glicemia e qual a eleva, segundo o exemplo de regulação da glicose?",
+          "back": "A insulina reduz a glicemia facilitando a entrada de glicose nas células; o glucagon a eleva estimulando o fígado a liberar glicose.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que caracteriza a homeostase segundo o conceito de que não é imobilidade?",
+          "back": "Homeostase é a manutenção dinâmica da estabilidade interna por meio de ajustes contínuos, e não a ausência de variações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o papel do sistema nervoso autônomo no controle das funções viscerais?",
+          "back": "Controla involuntariamente frequência cardíaca, digestão e diâmetro de vasos, sem necessidade de decisão consciente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao confundir hormônios com neurotransmissores?",
+          "back": "Nem todo mensageiro químico é hormônio: neurotransmissores atuam localmente na sinapse, enquanto hormônios viajam pelo sangue a alvos distantes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que um hormônio não afeta todas as células do corpo, mesmo circulando pelo sangue?",
+          "back": "Apenas células que possuem receptores específicos para aquele hormônio respondem a ele, garantindo seletividade de ação.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/educacao-fisica/capacidades-fisicas": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "capacidades-fisicas",
+      "updatedAt": "2026-12-07T09:40:40.014Z",
+      "cards": [
+        {
+          "front": "Qual a diferença técnica entre velocidade e agilidade segundo a classificação de capacidades físicas?",
+          "back": "Velocidade é realizar movimento ou deslocamento no menor tempo possível, como sprint de 100 m em linha reta. Agilidade é mudar direção e sentido do corpo rapidamente, exigindo equilíbrio e coordenação, como drible em zigue-zague.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre flexibilidade e alongamento?",
+          "back": "Flexibilidade é a capacidade física de amplitude máxima de movimento voluntário em uma articulação. Alongamento é o método ou exercício usado para desenvolver ou manter essa capacidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fórmula define potência mecânica no contexto de força explosiva?",
+          "back": "Potência é trabalho dividido pelo tempo (P = W/t) ou força multiplicada pela velocidade (P = F × v). Combina força e velocidade, sendo exemplo de capacidade mista.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual sistema energético predomina em sprint de 100 metros rasos e qual seu substrato principal?",
+          "back": "Sistema fosfagênio (aláctico anaeróbio), usando fosfocreatina (PCr) como substrato. Atende esforços de curta duração e alta intensidade, até cerca de 10 segundos, sem consumo de oxigênio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é reversibilidade no treinamento físico e como se manifesta?",
+          "back": "Reversibilidade, ou destreinamento, é a perda das adaptações ao treinamento quando o estímulo é interrompido ou reduzido. Manifestase por diminuição de força, resistência e flexibilidade ao longo do tempo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as capacidades físicas condicionantes e coordenativas?",
+          "back": "Condicionantes: força, resistência, velocidade e flexibilidade, relacionadas a qualidades energéticas e estruturais. Coordenativas: equilíbrio, agilidade, coordenação motora, ritmo, orientação espacial e adaptação, controladas pelo SNC.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre resistência aeróbia e anaeróbia?",
+          "back": "Aeróbia usa oxigênio para produzir energia em esforços de longa duração, como maratona. Anaeróbia não usa oxigênio, predomina em alta intensidade curta, como 400 m rasos, e gera lactato.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual princípio do treinamento diz que o estímulo deve ser progressivamente aumentado para gerar adaptação?",
+          "back": "Sobrecarga progressiva. Consiste em aumentar gradativamente volume, intensidade ou densidade do treino para forçar adaptações contínuas do organismo, respeitando a individualidade biológica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual capacidade física é predominante em um jogador de tênis que freia e muda direção rapidamente para alcançar bola curta?",
+          "back": "Agilidade. Envolve desaceleração, equilíbrio e mudança súbita de trajetória, sendo uma capacidade coordenativa que exige controle neuromuscular rápido.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que o treinamento de força é importante para idosos, não apenas fisiculturistas?",
+          "back": "Preserva massa muscular, densidade óssea prevenindo osteoporose, estabilidade articular e autonomia funcional, reduzindo risco de quedas e perda de independência na terceira idade.",
+          "tag": "Exceção"
         }
       ]
     }

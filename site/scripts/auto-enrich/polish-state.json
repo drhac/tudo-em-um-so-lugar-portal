@@ -323,9 +323,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T09:24:57.965Z"
+    },
+    "biology-content/nervoso-e-endocrino": {
+      "subject": "Biologia",
+      "slug": "nervoso-e-endocrino",
+      "deckKey": "naturezas/biologia/nervoso-e-endocrino",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T09:36:10.429Z"
+    },
+    "physical-education-content/capacidades-fisicas": {
+      "subject": "Educação Física",
+      "slug": "capacidades-fisicas",
+      "deckKey": "outros/educacao-fisica/capacidades-fisicas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -4,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T09:40:40.014Z"
     }
   },
-  "lastRunAt": "2026-12-07T09:24:57.965Z",
+  "lastRunAt": "2026-12-07T09:40:40.014Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

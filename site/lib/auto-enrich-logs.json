@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T09:24:57.965Z",
+  "lastRunAt": "2026-12-07T09:40:40.014Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8957,6 +8957,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T09:24:57.965Z"
+    },
+    {
+      "id": "biology-content/nervoso-e-endocrino-p3-2026-12-07T09:36:10.429Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "nervoso-e-endocrino",
+      "href": "/naturezas/biologia/nervoso-e-endocrino/",
+      "beforeChars": 3176,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T09:36:10.429Z"
+    },
+    {
+      "id": "physical-education-content/capacidades-fisicas-p3-2026-12-07T09:40:40.014Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "capacidades-fisicas",
+      "href": "/outros/educacao-fisica/capacidades-fisicas/",
+      "beforeChars": 51220,
+      "addedChars": -4,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T09:40:40.014Z"
     }
   ]
 }
