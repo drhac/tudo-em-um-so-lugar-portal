@@ -155,7 +155,20 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T03:10:06.389Z"
+    },
+    "biology-content/dna-e-sintese-proteica": {
+      "subject": "Biologia",
+      "slug": "dna-e-sintese-proteica",
+      "deckKey": "naturezas/biologia/dna-e-sintese-proteica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 6,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T03:25:04.443Z"
     }
   },
-  "lastRunAt": "2026-12-07T03:10:06.389Z"
+  "lastRunAt": "2026-12-07T03:25:04.443Z",
+  "gapsFilled": {}
 }

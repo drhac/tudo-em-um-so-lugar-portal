@@ -1,5 +1,5 @@
 {
-  "schedule": "Robô 1 (Fase 1) + Robô 2 (Enciclopédia · 2ª API) · 10 em 10 min via Cloudflare Cron",
+  "schedule": "2× Nemotron em paralelo · Fase 3A (Revisão + Flashcards) + Fase 3B (Caçador de Lacunas) · a cada 15 min",
   "excludedSubjects": [
     "Inglês",
     "Espanhol",
@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T03:10:06.389Z",
+  "lastRunAt": "2026-12-07T03:25:04.443Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -7995,6 +7995,23 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T03:10:06.389Z"
+    },
+    {
+      "id": "biology-content/dna-e-sintese-proteica-p3-2026-12-07T03:25:04.443Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "dna-e-sintese-proteica",
+      "href": "/naturezas/biologia/dna-e-sintese-proteica/",
+      "beforeChars": 47229,
+      "addedChars": 6,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T03:25:04.443Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:10:06.389Z",
+  "updatedAt": "2026-12-07T03:25:04.443Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -755,6 +755,65 @@
           "front": "Qual é o objetivo principal da ginástica de conscientização corporal?",
           "back": "Percepção respiratória, alinhamento postural, relaxamento e equilíbrio corpo-mente.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/dna-e-sintese-proteica": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "dna-e-sintese-proteica",
+      "updatedAt": "2026-12-07T03:25:04.443Z",
+      "cards": [
+        {
+          "front": "Qual é a diferença fundamental entre DNA e RNA quanto ao açúcar e à base nitrogenada?",
+          "back": "DNA contém desoxirribose e timina (T); RNA contém ribose e uracila (U) no lugar da timina. Ambos possuem adenina, citosina e guanina.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a replicação do DNA é chamada de semiconservativa?",
+          "back": "Cada molécula filha resulta de uma fita parental conservada e uma fita recém-sintetizada, comprovado pelo experimento de Meselson e Stahl.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual enzima rompe as ligações de hidrogênio entre as fitas de DNA durante a replicação?",
+          "back": "A helicase rompe as ligações de hidrogênio entre as bases nitrogenadas, separando as fitas e formando a bolha de replicação.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em que sentido a DNA-polimerase sintetiza a nova fita de DNA?",
+          "back": "A DNA-polimerase adiciona nucleotídeos apenas no extremo 3'-OH livre, sintetizando a nova fita no sentido 5' para 3'.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a sequência consenso do sítio doador 5' no splicing de íntrons eucariontes?",
+          "back": "O sítio doador 5' possui a sequência consenso GU, enquanto o sítio do aceitador 3' termina em AG, reconhecidos pelo spliceossomo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é splicing alternativo e qual sua consequência biológica?",
+          "back": "É a junção de diferentes combinações de exons de um mesmo pré-mRNA, gerando múltiplas isoformas proteicas a partir de um único gene.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No operon lac, o que acontece na ausência de lactose?",
+          "back": "O repressor LacI se liga ao operador e bloqueia a progressão da RNA polimerase, impedindo a transcrição dos genes lacZ, lacY e lacA.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que o operon lac não é expresso em alta taxa mesmo com lactose se houver glicose?",
+          "back": "Sem cAMP elevado, o CAP não se liga ao promotor, ocorrendo repressão por glicose (efeito glicose) mesmo com lactose presente.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o papel do anticódon do tRNA durante a tradução?",
+          "back": "O anticódon do tRNA se emparelha com o códon do mRNA no ribossomo, garantindo a incorporação do aminoácido correto na cadeia polipeptídica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre siRNA e miRNA na regulação gênica pós-transcricional?",
+          "back": "siRNA geralmente induz degradação de mRNA alvo com complementaridade perfeita; miRNA frequentemente bloqueia a tradução com pareamento imperfeito.",
+          "tag": "Exceção"
         }
       ]
     }
