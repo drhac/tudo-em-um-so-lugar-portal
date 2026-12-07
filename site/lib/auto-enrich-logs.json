@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T15:54:54.647Z",
+  "lastRunAt": "2026-12-07T16:10:32.526Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9841,6 +9841,23 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T15:54:54.647Z"
+    },
+    {
+      "id": "literature-content/modernismo-segunda-e-terceira-fases-p3-2026-12-07T16:10:32.526Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "modernismo-segunda-e-terceira-fases",
+      "href": "/outros/literatura/modernismo-segunda-e-terceira-fases/",
+      "beforeChars": 42705,
+      "addedChars": 215,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T16:10:32.526Z"
     }
   ]
 }

@@ -947,9 +947,21 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T15:54:54.647Z"
+    },
+    "literature-content/modernismo-segunda-e-terceira-fases": {
+      "subject": "Literatura",
+      "slug": "modernismo-segunda-e-terceira-fases",
+      "deckKey": "outros/literatura/modernismo-segunda-e-terceira-fases",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 215,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T16:10:32.526Z"
     }
   },
-  "lastRunAt": "2026-12-07T15:54:54.647Z",
+  "lastRunAt": "2026-12-07T16:10:32.526Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
