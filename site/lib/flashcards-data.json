@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:09:46.943Z",
+  "updatedAt": "2026-12-07T22:24:41.498Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7264,6 +7264,124 @@
           "front": "Qual a diferença entre coesão e coerência?",
           "back": "Coesão é a articulação explícita na superfície linguística; coerência é a unidade global de sentido construída com contexto e conhecimento de mundo.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/mesopotamia": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "mesopotamia",
+      "updatedAt": "2026-12-07T22:25:07.737Z",
+      "cards": [
+        {
+          "front": "Qual povo mesopotâmico falava língua isolada não semítica e fundou cidades-Estado como Uruk e Ur?",
+          "back": "Os sumérios falavam uma língua isolada, não semítica, e fundaram as primeiras cidades-Estado do sul da Mesopotâmia, como Uruk, Ur, Lagash, Umma e Nippur.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quem estabeleceu o primeiro império mesopotâmico unificando cidades-Estado por força militar?",
+          "back": "Sargão de Acádia, por volta de 2334 a.C., estabeleceu o primeiro império mesopotâmico, submetendo diversas cidades-Estado sob autoridade central.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O Código de Hammurabi aplicava penas iguais independentemente da posição social do envolvido?",
+          "back": "Não. As penas variavam conforme a posição social e as circunstâncias, evidenciando uma ordem social desigual e hierarquizada.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o significado literal de Mesopotâmia e entre quais rios se localiza?",
+          "back": "Significa entre rios e localiza-se entre o Tigre e o Eufrates, sobretudo no atual Iraque.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual deus sumério do ar e tempestades decidia o destino das nações e concedia ou retirava reinos?",
+          "back": "Enlil, deus do ar, dos ventos e das tempestades, ocupava o centro do panteão sumério como deus executivo, decidindo o destino das nações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual povo mesopotâmico construiu um império expansionista no norte, conhecido por exército organizado e arte do assédio?",
+          "back": "Os assírios, no norte da Mesopotâmia, construíram um império expansionista, com destaque para o Império Neoassírio (c. 911–609 a.C.).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o Código de Hammurabi e em que século foi inscrito?",
+          "back": "É um conjunto de decisões e normas inscritas em estela, do século XVIII a.C., cujo prólogo apresenta o rei como garantidor da justiça.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual período da cronologia mesopotâmica corresponde ao apogeu de Hamurabi em Babilônia?",
+          "back": "O período paleobabilônico (c. 2000–1595 a.C.), quando Hamurabi reinou por volta de 1792–1750 a.C.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A escrita cuneiforme surgiu apenas para registros administrativos e econômicos, sem uso literário?",
+          "back": "Não. Além de registros administrativos, desde o final do quarto milênio a.C. existiam composições religiosas, didáticas e poéticas transmitidas nas edubba.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual deus babilônico tornou-se supremo com o ascenso político de Babilônia, especialmente no período neobabilônico?",
+          "back": "Marduk tornou-se o deus supremo do panteão babilônico, associado ao ascenso político de Babilônia e a Nabucodonosor II.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/portugues/carta-e-email-formal": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "carta-e-email-formal",
+      "updatedAt": "2026-12-07T22:24:41.498Z",
+      "cards": [
+        {
+          "front": "Qual o erro de concordância em: \"Vossa Excelência, segue anexo os documentos solicitados\"?",
+          "back": "O adjetivo anexo deve concordar com o substantivo documentos: segue anexos os documentos. Se usar a locução invariável, escreve-se em anexo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual pronome de tratamento usar para falar sobre a Ministra (3ª pessoa referencial)?",
+          "back": "Sua Excelência. Vossa Excelência é usado para falar com a autoridade (2ª pessoa de tratamento).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O Decreto nº 9.758/2019 proíbe Vossa Excelência em qualquer carta a prefeitos?",
+          "back": "Não. Aplica-se à administração pública federal direta e indireta. Exceções legais expressas no Art. 1º, §3º, mantêm tratamento tradicional.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre CC e CCO em e-mail formal?",
+          "back": "CC envia cópia visível a todos os destinatários; CCO envia cópia oculta, preservando a privacidade dos endereços em envios coletivos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fecho cortês é inadequado em carta formal de vestibular?",
+          "back": "Atenciosamente é adequado. Evite fórmulas arcaicas como Venho por meio desta e assinaturas pessoais quando a máscara enunciativa proíbe identificação.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é dupla interlocução na carta aberta?",
+          "back": "Interpela o destinatário nomeado (autoridade) e mobiliza argumentos coletivos para conquistar o apoio da sociedade, auditório amplo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a regra de silepse de gênero em pronomes de tratamento?",
+          "back": "O adjetivo acompanha o gênero da destinatária: Vossa Excelência, satisfeita (se mulher); Vossa Excelência, satisfeito (se homem).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual elemento paratextual vincula a carta oficial a uma pessoa jurídica de direito público?",
+          "back": "O cabeçalho, com nome do órgão emissor, endereço completo, município, UF, CEP e canais de contato institucional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a estrutura do e-mail formal cobrada em vestibulares?",
+          "back": "Assunto autônomo, saudação ajustada ao vínculo, corpo objetivo com parágrafos curtos, anexos citados explicitamente e fecho sóbrio com nome e vínculo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual erro comum ao misturar pronomes de tratamento e 2ª pessoa?",
+          "back": "Não misture tu/vós com Vossa Excelência. Mantenha a concordância integral na 3ª pessoa: seu, nunca vosso.",
+          "tag": "Pegadinha"
         }
       ]
     }

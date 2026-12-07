@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T22:09:46.943Z",
+  "lastRunAt": "2026-12-07T22:24:41.498Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10606,6 +10606,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T22:09:46.943Z"
+    },
+    {
+      "id": "history-content/mesopotamia-p3-2026-12-07T22:25:07.737Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "mesopotamia",
+      "href": "/humanas/historia/mesopotamia/",
+      "beforeChars": 50910,
+      "addedChars": -8,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T22:25:07.737Z"
+    },
+    {
+      "id": "portuguese-content/carta-e-email-formal-p3-2026-12-07T22:24:41.498Z",
+      "phase": 3,
+      "subject": "Português",
+      "areaId": "outros",
+      "slug": "carta-e-email-formal",
+      "href": "/outros/portugues/carta-e-email-formal/",
+      "beforeChars": 50626,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T22:24:41.498Z"
     }
   ]
 }

@@ -1487,9 +1487,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T22:09:46.943Z"
+    },
+    "history-content/mesopotamia": {
+      "subject": "História",
+      "slug": "mesopotamia",
+      "deckKey": "humanas/historia/mesopotamia",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": -8,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T22:25:07.737Z"
+    },
+    "portuguese-content/carta-e-email-formal": {
+      "subject": "Português",
+      "slug": "carta-e-email-formal",
+      "deckKey": "outros/portugues/carta-e-email-formal",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T22:24:41.498Z"
     }
   },
-  "lastRunAt": "2026-12-07T22:09:46.943Z",
+  "lastRunAt": "2026-12-07T22:24:41.498Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
