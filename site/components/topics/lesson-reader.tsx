@@ -190,10 +190,12 @@ function LessonText({
     .split(/\n\s*\n/);
   let headingIndex = 0;
 
-  // Mapeia cada seção (## / ###) para uma ilustração interativa contextual (inserida logo após o primeiro parágrafo explicativo da seção).
+  // Mapeia cada seção (## / ###) em 2 passagens:
+  // 1) Primeiro casa exatamente pelo título da seção (ex.: "## Mitose" -> Mitose, "## Meiose" -> Meiose, "## Tradução" -> Tradução);
+  // 2) Depois, apenas nas seções ainda sem ilustração, faz fallback pelo corpo do texto sem roubar animações já reservadas.
   const visualAfterBlock = new Map<number, InlineVisualId>();
   if (pageIndex !== undefined && subjectSlug) {
-    const usedIds = new Set<InlineVisualId>();
+    const sections: Array<{ headingText: string; sectionBody: string; insertTarget: number }> = [];
     for (let idx = 0; idx < blocks.length; idx++) {
       const b = blocks[idx];
       if (!/^#{2,3} /.test(b)) continue;
@@ -215,15 +217,35 @@ function LessonText({
           foundFirstParagraph = true;
         }
       }
+      sections.push({ headingText, sectionBody: sectionParts.join(" "), insertTarget });
+    }
+
+    const usedIds = new Set<InlineVisualId>();
+    for (const sec of sections) {
       const matched = matchContextualVisual({
         subjectSlug,
         topicSlug,
-        headingText,
-        sectionBody: sectionParts.join(" "),
+        headingText: sec.headingText,
+        sectionBody: sec.sectionBody,
         usedIds,
+        matchMode: "heading",
       });
       if (matched) {
-        visualAfterBlock.set(insertTarget, matched);
+        visualAfterBlock.set(sec.insertTarget, matched);
+      }
+    }
+    for (const sec of sections) {
+      if (visualAfterBlock.has(sec.insertTarget)) continue;
+      const matched = matchContextualVisual({
+        subjectSlug,
+        topicSlug,
+        headingText: sec.headingText,
+        sectionBody: sec.sectionBody,
+        usedIds,
+        matchMode: "body",
+      });
+      if (matched) {
+        visualAfterBlock.set(sec.insertTarget, matched);
       }
     }
   }

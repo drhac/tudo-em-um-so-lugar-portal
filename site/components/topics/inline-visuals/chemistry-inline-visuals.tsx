@@ -1222,9 +1222,9 @@ export function ChemicalIsomerismInlineVisual({
               )}
 
               {/* Legenda inferior */}
-              <rect x="20" y="310" width="780" height="26" rx="8" fill="#12151C" stroke="#262B36" />
-              <text x="410" y="327" textAnchor="middle" fill="#A7AFBF" fontSize="11">
-                Cunha cheia (▲) = ligante saindo da tela (frente) · Linha tracejada (---) = ligante entrando na tela (fundo) · Regra de 2ⁿ: 1 carbono quiral → 2 isômeros opticamente ativos.
+              <rect x="20" y="308" width="780" height="28" rx="8" fill="#12151C" stroke="#262B36" />
+              <text x="410" y="326" textAnchor="middle" fill="#A7AFBF" fontSize="10.2">
+                Cunha (▲) = frente · Tracejada (---) = fundo · Regra 2ⁿ: 1 carbono quiral → 2 enantiômeros opticamente ativos.
               </text>
             </svg>
           </div>

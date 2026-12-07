@@ -405,10 +405,10 @@ export function PhotoelectricEffectInlineVisual({
               filter={`url(#${uid}-glow)`}
             />
           </g>
-          <text x="64" y="34" textAnchor="middle" fill="#F2F4F8" fontSize="11.5" fontWeight="600">
+          <text x="64" y="20" textAnchor="middle" fill="#F2F4F8" fontSize="11.5" fontWeight="600">
             Fonte de Luz
           </text>
-          <text x="64" y="48" textAnchor="middle" fill={spectral.hex} fontSize="11" fontWeight="600">
+          <text x="64" y="34" textAnchor="middle" fill={spectral.hex} fontSize="11" fontWeight="600">
             h·ν = {formatBR(photonEnergy, 2)} eV
           </text>
 
@@ -591,8 +591,8 @@ export function PhotoelectricEffectInlineVisual({
             A
           </text>
           <text
-            x="494"
-            y="244"
+            x="505"
+            y="246"
             textAnchor="middle"
             fill={hasEmission ? "#A7F3D0" : "#8A93A6"}
             fontSize="9.8"
