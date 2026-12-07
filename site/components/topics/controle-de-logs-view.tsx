@@ -616,12 +616,14 @@ export function ControleDeLogsView({
                         {disc.covered}/{disc.totalTopics}
                       </span>
                       {disc.shallow > 0 ? (
-                        <span className="text-[#FDE68A]">{disc.shallow} rasos</span>
+                        <span className="text-[#FDE68A]">
+                          {disc.shallow} {disc.shallow === 1 ? "raso" : "rasos"}
+                        </span>
                       ) : null}
                       {disc.missing > 0 ? (
                         <span className="inline-flex items-center gap-1 text-[#FCA5A5]">
                           <AlertCircle size={11} aria-hidden="true" />
-                          {disc.missing} ausentes
+                          {disc.missing} {disc.missing === 1 ? "ausente" : "ausentes"}
                         </span>
                       ) : null}
                       {isFull ? <span className="text-[#A7F3D0]">100% fechado ✓</span> : null}
@@ -700,6 +702,12 @@ export function ControleDeLogsView({
                       </ul>
                     </li>
                   ))}
+                  {auditStatus.queue.length > 15 ? (
+                    <li className="py-2.5 text-center text-[11px] text-text-muted">
+                      Mostrando as 15 aulas mais prioritárias de {auditStatus.queue.length} na fila
+                      — atualizada automaticamente a cada ciclo dos Nemotrons.
+                    </li>
+                  ) : null}
                 </ol>
               ) : null}
             </div>

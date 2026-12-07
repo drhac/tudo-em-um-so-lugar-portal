@@ -100,6 +100,7 @@ jobs:
             exit 0
           fi
           echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          node mcp/curriculum-audit-mcp/audit-cli.mjs
           cd site && npm run build
 
       - name: "Sincronizar e publicar alterações na branch principal"
