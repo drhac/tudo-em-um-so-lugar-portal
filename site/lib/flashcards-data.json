@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:25:02.033Z",
+  "updatedAt": "2026-12-07T15:39:59.574Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -4383,6 +4383,124 @@
           "front": "Qual corrente romântica reconstrói o passado colonial sob o código do \"selvagem nobre\" e topônimos tupis?",
           "back": "O indianismo, corrente da 1ª geração que idealiza a natureza virgem e contrasta o índio puro com o colonizador corrupto, presente em Gonçalves Dias.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/solos-e-degradacao": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "solos-e-degradacao",
+      "updatedAt": "2026-12-07T15:40:42.840Z",
+      "cards": [
+        {
+          "front": "Quais são os cinco fatores clássicos da formação do solo segundo o modelo de Jenny?",
+          "back": "Material de origem, clima, organismos, relevo e tempo. A ação humana é frequentemente considerada o sexto fator, influenciando diretamente a formação e as propriedades do solo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual ordem do SiBCS apresenta horizonte argiluviano com acúmulo de argila por iluviação?",
+          "back": "Argissolos. Possuem horizonte Bt argiluviano, com acúmulo de argila translocada do horizonte superficial para o subsuperficial, comum em regiões de clima sazonal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual ordem do SiBCS é formada por matéria orgânica acumulada em condições de saturação hídrica?",
+          "back": "Organossolos. São solos formados predominantemente por restos vegetais acumulados em ambientes muito úmidos, como brejos e áreas de várzea, com pouca mineralização.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual ordem do SiBCS apresenta argila expansiva que gera rachaduras em períodos de seca?",
+          "back": "Vertissolos. Possuem alta proporção de argilas expansivas, como smectitas, que encolhem e racham ao secar e incham ao umedecer, dificultando o manejo agrícola.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o primeiro estágio da erosão hídrica que desprende partículas sem necessidade de escoamento prévio?",
+          "back": "Splash ou erosão por impacto de gotas de chuva. A gota transfere energia cinética ao solo, projetando partículas até 0,6 m na vertical e 1,5 m na horizontal, mesmo em terreno plano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual mecanismo de transporte eólico é dominante para partículas de areia fina entre 0,05 e 0,5 mm?",
+          "back": "Saltação. As partículas saltam em trajetórias curtas e oblíquas ao longo da superfície, impulsionadas pelo vento, e ao impactarem o solo podem deslocar outras partículas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a definição de desertificação segundo a UNCCD adotada em 1994?",
+          "back": "Degradação da terra nas regiões áridas, semiáridas e subúmidas secas, resultante de variações climáticas e atividades humanas, não incluindo a expansão de desertos hiperáridos naturais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de movimento de massa ocorre em solos saturados em regiões periglaciais, com fluxo lento do solo sobre o permafrost?",
+          "back": "Solifluxão. É o movimento lento e gradual de solos saturados por água sobre o permafrost impermeável, típico de ambientes periglaciais durante o degelo da camada ativa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o principal problema químico dos Latossolos muito intemperizados comuns no Brasil?",
+          "back": "Baixa disponibilidade natural de nutrientes e alta fixação de fósforo por óxidos de ferro e alumínio, exigindo correção de acidez e adubação baseada em análise de solo para uso agrícola.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao inferir fertilidade do solo apenas pela cor escura da superfície?",
+          "back": "Cor escura indica matéria orgânica, não garante fertilidade. Pode ocorrer em solos ácidos, com baixa disponibilidade de nutrientes ou em ambientes de decomposição lenta, exigindo análise laboratorial.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/literatura/poesia-marginal-e-concretismo": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "poesia-marginal-e-concretismo",
+      "updatedAt": "2026-12-07T15:39:59.574Z",
+      "cards": [
+        {
+          "front": "Qual movimento brasileiro, fundado em 1956 pelo grupo Noigandres, propôs o poema-objeto verbivocovisual?",
+          "back": "O Concretismo brasileiro, liderado por Augusto de Campos, Haroldo de Campos e Décio Pignatari, integra palavra, som e espaço gráfico simultaneamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que significa o termo verbivocovisual na poesia concreta?",
+          "back": "Reúne verbi (palavra/sentido), voco (sonoridade) e visual (tipografia e espaço da página) em uma unidade inseparável.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o manifesto que sistematizou a poesia concreta em 1958?",
+          "back": "O Plano-Piloto para Poesia Concreta, assinado pelos poetas do grupo Noigandres.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual poeta carioca liderou o Neoconcretismo em 1959 e rompeu com o Concretismo?",
+          "back": "Ferreira Gullar, que criticou a rigidez geométrica concreta e propôs a participação do espectador e a expressão subjetiva.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a Poesia Marginal ou Geração Mimeógrafo dos anos 1970?",
+          "back": "Produção e circulação à margem do mercado editorial e da censura militar, usando mimeógrafo, xerox e fanzines, com estética do cotidiano e do corpo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro comum ao interpretar a poesia de Ana Cristina César?",
+          "back": "Ler seus poemas como confissão autobiográfica ingênua; na verdade, há efeito deliberado de intimidade atravessado por citações, cortes e metalinguagem.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que Ferreira Gullar não deve ser classificado como concretista em toda sua obra?",
+          "back": "Rompuiu com o Concretismo em 1959 ao fundar o Neoconcretismo e depois escreveu poesia social e memorialística, como Poema sujo.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual autor da poesia marginal é frequentemente cobrado pela UEM e conhecido pela intimidade metalinguística?",
+          "back": "Ana Cristina César, cuja obra combina diarismo, citação e autoconsciência poética.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença fundamental entre Concretismo e Neoconcretismo quanto ao espaço da página?",
+          "back": "O Concretismo usa o espaço de forma geométrica e impessoal; o Neoconcretismo valoriza o corpo, o tempo e a subjetividade do espectador.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual técnica de paronomásia satiriza a sociedade de consumo na poesia concreta?",
+          "back": "O trocadilho visual de Décio Pignatari entre Beba Coca-Cola e babe cola / cloaca, expondo o consumo alienado.",
+          "tag": "Fórmula"
         }
       ]
     }

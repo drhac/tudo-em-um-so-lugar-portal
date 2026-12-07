@@ -899,9 +899,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T15:25:02.033Z"
+    },
+    "geography-content/solos-e-degradacao": {
+      "subject": "Geografia",
+      "slug": "solos-e-degradacao",
+      "deckKey": "humanas/geografia/solos-e-degradacao",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T15:40:42.840Z"
+    },
+    "literature-content/poesia-marginal-e-concretismo": {
+      "subject": "Literatura",
+      "slug": "poesia-marginal-e-concretismo",
+      "deckKey": "outros/literatura/poesia-marginal-e-concretismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T15:39:59.574Z"
     }
   },
-  "lastRunAt": "2026-12-07T15:25:02.033Z",
+  "lastRunAt": "2026-12-07T15:39:59.574Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
