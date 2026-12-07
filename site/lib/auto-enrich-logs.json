@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T14:55:14.040Z",
+  "lastRunAt": "2026-12-07T15:10:31.158Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9705,6 +9705,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T14:55:14.040Z"
+    },
+    {
+      "id": "geography-content/questoes-ambientais-p3-2026-12-07T15:06:20.544Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "questoes-ambientais",
+      "href": "/humanas/geografia/questoes-ambientais/",
+      "beforeChars": 4723,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T15:06:20.544Z"
+    },
+    {
+      "id": "literature-content/pre-modernismo-p3-2026-12-07T15:10:31.158Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "pre-modernismo",
+      "href": "/outros/literatura/pre-modernismo/",
+      "beforeChars": 66357,
+      "addedChars": -3,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T15:10:31.158Z"
     }
   ]
 }

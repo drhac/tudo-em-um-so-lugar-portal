@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:55:14.040Z",
+  "updatedAt": "2026-12-07T15:10:31.158Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -4146,6 +4146,124 @@
         {
           "front": "Qual é a diferença entre Naturalismo de denúncia social e de análise patológica no Brasil?",
           "back": "Denúncia social, de Aluísio Azevedo, expõe exploração de escravizados e cortiços; análise patológica, de Adolfo Caminha, foca desvios e doenças mentais.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/questoes-ambientais": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "questoes-ambientais",
+      "updatedAt": "2026-12-07T15:06:20.544Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre impacto ambiental, risco ambiental e dano ambiental?",
+          "back": "Impacto é a alteração no meio ambiente. Risco combina a possibilidade de ocorrência de um evento com a exposição e vulnerabilidade. Dano é o prejuízo efetivamente ocorrido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que a justiça ambiental questiona sobre custos e benefícios de uma atividade?",
+          "back": "Quem decide, quem recebe vantagens e quem suporta poluição, remoção ou perda de território, pois custos e benefícios podem recair sobre grupos diferentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre desmatamento e degradação florestal?",
+          "back": "Desmatamento é a supressão de vegetação nativa. Degradação reduz a integridade ecológica sem remover toda a cobertura vegetal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais atividades humanas atuam na transformação da cobertura florestal?",
+          "back": "Agricultura, pecuária, mineração, infraestrutura e ocupação irregular, condicionadas por políticas, crédito, fiscalização e mercados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Toda queimada é considerada crime ambiental? Explique.",
+          "back": "Não. Queimadas podem ser manejo planejado em certos contextos. São problemáticas quando fora de controle, recorrentes em ecossistemas sensíveis, ameaçando pessoas, biodiversidade, solo e ar.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que indica um foco de calor detectado por satélite?",
+          "back": "Sinal de calor dentro de uma área, podendo indicar queimada ou incêndio, mas não necessariamente a extensão ou a causa do evento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os principais impactos da impermeabilização do solo nas cidades?",
+          "back": "Aumenta o escoamento superficial, reduz a infiltração, agrava enchentes e inundações, eleva a temperatura urbana e reduz a recarga de aquíferos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre mudanças climáticas e eventos extremos urbanos?",
+          "back": "Intensificam chuvas fortes, ondas de calor e secas, sobrecarregando infraestrutura urbana, aumentando alagamentos, deslizamentos e riscos à população.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Nome exemplos de instrumentos de política ambiental pública.",
+          "back": "Licenciamento ambiental, unidades de conservação, zonas de proteção, incentivos fiscais, multas, planos diretores e sistemas de monitoramento por satélite.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual pegadinha comum ao analisar queimadas em ecossistemas sensíveis?",
+          "back": "Assumir que todo fogo é destrutivo. Algumas queimadas são manejo planejado; o problema são incêndios fora de controle e recorrentes em ecossistemas sensíveis.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/literatura/pre-modernismo": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "pre-modernismo",
+      "updatedAt": "2026-12-07T15:10:31.158Z",
+      "cards": [
+        {
+          "front": "Por que o Pré-modernismo não é considerada uma escola literária homogênea entre 1902 e 1922?",
+          "back": "Porque não houve manifesto, estilo formal único nem projeto estético coletivo. Os autores compartilham apenas o momento histórico de transição e o olhar crítico sobre as contradições sociais do Brasil real.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal pegadinha ao analisar a postura de Monteiro Lobato no Pré-modernismo?",
+          "back": "Confundi-lo com os modernistas de 1922. Lobato era regionalista crítico, mas esteticamente conservador e opositor às vanguardas modernistas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a contradição interna de Os Sertões, de Euclides da Cunha, frequentemente cobrada em vestibulares?",
+          "back": "Euclides inicia a obra com teses deterministas raciais e geográficas do século XIX, mas termina denunciando a barbárie civilizatória do Exército republicano contra o sertanejo de Canudos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quem criou o termo pré-modernismo e em que contexto?",
+          "back": "Tristão de Athayde criou o termo para designar escritores contemporâneos do neoparnasiano entre 1910 e 1920. Joaquim Francisco Coelho sistematizou o uso da categoria retrospectiva.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença fundamental entre o pré-modernismo regionalista e o urbano?",
+          "back": "O regionalista aborda o interior como cenário de denúncia social (Euclides, Lobato, Simões Lopes Neto). O urbano foca nos subúrbios cariocas, racismo pós-abolição e falsas aparências da Belle Époque (Lima Barreto).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a influência do simbolismo tardio europeu na poesia de Augusto dos Anjos?",
+          "back": "Augusto dos Anjos combina o soneto parnasiano com temas decadentistas, cientificistas e macabros, absorvendo a atmosfera do fin-de-siècle europeu sem romper formalmente com o verso tradicional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a função dos jornais e revistas na divulgação do Pré-modernismo?",
+          "back": "Foram o principal canal de circulação das ideias pré-modernistas, alcançando a classe média urbana emergente e difundindo uma estética crítica e desmistificadora em oposição ao academismo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha ao classificar Augusto dos Anjos como pré-modernista poético?",
+          "back": "Ele escreve sonetos cientificistas e decadentistas, mantendo formas herdadas do século XIX. Sua pré-modernidade está no conteúdo crítico e macabro, não em uma ruptura formal com o parnasianismo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a especificidade do pré-modernismo como fenômeno periférico e colonial?",
+          "back": "Diferente das vanguardas europeias, o pré-modernismo brasileiro não rompeu radicalmente com a tradição. Foi uma transição sincrética marcada pela busca de identidade nacional e denúncia das mazelas da Primeira República.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o papel de Blau Nunes nos Contos Gauchescos de João Simões Lopes Neto?",
+          "back": "Blau Nunes é o narrador oral que renova o regionalismo sulista, dignificando a cultura do pampa gaúcho e seu código ético, superando o olhar exótico do romantismo.",
           "tag": "Conceito"
         }
       ]
