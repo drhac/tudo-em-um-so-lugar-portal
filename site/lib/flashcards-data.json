@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:10:05.586Z",
+  "updatedAt": "2026-12-07T09:24:57.965Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -1462,6 +1462,124 @@
         {
           "front": "O que são pessoas não binárias segundo a aula?",
           "back": "São pessoas cuja identidade de gênero não se encaixa exclusivamente nas categorias masculina ou feminina, podendo fluir entre elas ou estar fora desse binarismo.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/membrana-plasmatica-e-transportes": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "membrana-plasmatica-e-transportes",
+      "updatedAt": "2026-12-07T09:25:12.609Z",
+      "cards": [
+        {
+          "front": "Qual modelo explica a organização da membrana plasmática com componentes móveis e seletivos?",
+          "back": "Modelo do mosaico fluido: bicamada de fosfolipídios com proteínas, carboidratos e colesterol em movimento lateral, variando com temperatura e composição.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual transporte permite a passagem de substâncias polares ou íons sem gasto direto de ATP, seguindo gradiente de concentração?",
+          "back": "Difusão facilitada, mediada por proteínas de canal ou carreadoras, sem consumo direto de ATP.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual transporte move substâncias contra gradiente eletroquímico com gasto direto de ATP?",
+          "back": "Transporte ativo primário, exemplo bomba Na+/K+ ATPase, que consome ATP para manter gradientes iônicos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como o colesterol modula a fluidez da membrana em baixas e altas temperaturas?",
+          "back": "Em baixas temperaturas impede empacotamento excessivo das caudas; em altas restringe movimento excessivo dos fosfolipídios, estabilizando a fluidez.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Onde os carboidratos estão localizados na membrana plasmática e qual sua função principal?",
+          "back": "Exclusivamente na face extracelular, ligados a proteínas ou lipídios formando glicocálice, permitindo reconhecimento celular e resposta imune.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais lipídios e proteínas caracterizam os rafts lipídicos e qual fase de ordem apresentam?",
+          "back": "Esfingolipídios, colesterol e proteínas sinalizadoras; apresentam fase líquida-ordenada (Lo), mais rígida e menos permeável.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual proteína âncora conecta a espectrina à banda 3 em eritrócitos, estabilizando o esqueleto de membrana?",
+          "back": "Anquirina, que liga o domínio N-terminal da espectrina à região citosólica da banda 3, proteína integral de transporte de ânions.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual transporte em massa envolve formação de vesículas para introduzir material na célula sem uso de canais?",
+          "back": "Endocitose, incluindo fagocitose e pinocitose, que internaliza material por invaginação da membrana plasmática.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre proteínas integrais e periféricas da membrana?",
+          "back": "Integrais atravessam a bicamada e atuam como canais, bombas e receptores; periféricas ficam na superfície associadas a lipídios ou proteínas integrais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que íons não atravessam livremente a bicamada lipídica apesar de serem pequenos?",
+          "back": "São partículas carregadas (polares) e não conseguem atravessar a região hidrofóbica interna da bicamada, necessitando de proteínas de canal ou carreadoras.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/educacao-fisica/corpo-e-movimento": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "corpo-e-movimento",
+      "updatedAt": "2026-12-07T09:24:57.965Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre atividade física e exercício físico segundo a classificação clássica do ENEM?",
+          "back": "Atividade física é qualquer movimento corporal que eleva o gasto energético acima do repouso, como caminhar até a escola. Exercício físico é atividade física planejada, estruturada e repetitiva, voltada à melhoria ou manutenção da aptidão física, como musculação com progressão de carga.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três sistemas de fosforilação que regeneram ATP durante o exercício e em qual esforço cada um predomina?",
+          "back": "Sistema fosfagênio (ATP-PC) predomina em esforços máximos curtos até 10 segundos, como saltos e sprints. Glicólise anaeróbica predomina em esforços de 10 segundos a 2 minutos. Sistema aeróbico predomina em esforços prolongados de baixa a moderada intensidade.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os planos anatômicos e os movimentos ocorridos em cada um?",
+          "back": "Plano sagital divide o corpo em direita e esquerda e ocorre flexão e extensão. Plano frontal ou coronal divide em frente e costas e ocorre abdução e adução. Plano transversal ou horizontal divide em superior e inferior e ocorre rotações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre equilíbrio estático e dinâmico na consciência corporal?",
+          "back": "Equilíbrio estático é manter a posição do corpo imóvel, como ficar em pé sobre um pé. Equilíbrio dinâmico é manter o controle postural durante o movimento, como correr ou pular. Ambos dependem do sistema vestibular e propriocepção.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a origem etimológica da palavra ginástica e o que revela sobre a prática na Grécia clássica?",
+          "back": "Vem de gymnós, que significa nu. Revela que os gregos praticavam exercícios corporais nus nos ginásios, integrando corpo, mente e cidadania na educação paidéia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três tipos de contração muscular e dê um exemplo de cada?",
+          "back": "Isométrica: tensão sem mudança de comprimento, como prancha. Concêntrica: encurtamento muscular, como subir um degrau. Excêntrica: alongamento sob tensão, como descer um degrau controladamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre cadeia cinética aberta e fechada na análise do movimento?",
+          "back": "Cadeia aberta tem o segmento distal livre, como chutar uma bola. Cadeia fechada tem o segmento distal fixo, como fazer agachamento com os pés apoiados no chão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum sobre postura correta que deve ser evitada em longos períodos de estudo?",
+          "back": "Achar que boa postura significa ficar rígido e imóvel o tempo todo. A coluna foi feita para se mover; permanecer horas em uma única posição gera fadiga muscular. Ergonomia saudável combina alinhamento com pausas ativas a cada 50 a 60 minutos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são as matrizes da ginástica escolar moderna e seus principais representantes?",
+          "back": "Ginástica sueca de Pehr Henrik Ling, ginástica alemã de Friedrich Ludwig Jahn e ginástica francesa de Francisco Amorós. Cada uma influenciou a organização da Educação Física escolar com objetivos distintos de saúde, formação cívica e estética.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os mecanismos de fadiga muscular periférica e central?",
+          "back": "Periférica ocorre no músculo por acúmulo de metabólitos, depleção de substratos e alterações na liberação de cálcio. Central ocorre no sistema nervoso central por redução do impulso motor e alterações de neurotransmissores, como serotonina e dopamina.",
           "tag": "Conceito"
         }
       ]

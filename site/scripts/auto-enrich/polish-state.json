@@ -299,9 +299,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T09:10:05.586Z"
+    },
+    "biology-content/membrana-plasmatica-e-transportes": {
+      "subject": "Biologia",
+      "slug": "membrana-plasmatica-e-transportes",
+      "deckKey": "naturezas/biologia/membrana-plasmatica-e-transportes",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -4,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T09:25:12.609Z"
+    },
+    "physical-education-content/corpo-e-movimento": {
+      "subject": "Educação Física",
+      "slug": "corpo-e-movimento",
+      "deckKey": "outros/educacao-fisica/corpo-e-movimento",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -11,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T09:24:57.965Z"
     }
   },
-  "lastRunAt": "2026-12-07T09:10:05.586Z",
+  "lastRunAt": "2026-12-07T09:24:57.965Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
