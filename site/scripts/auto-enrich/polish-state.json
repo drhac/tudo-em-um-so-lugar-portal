@@ -83,7 +83,31 @@
       "flashcardsCount": 8,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T02:24:50.399Z"
+    },
+    "biology-content/ciclos-biogeoquimicos": {
+      "subject": "Biologia",
+      "slug": "ciclos-biogeoquimicos",
+      "deckKey": "naturezas/biologia/ciclos-biogeoquimicos",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T02:39:51.508Z"
+    },
+    "physical-education-content/jogos-e-brincadeiras": {
+      "subject": "Educação Física",
+      "slug": "jogos-e-brincadeiras",
+      "deckKey": "outros/educacao-fisica/jogos-e-brincadeiras",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T02:39:40.736Z"
     }
   },
-  "lastRunAt": "2026-12-07T02:24:50.399Z"
+  "lastRunAt": "2026-12-07T02:39:40.736Z"
 }

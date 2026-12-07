@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T02:24:50.399Z",
+  "lastRunAt": "2026-12-07T02:39:40.736Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -7911,6 +7911,34 @@
       "flashcardsCount": 8,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T02:24:50.399Z"
+    },
+    {
+      "id": "biology-content/ciclos-biogeoquimicos-p3-2026-12-07T02:39:51.508Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "ciclos-biogeoquimicos",
+      "href": "/naturezas/biologia/ciclos-biogeoquimicos/",
+      "beforeChars": 48527,
+      "addedChars": 0,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T02:39:51.508Z"
+    },
+    {
+      "id": "physical-education-content/jogos-e-brincadeiras-p3-2026-12-07T02:39:40.736Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "jogos-e-brincadeiras",
+      "href": "/outros/educacao-fisica/jogos-e-brincadeiras/",
+      "beforeChars": 57948,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T02:39:40.736Z"
     }
   ]
 }

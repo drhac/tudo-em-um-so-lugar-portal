@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:24:50.399Z",
+  "updatedAt": "2026-12-07T02:39:40.736Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -401,6 +401,124 @@
           "front": "Qual erro pedagógico deve ser evitado ao ensinar lutas na escola?",
           "back": "Associar o ensino de lutas ao incentivo à violência. Pelo contrário, a prática escolar trabalha autocontrole, disciplina, respeito às regras e prevenção à violência, distinguindo luta de briga.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/biologia/ciclos-biogeoquimicos": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "ciclos-biogeoquimicos",
+      "updatedAt": "2026-12-07T02:39:51.508Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre ciclos gasosos e sedimentares quanto à atmosfera?",
+          "back": "Ciclos gasosos possuem grande reservatório atmosférico e circulação rápida, como carbono e nitrogênio. Ciclos sedimentares não têm fase gasosa relevante globalmente e o elemento permanece longo tempo em rochas e sedimentos, como fósforo e cálcio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual elemento do ciclo do enxofre está com oxidação +6 no gesso e anidrita?",
+          "back": "O enxofre está na forma de sulfato SO4^2- com estado de oxidação +6 nas rochas evaporíticas gesso CaSO4·2H2O e anidrita CaSO4, podendo permanecer retido por milhões de anos até intemperismo ou levantamento tectônico.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o estado de oxidação do ferro mais solúvel em meios aquosos redutores e pH baixo?",
+          "back": "O Fe(II) ou ferroso apresenta maior solubilidade em meios aquosos, especialmente sob condições redutoras e pH baixo, enquanto o Fe(III) tende a precipitar como hidróxidos e óxidos de baixa solubilidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a solubilidade aproximada do Fe(III) em pH 7 devido à formação de hidróxidos férricos coloidais?",
+          "back": "A solubilidade do Fe(III) chega a valores da ordem de 10^-17 mol/L em pH 7, devido à formação de hidróxidos férricos coloidais, tornando o ferro praticamente indisponível em águas neutras.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o ferro é considerado nutriente limitante em regiões HNLC do oceano?",
+          "back": "Regiões HNLC têm alto teor de nutrientes mas baixa clorofila porque a baixa disponibilidade de ferro dissolvido limita o crescimento de fitoplâncton, apesar da presença de nitrato e fosfato.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual processo libera silício das rochas silicatadas para o ambiente?",
+          "back": "O intemperismo químico de silicatos libera silício para o ambiente, sendo o principal mecanismo de entrada do elemento no ciclo biogeoquímico, além de promover sequestro de carbono a longo prazo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o segundo elemento mais abundante na crosta terrestre e em quais formas ocorre predominantemente?",
+          "back": "O silício é o segundo elemento mais abundante na crosta terrestre, superado apenas pelo oxigênio, ocorrendo predominantemente como dióxido de silício SiO2 e silicatos complexos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual microrganismo é historicamente associado à integração dos ciclos do enxofre, carbono e nitrogênio?",
+          "back": "Sergei Winogradsky é associado à integração dos ciclos do enxofre com carbono e nitrogênio, tendo estudado transformações microbianas do enxofre e desenvolvido a coluna de Winogradsky.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre o ciclo do carbono em vestibulares?",
+          "back": "O carbono não circula apenas por seres vivos; ele também passa por atmosfera como CO2, oceanos, solos e rochas sedimentares, com trocas entre reservatórios bióticos e abióticos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a exceção importante na classificação do ciclo do enxofre?",
+          "back": "Embora o enxofre tenha componente atmosférico como SO2 e H2S, seu reservatório principal são rochas e sedimentos, sendo classificado como ciclo sedimentar apesar da fase gasosa.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/educacao-fisica/jogos-e-brincadeiras": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "jogos-e-brincadeiras",
+      "updatedAt": "2026-12-07T02:39:40.736Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre jogo e esporte institucionalizado quanto às regras?",
+          "back": "Jogo tem regras flexíveis, negociáveis e adaptáveis pelos participantes; esporte institucionalizado tem regras oficiais, universais e codificadas por federações internacionais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o objetivo central do jogo na Educação Física escolar?",
+          "back": "Prazer lúdico, convivência, imaginação, socialização e desafio coletivo, diferentemente do esporte, que busca rendimento, recordes e pódio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que as brincadeiras de rua diminuíram nas grandes cidades segundo o ENEM?",
+          "back": "Por urbanização acelerada, trânsito motorizado, redução de áreas públicas seguras e hiperexposição às telas, não apenas por falta de criatividade infantil.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Jogo cooperativo significa ausência de desafio?",
+          "back": "Não. Jogos cooperativos possuem metas desafiadoras, mas substituem a exclusão de participantes pela colaboração coletiva.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como o esporte deve ser tratado na escola segundo a aula?",
+          "back": "Deve ser pedagogizado, adaptando regras e espaços como um jogo para garantir a participação de todos os estudantes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a origem etimológica da palavra peteca?",
+          "back": "Vem do tupi pe’teka.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três estágios do jogo segundo Piaget?",
+          "back": "Jogo de exercício, jogo simbólico e jogo de regras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é Homo Ludens segundo Huizinga?",
+          "back": "O homem que joga, sendo o jogo uma atividade cultural anterior à civilização e essencial à formação humana.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual lei brasileira obriga o ensino de história e cultura afro-brasileira e indígena nas escolas?",
+          "back": "Lei nº 11.645/2008, que alterou a LDB para incluir esses conteúdos no currículo oficial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre jogos de cooperação e de oposição?",
+          "back": "Cooperação prioriza colaboração mútua sem eliminação; oposição coloca equipes ou indivíduos em confronto direto por vitória.",
+          "tag": "Conceito"
         }
       ]
     }
