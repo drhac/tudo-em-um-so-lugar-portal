@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T06:52:25.609Z",
+  "generatedAt": "2026-12-07T07:07:39.856Z",
   "summary": {
-    "generatedAt": "2026-12-07T06:52:25.609Z",
+    "generatedAt": "2026-12-07T07:07:39.856Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 536,
-    "shallow": 9,
+    "covered": 538,
+    "shallow": 7,
     "missing": 2,
     "coveragePct": 98
   },
@@ -125,20 +125,20 @@
       "subjectName": "Física",
       "areaId": "naturezas",
       "totalTopics": 52,
-      "covered": 50,
-      "shallow": 2,
+      "covered": 51,
+      "shallow": 1,
       "missing": 0,
-      "coveragePct": 96
+      "coveragePct": 98
     },
     {
       "subjectSlug": "matematica",
       "subjectName": "Matemática",
       "areaId": "exatas",
       "totalTopics": 32,
-      "covered": 30,
-      "shallow": 1,
+      "covered": 31,
+      "shallow": 0,
       "missing": 1,
-      "coveragePct": 94
+      "coveragePct": 97
     },
     {
       "subjectSlug": "geometria",
@@ -161,7 +161,7 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 11,
+  "lessonsWithGaps": 9,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -226,74 +226,6 @@
       ],
       "shallow": [],
       "priorityScore": 5
-    },
-    {
-      "key": "math-content/conjuntos-e-intervalos",
-      "subjectSlug": "matematica",
-      "subject": "Matemática",
-      "areaId": "exatas",
-      "dir": "math-content",
-      "slug": "conjuntos-e-intervalos",
-      "targetFile": "site/lib/topics/math-content/conjuntos-e-intervalos.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "mat-diagrama-de-venn-operacoes",
-          "label": "Operações com Conjuntos e Diagrama de Venn",
-          "terms": [
-            "diagrama de venn",
-            "uniao de conjuntos",
-            "intersecao de conjuntos",
-            "diferenca de conjuntos",
-            "conjunto complementar"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "UNIOESTE",
-            "FUVEST"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 2
-    },
-    {
-      "key": "physics-content/fisica-moderna-e-radioatividade",
-      "subjectSlug": "fisica",
-      "subject": "Física",
-      "areaId": "naturezas",
-      "dir": "physics-content",
-      "slug": "fisica-moderna-e-radioatividade",
-      "targetFile": "site/lib/topics/physics-content/fisica-moderna-e-radioatividade.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "fis-fissao-fusao-nuclear",
-          "label": "Fissão Nuclear, Reação em Cadeia e Fusão Nuclear",
-          "terms": [
-            "fissao nuclear",
-            "fusao nuclear",
-            "reacao em cadeia",
-            "usina nuclear",
-            "uranio enriquecido"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 2
     },
     {
       "key": "physics-content/leis-de-newton",

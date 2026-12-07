@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T06:51:13.783Z",
+  "lastRunAt": "2026-12-07T07:06:32.683Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8584,6 +8584,54 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T06:51:13.783Z"
+    },
+    {
+      "id": "math-content/conjuntos-e-intervalos-p3b-2026-12-07T07:06:21.554Z",
+      "phase": 4,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "conjuntos-e-intervalos",
+      "href": "/exatas/matematica/conjuntos-e-intervalos/",
+      "beforeChars": 44450,
+      "addedChars": 5577,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Operações com Conjuntos: União, Interseção, Diferença e Complemento",
+        "Diagrama de Venn: Representação Visual das Operações",
+        "Propriedades das Operações com Conjuntos",
+        "Exemplos Resolvidos Passo a Passo",
+        "Tabela Comparativa das Operações com Conjuntos"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T07:06:21.554Z"
+    },
+    {
+      "id": "physics-content/fisica-moderna-e-radioatividade-p3b-2026-12-07T07:06:32.683Z",
+      "phase": 4,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "fisica-moderna-e-radioatividade",
+      "href": "/naturezas/fisica/fisica-moderna-e-radioatividade/",
+      "beforeChars": 42512,
+      "addedChars": 8774,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Fissão Nuclear",
+        "Reação em Cadeia",
+        "Fusão Nuclear",
+        "Comparação entre Fissão e Fusão",
+        "Exemplos Aplicados e Questões Resolvidas"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T07:06:32.683Z"
     }
   ]
 }
