@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T18:54:41.764Z",
+  "lastRunAt": "2026-12-07T19:09:20.260Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10198,6 +10198,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T18:54:41.764Z"
+    },
+    {
+      "id": "history-content/espanhois-na-america-p3-2026-12-07T19:10:05.866Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "espanhois-na-america",
+      "href": "/humanas/historia/espanhois-na-america/",
+      "beforeChars": 47617,
+      "addedChars": 851,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T19:10:05.866Z"
+    },
+    {
+      "id": "portuguese-content/semantica-e-figuras-de-linguagem-p3-2026-12-07T19:09:20.260Z",
+      "phase": 3,
+      "subject": "Português",
+      "areaId": "outros",
+      "slug": "semantica-e-figuras-de-linguagem",
+      "href": "/outros/portugues/semantica-e-figuras-de-linguagem/",
+      "beforeChars": 48703,
+      "addedChars": 79,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T19:09:20.260Z"
     }
   ]
 }

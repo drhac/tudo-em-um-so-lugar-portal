@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:54:41.764Z",
+  "updatedAt": "2026-12-07T19:09:20.260Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5857,6 +5857,124 @@
         {
           "front": "Qual a diferença entre elipse e proforma na recuperação de termo omitido?",
           "back": "Elipse omite o termo sem substituição explícita; proforma substitui o termo por palavra como “isso”, “isto”, “aquele”.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/espanhois-na-america": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "espanhois-na-america",
+      "updatedAt": "2026-12-07T19:10:05.866Z",
+      "cards": [
+        {
+          "front": "Qual tratado de 1494 dividiu o mundo entre Espanha e Portugal, definindo a esfera de atuação espanhola na América?",
+          "back": "Tratado de Tordesilhas, assinado em 1494, estabeleceu um meridiano a 370 léguas a oeste de Cabo Verde, atribuindo terras ao leste a Portugal e ao oeste à Espanha.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a capital asteca sitiada e tomada por Hernán Cortés em 1521, marcando a queda do Império Mexica?",
+          "back": "Tenochtitlan, capital do Império Asteca, foi cercada e tomada por Hernán Cortés em 1521 com apoio de aliados indígenas e epidemia de varíola.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual sistema de trabalho colonial concedia a um espanhol o direito de cobrar tributos e trabalho de um grupo indígena em troca de proteção e catequese?",
+          "back": "Encomienda era uma concessão da Coroa que atribuía ao encomendero o direito de exigir tributos e serviços pessoais dos indígenas, sob a justificativa de proteção e evangelização.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o principal fator demográfico responsável pelo colapso das populações indígenas após a chegada dos espanhóis?",
+          "back": "Epidemias trazidas do Velho Mundo, especialmente varíola, sarampo e influenza, causaram mortalidade devastadora entre indígenas sem imunidade prévia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual legislação compilada em 1680 reuniu as normas aplicadas aos domínios espanhóis nas Índias Ocidentais?",
+          "back": "Recopilación de las Leyes de los Reynos de las Indias, publicada em 1680 sob Carlos II, reuniu em nove livros a legislação colonial produzida desde o descobrimento.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual órgão estatal criado em 1503 em Sevilha controlava o comércio, a navegação e os tributos da Coroa com as Américas?",
+          "back": "Casa de Contratación de Indias, criada em 1503, licenciava viagens, arrecadava tributos, treinava pilotos e elaborava cartas náuticas para o comércio ultramarino.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o impacto econômico global do influxo massivo de prata americana na Europa durante o século XVI?",
+          "back": "O influxo de prata de Potosí e Zacatecas contribuiu para a revolução dos preços, integração da economia-mundo e financiamento dos gastos imperiais espanhóis.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais espécies do Velho Mundo transformaram os ecossistemas e a economia das Américas após 1492?",
+          "back": "Gado bovino, suíno, ovino e equino, além de trigo, cana-de-açúcar e café, alteraram paisagens, solos e sistemas produtivos nas Américas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual rebelião indígena liderada por Túpac Amaru II desafiou o domínio espanhol nos Andes no final do século XVIII?",
+          "back": "Rebelião de Túpac Amaru II, deflagrada em 1780 no Peru, foi um grande levante indígena contra impostos, trabalho forçado e autoridades coloniais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a expressão \"descobrimento da América\" é considerada problemática na historiografia crítica?",
+          "back": "Ignora a presença de povos originários há milênios, naturaliza a conquista europeia e apaga sociedades já estabelecidas, como Taínos, Astecas e Incas.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/portugues/semantica-e-figuras-de-linguagem": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "semantica-e-figuras-de-linguagem",
+      "updatedAt": "2026-12-07T19:09:20.260Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre denotação e conotação em \"O fogo destruiu a mata\" e \"Ele estava um fogo de raiva\"?",
+          "back": "Na primeira, fogo tem sentido denotativo, objetivo e referencial. Na segunda, adquire sentido conotativo, figurado e expressivo, moldado pelo contexto cultural.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Distinga polissemia de homonímia perfeita com exemplos.",
+          "back": "Polissemia é uma mesma palavra com sentidos relacionados (pé do corpo e pé da escada). Homonímia perfeita é grafia e pronúncia iguais com sentidos não relacionados (banco de praia e banco financeiro).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual relação de sentido une \"animal\" e \"cavalo\"? E \"página\" e \"livro\"?",
+          "back": "Animal é hiperônimo de cavalo (inclusão hierárquica). Página é merônimo de livro (parte-todo), não hiponímia, pois não é um tipo de livro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em \"Vós sois o sal da terra\", qual figura está presente e por que não é comparação?",
+          "back": "Metáfora, pois transfere sentido por semelhança implícita sem conectivo comparativo. Comparação exigiria \"como\" ou \"tal qual\".",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Distinga metáfora de metonímia em \"Leu Machado de Assis\" e \"Seus olhos são como estrelas\".",
+          "back": "Metonímia: autor substitui a obra por contiguidade. Comparação: aproximação explícita com conectivo \"como\", não metáfora.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é catacrese e dê dois exemplos cristalizados.",
+          "back": "Metáfora desgastada pelo uso por falta de termo específico. Exemplos: pé da mesa, braço da cadeira, embarcar no ônibus.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é sinestesia e qual figura em \"voz veludosa\"?",
+          "back": "Transferência de traços entre modalidades sensoriais distintas. Voz veludosa une audição e tato: sinestesia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Distinga ambiguidade de vaguidade.",
+          "back": "Ambiguidade é múltiplos sentidos possíveis para uma expressão. Vaguidade é limites indeterminados do sentido, sem contornos precisos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é hipálage e exemplo clássico?",
+          "back": "Deslocamento de adjetivo de seu referente lógico para substantivo próximo. Exemplo: fumava um pensativo charuto (o fumante está pensativo, não o charuto).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é paradoxo e como difere do oxímoro?",
+          "back": "Paradoxo é aparente contradição que revela sentido profundo. Oxímoro une termos de sentido oposto na mesma expressão (água-viva, silêncio ensurdecedor).",
           "tag": "Conceito"
         }
       ]

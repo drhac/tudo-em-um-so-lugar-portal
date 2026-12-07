@@ -1199,9 +1199,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T18:54:41.764Z"
+    },
+    "history-content/espanhois-na-america": {
+      "subject": "História",
+      "slug": "espanhois-na-america",
+      "deckKey": "humanas/historia/espanhois-na-america",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 851,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T19:10:05.866Z"
+    },
+    "portuguese-content/semantica-e-figuras-de-linguagem": {
+      "subject": "Português",
+      "slug": "semantica-e-figuras-de-linguagem",
+      "deckKey": "outros/portugues/semantica-e-figuras-de-linguagem",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 79,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T19:09:20.260Z"
     }
   },
-  "lastRunAt": "2026-12-07T18:54:41.764Z",
+  "lastRunAt": "2026-12-07T19:09:20.260Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
