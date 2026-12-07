@@ -43,9 +43,11 @@ type CuratedCardRaw = {
   tag?: string;
 };
 
+type CuratedDeckEntry = CuratedCardRaw[] | { cards?: CuratedCardRaw[] };
+
 type CuratedDataShape = {
   updatedAt: string | null;
-  decks: Record<string, CuratedCardRaw[]>;
+  decks: Record<string, CuratedDeckEntry>;
 };
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -258,8 +260,9 @@ export function getDeckForLesson(
   href: string,
   pages: readonly string[],
 ): FlashcardItem[] {
-  const data = curatedFlashcards as CuratedDataShape;
-  const curated = data?.decks?.[lessonKey];
+  const data = curatedFlashcards as unknown as CuratedDataShape;
+  const rawEntry = data?.decks?.[lessonKey];
+  const curated = Array.isArray(rawEntry) ? rawEntry : rawEntry?.cards;
 
   if (Array.isArray(curated) && curated.length > 0) {
     return curated.map((item, idx) => ({
