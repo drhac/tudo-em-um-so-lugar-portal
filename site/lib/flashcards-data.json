@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:39:52.750Z",
+  "updatedAt": "2026-12-07T07:55:26.294Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -872,6 +872,65 @@
         {
           "front": "Quais contaminantes são exemplos de poluentes orgânicos persistentes (POPs) que se biomagnificam?",
           "back": "Exemplos incluem DDT, PCBs e dioxinas. São resistentes à degradação, solúveis em gordura e transferem-se eficientemente entre níveis tróficos, atingindo concentrações críticas em predadores de topo.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/educacao-fisica/fisiologia-do-exercicio": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "fisiologia-do-exercicio",
+      "updatedAt": "2026-12-07T07:55:26.294Z",
+      "cards": [
+        {
+          "front": "Qual sistema energético predomina em um salto em distância e por que não há acúmulo de lactato?",
+          "back": "O sistema anaeróbio alático (ATP-CP) predomina porque utiliza fosfocreatina sem oxigênio e não produz lactato, sendo esgotado em até 10 segundos de esforço máximo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula clássica para estimar a frequência cardíaca máxima e qual é o valor para um jovem de 18 anos?",
+          "back": "FCmáx = 220 − idade. Para 18 anos: 220 − 18 = 202 bpm.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a causa principal da dor muscular tardia sentida 24 a 48 horas após exercício intenso ou novo?",
+          "back": "Microlesões nas fibras musculares e a resposta inflamatória de reparo, não o acúmulo de lactato, que é removido em poucas dezenas de minutos após o esforço.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que suar muito durante o exercício não significa queimar mais gordura?",
+          "back": "O suor é um mecanismo de termorregulação que elimina água e sais minerais para resfriar o corpo, não um indicador de oxidação de gordura.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual fibra muscular é mais associada a maratonistas e qual característica metabólica a define?",
+          "back": "Fibras tipo I (vermelhas, contração lenta), ricas em mioglobina e mitocôndrias, especializadas em produção aeróbia de ATP.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fibra muscular predomina em velocistas e em qual sistema energético ela se baseia para esforços curtos?",
+          "back": "Fibras tipo II (brancas, contração rápida), baseadas principalmente no sistema anaeróbio alático (ATP-CP) para esforços explosivos e curtos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a relação entre o limiar ventilatório e o limiar anaeróbio durante o exercício progressivo?",
+          "back": "O limiar ventilatório ocorre quando a ventilação aumenta disproporcionalmente ao consumo de oxigênio, geralmente coincidindo com o limiar anaeróbio, onde o acúmulo de lactato se acelera.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o efeito de Bohr e como ele favorece a entrega de oxigênio aos músculos durante o exercício?",
+          "back": "O aumento de CO2, a redução do pH e o aumento da temperatura diminuem a afinidade da hemoglobina pelo O2, facilitando a liberação de oxigênio nos tecidos musculares.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal adaptação cardiovascular crônica ao treinamento aeróbio que reduz a frequência cardíaca de repouso?",
+          "back": "O aumento do volume sistólico permite que o coração ejetore mais sangue por batimento, reduzindo a necessidade de batimentos por minuto em repouso.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que os sistemas energéticos não funcionam ligando um e desligando outro durante o exercício?",
+          "back": "Todos atuam de forma integrada e simultânea, variando apenas qual via predomina de acordo com a intensidade e a duração do esforço.",
           "tag": "Pegadinha"
         }
       ]

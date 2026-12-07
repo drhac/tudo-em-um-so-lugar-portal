@@ -179,9 +179,21 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T03:39:52.750Z"
+    },
+    "physical-education-content/fisiologia-do-exercicio": {
+      "subject": "Educação Física",
+      "slug": "fisiologia-do-exercicio",
+      "deckKey": "outros/educacao-fisica/fisiologia-do-exercicio",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 2,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T07:55:26.294Z"
     }
   },
-  "lastRunAt": "2026-12-07T07:36:21.461Z",
+  "lastRunAt": "2026-12-07T07:55:26.294Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
