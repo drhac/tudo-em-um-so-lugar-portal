@@ -99,7 +99,10 @@ export function GlossaryTermChip({
         onMouseLeave={scheduleClose}
         onFocus={openPopover}
         onBlur={scheduleClose}
-        onClick={() => (open ? setOpen(false) : openPopover())}
+        onClick={(e) => {
+          e.preventDefault();
+          openPopover();
+        }}
         aria-expanded={open}
         data-glossary-term={entry.norm}
         className="inline cursor-pointer rounded-xs font-inherit text-inherit underline decoration-dotted decoration-[var(--accent-soft)]/60 underline-offset-4 transition-colors hover:decoration-[var(--accent)] hover:text-[var(--accent-text)] focus-visible:outline-none focus-visible:shadow-focus"

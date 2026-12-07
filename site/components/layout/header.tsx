@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Activity, Brain, CheckCircle2, Flame, LayoutGrid, Search } from "lucide-react";
+import { Activity, Brain, CheckCircle2, Compass, Flame, LayoutGrid, Search } from "lucide-react";
 
 import { TOTAL_CATALOG_LESSONS } from "@/lib/catalog-index";
 import { useFlashcardsStore } from "@/lib/flashcards-sm2";
@@ -125,6 +125,20 @@ export function Header() {
               Ctrl K
             </kbd>
           </button>
+
+          <Link
+            href="/explorar/"
+            aria-current={pathname?.startsWith("/explorar") ? "page" : undefined}
+            title="Explorar: 1 conceito em 30 segundos (estudo passivo)"
+            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3 ${
+              pathname?.startsWith("/explorar")
+                ? "border-humanas/50 bg-humanas/15 text-[#C4B5FD]"
+                : "border-line-strong bg-surface/80 text-text-soft hover:border-line-ui hover:bg-surface-2 hover:text-text"
+            }`}
+          >
+            <Compass aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-humanas" />
+            <span className="hidden md:inline">Explorar</span>
+          </Link>
 
           <Link
             href="/revisao/"

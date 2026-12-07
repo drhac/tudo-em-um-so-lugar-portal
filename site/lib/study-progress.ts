@@ -39,6 +39,7 @@ export type StudyXpState = {
   checkpointsDone: string[];
   visualsExplored: string[];
   completedXpLessons: string[];
+  exploreSeenIds: string[];
   dailyGoalCelebratedDate: string;
 };
 
@@ -160,6 +161,7 @@ function defaultXpState(): StudyXpState {
     checkpointsDone: [],
     visualsExplored: [],
     completedXpLessons: [],
+    exploreSeenIds: [],
     dailyGoalCelebratedDate: "",
   };
 }
@@ -286,6 +288,9 @@ export function readXpState(): StudyXpState {
         : [],
       completedXpLessons: Array.isArray(parsed?.completedXpLessons)
         ? parsed.completedXpLessons.filter((x): x is string => typeof x === "string")
+        : [],
+      exploreSeenIds: Array.isArray(parsed?.exploreSeenIds)
+        ? parsed.exploreSeenIds.filter((x): x is string => typeof x === "string")
         : [],
       dailyGoalCelebratedDate:
         typeof parsed?.dailyGoalCelebratedDate === "string" ? parsed.dailyGoalCelebratedDate : "",
@@ -551,6 +556,26 @@ export function recordVisualExplored(visualKey: string): {
   awardXpInternal(xpGained, (draft) => ({
     ...draft,
     visualsExplored: [...draft.visualsExplored, visualKey].slice(-300),
+  }));
+  window.dispatchEvent(new CustomEvent(EVENT_NAME));
+  return { xpGained, alreadyDone: false };
+}
+
+export function recordExploreCardSeen(cardId: string): {
+  xpGained: number;
+  alreadyDone: boolean;
+} {
+  if (typeof window === "undefined" || !cardId) {
+    return { xpGained: 0, alreadyDone: true };
+  }
+  const current = readXpState();
+  if (current.exploreSeenIds.includes(cardId)) {
+    return { xpGained: 0, alreadyDone: true };
+  }
+  const xpGained = 5;
+  awardXpInternal(xpGained, (draft) => ({
+    ...draft,
+    exploreSeenIds: [...draft.exploreSeenIds, cardId].slice(-500),
   }));
   window.dispatchEvent(new CustomEvent(EVENT_NAME));
   return { xpGained, alreadyDone: false };
