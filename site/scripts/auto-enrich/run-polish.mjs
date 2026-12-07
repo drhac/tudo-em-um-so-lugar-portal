@@ -707,7 +707,7 @@ async function executeGapsForLesson({
     `Quantidade atual de páginas: ${lesson.pages.length} (${target.totalChars} caracteres)`,
     ``,
     `INVENTÁRIO COMPLETO DO QUE JÁ EXISTE NESTA AULA (NÃO REPITA ESTES TÓPICOS):`,
-    inventory.slice(0, 7500),
+    String(inventory?.compactText || "").slice(0, 7500),
     ``,
     `TAREFA:`,
     mcpDirective,

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T03:41:46.168Z",
+  "generatedAt": "2026-12-07T03:53:26.392Z",
   "summary": {
-    "generatedAt": "2026-12-07T03:41:46.168Z",
+    "generatedAt": "2026-12-07T03:53:26.392Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
     "covered": 510,
@@ -9,6 +9,158 @@
     "missing": 19,
     "coveragePct": 93
   },
+  "disciplines": [
+    {
+      "subjectSlug": "geografia",
+      "subjectName": "Geografia",
+      "areaId": "humanas",
+      "totalTopics": 65,
+      "covered": 54,
+      "shallow": 3,
+      "missing": 8,
+      "coveragePct": 83
+    },
+    {
+      "subjectSlug": "historia",
+      "subjectName": "História",
+      "areaId": "humanas",
+      "totalTopics": 66,
+      "covered": 65,
+      "shallow": 1,
+      "missing": 0,
+      "coveragePct": 98
+    },
+    {
+      "subjectSlug": "sociologia",
+      "subjectName": "Sociologia",
+      "areaId": "humanas",
+      "totalTopics": 28,
+      "covered": 27,
+      "shallow": 0,
+      "missing": 1,
+      "coveragePct": 96
+    },
+    {
+      "subjectSlug": "filosofia",
+      "subjectName": "Filosofia",
+      "areaId": "humanas",
+      "totalTopics": 29,
+      "covered": 28,
+      "shallow": 1,
+      "missing": 0,
+      "coveragePct": 97
+    },
+    {
+      "subjectSlug": "portugues",
+      "subjectName": "Português",
+      "areaId": "outros",
+      "totalTopics": 27,
+      "covered": 27,
+      "shallow": 0,
+      "missing": 0,
+      "coveragePct": 100
+    },
+    {
+      "subjectSlug": "literatura",
+      "subjectName": "Literatura",
+      "areaId": "outros",
+      "totalTopics": 24,
+      "covered": 24,
+      "shallow": 0,
+      "missing": 0,
+      "coveragePct": 100
+    },
+    {
+      "subjectSlug": "redacao",
+      "subjectName": "Redação",
+      "areaId": "outros",
+      "totalTopics": 18,
+      "covered": 18,
+      "shallow": 0,
+      "missing": 0,
+      "coveragePct": 100
+    },
+    {
+      "subjectSlug": "artes",
+      "subjectName": "Artes",
+      "areaId": "outros",
+      "totalTopics": 15,
+      "covered": 14,
+      "shallow": 0,
+      "missing": 1,
+      "coveragePct": 93
+    },
+    {
+      "subjectSlug": "educacao-fisica",
+      "subjectName": "Educação Física",
+      "areaId": "outros",
+      "totalTopics": 14,
+      "covered": 14,
+      "shallow": 0,
+      "missing": 0,
+      "coveragePct": 100
+    },
+    {
+      "subjectSlug": "biologia",
+      "subjectName": "Biologia",
+      "areaId": "naturezas",
+      "totalTopics": 80,
+      "covered": 74,
+      "shallow": 5,
+      "missing": 1,
+      "coveragePct": 93
+    },
+    {
+      "subjectSlug": "quimica",
+      "subjectName": "Química",
+      "areaId": "naturezas",
+      "totalTopics": 56,
+      "covered": 51,
+      "shallow": 3,
+      "missing": 2,
+      "coveragePct": 91
+    },
+    {
+      "subjectSlug": "fisica",
+      "subjectName": "Física",
+      "areaId": "naturezas",
+      "totalTopics": 52,
+      "covered": 48,
+      "shallow": 2,
+      "missing": 2,
+      "coveragePct": 92
+    },
+    {
+      "subjectSlug": "matematica",
+      "subjectName": "Matemática",
+      "areaId": "exatas",
+      "totalTopics": 32,
+      "covered": 27,
+      "shallow": 2,
+      "missing": 3,
+      "coveragePct": 84
+    },
+    {
+      "subjectSlug": "geometria",
+      "subjectName": "Geometria",
+      "areaId": "exatas",
+      "totalTopics": 26,
+      "covered": 25,
+      "shallow": 1,
+      "missing": 0,
+      "coveragePct": 96
+    },
+    {
+      "subjectSlug": "estatistica",
+      "subjectName": "Estatística",
+      "areaId": "exatas",
+      "totalTopics": 15,
+      "covered": 14,
+      "shallow": 0,
+      "missing": 1,
+      "coveragePct": 93
+    }
+  ],
   "lessonsWithGaps": 31,
   "queue": [
     {

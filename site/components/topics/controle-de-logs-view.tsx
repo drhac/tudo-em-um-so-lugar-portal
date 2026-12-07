@@ -3,16 +3,60 @@
 import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
 import {
+  AlertCircle,
   ArrowUpRight,
   BookOpen,
   Bot,
+  CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Cpu,
   FileCheck2,
   Layers,
+  Radar,
   Search,
   Sparkles,
+  Target,
   X,
 } from "lucide-react";
+
+export type CurriculumAuditDiscipline = {
+  subjectSlug: string;
+  subjectName: string;
+  areaId: "humanas" | "exatas" | "naturezas" | "outros";
+  totalTopics: number;
+  covered: number;
+  shallow: number;
+  missing: number;
+  coveragePct: number;
+};
+
+export type CurriculumGapQueueItem = {
+  key: string;
+  subjectSlug: string;
+  subject: string;
+  areaId: "humanas" | "exatas" | "naturezas" | "outros";
+  slug: string;
+  priorityScore: number;
+  missing: Array<{ id: string; label: string; priority: string; exams: string[] }>;
+  shallow: Array<{ id: string; label: string; priority: string; exams: string[] }>;
+};
+
+export type CurriculumAuditStatus = {
+  generatedAt: string;
+  summary: {
+    generatedAt: string;
+    totalDisciplines: number;
+    totalMicroTopics: number;
+    covered: number;
+    shallow: number;
+    missing: number;
+    coveragePct: number;
+  };
+  disciplines: CurriculumAuditDiscipline[];
+  lessonsWithGaps: number;
+  queue: CurriculumGapQueueItem[];
+};
 
 export type LogEntry = {
   id: string;
@@ -114,12 +158,15 @@ function formatStandardCharDelta(delta: number): string {
 export function ControleDeLogsView({
   entries,
   totalTarget,
+  auditStatus,
 }: {
   entries: LogEntry[];
   totalTarget: number;
+  auditStatus?: CurriculumAuditStatus;
 }): ReactNode {
   const [activeFilter, setActiveFilter] = useState<PhaseFilter>("all");
   const [searchQuery, setSearchQuery] = useState("");
+  const [queueExpanded, setQueueExpanded] = useState(false);
 
   const {
     phase1Entries,
@@ -129,6 +176,7 @@ export function ControleDeLogsView({
     totalPhase3Lessons,
     pctPhase3,
     totalPhase4Lessons,
+    totalPhase3BTarget,
     pctPhase4,
     totalPhase3Flashcards,
     totalPhase3Pages,
@@ -164,10 +212,12 @@ export function ControleDeLogsView({
         ? Math.min(100, Math.round((lessonsCount / totalTarget) * 100))
         : 0;
     const gapsCount = p4Hrefs.size;
+    const remainingMcpLessons = auditStatus?.lessonsWithGaps ?? 0;
+    const phase3BTotal = Math.max(gapsCount + remainingMcpLessons, gapsCount);
     const pctGaps =
-      totalTarget > 0
-        ? Math.min(100, Math.round((gapsCount / totalTarget) * 100))
-        : 0;
+      phase3BTotal > 0
+        ? Math.min(100, Math.round((gapsCount / phase3BTotal) * 100))
+        : 100;
 
     return {
       phase1Entries: p1,
@@ -177,11 +227,12 @@ export function ControleDeLogsView({
       totalPhase3Lessons: lessonsCount,
       pctPhase3: pct,
       totalPhase4Lessons: gapsCount,
+      totalPhase3BTarget: phase3BTotal,
       pctPhase4: pctGaps,
       totalPhase3Flashcards: flashcards,
       totalPhase3Pages: pages,
     };
-  }, [entries, totalTarget]);
+  }, [entries, totalTarget, auditStatus]);
 
   const filteredEntries = useMemo(() => {
     const baseList =
@@ -353,10 +404,10 @@ export function ControleDeLogsView({
             </div>
           </div>
 
-          {/* Card 2: Nemotron 2 (Fase 3B · Caçador de Lacunas) */}
+          {/* Card 2: Nemotron 2 (Fase 3B · Caçador de Lacunas MCP) */}
           <div className="rounded-xl border border-outros/35 bg-surface-2/85 p-4 shadow-hair">
             <div className="flex items-center justify-between gap-2 text-xs text-text-muted">
-              <span>Nemotron 2 · Lacunas (3B)</span>
+              <span>Fase 3B · Lacunas MCP</span>
               <span className="rounded-full border border-outros/40 bg-outros/15 px-2 py-0.5 font-mono text-[11px] font-semibold tabular-nums text-[#FDE68A]">
                 {pctPhase4}%
               </span>
@@ -364,12 +415,12 @@ export function ControleDeLogsView({
             <p className="mt-2 font-display text-2xl font-semibold tabular-nums text-[#FDE68A]">
               {totalPhase4Lessons.toLocaleString("pt-BR")}{" "}
               <span className="text-sm font-normal text-text-muted">
-                / {totalTarget.toLocaleString("pt-BR")}
+                / {totalPhase3BTarget.toLocaleString("pt-BR")} aulas
               </span>
             </p>
             <div
               role="progressbar"
-              aria-label="Progresso da Fase 3B (Caçador de Lacunas)"
+              aria-label="Progresso da Fase 3B (Caçador de Lacunas MCP)"
               aria-valuenow={pctPhase4}
               aria-valuemin={0}
               aria-valuemax={100}
@@ -382,6 +433,11 @@ export function ControleDeLogsView({
                 }}
               />
             </div>
+            <p className="mt-1.5 text-[11px] text-text-muted">
+              {auditStatus && auditStatus.lessonsWithGaps > 0
+                ? `${auditStatus.lessonsWithGaps} aulas na fila prioritária (3B → 3A)`
+                : "Fila cirúrgica do MCP 100% zerada ✓"}
+            </p>
           </div>
 
           {/* Card 3: Flashcards curados */}
@@ -421,6 +477,235 @@ export function ControleDeLogsView({
           </div>
         </div>
       </section>
+
+      {/* Radar Curricular MCP — Progresso da Fase 3B por Matéria */}
+      {auditStatus && auditStatus.disciplines.length > 0 ? (
+        <section
+          aria-labelledby="radar-mcp-titulo"
+          className="mt-8 rounded-2xl border border-outros/35 bg-surface p-5 shadow-card sm:p-6"
+        >
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
+            <div>
+              <div className="inline-flex items-center gap-2 rounded-full border border-outros/40 bg-outros/15 px-3 py-1 text-xs font-semibold text-[#FDE68A]">
+                <Radar size={13} aria-hidden="true" className="text-outros" />
+                Radar Curricular MCP · Fase 3B (BNCC · ENEM · UFPR · UEM · FUVEST)
+              </div>
+              <h2
+                id="radar-mcp-titulo"
+                className="mt-3 font-display text-h2 text-text"
+              >
+                Cobertura de Microassuntos &amp; Fila Cirúrgica de Lacunas
+              </h2>
+              <p className="mt-1.5 max-w-[46rem] text-sm leading-relaxed text-text-soft">
+                Auditoria automática dos{" "}
+                <strong className="text-text">
+                  {auditStatus.summary.totalMicroTopics.toLocaleString("pt-BR")} microassuntos
+                </strong>{" "}
+                canônicos do Ensino Médio e vestibulares. Os 2 Nemotrons fecham primeiro as{" "}
+                <strong className="text-[#FDE68A]">
+                  {auditStatus.lessonsWithGaps}{" "}
+                  {auditStatus.lessonsWithGaps === 1 ? "aula restante" : "aulas restantes"}
+                </strong>{" "}
+                com lacunas e, ao zerar, retomam automaticamente a revisão + flashcards (Fase 3A).
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2 self-start rounded-xl border border-line-strong bg-surface-2 px-3.5 py-2.5 text-xs">
+              <span className="font-display text-xl font-semibold tabular-nums text-[#A7F3D0]">
+                {auditStatus.summary.coveragePct}%
+              </span>
+              <div className="leading-tight">
+                <div className="font-semibold text-text">
+                  {auditStatus.summary.covered} / {auditStatus.summary.totalMicroTopics} cobertos
+                </div>
+                <div className="text-[11px] text-text-muted">
+                  {auditStatus.summary.shallow} rasos · {auditStatus.summary.missing} ausentes
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Barra global de cobertura MCP */}
+          <div className="mt-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-text-muted">
+              <span>Progresso global de completude curricular (meta: 100%)</span>
+              <span className="font-mono text-[11px]">
+                Última varredura MCP: {formatPtBrDate(auditStatus.generatedAt)} (BRT)
+              </span>
+            </div>
+            <div
+              role="progressbar"
+              aria-label="Cobertura global de microassuntos do Ensino Médio e vestibulares"
+              aria-valuenow={auditStatus.summary.coveragePct}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              className="mt-2 flex h-2.5 w-full overflow-hidden rounded-full bg-surface-3"
+            >
+              <div
+                className="h-full bg-naturezas transition-[width] duration-hero ease-out-expo"
+                style={{ width: `${auditStatus.summary.coveragePct}%` }}
+              />
+              {auditStatus.summary.shallow > 0 ? (
+                <div
+                  className="h-full bg-outros/80"
+                  style={{
+                    width: `${Math.round(
+                      (auditStatus.summary.shallow /
+                        Math.max(1, auditStatus.summary.totalMicroTopics)) *
+                        100,
+                    )}%`,
+                  }}
+                />
+              ) : null}
+            </div>
+          </div>
+
+          {/* Grade das 15 matérias */}
+          <div className="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+            {[...auditStatus.disciplines]
+              .sort((a, b) => a.coveragePct - b.coveragePct || a.subjectName.localeCompare(b.subjectName, "pt-BR"))
+              .map((disc) => {
+                const isFull = disc.coveragePct >= 100;
+                const isLow = disc.coveragePct < 90;
+                return (
+                  <div
+                    key={disc.subjectSlug}
+                    className={`rounded-xl border p-3.5 transition-colors ${
+                      isFull
+                        ? "border-naturezas/35 bg-naturezas/[0.06]"
+                        : isLow
+                          ? "border-outros/40 bg-outros/[0.06]"
+                          : "border-line bg-surface-2/80"
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex min-w-0 items-center gap-2">
+                        <span
+                          aria-hidden="true"
+                          className={`h-2 w-2 shrink-0 rounded-full ${AREA_DOT[disc.areaId] ?? "bg-focus"}`}
+                        />
+                        <span className="truncate text-sm font-semibold text-text">
+                          {disc.subjectName}
+                        </span>
+                      </div>
+                      <span
+                        className={`rounded-full px-2 py-0.5 font-mono text-[11px] font-semibold tabular-nums ${
+                          isFull
+                            ? "bg-naturezas/20 text-[#A7F3D0]"
+                            : isLow
+                              ? "bg-outros/20 text-[#FDE68A]"
+                              : "bg-surface-3 text-[#BAE6FD]"
+                        }`}
+                      >
+                        {disc.coveragePct}%
+                      </span>
+                    </div>
+
+                    <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-surface-3">
+                      <div
+                        className={`h-full rounded-full ${
+                          isFull ? "bg-naturezas" : isLow ? "bg-outros" : "bg-exatas"
+                        }`}
+                        style={{ width: `${disc.coveragePct}%` }}
+                      />
+                    </div>
+
+                    <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] tabular-nums text-text-muted">
+                      <span className="inline-flex items-center gap-1 text-[#A7F3D0]">
+                        <CheckCircle2 size={11} aria-hidden="true" />
+                        {disc.covered}/{disc.totalTopics}
+                      </span>
+                      {disc.shallow > 0 ? (
+                        <span className="text-[#FDE68A]">{disc.shallow} rasos</span>
+                      ) : null}
+                      {disc.missing > 0 ? (
+                        <span className="inline-flex items-center gap-1 text-[#FCA5A5]">
+                          <AlertCircle size={11} aria-hidden="true" />
+                          {disc.missing} ausentes
+                        </span>
+                      ) : null}
+                      {isFull ? <span className="text-[#A7F3D0]">100% fechado ✓</span> : null}
+                    </div>
+                  </div>
+                );
+              })}
+          </div>
+
+          {/* Fila cirúrgica recolhível */}
+          {auditStatus.queue.length > 0 ? (
+            <div className="mt-5 rounded-xl border border-line bg-surface-2/75">
+              <button
+                type="button"
+                onClick={() => setQueueExpanded((prev) => !prev)}
+                aria-expanded={queueExpanded}
+                className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left text-xs font-semibold text-text transition-colors hover:bg-surface-2 focus-visible:outline-none focus-visible:shadow-focus"
+              >
+                <span className="inline-flex items-center gap-2">
+                  <Target size={14} aria-hidden="true" className="text-outros" />
+                  Ver fila cirúrgica da Fase 3B ({auditStatus.queue.length} aulas priorizadas pelo MCP)
+                </span>
+                {queueExpanded ? (
+                  <ChevronUp size={15} aria-hidden="true" className="text-text-muted" />
+                ) : (
+                  <ChevronDown size={15} aria-hidden="true" className="text-text-muted" />
+                )}
+              </button>
+
+              {queueExpanded ? (
+                <ol className="divide-y divide-line border-t border-line px-4 py-2">
+                  {auditStatus.queue.slice(0, 15).map((qItem, idx) => (
+                    <li key={qItem.key} className="py-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex flex-wrap items-center gap-2 text-xs">
+                          <span className="font-mono text-[11px] text-text-muted">#{idx + 1}</span>
+                          <span className="font-semibold text-text">{qItem.subject}</span>
+                          <Link
+                            href={`/${qItem.areaId}/${qItem.subjectSlug}/${qItem.slug}/`}
+                            className="inline-flex items-center gap-1 font-medium text-[#FDE68A] underline decoration-outros/40 underline-offset-2 hover:text-text"
+                          >
+                            {qItem.slug}
+                            <ArrowUpRight size={12} aria-hidden="true" />
+                          </Link>
+                        </div>
+                        <div className="flex items-center gap-1.5 text-[11px] tabular-nums">
+                          {qItem.missing.length > 0 ? (
+                            <span className="rounded-full border border-danger/40 bg-danger/12 px-2 py-0.5 text-[#FCA5A5]">
+                              {qItem.missing.length} ausente{qItem.missing.length > 1 ? "s" : ""}
+                            </span>
+                          ) : null}
+                          {qItem.shallow.length > 0 ? (
+                            <span className="rounded-full border border-outros/40 bg-outros/12 px-2 py-0.5 text-[#FDE68A]">
+                              {qItem.shallow.length} raso{qItem.shallow.length > 1 ? "s" : ""}
+                            </span>
+                          ) : null}
+                        </div>
+                      </div>
+                      <ul className="mt-1.5 flex flex-wrap gap-1.5">
+                        {qItem.missing.map((m) => (
+                          <li
+                            key={m.id}
+                            className="rounded-md border border-danger/30 bg-danger/10 px-2 py-0.5 text-[11px] text-[#FCA5A5]"
+                          >
+                            Ausente: {m.label}
+                          </li>
+                        ))}
+                        {qItem.shallow.map((s) => (
+                          <li
+                            key={s.id}
+                            className="rounded-md border border-outros/30 bg-outros/10 px-2 py-0.5 text-[11px] text-[#FDE68A]"
+                          >
+                            Raso: {s.label}
+                          </li>
+                        ))}
+                      </ul>
+                    </li>
+                  ))}
+                </ol>
+              ) : null}
+            </div>
+          ) : null}
+        </section>
+      ) : null}
 
       {/* Histórico cronológico com filtros interativos */}
       <section aria-labelledby="historico-titulo" className="mt-8">

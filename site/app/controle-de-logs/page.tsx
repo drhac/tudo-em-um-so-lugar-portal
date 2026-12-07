@@ -14,9 +14,11 @@ import {
 
 import {
   ControleDeLogsView,
+  type CurriculumAuditStatus,
   type LogEntry,
 } from "@/components/topics/controle-de-logs-view";
 import logsData from "@/lib/auto-enrich-logs.json";
+import auditStatusData from "@/lib/curriculum-audit-status.json";
 
 function formatPtBrDate(iso: string | null): string {
   if (!iso) return "Aguardando próxima execução";
@@ -252,7 +254,11 @@ export default function ControleDeLogsPage(): ReactNode {
         </section>
 
         {/* Fase 3A Spotlight + Filtros Interativos + Histórico */}
-        <ControleDeLogsView entries={entries} totalTarget={totalTarget} />
+        <ControleDeLogsView
+          entries={entries}
+          totalTarget={totalTarget}
+          auditStatus={auditStatusData as unknown as CurriculumAuditStatus}
+        />
 
         <div className="mt-10 border-t border-line pt-8">
           <Link

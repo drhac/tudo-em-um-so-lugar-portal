@@ -31,6 +31,12 @@ export const GAPS_QUEUE_FILE = path.join(
   "auto-enrich",
   "curriculum-gaps.json",
 );
+export const SITE_AUDIT_STATUS_FILE = path.join(
+  REPO_ROOT,
+  "site",
+  "lib",
+  "curriculum-audit-status.json",
+);
 
 export function normalizeText(value) {
   return String(value || "")
@@ -385,9 +391,21 @@ export function buildSurgicalGapsQueue(auditResult) {
       a.key.localeCompare(b.key),
   );
 
+  const disciplinesSummary = auditResult.disciplines.map((d) => ({
+    subjectSlug: d.subjectSlug,
+    subjectName: d.subjectName,
+    areaId: d.areaId,
+    totalTopics: d.totalTopics,
+    covered: d.covered,
+    shallow: d.shallow,
+    missing: d.missing,
+    coveragePct: d.coveragePct,
+  }));
+
   return {
     generatedAt: auditResult.summary.generatedAt,
     summary: auditResult.summary,
+    disciplines: disciplinesSummary,
     lessonsWithGaps: queue.length,
     queue,
   };
@@ -396,9 +414,12 @@ export function buildSurgicalGapsQueue(auditResult) {
 export function exportGapsQueueFile() {
   const audit = auditAllDisciplines();
   const payload = buildSurgicalGapsQueue(audit);
+  const serialized = `${JSON.stringify(payload, null, 2)}\n`;
   fs.mkdirSync(path.dirname(GAPS_QUEUE_FILE), { recursive: true });
-  fs.writeFileSync(GAPS_QUEUE_FILE, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
-  return { filePath: GAPS_QUEUE_FILE, ...payload };
+  fs.writeFileSync(GAPS_QUEUE_FILE, serialized, "utf8");
+  fs.mkdirSync(path.dirname(SITE_AUDIT_STATUS_FILE), { recursive: true });
+  fs.writeFileSync(SITE_AUDIT_STATUS_FILE, serialized, "utf8");
+  return { filePath: GAPS_QUEUE_FILE, siteStatusPath: SITE_AUDIT_STATUS_FILE, ...payload };
 }
 
 export function findTermAcrossPortal(query, subjectFilter) {

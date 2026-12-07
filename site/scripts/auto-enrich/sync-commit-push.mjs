@@ -14,7 +14,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync, execSync } from "node:child_process";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..", "..", "..");
@@ -22,6 +22,9 @@ const STATE_REL = "site/scripts/auto-enrich/state.json";
 const POLISH_STATE_REL = "site/scripts/auto-enrich/polish-state.json";
 const FLASHCARDS_REL = "site/lib/flashcards-data.json";
 const LOGS_REL = "site/lib/auto-enrich-logs.json";
+const GAPS_REL = "site/scripts/auto-enrich/curriculum-gaps.json";
+const AUDIT_STATUS_REL = "site/lib/curriculum-audit-status.json";
+const MCP_ENGINE_ABS = path.join(REPO_ROOT, "mcp", "curriculum-audit-mcp", "engine.mjs");
 const TOPIC_RE = /^site\/lib\/topics\/[^/]+-content\/[^/]+\.ts$/;
 
 function runGit(args, opts = {}) {
@@ -137,6 +140,17 @@ async function main() {
       for (const [rel, content] of topicContents.entries()) {
         fs.writeFileSync(path.join(REPO_ROOT, rel), content, "utf8");
         toStage.push(rel);
+      }
+
+      // Recalcula o placar do Radar Curricular MCP após aplicar os .ts para manter /controle-de-logs/ sempre atualizado!
+      if (topicContents.size > 0 && fs.existsSync(MCP_ENGINE_ABS)) {
+        try {
+          const mcpEngine = await import(pathToFileURL(MCP_ENGINE_ABS).href);
+          mcpEngine.exportGapsQueueFile();
+          toStage.push(GAPS_REL, AUDIT_STATUS_REL);
+        } catch (auditErr) {
+          console.warn(`[sync-push] Aviso ao recalcular curriculum-audit-status.json: ${auditErr.message}`);
+        }
       }
 
       if (Object.keys(deltaEnriched).length > 0 || Object.keys(deltaPhase2).length > 0) {
