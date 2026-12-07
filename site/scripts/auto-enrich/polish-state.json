@@ -1439,9 +1439,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T21:39:58.803Z"
+    },
+    "history-content/independencias-da-america": {
+      "subject": "História",
+      "slug": "independencias-da-america",
+      "deckKey": "humanas/historia/independencias-da-america",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 15,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T21:54:50.702Z"
+    },
+    "portuguese-content/concordancia-e-regencia": {
+      "subject": "Português",
+      "slug": "concordancia-e-regencia",
+      "deckKey": "outros/portugues/concordancia-e-regencia",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 507,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T21:55:15.816Z"
     }
   },
-  "lastRunAt": "2026-12-07T21:39:58.803Z",
+  "lastRunAt": "2026-12-07T21:55:15.816Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

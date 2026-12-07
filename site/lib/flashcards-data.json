@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:39:58.803Z",
+  "updatedAt": "2026-12-07T21:55:15.816Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7038,6 +7038,124 @@
           "front": "Como se pontua aposto explicativo e vocativo?",
           "back": "Isolam-se obrigatoriamente por vírgulas (ou travessão/parênteses). Exemplo: Machado de Assis, escritor brasileiro, nasceu no Rio. Alunos, revisem o enunciado.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/independencias-da-america": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "independencias-da-america",
+      "updatedAt": "2026-12-07T21:54:50.702Z",
+      "cards": [
+        {
+          "front": "Qual foi o único caso de independência na América decorrente de revolta de escravizados?",
+          "back": "A Revolução Haitiana (1791-1804), liderada por Toussaint Louverture e Jean-Jacques Dessalines, que proclamou a independência em 1º de janeiro de 1804.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual princípio jurídico justificou a formação de juntas governativas americanas após 1808?",
+          "back": "O princípio de retroversão da soberania, segundo o qual, na ausência do rei legítimo, a soberania retornava ao povo, permitindo que as juntas governassem em nome de Fernando VII.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual evento em 1808 rompeu a cadeia de obediência entre a Espanha e suas colônias americanas?",
+          "back": "As Abdicações de Bayonne, quando Carlos IV e Fernando VII abdicaram em favor de Napoleão, que instalou José Bonaparte no trono espanhol.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o impacto da supressão da Constituição de 1812 por Fernando VII em 1814?",
+          "back": "Eliminou o canal institucional de integração das cortes americanas ao império, intensificando o conflito entre patriotas e realistas e acelerando as guerras de independência.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que Cuba e Porto Rico não se independizaram no início do século XIX como as demais colônias espanholas?",
+          "back": "Pelos voluntarios, leais à Espanha, e pelo medo da revolta escrava, que tornaram as elites locais mais propensas a permanecer sob o domínio colonial até 1898.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o resultado da Guerra Hispano-Americana de 1898 para o império colonial espanhol?",
+          "back": "O fim do império colonial espanhol na América, com a perda de Cuba, Porto Rico, Guam e Filipinas para os Estados Unidos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a principal diferença entre a independência do Brasil e das colônias hispano-americanas?",
+          "back": "O Brasil tornou-se uma monarquia independente sob D. Pedro I em 1822, enquanto as colônias hispano-americanas formaram repúblicas após guerras prolongadas entre 1809 e 1825.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o papel da Expedición Pacificadora de Pablo Morillo no processo de independência?",
+          "back": "Foi a tentativa realista de reconquista das colônias americanas, liderada por Morillo, que inicialmente restaurou o domínio espanhol, mas foi revertida pelas campanhas de Bolívar e San Martín.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que a independência americana não resultou necessariamente em igualdade social?",
+          "back": "Porque a escravidão, a concentração fundiária e a exclusão política de mulheres, indígenas e negros persistiram em diferentes graus nos novos Estados independentes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o destino de Santo Domingo após a Independência da Espanha Boba em 1821?",
+          "back": "Foi ocupada pelo Haiti em 1822, permanecendo sob domínio haitiano até 1844, quando recuperou a independência como República Dominicana.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/portugues/concordancia-e-regencia": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "concordancia-e-regencia",
+      "updatedAt": "2026-12-07T21:55:15.816Z",
+      "cards": [
+        {
+          "front": "Em \"Seguem anexas as cópias\", por que \"anexas\" concorda com \"cópias\" e não permanece invariável?",
+          "back": "\"Anexo\" é adjetivo e varia em gênero e número com o substantivo ao qual se refere. A locução \"em anexo\" é invariável, mas o adjetivo isolado concorda: cópias femininas plural exigem anexas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a forma correta do verbo impessoal haver em \"Havia várias propostas\" e por que não \"haviam\"?",
+          "back": "O verbo haver no sentido existencial é impessoal e permanece na terceira pessoa do singular, independentemente do número do sujeito posterior. Correto: Havia várias propostas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como se usa corretamente o verbo preferir com preposição e comparativo?",
+          "back": "Preferir é verbo transitivo direto e indireto que rege a preposição a: prefiro cinema a teatro. Não se usa mais nem do que na norma-padrão: incorreto prefiro mais cinema do que teatro.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença de regência entre assistir a um filme e assistir o paciente?",
+          "back": "Assistir a significa ver ou presenciar e é verbo transitivo indireto com a: assistimos ao filme. Assistir sem preposição significa prestar ajuda e é verbo transitivo direto: o médico assiste o paciente.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como concorda o adjetivo anteposto a vários substantivos na função de adjunto adnominal?",
+          "back": "Anteposto a vários substantivos como adjunto adnominal, o adjetivo concorda com o mais próximo: bela casa e jardins. Na função de predicativo, pode concordar com o mais próximo ou ir ao plural.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a regência correta de implicar no sentido de acarretar custos?",
+          "back": "Implicar no sentido de acarretar é verbo transitivo direto na norma culta e não exige preposição: a decisão implica custos. A construção implica em custos é evitada na norma-padrão.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a regência do verbo aspirar no sentido de almejar um cargo?",
+          "back": "Aspirar no sentido de almejar é verbo transitivo indireto e rege a preposição a: aspira ao cargo. No sentido de inalar, é verbo transitivo direto: aspirou o ar puro.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como se constrói o predicativo do sujeito com dois termos de natureza diferente?",
+          "back": "O predicativo pode concordar com cada termo separadamente ou adotar o plural, conforme a lógica semântica da oração, não apenas pela atração do termo mais próximo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a regência dos verbos obedecer e desobedecer na norma culta?",
+          "back": "Obedecer e desobedecer são verbos transitivos indiretos que regem a preposição a: obedeça às normas. Excepcionalmente admitem voz passiva: as normas foram obedecidas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como se usa meio e bastante como advérbios de modificação?",
+          "back": "Como advérbios modificando adjetivo, verbo ou advérbio, meio e bastante são invariáveis: ela está meio cansada; elas estão bastante felizes. Variam apenas quando exercem função adnominal.",
+          "tag": "Exceção"
         }
       ]
     }

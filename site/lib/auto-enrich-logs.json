@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T21:39:58.803Z",
+  "lastRunAt": "2026-12-07T21:55:15.816Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10538,6 +10538,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T21:39:58.803Z"
+    },
+    {
+      "id": "history-content/independencias-da-america-p3-2026-12-07T21:54:50.702Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "independencias-da-america",
+      "href": "/humanas/historia/independencias-da-america/",
+      "beforeChars": 38427,
+      "addedChars": 15,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T21:54:50.702Z"
+    },
+    {
+      "id": "portuguese-content/concordancia-e-regencia-p3-2026-12-07T21:55:15.816Z",
+      "phase": 3,
+      "subject": "Português",
+      "areaId": "outros",
+      "slug": "concordancia-e-regencia",
+      "href": "/outros/portugues/concordancia-e-regencia/",
+      "beforeChars": 45004,
+      "addedChars": 507,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T21:55:15.816Z"
     }
   ]
 }
