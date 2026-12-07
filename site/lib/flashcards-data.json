@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:25:03.650Z",
+  "updatedAt": "2026-12-07T14:40:18.345Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -3921,6 +3921,124 @@
           "front": "Qual a posição de Gil Vicente sobre o clero em suas peças?",
           "back": "Ataca a corrupção moral do clero, como o frade mundano, mas mantém visão cristã medieval de salvação e condenação, não sendo antirreligioso.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/geografia/industria-e-energia": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "industria-e-energia",
+      "updatedAt": "2026-12-07T14:37:19.474Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre indústria e industrialização segundo a aula?",
+          "back": "Indústria transforma matérias-primas em bens usando trabalho, energia, conhecimento e capital. Industrialização é processo mais amplo que reorganiza empregos, cidades, transportes, consumo e relações campo-cidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais fatores determinam a localização industrial?",
+          "back": "Matérias-primas, energia, mão de obra, mercado, infraestrutura, impostos, conhecimento e decisões políticas influenciam onde a indústria se instala.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o taylorismo na organização produtiva?",
+          "back": "O taylorismo buscou racionalizar tarefas e tempos de trabalho para aumentar a produtividade industrial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a principal vantagem do modal rodoviário no Brasil?",
+          "back": "Flexibilidade: permite sair da fábrica e entregar diretamente na loja ou residência do cliente, sem terminais intermediários.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o modal ferroviário é mais vantajoso para longas distâncias?",
+          "back": "É mais barato que o rodoviário para transportar grandes volumes por longas distâncias, especialmente minérios, grãos e produtos siderúrgicos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o modal mais utilizado no transporte de cargas no Brasil?",
+          "back": "O modal rodoviário é o mais utilizado no país, dependendo de caminhões e estradas pavimentadas ou não.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal desvantagem do transporte rodoviário para longas distâncias?",
+          "back": "É o mais caro para longas distâncias, depende do preço do diesel, sofre com acidentes, congestionamentos e emite muitos poluentes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza o fordismo na produção industrial?",
+          "back": "Associou produção padronizada em massa, linha de montagem e consumo ampliado, diferentemente do taylorismo que focava na racionalização de tarefas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a ideia central do toyotismo?",
+          "back": "Enfatizou flexibilidade, estoques reduzidos e produção conforme a demanda, adaptando-se melhor às variações do mercado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que não existe evolução linear entre modelos produtivos?",
+          "back": "Cada modelo não substitui completamente o anterior; cadeias atuais combinam taylorismo, fordismo, toyotismo e novas tecnologias de forma híbrida.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "outros/literatura/romantismo-brasileiro": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "romantismo-brasileiro",
+      "updatedAt": "2026-12-07T14:40:18.345Z",
+      "cards": [
+        {
+          "front": "Qual obra marca o início do Romantismo brasileiro e quem é seu autor?",
+          "back": "Suspiros Poéticos e Saudades, de Gonçalves de Magalhães, publicado em 1836, é considerado o marco inicial do Romantismo no Brasil.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual autor brasileiro é o principal representante do byronismo e do Ultra-Romantismo?",
+          "back": "Álvares de Azevedo é o principal expoente do byronismo brasileiro, com herói melancólico, pessimismo e subjetivismo exacerbado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal vertente do romance indianista de José de Alencar?",
+          "back": "O indianismo de Alencar idealiza o indígena como herói nacional e símbolo da identidade brasileira, em obras como O Guarani e Iracema.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que Memórias de um Sargento de Milícias é exceção ao romance romântico típico?",
+          "back": "Usa humor, anti-herói malandro e foco nas classes populares, fugindo da idealização burguesa e do sentimentalismo romântico.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o erro comum ao interpretar o indianismo romântico brasileiro?",
+          "back": "Achar que denuncia o genocídio indígena em perspectiva contemporânea; na verdade, é um mito fundador conciliatório que sublima a submissão indígena.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a crítica real de O demônio familiar e As vítimas algozes sobre a escravidão?",
+          "back": "Criticam a escravidão pelo temor de que ela corrompa a família branca senhorial, mantendo preconceitos oitocentistas, não sendo antirracistas modernos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a principal influência filosófica alemã no Romantismo brasileiro?",
+          "back": "A Naturphilosophie de Schelling e o organicismo, que veem a natureza como totalidade viva e interagem com o eu lírico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a função do folhetim na consolidação do romance romântico brasileiro?",
+          "back": "Publicados em capítulos nos jornais, formaram o primeiro público leitor urbano e favoreceram enredos lineares, suspense e linguagem acessível.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são as três gerações do Romantismo brasileiro e seus períodos?",
+          "back": "Primeira (1836-1850), Segunda (1850-1861) e Terceira ou Ultra-Romantismo (1861-1881).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal característica do eu lírico na poesia de Casimiro de Abreu e Fagundes Varela?",
+          "back": "Construção da primeira pessoa subjetiva, com sentimento exacerbado, nostalgia e natureza interagindo com o eu poético.",
+          "tag": "Conceito"
         }
       ]
     }

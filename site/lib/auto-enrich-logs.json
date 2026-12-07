@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T14:25:03.650Z",
+  "lastRunAt": "2026-12-07T14:40:18.345Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9637,6 +9637,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T14:25:03.650Z"
+    },
+    {
+      "id": "geography-content/industria-e-energia-p3-2026-12-07T14:37:19.474Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "industria-e-energia",
+      "href": "/humanas/geografia/industria-e-energia/",
+      "beforeChars": 13826,
+      "addedChars": -8,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T14:37:19.474Z"
+    },
+    {
+      "id": "literature-content/romantismo-brasileiro-p3-2026-12-07T14:40:18.345Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "romantismo-brasileiro",
+      "href": "/outros/literatura/romantismo-brasileiro/",
+      "beforeChars": 53804,
+      "addedChars": -63,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T14:40:18.345Z"
     }
   ]
 }
