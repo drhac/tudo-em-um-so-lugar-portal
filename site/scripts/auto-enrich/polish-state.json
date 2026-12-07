@@ -1319,9 +1319,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T20:25:05.338Z"
+    },
+    "history-content/guerra-fria": {
+      "subject": "História",
+      "slug": "guerra-fria",
+      "deckKey": "humanas/historia/guerra-fria",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1075,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T20:41:05.439Z"
+    },
+    "portuguese-content/generos-textuais": {
+      "subject": "Português",
+      "slug": "generos-textuais",
+      "deckKey": "outros/portugues/generos-textuais",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T20:39:47.190Z"
     }
   },
-  "lastRunAt": "2026-12-07T20:25:05.338Z",
+  "lastRunAt": "2026-12-07T20:39:47.190Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:25:05.338Z",
+  "updatedAt": "2026-12-07T20:39:47.190Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -6447,6 +6447,124 @@
         {
           "front": "Quais são os três níveis dos atos de fala?",
           "back": "Locucionário: emissão do enunciado com sentido. Ilocucionário: força performativa da fala (prometer, ordenar, afirmar). Perlocucionário: efeito produzido no ouvinte (convencer, assustar, persuadir).",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/guerra-fria": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "guerra-fria",
+      "updatedAt": "2026-12-07T20:41:05.439Z",
+      "cards": [
+        {
+          "front": "Qual a principal característica da Guerra Fria que a diferencia de uma guerra convencional entre superpotências?",
+          "back": "Ausência de confronto armado direto entre EUA e URSS, com disputa travada por proxies, corrida armamentista, espionagem e influência ideológica, evitando guerra direta pelo risco nuclear.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o objetivo estratégico do Plano Marshall e como a URSS respondeu à oferta de ajuda aos países do Leste Europeu?",
+          "back": "Reconstruir a Europa Ocidental e conter o comunismo; a URSS proibiu países satélites de aceitar a ajuda e criou o Comecon em 1949 para integrar economicamente o bloco socialista.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual aliança militar foi criada pelos EUA e aliados em 1949 e qual foi a resposta soviética em 1955?",
+          "back": "OTAN em 1949; a resposta soviética foi o Pacto de Varsóvia em 1955, reunindo a URSS e países do Leste Europeu sob sua liderança militar.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o desfecho da Guerra da Coreia (1950-1953) e por que a ONU pôde intervir militarmente ao lado da Coreia do Sul?",
+          "back": "Armistício em 1953 mantendo a divisão no paralelo 38; a URSS boicotava o Conselho de Segurança e não usou o veto, permitindo a resolução que autorizou a força da ONU.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o erro comum ao classificar conflitos em países recém-independentes como guerras por procuração da Guerra Fria?",
+          "back": "Assumir que toda guerra civil ou conflito local foi manipulada por EUA ou URSS; muitos tiveram causas, lideranças e dinâmicas locais próprias, sem vínculo direto com as superpotências.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o significado da ausência soviética no Conselho de Segurança da ONU durante o início da Guerra da Coreia?",
+          "back": "A URSS boicotava a ONU pela recusa em admitir a China Popular; sua ausência impediu o veto à Resolução 82, que autorizou a intervenção da ONU na Coreia.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais foram os principais instrumentos da distensão entre EUA e URSS no início dos anos 1970?",
+          "back": "SALT I (1972), SALT II (1979), Acordos de Helsinque (1975) e aproximação EUA-China em 1972, reduzindo tensões e controlando a corrida armamentista nuclear.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais políticas de Mikhail Gorbachev aceleraram o fim da União Soviética e em que ano ela foi dissolvida?",
+          "back": "Perestroika (reestruturação econômica) e glasnost (transparência política), iniciadas em 1985, levaram à dissolução da URSS em dezembro de 1991.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel da Conferência de Bandung (1955) e do Movimento dos Não Alinhados na Guerra Fria?",
+          "back": "Expressaram a busca por autonomia de países recém-independentes, rejeitando alinhamento automático com EUA ou URSS, embora a neutralidade plena fosse difícil de manter.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual evento simbolizou fisicamente a divisão da Alemanha e da Europa durante a Guerra Fria e em que ano foi erguido?",
+          "back": "O Muro de Berlim, erguido em 1961 pela RDA para impedir a fuga em massa de cidadãos do Leste para o Oeste, tornou-se símbolo da Cortina de Ferro.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/portugues/generos-textuais": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "generos-textuais",
+      "updatedAt": "2026-12-07T20:39:47.190Z",
+      "cards": [
+        {
+          "front": "Qual a diferença essencial entre tipo textual e gênero textual segundo Bakhtin?",
+          "back": "Tipo textual é construto teórico limitado definido por traços linguísticos internos. Gênero textual é realização sociocomunicativa concreta e inumerável, definida por propósito, esfera, suporte e interlocutores.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que um texto sem assinatura individual que critica corte de verbas universitárias é editorial e não artigo de opinião?",
+          "back": "Editorial é sem assinatura individual e representa a voz do veículo. Artigo de opinião é assinado e expressa posição pessoal do autor.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual sequência textual predomina em uma receita culinária e por quê?",
+          "back": "Injunção, porque usa imperativo ou infinitivo e etapas sequenciais para orientar a execução de ações pelo leitor.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é transposição didática em texto de divulgação científica?",
+          "back": "É a adaptação do saber especializado para o público leigo por meio de analogias, glosas de termos técnicos e vozes de pesquisadores, preservando o rigor factual.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre manifesto e abaixo-assinado?",
+          "back": "Manifesto é declaração pública programativa coletiva, frequentemente em 1ª pessoa do plural, que proclama princípios. Abaixo-assinado é lista de assinaturas que apoia uma reivindicação específica.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais marcas identificam gênero oral público escrito para falar, como discurso ou palestra?",
+          "back": "Vocativo de abertura, interpelações diretas à plateia, ancoragem dêitica no momento da fala, sintaxe de oralidade monitorada e peroração final mobilizadora.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é intergenericidade e por que gera casos-limite na classificação de gêneros?",
+          "back": "É a mistura de gêneros em um único texto. Gera casos-limite porque o texto não se encaixa exclusivamente em um gênero tradicional, exigindo análise do propósito dominante e esfera de circulação.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre gênero primário e gênero secundário?",
+          "back": "Gênero primário é de comunicação cotidiana e espontânea, como conversa. Gênero secundário é de esfera institucional e formal, como edital, petição inicial e artigo científico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual sequência predomina em notícia e em editorial, respectivamente?",
+          "back": "Notícia predomina narração e exposição. Editorial predomina argumentação, defendendo tese com provas e operadores argumentativos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o efeito vinculante de um contrato e de quem decorre?",
+          "back": "É a obrigação jurídica das partes de cumprir o pactuado. Decorre do princípio da força obrigatória dos contratos, com base na convergência de vontades.",
           "tag": "Conceito"
         }
       ]
