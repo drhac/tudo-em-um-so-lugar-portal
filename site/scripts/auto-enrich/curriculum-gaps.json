@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T16:56:26.919Z",
+  "generatedAt": "2026-12-07T17:03:57.818Z",
   "summary": {
-    "generatedAt": "2026-12-07T16:56:26.919Z",
+    "generatedAt": "2026-12-07T17:03:57.818Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 544,
-    "shallow": 1,
-    "missing": 2,
-    "coveragePct": 99
+    "covered": 547,
+    "shallow": 0,
+    "missing": 0,
+    "coveragePct": 100
   },
   "disciplines": [
     {
@@ -15,10 +15,10 @@
       "subjectName": "Geografia",
       "areaId": "humanas",
       "totalTopics": 65,
-      "covered": 63,
-      "shallow": 1,
-      "missing": 1,
-      "coveragePct": 97
+      "covered": 65,
+      "shallow": 0,
+      "missing": 0,
+      "coveragePct": 100
     },
     {
       "subjectSlug": "historia",
@@ -135,10 +135,10 @@
       "subjectName": "Matemática",
       "areaId": "exatas",
       "totalTopics": 32,
-      "covered": 31,
+      "covered": 32,
       "shallow": 0,
-      "missing": 1,
-      "coveragePct": 97
+      "missing": 0,
+      "coveragePct": 100
     },
     {
       "subjectSlug": "geometria",
@@ -161,101 +161,6 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 3,
-  "queue": [
-    {
-      "key": "geography-content/regioes-brasileiras",
-      "subjectSlug": "geografia",
-      "subject": "Geografia",
-      "areaId": "humanas",
-      "dir": "geography-content",
-      "slug": "regioes-brasileiras",
-      "targetFile": "site/lib/topics/geography-content/regioes-brasileiras.ts",
-      "missing": [
-        {
-          "id": "geo-regionalizacao-brasil",
-          "label": "Regionalizações do Brasil (IBGE, Pedro Pinchas Geiger e Milton Santos)",
-          "terms": [
-            "complexos regionais",
-            "Quatro Brasis",
-            "região concentrada"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "math-content/progressoes-aritmeticas",
-      "subjectSlug": "matematica",
-      "subject": "Matemática",
-      "areaId": "exatas",
-      "dir": "math-content",
-      "slug": "progressoes-aritmeticas",
-      "targetFile": "site/lib/topics/math-content/progressoes-aritmeticas.ts",
-      "missing": [
-        {
-          "id": "mat-pa-soma-dos-termos",
-          "label": "Soma dos Termos de uma Progressão Aritmética Finita",
-          "terms": [
-            "soma dos termos da pa",
-            "soma de gauss",
-            "soma da progressao aritmetica"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "geography-content/industria-e-energia",
-      "subjectSlug": "geografia",
-      "subject": "Geografia",
-      "areaId": "humanas",
-      "dir": "geography-content",
-      "slug": "industria-e-energia",
-      "targetFile": "site/lib/topics/geography-content/industria-e-energia.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "geo-modais-transporte",
-          "label": "Modais de Transporte e Logística no Brasil (Rodoviarismo vs Ferroviário/Hidroviário)",
-          "terms": [
-            "rodoviarismo",
-            "modais de transporte",
-            "intermodalidade"
-          ],
-          "priority": "media",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST"
-          ],
-          "occurrences": 2
-        }
-      ],
-      "priorityScore": 1
-    }
-  ]
+  "lessonsWithGaps": 0,
+  "queue": []
 }

@@ -1112,6 +1112,7 @@ export function LessonReader({
 
   const [page, setPage] = useState(0);
   const [highlightTerm, setHighlightTerm] = useState("");
+  const [highlightFading, setHighlightFading] = useState(false);
   const [highlightCount, setHighlightCount] = useState(0);
   const [activeHitIndex, setActiveHitIndex] = useState(0);
   const lessonBodyRef = useRef<HTMLDivElement>(null);
@@ -1254,12 +1255,46 @@ export function LessonReader({
 
   const clearHighlight = () => {
     setHighlightTerm("");
+    setHighlightFading(false);
     setHighlightCount(0);
     setActiveHitIndex(0);
-    const url = new URL(window.location.href);
-    url.searchParams.delete("q");
-    window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+    if (typeof window !== "undefined") {
+      const url = new URL(window.location.href);
+      if (url.searchParams.has("q")) {
+        url.searchParams.delete("q");
+        window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+      }
+    }
   };
+
+  // Remove automaticamente o grifo amarelo da pesquisa após ~5 segundos (com fade suave) para não poluir a leitura
+  useEffect(() => {
+    if (!highlightTerm) {
+      setHighlightFading(false);
+      return;
+    }
+    setHighlightFading(false);
+    const fadeTimer = window.setTimeout(() => {
+      setHighlightFading(true);
+    }, 4200);
+    const clearTimer = window.setTimeout(() => {
+      setHighlightTerm("");
+      setHighlightFading(false);
+      setHighlightCount(0);
+      setActiveHitIndex(0);
+      if (typeof window !== "undefined") {
+        const url = new URL(window.location.href);
+        if (url.searchParams.has("q")) {
+          url.searchParams.delete("q");
+          window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+        }
+      }
+    }, 5000);
+    return () => {
+      window.clearTimeout(fadeTimer);
+      window.clearTimeout(clearTimer);
+    };
+  }, [highlightTerm, activeHitIndex, page]);
 
   useEffect(() => {
     if (!destination || destination.page !== page) return;
@@ -1747,7 +1782,11 @@ export function LessonReader({
       ) : null}
 
       {isContinuous ? (
-        <div ref={lessonBodyRef} className="space-y-12">
+        <div
+          ref={lessonBodyRef}
+          data-search-fading={highlightFading ? "true" : undefined}
+          className="space-y-12"
+        >
           {pages.map((pageSource, idx) => (
             <div
               key={idx}
@@ -1787,7 +1826,12 @@ export function LessonReader({
         </div>
       ) : (
         <>
-          <div key={page} ref={lessonBodyRef} className="lesson-page-enter">
+          <div
+            key={page}
+            ref={lessonBodyRef}
+            data-search-fading={highlightFading ? "true" : undefined}
+            className="lesson-page-enter"
+          >
             <LessonText
               source={pages[page]}
               pageIndex={page}

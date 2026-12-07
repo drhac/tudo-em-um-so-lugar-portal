@@ -1,6 +1,8 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import type { ReactNode } from "react";
+
 import {
   ApoptosisPathwayInlineVisual,
   DnaHelixInlineVisual,
@@ -13,6 +15,9 @@ import {
   RnaTranscriptionInlineVisual,
   TranslationRibosomeInlineVisual,
 } from "./biology-inline-visuals";
+import type { BioStructId } from "./biology-micro-physio-visuals";
+import type { ZoologyPhylumId } from "./biology-zoology-visuals";
+import type { ChemStructId } from "./chemistry-complete-visuals";
 import {
   CarbonHybridizationInlineVisual,
   ChemicalIsomerismInlineVisual,
@@ -24,18 +29,21 @@ import {
   AtmosphereClimateInlineVisual,
   HistoryStructuresInlineVisual,
 } from "./geography-history-extra-visuals";
+import type { Scene3DId } from "./interactive-3d-viewer";
 import { LiterarySchoolsInlineVisual } from "./literature-art-inline-visuals";
 import {
   PhilosopherPortraitInlineVisual,
   PhilosophyDiagramsInlineVisual,
   type PhilosopherId,
 } from "./philosophy-inline-visuals";
+import type { PeVisualId } from "./physical-ed-inline-visuals";
 import {
   ElectromagneticSpectrumInlineVisual,
   OpticsMirrorsLensesInlineVisual,
   PeriodicTrendsInlineVisual,
   PhScaleInlineVisual,
 } from "./physics-chem-extra-visuals";
+import type { PhysStructId } from "./physics-complete-visuals";
 import {
   HeatEngineCarnotInlineVisual,
   MathFunctionsInlineVisual,
@@ -51,6 +59,43 @@ import {
   SociologistPortraitInlineVisual,
   type SociologistId,
 } from "./sociology-portraits";
+
+const visualSkeleton = () => (
+  <div
+    aria-hidden="true"
+    className="my-5 min-h-[220px] animate-pulse rounded-2xl border border-line bg-surface/60"
+  />
+);
+
+// Carregamento sob demanda via next/dynamic para manter o First Load JS leve mesmo com 146/146 aulas visuais!
+const ZoologyPhylumVisual = dynamic(
+  () => import("./biology-zoology-visuals").then((m) => m.ZoologyPhylumVisual),
+  { ssr: false, loading: visualSkeleton },
+);
+const BiologyMicroPhysioVisual = dynamic(
+  () => import("./biology-micro-physio-visuals").then((m) => m.BiologyMicroPhysioVisual),
+  { ssr: false, loading: visualSkeleton },
+);
+const PhysicalEdInlineVisual = dynamic(
+  () => import("./physical-ed-inline-visuals").then((m) => m.PhysicalEdInlineVisual),
+  { ssr: false, loading: visualSkeleton },
+);
+const ChemistryCompleteVisual = dynamic(
+  () => import("./chemistry-complete-visuals").then((m) => m.ChemistryCompleteVisual),
+  { ssr: false, loading: visualSkeleton },
+);
+const PhysicsCompleteVisual = dynamic(
+  () => import("./physics-complete-visuals").then((m) => m.PhysicsCompleteVisual),
+  { ssr: false, loading: visualSkeleton },
+);
+const Interactive3DLab = dynamic(
+  () => import("./interactive-3d-viewer").then((m) => m.Interactive3DLab),
+  { ssr: false, loading: visualSkeleton },
+);
+const HistoricalGeoArtPlate = dynamic(
+  () => import("./historical-geo-art-plates").then((m) => m.HistoricalGeoArtPlate),
+  { ssr: false, loading: visualSkeleton },
+);
 
 export type InlineVisualId =
   | "dna-helix"
@@ -114,7 +159,16 @@ export type InlineVisualId =
   | "ph-scale"
   | "periodic-trends"
   | `philosopher:${PhilosopherId}`
-  | `sociologist:${SociologistId}`;
+  | `sociologist:${SociologistId}`
+  | `zoology:${ZoologyPhylumId}`
+  | `bio-struct:${BioStructId}`
+  | `pe-visual:${PeVisualId}`
+  | `chem-struct:${ChemStructId}`
+  | `phys-struct:${PhysStructId}`
+  | `3d:${Scene3DId}`
+  | `history-plate:${string}`
+  | `geo-plate:${string}`
+  | `art-plate:${string}`;
 
 function normalizeMatchText(value: string): string {
   return value
@@ -123,22 +177,88 @@ function normalizeMatchText(value: string): string {
     .toLowerCase();
 }
 
+const DISTINCT_PREFIXES = [
+  "sociologist:",
+  "philosopher:",
+  "zoology:",
+  "bio-struct:",
+  "pe-visual:",
+  "chem-struct:",
+  "phys-struct:",
+  "3d:",
+  "history-plate:",
+  "geo-plate:",
+  "art-plate:",
+];
+
 function baseFamilyKey(id: InlineVisualId): string {
-  if (id.startsWith("sociologist:") || id.startsWith("philosopher:")) return id;
+  if (DISTINCT_PREFIXES.some((prefix) => id.startsWith(prefix))) return id;
   return id.split(":")[0];
 }
 
 const SKIP_HEADING_RE =
-  /\b(creditos|fontes|referencias|verifique se entendeu|questoes de vestibular|exercicios|pratique|quadro de formulas|quadro comparativo|quadro-resumo|obras relacionadas|curiosidades|resumo geral|exemplo resolvido|comparacao aplicada|historia da eletroquimica|conexao entre eletroquimica)\b/;
+  /\b(creditos|fontes|referencias|verifique se entendeu|questoes de vestibular|exercicios|pratique|quadro de formulas|quadro comparativo|quadro-resumo|obras relacionadas|curiosidades|resumo geral|resumo para revisao|exemplo resolvido|exemplos resolvidos|exemplos aplicados|comparacao aplicada|historia da eletroquimica|conexao entre eletroquimica|erros comuns|perfil de cobranca|armadilhas)\b/;
 
-/**
- * Seleciona uma ilustração interativa ESTRITAMENTE ligada ao tópico e à seção (## / ###),
- * sem falsos positivos fora de contexto (ex.: apoptose nunca puxa cloroplasto; 2ª lei da
- * termodinâmica nunca puxa plano inclinado; quantização de carga nunca puxa efeito fotoelétrico).
- *
- * Também direciona a sub-aba exata do laboratório (ex.: apenas mitocôndria ou apenas cloroplasto,
- * isomeria óptica vs. cis/trans, transporte passivo vs. ativo, fiordes vs. placas tectônicas).
- */
+// Mapeamentos diretos 1-para-1 para garantir 100% de cobertura limpa e sem poluição visual
+const BIO_TOPIC_DEFAULT: Record<string, BioStructId> = {
+  "protistas-e-fungos": "protistas-fungos",
+  "sistema-digestorio": "digestorio",
+  "circulatorio-e-respiratorio": "circulatorio",
+  "nervoso-e-endocrino": "nervoso",
+  "sistema-urinario-e-excretor": "urinario",
+  "imunologia-e-vacinas": "imunologia",
+  "reproducao-e-embriologia": "embriologia",
+  "ecossistemas-e-cadeias-alimentares": "cadeia-trofica",
+  "ciclos-biogeoquimicos": "ciclos-bio",
+  "relacoes-ecologicas": "relacoes-eco",
+  "dinamica-populacoes-sucessao-ecologica": "sucessao",
+  "sustentabilidade-e-impactos": "impactos",
+  "evolucao-e-selecao-natural": "evolucao",
+  "origem-da-vida-e-classificacao": "origem-vida",
+  "genetica-molecular-e-biotecnologia": "biotec",
+};
+
+const PE_TOPIC_DEFAULT: Record<string, PeVisualId> = {
+  "corpo-e-movimento": "musculos-planos",
+  "fisiologia-do-exercicio": "sarcomero-energia",
+  "capacidades-fisicas": "capacidades-alavancas",
+  "esportes-coletivos": "quadras-taticas",
+  "esportes-individuais": "biomecanica-gesto",
+  "ginasticas": "ginastica-equilibrio",
+  "lutas-e-artes-marciais": "lutas-alavanca",
+  "dancas-e-atividades-ritmicas": "ritmo-espaco",
+  "primeiros-socorros-e-prevencao": "rcp-socorros",
+  "saude-e-qualidade-de-vida": "postura-saude",
+  "jogos-e-brincadeiras": "jogos-cultura",
+  "corpo-genero-e-identidade": "corpo-identidade",
+  "esporte-e-midia": "esporte-midia",
+  "inclusao-e-adaptacao": "inclusao-adaptacao",
+};
+
+const CHEM_TOPIC_DEFAULT: Record<string, ChemStructId> = {
+  "materia-e-separacao-de-misturas": "separacao",
+  "ligacoes-quimicas": "ligacoes",
+  "reacoes-quimicas": "reacoes",
+  estequiometria: "estequiometria",
+  "cinetica-quimica": "cinetica",
+  termoquimica: "termoquimica",
+  "funcoes-organicas": "funcoes-organicas",
+  "reacoes-organicas": "reacoes-organicas",
+  "polimeros-e-bioquimica": "polimeros",
+  "quimica-ambiental": "ambiental",
+};
+
+const PHYS_TOPIC_DEFAULT: Record<string, PhysStructId> = {
+  "trabalho-e-energia": "energia",
+  "impulso-e-quantidade-de-movimento": "colisoes",
+  "estatica-e-hidrostatica": "hidrostatica",
+  gravitacao: "gravitacao",
+  "termometria-e-calor": "calor",
+  eletrostatica: "eletrostatica",
+  magnetismo: "magnetismo",
+  "fenomenos-luminosos": "luz-prisma",
+};
+
 export function matchContextualVisual({
   subjectSlug,
   topicSlug,
@@ -178,11 +298,43 @@ export function matchContextualVisual({
   };
 
   // =========================================================================
-  // BIOLOGIA
+  // BIOLOGIA (23/23 aulas cobertas — Zoologia evolutiva + Bactérias/Vírus + 3D + Fisiologia)
   // =========================================================================
   if (subjectSlug === "biologia") {
     if (checkHeading) {
-      // 1. Apoptose (morte celular programada) — ANTES de qualquer regra de mitocôndria!
+      // 0A. Zoologia Evolutiva: TODOS os 10 grupos sob "Classificações, grupos e aprofundamento técnico"!
+      if (topicSlug === "zoologia-animais") {
+        if (/poriferos?\b|porifera/.test(h)) return pick("zoology:poriferos");
+        if (/cnidarios?\b|cnidaria/.test(h)) return pick("zoology:cnidarios");
+        if (/platelmintos?\b|platyhelminthes/.test(h)) return pick("zoology:platelmintos");
+        if (/nematodeos?\b|nematelmintos?\b|nematoda/.test(h)) return pick("zoology:nematodeos");
+        if (/anelideos?\b|annelida/.test(h)) return pick("zoology:anelideos");
+        if (/moluscos?\b|mollusca/.test(h)) return pick("zoology:moluscos");
+        if (/artropodes?\b|arthropoda/.test(h)) return pick("zoology:artropodes");
+        if (/equinodermos?\b|echinodermata/.test(h)) return pick("zoology:equinodermos");
+        if (/subdivisoes\s+dos\s+vertebrados|vertebrados\s+mais\s+cobradas/.test(h)) {
+          return pick("zoology:vertebrados");
+        }
+        if (/cordados?\b|chordata/.test(h)) return pick("zoology:cordados");
+        if (/planos?\s+corporais|o\s+que\s+caracteriza\s+animais/.test(h)) {
+          return pick("zoology:vertebrados");
+        }
+      }
+
+      // 0B. Vírus, Bactérias e Arqueas (estrutura da bactéria + bacteriófago + Capsídeo 3D!)
+      if (topicSlug === "virus-bacterias-e-arqueas") {
+        if (/bacterias?\s+e\s+arqueas|bacterias:\s*grupos|morfologia\s+e\s+fisiologia/.test(h)) {
+          return pick("bio-struct:bacteria");
+        }
+        if (/virus:\s*material\s+genetico|virus\s+fagicos/.test(h)) {
+          return pick("bio-struct:virus");
+        }
+        if (/virus:\s*classificacao|sistema\s+de\s+baltimore|criterios\s+de\s+classificacao\s+viral/.test(h)) {
+          return pick("3d:virus-dna");
+        }
+      }
+
+      // 1. Apoptose (morte celular programada)
       if (
         ["bioquimica-celular", "celulas-e-organelas", "divisao-celular"].includes(topicSlug) &&
         /\bapoptose\b|corpo\s+apoptotico|caspase|morte\s+celular\s+programada/.test(h)
@@ -195,19 +347,15 @@ export function matchContextualVisual({
         ["celulas-e-organelas", "membrana-plasmatica-e-transportes", "bioquimica-celular"].includes(
           topicSlug,
         ) &&
-        /lisossomo|digestao\s+intracelular|fagocitose|autofagia|sistema\s+de\s+endomembranas/.test(
-          h,
-        )
+        /lisossomo|digestao\s+intracelular|fagocitose|autofagia|sistema\s+de\s+endomembranas/.test(h)
       ) {
         return pick("lysosome-digestion");
       }
 
-      // 3. Meiose & Crossing-Over & Homólogos
+      // 3. Meiose & Crossing-Over
       if (
         ["divisao-celular", "bioquimica-celular", "reproducao-e-embriologia"].includes(topicSlug) &&
-        /\bmeiose\b|crossing[\s-]?over|permutacao|cromossomos?\s+homologos?|divisao\s+reducional/.test(
-          h,
-        )
+        /\bmeiose\b|crossing[\s-]?over|permutacao|cromossomos?\s+homologos?|divisao\s+reducional/.test(h)
       ) {
         return pick("meiosis-homologues");
       }
@@ -237,21 +385,19 @@ export function matchContextualVisual({
         return pick("translation-ribosome");
       }
 
-      // 7. DNA Dupla-Hélice (estritamente em aulas de DNA/Bioquímica/Genética introdutória)
+      // 7. DNA Dupla-Hélice + Modelo 3D girável em 360°
       if (
         ["dna-e-sintese-proteica", "bioquimica-celular"].includes(topicSlug) &&
-        (/\bdna\b|dupla[\s-]?helice|acidos?\s+nucleicos?/.test(h) &&
-          !/dano|reparo|checkpoint|metilacao|recombinante|vetores/.test(h))
+        /\bdna\b|dupla[\s-]?helice|acidos?\s+nucleicos?/.test(h) &&
+        !/dano|reparo|checkpoint|metilacao|recombinante|vetores/.test(h)
       ) {
-        return pick("dna-helix");
+        return pick("dna-helix") ?? (topicSlug === "dna-e-sintese-proteica" ? pick("3d:virus-dna") : null);
       }
 
-      // 8. Membrana Plasmática e Transportes (com seleção da aba exata!)
+      // 8. Membrana Plasmática e Transportes
       if (
         ["membrana-plasmatica-e-transportes", "bioquimica-celular"].includes(topicSlug) &&
-        /transporte\s+passivo|transporte\s+ativo|osmose|difusao|fronteira\s+dinamica|membrana\s+e\s+fosfolipidios/.test(
-          h,
-        ) &&
+        /transporte\s+passivo|transporte\s+ativo|osmose|difusao|fronteira\s+dinamica|membrana\s+e\s+fosfolipidios/.test(h) &&
         !/eletrons|intracelulares|nuclear|mams|cilios|esqueleto|evolucao|receptores|rafts/.test(h)
       ) {
         if (/transporte\s+ativo|bomba/.test(h)) return pick("membrane-transport:ativa");
@@ -260,12 +406,10 @@ export function matchContextualVisual({
         return pick("membrane-transport:simples");
       }
 
-      // 9. Bioenergética: Fotossíntese / Respiração Celular (focando na vertente exata!)
+      // 9. Bioenergética: Fotossíntese / Respiração Celular
       if (
         ["bioquimica-celular", "celulas-e-organelas", "botanica-plantas"].includes(topicSlug) &&
-        /fotossintese|ciclo\s+de\s+calvin|respiracao\s+celular|cadeia\s+de\s+transporte\s+de\s+eletrons|atp\s+e\s+transformacao|energia,\s*suporte/.test(
-          h,
-        ) &&
+        /fotossintese|ciclo\s+de\s+calvin|respiracao\s+celular|cadeia\s+de\s+transporte\s+de\s+eletrons|atp\s+e\s+transformacao|energia,\s*suporte/.test(h) &&
         !/apoptose|fissao|fusao|endossimbiose|secundarios|quimiossintese|via\s+intrinseca/.test(h)
       ) {
         if (/fotossintese|calvin|cloroplasto/.test(h) && !/respiracao|mitocondria|atp/.test(h)) {
@@ -280,15 +424,18 @@ export function matchContextualVisual({
       // 10. Alternância de Gerações (Botânica)
       if (
         topicSlug === "botanica-plantas" &&
-        /ciclo\s+de\s+vida|reproducao\s+e\s+evolucao|alternancia\s+de\s+geracoes|esporofito|gametofito/.test(
-          h,
-        )
+        /ciclo\s+de\s+vida|reproducao\s+e\s+evolucao|alternancia\s+de\s+geracoes|esporofito|gametofito/.test(h)
       ) {
         return pick("plant-life-cycle");
       }
+
+      // 11. Fisiologia, Ecologia, Microbiologia e Evolução (heading direto)
+      const defaultBio = BIO_TOPIC_DEFAULT[topicSlug];
+      if (defaultBio && usedIds.size === 0) {
+        return pick(`bio-struct:${defaultBio}`);
+      }
     }
 
-    // Fallback conservador de corpo (apenas dentro do tópico específico)
     if (checkBody) {
       if (
         topicSlug === "celulas-e-organelas" &&
@@ -303,94 +450,153 @@ export function matchContextualVisual({
       ) {
         return pick("plant-life-cycle");
       }
+      if (topicSlug === "virus-bacterias-e-arqueas") {
+        if (!familyUsed("bio-struct:bacteria") && /procariot|peptideoglicano|nucleoide|plasmideo/.test(bodySample)) {
+          return pick("bio-struct:bacteria");
+        }
+        if (!familyUsed("bio-struct:virus") && /capsideo|litico|lisogenico|bacteriofago/.test(bodySample)) {
+          return pick("bio-struct:virus");
+        }
+        if (!familyUsed("3d:virus-dna") && /icosaedr|capsideo|baltimore|virus/.test(bodySample)) {
+          return pick("3d:virus-dna");
+        }
+      }
+      const defaultBio = BIO_TOPIC_DEFAULT[topicSlug];
+      if (defaultBio && usedIds.size === 0) {
+        return pick(`bio-struct:${defaultBio}`);
+      }
     }
   }
 
   // =========================================================================
-  // QUÍMICA
+  // EDUCAÇÃO FÍSICA (14/14 aulas cobertas — Músculos, Sarcômero, Alavancas, RCP)
+  // =========================================================================
+  if (subjectSlug === "educacao-fisica") {
+    const defaultPe = PE_TOPIC_DEFAULT[topicSlug];
+    if (checkHeading) {
+      if (
+        topicSlug === "corpo-e-movimento" &&
+        /planos\s+e\s+eixos|sistema\s+musculo|tipos\s+de\s+contracao|cultura\s+corporal/.test(h)
+      ) {
+        return pick("pe-visual:musculos-planos");
+      }
+      if (
+        topicSlug === "fisiologia-do-exercicio" &&
+        /sistemas\s+energeticos|fibras\s+musculares|tipos\s+de\s+contracao|sarcomero/.test(h)
+      ) {
+        return pick("pe-visual:sarcomero-energia");
+      }
+      if (defaultPe && usedIds.size === 0) {
+        return pick(`pe-visual:${defaultPe}`);
+      }
+    }
+    if (checkBody && defaultPe && usedIds.size === 0) {
+      return pick(`pe-visual:${defaultPe}`);
+    }
+  }
+
+  // =========================================================================
+  // QUÍMICA (18/18 aulas cobertas — + Estúdio 3D de Geometria Molecular!)
   // =========================================================================
   if (subjectSlug === "quimica") {
     if (checkHeading) {
-      // Isomeria (SOMENTE em aulas orgânicas — nunca isômeros nucleares ou complexos inorgânicos!)
       if (
         ["isomeria", "funcoes-organicas", "reacoes-organicas"].includes(topicSlug) &&
-        /isomeria|isomero|mesma\s+composicao,\s+estrutura\s+distinta|enantiomero|quiral|cis[\s-]?trans/.test(
-          h,
-        ) &&
+        /isomeria|isomero|mesma\s+composicao,\s+estrutura\s+distinta|enantiomero|quiral|cis[\s-]?trans/.test(h) &&
         !/conformacional|proteinas|acidos\s+nucleicos|resolucao\s+de\s+misturas/.test(h)
       ) {
-        if (/quiral|enantiomer|optica|talidomida|meso|le\s+bel/.test(h)) {
-          return pick("chemical-isomerism:optica");
-        }
-        if (/cis|trans|geometric|espacial/.test(h)) {
-          return pick("chemical-isomerism:geometrica");
-        }
-        if (/cadeia|posicao/.test(h)) {
-          return pick("chemical-isomerism:cadeia-posicao");
-        }
+        if (/quiral|enantiomer|optica|talidomida|meso|le\s+bel/.test(h)) return pick("chemical-isomerism:optica");
+        if (/cis|trans|geometric|espacial/.test(h)) return pick("chemical-isomerism:geometrica");
+        if (/cadeia|posicao/.test(h)) return pick("chemical-isomerism:cadeia-posicao");
         return pick("chemical-isomerism:funcao");
       }
-
-      // Hibridização do Carbono (sp3, sp2, sp)
       if (
         ["quimica-do-carbono", "ligacoes-quimicas"].includes(topicSlug) &&
         /hibridizacao\s+de\s+orbitais|por\s+que\s+o\s+carbono\s+forma/.test(h)
       ) {
         return pick("carbon-hybridization");
       }
-
-      // Equilíbrio Químico & Le Chatelier
+      if (
+        ["ligacoes-quimicas", "quimica-do-carbono"].includes(topicSlug) &&
+        /geometria\s+molecular|polaridade|vsepr|rpecv|ligacao\s+covalente|cadeias\s+carbonicas/.test(h)
+      ) {
+        return pick("3d:molecules");
+      }
       if (
         ["equilibrio-quimico", "reacoes-quimicas"].includes(topicSlug) &&
         /le\s+chatelier|equilibrio\s+quimico|um\s+estado\s+dinamico|deslocamento/.test(h)
       ) {
         return pick("le-chatelier");
       }
-
-      // Pilha de Daniell (Eletroquímica — nunca em Cinética Química ou seção histórica!)
       if (
         topicSlug === "eletroquimica" &&
         /oxidacao\s+e\s+reducao|pilhas?\s+galvanicas?|celula\s+galvanica\s+convencional/.test(h)
       ) {
         return pick("daniell-cell");
       }
+      if (
+        (topicSlug === "equilibrio-quimico" || topicSlug === "funcoes-inorganicas") &&
+        /\bph\b|\bpoh\b|acidez|basicidade|equilibrio\s+ionico/.test(h)
+      ) {
+        return pick("ph-scale");
+      }
+      if (
+        topicSlug === "tabela-periodica" &&
+        /propriedades\s+periodicas|raio\s+atomico|eletronegatividade|energia\s+de\s+ionizacao/.test(h)
+      ) {
+        return pick("periodic-trends");
+      }
+      const defaultChem = CHEM_TOPIC_DEFAULT[topicSlug];
+      if (defaultChem && usedIds.size === 0) {
+        return pick(`chem-struct:${defaultChem}`);
+      }
+    }
+    if (checkBody) {
+      if (topicSlug === "ligacoes-quimicas" && !familyUsed("3d:molecules")) {
+        return pick("3d:molecules");
+      }
+      if (
+        (topicSlug === "equilibrio-quimico" || topicSlug === "funcoes-inorganicas") &&
+        /escala\s+de\s+ph|poh/.test(bodySample)
+      ) {
+        return pick("ph-scale");
+      }
+      if (
+        topicSlug === "tabela-periodica" &&
+        /eletronegatividade|raio\s+atomico/.test(bodySample)
+      ) {
+        return pick("periodic-trends");
+      }
+      const defaultChem = CHEM_TOPIC_DEFAULT[topicSlug];
+      if (defaultChem && usedIds.size === 0) {
+        return pick(`chem-struct:${defaultChem}`);
+      }
     }
   }
 
   // =========================================================================
-  // FÍSICA
+  // FÍSICA (16/16 aulas cobertas — + Estúdio 3D Órbita de Kepler & Campo Magnético!)
   // =========================================================================
   if (subjectSlug === "fisica") {
     if (checkHeading) {
-      // 1. Efeito Fotoelétrico — SOMENTE em Física Moderna (nunca em Eletrostática!)
       if (
         topicSlug === "fisica-moderna-e-radioatividade" &&
         /quantizacao|fotoeletrico|fotons?/.test(h)
       ) {
         return pick("photoelectric-effect");
       }
-
-      // 2. Máquinas Térmicas, Refrigeradores, Carnot e 2ª Lei da Termodinâmica — SOMENTE em Gases e Termodinâmica!
       if (
         topicSlug === "gases-e-termodinamica" &&
-        /maquinas?\s+termicas?|refrigerador|bomba\s+de\s+calor|carnot|entropia|segunda\s+lei/.test(
-          h,
-        )
+        /maquinas?\s+termicas?|refrigerador|bomba\s+de\s+calor|carnot|entropia|segunda\s+lei/.test(h)
       ) {
         return pick("heat-engine-carnot");
       }
-
-      // 3. Diagrama P×V e 1ª Lei — SOMENTE em Gases/Termodinâmica e Trabalho/Energia
       if (
         ["gases-e-termodinamica", "trabalho-e-energia"].includes(topicSlug) &&
-        /modelo\s+de\s+gas\s+ideal|primeira\s+lei|transformacoes?\s+gasosas?|isotermica|isobarica|adiabatica/.test(
-          h,
-        )
+        /modelo\s+de\s+gas\s+ideal|primeira\s+lei|transformacoes?\s+gasosas?|isotermica|isobarica|adiabatica/.test(h)
       ) {
         return pick("thermodynamics-pv");
       }
-
-      // 4. Plano Inclinado e Leis de Newton — SOMENTE em Leis de Newton!
       if (
         topicSlug === "leis-de-newton" &&
         /segunda\s+lei|plano\s+inclinado|forcas\s+e\s+referenciais|inercia\s+e\s+forca/.test(h) &&
@@ -398,25 +604,122 @@ export function matchContextualVisual({
       ) {
         return pick("newton-inclined-plane");
       }
+      if (
+        (topicSlug === "inducao-e-ondas-eletromagneticas" || topicSlug === "ondulatoria") &&
+        /espectro\s+eletromagnetico|ondas\s+eletromagneticas|frequencia|comprimento\s+de\s+onda/.test(h)
+      ) {
+        return pick("em-spectrum");
+      }
+      if (
+        topicSlug === "optica-geometrica" &&
+        /lente|espelho\s+esferico|equacao\s+de\s+gauss|formacao\s+de\s+imagens/.test(h)
+      ) {
+        return pick("optics-lens");
+      }
+      if (
+        (topicSlug === "gravitacao" || topicSlug === "magnetismo") &&
+        /kepler|orbita|gravitacao|campo\s+magnetico|ima|polos/.test(h)
+      ) {
+        return pick("3d:kepler-orbit");
+      }
+      const defaultPhys = PHYS_TOPIC_DEFAULT[topicSlug];
+      if (defaultPhys && usedIds.size === 0) {
+        return pick(`phys-struct:${defaultPhys}`);
+      }
+    }
+    if (checkBody) {
+      if (
+        (topicSlug === "inducao-e-ondas-eletromagneticas" || topicSlug === "ondulatoria") &&
+        /espectro\s+eletromagnetico/.test(bodySample)
+      ) {
+        return pick("em-spectrum");
+      }
+      if (
+        topicSlug === "optica-geometrica" &&
+        /equacao\s+de\s+gauss|lente\s+convergente/.test(bodySample)
+      ) {
+        return pick("optics-lens");
+      }
+      if ((topicSlug === "gravitacao" || topicSlug === "magnetismo") && !familyUsed("3d:kepler-orbit")) {
+        return pick("3d:kepler-orbit");
+      }
+      const defaultPhys = PHYS_TOPIC_DEFAULT[topicSlug];
+      if (defaultPhys && usedIds.size === 0) {
+        return pick(`phys-struct:${defaultPhys}`);
+      }
     }
   }
 
   // =========================================================================
-  // GEOGRAFIA — Formações Geológicas e Relevo
+  // GEOGRAFIA (17/17 aulas cobertas — Diagramas + Globo 3D + Pranchas Reais Wikimedia!)
   // =========================================================================
   if (subjectSlug === "geografia") {
     if (checkHeading) {
       if (topicSlug === "geomorfologia-e-relevo") {
         if (/fiorde/.test(h)) return pick("geological-landforms:fiorde");
         if (/falesia|relevo\s+litoraneo/.test(h)) return pick("geological-landforms:falesia");
-        if (/canion|vales?\s+em\s+v|perfil\s+longitudinal/.test(h)) {
-          return pick("geological-landforms:canion");
-        }
+        if (/canion|vales?\s+em\s+v|perfil\s+longitudinal/.test(h)) return pick("geological-landforms:canion");
         if (/carstico|dolina/.test(h)) return pick("geological-landforms:carstico");
-        if (/estrutura\s+da\s+terra|tectonica/.test(h)) return pick("geological-landforms:placas");
+        if (/estrutura\s+da\s+terra|tectonica/.test(h)) return pick("3d:earth-layers") ?? pick("geological-landforms:placas");
       }
-      if (topicSlug === "hidrografia" && /bacias?\s+hidrograficas?|rede\s+de\s+drenagem|vales?/.test(h)) {
-        return pick("geological-landforms:canion");
+      if (topicSlug === "climatologia" && /camadas\s+da\s+atmosfera|atmosfera|troposfera|estratosfera|exosfera/.test(h)) {
+        return pick("geo-extra:atmosfera");
+      }
+      if (topicSlug === "hidrografia" && /ciclo\s+hidrologico|ciclo\s+da\s+agua|evaporacao/.test(h)) {
+        return pick("geo-extra:hidrologia");
+      }
+      if (topicSlug === "demografia" && /piramide\s+etaria|transicao\s+demografica|estrutura\s+etaria/.test(h)) {
+        return pick("geo-extra:piramide");
+      }
+      if (usedIds.size === 0) {
+        return pick(`geo-plate:${topicSlug}`);
+      }
+    }
+    if (checkBody) {
+      if (topicSlug === "climatologia" && !familyUsed("geo-extra:atmosfera") && /troposfera|exosfera/.test(bodySample)) {
+        return pick("geo-extra:atmosfera");
+      }
+      if (topicSlug === "climatologia" && !familyUsed("3d:earth-layers") && /exosfera|estratosfera|ozonio/.test(bodySample)) {
+        return pick("3d:earth-layers");
+      }
+      if (usedIds.size === 0) {
+        return pick(`geo-plate:${topicSlug}`);
+      }
+    }
+  }
+
+  // =========================================================================
+  // HISTÓRIA (44/44 aulas cobertas — Pranchas Reais HTTP 200 incluindo Senzalas + Estruturas)
+  // =========================================================================
+  if (subjectSlug === "historia") {
+    if (checkHeading) {
+      if (topicSlug === "acucar-e-escravidao") {
+        if (/agencia\s+e\s+resistencia|divisao\s+do\s+trabalho\s+escravo|senzala|quilombo/.test(h)) {
+          return pick("history-plate:senzala-estrutura");
+        }
+        if (/engenho\s+e\s+mercado|ler\s+o\s+engenho|tipos\s+de\s+engenho/.test(h)) {
+          return pick("history-plate:acucar-e-escravidao");
+        }
+      }
+      if (topicSlug === "feudalismo" && /feudal|suserania|vassalagem|sociedade|estament/.test(h)) {
+        return pick("history-structure:feudalismo");
+      }
+      if (topicSlug === "revolucao-francesa" && /estados|antigo\s+regime|clero|nobreza|terceiro\s+estado/.test(h)) {
+        return pick("history-structure:estamental");
+      }
+      if (topicSlug === "guerra-fria" && /bipolar|otan|varsovia|marshall|truman|blocos/.test(h)) {
+        return pick("history-structure:guerra-fria");
+      }
+      if (usedIds.size === 0) {
+        return pick(`history-plate:${topicSlug}`);
+      }
+    }
+    if (checkBody) {
+      if (topicSlug === "acucar-e-escravidao" && !familyUsed("history-plate:acucar-e-escravidao")) {
+        return pick("history-plate:acucar-e-escravidao");
+      }
+      if (usedIds.size === 0) {
+        return pick(`history-plate:${topicSlug}`);
       }
     }
   }
@@ -427,16 +730,8 @@ export function matchContextualVisual({
   if (subjectSlug === "matematica") {
     if (
       checkHeading &&
-      [
-        "funcao-afim",
-        "funcao-quadratica",
-        "funcao-exponencial",
-        "logaritmos",
-        "conceito-de-funcao",
-      ].includes(topicSlug) &&
-      /parabola|vertice|grafico,\s*raiz|variavel\s+no\s+expoente|funcao\s+logaritmica|logaritmo\s+como\s+expoente|regra\s+que\s+associa|variacao\s+constante/.test(
-        h,
-      )
+      ["funcao-afim", "funcao-quadratica", "funcao-exponencial", "logaritmos", "conceito-de-funcao"].includes(topicSlug) &&
+      /parabola|vertice|grafico,\s*raiz|variavel\s+no\s+expoente|funcao\s+logaritmica|logaritmo\s+como\s+expoente|regra\s+que\s+associa|variacao\s+constante/.test(h)
     ) {
       return pick("math-functions-plot");
     }
@@ -446,7 +741,6 @@ export function matchContextualVisual({
   // SOCIOLOGIA — Retratos dos Pensadores
   // =========================================================================
   if (subjectSlug === "sociologia") {
-    // 1. Menções explícitas em títulos de seções (em qualquer aula de Sociologia)
     if (checkHeading) {
       if (/\bengels\b/.test(h)) return pick("sociologist:engels");
       if (/\bmax\s+weber\b|\bweber\b/.test(h)) return pick("sociologist:weber");
@@ -461,23 +755,11 @@ export function matchContextualVisual({
       if (/sergio\s+buarque|buarque\s+de\s+holanda/.test(h)) return pick("sociologist:buarque");
       if (/florestan\s+fernandes|\bflorestan\b/.test(h)) return pick("sociologist:florestan");
       if (/darcy\s+ribeiro/.test(h)) return pick("sociologist:darcy");
-
-      // Aulas dedicadas aos 4 clássicos: exibe o retrato logo na abertura (1ª seção do tópico)
-      if (topicSlug === "comte-e-o-positivismo" && /ciencia\s+para\s+uma\s+sociedade/.test(h)) {
-        return pick("sociologist:comte");
-      }
-      if (topicSlug === "durkheim" && /sociedade\s+como\s+realidade/.test(h)) {
-        return pick("sociologist:durkheim");
-      }
-      if (topicSlug === "marx" && /historia,\s*producao\s+e\s+conflito/.test(h)) {
-        return pick("sociologist:marx");
-      }
-      if (topicSlug === "weber" && /acao\s+social/.test(h)) {
-        return pick("sociologist:weber");
-      }
+      if (topicSlug === "comte-e-o-positivismo" && /ciencia\s+para\s+uma\s+sociedade/.test(h)) return pick("sociologist:comte");
+      if (topicSlug === "durkheim" && /sociedade\s+como\s+realidade/.test(h)) return pick("sociologist:durkheim");
+      if (topicSlug === "marx" && /historia,\s*producao\s+e\s+conflito/.test(h)) return pick("sociologist:marx");
+      if (topicSlug === "weber" && /acao\s+social/.test(h)) return pick("sociologist:weber");
     }
-
-    // 2. Fallback no corpo para autores brasileiros e contemporâneos quando a seção trata deles
     if (checkBody) {
       if (topicSlug === "formacao-social-brasileira") {
         if (/gilberto\s+freyre|casa[\s-]?grande/.test(bodySample)) return pick("sociologist:freyre");
@@ -497,7 +779,9 @@ export function matchContextualVisual({
     }
   }
 
-  // ===================== FILOSOFIA (Retratos + Diagramas) =====================
+  // =========================================================================
+  // FILOSOFIA (Retratos + Diagramas)
+  // =========================================================================
   if (subjectSlug === "filosofia") {
     if (checkHeading) {
       if (topicSlug === "socrates-e-platao") {
@@ -544,10 +828,21 @@ export function matchContextualVisual({
     }
   }
 
-  // ===================== LITERATURA & ARTES =====================
-  if (subjectSlug === "literatura" || subjectSlug === "artes") {
+  // =========================================================================
+  // ARTES (14/14 aulas cobertas com pranchas verificadas) & LITERATURA
+  // =========================================================================
+  if (subjectSlug === "artes") {
+    if (checkHeading && usedIds.size === 0) {
+      return pick(`art-plate:${topicSlug}`);
+    }
+    if (checkBody && usedIds.size === 0) {
+      return pick(`art-plate:${topicSlug}`);
+    }
+  }
+
+  if (subjectSlug === "literatura") {
     if (checkHeading || checkBody) {
-      if (topicSlug === "barroco-e-arcadismo" || topicSlug === "renascimento-e-barroco") {
+      if (topicSlug === "barroco-e-arcadismo") {
         if (/arcadismo|neoclassicismo/.test(h)) return pick("literary-schools:arcadismo");
         if (/barroco|cultismo|conceptismo|claro[\s-]?escuro/.test(h) || /barroco/.test(bodySample)) {
           return pick("literary-schools:barroco");
@@ -565,8 +860,7 @@ export function matchContextualVisual({
       }
       if (
         topicSlug === "modernismo-primeira-fase" ||
-        topicSlug === "modernismo-segunda-e-terceira-fases" ||
-        topicSlug === "arte-brasileira"
+        topicSlug === "modernismo-segunda-e-terceira-fases"
       ) {
         if (/modernismo|semana\s+de\s+22|vanguarda|antropofagia/.test(h) || /modernismo/.test(bodySample)) {
           return pick("literary-schools:modernismo");
@@ -575,7 +869,9 @@ export function matchContextualVisual({
     }
   }
 
-  // ===================== REDAÇÃO & PORTUGUÊS =====================
+  // =========================================================================
+  // REDAÇÃO & PORTUGUÊS
+  // =========================================================================
   if (subjectSlug === "redacao") {
     if (checkHeading || checkBody) {
       if (topicSlug === "introducao" || topicSlug === "tese-e-argumentacao") {
@@ -614,71 +910,6 @@ export function matchContextualVisual({
     }
   }
 
-  // ===================== GEOGRAFIA (Clima, Hidrologia, Demografia) =====================
-  if (subjectSlug === "geografia") {
-    if (checkHeading || checkBody) {
-      if (topicSlug === "climatologia" && (/atmosfera|camadas|troposfera|ozonio|efeito\s+estufa/.test(h) || /troposfera|estratosfera/.test(bodySample))) {
-        return pick("geo-extra:atmosfera");
-      }
-      if (topicSlug === "hidrografia" && (/ciclo\s+hidrologico|ciclo\s+da\s+agua|evaporacao|bacia/.test(h) || /ciclo\s+hidrologico/.test(bodySample))) {
-        return pick("geo-extra:hidrologia");
-      }
-      if (topicSlug === "demografia" && (/piramide\s+etaria|transicao\s+demografica|envelhecimento|estrutura\s+etaria/.test(h) || /piramide\s+etaria/.test(bodySample))) {
-        return pick("geo-extra:piramide");
-      }
-    }
-  }
-
-  // ===================== HISTÓRIA (Estruturas Sociais & Guerra Fria) =====================
-  if (subjectSlug === "historia") {
-    if (checkHeading || checkBody) {
-      if (topicSlug === "feudalismo" && (/feudal|suserania|vassalagem|sociedade|estament/.test(h) || /suserania|corveia/.test(bodySample))) {
-        return pick("history-structure:feudalismo");
-      }
-      if (topicSlug === "revolucao-francesa" && (/estados|antigo\s+regime|clero|nobreza|terceiro\s+estado/.test(h) || /terceiro\s+estado/.test(bodySample))) {
-        return pick("history-structure:estamental");
-      }
-      if (topicSlug === "guerra-fria" && (/bipolar|otan|warsaw|varsovia|marshall|truman|blocos/.test(h) || /plano\s+marshall|pacto\s+de\s+varsovia/.test(bodySample))) {
-        return pick("history-structure:guerra-fria");
-      }
-    }
-  }
-
-  // ===================== FÍSICA & QUÍMICA (Espectro, Óptica, pH, Tabela) =====================
-  if (subjectSlug === "fisica") {
-    if (checkHeading || checkBody) {
-      if (
-        (topicSlug === "inducao-e-ondas-eletromagneticas" || topicSlug === "ondulatoria") &&
-        (/espectro\s+eletromagnetico|ondas\s+eletromagneticas|frequencia|comprimento\s+de\s+onda/.test(h) || /espectro\s+eletromagnetico/.test(bodySample))
-      ) {
-        return pick("em-spectrum");
-      }
-      if (
-        topicSlug === "optica-geometrica" &&
-        (/lente|espelho\s+esferico|equacao\s+de\s+gauss|formacao\s+de\s+imagens/.test(h) || /equacao\s+de\s+gauss|lente\s+convergente/.test(bodySample))
-      ) {
-        return pick("optics-lens");
-      }
-    }
-  }
-
-  if (subjectSlug === "quimica") {
-    if (checkHeading || checkBody) {
-      if (
-        (topicSlug === "equilibrio-quimico" || topicSlug === "funcoes-inorganicas") &&
-        (/\bph\b|\bpoh\b|acidez|basicidade|equilibrio\s+ionico/.test(h) || /escala\s+de\s+ph|poh/.test(bodySample))
-      ) {
-        return pick("ph-scale");
-      }
-      if (
-        topicSlug === "tabela-periodica" &&
-        (/propriedades\s+periodicas|raio\s+atomico|eletronegatividade|energia\s+de\s+ionizacao/.test(h) || /eletronegatividade|raio\s+atomico/.test(bodySample))
-      ) {
-        return pick("periodic-trends");
-      }
-    }
-  }
-
   return null;
 }
 
@@ -696,6 +927,33 @@ export function InlineConceptVisual({
   if (id.startsWith("philosopher:")) {
     const philId = id.slice("philosopher:".length) as PhilosopherId;
     return <PhilosopherPortraitInlineVisual id={philId} className={className} />;
+  }
+  if (id.startsWith("zoology:")) {
+    const phylum = id.slice("zoology:".length) as ZoologyPhylumId;
+    return <ZoologyPhylumVisual phylum={phylum} className={className} />;
+  }
+  if (id.startsWith("bio-struct:")) {
+    const kind = id.slice("bio-struct:".length) as BioStructId;
+    return <BiologyMicroPhysioVisual kind={kind} className={className} />;
+  }
+  if (id.startsWith("pe-visual:")) {
+    const kind = id.slice("pe-visual:".length) as PeVisualId;
+    return <PhysicalEdInlineVisual kind={kind} className={className} />;
+  }
+  if (id.startsWith("chem-struct:")) {
+    const kind = id.slice("chem-struct:".length) as ChemStructId;
+    return <ChemistryCompleteVisual kind={kind} className={className} />;
+  }
+  if (id.startsWith("phys-struct:")) {
+    const kind = id.slice("phys-struct:".length) as PhysStructId;
+    return <PhysicsCompleteVisual kind={kind} className={className} />;
+  }
+  if (id.startsWith("3d:")) {
+    const scene = id.slice("3d:".length) as Scene3DId;
+    return <Interactive3DLab scene={scene} className={className} />;
+  }
+  if (id.startsWith("history-plate:") || id.startsWith("geo-plate:") || id.startsWith("art-plate:")) {
+    return <HistoricalGeoArtPlate plateId={id} className={className} />;
   }
 
   switch (id) {
@@ -721,13 +979,9 @@ export function InlineConceptVisual({
     case "photosynthesis-respiration":
       return <PhotosynthesisRespirationInlineVisual initialFocus="ciclo" className={className} />;
     case "photosynthesis-respiration:cloroplasto":
-      return (
-        <PhotosynthesisRespirationInlineVisual initialFocus="cloroplasto" className={className} />
-      );
+      return <PhotosynthesisRespirationInlineVisual initialFocus="cloroplasto" className={className} />;
     case "photosynthesis-respiration:mitocondria":
-      return (
-        <PhotosynthesisRespirationInlineVisual initialFocus="mitocondria" className={className} />
-      );
+      return <PhotosynthesisRespirationInlineVisual initialFocus="mitocondria" className={className} />;
     case "lysosome-digestion":
       return <LysosomeDigestionInlineVisual className={className} />;
     case "apoptosis-pathway":

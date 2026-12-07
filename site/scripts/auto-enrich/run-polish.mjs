@@ -195,7 +195,9 @@ async function loadSurgicalMcpGapsQueue(state, filterSubject, filterSlug) {
 
   const prioritized = [];
   for (const gapEntry of queuePayload.queue) {
-    if (state.gapsFilled[gapEntry.key]) continue;
+    const prevGap = state.gapsFilled[gapEntry.key];
+    const passes = prevGap ? (prevGap.passes ?? 1) : 0;
+    if (passes >= 2) continue;
     const target = allTargets.get(gapEntry.key);
     if (!target) continue;
     if ((gapEntry.missing?.length || 0) === 0 && (gapEntry.shallow?.length || 0) === 0) continue;
@@ -900,6 +902,7 @@ function persistPolishBatchResults({ state, results, skipBuild }) {
   const summaries = [];
   for (const res of results) {
     if (res.kind === "gaps") {
+      const prevPasses = state.gapsFilled[res.target.key]?.passes ?? 0;
       state.gapsFilled[res.target.key] = {
         subject: res.target.subject,
         slug: res.target.slug,
@@ -908,6 +911,7 @@ function persistPolishBatchResults({ state, results, skipBuild }) {
         chapterTitles: res.chapterTitles || [],
         model: res.model,
         filledAt: res.nowIso,
+        passes: prevPasses + 1,
       };
     } else {
       state.polished[res.target.key] = {

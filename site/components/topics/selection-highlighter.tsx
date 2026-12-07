@@ -85,7 +85,12 @@ export function SelectionHighlighterTooltip({
         window.innerWidth - 130,
         Math.max(130, rect.left + rect.width / 2),
       );
-      const top = Math.max(72, rect.top - 48);
+      // Posiciona SEMPRE abaixo da seleção para não colidir com o menu nativo do navegador (que abre acima)
+      const belowTop = rect.bottom + 12;
+      const top =
+        belowTop + 48 > window.innerHeight - 12
+          ? Math.max(72, rect.top - 52)
+          : belowTop;
       setCoords({ text, top, left: clampedLeft });
     };
 

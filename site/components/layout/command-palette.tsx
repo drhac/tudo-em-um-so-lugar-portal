@@ -9,6 +9,7 @@ import {
   Calculator,
   CheckCircle2,
   Compass,
+  FileText,
   Search,
   Sparkles,
   X,
@@ -30,11 +31,11 @@ export function openCommandPalette(): void {
   window.dispatchEvent(new CustomEvent(OPEN_COMMAND_PALETTE_EVENT));
 }
 
-type PaletteTab = "all" | "subjects" | "lessons" | "completed";
+type PaletteTab = "all" | "subjects" | "lessons" | "content" | "completed";
 
 type PaletteEntry = {
   id: string;
-  kind: "subject" | "lesson" | "tool";
+  kind: "subject" | "lesson" | "tool" | "section";
   title: string;
   subtitle: string;
   badge: string;
@@ -42,6 +43,77 @@ type PaletteEntry = {
   areaId: AreaId;
   searchText: string;
 };
+
+type RawFullSearchItem = {
+  /** subjectName */
+  s: string;
+  /** areaId */
+  a: AreaId;
+  /** topicName */
+  t: string;
+  /** sectionTitle */
+  h: string;
+  /** body text excerpt (original accents) */
+  x: string;
+  /** normalized full searchable text */
+  k: string;
+  /** target URL with ?page=N#section-id */
+  u: string;
+};
+
+type CompactSearchPayload = {
+  l: Array<[AreaId, string, string, string]>;
+  i: Array<[number, number, number, string, string, string]>;
+};
+
+let cachedFullIndex: RawFullSearchItem[] | null = null;
+let pendingFullIndexPromise: Promise<RawFullSearchItem[]> | null = null;
+
+async function loadFullSearchIndex(): Promise<RawFullSearchItem[]> {
+  if (cachedFullIndex) return cachedFullIndex;
+  if (!pendingFullIndexPromise) {
+    pendingFullIndexPromise = fetch("/search-index.json")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: CompactSearchPayload | null) => {
+        if (!data || !Array.isArray(data.l) || !Array.isArray(data.i)) return [];
+        const list: RawFullSearchItem[] = [];
+        for (const row of data.i) {
+          const lesson = data.l[row[0]];
+          if (!lesson) continue;
+          const [areaId, subjectName, topicName, basePath] = lesson;
+          const [, pageIdx, ordinal, heading, snippet, keywords] = row;
+          const id = ordinal ? `lesson-page-${pageIdx + 1}-section-${ordinal}` : "lesson-title";
+          list.push({
+            a: areaId,
+            s: subjectName,
+            t: topicName,
+            h: heading,
+            x: snippet,
+            k: `${normalizeTerm(`${subjectName} ${topicName} ${heading}`)} ${keywords}`,
+            u: `${basePath}?page=${pageIdx}#${id}`,
+          });
+        }
+        cachedFullIndex = list;
+        return list;
+      })
+      .catch(() => {
+        pendingFullIndexPromise = null;
+        return [];
+      });
+  }
+  return pendingFullIndexPromise;
+}
+
+function buildSnippet(text: string, rawQuery: string): string {
+  const norm = normalizeTerm(text);
+  const terms = normalizeTerm(rawQuery).split(/\s+/).filter(Boolean);
+  let idx = norm.indexOf(normalizeTerm(rawQuery));
+  if (idx < 0 && terms.length > 0) idx = norm.indexOf(terms[0]);
+  if (idx < 0) return text.slice(0, 130) + (text.length > 130 ? "…" : "");
+  const start = Math.max(0, idx - 48);
+  const end = Math.min(text.length, idx + rawQuery.length + 88);
+  return `${start > 0 ? "…" : ""}${text.slice(start, end)}${end < text.length ? "…" : ""}`;
+}
 
 const AREA_DOT_CLASS: Record<AreaId, string> = {
   humanas: "bg-humanas",
@@ -92,6 +164,7 @@ const TABS: { id: PaletteTab; label: string }[] = [
   { id: "all", label: "Tudo" },
   { id: "subjects", label: "Matérias" },
   { id: "lessons", label: "Aulas" },
+  { id: "content", label: "Conceitos" },
   { id: "completed", label: "Concluídas" },
 ];
 
@@ -103,6 +176,8 @@ export function CommandPalette() {
   const [query, setQuery] = useState("");
   const [tab, setTab] = useState<PaletteTab>("all");
   const [activeIndex, setActiveIndex] = useState(0);
+  const [fullIndex, setFullIndex] = useState<RawFullSearchItem[]>(() => cachedFullIndex ?? []);
+  const [indexLoading, setIndexLoading] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
 
@@ -136,6 +211,25 @@ export function CommandPalette() {
     };
   }, [open]);
 
+  // Carrega o índice completo sob demanda na primeira abertura (0 KB no First Load JS)
+  useEffect(() => {
+    if (!open) return;
+    if (cachedFullIndex) {
+      if (fullIndex.length === 0) setFullIndex(cachedFullIndex);
+      return;
+    }
+    let alive = true;
+    setIndexLoading(true);
+    loadFullSearchIndex().then((items) => {
+      if (!alive) return;
+      setFullIndex(items);
+      setIndexLoading(false);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [open, fullIndex.length]);
+
   useEffect(() => {
     if (!open) return;
     const prevOverflow = document.body.style.overflow;
@@ -151,18 +245,22 @@ export function CommandPalette() {
 
   const filtered = useMemo(() => {
     const terms = term.split(/\s+/).filter(Boolean);
-    const pool = ALL_ENTRIES.filter((entry) => {
-      if (tab === "subjects" && entry.kind !== "subject") return false;
-      if (tab === "lessons" && entry.kind !== "lesson") return false;
-      if (tab === "completed" && !(entry.kind === "lesson" && isCompleted(entry.href))) {
-        return false;
-      }
-      if (terms.length === 0) return true;
-      return terms.every((t) => entry.searchText.includes(t));
-    });
+
+    const catalogPool =
+      tab === "content"
+        ? []
+        : ALL_ENTRIES.filter((entry) => {
+            if (tab === "subjects" && entry.kind !== "subject") return false;
+            if (tab === "lessons" && entry.kind !== "lesson") return false;
+            if (tab === "completed" && !(entry.kind === "lesson" && isCompleted(entry.href))) {
+              return false;
+            }
+            if (terms.length === 0) return true;
+            return terms.every((t) => entry.searchText.includes(t));
+          });
 
     if (terms.length > 0) {
-      pool.sort((a, b) => {
+      catalogPool.sort((a, b) => {
         const aTitle = normalizeTerm(a.title);
         const bTitle = normalizeTerm(b.title);
         const aStarts = aTitle.startsWith(terms[0]) ? 0 : aTitle.includes(terms[0]) ? 1 : 2;
@@ -173,8 +271,57 @@ export function CommandPalette() {
       });
     }
 
-    return pool.slice(0, 32);
-  }, [term, tab, isCompleted]);
+    // Busca profunda em seções, subtítulos e corpo completo das 264+ aulas
+    const sectionHits: PaletteEntry[] = [];
+    const wantSections =
+      terms.length > 0 &&
+      term.length >= 2 &&
+      (tab === "all" || tab === "lessons" || tab === "content") &&
+      fullIndex.length > 0;
+
+    if (wantSections) {
+      const scored: Array<{ item: RawFullSearchItem; score: number }> = [];
+      for (const item of fullIndex) {
+        if (!terms.every((t) => item.k.includes(t))) continue;
+        const hNorm = normalizeTerm(item.h);
+        const tNorm = normalizeTerm(item.t);
+        let score = 1;
+        if (hNorm === term || tNorm === term) score += 12;
+        else if (hNorm.includes(term)) score += 7;
+        else if (terms.every((t) => hNorm.includes(t))) score += 5;
+        else if (tNorm.includes(terms[0])) score += 3;
+        scored.push({ item, score });
+      }
+      scored.sort((a, b) => b.score - a.score);
+
+      const seenPerLesson = new Map<string, number>();
+      for (const { item } of scored) {
+        const lessonBase = item.u.split("?")[0];
+        const count = seenPerLesson.get(lessonBase) ?? 0;
+        if (count >= 2) continue;
+        seenPerLesson.set(lessonBase, count + 1);
+        sectionHits.push({
+          id: `section:${item.u}:${item.h}`,
+          kind: "section",
+          title: `${item.t} · ${item.h}`,
+          subtitle: buildSnippet(item.x, query.trim()),
+          badge: `${item.s} · Trecho`,
+          href: item.u,
+          areaId: item.a,
+          searchText: item.k,
+        });
+        if (sectionHits.length >= 24) break;
+      }
+    }
+
+    if (tab === "content") {
+      return sectionHits.slice(0, 32);
+    }
+
+    // Mescla catálogo (matérias/títulos) + trechos encontrados no corpo do texto
+    const merged: PaletteEntry[] = [...catalogPool.slice(0, 14), ...sectionHits];
+    return merged.slice(0, 34);
+  }, [term, tab, isCompleted, fullIndex, query]);
 
   useEffect(() => {
     setActiveIndex(0);
@@ -185,7 +332,7 @@ export function CommandPalette() {
       if (!entry) return;
       setOpen(false);
       const trimmed = query.trim();
-      if (entry.kind === "lesson" && trimmed.length >= 2) {
+      if ((entry.kind === "lesson" || entry.kind === "section") && trimmed.length >= 2) {
         const [base, hash] = entry.href.split("#");
         const sep = base.includes("?") ? "&" : "?";
         router.push(`${base}${sep}q=${encodeURIComponent(trimmed)}${hash ? `#${hash}` : ""}`);
@@ -223,7 +370,7 @@ export function CommandPalette() {
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="Busca rápida em matérias, aulas e calculadoras"
+          aria-label="Busca rápida em matérias, aulas, conceitos e calculadoras"
           className="fixed inset-0 z-50 flex items-start justify-center px-4 pb-8 pt-[8vh] sm:pt-[12vh]"
         >
           <motion.div
@@ -245,7 +392,7 @@ export function CommandPalette() {
                 ? { duration: 0 }
                 : { type: "spring", stiffness: 420, damping: 32, mass: 0.8 }
             }
-            className="relative z-10 flex max-h-[78vh] w-full max-w-[40rem] flex-col overflow-hidden rounded-2xl border border-line-strong bg-surface/95 shadow-lift backdrop-blur-2xl"
+            className="relative z-10 flex max-h-[78vh] w-full max-w-[42rem] flex-col overflow-hidden rounded-2xl border border-line-strong bg-surface/95 shadow-lift backdrop-blur-2xl"
           >
             <div
               aria-hidden="true"
@@ -260,7 +407,7 @@ export function CommandPalette() {
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 onKeyDown={handleInputKeyDown}
-                placeholder={`Buscar nas 19 matérias e ${TOTAL_CATALOG_LESSONS} aulas (ex.: UEM, Era Vargas, Juros, Genética)…`}
+                placeholder={`Buscar nas ${TOTAL_CATALOG_LESSONS} aulas e conceitos (ex.: Fiorde, Exosfera, Mitose, Senzala)…`}
                 aria-label="Termo de busca global"
                 className="min-w-0 flex-1 bg-transparent text-body text-text placeholder:text-text-muted focus:outline-none"
               />
@@ -288,7 +435,7 @@ export function CommandPalette() {
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line/80 bg-deep/55 px-4 py-2">
-              <div role="tablist" aria-label="Filtrar tipo de resultado" className="flex items-center gap-1">
+              <div role="tablist" aria-label="Filtrar tipo de resultado" className="flex flex-wrap items-center gap-1">
                 {TABS.map((item) => {
                   const active = tab === item.id;
                   const label =
@@ -323,7 +470,7 @@ export function CommandPalette() {
                 })}
               </div>
               <span className="text-[11px] tabular-nums text-text-muted">
-                ↑↓ navegar · Enter abrir
+                {indexLoading ? "Carregando índice completo…" : "↑↓ navegar · Enter abrir"}
               </span>
             </div>
 
@@ -334,12 +481,14 @@ export function CommandPalette() {
                   <p className="mt-3 text-sm font-medium text-text">
                     {tab === "completed" && totalCompleted === 0
                       ? "Nenhuma aula marcada como concluída ainda."
-                      : "Nenhum resultado encontrado para essa busca."}
+                      : tab === "content" && term.length < 2
+                        ? "Digite pelo menos 2 letras para pesquisar dentro de todas as aulas."
+                        : "Nenhum resultado encontrado para essa busca."}
                   </p>
                   <p className="mt-1 text-xs text-text-muted">
                     {tab === "completed" && totalCompleted === 0
                       ? "Abra qualquer aula e clique em “Concluir aula” para acompanhar seu avanço aqui."
-                      : "Tente buscar pelo nome da matéria, tema, autor ou vestibular (ex.: UFPR, UEM, Funções, Romantismo)."}
+                      : "Pesquise por qualquer termo do conteúdo (ex.: Fiorde, Exosfera, Senzala, Lisossomo, Carnot, Sarcômero)."}
                   </p>
                 </div>
               ) : (
@@ -366,6 +515,8 @@ export function CommandPalette() {
                               <Compass size={16} />
                             ) : entry.kind === "tool" ? (
                               <Calculator size={16} />
+                            ) : entry.kind === "section" ? (
+                              <FileText size={16} />
                             ) : (
                               <BookOpen size={16} />
                             )}
