@@ -356,7 +356,7 @@ export function AdminShell(): ReactNode {
           </div>
 
           {backendUnavailable ? (
-            <div className="mt-5 rounded-xl border border-outros/40 bg-outros/10 p-3 text-xs leading-relaxed text-[#FDE68A]">
+            <div className="mt-5 rounded-xl border border-outros/50 bg-outros/15 p-3 text-xs leading-relaxed text-text">
               Ambiente estático local detectado (`next dev`). A autenticação segura roda automaticamente nas Cloudflare Pages Functions em produção.
             </div>
           ) : null}
@@ -364,7 +364,7 @@ export function AdminShell(): ReactNode {
           {loginError ? (
             <div
               role="alert"
-              className="mt-5 flex items-start gap-2 rounded-xl border border-rose-500/45 bg-rose-500/12 px-3.5 py-2.5 text-xs text-rose-200"
+              className="mt-5 flex items-start gap-2 rounded-xl border border-danger/55 bg-danger/15 px-3.5 py-2.5 text-xs font-medium text-danger"
             >
               <AlertCircle size={15} aria-hidden="true" className="mt-0.5 shrink-0" />
               <span>{loginError}</span>
@@ -430,7 +430,7 @@ export function AdminShell(): ReactNode {
             <button
               type="submit"
               disabled={submitting || !username.trim() || !password}
-              className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl border border-outros/60 bg-outros/20 px-4 text-sm font-semibold text-[#FDE68A] shadow-[0_0_20px_rgba(245,158,11,0.14)] transition-colors hover:bg-outros/30 focus-visible:outline-none focus-visible:shadow-focus disabled:cursor-not-allowed disabled:opacity-50"
+              className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl border border-outros bg-outros px-4 text-sm font-semibold text-[#0B0D12] shadow-[0_6px_20px_rgba(245,158,11,0.25)] transition-opacity hover:opacity-95 focus-visible:outline-none focus-visible:shadow-focus disabled:cursor-not-allowed disabled:opacity-50"
             >
               {submitting ? (
                 <>
@@ -479,7 +479,7 @@ export function AdminShell(): ReactNode {
         {/* Top Admin Control Header */}
         <header className="flex flex-wrap items-start justify-between gap-4 border-b border-line pb-6">
           <div>
-            <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-outros/40 bg-outros/10 px-3 py-1 text-xs font-semibold text-[#FDE68A]">
+            <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-outros/50 bg-outros/15 px-3 py-1 text-xs font-semibold text-text">
               <ShieldCheck size={13} aria-hidden="true" className="text-outros" />
               Sessão Administrativa Ativa
               {sessionExpiresAt ? (
@@ -514,7 +514,7 @@ export function AdminShell(): ReactNode {
             <button
               type="button"
               onClick={() => void handleLogout()}
-              className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-rose-500/40 bg-rose-500/12 px-3.5 text-xs font-semibold text-rose-200 transition-colors hover:bg-rose-500/20"
+              className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-danger/55 bg-danger/15 px-3.5 text-xs font-semibold text-danger transition-colors hover:bg-danger/25"
             >
               <LogOut size={14} aria-hidden="true" />
               Sair
@@ -538,7 +538,7 @@ export function AdminShell(): ReactNode {
                 onClick={() => handleSelectTab(tab.id)}
                 className={`inline-flex h-10 items-center gap-2 rounded-xl border px-4 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:shadow-focus ${
                   active
-                    ? "border-outros/55 bg-outros/15 text-[#FDE68A]"
+                    ? "border-outros/65 bg-outros/15 text-text"
                     : "border-line-strong bg-surface text-text-soft hover:border-line-ui hover:bg-surface-2 hover:text-text"
                 }`}
               >

@@ -54,7 +54,7 @@ function runStatusBadge(run: GithubWorkflowRun): { label: string; cls: string; i
   }
   return {
     label: run.conclusion || run.status,
-    cls: "border-rose-500/40 bg-rose-500/12 text-rose-200",
+    cls: "border-danger/50 bg-danger/15 text-danger",
     icon: <XCircle size={12} aria-hidden="true" />,
   };
 }

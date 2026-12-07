@@ -123,7 +123,7 @@ export function Header() {
           >
             <Search aria-hidden="true" focusable="false" size={14} strokeWidth={2} className="text-focus" />
             <span className="hidden sm:inline">Buscar aula</span>
-            <kbd className="hidden rounded-xs border border-line-strong bg-surface px-1.5 py-0.5 font-mono text-[10px] text-text-muted md:inline-block">
+            <kbd className="hidden rounded-xs border border-line-strong bg-surface px-1.5 py-0.5 font-mono text-[10px] text-text-muted lg:inline-block">
               Ctrl K
             </kbd>
           </button>
@@ -179,7 +179,7 @@ export function Header() {
             title="Painel Administrativo"
             className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3 ${
               pathname?.startsWith("/admin")
-                ? "border-outros/55 bg-outros/15 text-[#FDE68A]"
+                ? "border-outros/60 bg-outros/15 text-text"
                 : "border-line-strong bg-surface/80 text-text-soft hover:border-outros/45 hover:bg-surface-2 hover:text-text"
             }`}
           >

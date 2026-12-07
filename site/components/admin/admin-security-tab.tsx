@@ -21,9 +21,9 @@ import {
 } from "./admin-types";
 
 const LEVEL_BADGE: Record<string, string> = {
-  info: "border-exatas/40 bg-exatas/12 text-[#BAE6FD]",
-  warn: "border-outros/45 bg-outros/15 text-[#FDE68A]",
-  error: "border-rose-500/45 bg-rose-500/15 text-rose-200",
+  info: "border-exatas/45 bg-exatas/15 text-text",
+  warn: "border-outros/50 bg-outros/15 text-text",
+  error: "border-danger/55 bg-danger/15 text-danger",
 };
 
 export function AdminSecurityTab({
@@ -170,14 +170,14 @@ export function AdminSecurityTab({
               Exportar Auditoria
             </button>
             {confirmLogoutAll ? (
-              <div className="inline-flex items-center gap-1.5 rounded-lg border border-rose-500/50 bg-rose-500/15 px-2.5 py-1">
-                <AlertTriangle size={12} aria-hidden="true" className="text-rose-300" />
-                <span className="text-[11px] font-medium text-rose-200">Encerrar todas?</span>
+              <div className="inline-flex items-center gap-1.5 rounded-lg border border-danger/55 bg-danger/15 px-2.5 py-1">
+                <AlertTriangle size={12} aria-hidden="true" className="text-danger" />
+                <span className="text-[11px] font-medium text-danger">Encerrar todas?</span>
                 <button
                   type="button"
                   disabled={busy}
                   onClick={handleLogoutAll}
-                  className="rounded bg-rose-500 px-2 py-0.5 text-[11px] font-semibold text-white hover:bg-rose-600"
+                  className="rounded bg-danger px-2 py-0.5 text-[11px] font-semibold text-white hover:opacity-90"
                 >
                   Sim
                 </button>
@@ -193,7 +193,7 @@ export function AdminSecurityTab({
               <button
                 type="button"
                 onClick={() => setConfirmLogoutAll(true)}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-rose-500/40 bg-rose-500/12 px-3 text-xs font-medium text-rose-200 transition-colors hover:bg-rose-500/20"
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-danger/50 bg-danger/12 px-3 text-xs font-semibold text-danger transition-colors hover:bg-danger/20"
               >
                 <LogOut size={13} aria-hidden="true" />
                 Encerrar todas as sessões

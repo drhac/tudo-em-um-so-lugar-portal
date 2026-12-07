@@ -321,8 +321,8 @@ export function AdminDataTab({
           role="status"
           className={`flex items-center justify-between gap-3 rounded-xl border px-4 py-3 text-xs font-medium ${
             feedback.kind === "ok"
-              ? "border-naturezas/45 bg-naturezas/12 text-[#A7F3D0]"
-              : "border-rose-500/45 bg-rose-500/12 text-rose-200"
+              ? "border-naturezas/50 bg-naturezas/15 text-text"
+              : "border-danger/55 bg-danger/15 text-danger"
           }`}
         >
           <span className="flex items-center gap-2">
@@ -580,7 +580,7 @@ export function AdminDataTab({
                           type="button"
                           onClick={() => onDeleteNote(n.id)}
                           title="Excluir nota"
-                          className="inline-flex h-7 w-7 items-center justify-center rounded-md border border-line bg-surface text-text-soft transition-colors hover:border-rose-500/50 hover:text-rose-300"
+                          className="inline-flex h-7 w-7 items-center justify-center rounded-md border border-line bg-surface text-text-soft transition-colors hover:border-danger/60 hover:text-danger"
                         >
                           <Trash2 size={12} aria-hidden="true" />
                         </button>
@@ -639,12 +639,12 @@ export function AdminDataTab({
             </button>
 
             {confirmResetAll ? (
-              <div className="inline-flex items-center gap-1.5 rounded-lg border border-rose-500/50 bg-rose-500/15 px-2.5 py-1">
-                <span className="text-[11px] font-medium text-rose-200">Confirmar reset total?</span>
+              <div className="inline-flex items-center gap-1.5 rounded-lg border border-danger/55 bg-danger/15 px-2.5 py-1">
+                <span className="text-[11px] font-medium text-danger">Confirmar reset total?</span>
                 <button
                   type="button"
                   onClick={clearAllLocal}
-                  className="rounded bg-rose-500 px-2 py-0.5 text-[11px] font-semibold text-white hover:bg-rose-600"
+                  className="rounded bg-danger px-2 py-0.5 text-[11px] font-semibold text-white hover:opacity-90"
                 >
                   Sim
                 </button>
@@ -660,7 +660,7 @@ export function AdminDataTab({
               <button
                 type="button"
                 onClick={() => setConfirmResetAll(true)}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-rose-500/35 bg-rose-500/10 px-3 text-xs font-medium text-rose-200 transition-colors hover:bg-rose-500/20"
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-danger/50 bg-danger/12 px-3 text-xs font-semibold text-danger transition-colors hover:bg-danger/20"
               >
                 <RotateCcw size={13} aria-hidden="true" />
                 Zerar dados locais
@@ -712,7 +712,7 @@ export function AdminDataTab({
                         <button
                           type="button"
                           onClick={() => clearOneSlot(slot)}
-                          className="inline-flex h-7 items-center rounded-md bg-rose-500 px-2 text-[11px] font-semibold text-white"
+                          className="inline-flex h-7 items-center rounded-md bg-danger px-2 text-[11px] font-semibold text-white"
                         >
                           Confirmar
                         </button>
@@ -721,7 +721,7 @@ export function AdminDataTab({
                           type="button"
                           disabled={slot.raw === null}
                           onClick={() => setConfirmClearKey(slot.key)}
-                          className="inline-flex h-7 items-center gap-1 rounded-md border border-line bg-surface-2 px-2 text-[11px] text-text-soft transition-colors hover:border-rose-500/45 hover:text-rose-200 disabled:opacity-35"
+                          className="inline-flex h-7 items-center gap-1 rounded-md border border-line bg-surface-2 px-2 text-[11px] text-text-soft transition-colors hover:border-danger/55 hover:text-danger disabled:opacity-35"
                         >
                           <Trash2 size={11} aria-hidden="true" />
                           Limpar
