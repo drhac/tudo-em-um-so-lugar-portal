@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T03:53:26.392Z",
+  "generatedAt": "2026-12-07T04:00:03.639Z",
   "summary": {
-    "generatedAt": "2026-12-07T03:53:26.392Z",
+    "generatedAt": "2026-12-07T04:00:03.639Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 510,
-    "shallow": 18,
-    "missing": 19,
-    "coveragePct": 93
+    "covered": 516,
+    "shallow": 16,
+    "missing": 15,
+    "coveragePct": 94
   },
   "disciplines": [
     {
@@ -15,10 +15,10 @@
       "subjectName": "Geografia",
       "areaId": "humanas",
       "totalTopics": 65,
-      "covered": 54,
+      "covered": 57,
       "shallow": 3,
-      "missing": 8,
-      "coveragePct": 83
+      "missing": 5,
+      "coveragePct": 88
     },
     {
       "subjectSlug": "historia",
@@ -105,10 +105,10 @@
       "subjectName": "Biologia",
       "areaId": "naturezas",
       "totalTopics": 80,
-      "covered": 74,
-      "shallow": 5,
-      "missing": 1,
-      "coveragePct": 93
+      "covered": 77,
+      "shallow": 3,
+      "missing": 0,
+      "coveragePct": 96
     },
     {
       "subjectSlug": "quimica",
@@ -161,155 +161,8 @@
       "coveragePct": 93
     }
   ],
-  "lessonsWithGaps": 31,
+  "lessonsWithGaps": 29,
   "queue": [
-    {
-      "key": "geography-content/geopolitica-e-conflitos",
-      "subjectSlug": "geografia",
-      "subject": "Geografia",
-      "areaId": "humanas",
-      "dir": "geography-content",
-      "slug": "geopolitica-e-conflitos",
-      "targetFile": "site/lib/topics/geography-content/geopolitica-e-conflitos.ts",
-      "missing": [
-        {
-          "id": "geo-geopolitica-oriente-medio",
-          "label": "Geopolítica do Oriente Médio: Questão Israel-Palestina, Petróleo e Conflitos Regionais",
-          "terms": [
-            "Israel",
-            "Palestina",
-            "Oriente Médio"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        },
-        {
-          "id": "geo-geopolitica-ucrania-otan",
-          "label": "Guerra da Ucrânia, Expansão da OTAN e Geopolítica da Rússia",
-          "terms": [
-            "Ucrânia",
-            "OTAN",
-            "Rússia"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        },
-        {
-          "id": "geo-geopolitica-china-eua",
-          "label": "Disputa Geopolítica e Tecnológica China-EUA e Nova Rota da Seda",
-          "terms": [
-            "Nova Rota da Seda",
-            "guerra comercial",
-            "Taiwan"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 15
-    },
-    {
-      "key": "biology-content/genetica-molecular-e-biotecnologia",
-      "subjectSlug": "biologia",
-      "subject": "Biologia",
-      "areaId": "naturezas",
-      "dir": "biology-content",
-      "slug": "genetica-molecular-e-biotecnologia",
-      "targetFile": "site/lib/topics/biology-content/genetica-molecular-e-biotecnologia.ts",
-      "missing": [
-        {
-          "id": "bio-grupos-sanguineos-abo-rh",
-          "label": "Sistema ABO, Fator Rh e Eritroblastose Fetal",
-          "terms": [
-            "sistema abo",
-            "fator rh",
-            "eritroblastose fetal",
-            "codominancia",
-            "alelos multiplos"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "UNIOESTE",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [
-        {
-          "id": "bio-leis-de-mendel-heredogramas",
-          "label": "Primeira e Segunda Leis de Mendel e Análise de Heredogramas",
-          "terms": [
-            "primeira lei de mendel",
-            "segunda lei de mendel",
-            "heredograma",
-            "heredogramas",
-            "segregacao independente"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "UNIOESTE",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 2
-        },
-        {
-          "id": "bio-heranca-ligada-ao-sexo",
-          "label": "Herança Ligada ao Sexo (Daltonismo e Hemofilia) e Epistasia",
-          "terms": [
-            "heranca ligada ao sexo",
-            "daltonismo",
-            "hemofilia",
-            "epistasia",
-            "cromossomo x"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 9
-    },
     {
       "key": "geography-content/urbanizacao",
       "subjectSlug": "geografia",

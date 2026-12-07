@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T03:39:52.750Z",
+  "lastRunAt": "2026-12-07T03:59:08.232Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8029,6 +8029,54 @@
       "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T03:39:52.750Z"
+    },
+    {
+      "id": "geography-content/geopolitica-e-conflitos-p3b-2026-12-07T03:59:06.141Z",
+      "phase": 4,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "geopolitica-e-conflitos",
+      "href": "/humanas/geografia/geopolitica-e-conflitos/",
+      "beforeChars": 4565,
+      "addedChars": 9607,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Geopolítica do Oriente Médio: Questão Israel-Palestina, Petróleo e Conflitos Regionais",
+        "Guerra da Ucrânia, Expansão da OTAN e Geopolítica da Rússia",
+        "Disputa Geopolítica e Tecnológica China-EUA e Nova Rota da Seda",
+        "Tabela Comparativa: Conflitos e Disputas Geopolíticas Atuais",
+        "Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T03:59:06.141Z"
+    },
+    {
+      "id": "biology-content/genetica-molecular-e-biotecnologia-p3b-2026-12-07T03:59:08.232Z",
+      "phase": 4,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "genetica-molecular-e-biotecnologia",
+      "href": "/naturezas/biologia/genetica-molecular-e-biotecnologia/",
+      "beforeChars": 57745,
+      "addedChars": 9804,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Sistema ABO, Fator Rh e Eritroblastose Fetal",
+        "Primeira e Segunda Leis de Mendel e Análise de Heredogramas",
+        "Herança Ligada ao Sexo (Daltonismo e Hemofilia) e Epistasia",
+        "Tabela Comparativa dos Conceitos Canônicos",
+        "Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T03:59:08.232Z"
     }
   ]
 }
