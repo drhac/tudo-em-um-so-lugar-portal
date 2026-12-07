@@ -107,7 +107,31 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T02:39:40.736Z"
+    },
+    "biology-content/dinamica-populacoes-sucessao-ecologica": {
+      "subject": "Biologia",
+      "slug": "dinamica-populacoes-sucessao-ecologica",
+      "deckKey": "naturezas/biologia/dinamica-populacoes-sucessao-ecologica",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T02:55:15.532Z"
+    },
+    "physical-education-content/inclusao-e-adaptacao": {
+      "subject": "Educação Física",
+      "slug": "inclusao-e-adaptacao",
+      "deckKey": "outros/educacao-fisica/inclusao-e-adaptacao",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -283,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T02:54:55.416Z"
     }
   },
-  "lastRunAt": "2026-12-07T02:39:40.736Z"
+  "lastRunAt": "2026-12-07T02:54:55.416Z"
 }

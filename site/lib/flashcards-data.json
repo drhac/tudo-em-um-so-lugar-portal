@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:39:40.736Z",
+  "updatedAt": "2026-12-07T02:54:55.416Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -519,6 +519,124 @@
           "front": "Qual a diferença entre jogos de cooperação e de oposição?",
           "back": "Cooperação prioriza colaboração mútua sem eliminação; oposição coloca equipes ou indivíduos em confronto direto por vitória.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/biologia/dinamica-populacoes-sucessao-ecologica": {
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "subjectSlug": "biologia",
+      "slug": "dinamica-populacoes-sucessao-ecologica",
+      "updatedAt": "2026-12-07T02:55:15.532Z",
+      "cards": [
+        {
+          "front": "Qual a fórmula da variação do tamanho de uma população em um intervalo de tempo?",
+          "back": "Variação = nascimentos + imigração - mortes - emigração. Nascimentos e imigração aumentam a população; mortes e emigração a reduzem.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é capacidade de suporte (K) no modelo logístico de crescimento populacional?",
+          "back": "É o tamanho populacional máximo que o ambiente pode sustentar indefinidamente, dadas as limitações de recursos como alimento, espaço e abrigo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual padrão de distribuição espacial ocorre quando indivíduos ficam agrupados em torno de recursos, como capivaras em margens de rios?",
+          "back": "Distribuição agregada. Os indivíduos se concentram em torno de recursos essenciais ou devido a comportamento social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual curva de sobrevivência caracteriza humanos e grandes mamíferos, com alta sobrevivência até idades avançadas?",
+          "back": "Curva tipo I. A maioria dos indivíduos sobrevive até idades avançadas, com mortalidade concentrada no final da vida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação formal entre produtividade primária bruta, líquida e respiração autotrófica?",
+          "back": "PPL = PPB - Ra. A produtividade primária líquida é a energia fixada pela fotossíntese menos a gasta na respiração dos próprios produtores.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre sucessão primária e secundária?",
+          "back": "Primária ocorre em áreas sem solo prévio, como rochas nuas. Secunda ocorre em áreas com solo remanescente após perturbação, como queimadas ou abandono agrícola.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são espécies pioneiras na sucessão ecológica?",
+          "back": "São as primeiras espécies a colonizar ambientes desprovidos de vida ou gravemente perturbados, geralmente tolerantes a condições adversas e capazes de iniciar a formação de solo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre resistência e resiliência ecológica?",
+          "back": "Resistência é a capacidade de sofrer pouca mudança diante de uma perturbação. Resiliência é a capacidade de retornar ao estado original após ser perturbado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de clímax é determinado principalmente pelas condições do solo?",
+          "back": "Clímax edáfico. O solo, mais que o clima, é o fator dominante que determina a composição da comunidade clímax local.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao confundir ecótono com ecossistema?",
+          "back": "Ecótono é a zona de transição entre dois ecossistemas, com efeito borda e espécies de ambos, não um ecossistema com limites nítidos e imutáveis.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/educacao-fisica/inclusao-e-adaptacao": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "inclusao-e-adaptacao",
+      "updatedAt": "2026-12-07T02:54:55.416Z",
+      "cards": [
+        {
+          "front": "Qual o ano e local dos primeiros Jogos Paralímpicos oficiais e quem idealizou os Jogos de Stoke Mandeville em 1948?",
+          "back": "Roma em 1960. Ludwig Guttmann idealizou os Jogos de Stoke Mandeville em 1948 para reabilitar veteranos com lesão medular.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que todos os jogadores de Goalball, incluindo os com baixa visão, usam vendas opacas nos olhos?",
+          "back": "Para garantir equidade competitiva total, anulando qualquer resíduo visual e igualando as condições entre atletas com diferentes níveis de deficiência visual.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual termo é consagrado pela ONU e pela LBI (Lei 13.146/2015) e por que evitar “portador de deficiência”?",
+          "back": "Pessoa com Deficiência (PcD). “Portador” trata a deficiência como objeto separado da pessoa, configurando linguagem capacitista ultrapassada.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre adaptação, modificação e substituição de conteúdo curricular em Educação Física?",
+          "back": "Adaptação mantém objetivos e altera meios; modificação muda objetivos ou conteúdos; substituição troca o conteúdo por outro diferente, respeitando a matriz de habilidades da etapa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o Plano Educacional Individualizado (PEI) e quem o elabora?",
+          "back": "Documento com metas, estratégias e adaptações para o estudante com deficiência. É elaborado pela equipe multiprofissional com a família e revisado periodicamente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os três modelos teóricos da deficiência e qual foca nas barreiras ambientais?",
+          "back": "Médico (foco no corpo), Social (foco nas barreiras sociais e ambientais) e Biopsicossocial (interação entre ambos). O modelo social foca nas barreiras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são exemplos de barreiras atitudinais na Educação Física inclusiva?",
+          "back": "Ableísmo, superproteção e baixas expectativas dos professores e colegas em relação ao estudante com deficiência.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que o Design Universal para a Aprendizagem (DUA) propõe para a Educação Física?",
+          "back": "Múltiplos meios de representação, expressão e engajamento, tornando o currículo acessível a todos desde o planejamento, sem necessidade de adaptações posteriores.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a responsabilidade do professor de EF quanto à acessibilidade arquitetônica na escola?",
+          "back": "Identificar barreiras e solicitar adaptações à gestão, mas a responsabilidade legal pela infraestrutura é do Estado e da escola, não apenas do professor.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quando a inclusão plena na aula de Educação Física pode não ser viável?",
+          "back": "Quando há risco comprovado à segurança do estudante ou de outros, devendo ser oferecida alternativa equivalente com acompanhamento da equipe multiprofissional.",
+          "tag": "Exceção"
         }
       ]
     }

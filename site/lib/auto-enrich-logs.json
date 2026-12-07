@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T02:39:40.736Z",
+  "lastRunAt": "2026-12-07T02:54:55.416Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -7939,6 +7939,34 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T02:39:40.736Z"
+    },
+    {
+      "id": "biology-content/dinamica-populacoes-sucessao-ecologica-p3-2026-12-07T02:55:15.532Z",
+      "phase": 3,
+      "subject": "Biologia",
+      "areaId": "naturezas",
+      "slug": "dinamica-populacoes-sucessao-ecologica",
+      "href": "/naturezas/biologia/dinamica-populacoes-sucessao-ecologica/",
+      "beforeChars": 58170,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T02:55:15.532Z"
+    },
+    {
+      "id": "physical-education-content/inclusao-e-adaptacao-p3-2026-12-07T02:54:55.416Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "inclusao-e-adaptacao",
+      "href": "/outros/educacao-fisica/inclusao-e-adaptacao/",
+      "beforeChars": 56080,
+      "addedChars": -283,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T02:54:55.416Z"
     }
   ]
 }
