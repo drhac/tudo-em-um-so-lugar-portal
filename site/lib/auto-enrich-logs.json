@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T12:25:03.785Z",
+  "lastRunAt": "2026-12-07T12:41:07.084Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9365,6 +9365,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T12:25:03.785Z"
+    },
+    {
+      "id": "geography-content/cartografia-p3-2026-12-07T12:40:01.835Z",
+      "phase": 3,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "cartografia",
+      "href": "/humanas/geografia/cartografia/",
+      "beforeChars": 53262,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T12:40:01.835Z"
+    },
+    {
+      "id": "redacao-content/introducao-p3-2026-12-07T12:41:07.084Z",
+      "phase": 3,
+      "subject": "Redação",
+      "areaId": "outros",
+      "slug": "introducao",
+      "href": "/outros/redacao/introducao/",
+      "beforeChars": 44037,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T12:41:07.084Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:25:03.785Z",
+  "updatedAt": "2026-12-07T12:41:07.084Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -2997,6 +2997,124 @@
           "front": "Qual é a diferença entre interlocutor real e imaginário na redação vestibular?",
           "back": "O interlocutor real é a banca examinadora; o imaginário é o destinatário do gênero exigido, como secretário ou leitor de jornal, determinando o registro de linguagem.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/geografia/cartografia": {
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "subjectSlug": "geografia",
+      "slug": "cartografia",
+      "updatedAt": "2026-12-07T12:40:01.835Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre cartografia geral e cartografia temática?",
+          "back": "Cartografia geral representa elementos físicos e culturais integrados, sem priorizar um fenômeno, como cartas topográficas. Cartografia temática enfatiza um tema específico, como população, clima ou uso do solo, exigindo variável visual adequada ao dado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como calcular a distância real D usando escala numérica E=1:n e distância no mapa d?",
+          "back": "D = n·d, com d e D na mesma unidade. Converta cm, m ou km antes da operação. Exemplo: d=5 cm em escala 1:100.000 resulta em D=500.000 cm = 5 km.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o mapa de Mercator exagera áreas próximas aos polos?",
+          "back": "Mercator é cilíndrica conforme: preserva ângulos e formas locais, mas alonga paralelas com o aumento da latitude, distorcendo áreas e fazendo regiões polares parecerem muito maiores do que são.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença entre latitude e longitude?",
+          "back": "Latitude mede distância angular ao Equador (0° a 90° N/S) pelos paralelos. Longitude mede distância angular ao meridiano de Greenwich (0° a 180° L/O) pelos meridianos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como estimar diferença horária entre dois locais pela longitude?",
+          "back": "Diferença horária = diferença de longitude ÷ 15° por hora. É referência aproximada; fusos civis têm limites políticos e podem variar dessa regra.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são elipses de Tissot e para que servem?",
+          "back": "Elipses de Tissot representam graficamente a distorção de escala, forma e área em projeções cartográficas, mostrando como um círculo infinitesimal na superfície terrestre se deforma ao ser projetado no plano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é generalização cartográfica?",
+          "back": "Processo de seleção, simplificação, simbolização e exagero de elementos para representar o espaço em escala reduzida, omitindo detalhes irrelevantes e destacando o tema do mapa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro comum ao medir distâncias em projeção de Mercator?",
+          "back": "Assumir que distâncias iguais no mapa correspondem a distâncias reais iguais em qualquer latitude. Em Mercator, o alongamento aumenta com a latitude, distorcendo medições longe do Equador.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são mapas como construção social segundo a deconstrução cartográfica?",
+          "back": "Mapas não são cópias neutras do mundo; escala, projeção, recorte, símbolos e cores refletem escolhas do cartógrafo e interesses sociais, produzindo viés de representação e destacando certos fenômenos em detrimento de outros.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a relação entre fusos horários e meridianos?",
+          "back": "Cada fuso horário teórico abrange 15° de longitude, correspondendo a uma hora de diferença. No entanto, fusos civis seguem limites políticos e podem não coincidir exatamente com os meridianos.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/redacao/introducao": {
+      "subject": "Redação",
+      "areaId": "outros",
+      "subjectSlug": "redacao",
+      "slug": "introducao",
+      "updatedAt": "2026-12-07T12:41:07.084Z",
+      "cards": [
+        {
+          "front": "Quais são as três funções encadeadas da introdução de alto nível em redação de vestibular?",
+          "back": "Contextualização com repertório pertinente, ponte/problematização conectando à realidade brasileira com todas as palavras-chave do tema, e tese explícita com projeto de texto anunciando dois eixos argumentativos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o tamanho ideal da introdução em redações de até 30 linhas e quantos períodos geralmente a compõem?",
+          "back": "Entre 5 e 7 linhas, geralmente 3 períodos bem articulados, dedicando no máximo 2 a 3 linhas à contextualização para não espremer a tese.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que evitar abrir a introdução com clichês temporais vazios como Desde os primórdios da humanidade?",
+          "back": "Gastam linhas preciosas sem informar nada relevante ao tema, enfraquecem a abertura e reduzem a densidade informativa esperada pelo avaliador.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual erro ocorre ao omitir palavras-chave do tema na introdução e deixá-las apenas para o segundo parágrafo?",
+          "back": "Aumenta o risco de leitura de tangenciamento, pois o recorte principal não fica explícito desde a abertura, prejudicando a competência 2 do ENEM.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença fundamental entre introdução expositiva e argumentativa quanto à presença do enunciador?",
+          "back": "Na expositiva o enunciador tende a se manter neutro ou oculto, enquanto na argumentativa assume posição clara, defende tese e constrói ethos autoral perante o leitor.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as três instâncias de enunciação que devem ser controladas na introdução dissertativo-argumentativa?",
+          "back": "Locutor, instância que produz o enunciado e assume as afirmações; alocutário, destinatário convocado pelo texto; e sobrelocutor, voz de autoridade ou referência invocada para dar credibilidade ao argumento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza uma introdução jornalística (lead) em contraste com a introdução de redação colegial?",
+          "back": "Começa pelo clímax da apuração respondendo quem, o quê, quando, onde, por que e como, sem tese nem projeto de texto, pois seu objetivo é informar e não convencer.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual estratégia de abertura contrasta um marco histórico com o impasse atual e é considerada segura para vestibular?",
+          "back": "Alusão histórica, que utiliza um fato ou período relevante para contextualizar o tema e estabelecer tensão com a realidade contemporânea a ser problematizada.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é o efeito primazia e por que a primeira frase da introdução é decisiva para o avaliador?",
+          "back": "É o impacto da primeira informação na memória de trabalho do leitor; uma primeira frase densa e adequada atua como âncora atencional, direcionando o processamento profundo do texto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em quais gêneros textuais a introdução pode adiar ou omitir a tese por estratégia retórica deliberada?",
+          "back": "Crônica, conto e ensaio literário, que podem usar in medias res, atmosfera e ausência de tese explícita, diferentemente da redação colegial que exige tese clara desde a abertura.",
+          "tag": "Exceção"
         }
       ]
     }

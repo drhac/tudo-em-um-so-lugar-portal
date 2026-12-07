@@ -611,9 +611,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T12:25:03.785Z"
+    },
+    "geography-content/cartografia": {
+      "subject": "Geografia",
+      "slug": "cartografia",
+      "deckKey": "humanas/geografia/cartografia",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T12:40:01.835Z"
+    },
+    "redacao-content/introducao": {
+      "subject": "Redação",
+      "slug": "introducao",
+      "deckKey": "outros/redacao/introducao",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T12:41:07.084Z"
     }
   },
-  "lastRunAt": "2026-12-07T12:25:03.785Z",
+  "lastRunAt": "2026-12-07T12:41:07.084Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
