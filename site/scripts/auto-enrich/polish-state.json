@@ -1007,9 +1007,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T16:39:47.309Z"
+    },
+    "history-content/america-latina-no-seculo-xx": {
+      "subject": "História",
+      "slug": "america-latina-no-seculo-xx",
+      "deckKey": "humanas/historia/america-latina-no-seculo-xx",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 539,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T16:55:12.078Z"
+    },
+    "literature-content/literatura-contemporanea": {
+      "subject": "Literatura",
+      "slug": "literatura-contemporanea",
+      "deckKey": "outros/literatura/literatura-contemporanea",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 144,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T16:54:56.897Z"
     }
   },
-  "lastRunAt": "2026-12-07T16:39:47.309Z",
+  "lastRunAt": "2026-12-07T16:54:56.897Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

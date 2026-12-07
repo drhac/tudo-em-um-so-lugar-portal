@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T16:39:47.309Z",
+  "lastRunAt": "2026-12-07T16:54:56.897Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9926,6 +9926,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T16:39:47.309Z"
+    },
+    {
+      "id": "history-content/america-latina-no-seculo-xx-p3-2026-12-07T16:55:12.078Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "america-latina-no-seculo-xx",
+      "href": "/humanas/historia/america-latina-no-seculo-xx/",
+      "beforeChars": 60116,
+      "addedChars": 539,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T16:55:12.078Z"
+    },
+    {
+      "id": "literature-content/literatura-contemporanea-p3-2026-12-07T16:54:56.897Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "literatura-contemporanea",
+      "href": "/outros/literatura/literatura-contemporanea/",
+      "beforeChars": 48296,
+      "addedChars": 144,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T16:54:56.897Z"
     }
   ]
 }

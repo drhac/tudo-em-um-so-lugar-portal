@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:39:47.309Z",
+  "updatedAt": "2026-12-07T16:54:56.897Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -4913,6 +4913,124 @@
         {
           "front": "O que caracteriza a Competência de Área 5 do ENEM segundo a Matriz de Referência do INEP?",
           "back": "Analisar, interpretar e aplicar recursos expressivos das linguagens, relacionando textos com seus contextos, sem se restringir à identificação de autores ou títulos.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/america-latina-no-seculo-xx": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "america-latina-no-seculo-xx",
+      "updatedAt": "2026-12-07T16:55:12.078Z",
+      "cards": [
+        {
+          "front": "Qual a fórmula dos termos de troca segundo Prebisch e o que significa sua deterioração secular para países periféricos?",
+          "back": "Termos de troca = índice de preços das exportações dividido pelo índice de preços das importações. Deterioração significa que, ao longo do tempo, o país periférico precisa exportar volumes cada vez maiores de produtos primários para importar a mesma quantidade de manufaturados dos países centrais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os três mecanismos que explicam a hipótese Prebisch-Singer de deterioração dos termos de troca?",
+          "back": "1) Elasticidade-renda da demanda por primários inferior à dos manufaturados; 2) Progresso técnico nos países centrais reduz custos dos manufaturados sem repasse aos preços dos primários; 3) Sindicatos fortes nos centros impedem queda de salários, enquanto salários caem na periferia, pressionando preços dos primários.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença conceitual entre estruturalismo cepalino e dependência segundo a taxonomia da aula?",
+          "back": "O estruturalismo cepalino (Prebisch) foca em desigualdades estruturais centro-periferia e propõe ISI e integração regional dentro do capitalismo. A teoria da dependência (ex: Cardoso) enfatiza a subordinação histórica da periferia ao centro, com exploração de surplus e integração desigual ao sistema capitalista mundial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é dependência associada segundo Fernando Henrique Cardoso e como difere do dependencianismo ortodoxo?",
+          "back": "Dependência associada é a tese de que países periféricos podem alcançar desenvolvimento autônomo relativo mediante industrialização e integração seletiva ao capitalismo internacional, sem ruptura total. Difere do dependencianismo ortodoxo, que vê a dependência como estrutura rígida que impede qualquer desenvolvimento genuíno.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o ponto de inflexão geopolítico da Revolução Cubana e em que data ocorreu?",
+          "back": "O fracasso do assalto ao Quartel Moncada, em Santiago de Cuba, em 26 de julho de 1953, liderado por Fidel Castro contra a ditadura de Fulgencio Batista. Apesar da derrota tática, a defesa “La historia me absolverá” projetou Castro e iniciou o processo revolucionário.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as limitações da teoria do foco (foquismo) de Régis Debray e Che Guevara?",
+          "back": "O foquismo pressupõe que um pequeno grupo guerrilheiro pode criar as condições revolucionárias sem apoio prévio das massas urbanas e camponesas. Suas limitações incluem ignorar a organização popular, subestimar a repressão estatal e falhar em contextos sem condições objetivas prévias de insurreição.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais países integram a Operação Condor e qual era seu objetivo nas ditaduras do Cone Sul?",
+          "back": "Articulou repressão entre ditaduras do Cone Sul, especialmente Brasil, Chile, Argentina e Uruguai, com apoio dos EUA. Seu objetivo era coordenar troca de informações, perseguição, sequestro e eliminação de opositores políticos além das fronteiras nacionais, sob a Doutrina de Segurança Nacional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre ALALC (1960) e ALADI (1980) no processo de integração latino-americana?",
+          "back": "ALALC (Associação Latino-Americana de Livre Comércio, 1960) buscava livre comércio gradual com regras rígidas. ALADI (Associação Latino-Americana de Integração, Tratado de Montevidéu de 1980) flexibilizou a integração, permitindo acordos parciais, preferenciais e de escopo limitado, respeitando maior soberania nacional.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os limites da ISI (Industrialização por Substituição de Importações) segundo a aula?",
+          "back": "Crise da balança de pagamentos por necessidade de importar bens de capital e tecnologia; endividamento externo para financiar a indústria; substituição incompleta, pois não se desenvolveu indústria de bens de capital e tecnologia nacional; manutenção da dependência externa de capitais e insumos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais países tiveram industrialização mais avançada na América Latina do século XX e por que a ISI ganhou força neles?",
+          "back": "Brasil, Argentina, México e, em menor escala, Chile e Colômbia. A ISI ganhou força a partir dos anos 1930 e 1940 pela dificuldade de importar durante a Segunda Guerra Mundial e pelas recomendações da CEPAL (criada em 1948 sob Raúl Prebisch), que defendia industrialização para reduzir a dependência de produtos primários.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/literatura/literatura-contemporanea": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "literatura-contemporanea",
+      "updatedAt": "2026-12-07T16:54:56.897Z",
+      "cards": [
+        {
+          "front": "Qual é o traço definidor da literatura contemporânea brasileira pós-1960 segundo a aula?",
+          "back": "Não forma escola unificada nem segue manifesto único; caracteriza-se pela pluralidade de vozes, suportes e linguagens, atravessada por urbanização, ditadura militar, redemocratização e cultura midiática.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual autor é conhecido como o Vampiro de Curitiba e expoente do miniconto urbano?",
+          "back": "Dalton Trevisan, cuja obra explora solidão, erotismo velado e violência cotidiana de Curitiba com início in medias res, elipse e fechamento brusco.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro comum ao tratar Patativa do Assaré na literatura contemporânea?",
+          "back": "Reduzi-lo a espontaneísmo sem técnica; sua obra domina métricas rigorosas como redondilhas, décimas, mote e glosa e sonetos, aliadas à crítica social.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que diferencia a autoficção de um diário ou reportagem documental?",
+          "back": "Na autoficção, a memória pessoal é reorganizada com recursos literários e invenção estética, não se limitando a registro estritamente documental.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a estrutura exemplar de Eles eram muitos cavalos, de Luiz Ruffato?",
+          "back": "Reúne 70 fragmentos curtos de um mesmo dia em São Paulo, misturando gêneros como horóscopo, classificados, prece e diálogo cortado, espelhando o ritmo da metrópole.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a principal contribuição de Rubem Braga à crônica brasileira?",
+          "back": "Elevou a crônica à alta literatura ao fundir lirismo e observação urbana, partindo de fatos cotidianos para alcançar reflexão estética ou crítica social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é literariedade segundo a construção histórica e institucional apresentada?",
+          "back": "Não é propriedade intrínseca dos textos, mas efeito de discursos produzidos por instituições com autoridade para nomear o que é literatura, como academias, editoras e prêmios.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha ao confundir literatura contemporânea com um movimento unificado?",
+          "back": "Adélia Prado, Hilda Hilst e Patativa do Assaré têm poéticas profundamente distintas, provando que não há regras fixas nem escola única no período.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o objetivo da literatura negra brasileira contemporânea segundo a aula?",
+          "back": "Romper com o personagem negro como coadjuvante exótico ou vítima passiva, instaurando poética de autodefinição que reconfigura a língua a partir de matrizes africanas e afro-brasileiras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o papel dos saraus de periferia na literatura contemporânea?",
+          "back": "Espaços de circulação de poesia oral e escrita a partir dos anos 1990 e 2000 que desafiam o monopólio das grandes editoras sobre o reconhecimento literário.",
           "tag": "Conceito"
         }
       ]
