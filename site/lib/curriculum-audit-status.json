@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T04:37:24.531Z",
+  "generatedAt": "2026-12-07T04:52:32.244Z",
   "summary": {
-    "generatedAt": "2026-12-07T04:37:24.531Z",
+    "generatedAt": "2026-12-07T04:52:32.244Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 523,
+    "covered": 524,
     "shallow": 15,
-    "missing": 9,
+    "missing": 8,
     "coveragePct": 96
   },
   "disciplines": [
@@ -15,10 +15,10 @@
       "subjectName": "Geografia",
       "areaId": "humanas",
       "totalTopics": 65,
-      "covered": 61,
+      "covered": 62,
       "shallow": 2,
-      "missing": 2,
-      "coveragePct": 94
+      "missing": 1,
+      "coveragePct": 95
     },
     {
       "subjectSlug": "historia",
@@ -161,39 +161,8 @@
       "coveragePct": 93
     }
   ],
-  "lessonsWithGaps": 24,
+  "lessonsWithGaps": 23,
   "queue": [
-    {
-      "key": "geography-content/migracoes",
-      "subjectSlug": "geografia",
-      "subject": "Geografia",
-      "areaId": "humanas",
-      "dir": "geography-content",
-      "slug": "migracoes",
-      "targetFile": "site/lib/topics/geography-content/migracoes.ts",
-      "missing": [
-        {
-          "id": "geo-migracao-pendular-sazonal",
-          "label": "Migração Pendular, Transumância e Mobilidade Cotidiana",
-          "terms": [
-            "migração pendular",
-            "transumância",
-            "cidades-dormitório"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
     {
       "key": "geography-content/regioes-brasileiras",
       "subjectSlug": "geografia",

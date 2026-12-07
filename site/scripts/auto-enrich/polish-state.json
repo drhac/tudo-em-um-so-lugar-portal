@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T04:36:26.588Z",
+  "lastRunAt": "2026-12-07T04:51:22.782Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -304,6 +304,21 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T04:36:26.588Z"
+    },
+    "geography-content/migracoes": {
+      "subject": "Geografia",
+      "slug": "migracoes",
+      "addedChars": 9509,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Migração Pendular",
+        "Transumância",
+        "Mobilidade Cotidiana",
+        "Tabela Comparativa: Conceitos de Mobilidade e Migração",
+        "Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T04:51:22.782Z"
     }
   }
 }

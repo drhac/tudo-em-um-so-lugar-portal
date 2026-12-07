@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T04:36:26.588Z",
+  "lastRunAt": "2026-12-07T04:51:22.782Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8223,6 +8223,30 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T04:36:26.588Z"
+    },
+    {
+      "id": "geography-content/migracoes-p3b-2026-12-07T04:51:22.782Z",
+      "phase": 4,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "migracoes",
+      "href": "/humanas/geografia/migracoes/",
+      "beforeChars": 5103,
+      "addedChars": 9509,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Migração Pendular",
+        "Transumância",
+        "Mobilidade Cotidiana",
+        "Tabela Comparativa: Conceitos de Mobilidade e Migração",
+        "Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T04:51:22.782Z"
     }
   ]
 }
