@@ -1055,9 +1055,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T17:10:05.774Z"
+    },
+    "history-content/colonizacao-portuguesa": {
+      "subject": "História",
+      "slug": "colonizacao-portuguesa",
+      "deckKey": "humanas/historia/colonizacao-portuguesa",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T17:25:04.320Z"
+    },
+    "literature-content/classicismo-e-camoes": {
+      "subject": "Literatura",
+      "slug": "classicismo-e-camoes",
+      "deckKey": "outros/literatura/classicismo-e-camoes",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": -4,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T17:25:32.539Z"
     }
   },
-  "lastRunAt": "2026-12-07T17:10:05.774Z",
+  "lastRunAt": "2026-12-07T17:25:32.539Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

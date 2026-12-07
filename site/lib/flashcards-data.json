@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:10:05.774Z",
+  "updatedAt": "2026-12-07T17:25:32.539Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5150,6 +5150,124 @@
           "front": "Qual é o risco de confundir literatura afro-brasileira com literatura africana de língua portuguesa?",
           "back": "São tradições distintas: a afro-brasileira nasce no Brasil com autores como Maria Firmina dos Reis e Lima Barreto; a africana de língua portuguesa inclui autores como Mia Couto, Paulina Chiziane e Pepetela, com contextos históricos e geográficos próprios.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/colonizacao-portuguesa": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "colonizacao-portuguesa",
+      "updatedAt": "2026-12-07T17:25:04.320Z",
+      "cards": [
+        {
+          "front": "Qual foi o marco inicial da colonização sistemática portuguesa no Brasil e qual instituição foi criada em 1534?",
+          "back": "A colonização sistemática iniciou-se com a expedição de Martim Afonso de Sousa em 1530. Em 1534, a Coroa criou as capitanias hereditárias, doando faixas litorâneas a donatários para ocupação privada com baixo investimento régio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o principal motivo da transferência da capital do Brasil de Salvador para o Rio de Janeiro em 1763?",
+          "back": "A transferência acompanhou o crescimento econômico e estratégico da região mineradora do Sudeste, aproximando a administração dos centros de produção de ouro e reforçando a defesa contra investidas estrangeiras no Sul.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tratado estabeleceu o princípio de divisão do mundo entre Portugal e Espanha em 1494 e qual foi a linha de demarcação?",
+          "back": "O Tratado de Tordesilhas estabeleceu a divisão por um meridiano a 370 léguas a oeste das Ilhas de Cabo Verde, atribuindo terras a leste a Portugal e a oeste à Espanha.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o destino econômico das capitanias hereditárias e quais duas tiveram êxito relevante?",
+          "back": "A maioria das capitanias fracassou por falta de recursos, distância e resistência indígena. Apenas Pernambuco e São Vicente tiveram êxito econômico relevante, baseados respectivamente no açúcar e na pecuária/erva-mate.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a pegadinha ao interpretar uma lei que restringia a escravização indígena na América Portuguesa?",
+          "back": "A existência de norma proibitiva não prova o fim da prática. Há diferença entre legislação e aplicação efetiva; registros de expedições e trabalho mostram que a coerção indígena persistiu apesar das restrições legais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais foram as principais formas de trabalho e coerção laboral na América Portuguesa?",
+          "back": "Trabalho escravo africano, trabalho indígena (incluindo missões e entradas), trabalho livre e semiliber, e trabalho forçado nas entradas e bandeiras. A escravidão africana ampliou-se com o tráfico atlântico para lavoura, minas e cidades.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual era a função da Companhia Geral de Comércio no sistema colonial português?",
+          "back": "Era um instrumento do pacto mercantil criado para monopolizar o comércio de determinadas regiões, como Pernambuco e Paraíba, estimulando a produção de açúcar e restringindo o comércio externo livre da colônia.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o papel das fronteiras na expansão territorial portuguesa além da linha de Tordesilhas?",
+          "back": "As fronteiras resultaram de conflito e tratados, não de ocupação pacífica. Expedições, pecuária, missões e mineração avançaram além de Tordesilhas, consolidando o território português por meio de disputa e negociação com Espanha e povos indígenas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais grupos compunham a estratificação social na América Portuguesa?",
+          "back": "Elite branca portuguesa, brancos nascidos na colônia (crioulos), indígenas, africanos e afro-brasileiros, e mestiços e caboclos. A estratificação estava ligada à origem, cor, condição legal e acesso ao poder e à terra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a principal atividade econômica dos domínios portugueses em Terra Nova e Labrador no início do século XVI?",
+          "back": "A pesca sazonal do bacalhau e a extração de baleias. Navios portugueses salgavam o pescado a bordo ou em estaleiros temporários, abastecendo o reino e mercados católicos da Europa.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/literatura/classicismo-e-camoes": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "classicismo-e-camoes",
+      "updatedAt": "2026-12-07T17:25:32.539Z",
+      "cards": [
+        {
+          "front": "Qual a diferença formal entre medida velha e medida nova na poesia de Camões?",
+          "back": "Medida velha: redondilha menor (5 sílabas) ou maior (7 sílabas), herança medieval. Medida nova: decassílabo (10 sílabas), base do soneto e de Os Lusíadas, trazida por Sá de Miranda do Renascimento italiano.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são as três grandes gerações do Classicismo português e seus principais representantes?",
+          "back": "Primeira geração: Sá de Miranda e António Ferreira. Segunda geração: Bernardim Ribeiro e António Gonçalves de Bandarra. Terceira geração: Camões, Jorge de Montemor e António Ferreira (jovem).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a estrutura métrica e de rimas da oitava-rima camoniana em Os Lusíadas?",
+          "back": "Estrofe de oito versos decassílabos com esquema ABABABCC, onde o par final (CC) costuma criar efeito de suspense ou fechamento brusco.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a função ideológica do Velho do Restelo em Os Lusíadas?",
+          "back": "Voz profética e crítica ao imperialismo manuelino, alertando para a ganância, a decadência moral e o desengano diante da expansão ultramarina, contrariando a leitura ufanista.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o significado do trecho do Epílogo “No mais, Musa, no mais...”?",
+          "back": "Expressa a melancolia do poder e o desengano camoniano, encerrando a epopeia com cansaço diante da glória imperial e da decadência humana.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre a Carta de Pero Vaz de Caminha e literatura de ficção nacional?",
+          "back": "É um documento informativo colonial de 1500, escrito sob perspectiva eurocêntrica portuguesa, com objetivo de relato, posse e catequese, não uma obra ficcional.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como se organiza a lírica camoniana segundo o neoplatonismo amoroso?",
+          "back": "Idealização da amada, dor do amor impossível e busca de transcendência espiritual, com influência petrarquista e temas de desconcerto do mundo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os gêneros líricos camonianos e suas formas métricas?",
+          "back": "Canções (decassílabos e endecassílabos), sonetos (decassílabos), redondilhas (medida velha) e sextinas, reunidas postumamente nas Rimas (1595).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre Os Lusíadas e a Eneida de Virgílio?",
+          "back": "Espelha a estrutura virgiliana da digressão histórica narrada a um rei, mas Camões inverte a hierarquia ao fundir o presente da viagem com a gênese da nação portuguesa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a importância de António Ferreira para o classicismo português?",
+          "back": "Defensor da métrica clássica e da pureza da língua, autor da tragédia Inês de Castro e representante do classicismo rigoroso na primeira geração.",
+          "tag": "Conceito"
         }
       ]
     }

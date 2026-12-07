@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T17:10:05.774Z",
+  "lastRunAt": "2026-12-07T17:25:32.539Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -9994,6 +9994,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T17:10:05.774Z"
+    },
+    {
+      "id": "history-content/colonizacao-portuguesa-p3-2026-12-07T17:25:04.320Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "colonizacao-portuguesa",
+      "href": "/humanas/historia/colonizacao-portuguesa/",
+      "beforeChars": 44241,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T17:25:04.320Z"
+    },
+    {
+      "id": "literature-content/classicismo-e-camoes-p3-2026-12-07T17:25:32.539Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "classicismo-e-camoes",
+      "href": "/outros/literatura/classicismo-e-camoes/",
+      "beforeChars": 55761,
+      "addedChars": -4,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T17:25:32.539Z"
     }
   ]
 }
