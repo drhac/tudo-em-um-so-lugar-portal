@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T05:06:14.675Z",
+  "lastRunAt": "2026-12-07T05:21:25.293Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8272,6 +8272,55 @@
       "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T05:06:14.675Z"
+    },
+    {
+      "id": "math-content/porcentagem-e-proporcao-p3b-2026-12-07T05:21:31.797Z",
+      "phase": 4,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "porcentagem-e-proporcao",
+      "href": "/exatas/matematica/porcentagem-e-proporcao/",
+      "beforeChars": 41723,
+      "addedChars": 7418,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Escala Cartográfica e Razão de Escala",
+        "Escala de Áreas e Escala de Volumes",
+        "Razões Especiais: Áurea, Prateada e Metálicas",
+        "Tabela Comparativa: Escalas e Razões Especiais",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T05:21:31.797Z"
+    },
+    {
+      "id": "math-content/progressoes-aritmeticas-p3b-2026-12-07T05:21:25.293Z",
+      "phase": 4,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "progressoes-aritmeticas",
+      "href": "/exatas/matematica/progressoes-aritmeticas/",
+      "beforeChars": 34775,
+      "addedChars": 4491,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 6,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Soma dos Termos de uma Progressão Aritmética Finita",
+        "Fórmula Geral da Soma de uma PA Finita",
+        "Como Aplicar as Fórmulas com Exemplos Passo a Passo",
+        "Tabela Comparativa das Fórmulas de Soma",
+        "Questões Resolvidas Passo a Passo",
+        "Armadilhas Comuns e Dicas para o Vestibular"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T05:21:25.293Z"
     }
   ]
 }

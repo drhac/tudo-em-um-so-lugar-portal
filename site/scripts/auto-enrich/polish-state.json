@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T05:06:14.675Z",
+  "lastRunAt": "2026-12-07T05:21:25.293Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -335,6 +335,37 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T05:06:14.675Z"
+    },
+    "math-content/porcentagem-e-proporcao": {
+      "subject": "Matemática",
+      "slug": "porcentagem-e-proporcao",
+      "addedChars": 7418,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Escala Cartográfica e Razão de Escala",
+        "Escala de Áreas e Escala de Volumes",
+        "Razões Especiais: Áurea, Prateada e Metálicas",
+        "Tabela Comparativa: Escalas e Razões Especiais",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T05:21:31.797Z"
+    },
+    "math-content/progressoes-aritmeticas": {
+      "subject": "Matemática",
+      "slug": "progressoes-aritmeticas",
+      "addedChars": 4491,
+      "h2Count": 6,
+      "chapterTitles": [
+        "Soma dos Termos de uma Progressão Aritmética Finita",
+        "Fórmula Geral da Soma de uma PA Finita",
+        "Como Aplicar as Fórmulas com Exemplos Passo a Passo",
+        "Tabela Comparativa das Fórmulas de Soma",
+        "Questões Resolvidas Passo a Passo",
+        "Armadilhas Comuns e Dicas para o Vestibular"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T05:21:25.293Z"
     }
   }
 }

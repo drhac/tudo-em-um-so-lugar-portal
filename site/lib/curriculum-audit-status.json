@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T05:07:32.770Z",
+  "generatedAt": "2026-12-07T05:22:18.155Z",
   "summary": {
-    "generatedAt": "2026-12-07T05:07:32.770Z",
+    "generatedAt": "2026-12-07T05:22:18.155Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 524,
+    "covered": 525,
     "shallow": 15,
-    "missing": 8,
+    "missing": 7,
     "coveragePct": 96
   },
   "disciplines": [
@@ -135,10 +135,10 @@
       "subjectName": "Matemática",
       "areaId": "exatas",
       "totalTopics": 32,
-      "covered": 27,
+      "covered": 28,
       "shallow": 2,
-      "missing": 3,
-      "coveragePct": 84
+      "missing": 2,
+      "coveragePct": 88
     },
     {
       "subjectSlug": "geometria",
@@ -161,7 +161,7 @@
       "coveragePct": 93
     }
   ],
-  "lessonsWithGaps": 23,
+  "lessonsWithGaps": 22,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -179,40 +179,6 @@
             "complexos regionais",
             "Quatro Brasis",
             "região concentrada"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "math-content/porcentagem-e-proporcao",
-      "subjectSlug": "matematica",
-      "subject": "Matemática",
-      "areaId": "exatas",
-      "dir": "math-content",
-      "slug": "porcentagem-e-proporcao",
-      "targetFile": "site/lib/topics/math-content/porcentagem-e-proporcao.ts",
-      "missing": [
-        {
-          "id": "mat-escala-razoes-especiais",
-          "label": "Escala Cartográfica (Linear, de Áreas e de Volumes) e Razões Especiais",
-          "terms": [
-            "escala cartografica",
-            "escala numerica",
-            "razao entre areas",
-            "razao entre volumes",
-            "densidade demografica"
           ],
           "priority": "alta",
           "exams": [
