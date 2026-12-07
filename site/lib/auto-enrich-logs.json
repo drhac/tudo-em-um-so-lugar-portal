@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T07:55:26.294Z",
+  "lastRunAt": "2026-12-07T08:10:11.472Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8747,6 +8747,46 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T07:55:26.294Z"
+    },
+    {
+      "id": "philosophy-content/escolas-filosoficas-p3b-2026-12-07T08:06:38.243Z",
+      "phase": 4,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "escolas-filosoficas",
+      "href": "/humanas/filosofia/escolas-filosoficas/",
+      "beforeChars": 77226,
+      "addedChars": 9324,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 4,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Filosofia da ciência: Popper, Kuhn e a demarcação do conhecimento científico",
+        "Tabela comparativa: Popper e Kuhn na filosofia da ciência",
+        "Exemplos aplicados e resolução passo a passo de questões de vestibular",
+        "Aplicação no contexto brasileiro e paranaense"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T08:06:38.243Z"
+    },
+    {
+      "id": "physical-education-content/esportes-individuais-p3-2026-12-07T08:10:11.472Z",
+      "phase": 3,
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "slug": "esportes-individuais",
+      "href": "/outros/educacao-fisica/esportes-individuais/",
+      "beforeChars": 53657,
+      "addedChars": 1,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T08:10:11.472Z"
     }
   ]
 }

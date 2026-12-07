@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:55:26.294Z",
+  "updatedAt": "2026-12-07T08:10:11.472Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -932,6 +932,65 @@
           "front": "Por que os sistemas energéticos não funcionam ligando um e desligando outro durante o exercício?",
           "back": "Todos atuam de forma integrada e simultânea, variando apenas qual via predomina de acordo com a intensidade e a duração do esforço.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/educacao-fisica/esportes-individuais": {
+      "subject": "Educação Física",
+      "areaId": "outros",
+      "subjectSlug": "educacao-fisica",
+      "slug": "esportes-individuais",
+      "updatedAt": "2026-12-07T08:10:11.472Z",
+      "cards": [
+        {
+          "front": "Segundo a BNCC, qual categoria classifica a natação de 100 m livre e por qual critério de resultado?",
+          "back": "Esporte de marca, pois o desempenho é medido por tempo objetivo, sem interferência direta do oponente na execução do gesto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No atletismo, qual implemento é arremessado e quais são lançados, segundo a nomenclatura oficial?",
+          "back": "O peso é arremessado (empurrado); disco, dardo e martelo são lançados.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a ordem dos estilos no medley individual de natação e por que o revezamento medley começa em costas?",
+          "back": "Individual: borboleta, costas, peito, livre. Revezamento: começa em costas porque a largada é feita dentro da água.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "No judô IJF, o que caracteriza o ippon e qual efeito ele produz no combate?",
+          "back": "Projeção com força, velocidade e controle sobre as costas; imobilização por 20 segundos; ou desistência por chave/estrangulamento. Encerra o combate imediatamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Desde a revisão da IJF, dois waza-ari equivalem a quê e qual é a consequência regulamentar?",
+          "back": "Dois waza-ari equivalem a um ippon (waza-ari-awasete-ippon), encerrando o combate.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Na esgrima, qual arma permite toque em todo o corpo e não utiliza direito de ataque?",
+          "back": "A espada permite toque em todo o corpo e não adota o direito de ataque, diferentemente do florete e do sabre.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença fundamental entre luta greco-romana e luta livre olímpica quanto ao uso das pernas?",
+          "back": "Na greco-romana são proibidas agarraduras abaixo da cintura e o uso das pernas para atacar ou defender; na luta livre são permitidas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o ângulo de lançamento ideal para maximizar a distância de um projétil em lançamento horizontal sem resistência do ar?",
+          "back": "45 graus, pois proporciona o equilíbrio ótimo entre componentes horizontal e vertical da velocidade inicial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a distância oficial da maratona em quilômetros e metros?",
+          "back": "42,195 km, equivalente a 42.195 metros.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o sistema fosfogênico é o principal supridor de energia em provas de velocidade de até 400 m no atletismo?",
+          "back": "Fornece ATP rapidamente por meio da fosfocreatina, sustentando esforços máximos de curta duração, típicos das provas de velocidade.",
+          "tag": "Conceito"
         }
       ]
     }

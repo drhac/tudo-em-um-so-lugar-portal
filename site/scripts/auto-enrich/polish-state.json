@@ -191,9 +191,21 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T07:55:26.294Z"
+    },
+    "physical-education-content/esportes-individuais": {
+      "subject": "Educação Física",
+      "slug": "esportes-individuais",
+      "deckKey": "outros/educacao-fisica/esportes-individuais",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T08:10:11.472Z"
     }
   },
-  "lastRunAt": "2026-12-07T07:55:26.294Z",
+  "lastRunAt": "2026-12-07T08:10:11.472Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -634,6 +646,20 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T07:36:21.461Z"
+    },
+    "philosophy-content/escolas-filosoficas": {
+      "subject": "Filosofia",
+      "slug": "escolas-filosoficas",
+      "addedChars": 9324,
+      "h2Count": 4,
+      "chapterTitles": [
+        "Filosofia da ciência: Popper, Kuhn e a demarcação do conhecimento científico",
+        "Tabela comparativa: Popper e Kuhn na filosofia da ciência",
+        "Exemplos aplicados e resolução passo a passo de questões de vestibular",
+        "Aplicação no contexto brasileiro e paranaense"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T08:06:38.243Z"
     }
   }
 }

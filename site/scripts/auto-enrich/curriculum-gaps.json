@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T07:56:13.246Z",
+  "generatedAt": "2026-12-07T08:10:55.814Z",
   "summary": {
-    "generatedAt": "2026-12-07T07:56:13.246Z",
+    "generatedAt": "2026-12-07T08:10:55.814Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 543,
-    "shallow": 2,
+    "covered": 544,
+    "shallow": 1,
     "missing": 2,
     "coveragePct": 99
   },
@@ -45,10 +45,10 @@
       "subjectName": "Filosofia",
       "areaId": "humanas",
       "totalTopics": 29,
-      "covered": 28,
-      "shallow": 1,
+      "covered": 29,
+      "shallow": 0,
       "missing": 0,
-      "coveragePct": 97
+      "coveragePct": 100
     },
     {
       "subjectSlug": "portugues",
@@ -161,7 +161,7 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 4,
+  "lessonsWithGaps": 3,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -251,36 +251,6 @@
             "UFPR",
             "UEM",
             "FUVEST"
-          ],
-          "occurrences": 2
-        }
-      ],
-      "priorityScore": 1
-    },
-    {
-      "key": "philosophy-content/escolas-filosoficas",
-      "subjectSlug": "filosofia",
-      "subject": "Filosofia",
-      "areaId": "humanas",
-      "dir": "philosophy-content",
-      "slug": "escolas-filosoficas",
-      "targetFile": "site/lib/topics/philosophy-content/escolas-filosoficas.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "fil-epistemologia-popper-kuhn",
-          "label": "Filosofia da Ciência: Karl Popper (Falseabilidade) e Thomas Kuhn (Paradigmas)",
-          "terms": [
-            "falseabilidade",
-            "Karl Popper",
-            "Thomas Kuhn"
-          ],
-          "priority": "media",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL"
           ],
           "occurrences": 2
         }
