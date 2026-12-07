@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T17:40:48.439Z",
+  "lastRunAt": "2026-12-07T17:55:24.327Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10062,6 +10062,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T17:40:48.439Z"
+    },
+    {
+      "id": "history-content/ditadura-militar-p3-2026-12-07T17:55:06.779Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "ditadura-militar",
+      "href": "/humanas/historia/ditadura-militar/",
+      "beforeChars": 51466,
+      "addedChars": 8,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T17:55:06.779Z"
+    },
+    {
+      "id": "literature-content/analise-literaria-e-figuras-de-linguagem-p3-2026-12-07T17:55:24.327Z",
+      "phase": 3,
+      "subject": "Literatura",
+      "areaId": "outros",
+      "slug": "analise-literaria-e-figuras-de-linguagem",
+      "href": "/outros/literatura/analise-literaria-e-figuras-de-linguagem/",
+      "beforeChars": 72686,
+      "addedChars": 481,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T17:55:24.327Z"
     }
   ]
 }

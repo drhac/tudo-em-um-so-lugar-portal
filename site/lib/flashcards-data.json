@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:40:48.439Z",
+  "updatedAt": "2026-12-07T17:55:24.327Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5385,6 +5385,124 @@
         {
           "front": "Como o Arcadismo transpos a Arcádia grega para o Brasil Colônia?",
           "back": "Não reproduziu a paisagem grega literalmente, mas operou uma transposição simbólica filtrada por petrarquismo, Virgílio e Horácio, adaptada ao território colonial.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/ditadura-militar": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "ditadura-militar",
+      "updatedAt": "2026-12-07T17:55:06.779Z",
+      "cards": [
+        {
+          "front": "Qual ato institucional fechou o Congresso Nacional, ampliou cassações e suspendeu garantias individuais em 13 de dezembro de 1968?",
+          "back": "O AI-5, editado pelo presidente Artur da Costa e Silva, marcou o auge do autoritarismo, permitindo fechamento do Legislativo, cassações em massa e suspensão do habeas corpus em crimes políticos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual ato institucional extinguiu os partidos políticos existentes e instaurou o bipartidarismo forçado entre ARENA e MDB?",
+          "back": "O AI-2, de 27 de outubro de 1965, dissolveu todos os partidos e criou o sistema bipartidário, com a ARENA sustentando o governo e o MDB como oposição oficial limitada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual órgão, criado em 1967 e subordinado à Presidência, coordenava a inteligência de Estado e reunia representantes das três Forças Armadas?",
+          "back": "O Serviço Nacional de Informações (SNI) centralizava a inteligência, produzia avaliações estratégicas e mantinha rede de informantes em movimentos estudantis, sindicais, religiosos e partidários.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a principal limitação da Anistia de 1979 em relação aos crimes cometidos por agentes do Estado durante a ditadura?",
+          "back": "A anistia foi ampla, geral e irrestrita, beneficiando tanto perseguidos políticos quanto agentes repressores, o que impediu o julgamento de torturadores e responsáveis por desaparecimentos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que o crescimento do PIB durante o milagre econômico (1968-1973) não comprova melhora nas condições de vida da população?",
+          "back": "O PIB mede produção agregada, não distribuição de renda; o período coexistiu com arrocho salarial, concentração de renda e endividamento externo, sem refletir bem-estar geral.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual presidente iniciou a abertura gradual e controlada, revogou o AI-5 em 1978 e editou a Lei da Anistia em 1979?",
+          "back": "O general Ernesto Geisel, presidente de 1974 a 1979, conduziu a distensão, revogou o AI-5 e assinou a anistia, buscando saída controlada para a crise do regime.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento de 1983-1984 mobilizou multidões por eleições diretas para presidente, mas não conseguiu aprovar a emenda constitucional?",
+          "back": "A campanha Diretas Já mobilizou grandes manifestações populares, mas a emenda Dante de Oliveira foi rejeitada no Congresso, levando à eleição indireta de Tancredo Neves em 1985.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o destino de Tancredo Neves após ser eleito indiretamente em 15 de janeiro de 1985?",
+          "back": "Tancredo Neves adoeceu gravemente, não tomou posse e morreu em 21 de abril de 1985; o vice José Sarney assumiu a presidência, encerrando o ciclo militar.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre regime militar puro e regime civil-militar híbrido na tipologia autoritária?",
+          "back": "No regime militar puro, oficiais controlam diretamente o Executivo e ministérios-chave; no híbrido, um militar preside, mas tecnocratas civis elaboram políticas econômicas e sociais, criando dupla autoridade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel dos Atos Institucionais na estrutura jurídica da ditadura militar brasileira?",
+          "back": "Os Atos Institucionais, especialmente AI-1 e AI-5, autorizaram cassações, extinção de partidos, fechamento do Congresso e suspensão de garantias, legalizando o aparato autoritário do regime.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "outros/literatura/analise-literaria-e-figuras-de-linguagem": {
+      "subject": "Literatura",
+      "areaId": "outros",
+      "subjectSlug": "literatura",
+      "slug": "analise-literaria-e-figuras-de-linguagem",
+      "updatedAt": "2026-12-07T17:55:24.327Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre autor biográfico e eu lírico na poesia?",
+          "back": "O autor biográfico é a pessoa real que escreve; o eu lírico é a voz ficcional construída no poema, podendo ter sexo, idade e personalidade diferentes do autor, como nas cantigas de amigo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que parafrasear um poema é considerado heresia pela Nova Crítica?",
+          "back": "Porque o significado poético é indissociável da forma; alterar a expressão para uma prosa destrói a experiência estética e o sentido orgânico da obra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o erro mais comum na escansão métrica de um verso?",
+          "back": "Contar sílabas gramaticais escritas em vez de sílabas poéticas, ignorando elisões entre vogais e a parada obrigatória na última sílaba tônica do verso.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza um narrador não confiável?",
+          "back": "É o narrador em primeira pessoa cuja versão dos fatos é distorcida por mentira, loucura, parcialidade ou ignorância, exigindo do leitor uma leitura crítica, como Brás Cubas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre narrador onisciente e observador?",
+          "back": "O onisciente acessa pensamentos e sentimentos de todos os personagens; o observador se restringe ao exterior dos fatos, como uma câmera, sem entrar na mente dos personagens.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é verossimilhança na análise narrativa?",
+          "back": "É a coerência interna da narrativa, ou seja, a verossimilhança existe quando a história respeita sua própria lógica, mesmo que seja fantástica ou mítica, não exigindo realismo documental.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função da heresia da paráfrase segundo Cleanth Brooks?",
+          "back": "Afirma que o poema não pode ser reduzido a uma mensagem parafrasável, pois conteúdo e forma são indissociáveis; o valor está na experiência estética da obra como objeto autônomo.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o risco de confundir narrador com autor em questões de vestibular?",
+          "back": "Atribuir ao autor as opiniões, valores ou ações do narrador ou eu lírico, ignorando que o texto constrói vozes ficcionais independentes da biografia do escritor.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é literariedade segundo Roman Jakobson?",
+          "back": "É o conjunto de propriedades que tornam um texto literário, destacando a função poética da linguagem, na qual a mensagem se valoriza por si mesma, com conotação, ficcionalidade e intenção estética.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três grandes gêneros literários segundo Aristóteles?",
+          "back": "Gênero lírico (subjetividade e eu lírico), épico/narrativo (relato de ações por narrador) e dramático (concebido para encenação, com falas diretas e rubricas).",
           "tag": "Conceito"
         }
       ]

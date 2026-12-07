@@ -1103,9 +1103,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T17:40:48.439Z"
+    },
+    "history-content/ditadura-militar": {
+      "subject": "História",
+      "slug": "ditadura-militar",
+      "deckKey": "humanas/historia/ditadura-militar",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 8,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T17:55:06.779Z"
+    },
+    "literature-content/analise-literaria-e-figuras-de-linguagem": {
+      "subject": "Literatura",
+      "slug": "analise-literaria-e-figuras-de-linguagem",
+      "deckKey": "outros/literatura/analise-literaria-e-figuras-de-linguagem",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 481,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T17:55:24.327Z"
     }
   },
-  "lastRunAt": "2026-12-07T17:40:48.439Z",
+  "lastRunAt": "2026-12-07T17:55:24.327Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
