@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T05:21:25.293Z",
+  "lastRunAt": "2026-12-07T05:36:26.206Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -366,6 +366,38 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T05:21:25.293Z"
+    },
+    "physics-content/cinematica": {
+      "subject": "Física",
+      "slug": "cinematica",
+      "addedChars": 8369,
+      "h2Count": 6,
+      "chapterTitles": [
+        "Lançamento Oblíquo e Lançamento Horizontal: Composição de Movimentos",
+        "Decomposição da Velocidade Inicial e Equações do Movimento",
+        "Alcance Máximo, Altura Máxima e Tempo de Voo",
+        "Aplicações no Brasil e no Paraná e Exemplos Resolvidos",
+        "Resumo das Lacunas Canônicas Adicionadas",
+        "Verificação de Compreensão"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T05:36:20.127Z"
+    },
+    "physics-content/circuitos-eletricos": {
+      "subject": "Física",
+      "slug": "circuitos-eletricos",
+      "addedChars": 10740,
+      "h2Count": 6,
+      "chapterTitles": [
+        "Leis de Ohm e Grandezas Elétricas Fundamentais",
+        "Resistividade de Materiais e Escolha de Condutores",
+        "Associação de Resistores em Série",
+        "Associação de Resistores em Paralelo",
+        "Associação Mista de Resistores",
+        "Exemplos Resolvidos Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T05:36:26.206Z"
     }
   }
 }

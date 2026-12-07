@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T05:22:18.155Z",
+  "generatedAt": "2026-12-07T05:37:31.764Z",
   "summary": {
-    "generatedAt": "2026-12-07T05:22:18.155Z",
+    "generatedAt": "2026-12-07T05:37:31.764Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 525,
+    "covered": 527,
     "shallow": 15,
-    "missing": 7,
+    "missing": 5,
     "coveragePct": 96
   },
   "disciplines": [
@@ -125,10 +125,10 @@
       "subjectName": "Física",
       "areaId": "naturezas",
       "totalTopics": 52,
-      "covered": 48,
+      "covered": 50,
       "shallow": 2,
-      "missing": 2,
-      "coveragePct": 92
+      "missing": 0,
+      "coveragePct": 96
     },
     {
       "subjectSlug": "matematica",
@@ -161,7 +161,7 @@
       "coveragePct": 93
     }
   ],
-  "lessonsWithGaps": 22,
+  "lessonsWithGaps": 20,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -218,77 +218,6 @@
             "UFPR",
             "UEM",
             "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "physics-content/cinematica",
-      "subjectSlug": "fisica",
-      "subject": "Física",
-      "areaId": "naturezas",
-      "dir": "physics-content",
-      "slug": "cinematica",
-      "targetFile": "site/lib/topics/physics-content/cinematica.ts",
-      "missing": [
-        {
-          "id": "fis-lancamento-obliquo-horizontal",
-          "label": "Lançamento Oblíquo e Lançamento Horizontal (Composição de Movimentos)",
-          "terms": [
-            "lancamento obliquo",
-            "lancamento horizontal",
-            "alcance horizontal",
-            "trajetoria parabolica",
-            "composicao de movimentos"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "UNIOESTE",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "physics-content/circuitos-eletricos",
-      "subjectSlug": "fisica",
-      "subject": "Física",
-      "areaId": "naturezas",
-      "dir": "physics-content",
-      "slug": "circuitos-eletricos",
-      "targetFile": "site/lib/topics/physics-content/circuitos-eletricos.ts",
-      "missing": [
-        {
-          "id": "fis-leis-de-ohm-resistores",
-          "label": "Leis de Ohm, Resistividade e Associação de Resistores (Série, Paralelo e Mista)",
-          "terms": [
-            "primeira lei de ohm",
-            "segunda lei de ohm",
-            "associacao de resistores",
-            "resistores em paralelo",
-            "resistores em serie",
-            "resistividade eletrica"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "UNIOESTE",
             "FUVEST",
             "UNICAMP"
           ],

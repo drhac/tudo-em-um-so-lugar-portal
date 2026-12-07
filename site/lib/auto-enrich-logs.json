@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T05:21:25.293Z",
+  "lastRunAt": "2026-12-07T05:36:26.206Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8321,6 +8321,56 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T05:21:25.293Z"
+    },
+    {
+      "id": "physics-content/cinematica-p3b-2026-12-07T05:36:20.127Z",
+      "phase": 4,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "cinematica",
+      "href": "/naturezas/fisica/cinematica/",
+      "beforeChars": 31309,
+      "addedChars": 8369,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 6,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Lançamento Oblíquo e Lançamento Horizontal: Composição de Movimentos",
+        "Decomposição da Velocidade Inicial e Equações do Movimento",
+        "Alcance Máximo, Altura Máxima e Tempo de Voo",
+        "Aplicações no Brasil e no Paraná e Exemplos Resolvidos",
+        "Resumo das Lacunas Canônicas Adicionadas",
+        "Verificação de Compreensão"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T05:36:20.127Z"
+    },
+    {
+      "id": "physics-content/circuitos-eletricos-p3b-2026-12-07T05:36:26.206Z",
+      "phase": 4,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "circuitos-eletricos",
+      "href": "/naturezas/fisica/circuitos-eletricos/",
+      "beforeChars": 42772,
+      "addedChars": 10740,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 6,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Leis de Ohm e Grandezas Elétricas Fundamentais",
+        "Resistividade de Materiais e Escolha de Condutores",
+        "Associação de Resistores em Série",
+        "Associação de Resistores em Paralelo",
+        "Associação Mista de Resistores",
+        "Exemplos Resolvidos Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T05:36:26.206Z"
     }
   ]
 }
