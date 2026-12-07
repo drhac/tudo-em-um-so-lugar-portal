@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T07:22:09.146Z",
+  "generatedAt": "2026-12-07T07:37:29.890Z",
   "summary": {
-    "generatedAt": "2026-12-07T07:22:09.146Z",
+    "generatedAt": "2026-12-07T07:37:29.890Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 541,
-    "shallow": 4,
+    "covered": 543,
+    "shallow": 2,
     "missing": 2,
     "coveragePct": 99
   },
@@ -25,10 +25,10 @@
       "subjectName": "História",
       "areaId": "humanas",
       "totalTopics": 66,
-      "covered": 65,
-      "shallow": 1,
+      "covered": 66,
+      "shallow": 0,
       "missing": 0,
-      "coveragePct": 98
+      "coveragePct": 100
     },
     {
       "subjectSlug": "sociologia",
@@ -145,10 +145,10 @@
       "subjectName": "Geometria",
       "areaId": "exatas",
       "totalTopics": 26,
-      "covered": 25,
-      "shallow": 1,
+      "covered": 26,
+      "shallow": 0,
       "missing": 0,
-      "coveragePct": 96
+      "coveragePct": 100
     },
     {
       "subjectSlug": "estatistica",
@@ -161,7 +161,7 @@
       "coveragePct": 100
     }
   ],
-  "lessonsWithGaps": 6,
+  "lessonsWithGaps": 4,
   "queue": [
     {
       "key": "geography-content/regioes-brasileiras",
@@ -253,70 +253,6 @@
             "FUVEST"
           ],
           "occurrences": 2
-        }
-      ],
-      "priorityScore": 1
-    },
-    {
-      "key": "geometry-content/identidades-e-equacoes",
-      "subjectSlug": "geometria",
-      "subject": "Geometria",
-      "areaId": "exatas",
-      "dir": "geometry-content",
-      "slug": "identidades-e-equacoes",
-      "targetFile": "site/lib/topics/geometry-content/identidades-e-equacoes.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "geo-identidades-arcos-equacoes",
-          "label": "Identidades Trigonométricas, Adição de Arcos, Arco Duplo e Equações",
-          "terms": [
-            "relacao fundamental da trigonometria",
-            "adicao de arcos",
-            "arco duplo",
-            "equacoes trigonometricas",
-            "secante e cossecante"
-          ],
-          "priority": "media",
-          "exams": [
-            "UFPR",
-            "UEM",
-            "UEL",
-            "UNIOESTE",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 1
-    },
-    {
-      "key": "history-content/imperialismo",
-      "subjectSlug": "historia",
-      "subject": "História",
-      "areaId": "humanas",
-      "dir": "history-content",
-      "slug": "imperialismo",
-      "targetFile": "site/lib/topics/history-content/imperialismo.ts",
-      "missing": [],
-      "shallow": [
-        {
-          "id": "hist-unificacoes-primavera-povos",
-          "label": "Primavera dos Povos (1848), Comuna de Paris e Unificações da Itália e da Alemanha",
-          "terms": [
-            "Primavera dos Povos",
-            "Comuna de Paris",
-            "unificação alemã"
-          ],
-          "priority": "media",
-          "exams": [
-            "UFPR",
-            "UEM",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
         }
       ],
       "priorityScore": 1

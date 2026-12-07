@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T07:21:20.853Z",
+  "lastRunAt": "2026-12-07T07:36:21.461Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -590,6 +590,38 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T07:21:20.853Z"
+    },
+    "geometry-content/identidades-e-equacoes": {
+      "subject": "Geometria",
+      "slug": "identidades-e-equacoes",
+      "addedChars": 7304,
+      "h2Count": 6,
+      "chapterTitles": [
+        "Identidades Trigonométricas: Igualdades que Valem para Todo Ângulo",
+        "Adição de Arcos: Seno e Cosseno da Soma e Diferença de Dois Ângulos",
+        "Arco Duplo: Seno, Cosseno e Tangente do Dobro de um Ângulo",
+        "Equações Trigonométricas: Resolvendo com Identidades",
+        "Tabela Comparativa das Identidades e Fórmulas Trigonométricas",
+        "Lista de Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T07:36:24.898Z"
+    },
+    "history-content/imperialismo": {
+      "subject": "História",
+      "slug": "imperialismo",
+      "addedChars": 6623,
+      "h2Count": 6,
+      "chapterTitles": [
+        "Primavera dos Povos de 1848 e as origens do nacionalismo moderno",
+        "Comuna de Paris de 1871: experiência socialista e repressão imperial",
+        "Unificação da Itália (1861-1870): nacionalismo e busca por colônias",
+        "Unificação da Alemanha (1871): potência industrial e imperialismo tardio",
+        "Tabela comparativa: movimentos europeus e suas relações com o imperialismo",
+        "Questões resolvidas passo a passo sobre os movimentos europeus e o imperialismo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T07:36:21.461Z"
     }
   }
 }

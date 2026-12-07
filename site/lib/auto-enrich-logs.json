@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T07:21:20.853Z",
+  "lastRunAt": "2026-12-07T07:36:21.461Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8680,6 +8680,56 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T07:21:20.853Z"
+    },
+    {
+      "id": "geometry-content/identidades-e-equacoes-p3b-2026-12-07T07:36:24.898Z",
+      "phase": 4,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "identidades-e-equacoes",
+      "href": "/exatas/geometria/identidades-e-equacoes/",
+      "beforeChars": 4492,
+      "addedChars": 7304,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 6,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Identidades Trigonométricas: Igualdades que Valem para Todo Ângulo",
+        "Adição de Arcos: Seno e Cosseno da Soma e Diferença de Dois Ângulos",
+        "Arco Duplo: Seno, Cosseno e Tangente do Dobro de um Ângulo",
+        "Equações Trigonométricas: Resolvendo com Identidades",
+        "Tabela Comparativa das Identidades e Fórmulas Trigonométricas",
+        "Lista de Exemplos Aplicados e Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T07:36:24.898Z"
+    },
+    {
+      "id": "history-content/imperialismo-p3b-2026-12-07T07:36:21.461Z",
+      "phase": 4,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "imperialismo",
+      "href": "/humanas/historia/imperialismo/",
+      "beforeChars": 66770,
+      "addedChars": 6623,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 6,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Primavera dos Povos de 1848 e as origens do nacionalismo moderno",
+        "Comuna de Paris de 1871: experiência socialista e repressão imperial",
+        "Unificação da Itália (1861-1870): nacionalismo e busca por colônias",
+        "Unificação da Alemanha (1871): potência industrial e imperialismo tardio",
+        "Tabela comparativa: movimentos europeus e suas relações com o imperialismo",
+        "Questões resolvidas passo a passo sobre os movimentos europeus e o imperialismo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T07:36:21.461Z"
     }
   ]
 }
