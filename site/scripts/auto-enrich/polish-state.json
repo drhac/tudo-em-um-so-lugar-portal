@@ -1343,9 +1343,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T20:39:47.190Z"
+    },
+    "history-content/iluminismo": {
+      "subject": "História",
+      "slug": "iluminismo",
+      "deckKey": "humanas/historia/iluminismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 146,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T20:54:52.441Z"
+    },
+    "portuguese-content/funcoes-da-linguagem": {
+      "subject": "Português",
+      "slug": "funcoes-da-linguagem",
+      "deckKey": "outros/portugues/funcoes-da-linguagem",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 952,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T20:54:30.310Z"
     }
   },
-  "lastRunAt": "2026-12-07T20:39:47.190Z",
+  "lastRunAt": "2026-12-07T20:54:30.310Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

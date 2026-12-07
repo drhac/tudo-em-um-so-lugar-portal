@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:39:47.190Z",
+  "updatedAt": "2026-12-07T20:54:30.310Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -6566,6 +6566,124 @@
           "front": "Qual é o efeito vinculante de um contrato e de quem decorre?",
           "back": "É a obrigação jurídica das partes de cumprir o pactuado. Decorre do princípio da força obrigatória dos contratos, com base na convergência de vontades.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/iluminismo": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "iluminismo",
+      "updatedAt": "2026-12-07T20:54:52.441Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre o Iluminismo britânico e o francês segundo a aula?",
+          "back": "O britânico é empirista e liberal, centrado na experiência sensível e nos direitos naturais de Locke; o francês é crítico, materialista e enciclopédico, mais radical e politicamente combativo, com Voltaire e a Encyclopédie de Diderot e d’Alembert.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que significa tabula rasa na teoria de John Locke?",
+          "back": "É a ideia de que a mente humana nasce sem ideias inatas, como uma tábua rasa, sendo todo o conhecimento preenchido pela experiência sensível.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a contribuição central de Antoine Lavoisier para a química iluminista?",
+          "back": "Formulou a lei da conservação da massa, mostrando que em reações químicas em sistema fechado a massa dos reagentes é igual à dos produtos, baseada em pesagens rigorosas e no fim da teoria do flogisto.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o objetivo do sistema binomial de Carlos Lineu?",
+          "back": "Classificar os seres vivos por gênero e espécie, criando uma taxonomia padronizada como projeto iluminista de ordenação racional da natureza.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que foi o despotismo esclarecido?",
+          "back": "Prática de monarcas que realizaram reformas administrativas inspiradas no Iluminismo, mas sem abrir mão do poder absoluto nem compartilhar a decisão política.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que Olympe de Gouges é uma exceção importante ao universalismo iluminista?",
+          "back": "Porque expôs que a Declaração dos Direitos do Homem e do Cidadão excluía as mulheres, publicando em 1791 a Declaração dos Direitos da Mulher e da Cidadã.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao comparar Locke, Montesquieu, Voltaire e Rousseau?",
+          "back": "Resumi-los a um programa comum; eles responderam a problemas diferentes, tiveram teorias distintas e foram apropriados em contextos diversos, sem formar um bloco monolítico.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a pegadinha sobre a universalidade dos direitos iluministas?",
+          "back": "A proclamação de direitos universais não incluía automaticamente mulheres, escravizados e colonizados, que foram frequentemente excluídos da cidadania efetiva.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o papel das academias de ciências, museus públicos e jardins botânicos no Iluminismo?",
+          "back": "Foram espaços de exibição do saber racional, mas também instrumentos de controle colonial sobre a natureza e os povos dominados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a crítica central de Joseph de Maistre ao Iluminismo?",
+          "back": "Defendeu a tradição e a autoridade contra a razão iluminista, representando o Contra-Iluminismo e a reação conservadora às ideias do século XVIII.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/portugues/funcoes-da-linguagem": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "funcoes-da-linguagem",
+      "updatedAt": "2026-12-07T20:54:30.310Z",
+      "cards": [
+        {
+          "front": "Segundo Jakobson, qual fator da comunicação está vinculado à função emotiva e qual marca não basta para identificá-la?",
+          "back": "O fator emissor está vinculado à função emotiva. A simples presença da primeira pessoa do discurso não basta; é necessário que o texto revele sentimentos, estados de ânimo ou avaliações subjetivas do enunciador.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença técnica entre função emotiva e função poética em um texto literário?",
+          "back": "A emotiva centra-se na confissão dos sentimentos do emissor, enquanto a poética centra-se na elaboração formal e estética da própria mensagem. Nem todo poema é predominantemente emotivo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Um texto científico que explica a fotossíntese é referencial ou metalinguístico? Justifique.",
+          "back": "É referencial, pois prioriza a transmissão objetiva de informações sobre o mundo externo. Seria metalinguístico se explicasse a própria língua, como a etimologia ou a classe gramatical da palavra fotossíntese.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais marcas linguísticas identificam a função conativa em um enunciado?",
+          "back": "Imperativos, vocativos, pronomes de tratamento dirigidos ao interlocutor e perguntas retóricas, pois o objetivo é influenciar o comportamento ou a adesão do receptor.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o objetivo da função fática e qual recurso a combate no canal de comunicação?",
+          "back": "A função fática testa, prolonga ou encerra o contato comunicativo. Ela combate o ruído no canal por meio de redundância e marcadores interacionais, como alô, né e certo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que caracteriza a função metalinguística e como ela se manifesta na metalinguagem intersemiótica?",
+          "back": "Volta o código sobre si mesmo. Na metalinguagem intersemiótica, manifesta-se em sinais não verbais, como um autorretrato do pintor pintando ou um filme sobre bastidores do cinema.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Em um cartaz de vacinação com dado estatístico e apelo Proteja quem você ama, qual é a função auxiliar e a predominante?",
+          "back": "O dado estatístico exerce função referencial como evidência, enquanto o apelo em imperativo exerce função conativa predominante, pois o propósito do gênero campanha é mobilizar o receptor.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que significa deslocamento funcional dentro de um mesmo enunciado?",
+          "back": "É a mudança da função predominante ao longo de um único texto ou enunciado, exigindo que o candidato identifique a função dominante em cada segmento e não apenas no texto como um todo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a relação entre os atos de fala de Austin e as funções de Jakobson?",
+          "back": "O ato locucionário diz respeito ao dito, o ilocucionário à intenção do falante e o perlocucionário ao efeito no ouvinte. Há correspondência com as funções, mas os modelos não se sobrepõem totalmente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que afirmações que usam somente uma função em questões de vestibular costumam ser falsas?",
+          "back": "Porque as seis funções coexistem em hierarquia em qualquer texto. A predominância não significa exclusividade, sendo comum a articulação entre função principal e funções auxiliares.",
+          "tag": "Pegadinha"
         }
       ]
     }
