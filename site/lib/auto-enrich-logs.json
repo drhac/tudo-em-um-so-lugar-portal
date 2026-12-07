@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T23:10:04.228Z",
+  "lastRunAt": "2026-12-07T23:25:02.141Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10742,6 +10742,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T23:10:04.228Z"
+    },
+    {
+      "id": "history-content/populismo-e-desenvolvimentismo-p3-2026-12-07T23:24:51.173Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "populismo-e-desenvolvimentismo",
+      "href": "/humanas/historia/populismo-e-desenvolvimentismo/",
+      "beforeChars": 48515,
+      "addedChars": 80,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T23:24:51.173Z"
+    },
+    {
+      "id": "statistics-content/distribuicoes-e-esperanca-p3-2026-12-07T23:25:02.141Z",
+      "phase": 3,
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "slug": "distribuicoes-e-esperanca",
+      "href": "/exatas/estatistica/distribuicoes-e-esperanca/",
+      "beforeChars": 37746,
+      "addedChars": 927,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T23:25:02.141Z"
     }
   ]
 }

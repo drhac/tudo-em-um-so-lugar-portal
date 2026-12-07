@@ -1583,9 +1583,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T23:10:04.228Z"
+    },
+    "history-content/populismo-e-desenvolvimentismo": {
+      "subject": "História",
+      "slug": "populismo-e-desenvolvimentismo",
+      "deckKey": "humanas/historia/populismo-e-desenvolvimentismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 80,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T23:24:51.173Z"
+    },
+    "statistics-content/distribuicoes-e-esperanca": {
+      "subject": "Estatística",
+      "slug": "distribuicoes-e-esperanca",
+      "deckKey": "exatas/estatistica/distribuicoes-e-esperanca",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 927,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T23:25:02.141Z"
     }
   },
-  "lastRunAt": "2026-12-07T23:10:04.228Z",
+  "lastRunAt": "2026-12-07T23:25:02.141Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

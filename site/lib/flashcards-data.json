@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:10:04.228Z",
+  "updatedAt": "2026-12-07T23:25:02.141Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -7735,6 +7735,124 @@
         {
           "front": "Por que média pode esconder distribuição e valores extremos em pesquisa?",
           "back": "Média é sensível a outliers e não revela assimetria, dispersão ou concentração de dados; use mediana e boxplot.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/populismo-e-desenvolvimentismo": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "populismo-e-desenvolvimentismo",
+      "updatedAt": "2026-12-07T23:24:51.173Z",
+      "cards": [
+        {
+          "front": "Qual a principal limitação do rótulo República Populista para o período 1946-1964 segundo a aula?",
+          "back": "Pode apagar organização social, competição política e diferenças entre governos, sugerindo manipulação unilateral das massas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual lei criou a Petrobras e em que data?",
+          "back": "Lei n.º 2.004, de 3 de outubro de 1953, durante o segundo governo de Getúlio Vargas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual era o lema central do Plano de Metas de Juscelino Kubitschek?",
+          "back": "Cinquenta anos em cinco, buscando acelerar o desenvolvimento econômico brasileiro por meio da expansão da infraestrutura e da diversificação do parque industrial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Crescimento industrial no período 1945-1964 prova redução da desigualdade?",
+          "back": "Não; produto agregado não informa como renda e custos foram distribuídos, podendo coexistir com aumento das desigualdades.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o resultado do plebiscito de 1963 sobre o sistema de governo?",
+          "back": "Reverteu o parlamentarismo instaurado após a renúncia de Jânio Quadros, restaurando o presidencialismo no Brasil.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre primeira e segunda fase da substituição de importações?",
+          "back": "Primeira fase focou bens de consumo duráveis; segunda fase focou bens de capital e intermediários, exigindo mais tecnologia e investimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a principal causa da crise cambial e inflação no governo Jango (1961-1963)?",
+          "back": "Dependência de financiamento externo, pressões salariais e restrições do FMI que dificultaram a adoção do Plano de Emergência e do Plano Trienal.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o papel do BNDE na política de crédito setorial do desenvolvimentismo?",
+          "back": "Financiou setores prioritários da indústria e infraestrutura, atuando como instrumento do Estado para direcionar investimentos econômicos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a função de Brasília no projeto desenvolvimentista de JK?",
+          "back": "Projeto de integração nacional e concepção urbanística modernista, visando ocupar o interior e promover o desenvolvimento regional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a crítica historiográfica ao conceito de populismo?",
+          "back": "Os limites da categoria populismo residem em sua generalização excessiva, que pode obscurecer diferenças ideológicas e institucionais entre governos.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "exatas/estatistica/distribuicoes-e-esperanca": {
+      "subject": "Estatística",
+      "areaId": "exatas",
+      "subjectSlug": "estatistica",
+      "slug": "distribuicoes-e-esperanca",
+      "updatedAt": "2026-12-07T23:25:02.141Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre distribuição de Poisson e exponencial contínua?",
+          "back": "Poisson é discreta e conta o número de eventos em um intervalo fixo; exponencial é contínua e modela o tempo de espera entre eventos sucessivos de um processo de Poisson.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual propriedade caracteriza a distribuição exponencial contínua?",
+          "back": "Propriedade de falta de memória: P(X > s+t | X > s) = P(X > t). A probabilidade de esperar mais tempo não depende do tempo já decorrido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a esperança e a variância de uma variável aleatória binomial X ~ B(n,p)?",
+          "back": "Esperança E(X) = np e variância Var(X) = np(1-p). O desvio padrão é σ = √[np(1-p)].",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como calcular a probabilidade de ao menos um sucesso em n tentativas independentes com probabilidade p?",
+          "back": "P(X ≥ 1) = 1 - P(X = 0) = 1 - (1-p)^n. Usar o complemento evita somar múltiplos casos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a correção de continuidade ao aproximar uma binomial por uma normal?",
+          "back": "Para P(X ≤ k) usar P(X ≤ k + 0,5); para P(X ≥ k) usar P(X ≥ k - 0,5). Ajusta a discreta para a contínua.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a condição para aplicar o Teorema do Limite Central à média amostral?",
+          "back": "Amostras independentes, identicamente distribuídas, com variância finita e não degenerada. n geralmente grande (n ≥ 30 como referência prática).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a propriedade de otimização da mediana em relação à média?",
+          "back": "A mediana minimiza o erro absoluto esperado E(|X - m|), enquanto a média minimiza o erro quadrático esperado E((X - μ)²).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em uma distribuição assimétrica à direita, qual é a relação típica entre média, mediana e moda?",
+          "back": "Moda < Mediana < Média. Valores extremos à direita puxam a média para cima, tornando-a maior que a mediana.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula da esperança de uma variável aleatória discreta?",
+          "back": "E(X) = Σ x · P(X = x), somando sobre todos os valores possíveis de x. É a média ponderada pelas probabilidades.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao interpretar a esperança de uma variável aleatória?",
+          "back": "A esperança é a média de longo prazo, não um resultado garantido em uma única realização. Pode ser um valor que a variável nunca assume.",
           "tag": "Pegadinha"
         }
       ]
