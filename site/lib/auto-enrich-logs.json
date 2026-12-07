@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T03:59:08.232Z",
+  "lastRunAt": "2026-12-07T04:06:32.469Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8077,6 +8077,58 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T03:59:08.232Z"
+    },
+    {
+      "id": "geography-content/urbanizacao-p3b-2026-12-07T04:06:30.386Z",
+      "phase": 4,
+      "subject": "Geografia",
+      "areaId": "humanas",
+      "slug": "urbanizacao",
+      "href": "/humanas/geografia/urbanizacao/",
+      "beforeChars": 5269,
+      "addedChars": 13341,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 8,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Macrocefalia Urbana: quando uma cidade concentra tudo",
+        "Favelização: crescimento informal e desigualdade no espaço urbano",
+        "Mobilidade Urbana: deslocamentos, trânsito e qualidade de vida",
+        "Segregação Socioespacial: bairros ricos e bairros pobres",
+        "Gentrificação: renovação urbana que expulsa moradores",
+        "Especulação Imobiliária: lucro com o solo urbano",
+        "Glossário das lacunas canônicas",
+        "Exemplos aplicados e resolução passo a passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T04:06:30.386Z"
+    },
+    {
+      "id": "art-content/arte-antiga-e-medieval-p3b-2026-12-07T04:06:32.469Z",
+      "phase": 4,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "arte-antiga-e-medieval",
+      "href": "/outros/artes/arte-antiga-e-medieval/",
+      "beforeChars": 43968,
+      "addedChars": 12181,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 6,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Arte Rupestre: as primeiras imagens da humanidade",
+        "Arte Egípcia e a Lei da Frontalidade",
+        "Arte Grega: idealização, ordem e o corpo humano",
+        "Arte Medieval: Românico e Gótico",
+        "Glossário das lacunas canônicas",
+        "Questões resolvidas passo a passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T04:06:32.469Z"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T04:00:03.639Z",
+  "generatedAt": "2026-12-07T04:07:39.785Z",
   "summary": {
-    "generatedAt": "2026-12-07T04:00:03.639Z",
+    "generatedAt": "2026-12-07T04:07:39.785Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 516,
-    "shallow": 16,
-    "missing": 15,
-    "coveragePct": 94
+    "covered": 519,
+    "shallow": 15,
+    "missing": 13,
+    "coveragePct": 95
   },
   "disciplines": [
     {
@@ -15,10 +15,10 @@
       "subjectName": "Geografia",
       "areaId": "humanas",
       "totalTopics": 65,
-      "covered": 57,
-      "shallow": 3,
-      "missing": 5,
-      "coveragePct": 88
+      "covered": 59,
+      "shallow": 2,
+      "missing": 4,
+      "coveragePct": 91
     },
     {
       "subjectSlug": "historia",
@@ -85,10 +85,10 @@
       "subjectName": "Artes",
       "areaId": "outros",
       "totalTopics": 15,
-      "covered": 14,
+      "covered": 15,
       "shallow": 0,
-      "missing": 1,
-      "coveragePct": 93
+      "missing": 0,
+      "coveragePct": 100
     },
     {
       "subjectSlug": "educacao-fisica",
@@ -161,89 +161,8 @@
       "coveragePct": 93
     }
   ],
-  "lessonsWithGaps": 29,
+  "lessonsWithGaps": 27,
   "queue": [
-    {
-      "key": "geography-content/urbanizacao",
-      "subjectSlug": "geografia",
-      "subject": "Geografia",
-      "areaId": "humanas",
-      "dir": "geography-content",
-      "slug": "urbanizacao",
-      "targetFile": "site/lib/topics/geography-content/urbanizacao.ts",
-      "missing": [
-        {
-          "id": "geo-macrocefalia-mobilidade",
-          "label": "Macrocefalia Urbana, Favelização e Mobilidade Urbana",
-          "terms": [
-            "macrocefalia urbana",
-            "mobilidade urbana",
-            "favelização"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [
-        {
-          "id": "geo-gentrificacao-segregacao",
-          "label": "Segregação Socioespacial, Gentrificação e Especulação Imobiliária",
-          "terms": [
-            "gentrificação",
-            "segregação socioespacial",
-            "especulação imobiliária"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 1
-        }
-      ],
-      "priorityScore": 7
-    },
-    {
-      "key": "art-content/arte-antiga-e-medieval",
-      "subjectSlug": "artes",
-      "subject": "Artes",
-      "areaId": "outros",
-      "dir": "art-content",
-      "slug": "arte-antiga-e-medieval",
-      "targetFile": "site/lib/topics/art-content/arte-antiga-e-medieval.ts",
-      "missing": [
-        {
-          "id": "art-antiga-medieval",
-          "label": "Arte Rupestre, Arte Egípcia (Lei da Frontalidade), Arte Grega e Arte Medieval (Românico e Gótico)",
-          "terms": [
-            "arte rupestre",
-            "arte gótica",
-            "lei da frontalidade"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
     {
       "key": "chemistry-content/estequiometria",
       "subjectSlug": "quimica",
