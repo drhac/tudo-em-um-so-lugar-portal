@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:09:20.260Z",
+  "updatedAt": "2026-12-07T19:39:45.457Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5975,6 +5975,124 @@
         {
           "front": "O que é paradoxo e como difere do oxímoro?",
           "back": "Paradoxo é aparente contradição que revela sentido profundo. Oxímoro une termos de sentido oposto na mesma expressão (água-viva, silêncio ensurdecedor).",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/feudalismo": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "feudalismo",
+      "updatedAt": "2026-12-07T19:39:57.411Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre vassalagem e servidão no feudalismo?",
+          "back": "Vassalagem é vínculo político-militar entre homens livres da elite, baseado em obrigações recíprocas. Servidão é condição camponesa ligada à terra e a deveres perante o senhor.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que era a cerimônia de homenagem na vassalagem?",
+          "back": "Ato público em que o vassalo se declarava homem do senhor, colocando as mãos entre as do senhor, jurando fidelidade e recebendo proteção e jurisdição.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre homenagem e investidura?",
+          "back": "Homenagem é o juramento público de fidelidade do vassalo ao senhor. Investidura é a entrega simbólica do feudo, como anéis, bastão ou porção de terra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o senhorio ligeiro?",
+          "back": "É o senhor a quem o vassalo deve obediência prioritária quando há pluralidade de senhorios, resolvendo conflitos de lealdade entre vários senhores.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre terra alodial e feudo?",
+          "back": "Terra alodial é propriedade livre, sem senhor superior. Feudo é terra concedida mediante obrigações, não sendo propriedade privada moderna absoluta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais tributos senhoriais e eclesiásticos incidiam sobre camponeses?",
+          "back": "Tallage (tala), merchet (direito de casamento), heriot (pedágio de morte) e dízimo (décima parte da produção para a Igreja).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que significa servo adscriptus glebae?",
+          "back": "Camponês vinculado à terra (adscriptus glebae), não podendo deixar o senhorio sem permissão, diferindo do colono e do vínculo por mancipação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a contribuição de Montesquieu ao conceito de feudalismo?",
+          "back": "No Espírito das Leis (1748), Montesquieu sistematizou o feudalismo como conjunto de relações jurídicas e políticas onde a posse da terra vinculava-se ao exercício de funções públicas, fragmentando a soberania real.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como o comércio de longa distância contribuiu para a erosão do feudalismo?",
+          "back": "As feiras de Champanhe e a monetização ampliaram a circulação de bens e moedas, favorecendo o crescimento urbano, a substituição do servo por arrendatário e o enfraquecimento das obrigações senhoriais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o impacto da Peste Negra no feudalismo?",
+          "back": "A peste do século XIV reduziu a população, elevou a disputa por mão de obra, permitiu que servos obtivessem liberdade ou migrassem para cidades e contribuiu para mudanças nas obrigações senhoriais.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/portugues/revisao-e-reescrita": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "revisao-e-reescrita",
+      "updatedAt": "2026-12-07T19:39:45.457Z",
+      "cards": [
+        {
+          "front": "Em reescrita de vestibular, quais dois critérios independentes toda alternativa deve satisfazer simultaneamente?",
+          "back": "Correção gramatical segundo a norma-padrão e manutenção estrita do sentido original, sem acrescentar, omitir ou inverter relações lógicas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "As conjunções concessivas eruditas posto que, conquanto, malgrado e não obstante equivalem a quê na norma culta?",
+          "back": "Equivalem a embora ou apesar de, nunca a porque.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais verbos admitem apassivamento padrão na norma culta?",
+          "back": "Somente verbos transitivos diretos (VTD) e bitransitivos (VTDI). Verbos intransitivos com se, como precisa-se, não passam à passiva analítica padrão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Ao transpor para a voz passiva analítica, o que deve ser preservado rigorosamente?",
+          "back": "O tempo e o modo verbal da frase ativa original.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "No discurso indireto com verbo dicendi no pretérito, como se transforma o imperativo revise?",
+          "back": "Transforma-se em pretérito imperfeito do subjuntivo com que, como que revisasse.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o relativo o qual não desfaz a ambiguidade em O pai do aluno, o qual viajou ontem, enviou um e-mail?",
+          "back": "Porque pai e aluno são ambos masculinos singulares, de modo que o qual concorda com os dois antecedentes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença de sentido entre Apenas o relator leu o processo e O relator leu apenas o processo?",
+          "back": "Na primeira, apenas restringe o sujeito, excluindo outras pessoas; na segunda, restringe o objeto, indicando que não leu anexos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o objetivo da progressão temática na revisão de estilo?",
+          "back": "Organizar o encadeamento informativo do texto, fazendo o rema de uma enunciação tornar-se tema da seguinte, criando cadeias de sentido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o limite aceitável de tamanho em uma revisão técnica que preserva o rigor do original?",
+          "back": "Entre 90% e 112% dos caracteres do texto original.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o papel do revisor humano diante de softwares corretores e IA generativa?",
+          "back": "Os softwares e a IA têm limites na automação; o revisor humano é indispensável para garantir sentido, coesão, registro e nuances que a máquina não captura.",
           "tag": "Conceito"
         }
       ]

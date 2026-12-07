@@ -1223,9 +1223,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T19:09:20.260Z"
+    },
+    "history-content/feudalismo": {
+      "subject": "História",
+      "slug": "feudalismo",
+      "deckKey": "humanas/historia/feudalismo",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 4,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T19:39:57.411Z"
+    },
+    "portuguese-content/revisao-e-reescrita": {
+      "subject": "Português",
+      "slug": "revisao-e-reescrita",
+      "deckKey": "outros/portugues/revisao-e-reescrita",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 629,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T19:39:45.457Z"
     }
   },
-  "lastRunAt": "2026-12-07T19:09:20.260Z",
+  "lastRunAt": "2026-12-07T19:39:45.457Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
