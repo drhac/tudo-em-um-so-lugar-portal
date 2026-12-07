@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T04:06:32.469Z",
+  "lastRunAt": "2026-12-07T04:21:25.318Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -8129,6 +8129,54 @@
       "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T04:06:32.469Z"
+    },
+    {
+      "id": "chemistry-content/estequiometria-p3b-2026-12-07T04:21:20.096Z",
+      "phase": 4,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "estequiometria",
+      "href": "/naturezas/quimica/estequiometria/",
+      "beforeChars": 37416,
+      "addedChars": 5540,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Pureza de Reagentes e Cálculo de Massa Real",
+        "Rendimento Percentual e Rendimento Real",
+        "Reações Consecutivas e Reagentes Intermediários",
+        "Tabela Comparativa dos Conceitos",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 1 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T04:21:20.096Z"
+    },
+    {
+      "id": "chemistry-content/solucoes-e-concentracao-p3b-2026-12-07T04:21:25.318Z",
+      "phase": 4,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "solucoes-e-concentracao",
+      "href": "/naturezas/quimica/solucoes-e-concentracao/",
+      "beforeChars": 47143,
+      "addedChars": 6965,
+      "pagesPolished": 1,
+      "flashcardsCount": 0,
+      "h2Count": 5,
+      "chaptersAdded": 1,
+      "chapterTitles": [
+        "Diluição de Soluções",
+        "Mistura de Soluções",
+        "Titulação Ácido-Base",
+        "Tabela Comparativa: Diluição, Mistura e Titulação",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "robotLabel": "Nemotron 2 · Caçador de Lacunas MCP (Fase 3B)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-07T04:21:25.318Z"
     }
   ]
 }

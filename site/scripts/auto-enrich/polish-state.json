@@ -181,7 +181,7 @@
       "polishedAt": "2026-12-07T03:39:52.750Z"
     }
   },
-  "lastRunAt": "2026-12-07T04:06:32.469Z",
+  "lastRunAt": "2026-12-07T04:21:25.318Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
@@ -246,6 +246,36 @@
       ],
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "filledAt": "2026-12-07T04:06:32.469Z"
+    },
+    "chemistry-content/estequiometria": {
+      "subject": "Química",
+      "slug": "estequiometria",
+      "addedChars": 5540,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Pureza de Reagentes e Cálculo de Massa Real",
+        "Rendimento Percentual e Rendimento Real",
+        "Reações Consecutivas e Reagentes Intermediários",
+        "Tabela Comparativa dos Conceitos",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T04:21:20.096Z"
+    },
+    "chemistry-content/solucoes-e-concentracao": {
+      "subject": "Química",
+      "slug": "solucoes-e-concentracao",
+      "addedChars": 6965,
+      "h2Count": 5,
+      "chapterTitles": [
+        "Diluição de Soluções",
+        "Mistura de Soluções",
+        "Titulação Ácido-Base",
+        "Tabela Comparativa: Diluição, Mistura e Titulação",
+        "Questões Resolvidas Passo a Passo"
+      ],
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "filledAt": "2026-12-07T04:21:25.318Z"
     }
   }
 }

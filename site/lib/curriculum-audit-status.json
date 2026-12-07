@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T04:07:39.785Z",
+  "generatedAt": "2026-12-07T04:22:32.018Z",
   "summary": {
-    "generatedAt": "2026-12-07T04:07:39.785Z",
+    "generatedAt": "2026-12-07T04:22:32.018Z",
     "totalDisciplines": 15,
     "totalMicroTopics": 547,
-    "covered": 519,
+    "covered": 521,
     "shallow": 15,
-    "missing": 13,
+    "missing": 11,
     "coveragePct": 95
   },
   "disciplines": [
@@ -115,10 +115,10 @@
       "subjectName": "Química",
       "areaId": "naturezas",
       "totalTopics": 56,
-      "covered": 51,
+      "covered": 53,
       "shallow": 3,
-      "missing": 2,
-      "coveragePct": 91
+      "missing": 0,
+      "coveragePct": 95
     },
     {
       "subjectSlug": "fisica",
@@ -161,77 +161,8 @@
       "coveragePct": 93
     }
   ],
-  "lessonsWithGaps": 27,
+  "lessonsWithGaps": 25,
   "queue": [
-    {
-      "key": "chemistry-content/estequiometria",
-      "subjectSlug": "quimica",
-      "subject": "Química",
-      "areaId": "naturezas",
-      "dir": "chemistry-content",
-      "slug": "estequiometria",
-      "targetFile": "site/lib/topics/chemistry-content/estequiometria.ts",
-      "missing": [
-        {
-          "id": "qui-pureza-rendimento-consecutivas",
-          "label": "Pureza de Reagentes, Rendimento Percentual e Reações Consecutivas",
-          "terms": [
-            "rendimento da reacao",
-            "grau de pureza",
-            "pureza de reagentes",
-            "reacoes consecutivas",
-            "rendimento percentual"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "UNIOESTE",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
-    {
-      "key": "chemistry-content/solucoes-e-concentracao",
-      "subjectSlug": "quimica",
-      "subject": "Química",
-      "areaId": "naturezas",
-      "dir": "chemistry-content",
-      "slug": "solucoes-e-concentracao",
-      "targetFile": "site/lib/topics/chemistry-content/solucoes-e-concentracao.ts",
-      "missing": [
-        {
-          "id": "qui-diluicao-mistura-titulacao",
-          "label": "Diluição, Mistura de Soluções e Titulação Ácido-Base",
-          "terms": [
-            "diluicao de solucoes",
-            "mistura de solucoes",
-            "titulacao",
-            "ponto de equivalencia",
-            "volumetria"
-          ],
-          "priority": "alta",
-          "exams": [
-            "ENEM",
-            "UFPR",
-            "UEM",
-            "UEL",
-            "FUVEST",
-            "UNICAMP"
-          ],
-          "occurrences": 0
-        }
-      ],
-      "shallow": [],
-      "priorityScore": 5
-    },
     {
       "key": "geography-content/climatologia",
       "subjectSlug": "geografia",
