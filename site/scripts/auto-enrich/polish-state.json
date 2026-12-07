@@ -1127,9 +1127,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T17:55:24.327Z"
+    },
+    "history-content/egito-antigo": {
+      "subject": "História",
+      "slug": "egito-antigo",
+      "deckKey": "humanas/historia/egito-antigo",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 168,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T18:25:22.936Z"
+    },
+    "portuguese-content/variacao-linguistica": {
+      "subject": "Português",
+      "slug": "variacao-linguistica",
+      "deckKey": "outros/portugues/variacao-linguistica",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-07T18:24:49.194Z"
     }
   },
-  "lastRunAt": "2026-12-07T17:55:24.327Z",
+  "lastRunAt": "2026-12-07T18:24:49.194Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

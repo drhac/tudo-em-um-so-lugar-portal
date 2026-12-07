@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:55:24.327Z",
+  "updatedAt": "2026-12-07T18:24:49.194Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -5504,6 +5504,124 @@
           "front": "Quais são os três grandes gêneros literários segundo Aristóteles?",
           "back": "Gênero lírico (subjetividade e eu lírico), épico/narrativo (relato de ações por narrador) e dramático (concebido para encenação, com falas diretas e rubricas).",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/egito-antigo": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "egito-antigo",
+      "updatedAt": "2026-12-07T18:25:22.936Z",
+      "cards": [
+        {
+          "front": "Qual fator geográfico explica a integração política do Egito Antigo sem ser causa suficiente?",
+          "back": "O Nilo, com cheias anuais que deixavam sedimentos férteis, favorecia agricultura e transporte, mas a integração política exigiu planejamento estatal e administração centralizada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que a unificação do Alto e Baixo Egito por volta de 3100 a.C. marca na história egípcia?",
+          "back": "O início da história dinástica e da monarquia faraônica, associando governo, religião e manutenção da maat, a ordem cósmica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual povo introduziu cavalo, carro de guerra e arco composto no Egito durante o Segundo Período Intermediário?",
+          "back": "Os hicsos, povos do Levante que se estabeleceram no delta na XV dinastia enquanto dinastias tebanas resistiam no sul.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o primeiro tratado de paz da história e entre quem foi firmado?",
+          "back": "O tratado de Kadesh, firmado entre Ramsés II e o rei hitita Hattusili III após a batalha de Kadesh.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual faraó iniciou o Reino Médio e qual dinastia o fortaleceu?",
+          "back": "Mentuhotep II da XI dinastia iniciou o Reino Médio; a XII dinastia, com Amenemés I e Senuserete III, o fortaleceu.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual exceção estilística ocorreu no período de Amarna sob Aquenáton?",
+          "back": "Ruptura com o canon de proporções egípcio, introduzindo representações realistas, alongadas e andróginas da família real e culto atonista.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual material era extraído em Assuã e para que servia na construção egípcia?",
+          "back": "O granito de Assuã, extraído na Primeira Catarata, era reservado a câmaras funerárias, obeliscos e elementos estruturais de grande resistência.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha ao interpretar inscrições reais egípcias como fontes históricas?",
+          "back": "Não são relatos neutros; glorificam o rei e exigem atenção ao gênero e público, como discursos oficiais de campanha.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o papel do faraó na religião egípcia segundo a aula?",
+          "back": "Mediador entre humanos e divindades, mas sacerdotes e comunidades também participavam de práticas religiosas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual documento foi decisivo para o deciframento dos hieróglifos e em quais escritas estava inscrito?",
+          "back": "A Pedra de Roseta, inscrita em hieróglifos, demótico e grego, permitiu o deciframento moderno por Champollion.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "outros/portugues/variacao-linguistica": {
+      "subject": "Português",
+      "areaId": "outros",
+      "subjectSlug": "portugues",
+      "slug": "variacao-linguistica",
+      "updatedAt": "2026-12-07T18:24:49.194Z",
+      "cards": [
+        {
+          "front": "Na Sociolinguística Variacionista de Labov, o que são variantes de uma variável linguística?",
+          "back": "São as realizações concorrentes de um mesmo traço linguístico sujeito a variação, podendo ser de prestígio ou estigmatizadas, conservadoras ou inovadoras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre norma-padrão e norma culta segundo o texto?",
+          "back": "Norma-padrão é o modelo idealizado e codificado para escrita formal; norma culta é o conjunto de variedades efetivamente praticadas por falantes urbanos escolarizados em situações monitoradas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é norma curta, conforme Carlos Alberto Faraco?",
+          "back": "Conceito que designa variedades de prestígio socialmente aceitas, mas que não se submetem integralmente à norma-padrão codificada, situando-se entre norma culta e variedade popular.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a hipercorreção na variação linguística?",
+          "back": "É o erro produzido pelo excesso de cuidado do falante ao tentar aplicar uma regra de prestígio em contexto inadequado, como concordar haver existencial no plural.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que o plural apenas no primeiro determinante (os menino chegou) não é ausência de gramática?",
+          "back": "Porque obedece ao princípio da economia morfológica, uma regra variável sistemática própria de variedades populares do português brasileiro.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que são o Atlas Linguístico do Brasil (ALiB) e o Atlas Linguístico do Paraná (ALPR)?",
+          "back": "São instrumentos de dialetologia que mapeiam variações regionais do português, registrando traços fonéticos, lexicais e morfológicos por localidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que o parâmetro pro-drop explica no português brasileiro?",
+          "back": "Explica a omissão parcial do pronome pessoal sujeito, permitindo frases como comprei um livro, sem sujeito explícito, diferentemente do inglês.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual fenômeno fonético envolve a variação do /r/ em coda silábica no PB?",
+          "back": "É o apagamento variável de /r/ em coda, comum em muitos dialetos regionais, como a supressão ou fraqueza do r final de sílaba.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que avalia a técnica matche-guise na sociolinguística?",
+          "back": "Avalia atitudes linguísticas e estereótipos de fala ao apresentar o mesmo falante em diferentes variedades e medir percepções de prestígio e competência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como o preconceito linguístico se relaciona com o preconceito social?",
+          "back": "É um julgamento negativo disfarçado de defesa da língua, que na verdade reflete preconceito social, regional ou de classe contra falantes de variedades não-padrão.",
+          "tag": "Pegadinha"
         }
       ]
     }
