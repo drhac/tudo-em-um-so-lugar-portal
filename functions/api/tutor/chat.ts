@@ -186,6 +186,7 @@ async function callUpstream(
   stream: boolean,
   maxTokens: number,
   temperature: number,
+  jsonMode = false,
 ): Promise<Response> {
   const endpoint = `${baseUrl.replace(/\/+$/, "")}/chat/completions`;
   const payload: Record<string, unknown> = {
@@ -195,6 +196,9 @@ async function callUpstream(
     max_tokens: maxTokens,
     temperature,
   };
+  if (jsonMode) {
+    payload.response_format = { type: "json_object" };
+  }
   if (model.includes("nemotron")) {
     payload.chat_template_kwargs = { enable_thinking: false };
   }
@@ -344,9 +348,93 @@ export async function onRequest(context: PagesEventContext<AdminEnv>): Promise<R
   const modelsToTry = primaryModel === fallbackModel ? [primaryModel] : [primaryModel, fallbackModel];
 
   const isQuiz = mode === "quiz";
-  const maxTokens = mode === "essay" ? 2000 : isQuiz ? 1100 : 1400;
-  const temperature = isQuiz ? 0.55 : mode === "essay" ? 0.3 : 0.45;
+  const maxTokens = mode === "essay" ? 2000 : isQuiz ? 1600 : 1400;
+  const temperature = isQuiz ? 0.5 : mode === "essay" ? 0.3 : 0.45;
   const t0 = Date.now();
+
+  // Structured JSON path for Quiz Generator with transparent server-side retry + fallback
+  if (isQuiz) {
+    let lastModel = primaryModel;
+    for (const candidate of modelsToTry) {
+      lastModel = candidate;
+      for (const useJsonFmt of [true, false]) {
+        try {
+          const res = await callUpstream(
+            baseUrl,
+            apiKey,
+            candidate,
+            chatMessages,
+            false,
+            maxTokens,
+            temperature,
+            useJsonFmt,
+          );
+          if (!res.ok) {
+            if (useJsonFmt && res.status === 400) continue; // model rejected response_format
+            break;
+          }
+          const data = (await res.json()) as {
+            choices?: Array<{ message?: { content?: string } }>;
+          };
+          const rawContent = stripThinkBlocks(data.choices?.[0]?.message?.content || "");
+          const jsonMatch = rawContent.match(/\{[\s\S]*\}/);
+          if (!jsonMatch) continue;
+          const repairedJson = repairLatexInJson(jsonMatch[0]);
+          const parsed = JSON.parse(repairedJson) as {
+            stem?: string;
+            board?: string;
+            difficulty?: string;
+            subject?: string;
+            topic?: string;
+            options?: Array<{ letter?: string; text?: string }>;
+            correctLetter?: string;
+            explanation?: string;
+            tip?: string;
+          };
+          if (!parsed.stem || !Array.isArray(parsed.options) || parsed.options.length < 4) {
+            continue;
+          }
+          const cleanOptions = parsed.options.slice(0, 5).map((opt, idx) => ({
+            letter: String(opt.letter || ["A", "B", "C", "D", "E"][idx]).toUpperCase().slice(0, 1),
+            text: String(opt.text || "").trim(),
+          }));
+          const correctLetter = String(parsed.correctLetter || "A").toUpperCase().slice(0, 1);
+
+          const latency = Date.now() - t0;
+          context.waitUntil(
+            recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, candidate, "ok", latency),
+          );
+
+          return jsonResponse({
+            quiz: {
+              stem: String(parsed.stem).trim(),
+              board: String(parsed.board || body.quiz?.board || "ENEM"),
+              difficulty: String(parsed.difficulty || body.quiz?.difficulty || "Intermediária"),
+              subject: String(parsed.subject || subjectLabel),
+              topic: String(parsed.topic || sanitizeText(body.context?.topic, 120) || subjectLabel),
+              options: cleanOptions,
+              correctLetter,
+              explanation: String(parsed.explanation || "").trim(),
+              tip: String(parsed.tip || "").trim(),
+            },
+            model: candidate,
+            remaining: quota.remaining,
+          });
+        } catch {
+          // Retry without response_format or move to fallback model
+        }
+      }
+    }
+
+    const latency = Date.now() - t0;
+    context.waitUntil(
+      recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, lastModel, "parse_error", latency),
+    );
+    return jsonResponse(
+      { error: "Não foi possível montar a questão agora. Clique em gerar novamente." },
+      502,
+    );
+  }
 
   let upstream: Response | null = null;
   let usedModel = primaryModel;
@@ -359,9 +447,10 @@ export async function onRequest(context: PagesEventContext<AdminEnv>): Promise<R
         apiKey,
         candidate,
         chatMessages,
-        !isQuiz,
+        true,
         maxTokens,
         temperature,
+        false,
       );
       if (res.ok) {
         upstream = res;
@@ -382,66 +471,6 @@ export async function onRequest(context: PagesEventContext<AdminEnv>): Promise<R
       { error: "O serviço de IA está instável no momento. Tente novamente em alguns segundos." },
       502,
     );
-  }
-
-  // Non-streaming structured JSON path for Quiz Generator
-  if (isQuiz) {
-    try {
-      const data = (await upstream.json()) as {
-        choices?: Array<{ message?: { content?: string } }>;
-      };
-      const rawContent = stripThinkBlocks(data.choices?.[0]?.message?.content || "");
-      const jsonMatch = rawContent.match(/\{[\s\S]*\}/);
-      if (!jsonMatch) {
-        throw new Error("Quiz JSON missing");
-      }
-      const repairedJson = repairLatexInJson(jsonMatch[0]);
-      const parsed = JSON.parse(repairedJson) as {
-        stem?: string;
-        board?: string;
-        difficulty?: string;
-        subject?: string;
-        topic?: string;
-        options?: Array<{ letter?: string; text?: string }>;
-        correctLetter?: string;
-        explanation?: string;
-        tip?: string;
-      };
-      if (!parsed.stem || !Array.isArray(parsed.options) || parsed.options.length < 4) {
-        throw new Error("Quiz schema incomplete");
-      }
-      const cleanOptions = parsed.options.slice(0, 5).map((opt, idx) => ({
-        letter: String(opt.letter || ["A", "B", "C", "D", "E"][idx]).toUpperCase().slice(0, 1),
-        text: String(opt.text || "").trim(),
-      }));
-      const correctLetter = String(parsed.correctLetter || "A").toUpperCase().slice(0, 1);
-
-      const latency = Date.now() - t0;
-      context.waitUntil(recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, usedModel, "ok", latency));
-
-      return jsonResponse({
-        quiz: {
-          stem: String(parsed.stem).trim(),
-          board: String(parsed.board || body.quiz?.board || "ENEM"),
-          difficulty: String(parsed.difficulty || body.quiz?.difficulty || "Intermediária"),
-          subject: String(parsed.subject || subjectLabel),
-          topic: String(parsed.topic || sanitizeText(body.context?.topic, 120) || subjectLabel),
-          options: cleanOptions,
-          correctLetter,
-          explanation: String(parsed.explanation || "").trim(),
-          tip: String(parsed.tip || "").trim(),
-        },
-        model: usedModel,
-        remaining: quota.remaining,
-      });
-    } catch {
-      const latency = Date.now() - t0;
-      context.waitUntil(recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, usedModel, "parse_error", latency));
-      return jsonResponse(
-        { error: "Não foi possível montar a questão agora. Clique em gerar novamente." },
-        502,
-      );
-    }
   }
 
   // SSE Streaming path for Chat, Feynman, Explain Selection, and Essay Grader
