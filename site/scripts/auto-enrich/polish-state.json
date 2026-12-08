@@ -2903,9 +2903,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T12:54:48.717Z"
+    },
+    "physics-content/fisica-moderna-e-radioatividade": {
+      "subject": "Física",
+      "slug": "fisica-moderna-e-radioatividade",
+      "deckKey": "naturezas/fisica/fisica-moderna-e-radioatividade",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T13:11:02.449Z"
+    },
+    "philosophy-content/nietzsche": {
+      "subject": "Filosofia",
+      "slug": "nietzsche",
+      "deckKey": "humanas/filosofia/nietzsche",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 236,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T13:09:52.988Z"
     }
   },
-  "lastRunAt": "2026-12-08T12:54:48.717Z",
+  "lastRunAt": "2026-12-08T13:09:52.988Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:54:48.717Z",
+  "updatedAt": "2026-12-08T13:09:52.988Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -14185,6 +14185,124 @@
         {
           "front": "Qual é a distinção agostiniana entre as duas cidades a partir de Caim e Abel?",
           "back": "Figuram duas orientações do amor: o amor de si até o desprezo de Deus (cidade terrena) e o amor de Deus até o desprezo de si (cidade de Deus).",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/fisica/fisica-moderna-e-radioatividade": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "fisica-moderna-e-radioatividade",
+      "updatedAt": "2026-12-08T13:11:02.449Z",
+      "cards": [
+        {
+          "front": "No efeito fotoelétrico, se a frequência da luz incidente for menor que a frequência de corte, ocorre emissão de elétrons ao aumentar a intensidade luminosa?",
+          "back": "Não. Abaixo da frequência de corte f0=phi/h nenhum elétron é emitido, independentemente da intensidade, pois cada fóton tem energia insuficiente para superar a função trabalho phi.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a energia de um fóton de frequência 5,0×10^14 Hz? Use h=6,626×10^-34 J·s.",
+          "back": "E=hf=(6,626×10^-34)(5,0×10^14)=3,313×10^-19 J. A energia do fóton é diretamente proporcional à frequência.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Na relatividade especial, uma partícula sem massa, como o fóton, satisfaz qual relação entre energia e momento?",
+          "back": "Para m=0, a relação E^2=(pc)^2+(mc^2)^2 reduz-se a E=pc. Assim, fótons possuem momento p=E/c apesar de não terem massa de repouso.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "No decaimento alfa, como variam o número de massa A e o número atômico Z do núcleo filho em relação ao núcleo pai?",
+          "back": "O núcleo filho tem A reduzido em 4 e Z reduzido em 2, pois a partícula alfa é um núcleo de hélio-4 (2 prótons e 2 nêutrons). A e Z são conservados na reação global.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No decaimento beta menos (β⁻), o que acontece com o número atômico Z e com o número de massa A do núcleo?",
+          "back": "Z aumenta em 1 e A permanece inalterado. Um nêutron se transforma em próton, emitindo um elétron e um antineutrino eletrônico: n → p + e⁻ + antiνe.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a unidade de atividade radioativa no SI e o que ela representa?",
+          "back": "O becquerel (Bq) é a unidade de atividade no SI. 1 Bq corresponde a um decaimento por segundo (s⁻¹). A atividade é A=lambda N, com lambda constante de decaimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na equação semi-empírica de Weizsäcker, qual termo corrige o efeito de superfície e como ele escala com o número de massa A?",
+          "back": "O termo de superfície é -a_s A^(2/3), com a_s≈17,8 MeV. Ele subtrai energia de ligação porque nucleons na superfície têm menos vizinhos que os do interior. Escala com A^(2/3), proporcional à área nuclear.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a condição para uma reação nuclear induzida ser exoérgica em termos da energia Q?",
+          "back": "A reação é exoérgica quando Q>0, ou seja, a massa total dos produtos é menor que a dos reagentes e há liberação líquida de energia. Se Q<0, é endoérgica e exige energia cinética mínima do projétil.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na datação radiométrica, o carbono-14 é adequado para datar materiais de aproximadamente qual faixa etária e por que não é usado para rochas muito antigas?",
+          "back": "O carbono-14 é útil para materiais de até cerca de 50.000 anos devido à sua meia-vida de aproximadamente 5.730 anos. Para rochas muito antigas, o C-14 já decaiu quase totalmente; usam-se métodos como urânio-chumbo ou potássio-argônio.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Na fissão nuclear, o que é necessário para manter uma reação em cadeia controlada em um reator nuclear?",
+          "back": "É necessário que, em média, exatamente um nêutron liberado por fissão cause outra fissão. Barras de controle absorvem nêutrons excedentes e um moderador reduz a energia dos nêutrons para aumentar a probabilidade de fissão em U-235.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/filosofia/nietzsche": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "nietzsche",
+      "updatedAt": "2026-12-08T13:09:52.988Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre apolíneo e dionisíaco em O nascimento da tragédia?",
+          "back": "Apolíneo é ordem, forma e individuação; dionisíaco é êxtase, embriaguez e dissolução do indivíduo. A tragédia nasce da tensão entre ambos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Nietzsche anuncia com a morte de Deus em A gaia ciência?",
+          "back": "A morte de Deus nomeia a crise cultural da autoridade de valores absolutos e transcendentes, não uma simples celebração do ateísmo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha da falácia genética na genealogia de Nietzsche?",
+          "back": "Explicar a origem de um valor em relações de poder não o refuta; a genealogia expõe interesses e custos, mas a validade exige avaliação normativa.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como o ressentimento gera a moral de escravos na Genealogia da moral?",
+          "back": "O ressentimento transforma a impotência em condenação moral do adversário, invertendo valores nobres: o fraco se declara bom e o forte se torna mau.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o eterno retorno segundo Nietzsche?",
+          "back": "Hipótese de que a vida se repete exatamente igual infinitas vezes, servindo como teste de afirmação da vida, sem exigir interpretação cosmológica comprovada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a posição de Nietzsche sobre o materialismo de Carl Vogt?",
+          "back": "Nietzsche rejeita a redução do pensamento a produto fisiológico direto, como a bílis ao fígado, defendendo que a consciência não se esgota na matéria.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o papel de Elisabeth Förster-Nietzsche na obra do filósofo?",
+          "back": "Tutelou o arquivo após a doença de Nietzsche, compilou A Vontade de Potência com montagens e apócrifos, favorecendo leituras antissemitas e nazistas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a contribuição de Colli e Montinari para os estudos nietzschianos?",
+          "back": "Realizaram a edição crítica completa dos textos de Nietzsche, recuperando o filósofo não nazista e corrigindo distorções da edição póstuma.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é perspectivismo em Nietzsche?",
+          "back": "Não há verdade absoluta desvinculada de perspectivas; toda interpretação parte de interesses e condições de vida, mas nem toda opinião é equivalente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre além-do-homem e último homem em Assim falou Zaratustra?",
+          "back": "O além-do-homem é a meta de superação e criação de novos valores; o último homem busca apenas conforto e segurança, rejeitando o risco.",
           "tag": "Conceito"
         }
       ]
