@@ -2135,9 +2135,33 @@
       "flashcardsCount": 8,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T04:55:36.817Z"
+    },
+    "sociology-content/genero-e-sexualidade": {
+      "subject": "Sociologia",
+      "slug": "genero-e-sexualidade",
+      "deckKey": "humanas/sociologia/genero-e-sexualidade",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 585,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T05:10:18.679Z"
+    },
+    "math-content/porcentagem-e-proporcao": {
+      "subject": "Matemática",
+      "slug": "porcentagem-e-proporcao",
+      "deckKey": "exatas/matematica/porcentagem-e-proporcao",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 652,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T05:10:04.657Z"
     }
   },
-  "lastRunAt": "2026-12-08T04:55:36.817Z",
+  "lastRunAt": "2026-12-08T05:10:04.657Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

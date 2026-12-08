@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:55:36.817Z",
+  "updatedAt": "2026-12-08T05:10:04.657Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10420,6 +10420,124 @@
           "front": "Duas PAs podem ter infinitos termos comuns?",
           "back": "Sim, se forem compatíveis (diferença dos primeiros termos divisível pelo mdc das razões), os termos comuns formam outra PA de razão mmc(r1, r2). Caso contrário, a interseção é finita ou vazia.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/sociologia/genero-e-sexualidade": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "genero-e-sexualidade",
+      "updatedAt": "2026-12-08T05:10:18.679Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre sexo e gênero segundo a sociologia?",
+          "back": "Sexo refere-se a características sexuais biológicas como cromossomos, gônadas, hormônios e genitália. Gênero é a dimensão social que organiza identidades, papéis e expectativas em torno do feminino, masculino e outras identificações, variando historicamente e culturalmente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é identidade de gênero e como difere da orientação sexual?",
+          "back": "Identidade de gênero é a experiência interna e individual do gênero de cada pessoa, que pode ou não corresponder ao sexo atribuído no nascimento. Orientação sexual diz respeito a quem a pessoa deseja ou se relaciona afetiva e sexualmente, sendo dimensão distinta da identidade de gênero.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo Lévi-Strauss, qual a função social do casamento nas sociedades de parentesco?",
+          "back": "O casamento não é união afetiva entre indivíduos, mas instituição de aliança entre grupos. Por meio da proibição do incesto e da exogamia, mulheres circulam entre clãs como prestadoras em trocas simbólicas que estabelecem reciprocidade e coesão social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é a segunda jornada no contexto da divisão sexual do trabalho?",
+          "back": "É a acumulação de trabalho remunerado no mercado e trabalho doméstico não remunerado, sobretudo sobre mulheres. Revela como a família transfere para o âmbito privado os custos da reprodução da força de trabalho, subsidiando economicamente o capitalismo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a principal crítica feminista ao estruturalismo de Lévi-Strauss sobre a troca de mulheres?",
+          "back": "O modelo naturaliza a subordinação feminina ao transformar corpos femininos em mercadoria simbólica e ao vincular irreversivelmente as mulheres a papéis reprodutivos e domésticos, distribuindo poder e prestígio de forma desigual entre os gêneros.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é heteronormatividade segundo a teoria queer de Judith Butler?",
+          "back": "É o sistema social que considera a heterossexualidade como norma natural e obrigatória, produzindo a matriz heterossexual que vincula sexo, gênero e desejo de forma coerente e exclui identidades e práticas que não se enquadram nesse padrão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que significa performatividade de gênero na teoria de Judith Butler?",
+          "back": "Gênero não é essência interna fixa, mas ato repetido e estilizado ao longo do tempo, produzido por atos corporais, gestos e performances que criam a ilusão de uma identidade de gênero estável e natural.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o objetivo da interseccionalidade de Kimberlé Crenshaw?",
+          "back": "Analisar como gênero, raça, classe e sexualidade são categorias entrelaçadas que se sobrepõem, produzindo experiências específicas de opressão e privilégio que não podem ser compreendidas isoladamente umas das outras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao confundir pessoa transgênero com pessoa não-binária?",
+          "back": "Pessoa transgênero tem identidade de gênero diferente do sexo atribuído no nascimento, podendo ser homem ou mulher. Pessoa não-binária não se identifica exclusivamente como homem ou mulher, podendo compreender seu gênero como fora da binaridade, entre os dois, fluido ou ausente.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a pegadinha ao tratar apenas o emprego formal como contribuição social das mulheres?",
+          "back": "Ignora o trabalho doméstico e de cuidado não remunerado, que recai sobretudo sobre mulheres. Comparar jornadas totais, incluindo trabalho não remunerado, é essencial para não subestimar a contribuição social e econômica feminina.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/matematica/porcentagem-e-proporcao": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "porcentagem-e-proporcao",
+      "updatedAt": "2026-12-08T05:10:04.657Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre ponto percentual e porcentagem na variação de uma taxa de 12% para 15%?",
+          "back": "A taxa subiu 3 pontos percentuais (diferença absoluta), o que corresponde a um aumento de 25% em relação ao valor inicial 12 (variação relativa).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Um produto sofre desconto de 20% e depois acréscimo de 20%. Qual o valor final em relação ao inicial?",
+          "back": "O valor final é 0,96 do inicial, ou seja, 4% menor. Variações sucessivas não são comutativas nem se anulam porque a base muda.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a fórmula do montante em juros simples com capital C, taxa i e n períodos?",
+          "back": "M = C + J = C(1 + i·n). A base de referência do juro permanece fixa no capital inicial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a fórmula do montante em juros compostos com capital C, taxa i e n períodos?",
+          "back": "M = C(1 + i)^n. Os juros são capitalizados, tornando a base de referência móvel a cada período.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em proporcionalidade inversa entre trabalhadores e tempo, o que acontece se o número de trabalhadores dobra?",
+          "back": "O tempo necessário é reduzido pela metade, desde que a produtividade e as condições de trabalho se mantenham constantes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a condição fundamental para validade da proporção a/b = c/d?",
+          "back": "Os denominadores b e d devem ser diferentes de zero, e as grandezas devem ter unidades compatíveis e mesma correspondência.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Uma escala cartográfica é 1:50.000. Qual o fator de escala para áreas?",
+          "back": "O fator de escala para áreas é o quadrado do linear: (1/50.000)^2 = 1:2.500.000.000.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a razão áurea φ e sua equação característica?",
+          "back": "φ = (1 + √5)/2 ≈ 1,618, definida por φ = 1 + 1/φ, equivalente a φ² = φ + 1.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a propriedade de componendo aplicada à proporção a/b = c/d?",
+          "back": "(a+b)/b = (c+d)/d. Permite somar o denominador ao numerador preservando a igualdade das razões.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como calcular p% de um valor V usando fator multiplicativo?",
+          "back": "Multiplique V por p/100. Para aumento de p%, use V(1 + p/100); para desconto, V(1 - p/100).",
+          "tag": "Fórmula"
         }
       ]
     }
