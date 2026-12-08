@@ -2735,9 +2735,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T11:10:34.638Z"
+    },
+    "chemistry-content/tabela-periodica": {
+      "subject": "Química",
+      "slug": "tabela-periodica",
+      "deckKey": "naturezas/quimica/tabela-periodica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 341,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T11:25:18.247Z"
+    },
+    "art-content/arte-e-politica": {
+      "subject": "Artes",
+      "slug": "arte-e-politica",
+      "deckKey": "outros/artes/arte-e-politica",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 58,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T11:25:18.935Z"
     }
   },
-  "lastRunAt": "2026-12-08T11:10:34.638Z",
+  "lastRunAt": "2026-12-08T11:25:18.935Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

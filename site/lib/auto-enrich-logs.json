@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T11:10:34.638Z",
+  "lastRunAt": "2026-12-08T11:25:18.935Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12374,6 +12374,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T11:10:34.638Z"
+    },
+    {
+      "id": "chemistry-content/tabela-periodica-p3-2026-12-08T11:25:18.247Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "tabela-periodica",
+      "href": "/naturezas/quimica/tabela-periodica/",
+      "beforeChars": 49086,
+      "addedChars": 341,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T11:25:18.247Z"
+    },
+    {
+      "id": "art-content/arte-e-politica-p3-2026-12-08T11:25:18.935Z",
+      "phase": 3,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "arte-e-politica",
+      "href": "/outros/artes/arte-e-politica/",
+      "beforeChars": 46234,
+      "addedChars": 58,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T11:25:18.935Z"
     }
   ]
 }

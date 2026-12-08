@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:10:34.638Z",
+  "updatedAt": "2026-12-08T11:25:18.935Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13360,6 +13360,124 @@
           "front": "Como a acessibilidade funciona como linguagem artística?",
           "back": "Por meio da integração de legendas, audiodescrição e Libras na obra. Esses recursos não são apenas adaptações, mas componentes estéticos que ampliam o significado e a experiência da obra para diferentes públicos.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/quimica/tabela-periodica": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "tabela-periodica",
+      "updatedAt": "2026-12-08T11:25:18.247Z",
+      "cards": [
+        {
+          "front": "Qual é o critério de organização da tabela periódica moderna e o que representam linhas e colunas?",
+          "back": "Ordena elementos por número atômico crescente. Linhas são períodos e colunas são grupos ou famílias. Elementos de uma mesma família tendem a ter configurações eletrônicas externas semelhantes e comportamento químico relacionado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a tendência do raio atômico ao longo de um período e ao descer um grupo?",
+          "back": "Ao longo de um período, o raio atômico diminui devido ao aumento da carga nuclear com elétrons na mesma camada. Ao descer um grupo, o raio cresce pelo surgimento de novas camadas eletrônicas e maior blindagem.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a ordem de preenchimento de subníveis segundo a regra de Aufbau e o diagrama de Madelung?",
+          "back": "A ordem segue n+l crescente; para mesmo n+l, preenche primeiro o menor n. Exemplo: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s 5f 6d 7p.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são as exceções clássicas ao princípio de Aufbau para cromo e cobre?",
+          "back": "Cr: [Ar] 3d5 4s1 e Cu: [Ar] 3d10 4s1, em vez de [Ar] 3d4 4s2 e [Ar] 3d9 4s2, devido à estabilidade de subníveis d meio cheio e completamente cheio.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como se escreve a configuração eletrônica de um cátio de metal de transição?",
+          "back": "Remove-se primeiro os elétrons do subnível ns de maior n, antes dos elétrons do subnível (n-1)d. Exemplo: Fe [Ar] 3d6 4s2; Fe2+ [Ar] 3d6.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a definição IUPAC de metal de transição?",
+          "back": "Elemento cujo átomo apresenta subnível d incompleto ou que é capaz de formar cátions com subnível d incompleto. Zinco, cádmio e mercúrio não se enquadram porque têm d10 no átomo e nos cátions comuns.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a causa e consequência da contração dos lantânidos?",
+          "back": "Causada pela má blindagem dos elétrons 4f frente ao aumento da carga nuclear. Consequência: raios atômicos e iônicos menores que o esperado, dificultando a separação química dos lantânidos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença entre número de massa e massa atômica média tabulada?",
+          "back": "Número de massa A é a soma de prótons e nêutrons de um isótopo específico. Massa atômica média é a média ponderada das massas dos isótopos naturais, considerando suas abundâncias.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi a contribuição de Henry Moseley para a tabela periódica?",
+          "back": "Estabeleceu que a tabela deve ser organizada por número atômico crescente, não por massa atômica, corrigindo inversões como telluro e iodo e fundamentando a lei periódica moderna.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a regra de Hund para orbitais degenerados?",
+          "back": "Eletrons ocupam primeiro orbitais vazios individualmente com spins paralelos antes de emparelhar. Isso minimiza repulsões eletrônicas e confere maior estabilidade ao átomo.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/arte-e-politica": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "arte-e-politica",
+      "updatedAt": "2026-12-08T11:25:18.935Z",
+      "cards": [
+        {
+          "front": "Qual a diferença central entre propaganda política e arte de contestação segundo a aula?",
+          "back": "Propaganda busca persuadir em favor de projetos e autoridades, enquanto a arte de contestação denuncia injustiças e cria narrativas alternativas. Tema político não garante efeito político automático.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a arte oficial e a arte de Estado?",
+          "back": "Produzida sob encomenda de governos ou instituições públicas para legitimar governantes, construir identidade nacional e veicular valores do regime, como os murais de Diego Rivera e a arquitetura de Albert Speer.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo Bourdieu, o que é o campo artístico?",
+          "back": "Espaço social de lutas estruturado por relações de poder no qual agentes e instituições disputam a definição do que conta como arte legítima, não um conjunto aleatório de atores.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é habitus na teoria de Bourdieu aplicada às artes?",
+          "back": "Sistema de disposições duradouras incorporado pela socialização que gera percepções e avaliações sentidas como naturais, determinando o gosto legítimo e a distinção entre arte pura e comercial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é a Lei Rouanet e como funciona a renúncia fiscal?",
+          "back": "Lei 8.313/1991 que permite destinar parte do Imposto de Renda a projetos culturais aprovados pelo Ministério da Cultura. O Estado deixa de arrecadar tributos, transferindo ao setor privado parte da decisão sobre quais projetos apoiam.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre censura prévia e posterior?",
+          "back": "Censura prévia impede a exibição ou publicação antes de ocorrer; a posterior ocorre após a obra já estar circulando, podendo incluir apreensão, proibição ou punição ao artista.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é arte site-specific e por que sua remoção compromete o sentido?",
+          "back": "Obra concebida para um local específico, cuja remoção ou deslocamento altera ou anula seu significado, pois o espaço faz parte constitutivo da obra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a tese central da Institutional Theory of Art de George Dickie?",
+          "back": "Uma obra é arte quando o artworld, conjunto de artistas, críticos, curadores e instituições, lhe confere esse status, independentemente de qualidades estéticas intrínsecas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o cânone ocidental e como se relaciona com o contra-canon?",
+          "back": "Cânone é o conjunto de obras e artistas considerados legítimos pela tradição ocidental. O contra-canon expõe exclusões de mulheres, negros, indígenas e periféricos, disputando a legitimidade institucional.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a pegadinha comum entre pichação, grafite e stencil em vestibulares?",
+          "back": "Nem toda intervenção urbana é arte legalmente protegida. A delimitação entre vandalismo, arte urbana e protesto depende de autorização, intenção artística e contexto institucional, não apenas da estética.",
+          "tag": "Pegadinha"
         }
       ]
     }
