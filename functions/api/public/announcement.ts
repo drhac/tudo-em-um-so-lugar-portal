@@ -16,8 +16,8 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
       return new Response(JSON.stringify({ active: false }), { status: 200, headers });
     }
     const row = await context.env.ADMIN_DB.prepare(
-      `SELECT value_json FROM site_config WHERE key = 'announcement'`,
-    ).first<{ value_json: string }>();
+      `SELECT value_json, updated_at FROM site_config WHERE key = 'announcement'`,
+    ).first<{ value_json: string; updated_at?: string | null }>();
 
     if (!row?.value_json) {
       return new Response(JSON.stringify({ active: false }), { status: 200, headers });
@@ -44,6 +44,7 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
         message: String(parsed.message ?? ""),
         href: String(parsed.href ?? ""),
         ctaLabel: String(parsed.ctaLabel ?? ""),
+        updatedAt: String(row.updated_at ?? ""),
       }),
       { status: 200, headers },
     );
