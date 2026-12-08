@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:25:34.373Z",
+  "updatedAt": "2026-12-08T10:40:21.104Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13006,6 +13006,124 @@
           "front": "Qual a relação entre número f e profundidade de campo?",
           "back": "Quanto maior o número f (diafragma mais fechado), maior a profundidade de campo, ou seja, maior a faixa de distância que aparece nítida na imagem.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "naturezas/quimica/reacoes-organicas": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "reacoes-organicas",
+      "updatedAt": "2026-12-08T10:41:57.291Z",
+      "cards": [
+        {
+          "front": "Qual a ordem de estabilidade de cátions carbônicos primário, secundário e terciário e o efeito que a explica?",
+          "back": "Metila < primário < secundário < terciário. A estabilidade cresce pelo efeito indutivo doador dos grupos alquila e pela hiperconjugação, que delocaliza elétrons de ligações C-H adjacentes para o orbital p vazio do carbono catiônico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual reagente e condição transformam um álcool secundário em cetona sem romper a cadeia de carbono?",
+          "back": "Oxidação com cromato de ácido (CrO3/H2SO4) ou permanganato de potássio em condições controladas. Álcool secundário oxida a cetona; primário pode ir a ácido carboxílico e terciário não oxida facilmente em condições brandas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o produto da ozonólise redutiva de um alceno R2C=CH2 usando O3 seguido de Zn/AcOH?",
+          "back": "Cetona R2C=O e formaldeído HCHO. A ozonólise redutiva cliva a dupla ligação formando compostos carbonílicos; com Zn/AcOH evita a oxidação adicional a ácidos carboxílicos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual teste simples de laboratório detecta insaturação em alcenos pela descoloração de uma solução aquosa alaranjada?",
+          "back": "Adição de Br2 em CCl4 ou água bromada. O alceno adiciona bromo pela ligação π, descolorindo a solução. É reação de adição eletrofílica, não substituição.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que o 2-bromobutano apresenta quiralidade enquanto o 2-bromopropano não?",
+          "back": "O C-2 do 2-bromobutano está ligado a quatro grupos diferentes: Br, H, CH3 e C2H5, formando centro estereogênico. No 2-bromopropano, o C-2 tem dois metilas iguais, então é aquiro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre enantiómeros e compostos meso quanto à atividade óptica e simetria?",
+          "back": "Enantiómeros são quirais, não superponíveis e ativos ópticamente. Compostos meso possuem centros estereogênicos, mas têm plano de simetria interno, são aquiros e opticamente inativos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o produto majoritário da adição de HBr a propeno na presença de peróxidos?",
+          "back": "1-bromopropano. Na presença de peróxidos, a adição segue mecanismo radicalar e regra anti-Markovnikov: o bromo se liga ao carbono menos substituído da dupla ligação.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é um sinton na retossíntese de Corey e qual reagente equivale ao sinton acetila?",
+          "back": "Sinton é uma espécie sintética com polaridade invertida ou equivalente a um íon instável. O sinton acetila (CH3CO-) é equivalente ao reagente de Grignard CH3MgBr reagindo com um éster ou cloreto de acila.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o rendimento global de uma síntese de três passos com rendimentos individuais de 80%, 70% e 90%?",
+          "back": "0,80 × 0,70 × 0,90 = 0,504, ou seja, 50,4%. O rendimento global é o produto dos rendimentos de cada etapa, não a soma nem a média.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a função dos grupos de proteção, como acetais e éteres de silila, em síntese orgânica de múltiplos passos?",
+          "back": "Bloqueiam temporariamente grupos funcionais reativos (ex.: álcoois, carbonilas) para evitar reações indesejadas em outras etapas, sendo removidos posteriormente de forma seletiva.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/elementos-das-artes-visuais": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "elementos-das-artes-visuais",
+      "updatedAt": "2026-12-08T10:40:21.104Z",
+      "cards": [
+        {
+          "front": "Quais são os três atributos fundamentais da cor segundo a aula?",
+          "back": "Matiz, valor (luminosidade) e saturação. O matiz identifica a tonalidade, o valor indica claridade ou escuridão e a saturação mede a intensidade ou pureza da cor.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre textura visual e textura tátil?",
+          "back": "Textura visual é sugerida por marcas na superfície, percebida apenas pelo olhar; a tátil é efetivamente perceptível ao toque, com relevo real na obra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que a Gestalt afirma sobre a percepção de elementos visuais?",
+          "back": "O todo é diferente da soma de suas partes: o cérebro organiza estímulos em configurações inteiras antes de analisar componentes isolados como ponto, linha e cor.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais sensações as linhas horizontais, verticais e oblíquas sugerem?",
+          "back": "Horizontais sugerem estabilidade e repouso; verticais, elevação e rigidez; oblíquas, tensão dinâmica e desequilíbrio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como se constrói o espaço ilusório em pintura e desenho?",
+          "back": "Por sobreposição, escala relativa, perspectiva linear, perspectiva aérea e cor atmosférica, criando profundidade em superfície bidimensional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre espaço real e espaço ilusório nas artes visuais?",
+          "back": "Espaço real é tridimensional, como em escultura e instalação; o ilusório é bidimensional, construído em pintura e desenho por recursos de profundidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são cores complementares e que efeito produzem?",
+          "back": "São cores opostas no círculo cromático que, juntas, produzem contraste máximo e intensificam uma à outra quando juxtapostas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função da linha além de delimitar contornos?",
+          "back": "Guia o olhar do espectador, delimita planos, cria ritmos visuais e estabelece relações de proximidade ou afastamento entre os elementos da obra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o ponto na composição visual segundo a aula?",
+          "back": "Unidade mínima da composição, qualquer localização no campo pictórico capaz de atrair o olhar e estabelecer referência espacial, como vértice ou centro de interesse.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que não se deve interpretar uma obra antes de descrevê-la?",
+          "back": "Porque a leitura visual exige separar observação, hipótese e evidência formal; o significado de elementos como linha diagonal depende do contexto, cultura e observador.",
+          "tag": "Pegadinha"
         }
       ]
     }

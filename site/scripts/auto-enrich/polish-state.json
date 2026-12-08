@@ -2663,9 +2663,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T10:25:34.373Z"
+    },
+    "chemistry-content/reacoes-organicas": {
+      "subject": "Química",
+      "slug": "reacoes-organicas",
+      "deckKey": "naturezas/quimica/reacoes-organicas",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T10:41:57.291Z"
+    },
+    "art-content/elementos-das-artes-visuais": {
+      "subject": "Artes",
+      "slug": "elementos-das-artes-visuais",
+      "deckKey": "outros/artes/elementos-das-artes-visuais",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T10:40:21.104Z"
     }
   },
-  "lastRunAt": "2026-12-08T10:25:34.373Z",
+  "lastRunAt": "2026-12-08T10:40:21.104Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

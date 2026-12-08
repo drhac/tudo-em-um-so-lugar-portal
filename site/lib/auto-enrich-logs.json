@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T10:25:34.373Z",
+  "lastRunAt": "2026-12-08T10:40:21.104Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12272,6 +12272,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T10:25:34.373Z"
+    },
+    {
+      "id": "chemistry-content/reacoes-organicas-p3-2026-12-08T10:41:57.291Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "reacoes-organicas",
+      "href": "/naturezas/quimica/reacoes-organicas/",
+      "beforeChars": 70204,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T10:41:57.291Z"
+    },
+    {
+      "id": "art-content/elementos-das-artes-visuais-p3-2026-12-08T10:40:21.104Z",
+      "phase": 3,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "elementos-das-artes-visuais",
+      "href": "/outros/artes/elementos-das-artes-visuais/",
+      "beforeChars": 50890,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T10:40:21.104Z"
     }
   ]
 }
