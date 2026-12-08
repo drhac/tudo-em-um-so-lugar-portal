@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:40:00.908Z",
+  "updatedAt": "2026-12-08T00:53:10.922Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -8444,6 +8444,124 @@
           "front": "O que é razão dupla na projeção cônica e por que é relevante?",
           "back": "É uma razão de razões de quatro pontos colineares invariante sob projeção central. Usada em geometria descritiva e perspectividade.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/redemocratizacao": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "redemocratizacao",
+      "updatedAt": "2026-12-08T00:55:05.175Z",
+      "cards": [
+        {
+          "front": "Qual foi o principal motivo pelo qual a derrota da Emenda Dante de Oliveira (Diretas Já) não representou fracasso completo da mobilização de 1983-1984?",
+          "back": "A mobilização ampliou a pressão pública, enfraqueceu a legitimidade do regime militar e contribuiu para a transição, culminando na eleição indireta de Tancredo Neves em 1985 e no governo civil de José Sarney.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual mecanismo legal de 1979 permitiu o retorno de exilados e anistiados políticos, mas não puniu agentes responsáveis por tortura e desaparecimentos durante o regime militar?",
+          "back": "A Lei da Anistia (Lei nº 6.683/1979) concedeu anistia ampla, geral e irrestrita, incluindo agentes do Estado, o que gerou impunidade e motivou posteriormente a criação da Comissão Nacional da Verdade.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o resultado das eleições diretas para governador de 15 de novembro de 1982 e seu significado político na transição?",
+          "back": "O MDB venceu 20 dos 23 estados em disputa, enquanto a ARENA/PDS venceu apenas três, evidenciando a perda de controle do Planalto sobre as máquinas estaduais e o fortalecimento da oposição regional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel do Colégio Eleitoral na eleição presidencial de 1985 e por que Tancredo Neves não assumiu a presidência?",
+          "back": "O Colégio Eleitoral elegeu Tancredo Neves indiretamente em 15 de janeiro de 1985, mas ele adoeceu, não tomou posse e faleceu, sendo substituído pelo vice José Sarney, que assumiu a presidência.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais direitos e princípios foram estabelecidos pela Constituição Federal de 1988 promulgada pela Assembleia Constituinte eleita em 1986?",
+          "back": "Definiu o Estado Democrático de Direito, ampliou direitos civis, políticos e sociais, reconheceu direitos indígenas, fortaleceu instituições e incluiu participação de movimentos sociais, embora não tenha eliminado desigualdades.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a evolução da dívida externa brasileira entre 1974 e 1982 e qual evento internacional agravou a crise em 1982?",
+          "back": "Saltou de aproximadamente 11 bilhões de dólares em 1974 para mais de 90 bilhões em 1982; a moratória do México naquele ano restringiu drasticamente o crédito internacional aos países devedores.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o resultado da eleição para governador de São Paulo em 1982 e qual coalizão apoiou a vitória de Franco Montoro?",
+          "back": "Franco Montoro (MDB) derrotou Maluf (PDS) ao agregar setores industriais, profissionais liberais e segmentos da classe média urbana insatisfeitos com o autoritarismo e com a gestão anterior.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre transição pactuada e transição por pressão popular no contexto da redemocratização brasileira?",
+          "back": "Transição pactuada é abertura controlada pelo regime com negociações entre elites; transição por pressão popular é impulsionada por mobilizações sociais, greves e movimentos como Diretas Já que forçam mudanças.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel do Paraná na redemocratização e como os governadores estaduais se relacionaram com a Constituinte de 1987-1988?",
+          "back": "O Paraná participou da transição com governadores eleitos diretamente e articulações regionais; governos estaduais influenciaram a elaboração de leis locais e o federalismo de cooperação durante o processo constituinte.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais movimentos sociais e atores desafiaram o controle político durante a abertura iniciada em 1974 e reivindicaram direitos específicos?",
+          "back": "Movimento sindical (greves no ABC), movimento estudantil, movimentos de bairro e populares, movimento de mulheres, movimento negro, movimento indígena, entidades profissionais e Igreja Católica.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/relacoes-metricas-e-pitagoras": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "relacoes-metricas-e-pitagoras",
+      "updatedAt": "2026-12-08T00:53:10.922Z",
+      "cards": [
+        {
+          "front": "Em triângulo retângulo, qual relação métrica liga um cateto ao quadrado da hipotenusa e à projeção desse cateto na hipotenusa?",
+          "back": "O quadrado de cada cateto equivale ao produto da hipotenusa pela projeção desse cateto sobre a hipotenusa: a²=c·n e b²=c·m.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual fórmula relaciona a altura traçada do vértice do ângulo reto à hipotenusa com as projeções dos catetos?",
+          "back": "O quadrado da altura à hipotenusa equivale ao produto das projeções dos catetos: h²=m·n. Equivalentemente, h=a·b/c.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em triângulo retângulo 30°-60°-90°, qual é a razão entre o cateto oposto a 30° e a hipotenusa?",
+          "back": "O cateto oposto a 30° mede metade da hipotenusa; o cateto oposto a 60° mede √3/2 da hipotenusa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em triângulo retângulo isósceles 45°-45°-90°, como a hipotenusa se relaciona com cada cateto?",
+          "back": "A hipotenusa mede cateto vezes √2, pois os catetos são congruentes e a²+a²=c² implica c=a√2.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a recíproca do Teorema de Pitágoras e para que serve?",
+          "back": "Se os quadrados de dois lados somam o quadrado do terceiro (a²+b²=c²), o triângulo é retângulo, com ângulo reto oposto ao lado c.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao aplicar a²=cn e b²=cm?",
+          "back": "Não confundir as projeções: n é projeção do cateto a e m é projeção do cateto b; trocá-las invalida as relações métricas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Em Rⁿ, qual condição torna válida a generalização ‖u+v‖²=‖u‖²+‖v‖²?",
+          "back": "Os vetores u e v devem ser ortogonais, ou seja, seu produto interno ⟨u,v⟩ deve ser zero.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula da distância euclidiana entre dois pontos no espaço Rⁿ?",
+          "back": "d(x,y)=√Σᵢ₌₁ⁿ(xᵢ−yᵢ)², induzida pelo produto interno padrão ⟨x,y⟩=Σᵢ₌₁ⁿxᵢyᵢ.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que define um simplex ortogonal em Rⁿ?",
+          "back": "É um poliedro convexo com n+1 vértices e um vértice O a partir do qual as n arestas incidentes são mutuamente ortogonais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula de de Gasc para um tetraedro ortogonal?",
+          "back": "A área da face oposta ao vértice ortogonal ao quadrado equivale à soma dos quadrados das áreas das três faces adjacentes a esse vértice.",
+          "tag": "Fórmula"
         }
       ]
     }

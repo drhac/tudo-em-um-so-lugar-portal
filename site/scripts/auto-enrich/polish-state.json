@@ -1727,9 +1727,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T00:40:00.908Z"
+    },
+    "history-content/redemocratizacao": {
+      "subject": "História",
+      "slug": "redemocratizacao",
+      "deckKey": "humanas/historia/redemocratizacao",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 687,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T00:55:05.175Z"
+    },
+    "geometry-content/relacoes-metricas-e-pitagoras": {
+      "subject": "Geometria",
+      "slug": "relacoes-metricas-e-pitagoras",
+      "deckKey": "exatas/geometria/relacoes-metricas-e-pitagoras",
+      "pagesChecked": 2,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 64,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T00:53:10.922Z"
     }
   },
-  "lastRunAt": "2026-12-08T00:40:00.908Z",
+  "lastRunAt": "2026-12-08T00:53:10.922Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
