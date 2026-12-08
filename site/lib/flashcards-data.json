@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:09:52.988Z",
+  "updatedAt": "2026-12-08T13:24:57.748Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -14304,6 +14304,124 @@
           "front": "Qual a relação entre além-do-homem e último homem em Assim falou Zaratustra?",
           "back": "O além-do-homem é a meta de superação e criação de novos valores; o último homem busca apenas conforto e segurança, rejeitando o risco.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/fisica/gases-e-termodinamica": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "gases-e-termodinamica",
+      "updatedAt": "2026-12-08T13:26:09.219Z",
+      "cards": [
+        {
+          "front": "Em transformação isotérmica de gás ideal, qual é o valor de ΔU e por que Q é igual ao trabalho W realizado pelo gás?",
+          "back": "ΔU é zero porque a energia interna do gás ideal depende apenas da temperatura absoluta. Pela primeira lei, ΔU = Q - W, logo Q = W, ou seja, todo calor absorvido se converte em trabalho de expansão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula do trabalho em transformação isobárica e qual unidade do SI deve ser usada para pressão e volume?",
+          "back": "W = p ΔV, com pressão em pascal (Pa) e volume em metros cúbicos (m³), resultando em joules (J). Usar atm ou litros sem conversão para o SI é erro comum.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em transformação isocórica, qual é o trabalho realizado pelo gás e como se relaciona Q com ΔU?",
+          "back": "O trabalho é nulo porque ΔV = 0. Toda energia térmica recebida se converte em variação de energia interna: Q = ΔU. Para gás ideal, p/T permanece constante.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a condição de equilíbrio termodinâmico para um sistema a temperatura e pressão constantes em termos da energia livre de Gibbs?",
+          "back": "O equilíbrio ocorre quando G está minimizado, ou seja, dG = 0 para variações virtuais a T e p constantes. Qualquer processo espontâneo nessas condições diminui G.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a expressão do potencial químico de um gás ideal em função da pressão parcial e o que representa μ°?",
+          "back": "μᵢ(T,pᵢ) = μᵢ°(T) + RT ln(pᵢ/p°), em que μᵢ° é o potencial químico padrão à temperatura T e pressão de referência p° (geralmente 1 bar).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a condição de equilíbrio químico para uma reação gasosa em termos dos potenciais químicos dos reagentes e produtos?",
+          "back": "A soma dos potenciais químicos dos produtos ponderada pelos coeficientes estequiométricos é igual à soma dos reagentes: Σ νᵢ μᵢ = 0, com ν positivos para produtos e negativos para reagentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo a equação de van 't Hoff, como a constante de equilíbrio K varia com a temperatura para uma reação endotérmica?",
+          "back": "ln(K₂/K₁) = -ΔH°/R (1/T₂ - 1/T₁). Para reação endotérmica (ΔH° > 0), aumentar T aumenta K, deslocando o equilíbrio para os produtos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula da produção de entropia por unidade de volume em sistemas fora do equilíbrio e qual é seu sinal?",
+          "back": "σ = Σ Jᵢ Xᵢ ≥ 0, onde Jᵢ são fluxos e Xᵢ as forças termodinâmicas conjugadas. A desigualdade de Clausius-Duhem impõe σ não negativo para processos reais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a principal pegadinha ao aplicar a primeira lei da termodinâmica ao trabalho em transformações gasosas?",
+          "back": "O sinal do trabalho depende da convenção: W = ∫p dV é positivo quando o gás se expande (faz trabalho sobre o exterior). Confundir sinais inverte ΔU = Q - W.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença entre entalpia H e energia livre de Gibbs G e quando cada uma é o potencial natural?",
+          "back": "H = U + pV é natural em entropia e pressão constantes (dH = TdS + Vdp). G = H - TS é natural em temperatura e pressão constantes (dG = -SdT + Vdp), governando equilíbrio e espontaneidade.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/filosofia/kant-e-o-criticismo": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "kant-e-o-criticismo",
+      "updatedAt": "2026-12-08T13:24:57.748Z",
+      "cards": [
+        {
+          "front": "Qual a distinção entre juízo analítico e sintético segundo Kant?",
+          "back": "Analítico: predicado contido no sujeito, explicativo, a priori. Sintético: predicado acrescenta informação ao sujeito, ampliativo, geralmente a posteriori, exceto os sintéticos a priori da matemática e física.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são juízos sintéticos a priori para Kant?",
+          "back": "Juízos universais e necessários que ampliam o conhecimento sem derivar da experiência, como os da matemática e da física newtoniana, possíveis graças às formas a priori da sensibilidade e categorias do entendimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a revolução copernicana kantiana no conhecimento?",
+          "back": "Em vez de o conhecimento conformar-se aos objetos, os objetos conformam-se às nossas formas de conhecer: espaço e tempo são formas da sensibilidade e categorias do entendimento estruturam a experiência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Kant entende por fenômeno e coisa em si?",
+          "back": "Fenômeno é o objeto tal como aparece sob nossas condições cognitivas (espaço, tempo, categorias). Coisa em si é o objeto independente de nossa percepção, inacessível ao conhecimento teórico, servindo como limite conceitual.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função das categorias do entendimento na Analítica transcendente?",
+          "back": "São conceitos puros a priori, como causalidade, substância e unidade, que organizam os dados sensíveis em experiência objetiva e tornam possível o juízo sintético a priori sobre a natureza.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o erro da Dialética transcendente ao aplicar categorias além da experiência?",
+          "back": "Produz ilusão transcendente ao tentar conhecer objetos incondicionados (alma, mundo, Deus) como se fossem fenômenos, gerando antinomias e paralogismos sem fundamento empírico possível.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a solução kantiana para as quatro antinomias da razão pura?",
+          "back": "Ambos os lados são válidos dentro da experiência, mas inválidos quando aplicados ao mundo como totalidade. A razão deve limitar-se aos fenômenos; o incondicionado é ideia regulativa, não objeto constitutivo.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre autonomia e heteronomia na ética kantiana?",
+          "back": "Autonomia é a vontade se dar a própria lei moral pelo imperativo categórico. Heteronomia é determinar a vontade por leis externas, como desejos, consequências ou autoridade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula da humanidade do imperativo categórico?",
+          "back": "Aja de modo a tratar a humanidade, tanto em sua pessoa quanto em qualquer outra, sempre como fim em si mesma e nunca simplesmente como meio.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a máxima de quebrar promessas quando convém falha no teste da universalização?",
+          "back": "Se universalizada, a confiança necessária à instituição da promessa desapareceria, tornando a própria promessa impossível, contradizendo a concepção de promessa.",
+          "tag": "Pegadinha"
         }
       ]
     }

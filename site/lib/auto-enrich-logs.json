@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T13:09:52.988Z",
+  "lastRunAt": "2026-12-08T13:24:57.748Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12646,6 +12646,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T13:09:52.988Z"
+    },
+    {
+      "id": "physics-content/gases-e-termodinamica-p3-2026-12-08T13:26:09.219Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "gases-e-termodinamica",
+      "href": "/naturezas/fisica/gases-e-termodinamica/",
+      "beforeChars": 43770,
+      "addedChars": 1098,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T13:26:09.219Z"
+    },
+    {
+      "id": "philosophy-content/kant-e-o-criticismo-p3-2026-12-08T13:24:57.748Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "kant-e-o-criticismo",
+      "href": "/humanas/filosofia/kant-e-o-criticismo/",
+      "beforeChars": 47791,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T13:24:57.748Z"
     }
   ]
 }

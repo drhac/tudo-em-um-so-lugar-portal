@@ -2927,9 +2927,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T13:09:52.988Z"
+    },
+    "physics-content/gases-e-termodinamica": {
+      "subject": "Física",
+      "slug": "gases-e-termodinamica",
+      "deckKey": "naturezas/fisica/gases-e-termodinamica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1098,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T13:26:09.219Z"
+    },
+    "philosophy-content/kant-e-o-criticismo": {
+      "subject": "Filosofia",
+      "slug": "kant-e-o-criticismo",
+      "deckKey": "humanas/filosofia/kant-e-o-criticismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T13:24:57.748Z"
     }
   },
-  "lastRunAt": "2026-12-08T13:09:52.988Z",
+  "lastRunAt": "2026-12-08T13:24:57.748Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
