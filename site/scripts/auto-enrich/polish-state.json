@@ -2303,9 +2303,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T06:40:31.988Z"
+    },
+    "sociology-content/violencia-e-seguranca-publica": {
+      "subject": "Sociologia",
+      "slug": "violencia-e-seguranca-publica",
+      "deckKey": "humanas/sociologia/violencia-e-seguranca-publica",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 77,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T06:55:17.132Z"
+    },
+    "math-content/funcao-exponencial": {
+      "subject": "Matemática",
+      "slug": "funcao-exponencial",
+      "deckKey": "exatas/matematica/funcao-exponencial",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 565,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T06:55:04.667Z"
     }
   },
-  "lastRunAt": "2026-12-08T06:40:31.988Z",
+  "lastRunAt": "2026-12-08T06:55:04.667Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

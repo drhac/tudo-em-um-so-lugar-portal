@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:40:31.988Z",
+  "updatedAt": "2026-12-08T06:55:04.667Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -11235,6 +11235,124 @@
         {
           "front": "Qual desigualdade fundamental relaciona normas de soma e diferenças em espaços normados, sendo essencial para demonstrar convergência?",
           "back": "Desigualdade triangular: ||x+y||≤||x||+||y||. Ela garante que o caminho direto entre dois pontos não é maior que qualquer caminho indireto pelo espaço vetorial.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/sociologia/violencia-e-seguranca-publica": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "violencia-e-seguranca-publica",
+      "updatedAt": "2026-12-08T06:55:17.132Z",
+      "cards": [
+        {
+          "front": "Qual a diferença sociológica entre violência e crime segundo o texto?",
+          "back": "Violência é uso ou ameaça de força que produz dano; crime é categoria jurídica definida em lei. Nem toda violência é registrada como crime e boletins não medem toda experiência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a violência estrutural na tipologia de Johan Galtung?",
+          "back": "Não exige agressor identificável; está incorporada em arranjos sociais, econômicos e políticos que produzem desigualdades e expõem grupos a riscos diferenciados, como fome, exclusão e racismo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a origem etimológica do termo gendarmaria e sua força histórica inicial?",
+          "back": "Deriva do francês antigo \"gens d’armes\" (homens de armas). Sua força inicial foi a Maréchaussée francesa, do Ancien Régime, subordinada ao marechal da França, com jurisdição sobre crimes em estradas e áreas rurais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a dualidade institucional da gendarmaria moderna?",
+          "back": "Força militar por natureza, voltada para a segurança interna, subordinada ao poder executivo, com funções policiais e militares.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três níveis de prevenção na segurança pública?",
+          "back": "Prevenção primária (antes do crime, fatores de risco), secundária (grupos/populações vulneráveis) e terciária (após o crime, reintegração e não reincidência).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que instituiu o Sistema Único de Segurança Pública (SUSP) e qual seu modelo de inspiração?",
+          "back": "Emenda Constitucional nº 104/2019, alterando o artigo 144 da CF. Inspirado no SUS, busca cooperação entre União, estados, DF e municípios para superar fragmentação institucional.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a principal diferença entre Polícia Civil e Polícia Militar no Brasil?",
+          "back": "Polícia Civil apura infrações penais (inquérito policial); Polícia Militar realiza ostensivo e preservação da ordem pública. Ambas são instituições estaduais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os limites constitucionais das guardas municipais?",
+          "back": "Atuação preventiva, proteção de bens, serviços e instalações municipais. Não possuem poder de polícia judiciária e armamento restrito, conforme Constituição e Estatuto da Cidade.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é uma pegadinha comum ao comparar taxas de violência entre municípios?",
+          "back": "Comparar números absolutos sem considerar tamanho populacional, período e definição consistente. Taxas exigem denominador padronizado; registros policiais, saúde e vitimização não são intercambiáveis.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são exemplos de atores não estatais da violência urbana no Brasil?",
+          "back": "PCC, Comando Vermelho, milícias e grupos de extermínio, que atuam em favelas e periferias, muitas vezes associados a guerra urbana e controle de territórios.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/matematica/funcao-exponencial": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "funcao-exponencial",
+      "updatedAt": "2026-12-08T06:55:04.667Z",
+      "cards": [
+        {
+          "front": "Qual o domínio e a imagem da função exponencial real f(x)=a^x, com a>0 e a≠1?",
+          "back": "Domínio: todos os reais R. Imagem: intervalo aberto (0, +∞), pois a^x é sempre estritamente positivo para qualquer x real.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a derivada da função exponencial f(x)=a^x, com a>0 e a≠1?",
+          "back": "f'(x)=a^x·ln(a). A taxa de variação instantânea é proporcional ao valor da função, com constante de proporcionalidade ln(a).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a condição necessária e suficiente para que a base a da exponencial real f(x)=a^x defina uma função não constante?",
+          "back": "a>0 e a≠1. Se a=1, a função é a constante 1; se a≤0, a função não está definida para todo x real.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a assíntota horizontal da função exponencial f(x)=a^x, com a>0 e a≠1?",
+          "back": "A reta y=0 é assíntota horizontal. Os valores de f(x) se aproximam de zero quando x tende a -∞ (se a>1) ou a +∞ (se 0<a<1), sem jamais atingi-lo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a integral indefinida de a^x, com a>0 e a≠1?",
+          "back": "∫a^x dx = a^x/ln(a) + C. Para a base natural e, ∫e^x dx = e^x + C, pois ln(e)=1.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a solução geral da equação diferencial y'=ky, com k constante real?",
+          "back": "y(x)=Ce^{kx}, em que C é uma constante arbitrária. Com condição inicial y(x₀)=y₀, a solução particular é y(x)=y₀e^{k(x-x₀)}.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o período da função exponencial complexa e^z?",
+          "back": "O período é 2πi. Isso significa que e^{z+2πi}=e^z para todo z complexo, uma consequência direta da identidade de Euler.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em que situação a igualdade e^{z+w}=e^z·e^w pode falhar para matrizes A e B?",
+          "back": "Para matrizes, e^{A+B}=e^A·e^B vale apenas se A e B comutam (AB=BA). Em geral, a exponencial de matrizes não preserva essa identidade sem comutatividade.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a fórmula do tempo de duplicação T_d para crescimento contínuo N(t)=N₀e^{kt}, com k>0?",
+          "back": "T_d=ln(2)/k. Obtém-se impondo N(t)=2N₀, ou seja, 2=e^{kT_d}, e aplicando logaritmo natural nos dois lados.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a definição da exponencial complexa e^z para z∈C?",
+          "back": "e^z=Σ_{n=0}^{∞} z^n/n! = 1+z+z²/2!+z³/3!+..., série que converge absolutamente para todo número complexo z.",
           "tag": "Fórmula"
         }
       ]
