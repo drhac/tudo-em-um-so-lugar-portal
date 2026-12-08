@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:40:30.627Z",
+  "updatedAt": "2026-12-08T04:55:36.817Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10311,6 +10311,114 @@
         {
           "front": "Qual é o erro comum ao modelar um fenômeno real com PG quanto ao instante inicial?",
           "back": "Tratar o instante inicial como um “ciclo zero” adicional. O valor inicial deve ser o primeiro termo a₁ (expoente n-1 = 0), não um termo anterior à sequência.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/sociologia/formacao-social-brasileira": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "formacao-social-brasileira",
+      "updatedAt": "2026-12-08T04:55:37.588Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre formação social e simples sucessão de ciclos econômicos no Brasil?",
+          "back": "Formação social é o processo histórico de constituição de instituições, relações de trabalho, hierarquias e identidades. Não se resume a ciclos econômicos, mas envolve sobreposição de formações de trabalho, relações de poder e identidades que se reconstituem ao longo do tempo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a escravidão não deve ser vista como relação paternalista?",
+          "back": "Foi um sistema jurídico, econômico e político sustentado por violência, não por proteção ou afeto. O patriarcado mascara a coerção e a exploração de povos indígenas e africanos escravizados.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o efeito da Abolição de 1888 sobre a integração dos ex-escravizados?",
+          "back": "A abolição legal não foi acompanhada de ampla reparação, redistribuição de terras ou integração igualitária. A transição ao trabalho livre ocorreu em sociedade marcada por concentração fundiária e racismo.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a tese central de Gilberto Freyre sobre a formação brasileira?",
+          "back": "Enfatizou a miscigenação como traço distintivo da sociedade brasileira, contrastando-a com a segregação racial dos Estados Unidos, e destacou a influência do catolicismo e da colonização portuguesa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é patrimonialismo estatal no Brasil?",
+          "back": "É a difusão entre esfera pública e privada, na qual cargos públicos funcionam como bens disponíveis do soberano e a lealdade pessoal ao governante sobrepõe-se à impessoalidade burocrática.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre Estado brasileiro e Estado europeu de emergência burguesa?",
+          "back": "Na Europa, o Estado nacional consolidou-se com a ruptura feudal e a ascensão de classes comerciais que demandavam representação. No Brasil, nasceu como extensão da Coroa portuguesa, servindo à administração ultramarina e à ordem monárquica centralizada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel dos movimentos sociais na formação brasileira?",
+          "back": "Operam como sujeitos históricos que disputam acesso à terra, trabalho, representação política e reconhecimento identitário, reconfigurando relações de poder e desafiando mecanismos de exclusão racial, de gênero, de classe e de território.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre a Lei Áurea e a cidadania no Brasil?",
+          "back": "Acreditar que a Abolição de 1888 garantiu cidadania plena. Na verdade, a cidadania foi historicamente restrita e conquistada a partir de conflitos e resistências, não concedida automaticamente pela lei.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como se classificam os grupos sociais na formação brasileira?",
+          "back": "Elite colonial e imperial, povo escravo, povo livre não proprietário, imigrantes dos séculos XIX e XX e populações indígenas, cada um com posições distintas nas relações de produção e de poder.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre grande propriedade fundiária e trabalho escravo?",
+          "back": "A grande propriedade concentrou riqueza e poder, sustentada pelo trabalho escravo indígena e africano como instituição jurídica, econômica e política, criando heranças de desigualdade que persistem no acesso à terra e à educação.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "exatas/matematica/progressoes-aritmeticas": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "progressoes-aritmeticas",
+      "updatedAt": "2026-12-08T04:55:36.817Z",
+      "cards": [
+        {
+          "front": "Na PA 7, 11, 15, ..., qual é o décimo termo e por que não se usa nr na fórmula do termo geral?",
+          "back": "a10 = 7 + (10-1)·4 = 43. O índice começa em 1, então de a1 até an são dados n-1 passos de tamanho r, não n passos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Se x, y, z são três termos consecutivos de uma PA, qual relação obrigatoriamente vale entre eles?",
+          "back": "2y = x + z, ou seja, o termo do meio y é a média aritmética dos extremos x e z.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a soma dos 50 primeiros termos da PA 3, 7, 11, ...?",
+          "back": "S50 = 50/2 · [2·3 + (50-1)·4] = 25 · (6 + 196) = 5050.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Uma sequência tem diferenças sucessivas 4, 7, 10, 13. Que tipo de progressão é a sequência original e qual o grau do seu termo geral?",
+          "back": "É uma PA de segunda ordem, pois as diferenças formam uma PA de razão 3. O termo geral é um polinômio de grau 2 em n.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na progressão aritmético-geométrica an = [a1 + (n-1)r]·q^(n-1), em que caso ela degenera em uma PA ordinária?",
+          "back": "Quando q = 1, o fator geométrico é sempre 1 e an = a1 + (n-1)r, reduzindo-se a uma PA ordinária.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Para inserir k termos entre a e b formando uma PA, qual é a razão da progressão interpolada?",
+          "back": "r = (b-a)/(k+1), pois a sequência completa tem k+2 termos e, de a até b, são dados k+1 passos de tamanho r.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o desvio padrão de uma PA finita com n termos e razão r?",
+          "back": "σ = |r|·sqrt((n²-1)/12). Depende apenas do módulo da razão e do número de termos, não do primeiro termo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Duas PAs podem ter infinitos termos comuns?",
+          "back": "Sim, se forem compatíveis (diferença dos primeiros termos divisível pelo mdc das razões), os termos comuns formam outra PA de razão mmc(r1, r2). Caso contrário, a interseção é finita ou vazia.",
           "tag": "Pegadinha"
         }
       ]

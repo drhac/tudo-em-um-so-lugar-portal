@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T04:40:30.627Z",
+  "lastRunAt": "2026-12-08T04:55:36.817Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11490,6 +11490,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T04:40:30.627Z"
+    },
+    {
+      "id": "sociology-content/formacao-social-brasileira-p3-2026-12-08T04:55:37.588Z",
+      "phase": 3,
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "slug": "formacao-social-brasileira",
+      "href": "/humanas/sociologia/formacao-social-brasileira/",
+      "beforeChars": 65666,
+      "addedChars": 1566,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T04:55:37.588Z"
+    },
+    {
+      "id": "math-content/progressoes-aritmeticas-p3-2026-12-08T04:55:36.817Z",
+      "phase": 3,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "progressoes-aritmeticas",
+      "href": "/exatas/matematica/progressoes-aritmeticas/",
+      "beforeChars": 39583,
+      "addedChars": 1130,
+      "pagesPolished": 3,
+      "flashcardsCount": 8,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T04:55:36.817Z"
     }
   ]
 }
