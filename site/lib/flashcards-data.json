@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:10:04.657Z",
+  "updatedAt": "2026-12-08T05:25:18.384Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10538,6 +10538,124 @@
           "front": "Como calcular p% de um valor V usando fator multiplicativo?",
           "back": "Multiplique V por p/100. Para aumento de p%, use V(1 + p/100); para desconto, V(1 - p/100).",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/sociologia/marx": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "marx",
+      "updatedAt": "2026-12-08T05:25:48.307Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre valor de uso e valor de troca na análise de Marx sobre a mercadoria?",
+          "back": "Valor de uso é a utilidade do bem para satisfazer uma necessidade. Valor de troca é a proporção em que uma mercadoria se troca por outra, expressando o trabalho socialmente necessário embutido nela.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é mais-valia absoluta e como ela se diferencia da mais-valia relativa?",
+          "back": "Mais-valia absoluta resulta do aumento da jornada de trabalho. Mais-valia relativa vem da redução do tempo de trabalho necessário para reproduzir a força de trabalho, via aumento da produtividade.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o fetichismo da mercadoria é considerado uma pegadinha na análise do capitalismo?",
+          "back": "Oculta as relações sociais de produção entre pessoas, fazendo parecer que as relações entre mercadorias são naturais e independentes do trabalho humano que as produz.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a relação entre base econômica e superestrutura no materialismo histórico?",
+          "back": "A base econômica (modo de produção e relações de produção) condiciona a superestrutura (direito, Estado, cultura, ideologia), que legitima e reproduz a ordem vigente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo Marx, por que o direito não é neutro na sociedade capitalista?",
+          "back": "É expressão dos interesses da classe dominante, legitima a propriedade privada dos meios de produção e mascara a desigualdade material sob a igualdade formal perante a lei.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que Gramsci entende por hegemonia cultural e qual o papel dos intelectuais orgânicos?",
+          "back": "Dominação da classe dominante por consentimento, não apenas coerção. Intelectuais orgânicos surgem de uma classe para elaborar sua visão de mundo e contestar a hegemonia burguesa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre socialismo em um só país (Stalin) e revolução permanente (Trotsky)?",
+          "back": "Stalin defendia construir o socialismo primeiro em um país. Trotsky argumentava que a revolução deveria se expandir internacionalmente, pois o capitalismo é um sistema mundial.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como a ecologia marxista critica o capitalismo através do conceito de metabolismo social com a natureza?",
+          "back": "O capitalismo rompe o metabolismo social ao extrair recursos e descartar resíduos de forma predatória, degradando o meio ambiente e comprometendo as condições naturais da reprodução social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função transitória da ditadura do proletariado segundo Marx?",
+          "back": "É o estado de transição entre o capitalismo e o comunismo, no qual a classe trabalhadora expropria os meios de produção e suprime as classes, tornando o Estado desnecessário.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o trabalho doméstico não remunerado é condição invisível da acumulação capitalista?",
+          "back": "Reproduz diariamente a força de trabalho (alimenta, cuida, refez o assalariado) sem produzir mercadoria, sendo essencial para o capitalismo, mas não remunerado pelo mercado.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "exatas/matematica/polinomios-e-equacoes": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "polinomios-e-equacoes",
+      "updatedAt": "2026-12-08T05:25:18.384Z",
+      "cards": [
+        {
+          "front": "Qual o grau, coeficiente líder e termo constante de p(x)=4x³−2x+7?",
+          "back": "Grau 3, coeficiente líder 4 e termo constante 7. O grau indica o comportamento dominante para |x| grande.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo o teorema do fator, quando x−c divide exatamente p(x)?",
+          "back": "Quando p(c)=0. Uma raiz c fornece o fator x−c e reduz o grau do polinômio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para p(x)=x³−4x²+x+6, por que x−2 é fator?",
+          "back": "p(2)=8−16+2+6=0, então pelo teorema do fator x−2 divide p(x). Fatoração: (x−2)(x−3)(x+1).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a condição para um polinômio ser univariado?",
+          "back": "Depender de uma única variável. Exemplo: p(x)=x²+1. Se houver duas ou mais variáveis, é multivariado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que diz o teorema de Abel-Ruffini sobre polinômios de grau ≥ 5?",
+          "back": "Não existe fórmula geral por radicais para resolver equações polinomiais de grau cinco ou superior.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que são polinômios elementares simétricos em n variáveis?",
+          "back": "Somas de produtos das variáveis tomadas k a k, invariáveis sob permutação. Exemplo: e₁=x₁+…+xₙ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a recorrência dos polinômios de Chebyshev de primeira espécie?",
+          "back": "T₀(x)=1, T₁(x)=x e Tₙ₊₁(x)=2xTₙ(x)−Tₙ₋₁(x), com Tₙ(cos θ)=cos(nθ).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a ordem possível de um corpo finito GF(q)?",
+          "back": "q=pⁿ, com p primo e n inteiro positivo. Existe um corpo de cada tal ordem, único a menos de isomorfismo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que Z/p^nZ não é corpo para n>1?",
+          "back": "Elementos múltiplos de p não possuem inverso multiplicativo, violando a definição de corpo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a condição de existência e unicidade na interpolação de Lagrange?",
+          "back": "Para n+1 nós xᵢ distintos, existe um único polinômio de grau ≤ n passando por todos os pontos (xᵢ,yᵢ).",
+          "tag": "Conceito"
         }
       ]
     }

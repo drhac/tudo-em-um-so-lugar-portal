@@ -2159,9 +2159,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T05:10:04.657Z"
+    },
+    "sociology-content/marx": {
+      "subject": "Sociologia",
+      "slug": "marx",
+      "deckKey": "humanas/sociologia/marx",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 8,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T05:25:48.307Z"
+    },
+    "math-content/polinomios-e-equacoes": {
+      "subject": "Matemática",
+      "slug": "polinomios-e-equacoes",
+      "deckKey": "exatas/matematica/polinomios-e-equacoes",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 138,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T05:25:18.384Z"
     }
   },
-  "lastRunAt": "2026-12-08T05:10:04.657Z",
+  "lastRunAt": "2026-12-08T05:25:18.384Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
