@@ -10,6 +10,7 @@ import {
   type HighlightColor,
   type UserHighlight,
 } from "@/lib/user-highlights";
+import { openOmegaTutor } from "@/lib/omega-tutor-store";
 
 type SelectionTooltipProps = {
   containerRef: RefObject<HTMLDivElement | null>;
@@ -156,6 +157,28 @@ export function SelectionHighlighterTooltip({
           <span className={`h-3.5 w-3.5 rounded-full ${s.dotClass}`} />
         </button>
       ))}
+      <span aria-hidden="true" className="mx-0.5 h-4 w-px bg-line-strong" />
+      <button
+        type="button"
+        onClick={() => {
+          const quote = coords.text;
+          window.getSelection()?.removeAllRanges();
+          setCoords(null);
+          openOmegaTutor({
+            tab: "chat",
+            mode: "explain_selection",
+            quote,
+            autoSend: true,
+          });
+        }}
+        title="Explicar trecho selecionado com o Ômega Tutor"
+        className="inline-flex h-6 items-center gap-1 rounded-full border border-[#FACC15]/55 bg-[#080A0F] px-2.5 text-[11px] font-semibold text-[#FEF9C3] transition-transform hover:scale-105 focus-visible:outline-none focus-visible:shadow-focus"
+      >
+        <span aria-hidden="true" className="font-display font-bold text-[#FACC15]">
+          Ω
+        </span>
+        Explicar
+      </button>
     </div>
   );
 }

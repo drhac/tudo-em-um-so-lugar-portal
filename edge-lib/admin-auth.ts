@@ -15,7 +15,24 @@ export interface AdminEnv {
   ADMIN_USERNAME_HASH?: string;
   ADMIN_PASSWORD_HASH?: string;
   SESSION_SIGNING_KEY?: string;
+  TUTOR_AI_API_KEY?: string;
+  TUTOR_AI_BASE_URL?: string;
+  TUTOR_AI_MODEL?: string;
+  GROQ_API_KEY?: string;
 }
+
+export interface TutorConfig {
+  enabled: boolean;
+  maxRequestsPerHour: number;
+  welcomeMessage: string;
+}
+
+export const DEFAULT_TUTOR_CONFIG: TutorConfig = {
+  enabled: true,
+  maxRequestsPerHour: 25,
+  welcomeMessage:
+    "Olá! Sou o Ômega Tutor. Já estou acompanhando a página em que você está — pergunte qualquer dúvida, teste o modo Feynman, gere questões da sua banca ou corrija sua redação ENEM.",
+};
 
 export interface PagesEventContext<E = AdminEnv> {
   request: Request;
@@ -293,6 +310,76 @@ export async function recordFailedAttempt(
 export async function clearRateLimit(env: AdminEnv, key: string): Promise<void> {
   if (!env.ADMIN_DB) return;
   await env.ADMIN_DB.prepare(`DELETE FROM rate_limits WHERE key = ?`).bind(key).run();
+}
+
+export function normalizeTutorConfig(input: unknown): TutorConfig {
+  const obj = (input && typeof input === "object" ? input : {}) as Record<string, unknown>;
+  const rawMax = Number(obj.maxRequestsPerHour);
+  const maxRequestsPerHour = Number.isFinite(rawMax)
+    ? Math.min(200, Math.max(3, Math.floor(rawMax)))
+    : DEFAULT_TUTOR_CONFIG.maxRequestsPerHour;
+  const welcomeMessage =
+    sanitizeText(obj.welcomeMessage, 280) || DEFAULT_TUTOR_CONFIG.welcomeMessage;
+  return {
+    enabled: obj.enabled !== false,
+    maxRequestsPerHour,
+    welcomeMessage,
+  };
+}
+
+export async function getTutorConfig(env: AdminEnv): Promise<TutorConfig> {
+  if (!env.ADMIN_DB) return DEFAULT_TUTOR_CONFIG;
+  try {
+    const row = await env.ADMIN_DB.prepare(
+      `SELECT value_json FROM site_config WHERE key = 'tutor_config'`,
+    ).first<{ value_json: string }>();
+    if (!row?.value_json) return DEFAULT_TUTOR_CONFIG;
+    return normalizeTutorConfig(JSON.parse(row.value_json));
+  } catch {
+    return DEFAULT_TUTOR_CONFIG;
+  }
+}
+
+export async function consumeHourlyQuota(
+  env: AdminEnv,
+  key: string,
+  maxRequests: number,
+  windowSeconds = 3600,
+): Promise<{ allowed: boolean; remaining: number; retryAfter: number }> {
+  if (!env.ADMIN_DB) {
+    return { allowed: true, remaining: maxRequests, retryAfter: 0 };
+  }
+  const now = Math.floor(Date.now() / 1000);
+  const row = await env.ADMIN_DB.prepare(
+    `SELECT attempts, window_start FROM rate_limits WHERE key = ?`,
+  )
+    .bind(key)
+    .first<{ attempts: number; window_start: number }>();
+
+  let attempts = 0;
+  let windowStart = now;
+  if (row && now - row.window_start < windowSeconds) {
+    attempts = row.attempts;
+    windowStart = row.window_start;
+  }
+
+  if (attempts >= maxRequests) {
+    const retryAfter = Math.max(10, windowStart + windowSeconds - now);
+    return { allowed: false, remaining: 0, retryAfter };
+  }
+
+  const nextAttempts = attempts + 1;
+  await env.ADMIN_DB.prepare(
+    `INSERT OR REPLACE INTO rate_limits (key, attempts, window_start, locked_until) VALUES (?, ?, ?, 0)`,
+  )
+    .bind(key, nextAttempts, windowStart)
+    .run();
+
+  return {
+    allowed: true,
+    remaining: Math.max(0, maxRequests - nextAttempts),
+    retryAfter: 0,
+  };
 }
 
 export interface VerifiedSession {

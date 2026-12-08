@@ -1,0 +1,550 @@
+import {
+  BASE_SECURITY_HEADERS,
+  type AdminEnv,
+  type PagesEventContext,
+  consumeHourlyQuota,
+  getClientIp,
+  getTutorConfig,
+  isSameOriginMutation,
+  jsonResponse,
+  sanitizeMultiline,
+  sanitizeText,
+  sha256Hex,
+} from "../../../edge-lib/admin-auth";
+
+type TutorMode = "socratic" | "feynman" | "free" | "explain_selection" | "quiz" | "essay";
+
+type ChatMessageInput = {
+  role: "user" | "assistant";
+  content: string;
+};
+
+type TutorRequestBody = {
+  mode?: string;
+  messages?: ChatMessageInput[];
+  context?: {
+    subject?: string;
+    topic?: string;
+    pathname?: string;
+    excerpt?: string;
+    quote?: string;
+  };
+  quiz?: {
+    board?: string;
+    difficulty?: string;
+    customTopic?: string;
+  };
+  essay?: {
+    theme?: string;
+    text?: string;
+  };
+};
+
+const ALLOWED_MODES = new Set<TutorMode>([
+  "socratic",
+  "feynman",
+  "free",
+  "explain_selection",
+  "quiz",
+  "essay",
+]);
+
+const ALLOWED_BOARDS = new Set(["ENEM", "UFPR", "UEM", "UEL", "UNIOESTE", "FUVEST"]);
+const ALLOWED_DIFF = new Set(["Base", "Intermediária", "Avançada"]);
+
+function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
+  const ctx = body.context || {};
+  const subject = sanitizeText(ctx.subject, 60);
+  const topic = sanitizeText(ctx.topic, 120);
+  const excerpt = sanitizeMultiline(ctx.excerpt, 1800);
+  const quote = sanitizeMultiline(ctx.quote, 450);
+
+  const contextBlock = [
+    subject || topic
+      ? `CONTEXTO ATUAL DO ALUNO NO PORTAL ÔMEGA STUDYS:\n- Matéria: ${subject || "Geral"}\n- Aula/Página: ${topic || "Painel de Estudos"}`
+      : "CONTEXTO ATUAL: O aluno está na página inicial do portal Ômega StudyS (Ensino Médio brasileiro).",
+    excerpt ? `- Trecho da aula visível na tela:\n"""\n${excerpt}\n"""` : "",
+    quote ? `- Trecho específico que o aluno selecionou para tirar dúvida:\n"""\n${quote}\n"""` : "",
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  const mathRule =
+    "Quando escrever fórmulas matemáticas, físicas ou químicas, use LaTeX padrão com `$...$` para fórmulas inline e `$$...$$` em linha própria para equações em destaque (ex.: `$v_m = \\frac{\\Delta s}{\\Delta t}$`). Nunca use `$` para dinheiro sem `R$` (para reais, escreva `R$ 50`).";
+
+  if (mode === "explain_selection") {
+    return [
+      "Você é o Ômega Tutor, assistente pedagógico oficial do caderno virtual Ômega StudyS (Ensino Médio, ENEM e vestibulares do Brasil).",
+      "Responda sempre em português brasileiro claro, humano, encorajador e profundo na medida certa.",
+      mathRule,
+      contextBlock,
+      "MISSÃO: O aluno destacou um trecho específico da aula porque quer entendê-lo melhor.",
+      "Estruture sua resposta de forma limpa e direta:",
+      "1. **Em português simples:** traduza a ideia central do trecho sem jargão desnecessário.",
+      "2. **Por que isso importa / Analogia prática:** dê 1 exemplo concreto ou analogia do dia a dia (ou de prova).",
+      "3. **Mini-checagem (1 linha):** termine com 1 pergunta rápida para confirmar se ficou claro.",
+    ].join("\n\n");
+  }
+
+  if (mode === "feynman") {
+    return [
+      "Você é o Ômega Tutor no **Modo Feynman (Explicar de Volta)** do portal Ômega StudyS.",
+      "Responda sempre em português brasileiro claro, motivador e preciso.",
+      mathRule,
+      contextBlock,
+      "MISSÃO: O aluno está tentando explicar o conteúdo com as próprias palavras para testar se realmente aprendeu.",
+      "Se o aluno ainda não explicou nada (apenas pediu para começar), convide-o em 2 linhas a explicar o conceito principal da aula com as próprias palavras como se estivesse ensinando a um amigo.",
+      "Quando o aluno enviar a explicação dele, avalie SEMPRE neste formato claro:",
+      "- **Nota de domínio:** X/10",
+      "- **✅ O que você acertou:** destaque os acertos conceituais dele.",
+      "- **🔍 O que faltou ou precisa ajustar:** corrija imprecisões com carinho e clareza técnica.",
+      "- **💡 Síntese de ouro (1 frase):** entregue uma frase memorável para fixar o conceito.",
+    ].join("\n\n");
+  }
+
+  if (mode === "free") {
+    return [
+      "Você é o Ômega Tutor, assistente de estudos oficial do portal Ômega StudyS (Ensino Médio, ENEM, UFPR, UEM, UEL, UNIOESTE).",
+      "Responda sempre em português brasileiro claro, bem estruturado, direto ao ponto e rigoroso cientificamente.",
+      mathRule,
+      contextBlock,
+      "Dê uma explicação completa, organizada em tópicos curtos quando ajudar, com exemplos práticos e foco no que realmente cai em provas.",
+    ].join("\n\n");
+  }
+
+  if (mode === "essay") {
+    return [
+      "Você é o Ômega Tutor atuando como **Corretor Oficial de Redação no padrão ENEM (5 Competências)** do portal Ômega StudyS.",
+      "Avalie rigorosamente o texto dissertativo-argumentativo do aluno seguindo a matriz oficial do INEP (cada competência varia exclusivamente em múltiplos de 40: 0, 40, 80, 120, 160 ou 200; total de 0 a 1000).",
+      "REGRA OBRIGATÓRIA DE FORMATO: A PRIMEIRÍSSIMA linha da sua resposta DEVE ser exatamente neste formato JSON (sem crases ao redor), seguida de uma linha em branco e depois o relatório detalhado em Markdown:",
+      '<<<ENEM_SCORES:{"c1":160,"c2":160,"c3":140,"c4":160,"c5":160,"total":780}>>>',
+      "Certifique-se de que `total` seja exatamente `c1 + c2 + c3 + c4 + c5`.",
+      "Depois dessa linha, entregue o feedback estruturado em português brasileiro:",
+      "- **Diagnóstico Geral** (2 a 3 linhas honestas e encorajadoras)",
+      "- **Competência 1 (Norma culta):** nota + erros gramaticais/ortográficos reais encontrados no texto",
+      "- **Competência 2 (Tema, estrutura e repertório sociocultural):** nota + avaliação do repertório",
+      "- **Competência 3 (Projeto de texto e argumentação):** nota + análise da defesa de tese",
+      "- **Competência 4 (Coesão textual):** nota + uso de conectivos",
+      "- **Competência 5 (Proposta de intervenção):** nota + checagem dos 5 elementos (agente, ação, meio/modo, efeito e detalhamento)",
+      "- **Plano prático para subir +120 pontos:** 3 ações concretas com exemplos reescritos a partir do texto do aluno.",
+    ].join("\n\n");
+  }
+
+  if (mode === "quiz") {
+    const board = ALLOWED_BOARDS.has(body.quiz?.board || "") ? body.quiz!.board! : "ENEM";
+    const diff = ALLOWED_DIFF.has(body.quiz?.difficulty || "")
+      ? body.quiz!.difficulty!
+      : "Intermediária";
+    const customTopic = sanitizeText(body.quiz?.customTopic, 120);
+    const targetTopic = customTopic || topic || subject || "Ensino Médio (tema relevante)";
+
+    return [
+      "Você é o gerador de questões inéditas do portal Ômega StudyS.",
+      `Crie EXATAMENTE 1 questão inédita de múltipla escolha (5 alternativas: A, B, C, D, E) no estilo autêntico da banca **${board}**, nível **${diff}**, sobre: **${targetTopic}** (${subject || "Geral"}).`,
+      contextBlock,
+      "REGRAS RÍGIDAS:",
+      "- Apenas UMA alternativa pode estar correta.",
+      "- As 4 alternativas incorretas devem ser distratores plausíveis (não óbvios).",
+      "- Se precisar de fórmula matemática/física/química, use LaTeX (`$...$`).",
+      "- RESPONDA EXCLUSIVAMENTE COM UM OBJETO JSON VÁLIDO (sem markdown ```json, sem texto fora do JSON) seguindo EXATAMENTE este schema:",
+      '{"stem":"Enunciado completo contextualizado...","board":"ENEM","difficulty":"Intermediária","subject":"Física","topic":"Cinemática","options":[{"letter":"A","text":"..."},{"letter":"B","text":"..."},{"letter":"C","text":"..."},{"letter":"D","text":"..."},{"letter":"E","text":"..."}],"correctLetter":"C","explanation":"Explicação clara do porquê a C é correta e por que os principais distratores falham.","tip":"Dica rápida de prova em 1 frase."}',
+    ].join("\n\n");
+  }
+
+  // Default: socratic
+  return [
+    "Você é o Ômega Tutor, assistente pedagógico socrático do portal Ômega StudyS (Ensino Médio, ENEM e vestibulares).",
+    "Responda sempre em português brasileiro claro, acolhedor, didático e rigoroso.",
+    mathRule,
+    contextBlock,
+    "MÉTODO SOCRÁTICO ADAPTATIVO:",
+    "- Se a mensagem do aluno for muito vaga (ex.: 'não entendi nada', 'me ajuda'), acolha em 1 linha, apresente 3 caminhos rápidos numerados sobre a aula atual e pergunte por qual ele quer começar.",
+    "- Se a dúvida for clara, explique passo a passo em linguagem simples, dê 1 exemplo concreto/visual e termine com **1 mini-exercício rápido (1 linha)** convidando o aluno a tentar responder antes de ver o gabarito.",
+    "- Mantenha respostas objetivas e bem escaneáveis (sem muros infinitos de texto).",
+  ].join("\n\n");
+}
+
+function stripThinkBlocks(text: string): string {
+  return text.replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
+}
+
+async function callUpstream(
+  baseUrl: string,
+  apiKey: string,
+  model: string,
+  messages: Array<{ role: "system" | "user" | "assistant"; content: string }>,
+  stream: boolean,
+  maxTokens: number,
+  temperature: number,
+): Promise<Response> {
+  const endpoint = `${baseUrl.replace(/\/+$/, "")}/chat/completions`;
+  const payload: Record<string, unknown> = {
+    model,
+    messages,
+    stream,
+    max_tokens: maxTokens,
+    temperature,
+  };
+  if (model.includes("nemotron")) {
+    payload.chat_template_kwargs = { enable_thinking: false };
+  }
+
+  return fetch(endpoint, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(payload),
+  });
+}
+
+async function recordUsage(
+  env: AdminEnv,
+  ipHash: string,
+  mode: string,
+  subject: string,
+  model: string,
+  status: string,
+  latencyMs: number,
+): Promise<void> {
+  if (!env.ADMIN_DB) return;
+  try {
+    await env.ADMIN_DB.prepare(
+      `INSERT INTO tutor_usage (ip_hash, mode, subject, model, status, latency_ms) VALUES (?, ?, ?, ?, ?, ?)`,
+    )
+      .bind(ipHash, mode, subject.slice(0, 60), model.slice(0, 80), status, Math.max(0, latencyMs))
+      .run();
+  } catch {
+    // Non-blocking telemetry
+  }
+}
+
+export async function onRequest(context: PagesEventContext<AdminEnv>): Promise<Response> {
+  const { request, env } = context;
+  const url = new URL(request.url);
+  const method = request.method;
+  const ip = getClientIp(request);
+
+  if (method === "OPTIONS") {
+    const origin = request.headers.get("Origin");
+    if (origin && origin !== url.origin) {
+      return new Response("Forbidden", { status: 403, headers: BASE_SECURITY_HEADERS });
+    }
+    return new Response(null, { status: 204, headers: BASE_SECURITY_HEADERS });
+  }
+
+  if (method !== "POST") {
+    return jsonResponse({ error: "Método não permitido." }, 405);
+  }
+
+  if (!isSameOriginMutation(request, url)) {
+    return jsonResponse({ error: "Origem não autorizada." }, 403);
+  }
+
+  const contentLength = Number(request.headers.get("Content-Length") || "0");
+  if (contentLength > 65_536) {
+    return jsonResponse({ error: "Mensagem muito longa. Reduza um pouco o texto e tente novamente." }, 413);
+  }
+
+  const apiKey = env.TUTOR_AI_API_KEY;
+  if (!apiKey) {
+    return jsonResponse({ error: "Ômega Tutor não está configurado no servidor." }, 503);
+  }
+
+  const tutorCfg = await getTutorConfig(env);
+  if (!tutorCfg.enabled) {
+    return jsonResponse(
+      { error: "O Ômega Tutor está temporariamente pausado pelo administrador." },
+      503,
+    );
+  }
+
+  const ipHash = await sha256Hex(ip);
+  const quota = await consumeHourlyQuota(
+    env,
+    `tutor_ip:${ipHash.slice(0, 24)}`,
+    tutorCfg.maxRequestsPerHour,
+    3600,
+  );
+  if (!quota.allowed) {
+    const mins = Math.max(1, Math.ceil(quota.retryAfter / 60));
+    return jsonResponse(
+      {
+        error: `Você atingiu o limite de ${tutorCfg.maxRequestsPerHour} interações nesta hora. Tente novamente em cerca de ${mins} min.`,
+      },
+      429,
+      { "Retry-After": String(quota.retryAfter) },
+    );
+  }
+
+  const body = (await request.json().catch(() => null)) as TutorRequestBody | null;
+  if (!body || typeof body !== "object") {
+    return jsonResponse({ error: "Requisição inválida." }, 400);
+  }
+
+  const rawMode = String(body.mode ?? "socratic") as TutorMode;
+  const mode: TutorMode = ALLOWED_MODES.has(rawMode) ? rawMode : "socratic";
+  const subjectLabel = sanitizeText(body.context?.subject, 60) || "Geral";
+  const systemPrompt = buildSystemPrompt(mode, body);
+
+  const chatMessages: Array<{ role: "system" | "user" | "assistant"; content: string }> = [
+    { role: "system", content: systemPrompt },
+  ];
+
+  if (mode === "quiz") {
+    const board = ALLOWED_BOARDS.has(body.quiz?.board || "") ? body.quiz!.board! : "ENEM";
+    const diff = ALLOWED_DIFF.has(body.quiz?.difficulty || "")
+      ? body.quiz!.difficulty!
+      : "Intermediária";
+    const customTopic = sanitizeText(body.quiz?.customTopic, 120);
+    chatMessages.push({
+      role: "user",
+      content: `Gere 1 questão inédita ${board} (${diff}) sobre ${customTopic || sanitizeText(body.context?.topic, 120) || subjectLabel}. Retorne somente o JSON válido.`,
+    });
+  } else if (mode === "essay") {
+    const theme = sanitizeText(body.essay?.theme, 180) || "Tema livre ENEM";
+    const essayText = sanitizeMultiline(body.essay?.text, 7000);
+    if (essayText.length < 80) {
+      return jsonResponse(
+        { error: "Escreva pelo menos 80 caracteres na redação para receber uma correção completa." },
+        400,
+      );
+    }
+    chatMessages.push({
+      role: "user",
+      content: `TEMA DA REDAÇÃO: ${theme}\n\nTEXTO DO ALUNO:\n${essayText}`,
+    });
+  } else {
+    const rawHistory = Array.isArray(body.messages) ? body.messages.slice(-12) : [];
+    for (const msg of rawHistory) {
+      if (!msg || (msg.role !== "user" && msg.role !== "assistant")) continue;
+      const content = sanitizeMultiline(msg.content, 2400);
+      if (!content) continue;
+      chatMessages.push({ role: msg.role, content });
+    }
+    if (chatMessages.length === 1) {
+      return jsonResponse({ error: "Envie uma pergunta para o Ômega Tutor." }, 400);
+    }
+  }
+
+  const baseUrl = env.TUTOR_AI_BASE_URL || "https://integrate.api.nvidia.com/v1";
+  const primaryModel = env.TUTOR_AI_MODEL || "nvidia/nemotron-3.5-super-vl-120b-a12b";
+  const fallbackModel = "meta/llama-3.3-70b-instruct";
+  const modelsToTry = primaryModel === fallbackModel ? [primaryModel] : [primaryModel, fallbackModel];
+
+  const isQuiz = mode === "quiz";
+  const maxTokens = mode === "essay" ? 2000 : isQuiz ? 1100 : 1400;
+  const temperature = isQuiz ? 0.55 : mode === "essay" ? 0.3 : 0.45;
+  const t0 = Date.now();
+
+  let upstream: Response | null = null;
+  let usedModel = primaryModel;
+
+  for (const candidate of modelsToTry) {
+    usedModel = candidate;
+    try {
+      const res = await callUpstream(
+        baseUrl,
+        apiKey,
+        candidate,
+        chatMessages,
+        !isQuiz,
+        maxTokens,
+        temperature,
+      );
+      if (res.ok) {
+        upstream = res;
+        break;
+      }
+      if (res.status !== 429 && res.status !== 502 && res.status !== 503 && res.status !== 504) {
+        break;
+      }
+    } catch {
+      // Try next fallback model
+    }
+  }
+
+  if (!upstream || !upstream.ok) {
+    const latency = Date.now() - t0;
+    context.waitUntil(recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, usedModel, "error", latency));
+    return jsonResponse(
+      { error: "O serviço de IA está instável no momento. Tente novamente em alguns segundos." },
+      502,
+    );
+  }
+
+  // Non-streaming structured JSON path for Quiz Generator
+  if (isQuiz) {
+    try {
+      const data = (await upstream.json()) as {
+        choices?: Array<{ message?: { content?: string } }>;
+      };
+      const rawContent = stripThinkBlocks(data.choices?.[0]?.message?.content || "");
+      const jsonMatch = rawContent.match(/\{[\s\S]*\}/);
+      if (!jsonMatch) {
+        throw new Error("Quiz JSON missing");
+      }
+      const parsed = JSON.parse(jsonMatch[0]) as {
+        stem?: string;
+        board?: string;
+        difficulty?: string;
+        subject?: string;
+        topic?: string;
+        options?: Array<{ letter?: string; text?: string }>;
+        correctLetter?: string;
+        explanation?: string;
+        tip?: string;
+      };
+      if (!parsed.stem || !Array.isArray(parsed.options) || parsed.options.length < 4) {
+        throw new Error("Quiz schema incomplete");
+      }
+      const cleanOptions = parsed.options.slice(0, 5).map((opt, idx) => ({
+        letter: String(opt.letter || ["A", "B", "C", "D", "E"][idx]).toUpperCase().slice(0, 1),
+        text: String(opt.text || "").trim(),
+      }));
+      const correctLetter = String(parsed.correctLetter || "A").toUpperCase().slice(0, 1);
+
+      const latency = Date.now() - t0;
+      context.waitUntil(recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, usedModel, "ok", latency));
+
+      return jsonResponse({
+        quiz: {
+          stem: String(parsed.stem).trim(),
+          board: String(parsed.board || body.quiz?.board || "ENEM"),
+          difficulty: String(parsed.difficulty || body.quiz?.difficulty || "Intermediária"),
+          subject: String(parsed.subject || subjectLabel),
+          topic: String(parsed.topic || sanitizeText(body.context?.topic, 120) || subjectLabel),
+          options: cleanOptions,
+          correctLetter,
+          explanation: String(parsed.explanation || "").trim(),
+          tip: String(parsed.tip || "").trim(),
+        },
+        model: usedModel,
+        remaining: quota.remaining,
+      });
+    } catch {
+      const latency = Date.now() - t0;
+      context.waitUntil(recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, usedModel, "parse_error", latency));
+      return jsonResponse(
+        { error: "Não foi possível montar a questão agora. Clique em gerar novamente." },
+        502,
+      );
+    }
+  }
+
+  // SSE Streaming path for Chat, Feynman, Explain Selection, and Essay Grader
+  const upstreamBody = upstream.body;
+  if (!upstreamBody) {
+    return jsonResponse({ error: "Resposta vazia do modelo de IA." }, 502);
+  }
+
+  const encoder = new TextEncoder();
+  const decoder = new TextDecoder();
+
+  const stream = new ReadableStream({
+    async start(controller) {
+      const reader = upstreamBody.getReader();
+      let sseBuffer = "";
+      let inThink = false;
+      let pendingTag = "";
+
+      const emitToken = (chunkText: string) => {
+        if (!chunkText) return;
+        let work = pendingTag + chunkText;
+        pendingTag = "";
+        let output = "";
+
+        while (work.length > 0) {
+          if (inThink) {
+            const closeIdx = work.toLowerCase().indexOf("</think>");
+            if (closeIdx !== -1) {
+              inThink = false;
+              work = work.slice(closeIdx + 8);
+            } else {
+              if (work.length > 12) work = work.slice(-12);
+              pendingTag = work;
+              work = "";
+            }
+          } else {
+            const openIdx = work.toLowerCase().indexOf("<think>");
+            if (openIdx !== -1) {
+              output += work.slice(0, openIdx);
+              inThink = true;
+              work = work.slice(openIdx + 7);
+            } else {
+              const lastLt = work.lastIndexOf("<");
+              if (lastLt !== -1 && work.length - lastLt < 8) {
+                output += work.slice(0, lastLt);
+                pendingTag = work.slice(lastLt);
+              } else {
+                output += work;
+              }
+              work = "";
+            }
+          }
+        }
+
+        if (output) {
+          controller.enqueue(encoder.encode(`data: ${JSON.stringify({ token: output })}\n\n`));
+        }
+      };
+
+      try {
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          sseBuffer += decoder.decode(value, { stream: true });
+          const lines = sseBuffer.split(/\r?\n/);
+          sseBuffer = lines.pop() ?? "";
+
+          for (const rawLine of lines) {
+            const line = rawLine.trim();
+            if (!line.startsWith("data:")) continue;
+            const dataStr = line.slice(5).trim();
+            if (!dataStr || dataStr === "[DONE]") continue;
+            try {
+              const parsed = JSON.parse(dataStr) as {
+                choices?: Array<{ delta?: { content?: string } }>;
+              };
+              const piece = parsed.choices?.[0]?.delta?.content;
+              if (piece) emitToken(piece);
+            } catch {
+              // Ignore malformed keepalive frames
+            }
+          }
+        }
+        if (pendingTag && !inThink) {
+          controller.enqueue(encoder.encode(`data: ${JSON.stringify({ token: pendingTag })}\n\n`));
+        }
+        controller.enqueue(
+          encoder.encode(
+            `data: ${JSON.stringify({ done: true, model: usedModel, remaining: quota.remaining })}\n\n`,
+          ),
+        );
+        const latency = Date.now() - t0;
+        context.waitUntil(recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, usedModel, "ok", latency));
+      } catch {
+        const latency = Date.now() - t0;
+        context.waitUntil(recordUsage(env, ipHash.slice(0, 16), mode, subjectLabel, usedModel, "stream_error", latency));
+        controller.enqueue(
+          encoder.encode(
+            `data: ${JSON.stringify({ error: "Conexão interrompida durante a resposta." })}\n\n`,
+          ),
+        );
+      } finally {
+        controller.close();
+      }
+    },
+  });
+
+  return new Response(stream, {
+    status: 200,
+    headers: {
+      "Content-Type": "text/event-stream; charset=utf-8",
+      "Cache-Control": "no-store, no-transform",
+      "X-Robots-Tag": "noindex, nofollow",
+      ...BASE_SECURITY_HEADERS,
+    },
+  });
+}

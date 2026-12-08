@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { SiteAnnouncementBanner } from "@/components/layout/site-announcement-banner";
 import { StudyRewardToast } from "@/components/layout/study-reward-toast";
+import { OmegaTutorLauncher } from "@/components/tutor/omega-tutor-launcher";
 import { READING_THEME_BOOT_SCRIPT } from "@/lib/reading-preferences";
 import { SITE_URL } from "@/lib/site";
 import "katex/dist/katex.min.css";
@@ -133,6 +134,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteAnnouncementBanner />
         <CommandPalette />
         <StudyRewardToast />
+        <OmegaTutorLauncher />
         <main id="conteudo" className="flex-1">
           {children}
         </main>

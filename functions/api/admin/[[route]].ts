@@ -16,8 +16,10 @@ import {
   clearRateLimit,
   createSession,
   getClientIp,
+  getTutorConfig,
   isSameOriginMutation,
   jsonResponse,
+  normalizeTutorConfig,
   recordAudit,
   recordFailedAttempt,
   sanitizeMultiline,
@@ -462,7 +464,55 @@ export async function onRequest(context: PagesEventContext<AdminEnv>): Promise<R
       return jsonResponse({ ok: true });
     }
 
-    // 10. Cloud Backup Export (D1 config + notes + recent audit logs + SHA-256)
+    // 10. Ômega Tutor AI Control & Usage Telemetry (D1)
+    if (subPath === "tutor" && method === "GET") {
+      const [config, totalRes, dayRes, errRes, avgRes, modeRes] = await Promise.all([
+        getTutorConfig(env),
+        env.ADMIN_DB.prepare(`SELECT COUNT(*) as total FROM tutor_usage`).first<{ total: number }>(),
+        env.ADMIN_DB.prepare(
+          `SELECT COUNT(*) as last24h FROM tutor_usage WHERE ts >= datetime('now', '-24 hours')`,
+        ).first<{ last24h: number }>(),
+        env.ADMIN_DB.prepare(
+          `SELECT COUNT(*) as errors24h FROM tutor_usage WHERE ts >= datetime('now', '-24 hours') AND status != 'ok'`,
+        ).first<{ errors24h: number }>(),
+        env.ADMIN_DB.prepare(
+          `SELECT ROUND(AVG(latency_ms)) as avgLatencyMs FROM tutor_usage WHERE ts >= datetime('now', '-24 hours') AND status = 'ok'`,
+        ).first<{ avgLatencyMs: number | null }>(),
+        env.ADMIN_DB.prepare(
+          `SELECT mode, COUNT(*) as count FROM tutor_usage WHERE ts >= datetime('now', '-7 days') GROUP BY mode ORDER BY count DESC`,
+        ).all<{ mode: string; count: number }>(),
+      ]);
+
+      return jsonResponse({
+        config,
+        apiKeyConfigured: Boolean(env.TUTOR_AI_API_KEY),
+        model: env.TUTOR_AI_MODEL || "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        stats: {
+          total: totalRes?.total ?? 0,
+          last24h: dayRes?.last24h ?? 0,
+          errors24h: errRes?.errors24h ?? 0,
+          avgLatencyMs: avgRes?.avgLatencyMs ?? 0,
+          byMode: modeRes.results || [],
+        },
+      });
+    }
+
+    if (subPath === "tutor" && method === "PUT") {
+      const body = (await request.json().catch(() => ({}))) as { config?: unknown };
+      const config = normalizeTutorConfig(body.config);
+      await env.ADMIN_DB.prepare(
+        `INSERT OR REPLACE INTO site_config (key, value_json, updated_at) VALUES ('tutor_config', ?, datetime('now'))`,
+      )
+        .bind(JSON.stringify(config))
+        .run();
+      await recordAudit(env, "info", "tutor_config_updated", ip, {
+        enabled: config.enabled,
+        maxRequestsPerHour: config.maxRequestsPerHour,
+      });
+      return jsonResponse({ ok: true, config });
+    }
+
+    // 11. Cloud Backup Export (D1 config + notes + recent audit logs + SHA-256)
     if (subPath === "export-cloud" && method === "GET") {
       const [cfgRes, notesRes, auditRes] = await Promise.all([
         env.ADMIN_DB.prepare(`SELECT key, value_json, updated_at FROM site_config`).all(),

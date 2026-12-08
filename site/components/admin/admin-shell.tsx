@@ -28,6 +28,8 @@ import {
   formatBrtFromUnix,
   type AdminNote,
   type AdminTabId,
+  type AdminTutorConfig,
+  type AdminTutorPayload,
   type GithubWorkflowRun,
   type LogsPayload,
   type PortalManifest,
@@ -83,6 +85,7 @@ export function AdminShell(): ReactNode {
   const [security, setSecurity] = useState<SecurityPayload | null>(null);
   const [announcement, setAnnouncement] = useState<SiteAnnouncement>(DEFAULT_ANNOUNCEMENT);
   const [notes, setNotes] = useState<AdminNote[]>([]);
+  const [tutorData, setTutorData] = useState<AdminTutorPayload | null>(null);
   const [githubRuns, setGithubRuns] = useState<GithubWorkflowRun[]>([]);
   const [githubError, setGithubError] = useState<string | null>(null);
 
@@ -106,7 +109,7 @@ export function AdminShell(): ReactNode {
         }
       };
 
-      const [logsRes, auditRes, manifestRes, secRes, cfgRes, notesRes, ghRes] = await Promise.all([
+      const [logsRes, auditRes, manifestRes, secRes, cfgRes, notesRes, ghRes, tutorRes] = await Promise.all([
         fetchJson<LogsPayload>("/admin-data/auto-enrich-logs.json"),
         fetchJson<CurriculumAuditStatus>("/admin-data/curriculum-audit-status.json"),
         fetchJson<PortalManifest>("/admin-data/portal-manifest.json"),
@@ -114,6 +117,7 @@ export function AdminShell(): ReactNode {
         fetchJson<{ announcement: SiteAnnouncement }>("/api/admin/config"),
         fetchJson<{ notes: AdminNote[] }>("/api/admin/notes"),
         fetchJson<{ runs: GithubWorkflowRun[]; error?: string }>("/api/admin/github-status"),
+        fetchJson<AdminTutorPayload>("/api/admin/tutor"),
       ]);
 
       if (secRes.status === 401) {
@@ -127,6 +131,7 @@ export function AdminShell(): ReactNode {
       if (secRes.data) setSecurity(secRes.data);
       if (cfgRes.data?.announcement) setAnnouncement(cfgRes.data.announcement);
       if (notesRes.data?.notes) setNotes(notesRes.data.notes);
+      if (tutorRes.data) setTutorData(tutorRes.data);
       if (ghRes.data) {
         setGithubRuns(ghRes.data.runs || []);
         setGithubError(ghRes.data.error || null);
@@ -307,6 +312,22 @@ export function AdminShell(): ReactNode {
     if (res.ok) {
       setNotes((prev) => prev.filter((n) => n.id !== id));
     }
+  };
+
+  const handleSaveTutorConfig = async (next: AdminTutorConfig) => {
+    const res = await fetch("/api/admin/tutor", {
+      method: "PUT",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ config: next }),
+    });
+    if (!res.ok) {
+      const err = (await res.json().catch(() => ({}))) as { error?: string };
+      throw new Error(err.error || "Erro ao salvar configuração do Ômega Tutor.");
+    }
+    const data = (await res.json()) as { config: AdminTutorConfig };
+    setTutorData((prev) => (prev ? { ...prev, config: data.config } : prev));
+    void loadProtectedData();
   };
 
   const handleSelectTab = (tab: AdminTabId) => {
@@ -570,7 +591,9 @@ export function AdminShell(): ReactNode {
             <AdminDataTab
               announcement={announcement}
               notes={notes}
+              tutorData={tutorData}
               onSaveAnnouncement={handleSaveAnnouncement}
+              onSaveTutorConfig={handleSaveTutorConfig}
               onCreateNote={handleCreateNote}
               onTogglePinNote={handleTogglePinNote}
               onDeleteNote={handleDeleteNote}

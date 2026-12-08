@@ -99,6 +99,25 @@ export type AdminNote = {
   updated_at: string;
 };
 
+export type AdminTutorConfig = {
+  enabled: boolean;
+  maxRequestsPerHour: number;
+  welcomeMessage: string;
+};
+
+export type AdminTutorPayload = {
+  config: AdminTutorConfig;
+  apiKeyConfigured: boolean;
+  model: string;
+  stats: {
+    total: number;
+    last24h: number;
+    errors24h: number;
+    avgLatencyMs: number;
+    byMode: Array<{ mode: string; count: number }>;
+  };
+};
+
 export function formatBrtFromIso(iso: string | null | undefined): string {
   if (!iso) return "—";
   try {

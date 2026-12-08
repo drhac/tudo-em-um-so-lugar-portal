@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type ChangeEvent, type FormEv
 import {
   AlertTriangle,
   Bell,
+  Bot,
   CheckCircle2,
   Cloud,
   Database,
@@ -24,6 +25,8 @@ import {
   downloadTextFile,
   formatBrtFromIso,
   type AdminNote,
+  type AdminTutorConfig,
+  type AdminTutorPayload,
   type SiteAnnouncement,
 } from "./admin-types";
 
@@ -90,6 +93,24 @@ const PORTAL_STORAGE_SLOTS: readonly StorageSlotDef[] = [
     storage: "local",
   },
   {
+    key: "tudo-em-um:omega-tutor-chats:v1",
+    label: "Conversas do Ômega Tutor",
+    description: "Histórico de chats por aula com a IA",
+    storage: "local",
+  },
+  {
+    key: "tudo-em-um:omega-error-notebook:v1",
+    label: "Caderno de Erros (IA)",
+    description: "Questões erradas salvas para revisão ativa",
+    storage: "local",
+  },
+  {
+    key: "tudo-em-um:omega-essays:v1",
+    label: "Redações ENEM corrigidas",
+    description: "Histórico de notas nas 5 competências",
+    storage: "local",
+  },
+  {
     key: "introSeen",
     label: "Flag da animação de intro",
     description: "Controla a exibição do livro 3D nesta sessão",
@@ -142,14 +163,18 @@ const NOTE_CATS = [
 export function AdminDataTab({
   announcement,
   notes,
+  tutorData,
   onSaveAnnouncement,
+  onSaveTutorConfig,
   onCreateNote,
   onTogglePinNote,
   onDeleteNote,
 }: {
   announcement: SiteAnnouncement;
   notes: AdminNote[];
+  tutorData: AdminTutorPayload | null;
   onSaveAnnouncement: (next: SiteAnnouncement) => Promise<void>;
+  onSaveTutorConfig: (next: AdminTutorConfig) => Promise<void>;
   onCreateNote: (input: { title: string; body: string; category: string; pinned: boolean }) => Promise<void>;
   onTogglePinNote: (id: number, pinned: boolean) => Promise<void>;
   onDeleteNote: (id: number) => Promise<void>;
@@ -164,6 +189,17 @@ export function AdminDataTab({
   // Announcement form state
   const [formAnn, setFormAnn] = useState<SiteAnnouncement>(announcement);
   const [savingAnn, setSavingAnn] = useState(false);
+
+  // Ômega Tutor form state
+  const [formTutor, setFormTutor] = useState<AdminTutorConfig>(
+    tutorData?.config || {
+      enabled: true,
+      maxRequestsPerHour: 25,
+      welcomeMessage:
+        "Olá! Sou o Ômega Tutor. Já estou acompanhando a página em que você está — pergunte qualquer dúvida, teste o modo Feynman, gere questões da sua banca ou corrija sua redação ENEM.",
+    },
+  );
+  const [savingTutor, setSavingTutor] = useState(false);
 
   // New note form state
   const [noteTitle, setNoteTitle] = useState("");
@@ -183,6 +219,10 @@ export function AdminDataTab({
   useEffect(() => {
     setFormAnn(announcement);
   }, [announcement]);
+
+  useEffect(() => {
+    if (tutorData?.config) setFormTutor(tutorData.config);
+  }, [tutorData]);
 
   const showMsg = (kind: "ok" | "err", text: string) => {
     setFeedback({ kind, text });
@@ -312,6 +352,19 @@ export function AdminDataTab({
     }
   };
 
+  const handleTutorSubmit = async (e: FormEvent) => {
+    e.preventDefault();
+    setSavingTutor(true);
+    try {
+      await onSaveTutorConfig(formTutor);
+      showMsg("ok", "Configuração do Ômega Tutor atualizada em tempo real no Cloudflare D1.");
+    } catch (err) {
+      showMsg("err", err instanceof Error ? err.message : "Erro ao salvar configuração do Ômega Tutor.");
+    } finally {
+      setSavingTutor(false);
+    }
+  };
+
   const totalLocalBytes = slots.reduce((sum, s) => sum + s.bytes, 0);
 
   return (
@@ -343,6 +396,107 @@ export function AdminDataTab({
           </button>
         </div>
       ) : null}
+
+      {/* Ômega Tutor AI Control Card (D1) */}
+      <section
+        aria-labelledby="admin-tutor-heading"
+        className="rounded-2xl border border-outros/45 bg-surface p-5 shadow-card"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5">
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#FACC15]/55 bg-[#080A0F] font-display text-sm font-bold text-[#FACC15]">
+              Ω
+            </span>
+            <div>
+              <h2 id="admin-tutor-heading" className="text-sm font-semibold text-text">
+                Controle do Ômega Tutor (IA)
+              </h2>
+              <p className="text-[11px] text-text-muted">
+                Modelo ativo:{" "}
+                <span className="font-mono text-text-soft">
+                  {tutorData?.model || "nvidia/nemotron-3.5-super-vl-120b-a12b"}
+                </span>
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 text-[11px]">
+            <span
+              className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 font-semibold ${
+                tutorData?.apiKeyConfigured
+                  ? "border-naturezas/45 bg-naturezas/15 text-text"
+                  : "border-danger/50 bg-danger/15 text-danger"
+              }`}
+            >
+              <Bot size={11} aria-hidden="true" />
+              {tutorData?.apiKeyConfigured ? "Chave NVIDIA cifrada OK" : "Chave IA ausente"}
+            </span>
+            <span className="rounded-full border border-line-ui bg-surface-2 px-2.5 py-0.5 tabular-nums text-text-soft">
+              24h: <strong className="text-text">{tutorData?.stats.last24h ?? 0}</strong> · Total:{" "}
+              <strong className="text-text">{tutorData?.stats.total ?? 0}</strong>
+              {tutorData?.stats.avgLatencyMs ? ` · ~${tutorData.stats.avgLatencyMs}ms` : ""}
+            </span>
+          </div>
+        </div>
+
+        <form onSubmit={handleTutorSubmit} className="mt-4 grid grid-cols-1 gap-3.5 lg:grid-cols-12">
+          <label className="flex cursor-pointer items-center justify-between rounded-xl border border-line bg-surface-2/80 px-3.5 py-2.5 lg:col-span-4">
+            <span className="text-xs font-medium text-text">Ômega Tutor ligado no portal</span>
+            <input
+              type="checkbox"
+              checked={formTutor.enabled}
+              onChange={(e) => setFormTutor((prev) => ({ ...prev, enabled: e.target.checked }))}
+              className="h-4 w-4 accent-amber-400"
+            />
+          </label>
+
+          <div className="lg:col-span-3">
+            <label htmlFor="tutor-limit" className="block text-[11px] font-medium text-text-muted">
+              Limite por IP / hora
+            </label>
+            <input
+              id="tutor-limit"
+              type="number"
+              min={3}
+              max={200}
+              value={formTutor.maxRequestsPerHour}
+              onChange={(e) =>
+                setFormTutor((prev) => ({
+                  ...prev,
+                  maxRequestsPerHour: Math.max(3, Math.min(200, Number(e.target.value) || 25)),
+                }))
+              }
+              className="mt-1 h-9 w-full rounded-lg border border-line-ui bg-deep px-3 text-xs tabular-nums text-text focus:border-outros/70 focus:outline-none"
+            />
+          </div>
+
+          <div className="lg:col-span-5">
+            <label htmlFor="tutor-welcome" className="block text-[11px] font-medium text-text-muted">
+              Mensagem de boas-vindas do Tutor
+            </label>
+            <div className="mt-1 flex items-center gap-2">
+              <input
+                id="tutor-welcome"
+                type="text"
+                maxLength={280}
+                value={formTutor.welcomeMessage}
+                onChange={(e) =>
+                  setFormTutor((prev) => ({ ...prev, welcomeMessage: e.target.value }))
+                }
+                className="h-9 min-w-0 flex-1 rounded-lg border border-line-ui bg-deep px-3 text-xs text-text focus:border-outros/70 focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={savingTutor}
+                className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border border-outros bg-outros px-3.5 text-xs font-semibold text-[#0B0D12] transition-opacity hover:opacity-90 disabled:opacity-50"
+              >
+                <Save size={13} aria-hidden="true" />
+                {savingTutor ? "Salvando..." : "Salvar"}
+              </button>
+            </div>
+          </div>
+        </form>
+      </section>
 
       {/* Cloud Controls: Announcement Banner + Operational Notes */}
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
