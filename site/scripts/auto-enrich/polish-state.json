@@ -2543,9 +2543,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T09:10:42.747Z"
+    },
+    "chemistry-content/ligacoes-quimicas": {
+      "subject": "Química",
+      "slug": "ligacoes-quimicas",
+      "deckKey": "naturezas/quimica/ligacoes-quimicas",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 589,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T09:25:11.644Z"
+    },
+    "art-content/patrimonio-cultural": {
+      "subject": "Artes",
+      "slug": "patrimonio-cultural",
+      "deckKey": "outros/artes/patrimonio-cultural",
+      "pagesChecked": 3,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T09:24:08.030Z"
     }
   },
-  "lastRunAt": "2026-12-08T09:10:42.747Z",
+  "lastRunAt": "2026-12-08T09:24:08.030Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

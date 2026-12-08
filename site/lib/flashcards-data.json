@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:10:42.747Z",
+  "updatedAt": "2026-12-08T09:24:08.030Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -12415,6 +12415,124 @@
         {
           "front": "Quais são as características do Mannerismo segundo Pontormo, Rosso Fiorentino e Parmigianino?",
           "back": "Alongamento anatômico, espaços ambíguos, artificialidade, intelectualidade e tensão, rompendo com o equilíbrio e a proporção clássica do Alto Renascimento.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/quimica/ligacoes-quimicas": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "ligacoes-quimicas",
+      "updatedAt": "2026-12-08T09:25:11.644Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre ligação sigma e pi quanto à sobreposição de orbitais e rotação dos grupos ligados?",
+          "back": "Sigma resulta de sobreposição frontal ao longo do eixo internuclear, com densidade simétrica e permite rotação livre dos grupos ligados. Pi resulta de sobreposição lateral de orbitais p paralelos e perpendiculares ao eixo, impedindo rotação sem ruptura da ligação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que O2 é paramagnético segundo a Teoria dos Orbitais Moleculares, ao contrário da previsão da TLV?",
+          "back": "O diagrama de MO para O2 mostra dois elétrons desemparelhados nos orbitais antiligação π* degenerados, gerando momento magnético líquido. A TLV, ao prever pareamento completo, falha ao não explicar esse comportamento.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a ordem de repulsão entre regiões de densidade eletrônica na teoria VSEPR e como isso afeta NH3 e H2O?",
+          "back": "Par solitário-par solitário > par solitário-par ligante > par ligante-par ligante. Assim, NH3 tem ângulo cerca de 107 graus e H2O cerca de 104,5 graus, menores que os 109,5 graus do tetraédro ideal, devido à maior repulsão dos pares solitários.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "CO2 possui ligações polares, mas a molécula é apolar. Explique.",
+          "back": "As ligações C=O são polares pela diferença de eletronegatividade, mas a geometria linear faz os vetores de dipolo se cancelarem, resultando em momento dipolar molecular nulo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre ligação de hidrogênio e forças de dipolo-dipolo comuns?",
+          "back": "Ligação de hidrogênio é um dipolo-dipolo especialmente intenso que ocorre quando H está covalentemente ligado a N, O ou F e interage com par solitário de N, O ou F de outra molécula, elevando ponto de ebulição e viscosidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Sais iônicos sólidos conduzem eletricidade? E fundidos ou dissolvidos em água?",
+          "back": "Não conduzem no estado sólido porque os íons estão presos na rede cristalina. Fundidos ou dissolvidos em água, conduzem se houver íons livres e móveis capazes de transportar carga elétrica.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são as hibridizações e geometrias moleculares para steric numbers 2, 3 e 4?",
+          "back": "SN 2: sp, linear. SN 3: sp2, trigonal plana. SN 4: sp3, tetraédrica. Pares solitários contam como região de densidade eletrônica na determinação da hibridização, mas não na geometria molecular.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são ligas intersticiais e substitucionais, e dê exemplo de cada uma?",
+          "back": "Intersticiais: átomos menores ocupam espaços entre os maiores da rede, como carbono no ferro (aço). Substitucionais: átomos do solvente são substituídos por átomos do soluto de tamanho semelhante, como zinco no cobre (latão).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre número de orbitais atômicos e orbitais moleculares formados na TOM?",
+          "back": "Se N orbitais atômicos se combinam, resultam exatamente N orbitais moleculares, sendo metade de ligação (menor energia) e metade antiligação (maior energia), considerando combinações construtivas e destrutivas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que metais são maleáveis e dúcteis, enquanto redes iônicas são quebradiças?",
+          "back": "Metais possuem elétrons deslocalizados que permitem deslizamento de camadas sem ruptura da coesão. Em redes iônicas, o deslocamento aproxima íons de mesma carga, gerando repulsão e fratura da estrutura.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/patrimonio-cultural": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "patrimonio-cultural",
+      "updatedAt": "2026-12-08T09:24:08.030Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre tombamento e registro no IPHAN?",
+          "back": "Tombamento protege bens materiais individuais ou conjuntos; registro é instrumento federal para bens culturais imaterial e documental, sem impor restrições de uso ao bem.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os cinco domínios do patrimônio imaterial pela UNESCO 2003?",
+          "back": "Tradições e expressões orais; artes do espetáculo; práticas sociais, rituais e eventos festivos; conhecimentos e usos da natureza e do universo; técnicas tradicionais de artesanato.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o patrimônio digital segundo a aula?",
+          "back": "Bens culturais nascidos ou preservados em meios eletrônicos, dependendo de hardware, software e protocolos para acesso, com fragilidade por obsolescência tecnológica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual órgão federal é responsável pelo tombamento e registro de patrimônio no Brasil?",
+          "back": "IPHAN (Instituto do Patrimônio Histórico e Artístico Nacional), criado em 1937.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é arqueologia industrial?",
+          "back": "Ramo da arqueologia histórica que estuda vestígios materiais da Revolução Industrial e sociedades produtivas dos séculos XIX e XX, como fábricas, ferrovias e vilas operárias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os níveis de proteção do patrimônio cultural no Brasil?",
+          "back": "Federal, estadual, municipal e internacional, cada um com órgãos e instrumentos próprios de tombamento, registro e inventário.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a seleção do patrimônio envolve conflito de poder?",
+          "back": "Monumentos e bens escolhidos podem celebrar alguns grupos e silenciar escravidão, expulsões ou violência colonial, refletindo disputas de memória.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o risco de confundir patrimônio digital com imaterial tradicional?",
+          "back": "O digital depende de camadas tecnológicas intermediárias e sofre obsolescência rápida, diferentemente de oralidades e festas transmitidas diretamente entre gerações.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é reutilização adaptativa no patrimônio industrial do século XX?",
+          "back": "Estratégia de preservação que dá nova função a estruturas industriais, como portos e edifícios de concreto armado, mantendo sua memória material.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais elementos compõem o registro arqueológico industrial?",
+          "back": "Artefatos, ecofatos, arquitetura e paisagens culturais, como linhas férreas, canais e áreas de mineração.",
           "tag": "Conceito"
         }
       ]
