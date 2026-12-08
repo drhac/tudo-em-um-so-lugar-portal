@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:40:48.530Z",
+  "updatedAt": "2026-12-08T09:55:44.799Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -12652,6 +12652,124 @@
           "front": "O que é o efeito Doppler e como ele altera a frequência percebida de uma fonte sonora em aproximação?",
           "back": "É a mudança na frequência percebida devido ao movimento relativo entre fonte e observador. Em aproximação, a frequência percebida aumenta (som mais agudo).",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/quimica/polimeros-e-bioquimica": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "polimeros-e-bioquimica",
+      "updatedAt": "2026-12-08T09:55:43.294Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre polimerização por adição e por etapas quanto à eliminação de moléculas pequenas?",
+          "back": "Na polimerização por adição, monômeros insaturados se unem sem eliminação obrigatória de moléculas pequenas. Na polimerização por etapas, monômeros bifuncionais reagem e, em muitos casos, liberam moléculas pequenas como água, mas nem todo polímero de condensação libera água; a classificação depende do mecanismo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fórmula representa a velocidade de iniciação na polimerização por adição livre e o que significa o fator f?",
+          "back": "Ri = 2 f kd [I]. O fator f é a eficiência do iniciador, representando a fração de radicais gerados que efetivamente inicia cadeias em vez de recombinar na gaiola de solvente. kd é a constante de decomposição do iniciador e [I] sua concentração.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a equação de Mayo para o grau de polimerização numérico considerando transferência de cadeia?",
+          "back": "1/Xn = 1/Xn,0 + C[S]/[M], onde C é a constante de transferência de cadeia, [S] a concentração do agente transferidor e [M] a concentração do monômero. A transferência de cadeia reduz o grau de polimerização sem encerrar a cinética da polimerização.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que afirma a equação de Carothers para polimerização por degrau com monômeros bifuncionais estequiométricos?",
+          "back": "Xn = 1/(1-p), onde p é o grau de conversão dos grupos funcionais. Para alcançar polímeros de alta massa molar, p deve ser extremamente próximo de 1, exigindo remoção contínua do subproduto (ex: água) para deslocar o equilíbrio.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença entre dispersidade e índice de polidispersidade?",
+          "back": "Dispersidade (Đ) é o sinônimo moderno de índice de polidispersidade, definido como Đ = Mw/Mn. Đ = 1 indica polímero monodisperso; valores maiores que 1 indicam polidispersão. Polimerização por etapas tipicamente apresenta Đ próximo a 2, enquanto por adição livre varia amplamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as forças estabilizadoras da estrutura terciária de proteínas e qual o papel das chaperonas?",
+          "back": "A estrutura terciária é estabilizada por interações entre cadeias laterais: ligações de hidrogênio, pontes iônicas, interações hidrofóbicas, pontes de dissulfeto e forças de van der Waals. Chaperonas auxiliam o dobramento correto, prevenindo agregações e dobra­mentos errados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a consequência clínica do dobramento errado de proteínas exemplificada por priões e amiloidoses?",
+          "back": "O dobramento errado gera conformações patogênicas que se agregam em fibras amiloides, acumulando-se em tecidos. Priões são proteínas infecciosas que induzem outras proteínas normais a adotarem a conformação anormal, causando doenças neurodegenerativas fatais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como a inibição competitiva afeta Km aparente e Vmax aparente, e como pode ser revertida?",
+          "back": "A inibição competitiva aumenta o Km aparente (afinidade aparente diminui) mas não altera o Vmax aparente. Pode ser revertida aumentando a concentração de substrato, que deslocará o inibidor do sítio ativo da enzima.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o efeito da inibição incompetitiva sobre Km aparente e Vmax aparente?",
+          "back": "A inibição incompetitiva diminui tanto o Km aparente quanto o Vmax aparente na mesma proporção, pois o inibidor liga-se exclusivamente ao complexo ES, estabilizando-o e reduzindo a concentração de ES produtiva disponível.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença entre fosforilação a nível de substrato e fosforilação oxidativa na geração de ATP?",
+          "back": "Fosforilação a nível de substrato transfere fosfato diretamente de um intermediário metabólico para ADP, gerando ATP sem consumo de O2 (glicólise e ciclo de Krebs). Fosforilação oxidativa usa a cadeia de transporte de elétrons e gradiente de prótons para sintetizar ATP, exigindo O2 como aceitador final de elétrons.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/modernismo-europeu": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "modernismo-europeu",
+      "updatedAt": "2026-12-08T09:55:44.799Z",
+      "cards": [
+        {
+          "front": "Qual movimento modernista europeu priorizou a captura imediata da luz e da atmosfera com pincelada visível e pintura ao ar livre?",
+          "back": "Impressionismo. Surgido nos anos 1870-1880, rejeitou o acabamento acadêmico para registrar impressões visuais imediatas da vida urbana e burguesa, com artistas como Monet, Renoir, Degas e Pissarro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o pós-impressionismo não deve ser tratado como um estilo unificado?",
+          "back": "Porque é uma reação diversa ao impressionismo: Cézanne estruturava a natureza por formas geométricas, Van Gogh usava pincelada expressiva e cores intensas, e Gauguin buscava síntese formal e simbolismo, cada um com caminho próprio.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o erro comum ao classificar uma obra cubista como simplesmente abstrata?",
+          "back": "Muitas obras cubistas mantêm objetos reconhecíveis, embora fragmentados em múltiplos pontos de vista. A abstração não é total; a desconstrução da perspectiva não elimina necessariamente a referência figurativa.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são as duas principais fases do Cubismo e em que se diferenciam quanto à cor?",
+          "back": "Cubismo analítico (1909-1912) usava paleta reduzida a ocres, cinzas e verdes apagados para enfatizar estrutura; o sintético reintroduziu cores mais vivas, colagem e elementos externos à tela.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento vanguardista exaltou velocidade, tecnologia e máquina, frequentemente associado a nacionalismo e belo ideal da guerra?",
+          "back": "Futurismo, liderado por Filippo Tommaso Marinetti, celebrou a dinâmica moderna, a velocidade e a indústria, com forte ligação a ideias nacionalistas e beligerantes no contexto pré e durante a Primeira Guerra Mundial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como o Dadaísmo respondeu à crise da Primeira Guerra Mundial na produção artística?",
+          "back": "Por meio de acaso, colagem, ready-made e provocação institucional, questionando o próprio conceito de arte e rejeitando a lógica burguesa que, segundo os dadaístas, teria levado à guerra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais técnicas surrealistas buscavam acesso direto ao inconsciente, segundo a teoria psicanalítica de Freud?",
+          "back": "Escrita automática, desenho automático e outros procedimentos de automatismo psíquico, que buscavam expressar sonhos, desejos e conteúdos inconscientes sem controle racional ou estético prévio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual revista portuguesa de 1915 introduziu as vanguardas europeias em Lisboa e teve apenas dois números?",
+          "back": "Orpheu, idealizada por Fernando Pessoa, Mário de Sá Carneiro e Almada Negreiros, publicou apenas dois números (março e abril de 1915) e assimilou Futurismo, Expressionismo, Cubismo e Orfismo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento português diferenciou-se do Orpheu e do modernismo dos anos 1920-1930 por sua estética e contexto?",
+          "back": "Presencismo, ligado à revista Presença, diferenciou-se do Orpheu por buscar uma poesia mais intimista e menos rupturista, situando-se no modernismo português dos anos 1920-1930 com características próprias.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como a relatividade einsteiniana influenciou o Cubismo e o Futurismo?",
+          "back": "A noção de espaço-tempo relativo e não-euclidiano ecoou na representação de múltiplos pontos de vista simultâneos e na fragmentação do espaço, rompendo com a perspectiva linear única e absoluta da Renascença.",
+          "tag": "Conceito"
         }
       ]
     }

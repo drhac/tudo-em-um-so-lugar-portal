@@ -2591,9 +2591,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T09:40:48.530Z"
+    },
+    "chemistry-content/polimeros-e-bioquimica": {
+      "subject": "Química",
+      "slug": "polimeros-e-bioquimica",
+      "deckKey": "naturezas/quimica/polimeros-e-bioquimica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 8,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T09:55:43.294Z"
+    },
+    "art-content/modernismo-europeu": {
+      "subject": "Artes",
+      "slug": "modernismo-europeu",
+      "deckKey": "outros/artes/modernismo-europeu",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T09:55:44.799Z"
     }
   },
-  "lastRunAt": "2026-12-08T09:40:48.530Z",
+  "lastRunAt": "2026-12-08T09:55:44.799Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
