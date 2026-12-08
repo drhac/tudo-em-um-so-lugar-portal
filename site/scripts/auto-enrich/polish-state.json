@@ -2615,9 +2615,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T09:55:44.799Z"
+    },
+    "chemistry-content/quimica-ambiental": {
+      "subject": "Química",
+      "slug": "quimica-ambiental",
+      "deckKey": "naturezas/quimica/quimica-ambiental",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T10:10:44.465Z"
+    },
+    "art-content/leitura-de-obras": {
+      "subject": "Artes",
+      "slug": "leitura-de-obras",
+      "deckKey": "outros/artes/leitura-de-obras",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T10:10:29.754Z"
     }
   },
-  "lastRunAt": "2026-12-08T09:55:44.799Z",
+  "lastRunAt": "2026-12-08T10:10:29.754Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

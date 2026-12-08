@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T09:55:44.799Z",
+  "lastRunAt": "2026-12-08T10:10:29.754Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12204,6 +12204,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T09:55:44.799Z"
+    },
+    {
+      "id": "chemistry-content/quimica-ambiental-p3-2026-12-08T10:10:44.465Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "quimica-ambiental",
+      "href": "/naturezas/quimica/quimica-ambiental/",
+      "beforeChars": 45857,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T10:10:44.465Z"
+    },
+    {
+      "id": "art-content/leitura-de-obras-p3-2026-12-08T10:10:29.754Z",
+      "phase": 3,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "leitura-de-obras",
+      "href": "/outros/artes/leitura-de-obras/",
+      "beforeChars": 50312,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T10:10:29.754Z"
     }
   ]
 }

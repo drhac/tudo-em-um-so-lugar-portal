@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:55:44.799Z",
+  "updatedAt": "2026-12-08T10:10:29.754Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -12770,6 +12770,124 @@
           "front": "Como a relatividade einsteiniana influenciou o Cubismo e o Futurismo?",
           "back": "A noção de espaço-tempo relativo e não-euclidiano ecoou na representação de múltiplos pontos de vista simultâneos e na fragmentação do espaço, rompendo com a perspectiva linear única e absoluta da Renascença.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/quimica/quimica-ambiental": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "quimica-ambiental",
+      "updatedAt": "2026-12-08T10:10:44.465Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre poluente primário e secundário na química ambiental?",
+          "back": "Poluente primário é emitido diretamente na forma ativa, como SO2 e CO. Poluente secundário forma-se por reações atmosféricas entre primários, radiação solar e umidade, como o ozonio troposferico e o acido sulfurico da chuva acida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual composto e o principal oxidante da troposfera que inicia a degradacao de hidrocarbonetos volateis?",
+          "back": "O radical hidroxila OH• e o principal oxidante da troposfera. Inicia a degradacao de VOCs por abstracao de hidrogenio, adicao a ligacoes duplas e substituicao aromatica, gerando radicales peroxidos e compostos carbonilicos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual e a equacao que representa a dissolucao do CO2 na agua e a formacao de acido carbonico?",
+          "back": "CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3-. Representa o equilíbrio da dissolucao do dioxido de carbono na agua, formacao de acido carbonico e sua ionizacao, dependente de pH e condições ambientais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que indica um valor elevado do coeficiente de partição octanol-agua log Kow para um composto organico?",
+          "back": "log Kow elevado, tipicamente acima de 5, indica alta lipofilicidade e baixa solubilidade em agua. Favorece retencao em tecidos gordurosos, biomagnificacao e associacao a particulas organicas do sedimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual e a relacao entre a constante de Henry elevada e o comportamento ambiental de um composto?",
+          "back": "Constante de Henry elevada indica alta volatilidade e tendencia a transferencia da fase aquosa para a atmosfera, favorecendo a evaporação de poluentes dissolvidos em corpos d'agua.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual e o mecanismo catalitico de destruicao do ozonio estratosferico por cloro e bromo?",
+          "back": "Cl• e Br• catalisam a decomposicao de O3 em ciclos onde o halogeno radical reage com ozonio formando monoxido de halogeno e O2, regenerando o radical halogeno para destruir mais ozonio, especialmente em nuvens estratosfericas polares.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que e a sequencia de extração sequencial na especiacao de metais pesados em solos?",
+          "back": "E um procedimento que fraciona o metal total do solo em formas quimicas, como trocavel, ligada a carbonatos, oxides de ferro e manganes, materia organica e residencial, determinando biodisponibilidade, mobilidade e risco real de contaminação de aquíferos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual e a pegadinha comum entre efeito estufa e buraco do ozonio em questoes de vestibular?",
+          "back": "Sao fenômenos distintos: o efeito estufa ocorre na troposfera e aquece a Terra por absorçao de infravermelho por GEE, enquanto o buraco do ozonio ocorre na estratosfera e envolve destruicao catalítica de O3 por Cl• e Br•. Nao confundir causas nem efeitos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais sao os principais precursores da chuva acida e como se formam os acidos?",
+          "back": "SO2 e NOx, emitidos por combustao e industria, reagem na atmosfera com agua, oxigenio e oxidantes formando acido sulfurico H2SO4 e acido nitrico HNO3, que retornam ao solo por deposicao umida ou seca, acidificando aguas e solos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que e biomagnificacao e quais compostos classicos exemplificam esse fenômeno em cadeias aquaticas?",
+          "back": "Biomagnificacao e o aumento da concentração de substâncias persistentes e lipofílicas em niveis tróficos superiores. Exemplos classicos sao o mercurio e os PCB, que se acumulam em tecidos gordurosos e nao sao facilmente eliminados pelos organismos.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/leitura-de-obras": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "leitura-de-obras",
+      "updatedAt": "2026-12-08T10:10:29.754Z",
+      "cards": [
+        {
+          "front": "Qual a ordem correta dos níveis de leitura de uma obra de arte, do mais básico ao mais complexo?",
+          "back": "Nível 1 descrição formal, Nível 2 análise formal, Nível 3 análise iconográfica, Nível 4 análise iconológica e Nível 5 análise contextual, seguindo método em camadas que parte do verificável para a interpretação fundamentada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre análise iconográfica e análise iconológica na leitura de obras?",
+          "back": "Iconografia identifica temas e motivos por convenções e fontes; iconologia propõe interpretação cultural mais ampla, exigendo evidências e não sendo intercambiável com a iconografia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo a Gestalt, qual princípio explica a tendência do espectador a completar contornos interrompidos em uma imagem?",
+          "back": "O princípio do fechamento explica a tendência do sistema visual a preencher lacunas e perceber formas completas mesmo com contornos incompletos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal diferença na leitura de suporte bidimensional e tridimensional segundo o texto?",
+          "back": "Bidimensional tem ponto de vista privilegiado e espaço representado ilusório; tridimensional exige circulação do espectador, com percepção construída no tempo da deslocação corporal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Brian O'Doherty critica sobre o conceito de cubo branco em espaços museais?",
+          "back": "O cubo branco não é neutro; é um dispositivo que produz a obra como objeto autônomo, desvinculada de contexto social, histórico e funcional original.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro metodológico deve ser evitado ao interpretar símbolos em obras de arte?",
+          "back": "Não tratar símbolo como universal; o contexto decide se uma maçã é natureza-morta, símbolo religioso ou elemento cotidiano.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o risco de atribuir biografia psicológica ao artista sem fontes na análise de obra?",
+          "back": "É um atalho inválido que confunde interpretação com suposição; a análise deve testar hipóteses com contexto histórico e convenções visuais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como a materialidade influencia a leitura e conservação de uma obra de arte?",
+          "back": "Materiais, suporte, escala e espaço de exibição alteram a experiência e exigem implicações conservacionistas na leitura da obra.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é fusão de horizontes na leitura de obras de arte?",
+          "back": "É o encontro entre horizonte de expectativa do espectador e contexto da obra, preenchendo lacunas de leitura na interpretação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o impacto da reprodução técnica e dos NFTs na aura da obra de arte?",
+          "back": "A reprodução técnica e cópias digitais, incluindo NFTs, afetam a aura da obra original e transformam a leitura de autenticidade e procedência.",
+          "tag": "Exceção"
         }
       ]
     }
