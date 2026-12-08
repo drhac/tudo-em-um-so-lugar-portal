@@ -2447,9 +2447,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T08:10:10.966Z"
+    },
+    "chemistry-content/estrutura-atomica": {
+      "subject": "Química",
+      "slug": "estrutura-atomica",
+      "deckKey": "naturezas/quimica/estrutura-atomica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 865,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T08:25:12.194Z"
+    },
+    "math-content/analise-combinatoria": {
+      "subject": "Matemática",
+      "slug": "analise-combinatoria",
+      "deckKey": "exatas/matematica/analise-combinatoria",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 827,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T08:25:23.233Z"
     }
   },
-  "lastRunAt": "2026-12-08T08:10:10.966Z",
+  "lastRunAt": "2026-12-08T08:25:23.233Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

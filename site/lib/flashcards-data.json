@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:10:10.966Z",
+  "updatedAt": "2026-12-08T08:25:23.233Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -11944,6 +11944,124 @@
           "front": "Qual a pegadinha comum ao confundir (a+b)^n com a^n+b^n?",
           "back": "(a+b)^n não é igual a a^n+b^n para n>=2. Os termos cruzados com coeficientes binomiais são essenciais; omiti-los é erro grave em vestibular.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/quimica/estrutura-atomica": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "estrutura-atomica",
+      "updatedAt": "2026-12-08T08:25:12.194Z",
+      "cards": [
+        {
+          "front": "Qual partícula define a identidade química de um elemento e qual fórmula relaciona número atômico, massa e carga?",
+          "back": "O número atômico Z, igual ao número de prótons, define o elemento. Fórmulas: A = p + n e carga = p - e. Em átomo neutro, p = e.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Dois nuclídeos com mesmo Z e A diferente são chamados de quê e por que mantêm as mesmas propriedades químicas?",
+          "back": "São isótopos. Mantêm as mesmas propriedades químicas porque essas dependem da configuração eletrônica, governada por Z, que é igual para ambos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre isótopos, isóbaros e isótonos?",
+          "back": "Isótopos: mesmo Z, A diferente. Isóbaros: mesmo A, Z diferente. Isótonos: mesmo número de nêutrons N, Z e A diferentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o comprimento de onda de de Broglie de uma partícula e o que isso implica para o elétron no átomo?",
+          "back": "λ = h / (m·v). Para o elétron, λ é da ordem das dimensões atômicas, tornando trajetórias precisas inviáveis; o elétron é descrito por orbitais de probabilidade.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a ordem de preenchimento dos subníveis segundo a regra de Aufbau e qual exceção clássica ocorre no cromo?",
+          "back": "Ordem: 1s 2s 2p 3s 3p 4s 3d 4p... Exceção: Cr é [Ar] 3d⁵ 4s¹, não [Ar] 3d⁴ 4s², por estabilidade do subnível d meio preenchido.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são as quatro séries espectrais do hidrogênio e seus respectivos níveis finais n₁?",
+          "back": "Lyman: n₁ = 1 (ultravioleta). Balmer: n₁ = 2 (visível). Paschen: n₁ = 3 (infravermelho). Brackett: n₁ = 4 e Pfund: n₁ = 5 (infravermelho).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que afirma o Princípio de Exclusão de Pauli e quantos elétrons podem ocupar um único orbital?",
+          "back": "Nenhum elétron pode ter o mesmo conjunto de quatro números quânticos. Um orbital comporta no máximo 2 elétrons, com spins opostos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula da energia de ligação nuclear e o que representa o defeito de massa?",
+          "back": "E = Δm·c². O defeito de massa Δm é a diferença entre a soma das massas dos nucleons livres e a massa real do núcleo; corresponde à energia de ligação.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença entre meia-vida e vida média na radioatividade e como estão relacionadas?",
+          "back": "Meia-vida t½ é o tempo para metade dos núcleos decaírem. Vida média τ é o tempo médio de vida de um núcleo. São relacionadas por τ = t½ / ln 2.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao determinar elétrons de um íon a partir do símbolo AZX^q?",
+          "back": "Usar a massa atômica média da tabela periódica no lugar do número de massa A do símbolo. Para íons, ajuste os elétrons pela carga: elétrons = Z - q (cátions perdem, ânions ganham).",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/matematica/analise-combinatoria": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "analise-combinatoria",
+      "updatedAt": "2026-12-08T08:25:23.233Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre princípio aditivo e multiplicativo em contagem?",
+          "back": "Aditivo soma possibilidades de eventos mutuamente exclusivos. Multiplicativo multiplica opções de etapas independentes ou sequenciais de um mesmo procedimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quantas permutações circulares de 6 pessoas distintas em uma mesa redonda?",
+          "back": "(6-1)! = 120. Rotações são equivalentes; fixa-se uma pessoa para eliminar simetria rotacional.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quantas ordenações distintas da palavra ARARA?",
+          "back": "5!/(3!·2!) = 10. Divide-se pelo fatorial das multiplicidades de letras repetidas: A aparece 3 vezes, R 2 vezes.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o número de arranjos simples de 5 objetos tomados de 3 em 3?",
+          "back": "A(5,3) = 5!/(5-3)! = 60. Ordem importa e não há repetição.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre arranjo e combinação de n elementos tomados de k em k?",
+          "back": "Arranjo considera ordem: n!/(n-k)!. Combinação desconsidera ordem: n!/(k!(n-k)!). Pegadinha: ordem indevida multiplica o resultado.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são derangements (permutações fixas) de n objetos?",
+          "back": "Permutações em que nenhum elemento ocupa sua posição original. Número dado por n!·Σ(-1)^k/k!, k de 0 a n.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a identidade fundamental de deleção-contração do polinômio cromático?",
+          "back": "P_G(λ) = P_{G-e}(λ) - P_{G/e}(λ), para aresta e que não é laço. Permite calcular colorações recursivamente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são as duas relações fundamentais de um projeto combinatorial (v,b,r,k,λ)?",
+          "back": "vr = bk (contagem de incidências ponto-bloco) e r(k-1) = λ(v-1) (contagem de pares com um ponto fixo).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que o polinômio cromático P_G(λ) conta para um grafo simples?",
+          "back": "O número de colorações próprias dos vértices com λ cores, de modo que vértices adjacentes tenham cores distintas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o polinômio cromático do grafo completo K_n?",
+          "back": "P_{K_n}(λ) = λ(λ-1)...(λ-n+1). Cada vértice deve ter cor diferente de todos os anteriores.",
+          "tag": "Fórmula"
         }
       ]
     }
