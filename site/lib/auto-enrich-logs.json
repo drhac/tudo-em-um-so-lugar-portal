@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T11:55:23.682Z",
+  "lastRunAt": "2026-12-08T12:09:28.897Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12476,6 +12476,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T11:55:23.682Z"
+    },
+    {
+      "id": "physics-content/circuitos-eletricos-p3-2026-12-08T12:10:25.161Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "circuitos-eletricos",
+      "href": "/naturezas/fisica/circuitos-eletricos/",
+      "beforeChars": 53512,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T12:10:25.161Z"
+    },
+    {
+      "id": "philosophy-content/socrates-e-platao-p3-2026-12-08T12:09:28.897Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "socrates-e-platao",
+      "href": "/humanas/filosofia/socrates-e-platao/",
+      "beforeChars": 60705,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T12:09:28.897Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:55:23.682Z",
+  "updatedAt": "2026-12-08T12:09:28.897Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13714,6 +13714,124 @@
           "front": "Qual a diferença entre arte românica e gótica no portal?",
           "back": "Românico: escultura de portal com figuras alongadas, rígidas e hierárquicas em tímpanos. Gótico: maior naturalismo, profundidade e expressividade nas cenas bíblicas dos portais.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/fisica/circuitos-eletricos": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "circuitos-eletricos",
+      "updatedAt": "2026-12-08T12:10:25.161Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre corrente convencional e fluxo real de elétrons em um condutor metálico?",
+          "back": "A corrente convencional tem sentido do polo positivo ao negativo da fonte, ou seja, no sentido de movimento de cargas positivas. Em condutores metálicos, os portadores são elétrons livres, que se movem do negativo ao positivo, sentido oposto à corrente convencional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Dois resistores 6 Ω e 3 Ω estão em paralelo ligados a uma fonte de 12 V. Qual a corrente total fornecida pela fonte?",
+          "back": "Em paralelo a tensão em cada resistor é 12 V. Correntes: I1 = 12/6 = 2 A e I2 = 12/3 = 4 A. Pela LKC, a corrente total é a soma das correntes nos ramos: Itotal = 2 + 4 = 6 A.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em um nó com três correntes saindo de 2 A, 3 A e uma desconhecida Ix, qual o valor de Ix segundo a LKC?",
+          "back": "Pela Lei de Kirchhoff das Correntes, a soma algébrica das correntes em um nó é zero. Se todas são definidas como saindo, 2 + 3 + Ix = 0, logo Ix = -5 A. O sinal negativo indica que, na realidade, 5 A entram no nó.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a constante de tempo τ de um circuito RC série com R = 4 kΩ e C = 250 µF? Qual seu significado físico?",
+          "back": "τ = R·C = 4000 × 250×10⁻⁶ = 1 s. A constante de tempo é o intervalo para o capacitor carregar até cerca de 63,2% da tensão final ou descarregar até 36,8% do valor inicial. Unidade: segundo (s).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Uma chave é aberta em um circuito RL em regime permanente. O que acontece com a corrente no indutor imediatamente após a abertura?",
+          "back": "A corrente em um indutor não pode variar instantaneamente porque isso exigiria tensão infinita (vL = L di/dt). Portanto, imediatamente após abrir a chave, a corrente no indutor mantém o mesmo valor que tinha justo antes do chaveamento, buscando caminho alternativo, podendo gerar faísca.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre potência ativa P, reativa Q e aparente S em circuitos CA? Qual a relação entre elas?",
+          "back": "P (W) é a potência realmente dissipada ou convertida em trabalho. Q (var) é a potência que oscila entre fonte e elementos reativos (L ou C) sem consumo médio. S (VA) é a potência aparente, produto dos valores eficazes de tensão e corrente. Elas se relacionam por S² = P² + Q², e o fator de potência é fp = P/S = cos φ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em um circuito RLC série em ressonância, qual o valor da impedância e o comportamento da corrente?",
+          "back": "Na ressonância série, XL = XC, então a reatância líquida se anula e a impedância é mínima, igual à resistência óhmica R (Z = R). Como Z é mínima, a corrente é máxima para uma dada tensão aplicada, e tensão e corrente estão em fase (fator de potência unitário).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre as fontes de Thevenin e Norton equivalentes de um mesmo circuito linear?",
+          "back": "O circuito de Thevenin é uma fonte de tensão Vth em série com uma resistência Rth. O de Norton é uma fonte de corrente In em paralelo com a mesma resistência Rn = Rth. São equivalentes e se relacionam por Vth = In·Rth e In = Vth/Rth. Rth é obtida desligando fontes independentes (tensão em curto, corrente em aberto).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Na análise nodal, qual a expressão da corrente que sai do nó i pelo resistor R ligado entre os nós i e j?",
+          "back": "Pela lei de Ohm na forma de condutância, a corrente que sai do nó i em direção ao nó j pelo resistor R é i = (Vi − Vj)/R = G(Vi − Vj), onde G = 1/R. Se Vi > Vj, a corrente realmente sai de i; caso contrário, o valor algébrico será negativo, indicando entrada.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o erro mais comum ao calcular a resistência equivalente de resistores em paralelo?",
+          "back": "O erro mais comum é somar diretamente as resistências (como se fossem em série) ou esquecer de inverter o resultado final. A regra correta é 1/Req = Σ(1/Ri), ou seja, soma-se as condutâncias e, ao final, inverte-se: Req = 1/(Σ1/Ri). Para dois resistores, Req = (R1·R2)/(R1 + R2).",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/filosofia/socrates-e-platao": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "socrates-e-platao",
+      "updatedAt": "2026-12-08T12:09:28.897Z",
+      "cards": [
+        {
+          "front": "Qual é o principal problema metodológico para reconstruir o pensamento histórico de Sócrates?",
+          "back": "O problema socrático decorre do fato de Sócrates não ter deixado escritos, exigindo reconstrução a partir de fontes mediadas como Platão, Xenofonte, Aristófanes e Aristóteles, cada uma com interesses distintos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na maiêutica socrática, qual é o papel de Sócrates em relação às ideias do interlocutor?",
+          "back": "Sócrates atua como parteira que ajuda o interlocutor a elaborar e examinar suas próprias ideias, não entregando respostas prontas nem sendo neutro, pois dirige o diálogo examinando coerência e pressupostos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a função da aporia no método socrático?",
+          "back": "A aporia expõe a distância entre afirmar que se sabe e justificar o conhecimento, substituindo falsa segurança por uma pergunta mais precisa após o exame de consequências e pressupostos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre o Mundo Sensível e o Mundo Inteligível na filosofia de Platão?",
+          "back": "O Mundo Sensível é acessível pelos sentidos e sujeito a opinião, enquanto o Mundo Inteligível contém as Ideias ou Formas, objetos do conhecimento verdadeiro e racional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o grau mais elevado da linha dividida platônica?",
+          "back": "Noesis, a inteligência pura que apprehende as Ideias diretamente por meio da dialética, sem depender de imagens ou hipóteses sensíveis.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é anamnese na teoria platônica do conhecimento?",
+          "back": "Anamnese é a reminiscência do conhecimento das Ideias que a alma possuía antes de encarnar, sendo a aprendizagem um processo de recordar verdades eternas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a proposta política central de Platão na República?",
+          "back": "O governo dos filósofos-reis, pois apenas quem conhece a Ideia do Bem pode governar justamente, organizando a cidade em três classes sociais conforme a alma.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a posição de Sócrates no Críton diante da possibilidade de fuga da prisão?",
+          "back": "Sócrates recusa fugir porque não se deve retribuir o mal com o mal, e escapar romperia os acordos com as Leis de Atenas, prejudicando a cidade.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao interpretar a alegoria da caverna?",
+          "back": "Não se trata de rejeitar toda experiência sensível, mas de contrastar níveis de conhecimento, destacando que a educação é conversão gradual do olhar e o retorno à cidade associa saber a responsabilidade política.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a distinção entre o personagem Sócrates nos diálogos e o Sócrates histórico?",
+          "back": "O personagem evolui ao longo da obra de Platão, podendo preservar aspectos do mestre enquanto desenvolve a própria filosofia platônica, dificultando a separação histórica.",
+          "tag": "Pegadinha"
         }
       ]
     }

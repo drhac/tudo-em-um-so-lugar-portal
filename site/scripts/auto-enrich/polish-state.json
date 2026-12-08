@@ -2807,9 +2807,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T11:55:23.682Z"
+    },
+    "physics-content/circuitos-eletricos": {
+      "subject": "Física",
+      "slug": "circuitos-eletricos",
+      "deckKey": "naturezas/fisica/circuitos-eletricos",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T12:10:25.161Z"
+    },
+    "philosophy-content/socrates-e-platao": {
+      "subject": "Filosofia",
+      "slug": "socrates-e-platao",
+      "deckKey": "humanas/filosofia/socrates-e-platao",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T12:09:28.897Z"
     }
   },
-  "lastRunAt": "2026-12-08T11:55:23.682Z",
+  "lastRunAt": "2026-12-08T12:09:28.897Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
