@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:54:17.962Z",
+  "updatedAt": "2026-12-08T09:10:42.747Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -12297,6 +12297,124 @@
         {
           "front": "O que é teatro site-specific?",
           "back": "É encenação realizada em espaço não convencional, onde o local próprio faz parte do significado da obra e não serve apenas como cenário.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/quimica/isomeria": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "isomeria",
+      "updatedAt": "2026-12-08T09:10:38.086Z",
+      "cards": [
+        {
+          "front": "Qual a fórmula do índice de deficiência de hidrogênio para compostos neutros de C,H,N,X?",
+          "back": "IDH = (2C + 2 + N - H - X)/2. Cada grau equivale a um anel ou uma dupla; tripla conta dois. O e S não entram na fórmula.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Butano e 2-metilpropano são isômeros de que tipo?",
+          "back": "Isomeria de cadeia, pois possuem mesma fórmula molecular C4H10, mas esqueletos carbônicos distintos: linear versus ramificado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de isomeria diferencia etanol e dimetil éter?",
+          "back": "Isomeria de função (funcional), pois ambos têm C2H6O, mas pertencem a famílias funcionais diferentes: álcool e éter.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é tautomeria na isomeria constitucional?",
+          "back": "Formas que se interconvertem por rearranjo de um átomo de hidrogênio e deslocamento de ligação pi, como no equilíbrio ceto-enólico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual elemento de simetria torna uma molécula aquiral?",
+          "back": "Plano de simetria ou centro de simetria. Sua presença torna a molécula sobreponível à imagem especular, portanto aquiral.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha ao atribuir R/S com o grupo menor prioridade apontando para o observador?",
+          "back": "Se o grupo de prioridade 4 aponta para o observador, o sentido horário/anti-horário observado deve ser invertido para determinar a configuração correta.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são compostos meso?",
+          "back": "Moléculas com centros estereogênicos que possuem plano interno de simetria, sendo aquirais e não ativas ópticamente.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre isômeros conformacionais e configuracionais?",
+          "back": "Conformacionais interconvertem por rotação em ligações simples sem romper ligações; configuracionais exigem ruptura de ligações para interconversão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual conformação do ciclohexano é mais estável e por que?",
+          "back": "A conformação cadeira é a mais estável porque minimiza tensão angular e eclipsamento, permitindo substitutos volumosos em posições equatoriais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é excesso enantiomérico (ee)?",
+          "back": "ee = |% enantiômero majoritario - % enantiômero minoritario|. Mede a pureza óptica de uma mistura de enantiômeros.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "outros/artes/renascimento-e-barroco": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "renascimento-e-barroco",
+      "updatedAt": "2026-12-08T09:10:42.747Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre o claroscuro renascentista e o tenebrismo de Caravaggio?",
+          "back": "O claroscuro usa transições graduais para modelar volumes, enquanto o tenebrismo emprega contrastes abruptos entre luz intensa e sombras profundas, criando efeito teatral e direcionando o olhar.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual técnica Jan van Eyck sistematizou para alcançar precisão microscópica e profundidade atmosférica nas tábuas de carvalho?",
+          "back": "A pintura a óleo por camadas sucessivas e translúcidas, com verniz de resina entre as aplicações, permitindo detalhes minuciosos e luminosidade característica da arte flamenga.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que caracteriza a figura serpentinata do Mannerismo e qual artista renascentista influenciou seu desenvolvimento?",
+          "back": "É a organização do corpo em espiral dinâmica com múltiplos pontos de vista, anulando a frontalidade clássica. Foi desenvolvida a partir dos estudos de Michelangelo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre Jan van Eyck e a pintura a óleo?",
+          "back": "Ele não inventou a tinta a óleo, já conhecida desde a Antiguidade, mas sistematizou seu uso por camadas e vernizes, tornando-a dominante na arte do Norte.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como o Barroco holandês difere do Barroco absolutista e da Contra-Reforma?",
+          "back": "É um barroco secular e protestante, sem encomendas eclesiásticas ou glorificação estatal, priorizando paisagens, naturezas-mortas, cenas de gênero e retratos realistas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a função da arte barroca no contexto da Contra-Reforma e do Absolutismo?",
+          "back": "Serviu como propaganda religiosa para a Igreja Católica e como instrumento de glorificação do Estado e do poder absoluto dos monarcas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença de ênfase entre a arte florentina e a veneziana no Cinquecento?",
+          "back": "Florença privilegia desenho e linha, enquanto Veneza valoriza cor e luz sobre o desenho, com destaque para Ticiano e Tintoretto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais elementos devem ser comparados entre A Escola de Atenas de Rafael e o Êxtase de Santa Teresa de Bernini?",
+          "back": "Ponto de fuga, gesto, luz, material, escala e posição do espectador, contrastando a harmonia renascentista com a teatralidade integrada barroca.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha ao comparar Renascimento italiano e do Norte?",
+          "back": "Não se deve tratar o Renascimento como bloco único; o do Norte usava óleo sobre tábua e detalhe minucioso, enquanto o italiano usava afresco e perspectiva linear sistemática.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são as características do Mannerismo segundo Pontormo, Rosso Fiorentino e Parmigianino?",
+          "back": "Alongamento anatômico, espaços ambíguos, artificialidade, intelectualidade e tensão, rompendo com o equilíbrio e a proporção clássica do Alto Renascimento.",
           "tag": "Conceito"
         }
       ]

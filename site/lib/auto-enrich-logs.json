@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T08:54:17.962Z",
+  "lastRunAt": "2026-12-08T09:10:42.747Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12068,6 +12068,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T08:54:17.962Z"
+    },
+    {
+      "id": "chemistry-content/isomeria-p3-2026-12-08T09:10:38.086Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "isomeria",
+      "href": "/naturezas/quimica/isomeria/",
+      "beforeChars": 50857,
+      "addedChars": 33,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T09:10:38.086Z"
+    },
+    {
+      "id": "art-content/renascimento-e-barroco-p3-2026-12-08T09:10:42.747Z",
+      "phase": 3,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "renascimento-e-barroco",
+      "href": "/outros/artes/renascimento-e-barroco/",
+      "beforeChars": 48737,
+      "addedChars": 354,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T09:10:42.747Z"
     }
   ]
 }

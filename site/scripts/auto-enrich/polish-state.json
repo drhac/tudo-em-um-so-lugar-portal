@@ -2519,9 +2519,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T08:54:17.962Z"
+    },
+    "chemistry-content/isomeria": {
+      "subject": "Química",
+      "slug": "isomeria",
+      "deckKey": "naturezas/quimica/isomeria",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 33,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T09:10:38.086Z"
+    },
+    "art-content/renascimento-e-barroco": {
+      "subject": "Artes",
+      "slug": "renascimento-e-barroco",
+      "deckKey": "outros/artes/renascimento-e-barroco",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 354,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T09:10:42.747Z"
     }
   },
-  "lastRunAt": "2026-12-08T08:54:17.962Z",
+  "lastRunAt": "2026-12-08T09:10:42.747Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
