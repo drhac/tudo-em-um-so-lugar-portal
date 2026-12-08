@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T08:25:23.233Z",
+  "lastRunAt": "2026-12-08T08:40:22.977Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12000,6 +12000,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T08:25:23.233Z"
+    },
+    {
+      "id": "chemistry-content/funcoes-inorganicas-p3-2026-12-08T08:40:07.625Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "funcoes-inorganicas",
+      "href": "/naturezas/quimica/funcoes-inorganicas/",
+      "beforeChars": 45923,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T08:40:07.625Z"
+    },
+    {
+      "id": "art-content/vanguardas-e-arte-contemporanea-p3-2026-12-08T08:40:22.977Z",
+      "phase": 3,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "vanguardas-e-arte-contemporanea",
+      "href": "/outros/artes/vanguardas-e-arte-contemporanea/",
+      "beforeChars": 42180,
+      "addedChars": 3,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T08:40:22.977Z"
     }
   ]
 }

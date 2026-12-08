@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:25:23.233Z",
+  "updatedAt": "2026-12-08T08:40:22.977Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -12062,6 +12062,124 @@
           "front": "Qual o polinômio cromático do grafo completo K_n?",
           "back": "P_{K_n}(λ) = λ(λ-1)...(λ-n+1). Cada vértice deve ter cor diferente de todos os anteriores.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "naturezas/quimica/funcoes-inorganicas": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "funcoes-inorganicas",
+      "updatedAt": "2026-12-08T08:40:07.625Z",
+      "cards": [
+        {
+          "front": "Qual composto binário de oxigênio é exceção à regra de oxigênio sempre com número de oxidação -2?",
+          "back": "OF2, pois o flúor é mais eletronegativo que o oxigênio, fazendo o oxigênio ter número de oxidação +2.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Na classificação de Brønsted-Lowry, o que define um ácido e uma base?",
+          "back": "Ácido é doador de próton e base é aceitadora de próton, permitindo descrever reações fora do meio aquoso.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o produto iônico líquido da neutralização entre ácido forte e base forte em solução aquosa diluída a 25 °C?",
+          "back": "H3O+ + OH- → 2H2O, pois os íons espectadores são eliminados na equação iônica líquida.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o pH de uma solução aquosa diluída a 25 °C com [H3O+] = 1,0 × 10^-5 mol/L?",
+          "back": "pH = -log(1,0 × 10^-5) = 5, solução ácida.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a relação entre pH e pOH em solução aquosa diluída a 25 °C?",
+          "back": "pH + pOH = 14, válida apenas a 25 °C e para soluções aquosas diluídas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o nome estoque de FeCl3 e por que o algarismo romano é obrigatório?",
+          "back": "Cloreto de ferro(III), porque o ferro apresenta múltiplos estados de oxidação e o III indica o estado +3 do cátion.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o nome tradicional do íon Sn2+ e do íon Sn4+?",
+          "back": "Sn2+ é estanoso e Sn4+ é estânico, sendo -oso para menor estado de oxidação e -ico para o maior.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em uma reação de dupla troca em solução aquosa, quando ocorre reação líquida observável?",
+          "back": "Quando ao menos um produto é removido da solução como precipitado, gás ou molécula fraca, como água.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o caráter do óxido Al2O3 e como ele se comporta com ácidos e bases?",
+          "back": "Anfótero, reage tanto com ácidos quanto com bases, formando sais e água em ambos os casos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a diferença entre sais normais, ácidos e básicos?",
+          "back": "Normais não possuem H ou OH substituíveis, ácidos retêm H ionizável (NaHSO4) e básicos retêm OH (Mg(OH)Cl).",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/vanguardas-e-arte-contemporanea": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "vanguardas-e-arte-contemporanea",
+      "updatedAt": "2026-12-08T08:40:22.977Z",
+      "cards": [
+        {
+          "front": "Qual movimento vanguardista, fundado por Tristan Tzara e Marcel Duchamp em Zurique em 1916, adotou absurdo, acaso e provocação contra instituições culturais como reação à Primeira Guerra Mundial?",
+          "back": "Dadaísmo. Nasceu em Zurique em 1916 como reação ao horror da Primeira Guerra Mundial, adotando absurdo, acaso e provocação contra as instituições culturais, com destaque para Tristan Tzara e Marcel Duchamp.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento, liderado por André Breton com manifesto de 1924, explorou o inconsciente, sonhos e associações livres inspirado na psicanálise de Freud?",
+          "back": "Surrealismo. Fundado por André Breton com manifesto de 1924, explorou o inconsciente, sonhos e associações livres, inspirado nas teorias psicanalíticas de Sigmund Freud.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento russo pós-1917, com Vladimir Tatlin e Aleksandr Rodchenko, uniu arte, desenho industrial e projeto social?",
+          "back": "Construtivismo. Surgiu na Rússia após 1917 com Vladimir Tatlin e Aleksandr Rodchenko, unindo arte, desenho industrial e projeto social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento pós-Segunda Guerra incorporou imagens de publicidade e consumo, com estratégias entre crítica, apropriação e fascínio visual?",
+          "back": "Pop art. Após a Segunda Guerra, incorporou imagens de publicidade e consumo, com estratégias que variam entre crítica, apropriação e fascínio visual.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença central entre arte contemporânea e arte feita hoje com tecnologia?",
+          "back": "Arte contemporânea não é sinônimo de arte feita hoje com tecnologia. Desde meados do século XX, deslocou foco do objeto para processo, conceito, participação, lugar e documentação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento fragmentou a representação em planos geométricos e múltiplos pontos de vista, rompendo com a perspectiva renascentista a partir de 1907?",
+          "back": "Cubismo. Iniciado por Pablo Picasso e Georges Braque a partir de 1907, fragmentou a representação em planos geométricos e múltiplos pontos de vista, rompendo com a perspectiva renascentista.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento alemão priorizou distorção da forma e cor intensa para expressar estados interiores, em oposição à reprodução fiel do mundo exterior?",
+          "back": "Expressionismo. Associado a Die Brücke e Der Blaue Reiter na Alemanha, priorizou distorção da forma e cor intensa para expressar estados interiores, oposto à reprodução fiel do mundo exterior.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento italiano, fundado por Marinetti em 1909, exaltou máquina, velocidade e guerra, rejeitando o passado?",
+          "back": "Futurismo. Fundado por Filippo Tommaso Marinetti em 1909, exaltou máquina, velocidade e guerra, rejeitando o passado e propondo síntese dinâmica do movimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença estrutural entre arte contemporânea e arte pós-contemporânea segundo o texto?",
+          "back": "Arte contemporânea se insere no tempo da exposição e recepção imediata. Na pós-contemporânea, o futuro determina o presente: a obra é antecipada por modelos preditivos, simulações e infraestruturas técnicas antes de sua materialização.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a principal diferença entre bienais e feiras de arte no ecossistema da arte contemporânea?",
+          "back": "Bienais são exposições periódicas de grande escala com caráter não comercial direto, funcionando como plataformas de consagração internacional. Feiras são espaços comerciais de venda de obras no mercado primário e secundário.",
+          "tag": "Conceito"
         }
       ]
     }
