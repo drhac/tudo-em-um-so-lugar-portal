@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T03:54:56.729Z",
+  "lastRunAt": "2026-12-08T04:09:51.975Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11388,6 +11388,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T03:54:56.729Z"
+    },
+    {
+      "id": "sociology-content/cultura-e-identidade-p3-2026-12-08T04:10:27.049Z",
+      "phase": 3,
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "slug": "cultura-e-identidade",
+      "href": "/humanas/sociologia/cultura-e-identidade/",
+      "beforeChars": 61181,
+      "addedChars": 1277,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T04:10:27.049Z"
+    },
+    {
+      "id": "geometry-content/angulos-e-retas-p3-2026-12-08T04:09:51.975Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "angulos-e-retas",
+      "href": "/exatas/geometria/angulos-e-retas/",
+      "beforeChars": 35866,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T04:09:51.975Z"
     }
   ]
 }

@@ -2039,9 +2039,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T03:54:56.729Z"
+    },
+    "sociology-content/cultura-e-identidade": {
+      "subject": "Sociologia",
+      "slug": "cultura-e-identidade",
+      "deckKey": "humanas/sociologia/cultura-e-identidade",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 1277,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T04:10:27.049Z"
+    },
+    "geometry-content/angulos-e-retas": {
+      "subject": "Geometria",
+      "slug": "angulos-e-retas",
+      "deckKey": "exatas/geometria/angulos-e-retas",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T04:09:51.975Z"
     }
   },
-  "lastRunAt": "2026-12-08T03:54:56.729Z",
+  "lastRunAt": "2026-12-08T04:09:51.975Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

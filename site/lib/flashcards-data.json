@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:54:56.729Z",
+  "updatedAt": "2026-12-08T04:09:51.975Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9958,6 +9958,124 @@
           "front": "O que ocorre com a área de um polígono regular fixo o perímetro ao aumentar o número de lados?",
           "back": "A área aumenta e aproxima-se da área do círculo, que maximiza a área para perímetro fixo.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/sociologia/cultura-e-identidade": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "cultura-e-identidade",
+      "updatedAt": "2026-12-08T04:10:27.049Z",
+      "cards": [
+        {
+          "front": "Qual a definição sociológica de cultura segundo a aula e por que não se confunde com instrução escolar?",
+          "back": "Cultura é o conjunto de conhecimentos, valores, símbolos, práticas, técnicas e regras aprendidos socialmente, não herdados biologicamente. Inclui língua, culinária e normas de convívio, abrangendo muito mais que artes consagradas ou escolaridade formal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre etnocentrismo e relativização cultural em Sociologia?",
+          "back": "Etnocentrismo é julgar outra cultura pelos padrões da própria, considerando-a superior. Relativização cultural avalia práticas dentro de seu próprio contexto cultural, sem impor juízos de valor externos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são capital cultural e habitus na teoria de Pierre Bourdieu?",
+          "back": "Capital cultural são conhecimentos, bens culturais e credenciais que conferem vantagem social. Habitus é o conjunto de disposições duradouras, percepções e gostos incorporados pela posição social, gerando práticas e distinção entre classes.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a tese central da indústria cultural da Escola de Frankfurt?",
+          "back": "Adorno e Horkheimer argumentam que a cultura produzida em massa padroniza gostos, manipula necessidades e funciona como instrumento de dominação simbólica, impedindo o pensamento crítico e a emancipação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são oposições binárias no estruturalismo de Lévi-Strauss?",
+          "back": "São pares de contrários como natureza/cultura, cozido/crú e puro/impuro que organizam estruturas mentais inconscientes e dão sentido a mitos e práticas culturais por meio de relações de diferença.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre identidade atribuída e identidade assumida segundo a aula?",
+          "back": "Identidade atribuída é a que outros impõem com base em traços como origem, gênero ou raça (ascriptividade). Identidade assumida é aquela que o indivíduo escolhe e declara para si, podendo gerar conflitos de transição.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a pegadinha comum entre disforia de gênero e orientação sexual em vestibulares?",
+          "back": "Disforia de gênero é o desconforto com o gênero atribuído ao nascimento, não uma orientação sexual. Não se confunde com homossexualidade nem é considerada depravação; trata-se de identidade de gênero distinta do desejo sexual.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são comunidades imaginadas segundo Benedict Anderson?",
+          "back": "São nações construídas simbolicamente por pessoas que nunca se conhecem, mas sentem pertencimento comum, viabilizadas pelo imprensa-capitalismo e, atualmente, pelas mídias digitais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre glocalização e hibridização cultural?",
+          "back": "Glocalização (Robertson) é a adaptação do global ao local. Hibridização (Canclini) é a mistura de tradição e consumo que produz novas identidades culturais, especialmente na América Latina.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que significa modernidade líquida segundo Zygmunt Bauman?",
+          "back": "É uma sociedade em que vínculos, identidades e relações de consumo tornam-se voláteis, passageiros e frágeis, dificultando compromissos duradouros e estabilização do eu.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/angulos-e-retas": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "angulos-e-retas",
+      "updatedAt": "2026-12-08T04:09:51.975Z",
+      "cards": [
+        {
+          "front": "Duas retas se cruzam e um ângulo mede 68°. Qual a medida do ângulo oposto pelo vértice e de cada adjacente?",
+          "back": "Oposto pelo vértice mede 68° (ângulos opostos são congruentes). Cada adjacente mede 112°, pois são suplementares de 68° (180°−68°). Soma dos quatro ângulos: 360°.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a soma dos ângulos internos de um polígono convexo de 6 lados?",
+          "back": "Soma = (n−2)·180° = (6−2)·180° = 720°. Válido para qualquer polígono convexo de 6 lados, regular ou não.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Uma transversal corta duas retas e os ângulos alternos internos são congruentes. O que se conclui?",
+          "back": "Pela recíproca do critério de paralelismo, as retas são paralelas. Alternos internos congruentes implicam paralelismo quando há uma transversal.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Duas retas no espaço não se intersectam e não são paralelas. Como classificá-las?",
+          "back": "São retas skew (oblíquas). Só existem no espaço tridimensional, pois não são coplanares. No plano, retas que não se intersectam são paralelas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a equação geral da reta no plano cartesiano e quando a reta é vertical?",
+          "back": "Ax + By + C = 0, com A e B não nulos simultaneamente. Se B = 0, a reta é vertical (x = −C/A) e não possui coeficiente angular finito.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Duas retas têm coeficientes angulares m₁ = 2 e m₂ = −1/2. Elas são perpendiculares?",
+          "back": "Sim. Retas perpendiculares (não verticais) satisfazem m₁·m₂ = −1. Aqui 2·(−1/2) = −1, logo são perpendiculares.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a distância do ponto P(3,4) à reta r: 3x + 4y − 12 = 0?",
+          "back": "d = |Ax₀ + By₀ + C| / √(A² + B²) = |3·3 + 4·4 − 12| / √(3² + 4²) = |13| / 5 = 13/5 = 2,6.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Um plano é determinado por um ponto P₀ e um vetor normal n. Qual a equação cartesiana desse plano?",
+          "back": "Se n = (a,b,c) e P₀ = (x₀,y₀,z₀), a equação é a(x−x₀) + b(y−y₀) + c(z−z₀) = 0, ou ax + by + cz + d = 0, com d = −(ax₀ + by₀ + cz₀).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a relação entre o ângulo θ de uma reta com a normal n de um plano e o ângulo φ entre a reta e o plano?",
+          "back": "Se v é diretor da reta, cos θ = |v·n|/(|v||n|). O ângulo entre reta e plano é φ = 90° − θ (ângulo agudo com a projeção ortogonal).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Três pontos não colineares determinam um plano. E três pontos colineares?",
+          "back": "Não determinam um plano único; infinitos planos contêm uma mesma reta. São necessários três pontos não colineares (ou dois pontos e uma reta fora dela, etc.).",
+          "tag": "Pegadinha"
         }
       ]
     }
