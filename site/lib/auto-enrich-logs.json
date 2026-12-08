@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T07:10:21.339Z",
+  "lastRunAt": "2026-12-08T07:25:30.360Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11830,6 +11830,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T07:10:21.339Z"
+    },
+    {
+      "id": "chemistry-content/cinetica-quimica-p3-2026-12-08T07:25:01.253Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "cinetica-quimica",
+      "href": "/naturezas/quimica/cinetica-quimica/",
+      "beforeChars": 48316,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T07:25:01.253Z"
+    },
+    {
+      "id": "math-content/conjuntos-numericos-p3-2026-12-08T07:25:30.360Z",
+      "phase": 3,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "conjuntos-numericos",
+      "href": "/exatas/matematica/conjuntos-numericos/",
+      "beforeChars": 30984,
+      "addedChars": 356,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T07:25:30.360Z"
     }
   ]
 }

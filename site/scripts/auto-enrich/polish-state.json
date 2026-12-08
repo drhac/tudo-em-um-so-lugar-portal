@@ -2351,9 +2351,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T07:10:21.339Z"
+    },
+    "chemistry-content/cinetica-quimica": {
+      "subject": "Química",
+      "slug": "cinetica-quimica",
+      "deckKey": "naturezas/quimica/cinetica-quimica",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T07:25:01.253Z"
+    },
+    "math-content/conjuntos-numericos": {
+      "subject": "Matemática",
+      "slug": "conjuntos-numericos",
+      "deckKey": "exatas/matematica/conjuntos-numericos",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 356,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T07:25:30.360Z"
     }
   },
-  "lastRunAt": "2026-12-08T07:10:21.339Z",
+  "lastRunAt": "2026-12-08T07:25:30.360Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

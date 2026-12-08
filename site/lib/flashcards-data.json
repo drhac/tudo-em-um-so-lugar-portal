@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:10:21.339Z",
+  "updatedAt": "2026-12-08T07:25:30.360Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -11472,6 +11472,124 @@
           "front": "Qual é o resultado do produto de duas funções afins f(x)=ax+b e g(x)=cx+d?",
           "back": "O produto, em geral, resulta em uma função do segundo grau (polinomial de grau 2), não sendo uma função afim.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/quimica/cinetica-quimica": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "cinetica-quimica",
+      "updatedAt": "2026-12-08T07:25:01.253Z",
+      "cards": [
+        {
+          "front": "Qual a relação entre a velocidade de reação e as variações de concentração de reagentes e produtos para a reação aA -> bB?",
+          "back": "v = -(1/a) Δ[A]/Δt = (1/b) Δ[B]/Δt. O sinal negativo indica consumo do reagente e o positivo formação do produto, ajustados pelos coeficientes estequiométricos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Um catalisador altera a constante de equilíbrio K de uma reação reversível?",
+          "back": "Não. O catalisador reduz a energia de ativação e acelera tanto a reação direta quanto a inversa, fazendo o equilíbrio ser atingido mais rapidamente, mas sem alterar sua composição nem o valor de K.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "As ordens parciais m e n na lei v = k[A]^m[B]^n podem ser deduzidas diretamente dos coeficientes estequiométricos da equação química global?",
+          "back": "Não. m e n são ordens parciais que devem ser determinadas experimentalmente e não coincidem necessariamente com os coeficientes estequiométricos da equação global, exceto para reações elementares.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a unidade da constante de velocidade k para uma reação de primeira ordem?",
+          "back": "s⁻¹. Como v tem unidade mol·L⁻¹·s⁻¹ e [A] tem mol·L⁻¹, para v = k[A] a unidade de k deve ser s⁻¹.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que afirma a equação de Arrhenius sobre a dependência da constante de velocidade com a temperatura?",
+          "back": "k = A e^(-Ea/RT). A constante de velocidade cresce exponencialmente com a temperatura, pois maior T aumenta a fração de moléculas com energia igual ou superior à energia de ativação Ea.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a definição de força iônica I de uma solução aquosa segundo Debye-Hückel?",
+          "back": "I = 1/2 Σ ci zi², em que ci é a concentração molar do íon i e zi sua carga. A força iônica mede a contribuição total das cargas presentes na solução.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Na cinética enzimática de Michaelis-Menten, o que representa a constante de Michaelis Km?",
+          "back": "Km é a concentração de substrato na qual a velocidade da reação enzimática é igual à metade da velocidade máxima Vmax. Reflete a afinidade aparente da enzima pelo substrato.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o efeito de sal primário em reações iônicas em solução aquosa?",
+          "back": "É a alteração na velocidade de reação causada pela adição de um eletrólito inerte, que modifica a força iônica e as atividades iônicas sem participar da estequiometria da reação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que caracteriza uma reação de ordem zero?",
+          "back": "Sua velocidade é independente da concentração do reagente, ocorrendo frequentemente quando um catalisador está saturado ou em reações fotquímicas com intensidade de luz constante.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o fator de estericidade p na teoria de colisões para reações gasosas?",
+          "back": "É um fator corretivo (0 < p ≤ 1) que considera que nem toda colisão com energia suficiente leva à reação, pois é necessária orientação espacial adequada entre as moléculas.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/matematica/conjuntos-numericos": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "conjuntos-numericos",
+      "updatedAt": "2026-12-08T07:25:30.360Z",
+      "cards": [
+        {
+          "front": "Qual é a hierarquia de inclusões estritas entre os conjuntos numéricos principais?",
+          "back": "N⊊Z⊊Q⊊R. Cada inclusão é estrita porque existem elementos no conjunto maior que não pertencem ao menor, como -1 em Z\\N, 1/2 em Q\\Z e √2 em R\\Q.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual conjunto numérico resolve a impossibilidade de subtrair dois naturais quando o subtraendo é maior?",
+          "back": "Os inteiros Z, que incluem os opostos aditivos dos naturais e o zero, permitindo subtrações como 3-5=-2.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a condição necessária e suficiente para um número real ser racional?",
+          "back": "Sua representação decimal ser finita ou periódica (pura ou mista). Exemplo: 0,2727...=27/99 é racional; √2 tem decimal infinita não periódica, logo é irracional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a prova clássica de que √2 é irracional?",
+          "back": "Se √2=a/b com mdc(a,b)=1, então a²=2b², logo a é par, escreve-se a=2k, então 4k²=2b² e b²=2k², logo b é par, contradizendo mdc(a,b)=1.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a cardinalidade de N, Z e Q, e de R?",
+          "back": "|N|=|Z|=|Q|=ℵ₀ (contáveis), enquanto |R|=c (incontável). Cantor mostrou que não existe bijeção entre N e R pelo argumento diagonal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre conjuntos finitos e infinitos segundo Dedekind?",
+          "back": "Um conjunto é infinito se, e somente se, é equipotente a um de seus subconjuntos próprios. Exemplo: N é equipotente aos pares naturais.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como o corpo C é construído a partir de R[x]?",
+          "back": "C é isomorfo ao quociente R[x]/(x²+1), onde a classe [x] denotada i satisfaz i²=-1. Todo elemento tem representação única a+bi com a,b∈R.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o conjunto dos irracionais I não é um corpo?",
+          "back": "I não é fechado sob adição nem multiplicação. Exemplo: √2+(-√2)=0∉I e √2·√2=2∉I, portanto I não herda a estrutura algébrica de R.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o papel do axioma da escolha na teoria dos conjuntos?",
+          "back": "Permite selecionar um elemento de cada conjunto de uma família de conjuntos não vazios, mesmo sem uma regra explícita de escolha, sendo independente dos axiomas de ZF.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são números p-ádicos e em que diferem dos reais?",
+          "back": "São uma completude de Q em relação à métrica p-ádica, baseada na divisibilidade por p, diferente da métrica usual de R. Formam um corpo Q_p com topologia não arquimediana.",
+          "tag": "Conceito"
         }
       ]
     }
