@@ -66,14 +66,36 @@ const ENEM_THEMES = [
   "Caminhos para combater a desinformação científica na sociedade contemporânea",
 ];
 
+const SUBJECT_SLUG_LABELS: Record<string, string> = {
+  historia: "História",
+  geografia: "Geografia",
+  filosofia: "Filosofia",
+  sociologia: "Sociologia",
+  matematica: "Matemática",
+  "matematica-financeira": "Matemática Financeira",
+  geometria: "Geometria",
+  estatistica: "Estatística",
+  fisica: "Física",
+  quimica: "Química",
+  biologia: "Biologia",
+  portugues: "Português",
+  literatura: "Literatura",
+  redacao: "Redação",
+  artes: "Artes",
+  ingles: "Inglês",
+  espanhol: "Espanhol",
+  "educacao-fisica": "Educação Física",
+  "projeto-de-vida": "Projeto de Vida",
+};
+
 function extractLessonContext(pathname: string | null): PageLessonContext {
   const path = pathname || "/";
   const parts = path.split("/").filter(Boolean);
   let subject = "Geral";
   if (parts.length >= 2) {
-    subject = parts[1]
-      .replace(/-/g, " ")
-      .replace(/\b\w/g, (ch) => ch.toUpperCase());
+    subject =
+      SUBJECT_SLUG_LABELS[parts[1]] ||
+      parts[1].replace(/-/g, " ").replace(/\b\w/g, (ch) => ch.toUpperCase());
   }
 
   let topic = "Painel de Estudos";
@@ -851,7 +873,8 @@ export function OmegaTutorDrawer({
                   </button>
                 ) : (
                   <button
-                    type="submit"
+                    type="button"
+                    onClick={() => void sendChatMessage(input)}
                     disabled={!tutorOnline || !input.trim()}
                     aria-label="Enviar mensagem"
                     className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-outros bg-outros text-[#0B0D12] transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"

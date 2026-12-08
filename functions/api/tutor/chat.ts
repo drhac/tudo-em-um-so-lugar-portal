@@ -145,7 +145,7 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
       "REGRAS RÍGIDAS:",
       "- Apenas UMA alternativa pode estar correta.",
       "- As 4 alternativas incorretas devem ser distratores plausíveis (não óbvios).",
-      "- Se precisar de fórmula matemática/física/química, use LaTeX (`$...$`).",
+      "- Se precisar de fórmula matemática/física/química dentro do JSON, SEMPRE duplique a barra invertida do LaTeX (ex.: `\\\\Delta`, `\\\\frac{a}{b}`, `\\\\text{m/s}`) ou use Unicode limpo (Δ, ×, m/s²).",
       "- RESPONDA EXCLUSIVAMENTE COM UM OBJETO JSON VÁLIDO (sem markdown ```json, sem texto fora do JSON) seguindo EXATAMENTE este schema:",
       '{"stem":"Enunciado completo contextualizado...","board":"ENEM","difficulty":"Intermediária","subject":"Física","topic":"Cinemática","options":[{"letter":"A","text":"..."},{"letter":"B","text":"..."},{"letter":"C","text":"..."},{"letter":"D","text":"..."},{"letter":"E","text":"..."}],"correctLetter":"C","explanation":"Explicação clara do porquê a C é correta e por que os principais distratores falham.","tip":"Dica rápida de prova em 1 frase."}',
     ].join("\n\n");
@@ -166,6 +166,16 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
 
 function stripThinkBlocks(text: string): string {
   return text.replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
+}
+
+function repairLatexInJson(rawJson: string): string {
+  // 1. Escape LaTeX commands starting with \t, \f, \b, \r, \n that JSON would otherwise treat as control chars
+  const latexProtected = rawJson.replace(
+    /(?<!\\)\\(?=(?:text|theta|tau|times|tan|to|triangle|frac|forall|beta|bar|binom|begin|big|right|rho|rightarrow|nu|nabla|neq|not)\b)/g,
+    "\\\\",
+  );
+  // 2. Escape any remaining invalid JSON escape sequences (like \Delta, \alpha, \sigma, \cdot, \sqrt, \lim)
+  return latexProtected.replace(/(?<!\\)\\(?!["\\/bfnrtu])/g, "\\\\");
 }
 
 async function callUpstream(
@@ -385,7 +395,8 @@ export async function onRequest(context: PagesEventContext<AdminEnv>): Promise<R
       if (!jsonMatch) {
         throw new Error("Quiz JSON missing");
       }
-      const parsed = JSON.parse(jsonMatch[0]) as {
+      const repairedJson = repairLatexInJson(jsonMatch[0]);
+      const parsed = JSON.parse(repairedJson) as {
         stem?: string;
         board?: string;
         difficulty?: string;
