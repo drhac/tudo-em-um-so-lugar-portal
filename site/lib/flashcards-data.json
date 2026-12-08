@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:40:22.977Z",
+  "updatedAt": "2026-12-08T08:54:17.962Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -12179,6 +12179,124 @@
         {
           "front": "Qual é a principal diferença entre bienais e feiras de arte no ecossistema da arte contemporânea?",
           "back": "Bienais são exposições periódicas de grande escala com caráter não comercial direto, funcionando como plataformas de consagração internacional. Feiras são espaços comerciais de venda de obras no mercado primário e secundário.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/quimica/funcoes-organicas": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "funcoes-organicas",
+      "updatedAt": "2026-12-08T08:56:04.206Z",
+      "cards": [
+        {
+          "front": "Qual a diferença estrutural entre álcool e fenol quanto à ligação do grupo hidroxila?",
+          "back": "No álcool, o -OH está ligado a um carbono saturado (sp3) de cadeia alifática. No fenol, o -OH está ligado diretamente a um carbono do anel aromático (sp2). Essa diferença confere ao fenol maior acidez devido à ressonância do íon fenóxido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual álcool não sofre oxidação em condições comuns e por quê?",
+          "back": "Álcool terciário não oxida facilmente porque o carbono que carrega o -OH não possui hidrogênio ligado a ele, necessário para a formação da carbonila durante a oxidação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a lei de velocidade e o resultado estereoquímico de uma reação SN2?",
+          "back": "A lei de velocidade é v = k[substrato][nucleófilo], de ordem dois global. Ocorre ataque pela face oposta ao grupo saiente, causando inversão de Walden (R vira S ou S vira R) em substratos quirais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a condição de Hückel para aromaticidade e quantos elétrons pi o naftaleno possui?",
+          "back": "O composto deve ser cíclico, planar, totalmente conjugado e possuir 4n + 2 elétrons pi. O naftaleno possui 10 elétrons pi (n = 2) deslocalizados sobre o esqueleto de dez carbonos sp2.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o produto da oxidação de um álcool secundário e de um álcool primário em excesso de oxidante?",
+          "back": "O álcool secundário oxida a cetona. O álcool primário oxida primeiro a aldeído e, com oxidante em excesso, prossegue até ácido carboxílico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre isomeria de cadeia e isomeria de posição?",
+          "back": "Na isomeria de cadeia, os isômeros diferem pelo comprimento da cadeia principal ou padrão de ramificação do esqueleto carbonado. Na isomeria de posição, a cadeia principal é a mesma, mas o grupo funcional ou substituinte ocupa carbono diferente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que os compostos meso são aquirais apesar de possuírem centros estereogênicos?",
+          "back": "Possuem um plano ou centro de simetria interna que torna a molécula sobreponível à sua imagem no espelho, cancelando a atividade óptica. São diastereoisômeros, não enantiômeros.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a regra de Markovnikov na adição de HX a um alceno assimétrico?",
+          "back": "O hidrogênio adiciona-se ao carbono da dupla que já possui mais hidrogênios, e o halogênio adiciona-se ao carbono com menos hidrogênios, formando o carbocátion mais estável como intermediário.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença entre éter e éster quanto à estrutura funcional?",
+          "back": "O éter possui uma ligação C-O-C entre dois fragmentos orgânicos (R-O-R'). O éster possui o grupo carbonila ligado a um oxigênio que se liga a outro carbono (R-COO-R'), derivado de ácido carboxílico e álcool.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a consequência estereoquímica de uma reação SN1 em substrato quiral?",
+          "back": "Ocorre formação de carbocátion planar sp2, atacado pelos dois lados pelo nucleófilo, resultando em racemização (mistura de enantiômeros R e S), frequentemente com predomínio de inversão devido ao efeito do íon saiente.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "outros/artes/teatro-e-performance": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "teatro-e-performance",
+      "updatedAt": "2026-12-08T08:54:17.962Z",
+      "cards": [
+        {
+          "front": "Qual a diferença fundamental entre teatro convencional e performance art segundo a aula?",
+          "back": "O teatro convencional se apoia em roteiro, personagem e ficção, enquanto a performance art fundamenta-se na presença real do artista, usando o corpo como meio e ocorrendo no aqui e agora.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o objetivo do efeito de distanciamento proposto por Bertolt Brecht?",
+          "back": "Tornar as relações sociais analisáveis, impedindo a identificação emocional do espectador e estimulando o pensamento crítico sobre a realidade representada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o superobjetivo no sistema de Stanislavski?",
+          "back": "É a motivação profunda que guia o personagem ao longo de toda a obra, conectando unidades e objetivos menores em uma linha de ação contínua.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o risco do uso mecânico da memória afetiva segundo Stanislavski?",
+          "back": "A evocação forçada de experiências pessoais pode gerar artificialidade na atuação, afastando o intérprete da verdade cênica.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a proposta central do Teatro Pobre de Jerzy Grotowski?",
+          "back": "Eliminar artifícios cenográficos e técnicos, focando na relação direta entre ator e espectador por meio da via negativa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a biomecânica de Vsevolod Meyerhold?",
+          "back": "É um sistema de atuação baseado na teatralidade construída, na precisão dos gestos corporais e na organização rítmica do movimento do ator.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum ao confundir performance art com teatro ao vivo?",
+          "back": "Nem toda apresentação ao vivo é performance art; esta exige corpo como meio, presença real e não se reduz a encenação ficcional com personagem e roteiro.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a função do coro na tragédia grega clássica?",
+          "back": "Comenta a ação e representa a voz da comunidade, interagindo com os episódios e o êxodo da estrutura dramática.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre palco à italiana e arena quanto à relação com o espectador?",
+          "back": "O palco à italiana separa cena e platéia por um arco de proscênio, enquanto a arena coloca o público ao redor do palco, eliminando a quarta parede.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é teatro site-specific?",
+          "back": "É encenação realizada em espaço não convencional, onde o local próprio faz parte do significado da obra e não serve apenas como cenário.",
           "tag": "Conceito"
         }
       ]

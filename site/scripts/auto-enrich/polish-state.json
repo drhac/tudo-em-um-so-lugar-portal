@@ -2495,9 +2495,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T08:40:22.977Z"
+    },
+    "chemistry-content/funcoes-organicas": {
+      "subject": "Química",
+      "slug": "funcoes-organicas",
+      "deckKey": "naturezas/quimica/funcoes-organicas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 908,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T08:56:04.206Z"
+    },
+    "art-content/teatro-e-performance": {
+      "subject": "Artes",
+      "slug": "teatro-e-performance",
+      "deckKey": "outros/artes/teatro-e-performance",
+      "pagesChecked": 3,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 626,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T08:54:17.962Z"
     }
   },
-  "lastRunAt": "2026-12-08T08:40:22.977Z",
+  "lastRunAt": "2026-12-08T08:54:17.962Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
