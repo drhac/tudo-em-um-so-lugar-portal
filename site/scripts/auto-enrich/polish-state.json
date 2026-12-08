@@ -2783,9 +2783,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T11:41:28.158Z"
+    },
+    "physics-content/cinematica": {
+      "subject": "Física",
+      "slug": "cinematica",
+      "deckKey": "naturezas/fisica/cinematica",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1226,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T11:55:11.071Z"
+    },
+    "art-content/arte-antiga-e-medieval": {
+      "subject": "Artes",
+      "slug": "arte-antiga-e-medieval",
+      "deckKey": "outros/artes/arte-antiga-e-medieval",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T11:55:23.682Z"
     }
   },
-  "lastRunAt": "2026-12-08T11:41:28.158Z",
+  "lastRunAt": "2026-12-08T11:55:23.682Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:41:28.158Z",
+  "updatedAt": "2026-12-08T11:55:23.682Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13596,6 +13596,124 @@
           "front": "Qual é o impacto das leis de incentivo e da precarização no mercado da arte contemporânea brasileiro?",
           "back": "Leis de incentivo viabilizam projetos, mas a precarização afeta artistas e profissionais, criando desigualdades no acesso a galerias, coleções e circuitos de validação institucional.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "naturezas/fisica/cinematica": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "cinematica",
+      "updatedAt": "2026-12-08T11:55:11.071Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre deslocamento e distância percorrida em MRU?",
+          "back": "Deslocamento é variação da posição (vetor, pode ser negativo); distância é comprimento total da trajetória (escalar, nunca negativo).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em MRU, o que indica o coeficiente angular do gráfico x(t)?",
+          "back": "Indica a velocidade constante v. A reta é crescente se v>0 e decrescente se v<0.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual condição caracteriza o MRUV?",
+          "back": "Aceleração constante e diferente de zero; velocidade varia linearmente com o tempo: v(t)=v0+at.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha no lançamento vertical no ponto mais alto?",
+          "back": "Velocidade é instantaneamente nula, mas aceleração continua sendo g (aproximadamente 9,8 m/s²) para baixo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como decompor o lançamento oblíquo?",
+          "back": "Movimento independente: horizontal em MRU (vx=v0 cos θ) e vertical em MRUV (vy=v0 sin θ - gt).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual ângulo fornece alcance máximo em lançamento oblíquo?",
+          "back": "45 graus, assumindo mesmo nível de lançamento e pouso e desprezando resistência do ar.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a transformação de Galileu para posição entre referenciais inerciais?",
+          "back": "r'(t) = r(t) - v0 t, onde v0 é a velocidade constante de S' em relação a S.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são forças fictícias em referenciais não inerciais?",
+          "back": "Forças introduzidas para aplicar as leis de Newton em referenciais acelerados, como a força centrífuga.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a expressão da aceleração em coordenadas cilíndricas?",
+          "back": "a = (r¨ - r θ˙²) er + (r θ¨ + 2 r˙ θ˙) eθ + z¨ k, incluindo termos centrípeto e de Coriolis.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a invariância entre referenciais inerciais na transformação de Galileu?",
+          "back": "A aceleração é a mesma em ambos os referenciais, pois a derivada segunda de v0 t é nula.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/arte-antiga-e-medieval": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "arte-antiga-e-medieval",
+      "updatedAt": "2026-12-08T11:55:23.682Z",
+      "cards": [
+        {
+          "front": "Qual a função da escala hierárquica na arte egípcia antiga?",
+          "back": "Indica importância social ou religiosa, não incapacidade técnica. Figuras mais importantes são representadas maiores, servindo a funções políticas e de vida após a morte.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o período da cerâmica grega com motivos abstratos como meandros e cruzes?",
+          "back": "Período geométrico, aproximadamente 900 a 700 a.C., marca a saída da Idade das Trevas com vasos decorados por padrões abstratos e figuras estilizadas em frisos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre kouros e kore na escultura grega arcaica?",
+          "back": "Kouros é jovem nu em pé, pé esquerdo adiante e braços ao corpo. Kore é jovem vestida. Ambos apresentam rigidez e frontalidade características do período arcaico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é contrapposto na escultura grega clássica?",
+          "back": "Equilíbrio entre tensão e relaxamento corporal, com transferência de peso para uma perna, criando naturalismo e movimento sutil na figura humana.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o material e a função da Estela de Hamurabi?",
+          "back": "Bloco de diorito negro com relevo superior e 282 leis em cuneiforme. Legitima o poder estatal ao mostrar Hamurabi recebendo as leis do deus Shamash, vinculando monarca a mandato divino.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a exceção ao naturalismo na arte romana?",
+          "back": "Retrato verístico valoriza rugas e traços individuais do cidadão, expressando gravitas, diferentemente do retrato idealizado grego e do retrato imperial idealizado.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a pegadinha sobre a arte egípcia e a frontalidade?",
+          "back": "A lei da frontalidade não indica falta de habilidade, mas convenção religiosa e ritual. A rigidez serve à ordem cósmica e à permanência da imagem para a vida após a morte.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a inovação estrutural da Hagia Sophia?",
+          "back": "Pêndula central apoiada por pêndulas e exedras, criando grande espaço interno unificado coberto por cúpula, marcando a transição da Antiguidade Tardia para a arte bizantina.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a controvérsia iconoclasta na arte bizantina?",
+          "back": "Debate sobre o uso de imagens religiosas. Iconoclastas rejeitavam ícones por risco de idolatria; iconódulos defendiam sua função devocional e teológica.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre arte românica e gótica no portal?",
+          "back": "Românico: escultura de portal com figuras alongadas, rígidas e hierárquicas em tímpanos. Gótico: maior naturalismo, profundidade e expressividade nas cenas bíblicas dos portais.",
+          "tag": "Conceito"
         }
       ]
     }
