@@ -1,14 +1,16 @@
 "use client";
 
 import type { ReactNode } from "react";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 
 import { renderRawLatexDisplay, renderRawLatexInline } from "@/lib/katex-formula";
 
 function renderInlineSegment(text: string, keyPrefix: string): ReactNode[] {
   const nodes: ReactNode[] = [];
-  // Matches: **bold**, `code`, *italic*, or $inline-math$ (skipping R$)
+  // Matches: [internal link](/path/), **bold**, `code`, *italic*, or $inline-math$ (skipping R$)
   const tokenRx =
-    /(\*\*[^*]+\*\*|`[^`]+`|\*(?!\s)[^*]+(?<!\s)\*|(?<![\\R])\$(?!\$)([^$\n]{1,480}?)(?<!\\)\$)/g;
+    /(\[([^\]\n]{1,90})\]\((\/[a-zA-Z0-9/_-]+\/?)\)|\*\*[^*]+\*\*|`[^`]+`|\*(?!\s)[^*]+(?<!\s)\*|(?<![\\R])\$(?!\$)([^$\n]{1,480}?)(?<!\\)\$)/g;
   let lastIndex = 0;
   let match: RegExpExecArray | null;
   let idx = 0;
@@ -20,7 +22,20 @@ function renderInlineSegment(text: string, keyPrefix: string): ReactNode[] {
     const token = match[0];
     const key = `${keyPrefix}-${idx++}`;
 
-    if (token.startsWith("**") && token.endsWith("**")) {
+    if (match[2] && match[3]) {
+      const label = match[2];
+      const href = match[3];
+      nodes.push(
+        <Link
+          key={key}
+          href={href}
+          className="mx-0.5 inline-flex items-center gap-0.5 rounded-md border border-outros/45 bg-outros/12 px-1.5 py-0.5 text-[11.5px] font-semibold text-text transition-colors hover:border-outros hover:bg-outros/20"
+        >
+          <span>{label}</span>
+          <ArrowUpRight size={11} aria-hidden="true" className="text-outros" />
+        </Link>,
+      );
+    } else if (token.startsWith("**") && token.endsWith("**")) {
       nodes.push(
         <strong key={key} className="font-semibold text-text">
           {renderInlineSegment(token.slice(2, -2), `${key}-b`)}
@@ -71,7 +86,6 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
   const normalized = content.replace(/\r\n/g, "\n").trim();
   if (!normalized) return null;
 
-  // Split display math blocks $$...$$ first so multiline equations render cleanly
   const blocks = normalized.split(/(\$\$[\s\S]*?\$\$)/g);
   const out: ReactNode[] = [];
 
@@ -85,7 +99,7 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
         out.push(
           <div
             key={`math-${bIdx}`}
-            className="my-2.5 overflow-x-auto rounded-xl border border-line bg-deep/75 px-3 py-2.5 text-center"
+            className="my-2 overflow-x-auto rounded-xl border border-line bg-deep/75 px-3 py-2 text-center"
             dangerouslySetInnerHTML={{ __html: html }}
           />,
         );
@@ -104,7 +118,7 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
       out.push(
         <Tag
           key={`list-${bIdx}-${listKey++}-${suffix}`}
-          className={`my-2 space-y-1.5 pl-4 text-[13px] leading-relaxed text-text-soft ${
+          className={`my-1.5 space-y-1 pl-4 text-[12.5px] leading-relaxed text-text-soft ${
             isOrdered ? "list-decimal" : "list-disc"
           }`}
         >
@@ -143,7 +157,7 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
         out.push(
           <h4
             key={`h-${bIdx}-${lIdx}`}
-            className="mt-3 mb-1 font-display text-sm font-semibold text-text"
+            className="mt-2.5 mb-1 font-display text-[13.5px] font-semibold text-text"
           >
             {renderInlineSegment(hMatch[1], `h-${bIdx}-${lIdx}`)}
           </h4>,
@@ -155,7 +169,7 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
         out.push(
           <blockquote
             key={`q-${bIdx}-${lIdx}`}
-            className="my-2 border-l-2 border-outros/70 pl-3 text-[13px] italic text-text-soft"
+            className="my-1.5 border-l-2 border-outros/70 pl-2.5 text-[12.5px] italic text-text-soft"
           >
             {renderInlineSegment(line.replace(/^>\s*/, ""), `q-${bIdx}-${lIdx}`)}
           </blockquote>,
@@ -164,7 +178,7 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
       }
 
       out.push(
-        <p key={`p-${bIdx}-${lIdx}`} className="my-1.5 text-[13px] leading-relaxed text-text-soft">
+        <p key={`p-${bIdx}-${lIdx}`} className="my-1 text-[12.5px] leading-relaxed text-text-soft">
           {renderInlineSegment(line, `p-${bIdx}-${lIdx}`)}
         </p>,
       );

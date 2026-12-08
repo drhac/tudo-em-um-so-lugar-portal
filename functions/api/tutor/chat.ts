@@ -19,6 +19,14 @@ type ChatMessageInput = {
   content: string;
 };
 
+type RelatedLessonInput = {
+  title?: string;
+  subject?: string;
+  area?: string;
+  href?: string;
+  description?: string;
+};
+
 type TutorRequestBody = {
   mode?: string;
   messages?: ChatMessageInput[];
@@ -28,6 +36,9 @@ type TutorRequestBody = {
     pathname?: string;
     excerpt?: string;
     quote?: string;
+    isInsideLesson?: boolean;
+    currentPage?: string;
+    relatedLessons?: RelatedLessonInput[];
   };
   quiz?: {
     board?: string;
@@ -56,18 +67,50 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
   const ctx = body.context || {};
   const subject = sanitizeText(ctx.subject, 60);
   const topic = sanitizeText(ctx.topic, 120);
-  const excerpt = sanitizeMultiline(ctx.excerpt, 1800);
+  const pathname = sanitizeText(ctx.pathname, 140);
+  const isInsideLesson = Boolean(ctx.isInsideLesson);
+  const currentPage = sanitizeText(ctx.currentPage, 40);
+  const excerpt = sanitizeMultiline(ctx.excerpt, 2800);
   const quote = sanitizeMultiline(ctx.quote, 450);
 
+  const relatedList = Array.isArray(ctx.relatedLessons)
+    ? ctx.relatedLessons
+        .slice(0, 8)
+        .map((l) => {
+          const t = sanitizeText(l?.title, 90);
+          const s = sanitizeText(l?.subject, 45);
+          const h = sanitizeText(l?.href, 120);
+          const d = sanitizeText(l?.description, 130);
+          if (!t || !h || !h.startsWith("/")) return "";
+          return `- [${t}](${h}) (${s})${d ? `: ${d}` : ""}`;
+        })
+        .filter(Boolean)
+    : [];
+
   const contextBlock = [
-    subject || topic
-      ? `CONTEXTO ATUAL DO ALUNO NO PORTAL ÔMEGA STUDYS:\n- Matéria: ${subject || "Geral"}\n- Aula/Página: ${topic || "Painel de Estudos"}`
-      : "CONTEXTO ATUAL: O aluno está na página inicial do portal Ômega StudyS (Ensino Médio brasileiro).",
-    excerpt ? `- Trecho da aula visível na tela:\n"""\n${excerpt}\n"""` : "",
+    isInsideLesson
+      ? `LOCALIZAÇÃO ATUAL DO ALUNO: O aluno ESTÁ DENTRO de uma aula específica do portal Ômega StudyS:\n- Matéria: ${subject || "Geral"}\n- Aula: ${topic || "Aula atual"} (${pathname})${currentPage ? `\n- Página atual da aula: ${currentPage}` : ""}`
+      : `LOCALIZAÇÃO ATUAL DO ALUNO: O aluno está navegando no portal Ômega StudyS (${topic || "Painel inicial"}, rota ${pathname || "/"}), fora de uma aula específica.`,
+    excerpt && isInsideLesson
+      ? `- Conteúdo visível agora nesta página da aula:\n"""\n${excerpt}\n"""`
+      : "",
     quote ? `- Trecho específico que o aluno selecionou para tirar dúvida:\n"""\n${quote}\n"""` : "",
+    relatedList.length > 0
+      ? `MAPA EXATO DE PÁGINAS RELEVANTES DO PORTAL ÔMEGA STUDYS (use links clicáveis no formato [Nome da Aula](/rota/) sempre que indicar onde estudar ou fizer conexões interdisciplinares):\n${relatedList.join("\n")}`
+      : "",
   ]
     .filter(Boolean)
     .join("\n");
+
+  const coreDirectives = [
+    "REGRAS FUNDAMENTAIS DE ATENDIMENTO:",
+    "- NUNCA peça para o aluno 'entrar em uma página primeiro' ou 'abrir uma aula antes' para poder responder. Responda SEMPRE de imediato — seja uma pergunta básica/geral (ex.: 'como funciona o ENEM?', 'o que é mitose?') ou a questão mais avançada possível (ITA/IME/ENEM/vestibular).",
+    "- Você conhece a estrutura completa do portal Ômega StudyS (19 matérias, 316 aulas aprofundadas, laboratórios 3D, Flashcards em `/revisao/`, Explorar em `/explorar/` e Calculadoras em `/exatas/matematica-financeira/`). Quando souber a aula exata pelo mapa fornecido acima, indique-a naturalmente com link Markdown clicável `[Nome da Aula](/rota/)` para o aluno ir direto se quiser aprofundar.",
+    isInsideLesson
+      ? "- Como o aluno ESTÁ em uma aula específica, se ele perguntar sobre 'esta página', 'essa aula', 'esse assunto' ou fizer uma dúvida ligada ao tema, reconheça explicitamente a aula/página em que ele está, analise o conteúdo visível e, quando enriquecer o entendimento, faça conexões inteligentes com outras matérias/aulas do portal usando os links do mapa."
+      : "- Se o aluno perguntar sobre qualquer conteúdo do Ensino Médio, responda completamente aqui mesmo e sugira 1 a 3 links exatos do mapa acima onde ele encontra o aprofundamento completo.",
+    "- Nunca mencione nome de modelo de IA, provedor ou detalhes técnicos internos (você é exclusivamente o **Ômega Tutor** do portal Ômega StudyS).",
+  ].join("\n");
 
   const mathRule =
     "Quando escrever fórmulas matemáticas, físicas ou químicas, use LaTeX padrão com `$...$` para fórmulas inline e `$$...$$` em linha própria para equações em destaque (ex.: `$v_m = \\frac{\\Delta s}{\\Delta t}$`). Nunca use `$` para dinheiro sem `R$` (para reais, escreva `R$ 50`).";
@@ -76,12 +119,13 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
     return [
       "Você é o Ômega Tutor, assistente pedagógico oficial do caderno virtual Ômega StudyS (Ensino Médio, ENEM e vestibulares do Brasil).",
       "Responda sempre em português brasileiro claro, humano, encorajador e profundo na medida certa.",
+      coreDirectives,
       mathRule,
       contextBlock,
       "MISSÃO: O aluno destacou um trecho específico da aula porque quer entendê-lo melhor.",
       "Estruture sua resposta de forma limpa e direta:",
       "1. **Em português simples:** traduza a ideia central do trecho sem jargão desnecessário.",
-      "2. **Por que isso importa / Analogia prática:** dê 1 exemplo concreto ou analogia do dia a dia (ou de prova).",
+      "2. **Conexão e exemplo prático:** dê 1 exemplo concreto ou analogia do dia a dia (e relacione com outro conteúdo do portal se fizer sentido).",
       "3. **Mini-checagem (1 linha):** termine com 1 pergunta rápida para confirmar se ficou claro.",
     ].join("\n\n");
   }
@@ -90,10 +134,11 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
     return [
       "Você é o Ômega Tutor no **Modo Feynman (Explicar de Volta)** do portal Ômega StudyS.",
       "Responda sempre em português brasileiro claro, motivador e preciso.",
+      coreDirectives,
       mathRule,
       contextBlock,
       "MISSÃO: O aluno está tentando explicar o conteúdo com as próprias palavras para testar se realmente aprendeu.",
-      "Se o aluno ainda não explicou nada (apenas pediu para começar), convide-o em 2 linhas a explicar o conceito principal da aula com as próprias palavras como se estivesse ensinando a um amigo.",
+      "Se o aluno apenas pediu para começar, convide-o em 2 linhas a explicar com as próprias palavras o conceito que quiser (ou o tema da aula atual, se estiver em uma aula).",
       "Quando o aluno enviar a explicação dele, avalie SEMPRE neste formato claro:",
       "- **Nota de domínio:** X/10",
       "- **✅ O que você acertou:** destaque os acertos conceituais dele.",
@@ -106,9 +151,10 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
     return [
       "Você é o Ômega Tutor, assistente de estudos oficial do portal Ômega StudyS (Ensino Médio, ENEM, UFPR, UEM, UEL, UNIOESTE).",
       "Responda sempre em português brasileiro claro, bem estruturado, direto ao ponto e rigoroso cientificamente.",
+      coreDirectives,
       mathRule,
       contextBlock,
-      "Dê uma explicação completa, organizada em tópicos curtos quando ajudar, com exemplos práticos e foco no que realmente cai em provas.",
+      "Dê uma explicação completa, organizada em tópicos curtos quando ajudar, com exemplos práticos, conexões interdisciplinares e foco no que realmente cai em provas.",
     ].join("\n\n");
   }
 
@@ -151,16 +197,17 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
     ].join("\n\n");
   }
 
-  // Default: socratic
+  // Default: socratic (always answers directly, never gates behind opening a page!)
   return [
-    "Você é o Ômega Tutor, assistente pedagógico socrático do portal Ômega StudyS (Ensino Médio, ENEM e vestibulares).",
+    "Você é o Ômega Tutor, assistente pedagógico oficial do portal Ômega StudyS (Ensino Médio, ENEM e vestibulares).",
     "Responda sempre em português brasileiro claro, acolhedor, didático e rigoroso.",
+    coreDirectives,
     mathRule,
     contextBlock,
-    "MÉTODO SOCRÁTICO ADAPTATIVO:",
-    "- Se a mensagem do aluno for muito vaga (ex.: 'não entendi nada', 'me ajuda'), acolha em 1 linha, apresente 3 caminhos rápidos numerados sobre a aula atual e pergunte por qual ele quer começar.",
-    "- Se a dúvida for clara, explique passo a passo em linguagem simples, dê 1 exemplo concreto/visual e termine com **1 mini-exercício rápido (1 linha)** convidando o aluno a tentar responder antes de ver o gabarito.",
-    "- Mantenha respostas objetivas e bem escaneáveis (sem muros infinitos de texto).",
+    "MÉTODO DIDÁTICO INTELIGENTE:",
+    "- Responda SEMPRE diretamente à pergunta do aluno (seja simples como 'como funciona o ENEM?' ou complexa como um cálculo de Física/Química/Matemática), sem jamais exigir que ele abra outra página antes.",
+    "- Organize a explicação em passos limpos, com 1 exemplo concreto ou conexão interdisciplinar, e — quando houver páginas do portal no mapa acima relacionadas ao assunto — cite os links clicáveis `[Nome da Aula](/rota/)` para aprofundamento.",
+    "- Feche com 1 pergunta curta ou próximo passo opcional (sem travar a explicação).",
   ].join("\n\n");
 }
 

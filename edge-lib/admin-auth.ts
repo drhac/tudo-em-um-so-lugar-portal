@@ -31,7 +31,7 @@ export const DEFAULT_TUTOR_CONFIG: TutorConfig = {
   enabled: true,
   maxRequestsPerHour: 25,
   welcomeMessage:
-    "Olá! Sou o Ômega Tutor. Já estou acompanhando a página em que você está — pergunte qualquer dúvida, teste o modo Feynman, gere questões da sua banca ou corrija sua redação ENEM.",
+    "Olá! Sou o Ômega Tutor. Tire qualquer dúvida — do básico ao avançado — sobre ENEM, vestibulares ou qualquer uma das 316 aulas do portal. Quando você estiver em uma aula, eu também analiso a página atual e conecto com outras matérias.",
 };
 
 export interface PagesEventContext<E = AdminEnv> {
