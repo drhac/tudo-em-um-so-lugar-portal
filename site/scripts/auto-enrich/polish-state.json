@@ -3095,9 +3095,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T14:56:17.102Z"
+    },
+    "physics-content/optica-geometrica": {
+      "subject": "Física",
+      "slug": "optica-geometrica",
+      "deckKey": "naturezas/fisica/optica-geometrica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 291,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T15:10:17.075Z"
+    },
+    "philosophy-content/escola-de-frankfurt": {
+      "subject": "Filosofia",
+      "slug": "escola-de-frankfurt",
+      "deckKey": "humanas/filosofia/escola-de-frankfurt",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 283,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T15:09:48.720Z"
     }
   },
-  "lastRunAt": "2026-12-08T14:56:17.102Z",
+  "lastRunAt": "2026-12-08T15:09:48.720Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

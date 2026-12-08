@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:56:17.102Z",
+  "updatedAt": "2026-12-08T15:09:48.720Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -15130,6 +15130,124 @@
           "front": "Qual a diferença entre Popper e Kuhn sobre o progresso científico?",
           "back": "Popper vê progresso por falsificações e conjecturas; Kuhn vê revoluções de paradigma e ciência normal entre crises.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/fisica/optica-geometrica": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "optica-geometrica",
+      "updatedAt": "2026-12-08T15:10:17.075Z",
+      "cards": [
+        {
+          "front": "Na reflexão especular, como se relacionam os ângulos de incidência e reflexão e em relação a quê são medidos?",
+          "back": "São iguais e medidos em relação à normal da superfície refletora no ponto de incidência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a condição necessária para ocorrer reflexão interna total e qual a fórmula do ângulo crítico?",
+          "back": "Luz deve passar de meio de maior índice para menor (n1 > n2) e ângulo de incidência deve ser maior que o ângulo crítico, dado por sen θc = n2/n1.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que permanece constante e o que muda quando a luz refrata de um meio para outro?",
+          "back": "A frequência permanece constante; a velocidade e o comprimento de onda mudam, enquanto o índice de refração n = c/v caracteriza o meio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a equação conjugada de Gauss para espelhos e lentes esféricas na aproximação paraxial?",
+          "back": "1/f = 1/p + 1/p', onde f é distância focal, p distância objeto-espelho/lente e p' distância imagem-espelho/lente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Que tipo de imagem um espelho convexo forma de um objeto real e para que é comumente usado?",
+          "back": "Sempre forma imagem virtual, direita e reduzida; usado em espelhos retrovisores por ampliar o campo de visão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o vício de refração corrigido com lente divergente e onde se forma a imagem em relação à retina?",
+          "back": "Miopia; a imagem se forma antes da retina (diante dela), e a lente divergente afasta o foco para a retina.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a potência de uma lente em dioptrias e qual lente corrige hipermetropia?",
+          "back": "Potência D = 1/f (f em metros). Hipermetropia é corrigida com lente convergente (positiva).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a óptica geométrica não explica difração e interferência?",
+          "back": "Trata a luz como raios em linha reta e ignora o caráter ondulatório, essencial para fenômenos com aberturas ou obstáculos comparáveis ao comprimento de onda.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a imagem formada por espelho plano em relação ao objeto?",
+          "back": "Virtual, direita, do mesmo tamanho e simétrica, com distância da imagem ao espelho igual à distância do objeto ao espelho.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na aproximação paraxial, como se aproximam sen θ e tan θ e qual é a consequência para a lei de Snell?",
+          "back": "sen θ ≈ θ e tan θ ≈ θ (radianos); a lei de Snell se lineariza para n1 θ1 = n2 θ2, válida apenas para raios próximos ao eixo óptico.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/filosofia/escola-de-frankfurt": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "escola-de-frankfurt",
+      "updatedAt": "2026-12-08T15:09:48.720Z",
+      "cards": [
+        {
+          "front": "Qual a tese central de Dialética do Esclarecimento de Horkheimer e Adorno sobre a relação entre esclarecimento e mito?",
+          "back": "O esclarecimento, ao buscar dominar a natureza pelo conhecimento, regressa ao mito ao reduzir o real ao mensurável e controlável, reproduzindo estruturas de dominação sobre homens e natureza.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que distingue a razão instrumental da razão objetiva segundo Horkheimer em Eclipse da razão?",
+          "back": "A razão objetiva discute fins e valores, enquanto a razão instrumental calcula meios eficientes para fins dados, sem questionar os próprios fins.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a crítica da Escola de Frankfurt à indústria cultural segundo Adorno e Horkheimer?",
+          "back": "Produção cultural padronizada sob lógica mercantil reduz a experiência a consumo previsível, adapta desejos à ordem existente e integra indivíduos ao capitalismo tardio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a posição de Walter Benjamin sobre a reprodução técnica da arte em contraste com Adorno e Horkheimer?",
+          "back": "Benjamin vê na reprodução técnica possibilidade de ampliar acesso à arte e usos políticos, enquanto Adorno e Horkheimer enfatizam padronização e dominação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a principal contribuição de Jürgen Habermas à segunda geração da Escola de Frankfurt?",
+          "back": "Teoria da ação comunicativa, diferenciando ação estratégica instrumental de ação comunicativa orientada ao entendimento e consenso.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Habermas entende por colonização do mundo da vida?",
+          "back": "Intrusão de meios de poder e dinheiro do sistema administrativo e econômico nas esferas de interação comunicativa e vida cotidiana.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a função da esfera pública burguesa segundo Habermas e como ela se transforma?",
+          "back": "Espaço de debate racional entre cidadãos privados; se decompõe na sociedade de massa pela influência dos meios de comunicação e do Estado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a tese de Herbert Marcuse sobre a sociedade pós-industrial e a nova esquerda?",
+          "back": "A sociedade avançada cria necessidades falsas que integram indivíduos ao sistema; a dimensão estética e grupos marginais podem gerar resistência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum em vestibulares sobre indústria cultural?",
+          "back": "A crítica não afirma que todo produto cultural é idêntico nem que o público é passivo, mas aponta padronização de fórmulas e adaptação de desejos ao lucro.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre teoria tradicional e teoria crítica segundo Horkheimer?",
+          "back": "Teoria tradicional descreve fatos como objeto externo; teoria crítica examina como pesquisador e instituições estão implicados nas relações sociais e busca transformação emancipatória.",
+          "tag": "Conceito"
         }
       ]
     }
