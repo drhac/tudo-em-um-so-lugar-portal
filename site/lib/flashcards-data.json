@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:25:13.442Z",
+  "updatedAt": "2026-12-08T12:39:20.811Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13949,6 +13949,124 @@
         {
           "front": "Qual a relação entre Platão e o racionalismo ocidental?",
           "back": "Estabelece o primeiro fundamento sistemático ao afirmar que o conhecimento verdadeiro provém da contemplação das Ideias eternas e imutáveis pelo intelecto, não da experiência sensível instável.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/fisica/estatica-e-hidrostatica": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "estatica-e-hidrostatica",
+      "updatedAt": "2026-12-08T12:40:35.121Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre pressão absoluta e pressão manométrica e qual deve ser usada na lei dos gases ideais?",
+          "back": "Pressão absoluta é medida em relação ao vácuo perfeito. Pressão manométrica é a diferença entre a pressão absoluta e a pressão atmosférica local p_man = p_abs - p_atm. Na lei dos gases ideais pV = nRT e em cálculos de forças hidrostáticas deve-se usar obrigatoriamente a pressão absoluta, pois a manométrica pode ser negativa ou nula e introduz erro sistemático.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a condição de equilíbrio estático de um corpo rígido em três dimensões e quantas equações independentes são necessárias?",
+          "back": "Em três dimensões, o corpo rígido em equilíbrio estático exige seis condições independentes: três equações para a resultante de forças nulas ΣFx = ΣFy = ΣFz = 0 e três para a resultante de momentos nulos Στx = Στy = Στz = 0. Em problemas planos reduzem-se a três equações: duas de força e uma de torque.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula da Lei de Stevin e o que representa cada termo?",
+          "back": "p = p0 + ρgh, onde p é a pressão absoluta a profundidade h, p0 é a pressão na superfície livre, ρ é a densidade do fluido, g é a gravidade local e h é a profundidade. O termo ρgh é a pressão manométrica devida à coluna de fluido acima do ponto. A pressão diminui linearmente com a altura: dp/dz = -ρg.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o centro de pressão de uma superfície plana submersa não coincide com o centroide da área?",
+          "back": "A pressão hidrostática aumenta linearmente com a profundidade, então as camadas mais profundas exercem maior pressão. Como resultado, a força resultante é aplicada abaixo do centroide geometrico. O centro de pressão é o ponto de aplicação da força resultante e depende da distribuição de pressão, não apenas da geometria da superfície.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a força de empuxo sobre um corpo parcialmente imerso e como determinar se ele flutua em equilíbrio estável?",
+          "back": "A força de empuxo é igual ao peso do fluido deslocado pela porção submersa do corpo: E = ρ_fluido * g * V_submerso, segundo o Princípio de Arquimedes. O corpo flutua em equilíbrio estável se a projeção vertical do centro de gravidade sobre a base de apoio estiver dentro da base; se estiver fora, tomba; se estiver sobre a borda, é neutro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula da elevação capilar de Jurin e qual o efeito do ângulo de contato sobre o sentido da menisca?",
+          "back": "h = 2γ cosθ / (ρ g r), onde γ é a tensão superficial, θ é o ângulo de contato, ρ é a densidade do líquido, g é a gravidade e r é o raio do capilar. Se θ < 90° (molhabilidade), o líquido sobe e a menisca é côncava. Se θ > 90° (não molhabilidade), o líquido desce e a menisca é convexa, como o mercúrio no vidro.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre tensão superficial e tensão interfacial e como a molhabilidade se relaciona com o ângulo de contato?",
+          "back": "Tensão superficial atua na interface líquido-gás; tensão interfacial atua entre duas fases imiscíveis, como líquido-líquido. A molhabilidade é determinada pelo ângulo de contato θ: θ < 90° indica boa molhabilidade e espalhamento do líquido sobre o sólido; θ > 90° indica má molhabilidade e formação de gotas. θ = 0° é molhabilidade completa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum ao usar manômetros de coluna U com fluidos de densidades diferentes?",
+          "back": "A pegadinha é esquecer que a diferença de pressão depende da diferença de densidade entre os fluidos e da diferença de níveis: Δp = (ρ_mano - ρ_processo) g Δh. Em manômetros de bem ou inclinados, a leitura deve ser corrigida pela geometria e pela densidade do fluido manométrico; usar apenas a altura lida sem correção gera erro sistemático.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como decompor a força hidrostática sobre uma superfície curva submersa e qual a direção da componente vertical?",
+          "back": "A força sobre superfície curva se decompõe em componente horizontal igual à força sobre a projeção vertical da superfície e componente vertical igual ao peso do fluido imaginário acima da superfície até o nível livre. A componente vertical é para cima se houver fluido acima da superfície e para baixo se a superfície estiver abaixo de um volume de fluido ausente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a condição de estabilidade de um corpo apoiado com base de apoio limitada e o que acontece se o centro de gravidade projetar fora da base?",
+          "back": "O equilíbrio é estável se a projeção vertical do centro de gravidade estiver dentro da base de apoio, neutro se estiver sobre a borda e instável se estiver fora da base. Nessa última situação, qualquer pequeno deslocamento gera um momento que tende a aumentar o deslocamento, fazendo o corpo tombar.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/filosofia/pre-socraticos": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "pre-socraticos",
+      "updatedAt": "2026-12-08T12:39:20.811Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre fragmento DK B e testemunho DK A na edição de Diels-Kranz?",
+          "back": "Fragmento DK B é citação direta ou quase direta do autor pré-socrático; testemunho DK A é relato posterior sobre o pensador, não transcrição neutra de sua obra.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que não é correto chamar os pré-socráticos de cientistas modernos?",
+          "back": "Porque as fronteiras e instituições da ciência atual ainda não existiam; reconhece-se investigação natural racional sem projetar categorias posteriores.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o ápeiron de Anaximandro e o que acontece com os contrários segundo ele?",
+          "back": "O ápeiron é o ilimitado ou indeterminado, eterno e imortal, do qual os contrários emergem e ao qual retornam por necessidade e justiça.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o arque de Tales e como Anaxímenes explica as transformações do ar?",
+          "back": "Tales apontou a água; Anaxímenes elegeu o ar, compreendido por rarificação e condensação.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o princípio dos pitagóricos e qual crença religiosa eles defendiam?",
+          "back": "O princípio é o número, entendido como essência estrutural da realidade e da harmonia cósmica; defendiam a transmigração da alma.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o arque de Heráclito e o que o logos representa em sua filosofia?",
+          "back": "O arque é o fogo; o logos é a lei racional comum que rege as transformações e a unidade dos contrários.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Parmênides rejeita na via da verdade e o que é o não-ser para ele?",
+          "back": "Rejeita pensar o não-ser como algo; o não-ser não pode ser pensado nem nomeado, pois só o ser é.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quem foi Teofrasto e qual foi sua contribuição para o estudo dos pré-socráticos?",
+          "back": "Discípulo de Aristóteles, realizou a primeira sistematização histórica da filosofia grega anterior a Sócrates, criando o gênero da doxografia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que Aristóteles não é uma fonte neutra sobre os pré-socráticos?",
+          "back": "Porque reconstrói os predecessores segundo seu esquema de causas materiais, podendo impor categorias aristotélicas a pensadores anteriores.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a relação entre os pluralistas e a explicação da mudança?",
+          "back": "Os pluralistas preservam componentes e explicam as mudanças por combinação e separação desses elementos, evitando o monismo absoluto.",
           "tag": "Conceito"
         }
       ]

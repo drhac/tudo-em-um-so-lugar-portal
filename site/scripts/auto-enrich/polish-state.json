@@ -2855,9 +2855,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T12:25:13.442Z"
+    },
+    "physics-content/estatica-e-hidrostatica": {
+      "subject": "Física",
+      "slug": "estatica-e-hidrostatica",
+      "deckKey": "naturezas/fisica/estatica-e-hidrostatica",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 509,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T12:40:35.121Z"
+    },
+    "philosophy-content/pre-socraticos": {
+      "subject": "Filosofia",
+      "slug": "pre-socraticos",
+      "deckKey": "humanas/filosofia/pre-socraticos",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": -1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T12:39:20.811Z"
     }
   },
-  "lastRunAt": "2026-12-08T12:25:13.442Z",
+  "lastRunAt": "2026-12-08T12:39:20.811Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
