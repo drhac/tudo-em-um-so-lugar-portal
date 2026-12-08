@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:25:24.651Z",
+  "updatedAt": "2026-12-08T00:40:00.908Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -8325,6 +8325,124 @@
         {
           "front": "Quais são os três pontos que definem a reta de Euler em um triângulo não equilátero?",
           "back": "Ortocentro H, centróide G e circuncentro O são colineares e definem a reta de Euler. O centróide divide o segmento OH na razão OG:GH = 1:2. No triângulo equilátero, esses pontos coincidem e a reta não é unicamente definida. O ponto médio de OH é o centro do círculo de nove pontos.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/primeiro-reinado": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "primeiro-reinado",
+      "updatedAt": "2026-12-08T00:40:10.344Z",
+      "cards": [
+        {
+          "front": "Qual foi o caráter jurídico da Constituição de 1824 e como o Poder Moderador se inseria nesse modelo?",
+          "back": "Constituição outorgada pelo imperador, não fruto de pacto com a Constituinte dissolvida. O Poder Moderador, exercido pelo imperador, ficava acima dos três poderes tradicionais, permitindo nomear senadores, convocar e dissolver a Câmara e intervir na política, garantindo harmonia e estabilidade ao regime.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o voto indireto e censitário de 1824 excluía a maioria da população da cidadania política?",
+          "back": "Restringia o voto a homens com renda mínima, excluindo mulheres, pessoas escravizadas e pobres. O voto indireto ocorria em duas etapas: eleitores escolhiam delegados, que então votavam nos representantes, afastando ainda mais a participação popular direta.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais foram as causas e o desfecho da Confederação do Equador (1824)?",
+          "back": "Movimento republicano e federativo em Pernambuco contra o centralismo imperial. Foi reprimido pelas tropas de D. Pedro I, com execução de líderes como Frei Caneca, demonstrando a intolerância do governo a oposições regionais.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual cláusula financeira do Tratado de 1825 com Portugal gerou grande impacto sobre a soberania econômica do Brasil?",
+          "back": "O Brasil se comprometeu a pagar indenização de dois milhões de libras esterlinas a Portugal, em parcelas, como compensação pelas propriedades portuguesas no país, onerando as finanças imperiais e reforçando a dependência externa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o papel da Inglaterra no reconhecimento da independência brasileira e nos tratados comerciais?",
+          "back": "A Grã-Bretanha mediou o reconhecimento português em 1825 e negociou tratados de navegação e comércio que garantiram privilégios comerciais britânicos, favorecendo suas manufaturas e restringindo a autonomia tarifária do Brasil.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como o Banco do Brasil atuou na emissão de papel-moeda durante o Primeiro Reinado?",
+          "back": "Funcionou como banco de emissão e do Estado, emitindo papel-moeda para financiar despesas públicas e dívidas, o que contribuiu para a expansão monetária e pressões inflacionárias em um contexto de escassez de espécie metálica.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual era a composição e a competência do Supremo Tribunal de Justiça na Constituição de 1824?",
+          "back": "Tribunal superior do Império, composto por juízes nomeados pelo imperador, com jurisdição em causas de alta relevância, crimes de ministros e recursos das Relações, atuando como instância máxima do Judiciário imperial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a guerra da Cisplatina (1825-1828) enfraqueceu politicamente D. Pedro I?",
+          "back": "Guerra cara e mal-sucedida contra as Províncias Unidas do Rio da Prata, que terminou com a perda da Cisplatina (atual Uruguai), gerando desgaste financeiro, críticas na Câmara e perda de prestígio do imperador.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o impacto da abdicação de 7 de abril de 1831 sobre a sucessão imperial?",
+          "back": "D. Pedro I abdicou em favor do filho Pedro II, de cinco anos, impossibilitado de governar. A Constituição exigiu regência, iniciando o Período Regencial (1831-1840) até a maioridade do novo imperador.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual era a principal base da acumulação capitalista e das receitas fiscais no Primeiro Reinado?",
+          "back": "O trabalho escravo sustentava a produção de açúcar no Nordeste e café no Vale do Paraíba, principais fontes de riqueza e arrecadação, vinculando o desenvolvimento fiscal imperial diretamente à escravidão.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/semelhanca-e-teorema-de-tales": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "semelhanca-e-teorema-de-tales",
+      "updatedAt": "2026-12-08T00:40:00.908Z",
+      "cards": [
+        {
+          "front": "Em triângulos semelhantes com fator de escala k, como variam perímetro e área?",
+          "back": "O perímetro escala por k e a área escala por k². Se k=2, perímetro dobra e área quadruplica.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os únicos critérios válidos para provar semelhança de triângulos?",
+          "back": "AA, LAL com ângulo compreendido igual e LLL. SSA não garante semelhança nem razões proporcionais sem o ângulo incluído.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Uma reta paralela a um lado de um triângulo corta os outros dois lados. O que o Teorema de Tales garante?",
+          "back": "Os segmentos determinados nos lados são proporcionais e o triângulo formado é semelhante ao original. A recíproca também vale.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em homotetia de centro O e razão k, qual a relação vetorial entre OP e OP'?",
+          "back": "O vetor OP' é igual a k vezes o vetor OP. Se k negativo, P e P' ficam em lados opostos de O.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Se k=-1 em uma homotetia, que transformação ocorre?",
+          "back": "Ocorre reflexão pontual em O, também chamada simetria central. Cada ponto é enviado ao seu simétrico em relação a O.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Em um tetraedro ABCD, um plano paralelo à face ABC corta DA, DB e DC em E, F e G. Que proporção vale?",
+          "back": "DE/DA = DF/DB = DG/DC. Os triângulos EFG e ABC são homotéticos, logo semelhantes.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o erro comum ao montar proporções em triângulos semelhantes?",
+          "back": "Não estabelecer a correspondência dos vértices antes de igualar razões. Lados homólogos devem respeitar a ordem dos vértices correspondentes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Duas figuras têm ângulos correspondentes iguais, mas lados não proporcionais. Elas são semelhantes?",
+          "back": "Não. Semelhança exige ângulos correspondentes iguais E lados correspondentes proporcionais simultaneamente.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Na composição de duas homotetias com razões k1 e k2, quando a resultante é uma translação?",
+          "back": "Quando k1⋅k2=1 e os centros são distintos. Se k1⋅k2≠1, a resultante é outra homotetia.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é razão dupla na projeção cônica e por que é relevante?",
+          "back": "É uma razão de razões de quatro pontos colineares invariante sob projeção central. Usada em geometria descritiva e perspectividade.",
           "tag": "Conceito"
         }
       ]

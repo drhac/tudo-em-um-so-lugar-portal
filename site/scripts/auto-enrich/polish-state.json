@@ -1703,9 +1703,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T00:25:24.651Z"
+    },
+    "history-content/primeiro-reinado": {
+      "subject": "História",
+      "slug": "primeiro-reinado",
+      "deckKey": "humanas/historia/primeiro-reinado",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 865,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T00:40:10.344Z"
+    },
+    "geometry-content/semelhanca-e-teorema-de-tales": {
+      "subject": "Geometria",
+      "slug": "semelhanca-e-teorema-de-tales",
+      "deckKey": "exatas/geometria/semelhanca-e-teorema-de-tales",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 259,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T00:40:00.908Z"
     }
   },
-  "lastRunAt": "2026-12-08T00:25:24.651Z",
+  "lastRunAt": "2026-12-08T00:40:00.908Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
