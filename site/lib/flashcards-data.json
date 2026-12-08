@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:10:11.677Z",
+  "updatedAt": "2026-12-08T00:25:24.651Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -8207,6 +8207,124 @@
         {
           "front": "O que são transformações afins e como diferem das lineares?",
           "back": "Transformações afins são compostas por uma transformação linear seguida de uma translação: T(x) = Ax + b. Diferem das lineares porque não preservam necessariamente a origem, podendo deslocar objetos no espaço.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/primeira-guerra-mundial": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "primeira-guerra-mundial",
+      "updatedAt": "2026-12-08T00:25:19.493Z",
+      "cards": [
+        {
+          "front": "Qual foi o estopim e qual a causa estrutural da Primeira Guerra Mundial segundo a aula?",
+          "back": "O estopim foi o assassinato do arquiduque Francisco Ferdinando em Sarajevo em 28 de junho de 1914. As causas estruturais foram nacionalismo, imperialismo, corrida armamentista e o sistema de alianças, que transformaram uma crise local em guerra global.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a Itália declarou neutralidade em 1914 apesar de pertencer à Tríplice Aliança?",
+          "back": "A Tríplice Aliança era um pacto defensivo. Como a Áustria-Hungria tomou a iniciativa ofensiva contra a Sérvia, a Itália alegou que o acordo não a obrigava a entrar na guerra ao lado dos aliados.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o papel do Acordo Sykes-Picot na Primeira Guerra Mundial?",
+          "back": "Acordo secreto de 1916 entre Reino Unido e França para dividir os territórios do Império Otomano em esferas de influência após a guerra, revelando a partilha territorial negociada fora do conhecimento público.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais tratados de paz encerraram a Primeira Guerra Mundial e quais impérios foram dissolvidos?",
+          "back": "Versalhes com a Alemanha, Saint-Germain com a Áustria, Trianon com a Hungria, Neuilly com a Bulgária e Sèvres com o Império Otomano. Foram dissolvidos os impérios alemão, austro-húngaro, otomano e russo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que os Estados Unidos não aderiram à Liga das Nações?",
+          "back": "O Senado dos Estados Unidos rejeitou a adesão, temendo perder soberania e ser envolvido automaticamente em conflitos estrangeiros, enfraquecendo a organização desde sua criação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o impacto da Revolução Russa de 1917 no conflito?",
+          "back": "A Rússia saiu da guerra após as revoluções de 1917 e assinou o Tratado de Brest-Litovsk com a Alemanha em 1918, encerrando a frente oriental e permitindo o deslocamento de tropas alemãs para o oeste.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracterizou a guerra total na Primeira Guerra Mundial?",
+          "back": "Mobilização de toda a população e economia para o esforço de guerra, incluindo censura, propaganda, controle da produção, participação de mulheres na indústria e exploração de recursos coloniais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a participação do Brasil na Primeira Guerra Mundial?",
+          "back": "O Brasil declarou guerra à Alemanha em 1917 após ataques de submarinos a navios mercantes brasileiros, enviou uma divisão naval para patrulhar o Atlântico e participou da Conferência de Paz de Versalhes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o destino das colônias alemãs e dos territórios otomanos após a guerra?",
+          "back": "Não se tornaram independentes imediatamente, mas passaram a ser mandatos administrados por potências vencedoras sob supervisão da Liga das Nações, especialmente no Oriente Médio e na África.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi a cláusula mais controversa do Tratado de Versalhes e sua consequência política?",
+          "back": "A cláusula de responsabilidade pela guerra (Artigo 231) imputou à Alemanha a culpa exclusiva pelo conflito, gerando ressentimento nacionalista explorado posteriormente por movimentos extremistas.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/geometria/triangulos": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "triangulos",
+      "updatedAt": "2026-12-08T00:25:24.651Z",
+      "cards": [
+        {
+          "front": "Quais são as condições necessárias e suficientes para três segmentos de comprimentos a, b e c formarem um triângulo não degenerado?",
+          "back": "A soma de quaisquer dois lados deve ser estritamente maior que o terceiro lado. Para três segmentos, basta verificar se a soma dos dois menores supera o maior. Se a igualdade ocorre, os vértices são colineares e o triângulo degenera em um segmento com área nula.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a relação entre um ângulo externo de um triângulo e seus ângulos internos não adjacentes?",
+          "back": "O ângulo externo mede a soma dos dois ângulos internos não adjacentes a ele. Se α e β são os internos não adjacentes, então δ_ext = α + β. Essa propriedade decorre da soma dos ângulos internos ser 180° e do ângulo externo ser suplementar ao interno adjacente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em um triângulo retângulo 30°-60°-90°, qual é a razão entre os comprimentos dos lados?",
+          "back": "Os lados estão na razão 1 : √3 : 2, sendo o cateto menor oposto ao ângulo de 30°, o cateto maior oposto ao ângulo de 60° e a hipotenusa oposta ao ângulo reto. Essa razão é frequentemente cobrada em questões de vestibular sem necessidade de trigonometria.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula do teorema de Stewart para uma ceviana AD de comprimento d dividindo o lado a em segmentos m e n?",
+          "back": "b²m + c²n = a(d² + mn), onde a = BC, b = CA, c = AB, m = BD adjacente a c, n = DC adjacente a b, e a = m + n. O erro comum é trocar a adjacência de m e n com os lados b e c.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o caso especial do teorema de Stewart quando a ceviana é uma mediana?",
+          "back": "Teorema de Apolônio: b² + c² = 2(d² + (a/2)²), onde d é o comprimento da mediana relativa ao lado a. Equivalentemente, a soma dos quadrados de dois lados é igual ao dobro do quadrado da mediana mais o dobro do quadrado da metade do terceiro lado.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula de Euler que relaciona a distância entre o incentro I e o circuncentro O com os raios R e r?",
+          "back": "OI² = R(R - 2r), onde R é o raio circunscrito e r é o raio inscrito. A desigualdade de Euler R ≥ 2r decorre diretamente, com igualdade apenas no triângulo equilátero. Esse resultado é frequente em provas de FUVEST e ITA.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é o círculo de nove pontos e qual é seu raio em relação ao raio circunscrito R?",
+          "back": "Passa pelos pontos médios dos lados, pelos pés das alturas e pelos pontos médios entre vértices e ortocentro. Seu centro N é o ponto médio de OH (reta de Euler) e seu raio é r₉ = R/2. Também é chamado de círculo de Feuerbach, de Euler, de Terquem e medioscrito.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na geometria esférica, o que pode ser dito sobre a soma dos ângulos internos de um triângulo?",
+          "back": "A soma dos ângulos internos é estritamente maior que 180° e menor que 540°. O excesso esférico E = α + β + γ - 180° é proporcional à área do triângulo pela fórmula A = R²E, com E em radianos. Não existem triângulos retângulos com dois ângulos retos na geometria euclidiana, mas existem na esférica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre a congruência LLA (lado-lado-ângulo) em triângulos?",
+          "back": "LLA não é um critério de congruência válido em geral. Dados dois lados e um ângulo não incluído, podem existir dois triângulos distintos (caso ambíguo), um triângulo ou nenhum, dependendo das medidas. Só garante congruência se o ângulo for reto ou obtuso, ou se o lado oposto ao ângulo for maior ou igual ao outro lado dado.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os três pontos que definem a reta de Euler em um triângulo não equilátero?",
+          "back": "Ortocentro H, centróide G e circuncentro O são colineares e definem a reta de Euler. O centróide divide o segmento OH na razão OG:GH = 1:2. No triângulo equilátero, esses pontos coincidem e a reta não é unicamente definida. O ponto médio de OH é o centro do círculo de nove pontos.",
           "tag": "Conceito"
         }
       ]

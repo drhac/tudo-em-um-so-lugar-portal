@@ -1679,9 +1679,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T00:10:11.677Z"
+    },
+    "history-content/primeira-guerra-mundial": {
+      "subject": "História",
+      "slug": "primeira-guerra-mundial",
+      "deckKey": "humanas/historia/primeira-guerra-mundial",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 406,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T00:25:19.493Z"
+    },
+    "geometry-content/triangulos": {
+      "subject": "Geometria",
+      "slug": "triangulos",
+      "deckKey": "exatas/geometria/triangulos",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 213,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T00:25:24.651Z"
     }
   },
-  "lastRunAt": "2026-12-08T00:10:11.677Z",
+  "lastRunAt": "2026-12-08T00:25:24.651Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
