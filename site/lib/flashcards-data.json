@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:09:48.720Z",
+  "updatedAt": "2026-12-08T15:25:02.600Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -15248,6 +15248,124 @@
           "front": "Qual a diferença entre teoria tradicional e teoria crítica segundo Horkheimer?",
           "back": "Teoria tradicional descreve fatos como objeto externo; teoria crítica examina como pesquisador e instituições estão implicados nas relações sociais e busca transformação emancipatória.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/fisica/termometria-e-calor": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "termometria-e-calor",
+      "updatedAt": "2026-12-08T15:25:41.919Z",
+      "cards": [
+        {
+          "front": "Qual a relação entre temperatura absoluta e energia cinética translacional média de partículas de um gás ideal?",
+          "back": "A temperatura absoluta é diretamente proporcional à energia cinética translacional média das partículas, não à energia de cada partícula individualmente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula para converter temperatura Celsius em Kelvin e qual o valor exato da constante de Boltzmann fixado pelo SI desde 2019?",
+          "back": "T(K) = t_C + 273,15. A constante de Boltzmann é k = 1,380649 × 10⁻²³ J K⁻¹, valor exato desde a redefinição do kelvin em 20 de maio de 2019.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual termômetro serve de referência para definição da escala Kelvin e por que gases reais se aproximam do ideal nesse contexto?",
+          "back": "O termômetro de gás a volume constante é referência para a escala Kelvin, pois gases reais se aproximam do comportamento ideal em baixas pressões e altas temperaturas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a anomalia da água na dilatação térmica e em que intervalo de temperatura ela ocorre?",
+          "back": "A água se expande ao resfriar de 4 °C a 0 °C, ou seja, dilatação anômala negativa nesse intervalo, com densidade máxima a 4 °C.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença fundamental entre calor sensível e calor latente durante uma mudança de fase?",
+          "back": "Calor sensível varia a temperatura sem mudança de fase; calor latente promove mudança de fase sem variação de temperatura.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula da lei de Stefan-Boltzmann para potência radiante de um corpo negro e o que cada símbolo representa?",
+          "back": "P = σA T⁴, onde σ é a constante de Stefan-Boltzmann, A a área emissora e T a temperatura absoluta em kelvin.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a lei que relaciona o comprimento de onda de emissão máxima de um corpo negro com sua temperatura absoluta?",
+          "back": "A lei de deslocamento de Wien: λ_max T = constante, ou seja, o comprimento de onda do pico de emissão é inversamente proporcional à temperatura absoluta.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o efeito físico explorado pelo termopar e o que mede a diferença de potencial gerada?",
+          "back": "O termopar utiliza o efeito Seebeck; a diferença de potencial é proporcional à diferença de temperatura entre as duas junções de metais distintos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum ao comparar energia térmica total de dois corpos apenas pelas temperaturas lidas no termômetro?",
+          "back": "Temperatura não mede energia térmica total; um lago morno pode conter mais energia que uma xícara quente devido à massa e ao material envolvidos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza temperatura negativa em sistemas estatísticos e em que tipo de população ocorre?",
+          "back": "Temperatura negativa ocorre em sistemas com população invertida, onde estados de maior energia são mais ocupados que os de menor energia, violando a distribuição de Boltzmann comum.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/filosofia/empirismo": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "empirismo",
+      "updatedAt": "2026-12-08T15:25:02.600Z",
+      "cards": [
+        {
+          "front": "Qual a tese central de Locke sobre a origem das ideias e o que ela não nega?",
+          "back": "Toda ideia provém da sensação ou da reflexão, rejeitando ideias inatas. Não nega capacidades mentais como comparar, combinar e abstrair, apenas afirma que a mente começa sem conteúdos prévios.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre impressões e ideias segundo Hume?",
+          "back": "Impressões são percepções vivas e fortes, como sensações; ideias são cópias menos vívidas das impressões, usadas no pensamento e na memória.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são qualidades primárias e secundárias em Locke? Dê exemplo de cada uma.",
+          "back": "Primárias estão nos objetos: extensão, figura, movimento, número, solidez. Secundárias são ideias produzidas em nós: cores, sons, sabores, cheiros, texturas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que Hume considera a conexão causal necessária problemática?",
+          "back": "Observamos apenas contiguidade, prioridade temporal e conjunção constante entre eventos, nunca uma necessidade visível que ligue causa a efeito.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o problema da indução segundo Hume e como ele explica a expectativa causal?",
+          "back": "Não há dedução lógica que garante a regularidade futura da natureza. A expectativa causal nasce do costume formado pela repetição de conjunções constantes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o princípio de verificação do Círculo de Viena e o que ele rejeita?",
+          "back": "Uma proposição é significativa somente se for verificável empiricamente ou analiticamente verdadeira. Rejeita proposições metafísicas como sem sentido.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a crítica de Popper ao inductivismo e ao verificacionismo lógico?",
+          "back": "Propõe o falsificacionismo: teorias científicas não são verificadas, mas submetidas a testes severos; são científicas se forem refutáveis e sobrevivem a tentativas de falsificação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a tese do holismo do significado de Quine e sua consequência epistemológica?",
+          "back": "Nenhuma proposição é testada isoladamente; teorias inteiras formam uma rede enfrentando o tribunal da experiência. Rejeita a distinção analítico-sintético.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre experiência simples e experiência articulada no contexto histórico do empirismo?",
+          "back": "Experiência simples é o registro direto de sensações; experiência articulada organiza esses registros por memória, associação e raciocínio, permitindo inferências e generalizações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre a falácia do jogador em relação à indução?",
+          "back": "Acreditar que, após quatro caras seguidas, a próxima moeda deve ser coroa para compensar. Lançamentos independentes não têm memória; o passado não altera a probabilidade do próximo evento.",
+          "tag": "Pegadinha"
         }
       ]
     }

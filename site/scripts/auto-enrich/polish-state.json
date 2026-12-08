@@ -3119,9 +3119,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T15:09:48.720Z"
+    },
+    "physics-content/termometria-e-calor": {
+      "subject": "Física",
+      "slug": "termometria-e-calor",
+      "deckKey": "naturezas/fisica/termometria-e-calor",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 18,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T15:25:41.919Z"
+    },
+    "philosophy-content/empirismo": {
+      "subject": "Filosofia",
+      "slug": "empirismo",
+      "deckKey": "humanas/filosofia/empirismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 187,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T15:25:02.600Z"
     }
   },
-  "lastRunAt": "2026-12-08T15:09:48.720Z",
+  "lastRunAt": "2026-12-08T15:25:02.600Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

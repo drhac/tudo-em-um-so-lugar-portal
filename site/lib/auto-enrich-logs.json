@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T15:09:48.720Z",
+  "lastRunAt": "2026-12-08T15:25:02.600Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12918,6 +12918,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T15:09:48.720Z"
+    },
+    {
+      "id": "physics-content/termometria-e-calor-p3-2026-12-08T15:25:41.919Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "termometria-e-calor",
+      "href": "/naturezas/fisica/termometria-e-calor/",
+      "beforeChars": 49849,
+      "addedChars": 18,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T15:25:41.919Z"
+    },
+    {
+      "id": "philosophy-content/empirismo-p3-2026-12-08T15:25:02.600Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "empirismo",
+      "href": "/humanas/filosofia/empirismo/",
+      "beforeChars": 50771,
+      "addedChars": 187,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T15:25:02.600Z"
     }
   ]
 }
