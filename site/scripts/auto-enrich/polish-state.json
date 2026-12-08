@@ -3143,9 +3143,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T15:25:02.600Z"
+    },
+    "physics-content/trabalho-e-energia": {
+      "subject": "Física",
+      "slug": "trabalho-e-energia",
+      "deckKey": "naturezas/fisica/trabalho-e-energia",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T15:40:22.756Z"
+    },
+    "philosophy-content/aristoteles": {
+      "subject": "Filosofia",
+      "slug": "aristoteles",
+      "deckKey": "humanas/filosofia/aristoteles",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T15:39:30.716Z"
     }
   },
-  "lastRunAt": "2026-12-08T15:25:02.600Z",
+  "lastRunAt": "2026-12-08T15:39:30.716Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

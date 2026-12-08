@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T15:25:02.600Z",
+  "lastRunAt": "2026-12-08T15:39:30.716Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12952,6 +12952,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T15:25:02.600Z"
+    },
+    {
+      "id": "physics-content/trabalho-e-energia-p3-2026-12-08T15:40:22.756Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "trabalho-e-energia",
+      "href": "/naturezas/fisica/trabalho-e-energia/",
+      "beforeChars": 37027,
+      "addedChars": 0,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T15:40:22.756Z"
+    },
+    {
+      "id": "philosophy-content/aristoteles-p3-2026-12-08T15:39:30.716Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "aristoteles",
+      "href": "/humanas/filosofia/aristoteles/",
+      "beforeChars": 45166,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T15:39:30.716Z"
     }
   ]
 }

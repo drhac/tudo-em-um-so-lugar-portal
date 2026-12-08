@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:25:02.600Z",
+  "updatedAt": "2026-12-08T15:39:30.716Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -15366,6 +15366,124 @@
           "front": "Qual é a pegadinha comum sobre a falácia do jogador em relação à indução?",
           "back": "Acreditar que, após quatro caras seguidas, a próxima moeda deve ser coroa para compensar. Lançamentos independentes não têm memória; o passado não altera a probabilidade do próximo evento.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/fisica/trabalho-e-energia": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "trabalho-e-energia",
+      "updatedAt": "2026-12-08T15:40:22.756Z",
+      "cards": [
+        {
+          "front": "Uma força de 10 N atua sobre um bloco que se desloca 5 m horizontalmente, com a força formando 60° com o deslocamento. Qual o trabalho realizado por essa força?",
+          "back": "W = F d cosθ = 10 × 5 × cos60° = 25 J. Apenas a componente da força na direção do deslocamento realiza trabalho.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Uma força centrípeta atua sobre uma partícula em movimento circular uniforme. Qual o trabalho realizado por essa força?",
+          "back": "0 J. A força centrípeta é sempre perpendicular à velocidade e ao deslocamento infinitesimal, portanto F·d·cos90° = 0.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Um bloco desloca-se horizontalmente sobre uma superfície. Quais forças realizam trabalho mecânico nulo nesse deslocamento?",
+          "back": "Peso e força normal realizam trabalho nulo, pois são perpendiculares ao deslocamento horizontal. Apenas forças com componente na direção do movimento realizam trabalho.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre o trabalho realizado por uma força conservativa e a variação de sua energia potencial associada?",
+          "back": "W_cons = -ΔU. O trabalho de uma força conservativa depende apenas das posições inicial e final e é igual ao negativo da variação da energia potencial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Um bloco é empurrado de A a B por dois caminhos diferentes sobre uma superfície com atrito. Os trabalhos do atrito são iguais?",
+          "back": "Não. O atrito é não conservativo; seu trabalho depende do caminho percorrido e sempre dissipa energia mecânica, sendo negativo e maior em módulo para trajetórias mais longas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a fórmula do teorema do trabalho e da energia para uma partícula?",
+          "back": "W_resultante = ΔE_c = ½m(v_f² - v_i²). O trabalho total realizado por todas as forças equivale à variação da energia cinética da partícula.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Para um corpo rígido em rotação em torno de eixo fixo, qual a expressão do trabalho realizado por um torque constante τ em um deslocamento angular Δθ?",
+          "back": "W = τ Δθ. O trabalho rotacional é o produto do torque pelo deslocamento angular, análogo a W = Fd na translação, com unidade em joules.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a decomposição de König para a energia cinética de um sistema de partículas?",
+          "back": "E_c = ½ M V_CM² + Σ ½ m_i v_i'². A energia cinética total se divide em translação do centro de massa mais energia cinética interna relativa ao centro de massa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Uma mola ideal é comprimida de x₁ = 0 a x₂ = 0,1 m com k = 200 N/m. Qual o trabalho necessário para essa deformação?",
+          "back": "W = ½k(x₂² - x₁²) = ½ × 200 × (0,1)² = 1 J. Esse trabalho é armazenado como energia potencial elástica.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em uma polia com momento de inércia e cabo sem escorregamento, qual a relação entre a aceleração linear do cabo e a aceleração angular da polia?",
+          "back": "a = αR. A condição de não escorregamento impõe que a aceleração linear do cabo seja igual ao produto da aceleração angular da polia por seu raio.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/filosofia/aristoteles": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "aristoteles",
+      "updatedAt": "2026-12-08T15:39:30.716Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre validade e verdade em um silogismo aristotélico?",
+          "back": "Validade garante que a conclusão segue logicamente das premissas, mas não assegura que as premissas sejam verdadeiras. Um silogismo válido com premissa falsa pode gerar conclusão falsa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Aristóteles entende por mediania na ética nicomáquea?",
+          "back": "Mediania é a virtude como disposição intermediária entre excesso e defeito, determinada pela razão e pela prudência, adequada à pessoa e à situação, não uma média aritmética fixa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a causa final de uma estátua de bronze segundo Aristóteles?",
+          "back": "A causa final é o fim ou propósito da estátua, como comemorar alguém ou algo. É a causa que explica para que a coisa existe ou foi produzida.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é hilemorfismo na metafísica aristotélica?",
+          "back": "Hilemorfismo é a doutrina de que todo ser substancial é composto de matéria (potência) e forma (ato), rejeitando a separação platônica entre mundo das ideias e mundo sensível.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a relação entre alma e corpo na antropologia de Aristóteles?",
+          "back": "A alma é a forma do corpo, ou entelequia, ou seja, a atualização da potencialidade orgânica que torna um corpo vivo. Não existe separada do corpo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a causa final na teleologia aristotélica da natureza?",
+          "back": "A causa final é o fim imanente para o qual a natureza age; todo ser tende à atualização de sua potencialidade, agindo por um propósito interno, não externo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que conhecer uma regra moral não basta para agir bem em Aristóteles?",
+          "back": "Porque a virtude é disposição formada pelo hábito e pela prática repetida, exigindo caráter educado e prudência para deliberar sobre particulares que nenhuma fórmula prevê.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a classificação das constituições na Política de Aristóteles?",
+          "back": "Aristóteles classifica constituições pelo número de governantes (um, poucos, muitos) e pelo objetivo (bem comum ou interesse próprio), gerando regimes corretos e desviados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é eudaimonia na ética aristotélica?",
+          "back": "Eudaimonia é o bem supremo humano, traduzido como felicidade, florescimento ou vida bem vivida, alcançada pelo exercício da virtude e da razão ao longo da vida.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a contribuição do tomismo à recepção de Aristóteles?",
+          "back": "O tomismo sintetizou a filosofia aristotélica com a doutrina cristã, integrando conceitos como ato e potência, causalidade e teleologia à teologia escolástica medieval.",
+          "tag": "Conceito"
         }
       ]
     }
