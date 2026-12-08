@@ -2063,9 +2063,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T04:09:51.975Z"
+    },
+    "sociology-content/desigualdade-e-estratificacao": {
+      "subject": "Sociologia",
+      "slug": "desigualdade-e-estratificacao",
+      "deckKey": "humanas/sociologia/desigualdade-e-estratificacao",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 1071,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T04:25:00.627Z"
+    },
+    "math-content/sistemas-lineares": {
+      "subject": "Matemática",
+      "slug": "sistemas-lineares",
+      "deckKey": "exatas/matematica/sistemas-lineares",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T04:25:18.100Z"
     }
   },
-  "lastRunAt": "2026-12-08T04:09:51.975Z",
+  "lastRunAt": "2026-12-08T04:25:18.100Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

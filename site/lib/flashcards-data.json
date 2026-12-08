@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:09:51.975Z",
+  "updatedAt": "2026-12-08T04:25:18.100Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10076,6 +10076,124 @@
           "front": "Três pontos não colineares determinam um plano. E três pontos colineares?",
           "back": "Não determinam um plano único; infinitos planos contêm uma mesma reta. São necessários três pontos não colineares (ou dois pontos e uma reta fora dela, etc.).",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/sociologia/desigualdade-e-estratificacao": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "desigualdade-e-estratificacao",
+      "updatedAt": "2026-12-08T04:25:00.627Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre desigualdade social e estratificação social segundo a aula?",
+          "back": "Desigualdade é a distribuição desigual de recursos e oportunidades. Estratificação é a organização hierárquica durável dessas posições, sustentada por instituições e justificativas, podendo atravessar gerações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o sistema de castas restringe praticamente totalmente a mobilidade social?",
+          "back": "Porque a posição é atribuída pelo nascimento, com casamento endogâmico, ocupação hereditária e separação ritual, como nas varnas indianas e entre os intocáveis (dalits).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a principal diferença entre sistema de estamentos e sistema de classes?",
+          "back": "Estamentos têm direitos e deveres legalmente definidos e posição herdada (Idade Média). Classes são categorias formalmente mais abertas, embora a mobilidade não seja igual para todos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na teoria do sistema-mundo de Wallerstein, qual função econômica dos países periféricos?",
+          "back": "Especialização em atividades de baixo valor agregado, como extração de matérias-primas, monoculturas de exportação e mão de obra barata, vinculadas aos centros.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que mede o coeficiente de Gini e o que indica valor próximo de 1?",
+          "back": "Mede a concentração de renda. Valor próximo de 1 indica máxima desigualdade (uma pessoa detém toda a renda); próximo de 0 indica igualdade perfeita.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os três níveis da divisão digital segundo a aula?",
+          "back": "Primeiro nível: acesso físico a equipamentos e conexão. Segundo nível: uso efetivo e habilidades digitais. Terceiro nível: benefícios reais obtidos com o uso das tecnologias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é capital digital no contexto da reprodução de desigualdades?",
+          "back": "Conjunto de habilidades, conhecimentos e recursos que permitem aproveitar vantagens das tecnologias digitais, reproduzindo desigualdades sociais existentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Kimberlé Crenshaw propõe com a teoria da interseccionalidade?",
+          "back": "Que categorias como raça, gênero e classe se entrecruzam, produzindo experiências específicas de discriminação que não podem ser analisadas de forma isolada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum em vestibulares sobre matriz de dominação de Patricia Hill Collins?",
+          "back": "Confundi-la com simples soma de opressões. A matriz mostra sistemas de dominação interligados (raça, gênero, classe) que se reforçam mutuamente, não apenas adição.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que países semiperiféricos são estratégicos na divisão internacional do trabalho?",
+          "back": "Ocupam posição intermediária, combinando atividades centrais e periféricas, atuando como buffer e reduzindo tensões diretas entre centro e periferia no sistema-mundo.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/matematica/sistemas-lineares": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "sistemas-lineares",
+      "updatedAt": "2026-12-08T04:25:18.100Z",
+      "cards": [
+        {
+          "front": "Qual a condição necessária e suficiente para um sistema linear 2x2 ter solução única pela regra de Cramer?",
+          "back": "O determinante da matriz de coeficientes Delta igual a ad menos bc deve ser diferente de zero. Se Delta for zero, o sistema e impossível ou indeterminado.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que o Teorema de Rouché-Capelli afirma sobre a compatibilidade de um sistema linear AX = B?",
+          "back": "O sistema e compatível se e somente se o posto da matriz de coeficientes A for igual ao posto da matriz aumentada [A|B]. Se postos iguais ao número de incógnitas, solução é única.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Todo sistema homogêneo AX = 0 admite solução trivial. Quando existem infinitas soluções não triviais?",
+          "back": "Quando o número de incógnitas é estritamente maior que o posto da matriz de coeficientes A, havendo variáveis livres.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Em GF(2), qual é o resultado da operação -1 e por que subtrair linhas equivale a somá-las na eliminação de Gauss?",
+          "back": "Em GF(2), -1 é congruente a 1 módulo 2, pois a característica do corpo é 2. Logo, subtrair uma linha é o mesmo que somá-la.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que indica um número de condição cond(A) igual a 10^k para um sistema linear Ax = b?",
+          "back": "Indica que até k dígitos significativos podem ser perdidos na solução devido a erros de arredondamento ou perturbações nos dados, pois cond(A) amplifica o erro relativo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula do número de condição de uma matriz não singular A em relação a uma norma matricial?",
+          "back": "cond(A) é igual ao produto da norma de A pela norma da inversa de A, ou seja, ||A|| multiplicado por ||A⁻¹||.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é a Alternativa de Fredholm para equações integrais do segundo tipo?",
+          "back": "Afirma que ou a equação homogênea admite apenas a solução trivial, garantindo solução única para a não homogênea, ou existem soluções não triviais e a não homogênea só é solúvel se o termo independente for ortogonal às soluções do adjunto homogêneo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o objetivo do pivoteamento parcial na eliminação de Gauss para sistemas mal-condicionados?",
+          "back": "Escolher o maior elemento disponível na coluna como pivô para evitar divisão por números pequenos, reduzindo o crescimento de elementos e a amplificação de erros de arredondamento.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como classificar um sistema linear não quadrado com m equações e n incógnitas usando postos?",
+          "back": "É compatível se posto(A) for igual a posto([A|B]). Se posto(A) for menor que n, o sistema é indeterminado com n menos posto(A) graus de liberdade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a relação fundamental de erro para um sistema linear perturbado (A + ΔA)(x + Δx) = b + Δb?",
+          "back": "Desprezando termos de segunda ordem, AΔx é aproximadamente igual a Δb menos ΔA vezes x, levando ao limite do erro relativo na solução ser limitado por cond(A) vezes a soma dos erros relativos nos dados.",
+          "tag": "Fórmula"
         }
       ]
     }
