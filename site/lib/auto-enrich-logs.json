@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T01:55:18.959Z",
+  "lastRunAt": "2026-12-08T02:06:08.627Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11116,6 +11116,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T01:55:18.959Z"
+    },
+    {
+      "id": "history-content/revoltas-coloniais-p3-2026-12-08T02:09:40.981Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "revoltas-coloniais",
+      "href": "/humanas/historia/revoltas-coloniais/",
+      "beforeChars": 44117,
+      "addedChars": 3,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T02:09:40.981Z"
+    },
+    {
+      "id": "geometry-content/lei-dos-senos-e-cossenos-p3-2026-12-08T02:06:08.627Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "lei-dos-senos-e-cossenos",
+      "href": "/exatas/geometria/lei-dos-senos-e-cossenos/",
+      "beforeChars": 5481,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T02:06:08.627Z"
     }
   ]
 }

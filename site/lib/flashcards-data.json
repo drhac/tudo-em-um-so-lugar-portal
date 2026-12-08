@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:55:18.959Z",
+  "updatedAt": "2026-12-08T02:06:08.627Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9024,6 +9024,124 @@
           "front": "Como obter o vetor normal unitário de uma superfície paramétrica r(u,v)?",
           "back": "O vetor normal é r_u × r_v, onde r_u e r_v são derivadas parciais linearmente independentes. O vetor normal unitário é n=(r_u × r_v)/||r_u × r_v||.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/historia/revoltas-coloniais": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "revoltas-coloniais",
+      "updatedAt": "2026-12-08T02:09:40.981Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre causa, reivindicação e resultado na análise de revoltas coloniais?",
+          "back": "Causa é o fator que desencadeia o conflito, reivindicação é o que os participantes exigem e resultado é o desfecho concreto. Uma crise fiscal pode causar mobilização, mas não define o projeto político nem garante adesão geral.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que os Autos da Devassa devem ser lidos com cautela como fonte histórica?",
+          "back": "São registros produzidos por investigação repressiva da autoridade colonial. Selecionam falas e organizam evidências segundo os objetivos do Estado, podendo distorcer ou silenciar versões dos réus.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual era o objetivo principal da Revolta de Vila Rica (1720)?",
+          "back": "Contestar a instalação das Casas de Fundição, que tornavam mais efetiva a cobrança do quinto do ouro pela Coroa. Não buscava independência, mas reduzir a interferência régia na mineração.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o alcance político da Revolução Pernambucana de 1817?",
+          "back": "Criou um governo provisório republicano por cerca de dois meses, mas foi derrotada pelas forças régias. Teve base regional, com adesões desiguais entre grupos sociais e províncias, sem projeto nacional unificado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o estopim da Revolta de Beckman no Maranhão?",
+          "back": "A criação da Companhia de Comércio do Maranhão, que impôs monopólio sobre o comércio local e agravou a crise de mão de obra sob a Dinastia Filipina, gerando revolta liderada por Manuel Beckman.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a Insurreição Pernambucana (1645-1654) não deve ser vista como movimento de independência?",
+          "back": "Expulsou os holandeses do Nordeste açucareiro, mas mobilizou senhores de engenho, indígenas e negros com interesses distintos. Defendia privilégios locais contra o domínio holandês, não a ruptura com Portugal.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais estratégias indígenas ultrapassavam o confronto armado na América portuguesa?",
+          "back": "Negociações diplomáticas, alianças com franceses e holandeses, uso de aldeamentos jesuítas como mediação e petições à Coroa para defender terras pelo sistema jurídico colonial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual era a estrutura política do Quilombo dos Palmares?",
+          "back": "Confederação de mocambos e aldeias na Serra da Barriga, com 11 mil a 20 mil habitantes no auge. Refletia influências de estruturas de poder da África Central, com organização militar e liderança centralizada sob Ganga Zumba e Zumbi.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro comum ao interpretar a Guerra dos Emboabas (1707-1709)?",
+          "back": "Tratá-la como conflito entre brasileiros e portugueses. Oposto paulistas e forasteiros pelo controle das minas de ouro, sendo uma disputa interna entre grupos coloniais pelo domínio da região mineradora.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi a consequência administrativa da Revolta de Beckman?",
+          "back": "Reforço do poder régio sobre o Estado do Maranhão, com maior controle da Coroa sobre a administração local e o comércio, limitando autonomias regionais após a derrota dos rebeldes.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/lei-dos-senos-e-cossenos": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "lei-dos-senos-e-cossenos",
+      "updatedAt": "2026-12-08T02:06:08.627Z",
+      "cards": [
+        {
+          "front": "Qual a fórmula da lei dos senos para um triângulo ABC com lados a,b,c opostos a A,B,C e raio circunscrito R?",
+          "back": "a/sen A = b/sen B = c/sen C = 2R, onde a,b,c são lados e A,B,C os ângulos opostos respectivos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em que caso da lei dos senos usamos um par lado-ângulo oposto conhecido?",
+          "back": "Quando conhecemos um lado e seu ângulo oposto, mais outro lado ou ângulo, para encontrar a parte faltante.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No exemplo A=30°, B=45°, a=8 cm, qual é o valor exato de b pela lei dos senos?",
+          "back": "b = 8·sen45°/sen30° = 8·(√2/2)/(1/2) = 8√2 cm, aproximadamente 11,31 cm.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é o caso ambíguo SSA na lei dos senos?",
+          "back": "Ocorre quando conhecemos dois lados e um ângulo não compreendido entre eles, podendo gerar zero, um ou dois triângulos possíveis.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quando a lei dos cossenos é preferível à lei dos senos?",
+          "back": "Quando conhecemos dois lados e o ângulo compreendido SAS, ou os três lados SSS, pois a lei dos senos não se aplica diretamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula da lei dos cossenos para o lado a em função de b,c e A?",
+          "back": "a² = b² + c² − 2bc·sen A.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a fórmula da área de triângulo oblíquo usando dois lados e o ângulo compreendido?",
+          "back": "Área = ½·b·c·sen A, válida para qualquer par de lados e seu ângulo incluído.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual pegadinha ao usar senos para encontrar um ângulo obtuso?",
+          "back": "sen θ = sen(180°−θ), então a calculadora pode retornar o agudo; deve-se verificar se o ângulo buscado é obtuso pelo contexto.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que deve ser checado antes de aplicar leis dos senos ou cossenos?",
+          "back": "Se os dados determinam um triângulo possível, respeitando desigualdade triangular e soma dos ângulos igual a 180°.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual relação geométrica une a lei dos senos à circunferência circunscrita?",
+          "back": "A razão lado/seno do ângulo oposto é constante e igual ao diâmetro 2R da circunferência que passa pelos três vértices.",
+          "tag": "Conceito"
         }
       ]
     }

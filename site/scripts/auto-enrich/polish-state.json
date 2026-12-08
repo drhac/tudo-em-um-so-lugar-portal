@@ -1847,9 +1847,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T01:55:18.959Z"
+    },
+    "history-content/revoltas-coloniais": {
+      "subject": "História",
+      "slug": "revoltas-coloniais",
+      "deckKey": "humanas/historia/revoltas-coloniais",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 3,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T02:09:40.981Z"
+    },
+    "geometry-content/lei-dos-senos-e-cossenos": {
+      "subject": "Geometria",
+      "slug": "lei-dos-senos-e-cossenos",
+      "deckKey": "exatas/geometria/lei-dos-senos-e-cossenos",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T02:06:08.627Z"
     }
   },
-  "lastRunAt": "2026-12-08T01:55:18.959Z",
+  "lastRunAt": "2026-12-08T02:06:08.627Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
