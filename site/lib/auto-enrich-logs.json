@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T01:25:30.160Z",
+  "lastRunAt": "2026-12-08T01:40:07.523Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11048,6 +11048,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T01:25:30.160Z"
+    },
+    {
+      "id": "history-content/renascimento-p3-2026-12-08T01:40:15.111Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "renascimento",
+      "href": "/humanas/historia/renascimento/",
+      "beforeChars": 57059,
+      "addedChars": 3,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T01:40:15.111Z"
+    },
+    {
+      "id": "geometry-content/prismas-e-piramides-p3-2026-12-08T01:40:07.523Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "prismas-e-piramides",
+      "href": "/exatas/geometria/prismas-e-piramides/",
+      "beforeChars": 39068,
+      "addedChars": 66,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T01:40:07.523Z"
     }
   ]
 }

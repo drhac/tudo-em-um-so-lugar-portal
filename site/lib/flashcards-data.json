@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:25:30.160Z",
+  "updatedAt": "2026-12-08T01:40:07.523Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -8788,6 +8788,124 @@
           "front": "O que são bimedianas e onde se intersectam?",
           "back": "Bimedianas unem os pontos médios de lados opostos. Elas se bissectam mutuamente e seu ponto de interseção é o baricentro das quatro massas iguais nos vértices, coincidindo com o centroide do quadrilátero.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/renascimento": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "renascimento",
+      "updatedAt": "2026-12-08T01:40:15.111Z",
+      "cards": [
+        {
+          "front": "Qual a principal diferença entre o Renascimento italiano e o Renascimento do Norte da Europa?",
+          "back": "O italiano prioriza a recuperação da antiguidade clássica, equilíbrio formal e mecenato de cidades-estado e papado. O norte combina influência italiana tardia com religiosidade intensa, naturalismo detalhista e preocupações com reformas sociais e religiosas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o Trecento no contexto do Renascimento?",
+          "back": "Século XIV, considerado proto-Renascimento, com Giotto na pintura e Dante na literatura, ainda marcados por elementos medievais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o impacto demográfico da Peste Negra na Europa entre 1347 e 1351?",
+          "back": "Causou a perda de 30% a 60% da população europeia, gerando escassez de mão de obra camponesa, valorização da força de trabalho e conversão de serviços pessoais em pagamentos em dinheiro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a principal inovação técnica de Jan van Eyck na pintura flamenga?",
+          "back": "Consolidou a pintura a óleo, permitindo camadas translúcidas que reproduziam texturas de tecidos, joias e espelhos com precisão inédita, como em O Casal Arnolfini.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro comum ao interpretar um retrato de patrono em uma igreja?",
+          "back": "Acreditar que prova acesso universal à arte. Na verdade, demonstra encomenda ligada à devoção e prestígio, enquanto o acesso à arte era socialmente restrito.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi a contribuição de Gutenberg para a difusão renascentista?",
+          "back": "A imprensa de tipos móveis aumentou a circulação de textos, mapas e imagens, mas não tornou a leitura universal devido a preço, censura e redes de distribuição limitadas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a exceção geográfica ao declínio do feudalismo durante o Renascimento?",
+          "back": "Áreas da Europa onde o feudalismo persistiu além do período renascentista, não seguindo a transição linear para o capitalismo comercial.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o conflito central de Galileu Galilei com a Igreja?",
+          "back": "Defendeu o método experimental e descobertas heliocêntricas que contradiziam a visão geocêntrica da Igreja, resultando em conflito com a Inquisição.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que significa o termo homo universalis no Renascimento?",
+          "back": "Ideal representado por Leonardo da Vinci de indivíduo que domina múltiplas áreas do conhecimento, como engenharia, anatomia e arte.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel do mecenato no Renascimento italiano?",
+          "back": "Mercadores, governantes e instituições religiosas financiavam artistas como demonstração de devoção e prestígio, orientando temas e públicos das obras.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/prismas-e-piramides": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "prismas-e-piramides",
+      "updatedAt": "2026-12-08T01:40:07.523Z",
+      "cards": [
+        {
+          "front": "Qual a relação de Euler para um poliedro convexo e o que ela não depende?",
+          "back": "V - E + F = 2, onde V são vértices, E arestas e F faces. Depende apenas da organização topológica do sólido, não de medidas métricas como comprimentos ou ângulos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para um prisma n-gonal, quais são V, E e F?",
+          "back": "V = 2n, E = 3n e F = n + 2, onde n é o número de lados da base poligonal.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Para uma pirâmide n-gonal, quais são V, E e F?",
+          "back": "V = n + 1, E = 2n e F = n + 1, onde n é o número de lados da base poligonal.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre altura de prisma reto e oblíquo?",
+          "back": "No reto, a altura coincide com o comprimento da aresta lateral. No oblíquo, a altura é a distância perpendicular entre os planos das bases, não o comprimento da aresta inclinada.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é um ortoedro?",
+          "back": "É um paralelepípedo retângulo, ou seja, um paralelepípedo cujas faces são todas retângulos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula do defeito angular D(v) de um vértice poliedral convexo?",
+          "back": "D(v) = 2π - Σ αᵢ, onde αᵢ são os ângulos internos das faces que se encontram no vértice v. O defeito é estritamente positivo em poliedros convexos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que afirma o Teorema de Descartes sobre a curvatura total discreta?",
+          "back": "A soma dos defeitos angulares de todos os vértices de um poliedro convexo é igual a 4π radianos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao calcular a área lateral de um prisma oblíquo?",
+          "back": "Não usar o comprimento da aresta lateral como altura do paralelogramo lateral; a altura deve ser medida perpendicularmente à aresta da base.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é um tetraedro regular?",
+          "back": "É uma pirâmide de base triangular na qual todas as quatro faces são triângulos equiláteros congruentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a exceção à fórmula V - E + F = 2?",
+          "back": "Não vale para qualquer superfície; requer que o poliedro seja convexo e topologicamente equivalente a uma esfera. Para superfícies com gênero g, a generalização é V - E + F = 2 - 2g.",
+          "tag": "Exceção"
         }
       ]
     }
