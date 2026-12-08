@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:24:57.748Z",
+  "updatedAt": "2026-12-08T13:40:10.389Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -14421,6 +14421,124 @@
         {
           "front": "Por que a máxima de quebrar promessas quando convém falha no teste da universalização?",
           "back": "Se universalizada, a confiança necessária à instituição da promessa desapareceria, tornando a própria promessa impossível, contradizendo a concepção de promessa.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/fisica/gravitacao": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "gravitacao",
+      "updatedAt": "2026-12-08T13:40:26.991Z",
+      "cards": [
+        {
+          "front": "Na lei da gravitação universal, o que representa a distância r entre dois corpos esféricos?",
+          "back": "A distância r é a separação entre os centros de massa dos corpos, não a altura sobre a superfície. Para esferas homogêneas, o campo externo equivale ao de uma massa pontual no centro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Se a distância entre duas massas é dobrada, como varia a força gravitacional entre elas?",
+          "back": "A força diminui para um quarto do valor inicial, pois varia inversamente ao quadrado da distância (F ∝ 1/r²).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o campo gravitacional no interior de uma casca esférica homogênea de massa M e raio R?",
+          "back": "O campo gravitacional é nulo em todo o interior da casca (r < R), devido ao cancelamento vetorial das atrações dos elementos de massa simétricos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a fórmula do potencial gravitacional de uma partícula de massa m a distância r de uma massa M?",
+          "back": "U = -GMm/r. O zero do potencial está no infinito e o potencial é negativo para distâncias finitas, indicando sistema ligado.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que caracteriza uma órbita ligada em termos de energia mecânica total?",
+          "back": "Energia mecânica total negativa (E < 0). O corpo permanece preso ao campo gravitacional do astro central, não conseguindo escapar para o infinito.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o objetivo principal do experimento de Cavendish com a balança de torção?",
+          "back": "Medir a atração gravitacional entre massas de laboratório e determinar experimentalmente o valor da constante universal de gravitação G.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo o princípio da equivalência, o que um observador em queda livre em um campo gravitacional não sente?",
+          "back": "O observador não sente peso, pois não existe experimento local capaz de distinguir um campo gravitacional de um referencial acelerado em queda livre.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fenômeno orbital foi explicado com sucesso pela relatividade geral como teste da teoria de Einstein?",
+          "back": "A precessão do periélio de Mercúrio, que não era totalmente explicada pela mecânica newtoniana e foi corretamente prevista pelas equações de campo de Einstein.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a fórmula da aceleração da gravidade na superfície de um planeta de massa M e raio R?",
+          "back": "g = GM/R². Depende apenas da massa e do raio do planeta, não do corpo que sofre a atração.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a gravitação newtoniana é considerada uma aproximação da relatividade geral?",
+          "back": "É válida para velocidades baixas frente à luz e campos fracos, presumindo espaço e tempo absolutos e ação à distância, enquanto a relatividade geral descreve a gravidade como curvatura do espaço-tempo.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/filosofia/helenismo-e-estoicismo": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "helenismo-e-estoicismo",
+      "updatedAt": "2026-12-08T13:40:10.389Z",
+      "cards": [
+        {
+          "front": "Qual a distinção estoica central entre o que depende de nós e o que não depende, segundo Epicteto?",
+          "back": "Depende de nós: juízos, desejos, aversões e escolhas. Não depende inteiramente de nós: corpo, bens, reputação e cargos. O estoico foca na ação possível, não na resignação diante do resultado externo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença técnica entre apatéia estoica e ataraxia epicurista?",
+          "back": "Apatéia é ausência de paixões irracionais (patos) por viver segundo a razão; ataraxia é ausência de perturbação e medo, alcançada pelo prazer estável e limitação de desejos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o período histórico do helenismo e seus marcos temporais?",
+          "back": "Da morte de Alexandre, o Grande, em 323 a.C., até a incorporação do Egito ptolomaico ao Império Romano em 30 a.C., com Augusto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a divisão tripartite da filosofia estoica e seu objetivo último?",
+          "back": "Lógica, física e ética, sendo a ética o objetivo último: viver de acordo com a natureza e a virtude para alcançar a felicidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são os cinco silogismos indemonstráveis da lógica estoica?",
+          "back": "São formas de argumento válidas aceitas sem demonstração prévia, baseadas em conectivos proposicionais como condicional, disjuntiva e conjuntiva, sistematizadas por Crisipo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é o pneuma na ontologia estoica e suas funções?",
+          "back": "Princípio ativo misturado ao princípio passivo (matéria); estrutura os corpos por tensão (hexis), qualidade (fysis), alma (psykhe) e razão (logos).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é ekpyrosis na física estoica?",
+          "back": "Conflagração cíclica do cosmo, em que tudo retorna ao estado igneo primordial e se regenera periodicamente segundo o destino.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são indiferentes na ética estoica e como se classificam?",
+          "back": "Coisas que não são nem bens nem males (ex.: saúde, riqueza). Podem ser preferíveis ou rejeitáveis, mas não afetam a virtude, o único bem.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é kathēkon e como difere da ação do sábio?",
+          "back": "Ação apropriada ou dever, guiada por circunstâncias externas. O sábio age perfeitamente segundo a razão; o comum busca aproximar-se desse ideal (prokopē).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a posição estoica sobre o determinismo causal e a responsabilidade moral?",
+          "back": "Compatibilismo: tudo ocorre por cadeia de causas e destino, mas o assentimento às impressões está em nosso poder, preservando a responsabilidade pelas escolhas.",
           "tag": "Pegadinha"
         }
       ]

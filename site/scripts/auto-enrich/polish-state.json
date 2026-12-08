@@ -2951,9 +2951,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T13:24:57.748Z"
+    },
+    "physics-content/gravitacao": {
+      "subject": "Física",
+      "slug": "gravitacao",
+      "deckKey": "naturezas/fisica/gravitacao",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 993,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T13:40:26.991Z"
+    },
+    "philosophy-content/helenismo-e-estoicismo": {
+      "subject": "Filosofia",
+      "slug": "helenismo-e-estoicismo",
+      "deckKey": "humanas/filosofia/helenismo-e-estoicismo",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T13:40:10.389Z"
     }
   },
-  "lastRunAt": "2026-12-08T13:24:57.748Z",
+  "lastRunAt": "2026-12-08T13:40:10.389Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
