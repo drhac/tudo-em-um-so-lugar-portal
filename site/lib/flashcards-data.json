@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:40:26.101Z",
+  "updatedAt": "2026-12-08T02:55:29.947Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9378,6 +9378,124 @@
           "front": "Qual a distância entre A(1,2,3) e B(4,6,8) no espaço tridimensional?",
           "back": "d=√((4-1)²+(6-2)²+(8-3)²)=√(9+16+25)=√50=5√2.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/historia/revolucao-russa": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "revolucao-russa",
+      "updatedAt": "2026-12-08T02:55:03.767Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre as datas da Revolução de Fevereiro e Outubro nos calendários juliano e gregoriano?",
+          "back": "Fevereiro ocorreu em março e Outubro em novembro no calendário gregoriano, pois a Rússia usava o calendário juliano, atrasado 13 dias em relação ao gregoriano.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracterizava a dualidade de poderes após a Revolução de Fevereiro?",
+          "back": "Convivência instável entre o Governo Provisório, de caráter liberal, e os sovietes de operários e soldados, que disputavam legitimidade e poder real.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o Governo Provisório de Kerenski perdeu apoio popular em 1917?",
+          "back": "Manteve a Rússia na Primeira Guerra Mundial e adiou a reforma agrária, alimentando a oposição dos camponeses e operários.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais foram as principais Teses de Abril de Lenin?",
+          "back": "Paz, terra e pão; transferência de todo o poder aos sovietes; retirada imediata da guerra e distribuição da terra aos camponeses.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o objetivo do Tratado de Brest-Litovsk assinado em 1918?",
+          "back": "Retirar a Rússia da Primeira Guerra Mundial, cedendo vastos territórios às Potências Centrais para garantir a sobrevivência do governo bolchevique.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a principal diferença entre comunismo de guerra e NEP?",
+          "back": "O comunismo de guerra requisitava grãos e controlava a economia; a NEP, de 1921, permitiu mercado limitado e pequena propriedade para recuperar a produção.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quem eram as forças Brancas na Guerra Civil Russa?",
+          "back": "Opositores heterogêneos aos bolcheviques, incluindo monarquistas, liberais e socialistas moderados, com apoio de intervenções estrangeiras.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel da Cheka no Estado soviético nascente?",
+          "back": "Polícia política bolchevique criada para combater inimigos da revolução, com autonomia relativa e métodos de repressão que precederam o Terror Vermelho.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o impacto internacional da Revolução Russa entre 1918 e 1919?",
+          "back": "Inspirou revoluções na Alemanha e Hungria e levou à criação da Internacional Comunista para promover a revolução mundial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o destino da família Romanov executada em Ecaterimburgo em 1918?",
+          "back": "Nicolau II, sua família e servos foram fuzilados na Casa Ipatiev por ordem do Soviete Regional do Ural, sob comando de Yakov Yurovsky.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/circunferencia-e-conicas": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "circunferencia-e-conicas",
+      "updatedAt": "2026-12-08T02:55:29.947Z",
+      "cards": [
+        {
+          "front": "Qual a equação padrão da circunferência de centro (a,b) e raio r>0, e por que o centro não pertence à circunferência?",
+          "back": "(x-a)²+(y-b)²=r². O centro (a,b) não pertence porque substituindo resulta 0=r², impossível para r>0.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Na equação geral x²+y²+Dx+Ey+F=0, qual condição garante circunferência real não degenerada e qual o raio?",
+          "back": "(D/2)²+(E/2)²-F>0. Raio r=√((D/2)²+(E/2)²-F). Se igual a zero, ponto; se negativo, não há lugar geométrico real.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a posição relativa entre uma reta e uma circunferência quando a distância do centro à reta é igual ao raio?",
+          "back": "Tangente. A reta toca a circunferência em exatamente um ponto e a distância do centro à reta é igual ao raio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a potência de um ponto P externo a uma circunferência e qual seu valor se P estiver sobre a circunferência?",
+          "back": "Potência(P)=d²-r², onde d é distância de P ao centro e r o raio. Se P está sobre a circunferência, d=r, logo potência é zero.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre ângulo inscrito e ângulo central que subtendem o mesmo arco de uma circunferência?",
+          "back": "O ângulo inscrito mede metade do ângulo central que subtende o mesmo arco. Se o ângulo central é 2θ, o inscrito é θ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual excentricidade caracteriza cada cônica: circunferência, elipse, parábola e hipérbole?",
+          "back": "Circunferência e=0; elipse 0<e<1; parábola e=1; hipérbole e>1. A excentricidade é a razão distância ao foco sobre distância à diretriz.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a propriedade reflexiva da elipse e qual princípio a fundamenta?",
+          "back": "Um raio emitido por um foco reflete na elipse e converge ao outro foco. Fundamenta-se no princípio de Fermat: a luz percorre o caminho de tempo mínimo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula da curvatura κ(t) de uma curva plana r(t)=(x(t),y(t)) e o que é o raio de curvatura?",
+          "back": "κ(t)=|x'y''-y'x''|/(x'²+y'²)^(3/2). O raio de curvatura ρ=1/κ é o raio da circunferência osculadora no ponto.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em coordenadas homogêneas (x:y:z), quando um ponto é ideal (no infinito) e qual é o ponto no infinito das retas verticais?",
+          "back": "É ideal quando z=0. O ponto no infinito das retas verticais é (0:1:0), pois seu coeficiente angular é infinito.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum ao confundir circunferência e círculo em questões de conjunto de pontos?",
+          "back": "Circunferência é apenas a fronteira (conjunto de pontos à distância r do centro). Círculo inclui a região interna e a fronteira. O centro pertence ao círculo, mas não à circunferência.",
+          "tag": "Pegadinha"
         }
       ]
     }

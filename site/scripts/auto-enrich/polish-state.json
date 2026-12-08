@@ -1919,9 +1919,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T02:40:26.101Z"
+    },
+    "history-content/revolucao-russa": {
+      "subject": "História",
+      "slug": "revolucao-russa",
+      "deckKey": "humanas/historia/revolucao-russa",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1550,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T02:55:03.767Z"
+    },
+    "geometry-content/circunferencia-e-conicas": {
+      "subject": "Geometria",
+      "slug": "circunferencia-e-conicas",
+      "deckKey": "exatas/geometria/circunferencia-e-conicas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 352,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T02:55:29.947Z"
     }
   },
-  "lastRunAt": "2026-12-08T02:40:26.101Z",
+  "lastRunAt": "2026-12-08T02:55:29.947Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
