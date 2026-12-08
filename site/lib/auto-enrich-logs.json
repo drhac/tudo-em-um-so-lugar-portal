@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T12:09:28.897Z",
+  "lastRunAt": "2026-12-08T12:25:13.442Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12510,6 +12510,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T12:09:28.897Z"
+    },
+    {
+      "id": "physics-content/eletrostatica-p3-2026-12-08T12:24:44.368Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "eletrostatica",
+      "href": "/naturezas/fisica/eletrostatica/",
+      "beforeChars": 38350,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T12:24:44.368Z"
+    },
+    {
+      "id": "philosophy-content/racionalismo-p3-2026-12-08T12:25:13.442Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "racionalismo",
+      "href": "/humanas/filosofia/racionalismo/",
+      "beforeChars": 47535,
+      "addedChars": 157,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T12:25:13.442Z"
     }
   ]
 }

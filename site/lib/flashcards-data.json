@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:09:28.897Z",
+  "updatedAt": "2026-12-08T12:25:13.442Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13832,6 +13832,124 @@
           "front": "Qual é a distinção entre o personagem Sócrates nos diálogos e o Sócrates histórico?",
           "back": "O personagem evolui ao longo da obra de Platão, podendo preservar aspectos do mestre enquanto desenvolve a própria filosofia platônica, dificultando a separação histórica.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/fisica/eletrostatica": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "eletrostatica",
+      "updatedAt": "2026-12-08T12:24:44.368Z",
+      "cards": [
+        {
+          "front": "Dois corpos neutros são esfregados e um fica carregado negativamente. O que ocorreu fisicamente?",
+          "back": "Ocorreu transferência de elétrons do corpo de menor afinidade eletrônica para o de maior afinidade. Não houve criação de carga, apenas redistribuição; o outro corpo ficou com déficit de elétrons e carga positiva igual em módulo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Uma carga pontual q está no centro de uma superfície gaussiana esférica de raio R. Se o raio da superfície for dobrado, o fluxo elétrico total através dela:",
+          "back": "Permanece inalterado. Pelo teorema de Gauss, o fluxo depende apenas da carga encerrada Qenc e da permissividade ε0, sendo independente do raio ou da forma da superfície fechada.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o campo elétrico no interior de um condutor em equilíbrio eletrostático?",
+          "back": "É nulo em todos os pontos internos. Caso contrário, cargas livres se moveriam, violando o equilíbrio. Qualquer carga líquida reside exclusivamente na superfície externa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Uma esfera condutora isolada de raio R carrega carga total Q. Qual o campo elétrico a distância r menor que R do centro?",
+          "back": "E = 0 para r < R. Todo o carga Q se distribui na superfície; por simetria e teorema de Gauss, uma superfície gaussiana interna não encerra carga, logo o campo interno é nulo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre eletrização por contato e por indução em condutores?",
+          "back": "No contato há toque físico e redistribuição de cargas até equalizar potenciais. Na indução não há toque; aproxima-se carga, separa-se cargas internas e, com aterramento, o condutor fica carregado de sinal oposto ao indutor após retirada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para uma linha de carga infinita de densidade linear λ, qual o campo elétrico a distância r?",
+          "back": "E = λ / (2π ε0 r), dirigido radialmente para fora se λ > 0. Obtido pelo teorema de Gauss com superfície cilíndrica gaussiana coaxial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Para uma lâmina infinita de carga com densidade superficial σ, qual o campo elétrico em qualquer ponto próximo?",
+          "back": "E = σ / (2 ε0), uniforme e perpendicular à lâmina, independente da distância. Para um plano condutor com mesma σ em uma face, E = σ / ε0 justamente fora da superfície.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Um corpo macroscópico pode apresentar carga de 5,0 × 10⁻²⁰ C?",
+          "back": "Não. A carga é quantizada em múltiplos inteiros de e ≈ 1,602 × 10⁻¹⁹ C. Esse valor não é múltiplo inteiro da carga elementar, logo é fisicamente impossível para um corpo isolado.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a direção do vetor elemento de área dA em superfície fechada para o teorema de Gauss?",
+          "back": "Aponta sempre para fora do volume encerrado pela superfície. Carga positiva encerrada gera fluxo líquido positivo; negativa, fluxo líquido negativo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a propriedade essencial de um cristal para apresentar piroeletricidade?",
+          "back": "Não possuir centro de simetria na estrutura cristalina, permitindo polarização espontânea. Variações de temperatura deslocam centros de cargas positiva e negativa de forma diferente, gerando carga superficial nas faces polares.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/filosofia/racionalismo": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "racionalismo",
+      "updatedAt": "2026-12-08T12:25:13.442Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre dúvida metódica cartesiana e ceticismo permanente?",
+          "back": "A dúvida metódica é um procedimento temporário para suspender crenças e encontrar um ponto de certeza, não uma recomendação de desconfiança permanente em todas as crenças.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O cogito prova que qualquer ideia do sujeito é verdadeira?",
+          "back": "Não. O cogito estabelece apenas a certeza de que o sujeito existe enquanto pensa; o conteúdo das ideias ainda precisa ser avaliado por critérios de clareza e distinção.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a relação entre substância pensante e substância extensa no dualismo de Descartes?",
+          "back": "São duas substâncias distintas e independentes: a mente (res cogitans) pensa, enquanto o corpo (res extensa) ocupa espaço e segue leis mecânicas, gerando o problema da interação mente-corpo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a tese central do racionalismo inatista?",
+          "back": "Sustenta que parte das ideias não vem da experiência sensível, mas está presente na mente desde o nascimento, como as ideias de Deus, substância e infinito defendidas por Descartes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a posição de Spinoza sobre o número de substâncias?",
+          "back": "Defende o monismo: existe apenas uma substância, Deus ou Natureza, de modo que mente e corpo são atributos ou modos dessa única substância, não entidades separadas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a função da hipótese do gênio maligno na dúvida cartesiana?",
+          "back": "Radicaliza a suspensão do juízo para testar os limites da certeza, não propondo uma teoria literal sobre o mundo, mas questionando até mesmo evidências matemáticas e lógicas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre intuição intelectual e dedução no racionalismo?",
+          "back": "Intuição intelectual é a apreensão direta e clara de uma verdade primeira; dedução é a derivação necessária de conclusões a partir dessas verdades intuídas, segundo regras lógicas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a crítica de Locke ao racionalismo inatista?",
+          "back": "Refuta as ideias inatas defendendo a tabula rasa: a mente nasce como uma lousa em branco e todo conhecimento provém da experiência sensível e da reflexão.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a síntese proposta por Kant entre racionalismo e empirismo?",
+          "back": "O conhecimento começa na experiência, mas não provém inteiramente dela; a mente contribui com categorias a priori que organizam os dados sensíveis, unindo razão e experiência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre Platão e o racionalismo ocidental?",
+          "back": "Estabelece o primeiro fundamento sistemático ao afirmar que o conhecimento verdadeiro provém da contemplação das Ideias eternas e imutáveis pelo intelecto, não da experiência sensível instável.",
+          "tag": "Conceito"
         }
       ]
     }

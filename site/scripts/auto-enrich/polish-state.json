@@ -2831,9 +2831,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T12:09:28.897Z"
+    },
+    "physics-content/eletrostatica": {
+      "subject": "Física",
+      "slug": "eletrostatica",
+      "deckKey": "naturezas/fisica/eletrostatica",
+      "pagesChecked": 3,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T12:24:44.368Z"
+    },
+    "philosophy-content/racionalismo": {
+      "subject": "Filosofia",
+      "slug": "racionalismo",
+      "deckKey": "humanas/filosofia/racionalismo",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 157,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T12:25:13.442Z"
     }
   },
-  "lastRunAt": "2026-12-08T12:09:28.897Z",
+  "lastRunAt": "2026-12-08T12:25:13.442Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
