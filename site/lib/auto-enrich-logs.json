@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T00:53:10.922Z",
+  "lastRunAt": "2026-12-08T01:06:07.689Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10980,6 +10980,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T00:53:10.922Z"
+    },
+    {
+      "id": "history-content/reformas-religiosas-p3-2026-12-08T01:10:00.327Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "reformas-religiosas",
+      "href": "/humanas/historia/reformas-religiosas/",
+      "beforeChars": 50064,
+      "addedChars": 798,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T01:10:00.327Z"
+    },
+    {
+      "id": "geometry-content/razoes-trigonometricas-p3-2026-12-08T01:06:07.689Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "razoes-trigonometricas",
+      "href": "/exatas/geometria/razoes-trigonometricas/",
+      "beforeChars": 4829,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 8,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T01:06:07.689Z"
     }
   ]
 }

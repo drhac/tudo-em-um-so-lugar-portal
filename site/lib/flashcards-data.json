@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:53:10.922Z",
+  "updatedAt": "2026-12-08T01:06:07.689Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -8562,6 +8562,114 @@
           "front": "Qual é a fórmula de de Gasc para um tetraedro ortogonal?",
           "back": "A área da face oposta ao vértice ortogonal ao quadrado equivale à soma dos quadrados das áreas das três faces adjacentes a esse vértice.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/historia/reformas-religiosas": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "reformas-religiosas",
+      "updatedAt": "2026-12-08T01:10:00.327Z",
+      "cards": [
+        {
+          "front": "Quais são os dois princípios centrais de Lutero que negam a mediação da Igreja na salvação e na autoridade religiosa?",
+          "back": "Sola fide (salvação somente pela fé) e sola scriptura (as Escrituras como única autoridade religiosa), rejeitando a tradição e as obras como meios de salvação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual documento de 1534 tornou o rei inglês chefe supremo da Igreja da Inglaterra, rompendo com a autoridade papal?",
+          "back": "O Ato de Supremacia de 1534, promulgado por Henrique VIII, transferiu a autoridade religiosa da Igreja inglesa do papa para o monarca.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença técnica entre Reforma Católica e Contrarreforma segundo a aula?",
+          "back": "Contrarreforma enfatiza a reação ao protestantismo; Reforma Católica evidencia iniciativas internas de renovação, como o Concílio de Trento e a Companhia de Jesus.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que os anabatistas rejeitavam o batismo infantil praticado por católicos, luteranos e calvinistas?",
+          "back": "Porque o bebê não tem capacidade de arrependimento nem de profissão de fé consciente; para eles, apenas o batismo de crentes adultos é válido.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual tratado de 1555 estabeleceu que a religião do príncipe determinava a religião dos súditos no Sacro Império Romano-Germânico?",
+          "back": "A Paz de Augsburgo de 1555 introduziu o princípio cuius regio, eius religio, sem conceder liberdade religiosa individual ampla.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o desfecho trágico do Reino de Münster, liderado por João de Leiden, durante a Reforma Radical?",
+          "back": "O regime teocrático e polígamo foi sitiado e derrotado em 1535 por forças do príncipe-bispo, resultando no massacre dos anabatistas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são os dois tratados que compõem a Paz de Westfília de 1648 e encerraram a Guerra dos Trinta Anos?",
+          "back": "Os tratados de Münster e de Osnabrück, que reconheceram a soberania estatal, o equilíbrio de poder e ampliaram o reconhecimento do calvinismo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao confundir o calvinismo com o luteranismo quanto à presença de Cristo na Eucaristia?",
+          "back": "Lutero defendia a presença real (consubstanciação); Calvino rejeitou a presença corporal, ensinando presença espiritual pela fé.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual ordem religiosa fundada por Inácio de Loyola foi fundamental na educação e nas missões da Reforma Católica?",
+          "back": "A Companhia de Jesus, aprovada em 1540, atuou na contraofensiva católica por meio de colégios, missões e direção espiritual.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a relação entre a prensa móvel de Gutenberg e o sucesso da Reforma Protestante?",
+          "back": "Permitiu a reprodução rápida e barata de teses, panfletos e Bíblias em vernáculo, viabilizando a circulação de ideias além de elites clericais.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "exatas/geometria/razoes-trigonometricas": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "razoes-trigonometricas",
+      "updatedAt": "2026-12-08T01:06:07.689Z",
+      "cards": [
+        {
+          "front": "Em um triângulo retângulo, como são definidos o cateto oposto e o cateto adjacente em relação a um ângulo agudo escolhido?",
+          "back": "O cateto oposto é o lado que não toca o ângulo escolhido. O cateto adjacente toca o ângulo escolhido, mas não é a hipotenusa. A hipotenusa é sempre oposta ao ângulo reto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que as razões trigonométricas não possuem unidade de medida?",
+          "back": "Porque são razões entre comprimentos de lados, ou seja, divisões de grandezas com a mesma unidade, resultando em um número adimensional que depende apenas do ângulo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula do seno de um ângulo agudo θ em um triângulo retângulo?",
+          "back": "sen θ é igual ao cateto oposto dividido pela hipotenusa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula da tangente de um ângulo agudo θ em um triângulo retângulo?",
+          "back": "tan θ é igual ao cateto oposto dividido pelo cateto adjacente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a tangente de 90 graus não existe?",
+          "back": "Porque, ao aproximar o ângulo de 90 graus, o cateto adjacente tende a zero, tornando o denominador da razão nulo, o que torna a divisão indefinida.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Se dois triângulos retângulos possuem um mesmo ângulo agudo, qual propriedade geométrica justifica o uso de tabelas trigonométricas?",
+          "back": "Eles são triângulos semelhantes, portanto as razões entre seus lados correspondentes são iguais, independentemente do tamanho dos triângulos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual razão trigonométrica deve ser usada quando são fornecidos o cateto oposto e a hipotenusa?",
+          "back": "Deve-se usar o seno, pois sen θ é igual ao cateto oposto dividido pela hipotenusa.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que acontece com os papéis do cateto oposto e adjacente se um novo ângulo agudo for escolhido no mesmo triângulo retângulo?",
+          "back": "Os papéis se invertem: o cateto adjacente de um ângulo se torna o cateto oposto do outro ângulo agudo complementar.",
+          "tag": "Pegadinha"
         }
       ]
     }

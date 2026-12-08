@@ -1751,9 +1751,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T00:53:10.922Z"
+    },
+    "history-content/reformas-religiosas": {
+      "subject": "História",
+      "slug": "reformas-religiosas",
+      "deckKey": "humanas/historia/reformas-religiosas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 798,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T01:10:00.327Z"
+    },
+    "geometry-content/razoes-trigonometricas": {
+      "subject": "Geometria",
+      "slug": "razoes-trigonometricas",
+      "deckKey": "exatas/geometria/razoes-trigonometricas",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 8,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T01:06:07.689Z"
     }
   },
-  "lastRunAt": "2026-12-08T00:53:10.922Z",
+  "lastRunAt": "2026-12-08T01:06:07.689Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
