@@ -3023,9 +3023,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T14:09:50.532Z"
+    },
+    "physics-content/leis-de-newton": {
+      "subject": "Física",
+      "slug": "leis-de-newton",
+      "deckKey": "naturezas/fisica/leis-de-newton",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 63,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T14:25:16.705Z"
+    },
+    "philosophy-content/etica-e-politica-contemporanea": {
+      "subject": "Filosofia",
+      "slug": "etica-e-politica-contemporanea",
+      "deckKey": "humanas/filosofia/etica-e-politica-contemporanea",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 560,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T14:25:01.618Z"
     }
   },
-  "lastRunAt": "2026-12-08T14:09:50.532Z",
+  "lastRunAt": "2026-12-08T14:25:01.618Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:09:50.532Z",
+  "updatedAt": "2026-12-08T14:25:01.618Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -14776,6 +14776,124 @@
           "front": "Qual a consequência ética da escolha sartreana?",
           "back": "Ao escolher, o indivíduo não escolhe apenas para si, mas para toda a humanidade, pois sua escolha expressa uma imagem do que considera valioso para o ser humano, ampliando a responsabilidade além do interesse privado.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/fisica/leis-de-newton": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "leis-de-newton",
+      "updatedAt": "2026-12-08T14:25:16.705Z",
+      "cards": [
+        {
+          "front": "Qual a forma mais geral da segunda lei de Newton, válida para massa variável?",
+          "back": "F_ext = dp/dt = d(mv)/dt. Para massa constante reduz-se a F_ext = ma. O termo v dm/dt representa transporte de quantidade de movimento por variação de massa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Um corpo se move para a direita e diminui a velocidade. Qual a direção da aceleração?",
+          "back": "Para a esquerda, oposta à velocidade. A aceleração tem a mesma direção e sentido da força resultante, não necessariamente da velocidade.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "A força normal sobre um corpo apoiado em uma superfície é sempre igual ao peso?",
+          "back": "Não. A normal é perpendicular à superfície e depende das outras forças atuantes. Em um plano inclinado, N = mg cos θ, diferente de mg.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Em um referencial não inercial acelerado com aceleração a0, qual a relação entre acelerações?",
+          "back": "a = a' + a0, onde a é medida no referencial inercial e a' no não inercial. É necessário introduzir força de inércia -m a0 para aplicar a segunda lei.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a expressão da força de Coriolis em um referencial rotativo?",
+          "back": "F_Coriolis = -2m (ω × v'), onde ω é a velocidade angular do referencial e v' a velocidade da partícula medida nele. É perpendicular a ambas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "A força centrífuga é uma força real?",
+          "back": "Não. É uma força fictícia (de inércia) introduzida apenas em referenciais rotativos para recuperar a validade da segunda lei de Newton. Não existe interação física associada.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a equação de Tsiolkovski para a variação de velocidade de um foguete?",
+          "back": "Δv = v_e ln(m0/mf), onde v_e é a velocidade de ejeção dos gases relativa ao foguete, m0 a massa inicial e mf a massa final.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são as três condições para validade da mecânica newtoniana?",
+          "back": "Velocidades muito inferiores a c, campos gravitacionais fracos e dimensões muito maiores que escalas atômicas. Fora desses regimes, aplica-se relatividade ou mecânica quântica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na terceira lei de Newton, a reação ao peso de um livro sobre a mesa é?",
+          "back": "A atração gravitacional do livro sobre a Terra. Não é a força normal da mesa sobre o livro, pois essas atuam sobre corpos diferentes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Em um elevador que desce acelerando para baixo, como fica a aparente do passageiro?",
+          "back": "Menor que o peso real. A normal é N = m(g - a), onde a é a aceleração descendente do elevador. Se a = g, ocorre sensação de ausência de peso.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/filosofia/etica-e-politica-contemporanea": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "etica-e-politica-contemporanea",
+      "updatedAt": "2026-12-08T14:25:01.618Z",
+      "cards": [
+        {
+          "front": "Na ética de Hannah Arendt, qual atividade da vida ativa é realizada por fala e iniciativa entre pessoas plurais e cria relações políticas imprevisíveis?",
+          "back": "Ação. É a mais elevada das três atividades porque inaugura começos novos, revela a identidade única do agente e ocorre no espaço público entre pessoas distintas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo Arendt, qual é a diferença essencial entre poder e violência na vida política?",
+          "back": "Poder surge quando pessoas agem em conjunto e sustenta instituições por apoio e participação; violência é instrumento coercitivo que não cria por si só legitimidade duradoura.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a função do Véu de Ignorância no Posicionamento Original de John Rawls?",
+          "back": "Garante imparcialidade ao impedir que representantes conheçam sua posição social, talentos, concepção do bem ou valores, forçando a escolha de princípios justos para todos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os dois princípios de justiça de Rawls e em que ordem são aplicados?",
+          "back": "Primeiro: igualdade nas liberdades básicas. Segundo: igualdade de oportunidade justa e princípio da diferença, que permite desigualdades apenas se beneficiarem os menos favorecidos. O primeiro tem prioridade sobre o segundo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a distinção central entre ética do processo e ética da política?",
+          "back": "Ética do processo avalia meios, procedimentos e condutas dos agentes públicos (legalidade, impessoalidade, moralidade administrativa). Ética da política avalia o conteúdo substancial de políticas públicas, leis e seus efeitos sobre a justiça distributiva e o bem comum.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "No problema das mãos sujas de Michael Walzer, o que o governante pode ser forçado a fazer?",
+          "back": "Cometer ações moralmente erradas ou sujas para alcançar fins políticos necessários, permanecendo moralmente culpado mesmo quando a ação é politicamente justificada.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a crítica central do comunitarismo à teoria de Rawls?",
+          "back": "Critica o individualismo procedural e a noção de eu desencarnado, argumentando que a identidade e os valores do indivíduo são constituídos por comunidades e tradições concretas, não escolhidos abstratamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Segundo Max Weber, qual é a diferença entre ética da convicção e ética da responsabilidade na ação política?",
+          "back": "Ética da convicção age segundo princípios absolutos independentemente das consequências; ética da responsabilidade avalia as consequências previsíveis da ação e assume responsabilidade pelos efeitos reais no mundo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os direitos dos grupos defendidos por Will Kymlicka para minorias nacionais e grupos imigrantes?",
+          "back": "Minorias nacionais têm direito à autogoverno e proteção cultural; grupos imigrantes têm direito a direitos especiais de integração, como apoio linguístico e representação, sem se confundir com direitos de secessão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao aplicar o Princípio da Diferença de Rawls a políticas públicas?",
+          "back": "O princípio não exige igualdade absoluta de resultados, mas permite desigualdades econômicas apenas se estiverem vinculadas a posições abertas a todos em igualdade de oportunidade e beneficiarem os menos favorecidos.",
+          "tag": "Pegadinha"
         }
       ]
     }
