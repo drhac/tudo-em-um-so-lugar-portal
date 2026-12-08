@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:55:29.947Z",
+  "updatedAt": "2026-12-08T03:10:30.894Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9496,6 +9496,124 @@
           "front": "Qual a pegadinha comum ao confundir circunferência e círculo em questões de conjunto de pontos?",
           "back": "Circunferência é apenas a fronteira (conjunto de pontos à distância r do centro). Círculo inclui a região interna e a fronteira. O centro pertence ao círculo, mas não à circunferência.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/roma-antiga": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "roma-antiga",
+      "updatedAt": "2026-12-08T03:10:00.261Z",
+      "cards": [
+        {
+          "front": "Qual foi o marco convencional para o fim da monarquia romana e início da República?",
+          "back": "A expulsão de Tarquínio, o Soberbo, em 509 a.C., marca o fim da monarquia e o início da República, com magistrados eleitos anualmente e divisão de poder entre Senado e assembleias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual era a função dos tribunos da plebe na República Romana?",
+          "back": "Proteger os plebeus contra arbitrariedades dos patrícios e magistrados, possuindo poder de veto sobre decisões que prejudicassem a plebe e podendo convocar a assembleia plebeia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o resultado decisivo das Guerras Púnicas para Roma?",
+          "back": "A derrota de Cartago permitiu a Roma dominar o Mediterrâneo ocidental, conquistar províncias como Sicília, Sardenha e Hispânia, e ampliar a escravidão e os latifúndios.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que estabeleceu a Constituição Antoniniana de Caracala em 212 d.C.?",
+          "back": "Concedeu a cidadania romana à maioria dos habitantes livres do Império, incluindo mulheres, sem eliminar diferenças de direitos e deveres entre os grupos sociais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a medida de Diocleciano contra a inflação do século III d.C.?",
+          "back": "O Edital de Preços Máximos, que fixava tetos para preços e salários, mas fracassou pela dificuldade de fiscalização e pela continuidade da desvalorização monetária.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre auxilia e legiões romanas?",
+          "back": "Legiões eram formadas por cidadãos romanos; auxilia recrutavam peregrinos (não-cidadãos) com papéis especializados, recebendo cidadania após o serviço militar.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracterizou a barbarização do exército no Dominato?",
+          "back": "Aumento do recrutamento de bárbaros nas fileiras romanas, com formação de unidades como comitatenses e limitanei, alterando a composição e lealdade do exército imperial.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o efeito do Edito de Tessalônica de Teodosio I?",
+          "back": "Tornou o cristianismo niceno a religião oficial do Estado romano e proibiu cultos pagãos, acelerando o fim do paganismo estatal no final do século IV.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre aerarium e fiscus no Império Romano?",
+          "back": "Aerarium era o tesouro público do Senado; fiscus, o tesouro privado do imperador. Com o tempo, suas funções se fundiram sob controle imperial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual era o papel do denário na economia romana?",
+          "back": "Moeda de prata padrão para troca cotidiana e pagamento de soldo militar, sofrendo desvalorização progressiva pela redução do teor de prata a partir do século II d.C.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "exatas/geometria/circunferencia-e-circulo": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "circunferencia-e-circulo",
+      "updatedAt": "2026-12-08T03:10:30.894Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre circunferência e círculo na geometria euclidiana?",
+          "back": "Circunferência é o conjunto de pontos a uma distância fixa r de um centro; círculo é a região limitada por essa curva, incluindo seu interior.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a equação ordinária da circunferência de centro C(a,b) e raio r?",
+          "back": "(x-a)^2+(y-b)^2=r^2, obtida pela igualdade da distância de qualquer ponto P(x,y) ao centro com o raio.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como determinar o raio e o centro a partir da equação geral x^2+y^2+Dx+Ey+F=0?",
+          "back": "Centro C(-D/2,-E/2) e raio r=sqrt((D/2)^2+(E/2)^2-F), exigindo (D/2)^2+(E/2)^2-F>0 para ser circunferência real.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a relação entre ângulo inscrito e ângulo central que subtendem o mesmo arco?",
+          "back": "O ângulo inscrito mede metade do ângulo central que subtende o mesmo arco; ângulos inscritos no mesmo arco são congruentes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a potência de um ponto P exterior a uma circunferência de raio R e centro O?",
+          "back": "Pot(P)=OP^2-R^2, igual ao quadrado do comprimento da tangente de P à circunferência e ao produto dos segmentos de qualquer secante por P.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que acontece com uma reta que não passa pelo centro de inversão sob inversão circular?",
+          "back": "Seu inverso é uma circunferência que passa pelo centro de inversão; se a reta passa pelo centro, seu inverso é ela mesma.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a condição de ortogonalidade entre duas circunferências de centros C1,C2 e raios r1,r2?",
+          "back": "d^2=r1^2+r2^2, onde d é a distância entre os centros; equivalente a dizer que os raios até um ponto de interseção são perpendiculares.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o comprimento de um arco de circunferência de raio r subtendido por ângulo central theta em radianos?",
+          "back": "s=r theta, com theta em radianos; se theta estiver em graus, s=(theta/360)2pi r.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o raio de um círculo máximo em uma esfera de raio R?",
+          "back": "O raio é igual a R, pois o plano que o determina passa pelo centro da esfera, produzindo a maior seção circular possível.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula de Girard para a área de um triângulo esférico?",
+          "back": "A=R^2(alpha+beta+gamma-pi), em que o excesso esférico E=alpha+beta+gamma-pi mede a curvatura positiva da esfera.",
+          "tag": "Fórmula"
         }
       ]
     }

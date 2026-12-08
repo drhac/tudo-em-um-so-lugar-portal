@@ -1943,9 +1943,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T02:55:29.947Z"
+    },
+    "history-content/roma-antiga": {
+      "subject": "História",
+      "slug": "roma-antiga",
+      "deckKey": "humanas/historia/roma-antiga",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T03:10:00.261Z"
+    },
+    "geometry-content/circunferencia-e-circulo": {
+      "subject": "Geometria",
+      "slug": "circunferencia-e-circulo",
+      "deckKey": "exatas/geometria/circunferencia-e-circulo",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 145,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T03:10:30.894Z"
     }
   },
-  "lastRunAt": "2026-12-08T02:55:29.947Z",
+  "lastRunAt": "2026-12-08T03:10:30.894Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
