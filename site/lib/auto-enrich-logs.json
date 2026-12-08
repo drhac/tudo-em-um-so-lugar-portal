@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T03:10:30.894Z",
+  "lastRunAt": "2026-12-08T03:25:31.646Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11286,6 +11286,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T03:10:30.894Z"
+    },
+    {
+      "id": "history-content/segunda-guerra-mundial-p3-2026-12-08T03:25:13.788Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "segunda-guerra-mundial",
+      "href": "/humanas/historia/segunda-guerra-mundial/",
+      "beforeChars": 61827,
+      "addedChars": 871,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T03:25:13.788Z"
+    },
+    {
+      "id": "geometry-content/cilindros-cones-e-esferas-p3-2026-12-08T03:25:31.646Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "cilindros-cones-e-esferas",
+      "href": "/exatas/geometria/cilindros-cones-e-esferas/",
+      "beforeChars": 43368,
+      "addedChars": 443,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T03:25:31.646Z"
     }
   ]
 }

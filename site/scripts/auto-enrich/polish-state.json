@@ -1967,9 +1967,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T03:10:30.894Z"
+    },
+    "history-content/segunda-guerra-mundial": {
+      "subject": "História",
+      "slug": "segunda-guerra-mundial",
+      "deckKey": "humanas/historia/segunda-guerra-mundial",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 871,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T03:25:13.788Z"
+    },
+    "geometry-content/cilindros-cones-e-esferas": {
+      "subject": "Geometria",
+      "slug": "cilindros-cones-e-esferas",
+      "deckKey": "exatas/geometria/cilindros-cones-e-esferas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 443,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T03:25:31.646Z"
     }
   },
-  "lastRunAt": "2026-12-08T03:10:30.894Z",
+  "lastRunAt": "2026-12-08T03:25:31.646Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

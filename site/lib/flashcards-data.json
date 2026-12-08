@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:10:30.894Z",
+  "updatedAt": "2026-12-08T03:25:31.646Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9613,6 +9613,124 @@
         {
           "front": "Qual é a fórmula de Girard para a área de um triângulo esférico?",
           "back": "A=R^2(alpha+beta+gamma-pi), em que o excesso esférico E=alpha+beta+gamma-pi mede a curvatura positiva da esfera.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/historia/segunda-guerra-mundial": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "segunda-guerra-mundial",
+      "updatedAt": "2026-12-08T03:25:13.788Z",
+      "cards": [
+        {
+          "front": "Qual foi o estopim oficial da Segunda Guerra Mundial na Europa e qual pacto permitiu a divisão da Polônia entre Alemanha e URSS?",
+          "back": "A invasão alemã da Polônia em 1º de setembro de 1939. O Pacto Molotov-Ribbentrop, de não agressão germano-soviético, incluía protocolos secretos dividindo a Europa Oriental em esferas de influência, levando à invasão soviética em 17 de setembro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual operação marcou a ruptura do pacto germano-soviético e a abertura da Frente Oriental em 1941?",
+          "back": "A Operação Barbarossa, lançada em junho de 1941, foi a invasão alemã da União Soviética, rompendo o pacto de não agressão e iniciando a maior campanha terrestre do conflito.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual batalha do Pacífico em 1942 representou a virada estratégica contra o Japão ao destruir quatro porta-aviões japoneses?",
+          "back": "A Batalha de Midway, em junho de 1942, foi a vitória naval dos EUA que interrompeu a expansão japonesa no Pacífico e inverteu a iniciativa estratégica a favor dos Aliados.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual batalha na Frente Oriental em 1942-1943 constituiu a primeira grande derrota alemã e ponto de virada na Europa?",
+          "back": "A Batalha de Stalingrado, onde o Exército Rojo cercou e destruiu o 6º Exército alemão, marcando o fim do avanço nazista na União Soviética e o início da ofensiva soviética.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a guerra total na Segunda Guerra Mundial, segundo a aula?",
+          "back": "A conversão completa da indústria, ciência e trabalho civil em recursos militares, com mobilização total da população, bombardeios contra alvos civis e ausência de distinção entre frente e retaguarda.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual órgão coordenou a conversão da indústria civil para militar nos Estados Unidos a partir de 1942?",
+          "back": "O War Production Board (WPB), criado em janeiro de 1942, que ordenou a suspensão de linhas civis, redirecionou matérias-primas e estabeleceu prioridades de produção de guerra.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o papel do Brasil na Segunda Guerra Mundial e qual teatro principal envolveu suas forças?",
+          "back": "O Brasil declarou guerra ao Eixo em 1942 e enviou a Força Expedicionária Brasileira para lutar na Frente da Itália, teatro mediterrâneo, sendo o único país latino-americano a enviar tropas ao combate.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre o fim da guerra no Pacífico em relação às bombas atômicas?",
+          "back": "A rendição do Japão não se explica apenas pelas bombas atômicas; a declaração de guerra soviética e a invasão da Manchúria também foram decisivas, e o debate histórico envolve justificativas oficiais e demonstração de poder pós-guerra.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais regimes de colaboração nazista existiram na França, Noruega, Croácia e Itália fascista durante a ocupação?",
+          "back": "Vichy na França, Quisling na Noruega, Ustaša na Croácia e Saló na Itália fascista, governos que cooperaram com as potências do Eixo nos territórios ocupados.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o objetivo do Generalplan Ost na política de ocupação nazista no Leste Europeu?",
+          "back": "O plano previa a colonização alemã do Leste (Lebensraum), a expulsão, escravidão e extermínio de populações eslavas e judeus para criar espaço vital ao Terceiro Reich.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "exatas/geometria/cilindros-cones-e-esferas": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "cilindros-cones-e-esferas",
+      "updatedAt": "2026-12-08T03:25:31.646Z",
+      "cards": [
+        {
+          "front": "Qual a área total de um cilindro circular reto com raio 3 cm e altura 10 cm?",
+          "back": "A_T = 2πr² + 2πrh = 2π·9 + 2π·3·10 = 18π + 60π = 78π cm².",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em um cilindro oblíquo, a altura h é definida como qual distância?",
+          "back": "A distância perpendicular entre os planos das bases, não o comprimento da geratriz inclinada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o volume de qualquer cilindro, reto ou oblíquo, segundo o princípio de Cavalieri?",
+          "back": "V = A_base × h, onde h é a distância perpendicular entre os planos das bases.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a relação entre geratriz g, altura h e raio r de um cone circular reto?",
+          "back": "g² = h² + r², pois h, r e g formam um triângulo retângulo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a área total de um cone circular reto com raio r e geratriz g?",
+          "back": "A_T = πr² + πrg, sendo πr² a área da base e πrg a área lateral.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o volume de uma esfera de raio R segundo a razão de Arquimedes com o cilindro circunscrito?",
+          "back": "V_esfera = 4/3 πR³, que equivale a 2/3 do volume do cilindro circunscrito de altura 2R.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que define um círculo máximo em uma esfera?",
+          "back": "É a interseção da esfera com um plano que contém seu centro; seu raio é igual ao raio da esfera.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre o raio r de um círculo mínimo, o raio R da esfera e a distância d do centro ao plano secante?",
+          "back": "r² = R² − d², com r < R quando o plano não contém o centro.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o volume de um setor esférico de raio R e altura de calota H?",
+          "back": "V = 2/3 πR²H, sendo H a altura da calota esférica que limita o setor.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a área de uma calota esférica de raio R e altura H?",
+          "back": "A = 2πRH, independente da posição do plano secante na esfera.",
           "tag": "Fórmula"
         }
       ]
