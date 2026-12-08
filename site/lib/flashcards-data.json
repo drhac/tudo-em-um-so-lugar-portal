@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:40:10.389Z",
+  "updatedAt": "2026-12-08T13:54:48.011Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -14539,6 +14539,124 @@
         {
           "front": "Qual a posição estoica sobre o determinismo causal e a responsabilidade moral?",
           "back": "Compatibilismo: tudo ocorre por cadeia de causas e destino, mas o assentimento às impressões está em nosso poder, preservando a responsabilidade pelas escolhas.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/fisica/impulso-e-quantidade-de-movimento": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "impulso-e-quantidade-de-movimento",
+      "updatedAt": "2026-12-08T13:55:28.512Z",
+      "cards": [
+        {
+          "front": "Um caminhão de 3000 kg se move a 10 m/s e uma bola de 0,2 kg a 100 m/s em sentidos opostos. Qual o momento total do sistema, considerando o sentido do caminhão positivo?",
+          "back": "O momento total é a soma vetorial: p_caminhao = 3000 kg × 10 m/s = 30000 kg·m/s e p_bola = 0,2 kg × (-100 m/s) = -20 kg·m/s. Logo, P_total = 30000 - 20 = 29980 kg·m/s, no sentido do caminhão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Uma força variada F(t) = 4t N atua sobre um corpo de t = 0 s a t = 3 s. Qual o impulso entregue?",
+          "back": "O impulso é a área sob a curva F-t: J = ∫₀³ 4t dt = [2t²]₀³ = 18 N·s. Como a força é positiva em todo o intervalo, o impulso é 18 N·s no sentido da força.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Uma bola de 0,5 kg bate em uma parede com velocidade 10 m/s e retorna com 8 m/s no sentido oposto. Qual a variação de seu momento?",
+          "back": "Tomando o sentido inicial como positivo: p_i = 0,5 × 10 = 5 kg·m/s e p_f = 0,5 × (-8) = -4 kg·m/s. A variação é Δp = p_f - p_i = -4 - 5 = -9 kg·m/s, ou seja, 9 kg·m/s no sentido oposto ao inicial.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Em uma colisão perfeitamente inelástica entre dois corpos isolados, o que se conserva e o que não se conserva?",
+          "back": "Conserva-se a quantidade de movimento total do sistema, mas não se conserva a energia cinética. Parte da energia cinética inicial é transformada em calor, deformação permanente e som, pois os corpos ficam unidos após o impacto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Um foguete de massa inicial 1000 kg expulsa gases e chega a 400 kg com velocidade de ejeção relativa de 2000 m/s. Desprezando forças externas, qual a variação de velocidade?",
+          "back": "Pela equação de Tsiolkovski: Δv = u ln(m₀/m) = 2000 ln(1000/400) ≈ 2000 × 0,916 ≈ 1832 m/s. O foguete ganha essa velocidade na direção oposta à ejeção dos gases.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Uma partícula se move a 0,8c. Qual o fator de Lorentz γ e como o momento relativístico se compara ao clássico?",
+          "back": "γ = 1/√(1 - 0,8²) = 1/√0,36 = 1/0,6 ≈ 1,667. O momento relativístico p = γm₀v é cerca de 1,667 vezes maior que o momento clássico mv para a mesma velocidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre o operador de impulso quântico na representação de posição e a derivada espacial?",
+          "back": "Na representação de posição, o operador do impulso na direção x é p̂x = -iℏ ∂/∂x. Ele atua sobre a função de onda ψ(x) derivando-a em relação à posição e multiplicando por -iℏ.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em mecânica relativística, a massa invariante m₀ de uma partícula depende de sua velocidade?",
+          "back": "Não. A massa invariante (ou massa em repouso) m₀ é uma propriedade intrínseca da partícula e não depende da velocidade. O que varia com a velocidade é o fator de Lorentz γ, que modifica o momento e a energia, não a massa.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Uma força de 200 N atua por 0,02 s em uma bola de 0,05 kg inicialmente em repouso. Qual a velocidade final da bola?",
+          "back": "Pelo princípio do impulso e da quantidade de movimento: J = FΔt = Δp = mv_f - 0. Logo, 200 × 0,02 = 0,05 × v_f, ou seja, 4 = 0,05 v_f, resultando em v_f = 80 m/s.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "No espaço de momento quântico, como o operador de impulso atua sobre a função de onda?",
+          "back": "Na representação de momento, o operador de impulso p̂ age por multiplicação direta pela variável p. Isso contrasta com a representação de posição, onde atua por derivação espacial, sendo as representações ligadas pela transformada de Fourier.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/filosofia/hegel-e-a-dialetica": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "hegel-e-a-dialetica",
+      "updatedAt": "2026-12-08T13:54:48.011Z",
+      "cards": [
+        {
+          "front": "Qual o sentido triplo do termo alemão Aufhebung na dialética hegeliana?",
+          "back": "Significa ao mesmo tempo suspender ou cancelar, preservar e elevar: o estágio anterior é superado como forma inadequada, mas conservado em sua verdade parcial dentro do estágio mais concreto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Hegel usa explicitamente o esquema mecânico tese-antítese-síntese?",
+          "back": "Não. Esse esquema é uma simplificação posterior; Hegel descreve um movimento imanente das categorias, onde cada conceito revela sua insuficiência interna e se transcende.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Na dialética do senhor e do escravo, por que o reconhecimento do senhor é instável?",
+          "back": "Por ser unilateral: depende do escravo subordinado, enquanto o escravo se transforma e se afirma pelo trabalho, revelando dependência recíproca.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as três partes da Enciclopédia das Ciências Filosóficas de Hegel?",
+          "back": "Lógica, Filosofia da Natureza e Filosofia do Espírito, que abrange o espírito subjetivo, objetivo e absoluto.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre idealismo subjetivo de Fichte e idealismo objetivo de Hegel?",
+          "back": "Fichte coloca o eu como princípio absoluto; Hegel defende que o espírito absoluto se realiza objetivamente na história, cultura, direito e religião.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como os hegelianos de esquerda, como Marx, invertem a dialética hegeliana?",
+          "back": "Transformam a dialética idealista do espírito em materialista, colocando as condições materiais e econômicas como base da realidade e da história.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual o papel das instituições na filosofia do direito de Hegel?",
+          "back": "Dão realidade concreta à liberdade, que passa do direito abstrato e da moralidade para a vida ética encarnada em família, sociedade civil e Estado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é a negação da negação na lógica hegeliana?",
+          "back": "Movimento dialético no qual a negação de um determinado é superada por uma negação que retém o primeiro em nível mais elevado e concreto.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o ponto de partida da Ciência da lógica de Hegel?",
+          "back": "O ser puro, indeterminado, que transita para o nada e, a partir dessa tensão, para o devir, iniciando o desenvolvimento das categorias lógicas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a dialética do senhor e do escravo não é uma lei empírica de emancipação?",
+          "back": "É uma análise conceitual das formas de reconhecimento, não uma previsão histórica de que toda dominação leva necessariamente à libertação do dominado.",
           "tag": "Pegadinha"
         }
       ]

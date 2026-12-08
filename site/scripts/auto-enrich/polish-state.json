@@ -2975,9 +2975,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T13:40:10.389Z"
+    },
+    "physics-content/impulso-e-quantidade-de-movimento": {
+      "subject": "Física",
+      "slug": "impulso-e-quantidade-de-movimento",
+      "deckKey": "naturezas/fisica/impulso-e-quantidade-de-movimento",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T13:55:28.512Z"
+    },
+    "philosophy-content/hegel-e-a-dialetica": {
+      "subject": "Filosofia",
+      "slug": "hegel-e-a-dialetica",
+      "deckKey": "humanas/filosofia/hegel-e-a-dialetica",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 725,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T13:54:48.011Z"
     }
   },
-  "lastRunAt": "2026-12-08T13:40:10.389Z",
+  "lastRunAt": "2026-12-08T13:54:48.011Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T13:40:10.389Z",
+  "lastRunAt": "2026-12-08T13:54:48.011Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12714,6 +12714,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T13:40:10.389Z"
+    },
+    {
+      "id": "physics-content/impulso-e-quantidade-de-movimento-p3-2026-12-08T13:55:28.512Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "impulso-e-quantidade-de-movimento",
+      "href": "/naturezas/fisica/impulso-e-quantidade-de-movimento/",
+      "beforeChars": 40830,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T13:55:28.512Z"
+    },
+    {
+      "id": "philosophy-content/hegel-e-a-dialetica-p3-2026-12-08T13:54:48.011Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "hegel-e-a-dialetica",
+      "href": "/humanas/filosofia/hegel-e-a-dialetica/",
+      "beforeChars": 52420,
+      "addedChars": 725,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T13:54:48.011Z"
     }
   ]
 }
