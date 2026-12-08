@@ -2423,9 +2423,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T07:54:59.155Z"
+    },
+    "chemistry-content/estequiometria": {
+      "subject": "Química",
+      "slug": "estequiometria",
+      "deckKey": "naturezas/quimica/estequiometria",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 59,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T08:10:00.401Z"
+    },
+    "math-content/binomio-de-newton": {
+      "subject": "Matemática",
+      "slug": "binomio-de-newton",
+      "deckKey": "exatas/matematica/binomio-de-newton",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 60,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T08:10:10.966Z"
     }
   },
-  "lastRunAt": "2026-12-08T07:54:59.155Z",
+  "lastRunAt": "2026-12-08T08:10:10.966Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

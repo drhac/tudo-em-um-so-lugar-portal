@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:54:59.155Z",
+  "updatedAt": "2026-12-08T08:10:10.966Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -11825,6 +11825,124 @@
         {
           "front": "A função parte inteira f(x)=⌊x⌋ é contínua em ℝ?",
           "back": "Não. É constante em cada intervalo [n,n+1) e apresenta descontinuidades nos pontos inteiros, onde há saltos na função.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/quimica/estequiometria": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "estequiometria",
+      "updatedAt": "2026-12-08T08:10:00.401Z",
+      "cards": [
+        {
+          "front": "Na reação N2 + 3H2 -> 2NH3, com 1 mol N2 e 2 mol H2, qual reagente é limitante e quantos mols de NH3 se formam?",
+          "back": "H2 é limitante porque 2/3 < 1/1. Formam-se 4/3 mol NH3 e sobra 1/3 mol N2.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual erro frequente ao identificar reagente limitante comparando diretamente as massas dos reagentes?",
+          "back": "Comparar massas diretamente sem converter para mols, pois os coeficientes estequiométricos referem-se a proporções de partículas, não de massa.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o volume molar de um gás ideal nas CNPT e nas CAP?",
+          "back": "CNPT: 22,4 L/mol (0 °C e 1 atm). CAP: aproximadamente 24,5 L/mol (25 °C e 1 atm).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula do rendimento percentual e qual condição deve ser respeitada entre quantidade real e teórica?",
+          "back": "Rendimento (%) = (quantidade real / quantidade teórica) x 100. Ambas devem estar na mesma unidade e base.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o número estequiométrico com sinal de cada espécie em aA + bB -> cC + dD?",
+          "back": "nu = (-a, -b, +c, +d). Negativo para reagentes consumidos, positivo para produtos formados e zero para catalisadores.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que representa a condição matricial S.v = 0 em redes reacionais?",
+          "back": "Representa o balanço de massa na forma matricial, onde S é a matriz estequiométrica e v o vetor de taxas de reação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como calcular a massa real de uma substância em uma amostra impura?",
+          "back": "Massa real = massa da amostra x (pureza / 100). A pureza corrige a presença de impurezas na amostra.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em reações competitivas paralelas com reagente comum A, como se aplica o balanço de massa global?",
+          "back": "n0(A) = n(A) remanescente + n(A) consumido na via 1 + n(A) consumido na via 2. A conservação da massa deve valer para todo o sistema.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é a extensão da reação e como ela relaciona a variação de mols de uma espécie?",
+          "back": "É a quantidade de reação que ocorreu. Delta n_i = nu_i x xi, onde nu_i é o número estequiométrico com sinal da espécie i.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a relação entre número de entidades N, quantidade de matéria n e constante de Avogadro?",
+          "back": "N = n x Na, onde Na = 6,02214076 x 10^23 entidades por mol.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "exatas/matematica/binomio-de-newton": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "binomio-de-newton",
+      "updatedAt": "2026-12-08T08:10:10.966Z",
+      "cards": [
+        {
+          "front": "Qual a fórmula geral do termo de índice k na expansão de (a+b)^n para inteiro n>=0?",
+          "back": "O termo geral é C(n,k) a^(n-k) b^k, com C(n,k)=n!/[k!(n-k)!], k=0,...,n. Os expoentes de a descem de n a 0 e os de b sobem de 0 a n, com soma dos expoentes igual a n.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o coeficiente de x^2 na expansão de (x+2)^5?",
+          "back": "O termo com x^2 corresponde a k=3: C(5,3) x^2 2^3 = 10·x^2·8 = 80 x^2. Portanto o coeficiente é 80.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o valor da soma dos coeficientes binomiais de ordem n?",
+          "back": "Fazendo a=b=1 em (a+b)^n, obtemos Σ_{k=0}^n C(n,k)=2^n, válido para todo inteiro n>=0.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o valor da soma alternada Σ_{k=0}^n (-1)^k C(n,k) para n>=1?",
+          "back": "Fazendo a=1 e b=-1 em (a+b)^n, obtemos (1-1)^n=0, logo Σ_{k=0}^n (-1)^k C(n,k)=0 para n>=1.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a condição de convergência da série binomial generalizada (1+x)^α?",
+          "back": "A série converge absolutamente para |x|<1. Para |x|=1 a convergência depende de α; para |x|>1 diverge, exceto casos degenerados.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como se define o coeficiente binomial generalizado C(α,k) para α real e k>=0?",
+          "back": "C(α,k)=α(α-1)...(α-k+1)/k!, com C(α,0)=1. Se α=n inteiro não negativo e k>n, o coeficiente se anula.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a fórmula do coeficiente multinomial para dividir n objetos em m classes de tamanhos k1,...,km?",
+          "back": "O coeficiente é n!/(k1! k2! ... km!), com k1+...+km=n. Cada ki! corrige as permutações internas indistinguíveis da i-ésima classe.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual o coeficiente de x^3 y^2 na expansão de (x+y+z)^6?",
+          "back": "Usando o coeficiente multinomial com k1=3, k2=2, k3=1: 6!/(3!2!1!)=720/(6·2·1)=60.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a identidade de Chu-Vandermonde para coeficientes binomiais?",
+          "back": "Σ_{k=0}^r C(m,k) C(n,r-k)=C(m+n,r), válida para inteiros não negativos m,n,r. É útil para coeficiente de x^r em (1+x)^m(1+x)^n.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha comum ao confundir (a+b)^n com a^n+b^n?",
+          "back": "(a+b)^n não é igual a a^n+b^n para n>=2. Os termos cruzados com coeficientes binomiais são essenciais; omiti-los é erro grave em vestibular.",
           "tag": "Pegadinha"
         }
       ]

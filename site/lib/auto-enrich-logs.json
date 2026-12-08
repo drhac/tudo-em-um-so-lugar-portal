@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T07:54:59.155Z",
+  "lastRunAt": "2026-12-08T08:10:10.966Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11932,6 +11932,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T07:54:59.155Z"
+    },
+    {
+      "id": "chemistry-content/estequiometria-p3-2026-12-08T08:10:00.401Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "estequiometria",
+      "href": "/naturezas/quimica/estequiometria/",
+      "beforeChars": 42956,
+      "addedChars": 59,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T08:10:00.401Z"
+    },
+    {
+      "id": "math-content/binomio-de-newton-p3-2026-12-08T08:10:10.966Z",
+      "phase": 3,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "binomio-de-newton",
+      "href": "/exatas/matematica/binomio-de-newton/",
+      "beforeChars": 32352,
+      "addedChars": 60,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T08:10:10.966Z"
     }
   ]
 }
