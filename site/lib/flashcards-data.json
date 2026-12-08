@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:25:18.100Z",
+  "updatedAt": "2026-12-08T04:40:30.627Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10194,6 +10194,124 @@
           "front": "Qual é a relação fundamental de erro para um sistema linear perturbado (A + ΔA)(x + Δx) = b + Δb?",
           "back": "Desprezando termos de segunda ordem, AΔx é aproximadamente igual a Δb menos ΔA vezes x, levando ao limite do erro relativo na solução ser limitado por cond(A) vezes a soma dos erros relativos nos dados.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/sociologia/durkheim": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "durkheim",
+      "updatedAt": "2026-12-08T04:41:27.889Z",
+      "cards": [
+        {
+          "front": "Qual o critério de Durkheim para distinguir fato social de hábito individual?",
+          "back": "Fato social é modo coletivo de agir, pensar e sentir, exterior ao indivíduo, dotado de poder de coerção e generalizado no grupo. Hábito individual carece dessa dimensão coletiva e institucional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual sanção jurídica predomina na solidariedade mecânica e qual na orgânica?",
+          "back": "Sanções repressivas predominam na solidariedade mecânica, defendendo a consciência coletiva forte. Sanções restitutivas predominam na orgânica, restaurando relações perturbadas pela divisão do trabalho.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que Durkheim considera o crime um fato social normal?",
+          "back": "Por ser universal, presente em todas as sociedades, e funcional, pois reafirma os valores coletivos e define os limites morais através da reação social ao desvio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre consciência coletiva e representações coletivas?",
+          "back": "Consciência coletiva é o sistema subjacente de crenças e sentimentos comuns. Representações coletivas são suas manifestações concretas: símbolos, mitos, ritos e normas que a materializam.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é anomia segundo Durkheim e em que contexto ocorre?",
+          "back": "Falta de regulação das necessidades e aspirações individuais, típica de períodos de crise ou transição rápida, desligando o indivíduo das normas sociais e gerando desintegração.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual tipo de suicídio está ligado à baixa integração social e qual à regulação excessiva?",
+          "back": "Suicídio egoísta resulta da baixa integração social. Suicídio altruísta resulta da integração excessiva, onde o indivíduo é absorvido pelo grupo e sacrifica-se por ele.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Para Durkheim, o sagrado se confunde com o divino ou sobrenatural?",
+          "back": "Não. O sagrado é um conjunto de coisas protegidas e proibidas pela sociedade, separado do profano por interdições coletivas, independentemente de essência metafísica ou sobrenatural.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a função social da punição na teoria durkheimiana?",
+          "back": "A punição tem função expressiva: reafirma os valores coletivos ofendidos pelo crime e restaura a consciência coletiva, não servindo apenas para prevenir ou reparar danos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são ritos de intensificação e qual seu efeito segundo Durkheim?",
+          "back": "Ritos que renovam a efervescência coletiva e regeneram as representações coletivas, reforçando a coesão social e a identificação dos indivíduos com o grupo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual erro comum ao aplicar a distinção entre sanções repressivas e restitutivas?",
+          "back": "Acreditar que o tipo de sanção depende da gravidade do crime. Na verdade, depende do tipo de solidariedade e da natureza da consciência coletiva da sociedade.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/matematica/progressoes-geometricas": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "progressoes-geometricas",
+      "updatedAt": "2026-12-08T04:40:30.627Z",
+      "cards": [
+        {
+          "front": "Em uma PG, uma cultura começa com 200 células e triplica a cada ciclo. Qual é o número de células após 5 ciclos completos e por que o índice do termo é 6?",
+          "back": "Após 5 ciclos, a₆ = 200·3⁵ = 48.600 células. O índice é 6 porque o valor inicial corresponde ao ciclo zero, ou seja, ao primeiro termo da sequência, e cada ciclo adiciona uma multiplicação por 3.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula do termo geral de uma PG e por que o expoente da razão é n-1?",
+          "back": "aₙ = a₁·q^(n-1). O expoente é n-1 porque são necessárias n-1 multiplicações pela razão q para ir do primeiro termo a₁ até o termo aₙ.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Uma PG infinita com primeiro termo diferente de zero admite soma finita S∞ apenas em qual condição sobre a razão q?",
+          "back": "A soma infinita S∞ = a₁/(1-q) converge apenas quando |q| < 1. Se |q| ≥ 1 e a₁ ≠ 0, as somas parciais divergem.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Se q = 0 em uma PG com a₁ ≠ 0, o que acontece com os termos a partir do segundo?",
+          "back": "Quando q = 0, a partir do segundo termo todos os termos são nulos, degenerando a progressão.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Para q = -1 em uma PG com a₁ ≠ 0, como se comporta a sequência?",
+          "back": "A sequência alterna entre a₁ e -a₁ (período 2), não converge e a série infinita diverge.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Em uma PG de razão complexa q = ρe^(iθ), como o módulo e o argumento do n-ésimo termo evoluem?",
+          "back": "|zₙ| = |z₀|·ρⁿ e arg(zₙ) = arg(z₀) + nθ (mod 2π). O módulo segue progressão geométrica real de razão ρ, enquanto o argumento acumula rotações de θ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Se ρ = 1 e θ/(2π) é irracional em uma PG de razão complexa, o que ocorre com os termos no plano complexo?",
+          "back": "Os termos permanecem sobre a circunferência de raio |z₀| e são densos nela, ou seja, se aproximam arbitrariamente de qualquer ponto da circunferência, sem periodicidade.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o raio de convergência R da série de potências ∑ a·rⁿ·xⁿ associada a uma PG de razão r ≠ 0?",
+          "back": "R = 1/|r|. A série converge absolutamente para |x| < 1/|r| e diverge para |x| > 1/|r|. Se r = 0, R = ∞.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em uma q-progressão elementar definida por aₙ₊₁ = qⁿ·aₙ, qual é a forma do termo geral aₙ?",
+          "back": "aₙ = a₀·q^(n(n-1)/2). O expoente cresce quadraticamente com n, diferentemente da PG clássica onde cresce linearmente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o erro comum ao modelar um fenômeno real com PG quanto ao instante inicial?",
+          "back": "Tratar o instante inicial como um “ciclo zero” adicional. O valor inicial deve ser o primeiro termo a₁ (expoente n-1 = 0), não um termo anterior à sequência.",
+          "tag": "Pegadinha"
         }
       ]
     }

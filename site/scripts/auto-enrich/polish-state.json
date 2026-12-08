@@ -2087,9 +2087,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T04:25:18.100Z"
+    },
+    "sociology-content/durkheim": {
+      "subject": "Sociologia",
+      "slug": "durkheim",
+      "deckKey": "humanas/sociologia/durkheim",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 56,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T04:41:27.889Z"
+    },
+    "math-content/progressoes-geometricas": {
+      "subject": "Matemática",
+      "slug": "progressoes-geometricas",
+      "deckKey": "exatas/matematica/progressoes-geometricas",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T04:40:30.627Z"
     }
   },
-  "lastRunAt": "2026-12-08T04:25:18.100Z",
+  "lastRunAt": "2026-12-08T04:40:30.627Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
