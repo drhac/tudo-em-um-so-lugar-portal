@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:10:29.754Z",
+  "updatedAt": "2026-12-08T10:25:34.373Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -12888,6 +12888,124 @@
           "front": "Qual é o impacto da reprodução técnica e dos NFTs na aura da obra de arte?",
           "back": "A reprodução técnica e cópias digitais, incluindo NFTs, afetam a aura da obra original e transformam a leitura de autenticidade e procedência.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "naturezas/quimica/quimica-do-carbono": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "quimica-do-carbono",
+      "updatedAt": "2026-12-08T10:26:33.529Z",
+      "cards": [
+        {
+          "front": "Por que CO2, CO, carbonatos e cianetos, apesar de conterem carbono, são classificados como inorgânicos?",
+          "back": "Por exceção à fronteira tradicional, esses compostos de carbono são tratados na Química Inorgânica; ter carbono não basta para classificar uma substância como orgânica.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o número máximo de ligações covalentes que um átomo de carbono pode formar em sua tetravalência ideal?",
+          "back": "Quatro ligações covalentes, permitindo ligações simples, duplas e triplas com outros carbonos ou heteroátomos como H, O, N, S e halogênios.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula geral de um alcano acíclico saturado com n carbonos?",
+          "back": "CnH2n+2, aplicável apenas a alcanos de cadeia aberta sem insaturações nem anéis.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a ordem de estabilidade dos cátiones de carbono alifáticos?",
+          "back": "Terciário > secundário > primário > metila, devido ao efeito indutivo doador dos grupos alquila e à hiperconjugação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que cátiones vinílicos e arílicos são altamente instáveis?",
+          "back": "Porque o carbono carregado estaria hibridizado sp ou parte do anel aromático, com o orbital p vazio não alinhado adequadamente, impedindo estabilização por ressonância ou hiperconjugação eficaz.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a regra de orientação dos substituintes ativadores orto/para-dirigentes em SAE?",
+          "back": "Eles direcionam o eletrofílico para as posições orto e para do anel benzênico, aumentando a densidade eletrônica nesses sítios por ressonância ou efeito indutivo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre polimerização por crescimento em etapas e por crescimento em cadeia?",
+          "back": "No crescimento em etapas, monômeros reagem a qualquer momento formando polímeros gradualmente; no crescimento em cadeia, há iniciação, propagação e terminação com crescimento rápido de cadeias ativas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o índice de polidispersidade de um polímero e como é calculado?",
+          "back": "É a razão entre a massa molar média ponderada e a massa molar média em número (Mw/Mn), indicando a distribuição de massas molares nas cadeias poliméricas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são isômeros funcionais? Dê um exemplo.",
+          "back": "São compostos com mesma fórmula bruta, mas pertencentes a classes funcionais diferentes, como etanol e dimetil éter, ambos C2H6O.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a regra de Hückel para aromaticidade em compostos monocíclicos planos?",
+          "back": "Um composto é aromático se for cíclico, planar, totalmente conjugado e possuir 4n + 2 elétrons π deslocalizados, sendo n um número inteiro não negativo.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "outros/artes/fotografia-e-audiovisual": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "fotografia-e-audiovisual",
+      "updatedAt": "2026-12-08T10:25:34.373Z",
+      "cards": [
+        {
+          "front": "Por que a fotografia não é considerada uma janela neutra para a realidade?",
+          "back": "Porque posição da câmera, lente, foco, exposição, instante, edição e circulação condicionam a imagem, construindo um ponto de vista e não uma cópia fiel da realidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre som diegético e extradiegético no audiovisual?",
+          "back": "O som diegético possui fonte visível ou implícita no mundo representado pelos personagens, enquanto o extradiegético, como a trilha sonora, acompanha a cena sem fonte naquele universo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a lei que governa a refração da luz entre meios de índices refrativos diferentes?",
+          "back": "A lei de Snell: n1 sen(theta1) = n2 sen(theta2), onde os ângulos são medidos em relação à normal da superfície de separação entre os meios.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a exceção ao comportamento da luz ao passar do vidro para o ar?",
+          "back": "Se o ângulo de incidência for maior que o ângulo crítico, ocorre reflexão total interna e a luz não refrata para o ar, refletindo-se totalmente no meio mais denso.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o papel da gelatina na emulsão fotográfica analógica?",
+          "back": "A gelatina atua como matriz coloidal que suspende os cristais de halogeneto de prata, controlando o tamanho dos grãos, a permeabilidade a reagentes e a coesão da camada sensível.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a principal diferença de leitura entre sensores CCD e CMOS?",
+          "back": "O CCD transfere cargas sequencialmente para um único nó de leitura, enquanto o CMOS possui amplificadores em cada pixel, permitindo leitura mais rápida e menor consumo de energia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha do filtro de Bayer nos sensores digitais?",
+          "back": "Cada pixel captura apenas uma cor (vermelho, verde ou azul), sendo as cores ausentes em cada pixel estimadas por demosaicagem a partir dos pixels vizinhos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a vantagem da exposição à direita no histograma?",
+          "back": "Deslocar a exposição para os tons claros maximiza o uso de níveis tonais disponíveis e reduz o ruído nas sombras, desde que não haja corte de luzes (clipping).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre tiptotipia e cianotipia?",
+          "back": "A tiptotipia usa sais de ferro e prata para imagens marrons, enquanto a cianotipia usa ferricianeto de potássio e citrato de ferro amonal, produzindo imagens azul-ciano.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a relação entre número f e profundidade de campo?",
+          "back": "Quanto maior o número f (diafragma mais fechado), maior a profundidade de campo, ou seja, maior a faixa de distância que aparece nítida na imagem.",
+          "tag": "Fórmula"
         }
       ]
     }

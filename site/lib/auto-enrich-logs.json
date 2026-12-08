@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T10:10:29.754Z",
+  "lastRunAt": "2026-12-08T10:25:34.373Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12238,6 +12238,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T10:10:29.754Z"
+    },
+    {
+      "id": "chemistry-content/quimica-do-carbono-p3-2026-12-08T10:26:33.529Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "quimica-do-carbono",
+      "href": "/naturezas/quimica/quimica-do-carbono/",
+      "beforeChars": 61598,
+      "addedChars": 4,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T10:26:33.529Z"
+    },
+    {
+      "id": "art-content/fotografia-e-audiovisual-p3-2026-12-08T10:25:34.373Z",
+      "phase": 3,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "fotografia-e-audiovisual",
+      "href": "/outros/artes/fotografia-e-audiovisual/",
+      "beforeChars": 41745,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T10:25:34.373Z"
     }
   ]
 }
