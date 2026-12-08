@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T14:40:00.253Z",
+  "lastRunAt": "2026-12-08T14:56:17.102Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12850,6 +12850,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T14:40:00.253Z"
+    },
+    {
+      "id": "physics-content/ondulatoria-p3-2026-12-08T14:55:39.790Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "ondulatoria",
+      "href": "/naturezas/fisica/ondulatoria/",
+      "beforeChars": 40465,
+      "addedChars": 1512,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T14:55:39.790Z"
+    },
+    {
+      "id": "philosophy-content/escolas-filosoficas-p3-2026-12-08T14:56:17.102Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "escolas-filosoficas",
+      "href": "/humanas/filosofia/escolas-filosoficas/",
+      "beforeChars": 86550,
+      "addedChars": -6,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T14:56:17.102Z"
     }
   ]
 }

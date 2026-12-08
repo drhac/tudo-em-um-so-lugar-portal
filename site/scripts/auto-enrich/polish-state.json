@@ -3071,9 +3071,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T14:40:00.253Z"
+    },
+    "physics-content/ondulatoria": {
+      "subject": "Física",
+      "slug": "ondulatoria",
+      "deckKey": "naturezas/fisica/ondulatoria",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 1512,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T14:55:39.790Z"
+    },
+    "philosophy-content/escolas-filosoficas": {
+      "subject": "Filosofia",
+      "slug": "escolas-filosoficas",
+      "deckKey": "humanas/filosofia/escolas-filosoficas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": -6,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T14:56:17.102Z"
     }
   },
-  "lastRunAt": "2026-12-08T14:40:00.253Z",
+  "lastRunAt": "2026-12-08T14:56:17.102Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

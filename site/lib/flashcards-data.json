@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:40:00.253Z",
+  "updatedAt": "2026-12-08T14:56:17.102Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -15011,6 +15011,124 @@
         {
           "front": "Qual a relação entre mal moral, mal físico e a permissão divina?",
           "back": "O mal moral decorre da livre escolha humana; o mal físico pode ser permitido por Deus como consequência ou meio de correção, sem que Deus seja autor do pecado, pois o mal é privação de bem devido.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/fisica/ondulatoria": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "ondulatoria",
+      "updatedAt": "2026-12-08T14:55:39.790Z",
+      "cards": [
+        {
+          "front": "Uma onda mecânica se propaga de um meio para outro onde sua velocidade muda. O que permanece constante e o que muda?",
+          "back": "A frequência f permanece constante, pois é determinada pela fonte. A velocidade v e o comprimento de onda λ mudam, mantendo v = λf.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em uma onda harmônica y(x,t) = A sen(kx - ωt + φ), o que representam k e ω e qual o sentido de propagação?",
+          "back": "k = 2π/λ é o número de onda e ω = 2πf a frequência angular. O sinal menos entre kx e ωt indica propagação no sentido positivo de x.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O som no ar é classificado como onda transversal ou longitudinal? Justifique.",
+          "back": "Longitudinal. A perturbação das partículas do ar ocorre paralelamente à direção de propagação, formando regiões de compressão e rarefação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Duas fontes coerentes em fase emitem ondas de comprimento λ. Qual diferença de caminho Δr causa interferência destrutiva total?",
+          "back": "Δr = (n + 1/2)λ, com n = 0, 1, 2, ... A diferença de fase ímpar múltipla de π faz máximos coincidirem com mínimos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Na interferência de duas fontes, se houver diferença de fase inicial Δφ₀ entre elas, como fica a condição de construtiva em P?",
+          "back": "A condição passa a depender da diferença de fase total Δφ = kΔr + Δφ₀. Construtiva quando Δφ = 2πn, não apenas Δr = nλ.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Segundo Huygens-Fresnel, como se determina a nova frente de onda a partir de uma frente existente?",
+          "back": "Cada ponto da frente de onda atua como fonte secundária de ondas esferoidais; a nova frente é a envelopa das somas vetoriais dessas ondas secundárias.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para uma fenda única de largura a, qual é a condição para ocorrência de mínimos na difração?",
+          "back": "a sen(θ) = nλ, com n = 1, 2, 3, ... (n ≠ 0). O máximo central é o mais intenso e largo; os secundários são menores.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em uma grade de difração, o que mede o poder resolutivo e qual sua fórmula?",
+          "back": "O poder resolutivo mede a capacidade de separar duas wavelengths próximas: R = λ/Δλ = mN, onde m é a ordem e N o número de sulcos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a lei de Bragg para difração de raios X em cristais e o que representam suas variáveis?",
+          "back": "2d sen(θ) = nλ, onde d é o espaçamento entre planos reticulares, θ o ângulo de incidência, n a ordem e λ o comprimento de onda.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Para uma corda fixa nas duas extremidades de comprimento L, quais são os comprimentos de onda possíveis de ondas estacionárias?",
+          "back": "L = n λ_n / 2, com n = 1, 2, 3, ... Logo λ_n = 2L/n. A corda deve conter um número inteiro de meias-ondas.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/filosofia/escolas-filosoficas": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "escolas-filosoficas",
+      "updatedAt": "2026-12-08T14:56:17.102Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre pré-socráticos e Sócrates quanto ao foco filosófico principal?",
+          "back": "Pré-socráticos investigam a physis e princípios do cosmos; Sócrates volta a filosofia para a vida examinada, ética e autoconhecimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o rótulo pré-socrático é cronologicamente impreciso?",
+          "back": "Alguns pensadores chamados pré-socráticos foram contemporâneos de Sócrates e seus textos sobrevivem apenas em fragmentos e testemunhos posteriores.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a tese central de Parmênides sobre o ser e o não-ser?",
+          "back": "O ser é e não pode não-ser; o não-ser não é e não pode ser pensado, pois o pensar pressupõe algo que é.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a distinção entre patrística e escolástica na filosofia medieval?",
+          "back": "Patrística são os Padres da Igreja dos séculos II-VIII; escolástica é o método medieval de síntese fé-raza, com destaque para Tomás de Aquino.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a contribuição de Tomás de Aquino à prova da existência de Deus?",
+          "back": "As cinco vias, argumentos a partir do movimento, causalidade, contingência, graus de perfeição e ordem final no universo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é a navalha de Ockham e seu uso filosófico?",
+          "back": "Não multiplicar entidades além do necessário; princípio de parcimônia usado por Guilherme de Ockham contra a síntese tomista.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre realistas e nominalistas sobre universais na escolástica?",
+          "back": "Realistas afirmam que universais existem ante res; nominalistas dizem que universais são apenas nomes ou conceitos mentais.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais são os quatro pramanas admitidos pela escola Nyaya indiana?",
+          "back": "Percepção direta, inferência, comparação e testemunho confiável são os instrumentos válidos de conhecimento no Nyaya.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a ontologia central do Vaisheshika indiano?",
+          "back": "Atomismo pluralista: o mundo físico é composto por átomos eternos e indivisíveis que se combinam para formar os objetos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre Popper e Kuhn sobre o progresso científico?",
+          "back": "Popper vê progresso por falsificações e conjecturas; Kuhn vê revoluções de paradigma e ciência normal entre crises.",
           "tag": "Pegadinha"
         }
       ]
