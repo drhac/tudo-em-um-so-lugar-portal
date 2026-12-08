@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:25:30.360Z",
+  "updatedAt": "2026-12-08T07:40:29.074Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -11589,6 +11589,124 @@
         {
           "front": "O que são números p-ádicos e em que diferem dos reais?",
           "back": "São uma completude de Q em relação à métrica p-ádica, baseada na divisibilidade por p, diferente da métrica usual de R. Formam um corpo Q_p com topologia não arquimediana.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/quimica/eletroquimica": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "eletroquimica",
+      "updatedAt": "2026-12-08T07:40:38.953Z",
+      "cards": [
+        {
+          "front": "Em uma célula eletrolítica, qual eletrodo sofre oxidação e qual sofre redução, independentemente da polaridade?",
+          "back": "Ânodo: oxidação. Cátodo: redução. Essa definição vale tanto para pilhas galvânicas quanto para células eletrolíticas; apenas as polaridades se invertem entre os dois tipos de célula.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula de Faraday para calcular a massa depositada na eletrólise ideal?",
+          "back": "m = M·Q/(zF), com Q = I·t. Onde M é massa molar, Q carga em coulombs, z número de elétrons transferidos e F≈96485 C/mol.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o erro comum ao calcular E°pilha usando potenciais de redução tabelados?",
+          "back": "E°pilha = E°cátodo − E°ânodo, usando diretamente os potenciais de redução padrão. Não inverter o sinal do ânodo nem usar potenciais de oxidação tabelados.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que a equação de Nernst relaciona e qual sua forma simplificada a 25 °C?",
+          "back": "Relaciona o potencial E em condições não-padrão com E° e o quociente de reação Q: E = E° − (RT/nF) ln Q. A 25 °C: E = E° − (0,0592/n) log Q.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em uma célula de concentração com eletrodos do mesmo metal, qual compartimento atua como ânodo?",
+          "back": "O compartimento de menor concentração de íons do metal atua como ânodo, onde ocorre oxidação do metal sólido para aumentar a concentração local.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a relação entre ΔG° e a constante de equilíbrio K para uma reação redox?",
+          "back": "ΔG° = −nFE° = −RT ln K. Logo, log K = nE°/0,0592 a 25 °C. E° positivo implica K > 1 e reação termodinamicamente espontânea.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são sobrepotenciais de ativação, concentração e óhmico na cinética eletroquímica?",
+          "back": "São tensões extras necessárias para vencer, respectivamente, a barreira de transferência de elétrons, a difusão de espécies até a interface e a resistência elétrica do eletrólito (IR).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o princípio da proteção catódica por ânodo de sacrifício na corrosão do ferro?",
+          "back": "Um metal mais ativo (ex: Zn) se oxida preferencialmente como ânodo, enquanto o ferro se torna cátodo e fica protegido contra oxidação.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a função da ponte salina em uma pilha galvânica?",
+          "back": "Manter a eletroneutralidade das semicélulas permitindo a migração de íons; cátions migram para o cátodo e ânions para o ânodo. Não transporta elétrons.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a diferença fundamental entre eletrodo ativo e inerte em eletrólise?",
+          "back": "Eletrodo ativo participa da reação (pode se oxidar ou reduzir); eletrodo inerte (Pt, grafite) apenas conduz elétrons sem entrar na semirreação do eletrodo.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/matematica/conjuntos-e-intervalos": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "conjuntos-e-intervalos",
+      "updatedAt": "2026-12-08T07:40:29.074Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre 3∈A e {3}⊆A, e quando cada afirmação é verdadeira?",
+          "back": "3∈A significa que 3 é elemento de A. {3}⊆A significa que o conjunto unitário {3} é subconjunto de A, o que ocorre se e somente se 3∈A. Elemento e conjunto são objetos de naturezas distintas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Se A={1,2} e B={2,3}, qual é A\\B e por que não equivale a B\\A?",
+          "back": "A\\B={1}, pois remove de A os elementos que estão em B. B\\A={3}. A diferença de conjuntos não é comutativa: depende da ordem, pois remove elementos do primeiro conjunto que aparecem no segundo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a cardinalidade do conjunto das partes P(A) se A tem n elementos finitos? Dê exemplo com n=3.",
+          "back": "|P(A)|=2ⁿ. Se A={a,b,c}, então P(A) tem 2³=8 subconjuntos: ∅, {a}, {b}, {c}, {a,b}, {a,c}, {b,c} e {a,b,c}.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em um conjunto parcialmente ordenado (poset), quaisquer dois elementos são sempre comparáveis? Justifique.",
+          "back": "Não. Em um poset a ordem é reflexiva, antissimétrica e transitiva, mas não necessariamente conexa. Pode haver elementos incomparáveis, ao contrário de um conjunto totalmente ordenado.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais intervalos de ℝ são compactos segundo Heine-Borel? (a) [0,1] (b) (0,1) (c) [0,∞)",
+          "back": "Apenas [0,1] é compacto, pois é fechado e limitado. (0,1) não é fechado e [0,∞) não é limitado. Em ℝ, compacidade equivale a ser fechado e limitado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a medida de Lebesgue do intervalo [a,b] e de (a,b)? E de um conjunto contável como ℚ∩[0,1]?",
+          "back": "m([a,b])=m((a,b))=b-a, pois pontos individuais têm medida zero. ℚ∩[0,1] é contável e portanto tem medida de Lebesgue zero.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Se X=[1,3] e Y=[2,4], qual é X+Y na aritmética de intervalos?",
+          "back": "X+Y=[1+2, 3+4]=[3,7]. A soma de intervalos soma os respectivos extremos inferiores e superiores.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que o Teorema de Bolzano-Weierstrass garante para toda sequência limitada de reais?",
+          "back": "Garante a existência de pelo menos uma subsequência convergente. É resultado fundamental da análise real, ligado à compacidade de intervalos fechados e limitados em ℝ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o complemento de A em relação ao universo U, e qual é a propriedade do conjunto vazio quanto a subconjuntos?",
+          "back": "Aᶜ=U\\A={x∈U | x∉A}. O conjunto vazio ∅ é subconjunto de todo conjunto, ou seja, ∅⊆A para qualquer A.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre conjunto finito e conjunto contável? Dê exemplo de cada um.",
+          "back": "Finito tem cardinal igual a um natural. Contável pode ser finito ou infinito, desde que exista bijeção com ℕ (ou subconjunto de ℕ). Exemplo finito: {1,2,3}. Exemplo contável infinito: ℤ. Exemplo incontável: ℝ.",
           "tag": "Conceito"
         }
       ]

@@ -2375,9 +2375,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T07:25:30.360Z"
+    },
+    "chemistry-content/eletroquimica": {
+      "subject": "Química",
+      "slug": "eletroquimica",
+      "deckKey": "naturezas/quimica/eletroquimica",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 1029,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T07:40:38.953Z"
+    },
+    "math-content/conjuntos-e-intervalos": {
+      "subject": "Matemática",
+      "slug": "conjuntos-e-intervalos",
+      "deckKey": "exatas/matematica/conjuntos-e-intervalos",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T07:40:29.074Z"
     }
   },
-  "lastRunAt": "2026-12-08T07:25:30.360Z",
+  "lastRunAt": "2026-12-08T07:40:29.074Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
