@@ -1655,9 +1655,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-07T23:55:05.800Z"
+    },
+    "history-content/presidentes-do-brasil": {
+      "subject": "História",
+      "slug": "presidentes-do-brasil",
+      "deckKey": "humanas/historia/presidentes-do-brasil",
+      "pagesChecked": 4,
+      "pagesPolished": 4,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 726,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T00:09:27.189Z"
+    },
+    "geometry-content/vetores": {
+      "subject": "Geometria",
+      "slug": "vetores",
+      "deckKey": "exatas/geometria/vetores",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T00:10:11.677Z"
     }
   },
-  "lastRunAt": "2026-12-07T23:55:05.800Z",
+  "lastRunAt": "2026-12-08T00:10:11.677Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

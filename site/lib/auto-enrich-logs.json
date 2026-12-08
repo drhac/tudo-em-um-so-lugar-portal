@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-07T23:55:05.800Z",
+  "lastRunAt": "2026-12-08T00:10:11.677Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -10844,6 +10844,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-07T23:55:05.800Z"
+    },
+    {
+      "id": "history-content/presidentes-do-brasil-p3-2026-12-08T00:09:27.189Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "presidentes-do-brasil",
+      "href": "/humanas/historia/presidentes-do-brasil/",
+      "beforeChars": 68855,
+      "addedChars": 726,
+      "pagesPolished": 4,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T00:09:27.189Z"
+    },
+    {
+      "id": "geometry-content/vetores-p3-2026-12-08T00:10:11.677Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "vetores",
+      "href": "/exatas/geometria/vetores/",
+      "beforeChars": 33144,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T00:10:11.677Z"
     }
   ]
 }

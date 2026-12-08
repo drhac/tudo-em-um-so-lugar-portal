@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:55:05.800Z",
+  "updatedAt": "2026-12-08T00:10:11.677Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -8089,6 +8089,124 @@
         {
           "front": "Qual é a principal vantagem e desvantagem da amostragem por conglomerados (clusters)?",
           "back": "Vantagem: reduz custos de deslocamento e listagem ao sortear grupos naturais. Desvantagem: aumenta o efeito de desenho por homogeneidade intra-grupo, reduzindo precisão.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/presidentes-do-brasil": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "presidentes-do-brasil",
+      "updatedAt": "2026-12-08T00:09:27.189Z",
+      "cards": [
+        {
+          "front": "Qual presidente foi eleito diretamente sob a Constituição de 1891 e reprimiu Canudos?",
+          "back": "Prudente de Morais, primeiro presidente civil eleito diretamente sob a Constituição de 1891, negociou o fim da Revolução Federalista e reprimiu brutalmente Canudos entre 1896 e 1897.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a natureza jurídica do Estado Novo de Getúlio Vargas?",
+          "back": "O Estado Novo nasceu de golpe de Estado em 1937, não de eleição direta. Vargas dissolveu o Congresso, cancelou eleições e outorgou Constituição autoritária, centralizando o poder e reprimindo opositores.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quem compôs a Junta Governativa Provisória de 1930 e por quanto tempo atuou?",
+          "back": "A Junta foi formada pelos generais Tasso Fragoso e João de Deus Mena Barreto e pelo almirante Isaías de Noronha. Exerceu o poder de 24 out. a 3 nov. 1930, quando entregou a Vargas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual presidente brasileiro se suicidou no cargo em 24 de agosto de 1954?",
+          "back": "Getúlio Vargas, em seu segundo governo (1951-1954), suicidou-se em 24 ago. 1954 após crise política desencadeada pelo atentado da rua Tonelero e pressões por sua renúncia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quem garantiu a posse de Juscelino Kubitschek em 1956 após crise sucessória?",
+          "back": "Nereu Ramos, vice-presidente do Senado, assumiu a presidência de 11 nov. 1955 a 31 jan. 1956, afastando Carlos Luz e assegurando a posse de Juscelino Kubitschek.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual ato institucional extinguiu partidos políticos no regime militar?",
+          "back": "O AI-2, editado durante o governo de Castelo Branco, extinguiu os partidos políticos existentes, impondo o bipartidarismo com ARENA e MDB.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quem governou o Brasil de 31 ago. a 30 out. 1969 após impedimento de Costa e Silva?",
+          "back": "Uma Junta Militar composta pelos ministros Aurélio de Lira Tavares, Augusto Rademaker e Márcio de Sousa e Melo governou o país, período em que foi promulgada a Emenda Constitucional nº 1.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual presidente foi o primeiro eleito diretamente após a ditadura militar?",
+          "back": "Fernando Collor foi o primeiro presidente eleito diretamente após o regime militar, governando de 15 mar. 1990 a 29 dez. 1992, quando renunciou durante processo de impeachment.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual plano econômico reduziu a hiperinflação no governo Itamar Franco?",
+          "back": "O Plano Real, implementado no governo Itamar Franco, reduziu drasticamente a hiperinflação no Brasil, estabilizando a economia e criando a URV como moeda de transição.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual presidente criou a Petrobras e o BNDE?",
+          "back": "Getúlio Vargas, em seu segundo governo (1951-1954), promoveu nacionalismo econômico e criou o BNDE e a Petrobras, enfrentando inflação e oposição política.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/vetores": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "vetores",
+      "updatedAt": "2026-12-08T00:10:11.677Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre vetor livre e vetor ligado em relação ao ponto de aplicação?",
+          "back": "Vetor livre pode ser transladado paralelamente sem alterar seu significado, como deslocamento e velocidade. Vetor ligado possui ponto de aplicação fixo; mudar esse ponto altera o efeito, como o momento de uma força em um corpo rígido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como calcular o vetor deslocamento de A para B e por que ele é independente da origem?",
+          "back": "AB = OB - OA, ou seja, subtraem-se as coordenadas do ponto inicial das do ponto final. É independente da origem porque qualquer translação de origem cancela na subtração das coordenadas dos vetores posição.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula da projeção ortogonal de u sobre v e o que representa o denominador?",
+          "back": "proj_v(u) = (u·v / ||v||²) v. O denominador ||v||² normaliza a projeção pelo quadrado do módulo de v, garantindo que o resultado seja um vetor na direção de v com comprimento igual ao componente de u sobre v.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a interpretação geométrica do módulo do produto vetorial a × b?",
+          "back": "O módulo ||a × b|| = ||a|| ||b|| sen θ equivale à área do paralelogramo gerado por a e b. Se os vetores são colineares, o produto vetorial é nulo, pois sen θ = 0.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O produto vetorial é comutativo? Justifique com a regra da mão direita.",
+          "back": "Não. É anticomutativo: a × b = -(b × a). Inverter a ordem inverte a direção do vetor resultante, conforme a regra da mão direita, que depende da ordem dos vetores a e b.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a fórmula do produto misto de três vetores e o que ele calcula geometricamente?",
+          "back": "a · (b × c) = det[a b c]. Geometricamente, seu valor absoluto é o volume do paralelepípedo gerado pelos três vetores. Se o resultado é zero, os vetores são coplanares.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a condição para dois vetores serem ortogonais usando produto escalar?",
+          "back": "Dois vetores não nulos u e v são ortogonais se e somente se u·v = 0. Isso ocorre porque u·v = ||u|| ||v|| cos θ, e cos θ = 0 quando θ = 90 graus.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a matriz de rotação no plano R² por um ângulo θ no sentido anti-horário?",
+          "back": "R(θ) = [[cos θ, -sen θ], [sen θ, cos θ]]. Ao multiplicar essa matriz por um vetor coluna (x, y), obtém-se as coordenadas do vetor rotacionado em torno da origem.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a diferença entre distância de um ponto a uma reta e distância entre retas cegas no R³?",
+          "back": "Distância ponto-reta é o comprimento da rejeição ortogonal do vetor QP em relação ao diretor v da reta. Distância entre retas cegas é o módulo da projeção do vetor ligando um ponto de cada reta sobre o vetor normal comum (v1 × v2).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são transformações afins e como diferem das lineares?",
+          "back": "Transformações afins são compostas por uma transformação linear seguida de uma translação: T(x) = Ax + b. Diferem das lineares porque não preservam necessariamente a origem, podendo deslocar objetos no espaço.",
           "tag": "Conceito"
         }
       ]
