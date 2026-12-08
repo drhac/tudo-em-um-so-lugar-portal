@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:25:25.991Z",
+  "updatedAt": "2026-12-08T06:40:31.988Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -11118,6 +11118,124 @@
           "front": "Qual é o erro comum ao resolver inequações quadráticas com Δ<0?",
           "back": "Acreditar que não há solução. Se Δ<0 e a>0, ax²+bx+c>0 vale para todo x real; se a<0, é negativa para todo x.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/sociologia/trabalho-e-capitalismo": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "trabalho-e-capitalismo",
+      "updatedAt": "2026-12-08T06:40:52.612Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre trabalho e força de trabalho para Marx?",
+          "back": "Trabalho é a atividade efetiva de transformar a natureza. Força de trabalho é a capacidade física e mental do trabalhador, que no capitalismo se torna mercadoria vendida ao capitalista em troca de salário.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a alienação do trabalho na análise de Marx?",
+          "back": "Não é apenas insatisfação no emprego, mas a separação objetiva do trabalhador em relação ao produto, ao processo produtivo, à sua essência humana e aos outros trabalhadores, decorrente da venda da força de trabalho.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre trabalho concreto e trabalho abstrato?",
+          "back": "Trabalho concreto é a atividade específica que produz valores de uso. Trabalho abstrato é o gasto indiferenciado de trabalho humano que cria valor e permite comparar mercadorias no mercado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como se calcula a taxa de mais-valia?",
+          "back": "Taxa de mais-valia = mais-valia dividida pelo capital variável (salários). Mede o grau de exploração do trabalho, ou seja, a proporção entre trabalho não pago e trabalho pago.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença entre mais-valia absoluta e relativa?",
+          "back": "Absoluta aumenta prolongando a jornada ou reduzindo intervalos. Relativa aumenta reduzindo o tempo necessário de trabalho por meio do aumento da produtividade, sem necessariamente prolongar a jornada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é fetichismo da mercadoria?",
+          "back": "É o fenômeno pelo qual relações sociais entre produtores aparecem como relações entre coisas (mercadorias), ocultando o trabalho humano incorporado e a exploração por trás das trocas de mercado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é divisão sexual do trabalho?",
+          "back": "É a distribuição socialmente construída de atividades entre homens e mulheres, não biológica, que no capitalismo invisibiliza o trabalho doméstico e de cuidado, realizado majoritariamente por mulheres e não remunerado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha sobre trabalho produtivo e improdutivo em Marx?",
+          "back": "Trabalho produtivo é aquele que produz mais-valia para o capital, independentemente de ser material. Trabalho improdutivo não gera mais-valia direta, como muitos serviços, mesmo sendo socialmente necessário.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza o neoliberalismo em relação ao trabalho?",
+          "back": "Desregulação, mobilidade internacional de capitais, flexibilização e precarização das relações de trabalho, enfraquecimento de sindicatos e redução da proteção social estatal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre capitalismo de bem-estar social e neoliberalismo?",
+          "back": "O primeiro prevê compromisso capital-trabalho, Estado regulador e proteção social. O segundo prioriza desregulação, livre mercado, privatizações e redução do papel do Estado na economia.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/matematica/funcao-modular": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "funcao-modular",
+      "updatedAt": "2026-12-08T06:40:31.988Z",
+      "cards": [
+        {
+          "front": "Qual a condição necessária e suficiente para f(x)=|g(x)| ser diferenciável em x0 onde g(x0)=0?",
+          "back": "f é diferenciável em x0 se e somente se g'(x0)=0. Caso contrário, os limites laterais da derivada são opostos e não nulos, gerando vértice e não-diferenciabilidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a derivada de f(x)=|g(x)| em x0 quando g(x0) é diferente de zero e g é diferenciável?",
+          "back": "f'(x0)=sgn(g(x0))·g'(x0). Se g(x0)>0, f'=g'; se g(x0)<0, f'=-g'. O módulo se comporta localmente como a própria função ou seu oposto.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Para |x-h|=d com d real, quantas soluções existem se d<0, d=0 e d>0?",
+          "back": "Se d<0 não há solução; se d=0 há uma solução x=h; se d>0 há duas soluções x=h-d e x=h+d, salvo restrições de domínio.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual propriedade algébrica do módulo permite afirmar que |a|² é igual a a² para todo real a?",
+          "back": "|a|²=a². Isso ocorre porque elevar ao quadrado elimina o sinal, sendo válido para todo número real a, positivo, negativo ou zero.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são os três axiomas que definem uma norma em um espaço vetorial sobre R ou C?",
+          "back": "Definiteza positiva: ||x||=0 sse x=0. Homogeneidade absoluta: ||αx||=|α|·||x||. Desigualdade triangular: ||x+y||≤||x||+||y||.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual desigualdade limita a diferença dos módulos por baixo em termos do módulo da diferença?",
+          "back": "||a|-|b||≤|a-b|. É a desigualdade reversa do triângulo, útil para estimar distâncias e provar continuidade de funções com módulo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em y=a|x-h|+k, o que determina se o vértice (h,k) é mínimo ou máximo local?",
+          "back": "Se a>0, o gráfico abre para cima e (h,k) é mínimo local. Se a<0, abre para baixo e (h,k) é máximo local. O valor de |a| controla a abertura dos braços.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a equação diferencial y'+a(t)|y|=f(t) não admite, em geral, uma única fórmula analítica em todo o domínio?",
+          "back": "Porque o sinal de y determina o ramo ativo: y>0 dá y'+a(t)y=f(t) e y<0 dá y'-a(t)y=f(t). A transição ocorre nos zeros de y, onde o vetor campo não é suave.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o domínio e a imagem da função modular real f(x)=|x| sem restrições?",
+          "back": "Domínio é ℝ e imagem é [0,∞). A função é contínua em todo ℝ, não diferenciável em x=0 e não é injetiva, pois |x|=|-x|.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual desigualdade fundamental relaciona normas de soma e diferenças em espaços normados, sendo essencial para demonstrar convergência?",
+          "back": "Desigualdade triangular: ||x+y||≤||x||+||y||. Ela garante que o caminho direto entre dois pontos não é maior que qualquer caminho indireto pelo espaço vetorial.",
+          "tag": "Fórmula"
         }
       ]
     }

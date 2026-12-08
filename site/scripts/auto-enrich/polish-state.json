@@ -2279,9 +2279,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T06:25:25.991Z"
+    },
+    "sociology-content/trabalho-e-capitalismo": {
+      "subject": "Sociologia",
+      "slug": "trabalho-e-capitalismo",
+      "deckKey": "humanas/sociologia/trabalho-e-capitalismo",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T06:40:52.612Z"
+    },
+    "math-content/funcao-modular": {
+      "subject": "Matemática",
+      "slug": "funcao-modular",
+      "deckKey": "exatas/matematica/funcao-modular",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 280,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T06:40:31.988Z"
     }
   },
-  "lastRunAt": "2026-12-08T06:25:25.991Z",
+  "lastRunAt": "2026-12-08T06:40:31.988Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
