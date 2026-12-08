@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:06:07.689Z",
+  "updatedAt": "2026-12-08T01:25:30.160Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -8670,6 +8670,124 @@
           "front": "O que acontece com os papéis do cateto oposto e adjacente se um novo ângulo agudo for escolhido no mesmo triângulo retângulo?",
           "back": "Os papéis se invertem: o cateto adjacente de um ângulo se torna o cateto oposto do outro ângulo agudo complementar.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/historia/reinos-africanos": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "reinos-africanos",
+      "updatedAt": "2026-12-08T01:25:14.114Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre o antigo reino de Gana e o atual país de Gana?",
+          "back": "São entidades distintas. O antigo reino de Gana (séculos IV-XIII) era dos Soninquês no Sahel; o país moderno adotou o nome apenas na independência, em 1957.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que a peregrinação de Mansa Musa ao Cairo não prova que o Mali controlava todo o comércio africano?",
+          "back": "Mostra prestígio e riqueza do imperador, mas não controle exclusivo. Outras regiões e reinos mantinham redes comerciais independentes do império malinque.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais foram os três grandes impérios sahelianos e em que ordem cronológica se sucederam?",
+          "back": "Gana (séculos IV-XIII), Mali (séculos XIII-XVI) e Songai (séculos XV-XVI), centrado em Gao e maior em extensão territorial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a base econômica do antigo reino de Gana?",
+          "back": "A riqueza vinha da taxação do ouro e do sal nas rotas transaarianas, controlando pontos de circulação entre campos auríferos e o deserto.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são as duas principais fontes históricas para os reinos africanos e seus respectivos limites?",
+          "back": "Fontes árabes (visão externa, possíveis vieses) e tradição oral/griots (memória local, difícil datação precisa). Arqueologia complementa ambas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a datação de ocupação e apogeu do sítio de Jenne-jeno?",
+          "back": "Ocupação a partir de 250 a.C., apogeu entre 400 e 1100 d.C., com declínio progressivo a partir do século XIV.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a característica política de Jenne-jeno sugerida pela ausência de muros e palácios monumentais?",
+          "back": "Organização política descentralizada, possivelmente baseada em corporações de artesãos e comerciantes, sem poder centralizado evidente.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais reinos interlacustres são citados e quem detinha o poder político em Buganda?",
+          "back": "Buganda, Bunyoro, Ruanda e Burundi. Em Buganda, o poder político detido pelo kabaka, auxiliado pelo conselho lukiko.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais foram os principais estados-cidade suáquis e qual língua serviu de franca na Costa Suáqui?",
+          "back": "Kilwa Kisiwani, Manda, Shanga e Sofala. O suáqui foi a língua franca, com escrita árabe-ajami.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o impacto da invasão marroquina de 1591 sobre o Império Songai?",
+          "back": "Armas de fogo contribuíram para a desagregação do poder central, embora redes e sociedades locais tenham continuado. Não foi um único fator a explicar o fim.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/geometria/quadrilateros": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "quadrilateros",
+      "updatedAt": "2026-12-08T01:25:30.160Z",
+      "cards": [
+        {
+          "front": "Qual a soma dos ângulos internos de um quadrilátero simples e por que um quadrilátero côncavo exige cuidado com diagonais?",
+          "back": "A soma é 360°, pois uma diagonal divide o quadrilátero em dois triângulos. No côncavo, um ângulo é reflexo (maior que 180°) e uma diagonal fica parcialmente fora da figura, impedindo o uso direto de fórmulas de área para convexos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na convenção inclusiva, um trapézio tem exatamente um par de lados paralelos?",
+          "back": "Não. Na convenção inclusiva, trapézio tem ao menos um par de lados paralelos, logo paralelogramos são casos particulares. Alguns currículos usam a convenção exclusiva (exatamente um par); declare a convenção em questões classificatórias.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais propriedades das diagonais são válidas em todo paralelogramo?",
+          "back": "As diagonais se bissectam (se cortam ao meio) e dividem o paralelogramo em dois triângulos congruentes. Lados opostos são iguais, ângulos opostos são iguais e ângulos consecutivos são suplementares.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a identidade de Euler para quadriláteros convexos e o que mede o termo 4g²?",
+          "back": "a² + b² + c² + d² = e² + f² + 4g², onde a,b,c,d são os lados, e,f as diagonais e g o segmento entre os pontos médios das diagonais. O termo 4g² mede o desvio em relação a um paralelogramo (g = 0 se e somente se for paralelogramo).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que é o teorema de Varignon e que figura é formada pelos pontos médios dos lados de qualquer quadrilátero?",
+          "back": "Os pontos médios dos lados de qualquer quadrilátero, tomados em ordem, formam um paralelogramo (paralelogramo de Varignon). Sua área é metade da área do quadrilátero original quando este é convexo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Um quadrilátero complexo (cruzado) obedece à soma de 360° para seus ângulos internos?",
+          "back": "Não. Quadriláteros complexos ou auto-interceptantes não são polígonos simples e não obedecem à soma usual de 360° para ângulos internos nem a fórmulas de área por decomposição direta em triângulos.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a fórmula de Bretschneider para a área de um quadrilátero convexo?",
+          "back": "K = sqrt((s-a)(s-b)(s-c)(s-d) - abcd·cos²((A+C)/2)), onde s é o semiperímetro e A,C são ângulos opostos. Para cíclicos, A+C = 180° e reduz-se à fórmula de Brahmagupta.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em um quadrilátero circunscrito, o que afirma a reta de Newton-Gauss?",
+          "back": "O centro da circunferência inscrita está sobre a reta de Newton, que une os pontos médios das diagonais. Essa reta também passa pelo ponto de interseção das bimedianas em quadriláteros tangenciais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual desigualdade de isoperimetria vale entre quadriláteros de mesmo perímetro?",
+          "back": "Entre todos os quadriláteros com perímetro fixo, o quadrado tem a maior área. Isso decorre da desigualdade isométrica e da simetria máxima do quadrado.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são bimedianas e onde se intersectam?",
+          "back": "Bimedianas unem os pontos médios de lados opostos. Elas se bissectam mutuamente e seu ponto de interseção é o baricentro das quatro massas iguais nos vértices, coincidindo com o centroide do quadrilátero.",
+          "tag": "Conceito"
         }
       ]
     }

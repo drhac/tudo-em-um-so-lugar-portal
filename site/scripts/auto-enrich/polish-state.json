@@ -1775,9 +1775,33 @@
       "flashcardsCount": 8,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T01:06:07.689Z"
+    },
+    "history-content/reinos-africanos": {
+      "subject": "História",
+      "slug": "reinos-africanos",
+      "deckKey": "humanas/historia/reinos-africanos",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 265,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T01:25:14.114Z"
+    },
+    "geometry-content/quadrilateros": {
+      "subject": "Geometria",
+      "slug": "quadrilateros",
+      "deckKey": "exatas/geometria/quadrilateros",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 395,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T01:25:30.160Z"
     }
   },
-  "lastRunAt": "2026-12-08T01:06:07.689Z",
+  "lastRunAt": "2026-12-08T01:25:30.160Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

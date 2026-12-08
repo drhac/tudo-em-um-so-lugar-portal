@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T01:06:07.689Z",
+  "lastRunAt": "2026-12-08T01:25:30.160Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11014,6 +11014,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T01:06:07.689Z"
+    },
+    {
+      "id": "history-content/reinos-africanos-p3-2026-12-08T01:25:14.114Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "reinos-africanos",
+      "href": "/humanas/historia/reinos-africanos/",
+      "beforeChars": 52795,
+      "addedChars": 265,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T01:25:14.114Z"
+    },
+    {
+      "id": "geometry-content/quadrilateros-p3-2026-12-08T01:25:30.160Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "quadrilateros",
+      "href": "/exatas/geometria/quadrilateros/",
+      "beforeChars": 36984,
+      "addedChars": 395,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T01:25:30.160Z"
     }
   ]
 }
