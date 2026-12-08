@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T10:40:21.104Z",
+  "lastRunAt": "2026-12-08T10:55:51.931Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12306,6 +12306,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T10:40:21.104Z"
+    },
+    {
+      "id": "chemistry-content/reacoes-quimicas-p3-2026-12-08T10:54:43.594Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "reacoes-quimicas",
+      "href": "/naturezas/quimica/reacoes-quimicas/",
+      "beforeChars": 28813,
+      "addedChars": 1084,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T10:54:43.594Z"
+    },
+    {
+      "id": "art-content/danca-e-corpo-p3-2026-12-08T10:55:51.931Z",
+      "phase": 3,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "danca-e-corpo",
+      "href": "/outros/artes/danca-e-corpo/",
+      "beforeChars": 56365,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T10:55:51.931Z"
     }
   ]
 }

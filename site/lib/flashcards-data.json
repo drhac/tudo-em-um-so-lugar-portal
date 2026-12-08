@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:40:21.104Z",
+  "updatedAt": "2026-12-08T10:55:51.931Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13123,6 +13123,124 @@
         {
           "front": "Por que não se deve interpretar uma obra antes de descrevê-la?",
           "back": "Porque a leitura visual exige separar observação, hipótese e evidência formal; o significado de elementos como linha diagonal depende do contexto, cultura e observador.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/quimica/reacoes-quimicas": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "reacoes-quimicas",
+      "updatedAt": "2026-12-08T10:54:43.594Z",
+      "cards": [
+        {
+          "front": "Qual é a regra correta para balancear uma equação química sem alterar a identidade das substâncias?",
+          "back": "Ajuste apenas os coeficientes estequiométricos para conservar cada elemento e a carga total. Nunca altere os índices dentro das fórmulas, pois isso mudaria as substâncias envolvidas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na equação 2H2 + O2 -> 2H2O, a proporção 2:1:2 pode ser lida corretamente em que unidades?",
+          "back": "Pode ser lida em número de partículas ou em mols de cada espécie. Não pode ser lida em massas iguais, pois 2 mol H2, 1 mol O2 e 2 mol H2O possuem massas diferentes.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual família de reação é representada por AgNO3(aq) + NaCl(aq) -> AgCl(s) + NaNO3(aq)?",
+          "back": "É uma substituição dupla (metátese) que também se configura como reação de precipitação, pois os íons trocam de parceiro e formam o sólido pouco solúvel AgCl.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em uma reação de combustão incompleta de hidrocarboneto com oxigênio insuficiente, quais produtos podem se formar além de CO2 e H2O?",
+          "back": "Podem se formar monóxido de carbono (CO) e fuligem (carbono elementar), devido à falta de oxigênio para oxidação completa do carbono a CO2.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o critério de espontaneidade de uma reação segundo a energia livre de Gibbs?",
+          "back": "Uma reação é espontânea quando Delta G é negativo (Delta G < 0). Se Delta G > 0, é não espontânea; se Delta G = 0, o sistema está em equilíbrio.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Segundo a lei de Hess, como calcular a entalpia de uma reação que não pode ser medida diretamente?",
+          "back": "Some as entalpias de reações intermediárias conhecidas, desde que suas somas resultem na equação termoquímica desejada, respeitando coeficientes e estados físicos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a entalpia de reacao depende dos estados fisicos das substancias?",
+          "back": "Mudanças de fase envolvem calor latente, alterando o valor de Delta H. Por exemplo, a combustao que produz agua liquida tem Delta H diferente daquela que produz agua vapor.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual e a diferenca entre oxi e reducao em termos de numero de oxidacao e transferencia de eletrons?",
+          "back": "Oxidacao e perda de eletrons com aumento do NOX; reducao e ganho de eletrons com diminuicao do NOX. Em qualquer redox, ambas ocorrem simultaneamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que a equacao de Arrhenius relaciona e como a temperatura afeta a constante de velocidade?",
+          "back": "Relaciona k a temperatura e energia de ativacao: k = A e^(-Ea/RT). Ao aumentar T, o fator exponencial cresce, aumentando k e, portanto, a velocidade da reacao.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual e a diferenca fundamental entre reacoes de eliminacao E1 e E2 em alcenos?",
+          "back": "E1 e unimolecular, ocorre em duas etapas com formacao de carbocatião intermediario. E2 e bimolecular, ocorre em um unico passo concertado, sem intermediario.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/danca-e-corpo": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "danca-e-corpo",
+      "updatedAt": "2026-12-08T10:55:51.931Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre tema e motivo coreográfico segundo a aula de composição?",
+          "back": "Tema é o eixo condutor da obra, traduzido em matéria cinética. Motivo é a célula mínima de movimento que carrega a identidade da peça e se repete como elemento de reconhecimento.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as três fases dos ritos de passagem segundo Arnold van Gennep?",
+          "back": "Separação, margem ou liminaridade e agregação. Na separação o sujeito deixa a posição anterior; na margem fica em estado ambíguo; na agregação retorna com novo status social.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os quatro fatores do effort de Rudolf Laban?",
+          "back": "Peso, tempo, espaço e fluxo. São qualidades do movimento que descrevem como o corpo se move no espaço e no tempo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual cadeia cinética predomina no plié e qual ação muscular controla a descida?",
+          "back": "Cadeia cinética fechada. A contração excêntrica do quadríceps femoral controla a descida do centro de massa durante a flexão de tornozelo, joelho e quadril.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o risco do valjo nos joelhos durante o plié?",
+          "back": "Joelhos para dentro comprometem a transmissão de força e expõem os ligamentos colaterais a tensão excessiva, podendo causar lesões.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre trabalho em pontas no balé e descalço na dança contemporânea?",
+          "back": "Pontas exigem alinhamento preciso do tornozelo e fortalecimento do pé para suportar o peso sobre os metatarsos; o trabalho descalço prioriza o contato direto com o chão e maior amplitude articular.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a estrutura simbólica do bumba-meu-boi do Maranhão?",
+          "back": "Encena a morte e ressurreição de um boi com personagens como boi, catirina e vaqueiro, misturando teatro, música e dança em narrativa popular tradicional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre dança e corpo político segundo a aula?",
+          "back": "O corpo político na dança de protesto usa coreografias de resistência para expressar posicionamentos sociais e desafiar normas estabelecidas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre dança moderna e dança contemporânea?",
+          "back": "Dança moderna questionou convenções do balé e explorou novo uso de peso e expressividade. Dança contemporânea é campo diverso, não um estilo único.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a função do silêncio coreográfico na relação música-movimento?",
+          "back": "O silêncio cria pausa rítmica e enfatiza movimentos, funcionando como elemento expressivo que contrasta com o som e organiza o fraseado coreográfico.",
           "tag": "Pegadinha"
         }
       ]

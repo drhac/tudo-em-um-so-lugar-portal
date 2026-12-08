@@ -2687,9 +2687,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T10:40:21.104Z"
+    },
+    "chemistry-content/reacoes-quimicas": {
+      "subject": "Química",
+      "slug": "reacoes-quimicas",
+      "deckKey": "naturezas/quimica/reacoes-quimicas",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1084,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T10:54:43.594Z"
+    },
+    "art-content/danca-e-corpo": {
+      "subject": "Artes",
+      "slug": "danca-e-corpo",
+      "deckKey": "outros/artes/danca-e-corpo",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T10:55:51.931Z"
     }
   },
-  "lastRunAt": "2026-12-08T10:40:21.104Z",
+  "lastRunAt": "2026-12-08T10:55:51.931Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
