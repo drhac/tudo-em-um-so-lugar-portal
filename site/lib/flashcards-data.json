@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:25:31.646Z",
+  "updatedAt": "2026-12-08T03:36:15.145Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9732,6 +9732,114 @@
           "front": "Qual a área de uma calota esférica de raio R e altura H?",
           "back": "A = 2πRH, independente da posição do plano secante na esfera.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/historia/segundo-reinado": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "segundo-reinado",
+      "updatedAt": "2026-12-08T03:40:38.641Z",
+      "cards": [
+        {
+          "front": "Qual foi o mecanismo constitucional que permitiu a Pedro II dissolver a Câmara dos Deputados e nomear presidentes de província no Segundo Reinado?",
+          "back": "O Poder Moderador, exclusivo do imperador, permitia dissolver a Câmara, nomear senadores e presidentes de província, arbitrar conflitos entre poderes e garantir a estabilidade institucional do Império.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual lei proibiu o tráfico transatlântico de escravizados em 1850 e redirecionou capitais para o tráfico interno?",
+          "back": "A Lei Eusébio de Queirós proibiu o tráfico transatlântico, tornando-o crime de pirataria, e intensificou o comércio interno de escravizados, especialmente do Nordeste para o Vale do Paraíba.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o efeito principal da Lei de Terras de 1850 sobre o acesso à terra no Brasil imperial?",
+          "back": "Estabeleceu a compra como via ordinária de acesso às terras públicas, dificultando a aquisição por pobres e imigrantes sem recursos e concentrando a propriedade fundiária.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que a Lei do Ventre Livre de 1871 não significou a emancipação imediata dos filhos de escravizadas?",
+          "back": "Os filhos nascidos após a lei ficavam sob tutela do Estado até os 21 anos, podendo ser entregues aos proprietários ou ao Estado, com indenização aos senhores, garantindo liberdade gradual e limitada.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o impacto da Guerra do Paraguai sobre o prestígio político do Exército brasileiro?",
+          "back": "A guerra ampliou o prestígio do Exército, que passou a reivindicar recompensas, promoções e maior participação política, contribuindo para a crise militar dos anos 1880 e o golpe de 1889.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a consequência econômica imediata da Lei Áurea de 1888 para os escravizados libertos?",
+          "back": "A Lei Áurea extinguiu a escravidão sem oferecer terra, moradia, educação ou reparação financeira aos libertos, perpetuando a desigualdade racial e a dependência econômica.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual episódio diplomático envolveu a apreensão do navio britânico Peterhoff pelo Brasil em 1862 e a mediação da Grã-Bretanha?",
+          "back": "A Questão Christie expôs os limites da soberania brasileira diante da intervenção britânica, que exigiu reparações e punição dos responsáveis pela apreensão do navio na costa do Paraná.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o principal objetivo da Academia Imperial de Belas Artes no contexto do Segundo Reinado?",
+          "back": "Regular a produção artística e criar símbolos nacionais que legitimassem a monarquia e a nação brasileira, subordinando a arte aos projetos de poder do Estado imperial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o principal fator que levou à proclamação da República em 15 de novembro de 1889?",
+          "back": "Um golpe militar articulado por republicanos e oficiais insatisfeitos, sem plebiscito popular, em meio à crise da monarquia após a abolição da escravidão e o descontentamento das elites.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual lei concedeu liberdade aos escravizados com mais de 65 anos em 1885?",
+          "back": "A Lei dos Sexagenários, de 28 de setembro de 1885, libertou escravizados acima de 65 anos, com indenização aos proprietários, representando um passo gradual rumo à abolição total.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "exatas/geometria/ciclo-trigonometrico": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "ciclo-trigonometrico",
+      "updatedAt": "2026-12-08T03:36:15.145Z",
+      "cards": [
+        {
+          "front": "No ciclo trigonométrico, qual ponto do círculo unitário está associado a um ângulo orientado theta?",
+          "back": "O ponto associado a theta tem coordenadas (cos theta, sen theta), sendo o cosseno a coordenada horizontal e o seno a coordenada vertical.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a identidade trigonométrica fundamental derivada do círculo unitário de raio 1?",
+          "back": "cos² theta + sen² theta = 1, válida para todo ângulo real theta.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Para quais valores de theta a tangente não está definida no ciclo trigonométrico?",
+          "back": "A tangente não está definida para theta igual a 90 graus mais k vezes 180 graus, ou pi sobre 2 mais k pi, pois o cosseno se anula.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Como converter um ângulo de graus para radianos e vice-versa?",
+          "back": "theta em radianos igual a theta em graus vezes pi dividido por 180; theta em graus igual a theta em radianos vezes 180 dividido por pi.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a medida em radianos de uma volta completa no círculo unitário?",
+          "back": "Uma volta completa mede 2 pi radianos, equivalente a 360 graus.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula do comprimento de um arco circular e em qual unidade o ângulo deve estar?",
+          "back": "s igual a r theta, onde s é o comprimento do arco, r o raio e theta deve estar obrigatoriamente em radianos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o sinal do seno e do cosseno no segundo quadrante do ciclo trigonométrico?",
+          "back": "No segundo quadrante, o seno é positivo e o cosseno é negativo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao usar a fórmula do comprimento de arco s igual a r theta?",
+          "back": "A pegadinha é usar o ângulo em graus na fórmula s igual a r theta; o ângulo deve estar em radianos para a fórmula ser válida.",
+          "tag": "Pegadinha"
         }
       ]
     }

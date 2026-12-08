@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T03:25:31.646Z",
+  "lastRunAt": "2026-12-08T03:36:15.145Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11320,6 +11320,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T03:25:31.646Z"
+    },
+    {
+      "id": "history-content/segundo-reinado-p3-2026-12-08T03:40:38.641Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "segundo-reinado",
+      "href": "/humanas/historia/segundo-reinado/",
+      "beforeChars": 68547,
+      "addedChars": 1041,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T03:40:38.641Z"
+    },
+    {
+      "id": "geometry-content/ciclo-trigonometrico-p3-2026-12-08T03:36:15.145Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "ciclo-trigonometrico",
+      "href": "/exatas/geometria/ciclo-trigonometrico/",
+      "beforeChars": 4539,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 8,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T03:36:15.145Z"
     }
   ]
 }

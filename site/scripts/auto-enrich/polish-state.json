@@ -1991,9 +1991,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T03:25:31.646Z"
+    },
+    "history-content/segundo-reinado": {
+      "subject": "História",
+      "slug": "segundo-reinado",
+      "deckKey": "humanas/historia/segundo-reinado",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1041,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T03:40:38.641Z"
+    },
+    "geometry-content/ciclo-trigonometrico": {
+      "subject": "Geometria",
+      "slug": "ciclo-trigonometrico",
+      "deckKey": "exatas/geometria/ciclo-trigonometrico",
+      "pagesChecked": 0,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 0,
+      "flashcardsCount": 8,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T03:36:15.145Z"
     }
   },
-  "lastRunAt": "2026-12-08T03:25:31.646Z",
+  "lastRunAt": "2026-12-08T03:36:15.145Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
