@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:39:20.811Z",
+  "updatedAt": "2026-12-08T12:54:48.717Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -14067,6 +14067,124 @@
         {
           "front": "Qual é a relação entre os pluralistas e a explicação da mudança?",
           "back": "Os pluralistas preservam componentes e explicam as mudanças por combinação e separação desses elementos, evitando o monismo absoluto.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/fisica/fenomenos-luminosos": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "fenomenos-luminosos",
+      "updatedAt": "2026-12-08T12:55:14.080Z",
+      "cards": [
+        {
+          "front": "Qual a relação entre velocidade, comprimento de onda e frequência da luz no vácuo e o que permanece constante ao mudar de meio?",
+          "back": "c = λf. Ao mudar de meio, a velocidade e o comprimento de onda mudam, mas a frequência permanece constante.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual cor do espectro visível sofre maior desvio ao passar por um prisma devido à dispersão normal?",
+          "back": "O violeta sofre maior desvio porque possui maior índice de refração no vidro, seguido pelo azul, enquanto o vermelho sofre o menor desvio.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a condição necessária para ocorrer reflexão total interna e onde esse fenômeno é aplicado?",
+          "back": "Ocorre quando a luz viaja de meio mais denso para menos denso e o ângulo de incidência supera o ângulo crítico. Aplicado em fibras ópticas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o valor aproximado do campo elétrico necessário para iniciar a ionização do ar em descargas atmosféricas?",
+          "back": "Aproximadamente 3 × 10⁶ V/m, valor suficiente para acelerar elétrons livres e iniciar a avalanche de Townsend.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a principal diferença física entre luminescência atmosférica e incandescência?",
+          "back": "A luminescência resulta de transições eletrônicas por excitação externa sem aquecimento térmico, enquanto a incandescência depende da emissão de corpo negro por elevação de temperatura.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a transição eletrônica do oxigênio atômico responsável pela linha verde a 557,7 nm nas auroras?",
+          "back": "A linha verde a 557,7 nm corresponde à transição do estado ¹S para o estado ¹D do oxigênio atômico em condições de baixa densidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o ângulo angular do halo atmosférico mais frequente produzido por cristais de gelo hexagonais?",
+          "back": "O halo de 22° é o mais frequente, gerado pela refração da luz em dois lados de um prisma hexagonal de gelo com ângulo de prisma de 60°.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o arco-íris secundário apresenta cores invertidas em relação ao primário?",
+          "back": "O arco-íris secundário resulta de duas reflexões internas nas gotículas de água, o que inverte a ordem das cores e o torna mais fraco que o primário.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual fenômeno explica o brilho do céu durante o dia e por que o céu parece azul?",
+          "back": "O espalhamento de Rayleigh, que espalha mais eficientemente comprimentos de onda curtos (azul) do que longos (vermelho) pelas moléculas da atmosfera.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre halo de 22° e halo de 46° em termos de trajetória da luz nos cristais de gelo?",
+          "back": "O halo de 22° ocorre por refração em dois lados adjacentes do cristal, enquanto o de 46° ocorre por refração entre uma face lateral e uma das bases do prisma hexagonal.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/filosofia/patristica-e-agostinho": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "patristica-e-agostinho",
+      "updatedAt": "2026-12-08T12:54:48.717Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre patrologia e patrística segundo o recorte do século XVII?",
+          "back": "Patrologia é o estudo histórico dos escritos dos Padres da Igreja; patrística é a síntese teológica extraída desses escritos, delimitada entre teologia bíblica e escolástica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual obra de Agostinho responde às acusações de que o cristianismo causou a queda de Roma?",
+          "back": "A cidade de Deus, em 22 livros, critica cultos e filosofias pagãs e narra a origem e os destinos da cidade terrena e da cidade de Deus.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como Agostinho define o mal em sua antropologia?",
+          "back": "O mal não é substância independente, mas privação ou corrupção de um bem, decorrente do uso desordenado da vontade livre.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a tese de Agostinho sobre o livre-arbítrio no debate com Pelágio?",
+          "back": "O livre-arbítrio é um bem criado por Deus, mas o pecado original o enfraqueceu; somente a graça divina restaura a capacidade de querer o bem.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Agostinho entende por iluminação divina no conhecimento?",
+          "back": "É a luz divina que torna a razão humana capaz de reconhecer verdades necessárias e imutáveis, não uma revelação direta de cada intuição.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o erro doutrinário de Orígenes posteriormente condenado?",
+          "back": "A preexistência das almas e a apocatástase, ou restauração universal de todas as criaturas, incluindo demônios.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual conceito latino foi cunhado por Tertuliano para designar o mistério cristão de Deus?",
+          "back": "Trindade, termo usado para expressar a unidade de Deus em três pessoas: Pai, Filho e Espírito Santo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre a Cidade de Deus de Agostinho?",
+          "back": "Não se trata de uma equivalência simples entre cidade terrena e Estado e cidade de Deus e Igreja; são duas orientações do amor ao longo da história.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a pegadinha sobre a teoria agostiniana do mal como privação?",
+          "back": "Não significa que o sofrimento seja irreal; a dor permanece real, embora o mal seja interpretado como falta de uma condição devida.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a distinção agostiniana entre as duas cidades a partir de Caim e Abel?",
+          "back": "Figuram duas orientações do amor: o amor de si até o desprezo de Deus (cidade terrena) e o amor de Deus até o desprezo de si (cidade de Deus).",
           "tag": "Conceito"
         }
       ]

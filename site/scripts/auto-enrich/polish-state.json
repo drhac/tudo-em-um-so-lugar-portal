@@ -2879,9 +2879,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T12:39:20.811Z"
+    },
+    "physics-content/fenomenos-luminosos": {
+      "subject": "Física",
+      "slug": "fenomenos-luminosos",
+      "deckKey": "naturezas/fisica/fenomenos-luminosos",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T12:55:14.080Z"
+    },
+    "philosophy-content/patristica-e-agostinho": {
+      "subject": "Filosofia",
+      "slug": "patristica-e-agostinho",
+      "deckKey": "humanas/filosofia/patristica-e-agostinho",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 617,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T12:54:48.717Z"
     }
   },
-  "lastRunAt": "2026-12-08T12:39:20.811Z",
+  "lastRunAt": "2026-12-08T12:54:48.717Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

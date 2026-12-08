@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T12:39:20.811Z",
+  "lastRunAt": "2026-12-08T12:54:48.717Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12578,6 +12578,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T12:39:20.811Z"
+    },
+    {
+      "id": "physics-content/fenomenos-luminosos-p3-2026-12-08T12:55:14.080Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "fenomenos-luminosos",
+      "href": "/naturezas/fisica/fenomenos-luminosos/",
+      "beforeChars": 38720,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T12:55:14.080Z"
+    },
+    {
+      "id": "philosophy-content/patristica-e-agostinho-p3-2026-12-08T12:54:48.717Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "patristica-e-agostinho",
+      "href": "/humanas/filosofia/patristica-e-agostinho/",
+      "beforeChars": 47432,
+      "addedChars": 617,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T12:54:48.717Z"
     }
   ]
 }
