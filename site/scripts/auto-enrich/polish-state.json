@@ -2759,9 +2759,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T11:25:18.935Z"
+    },
+    "chemistry-content/termoquimica": {
+      "subject": "Química",
+      "slug": "termoquimica",
+      "deckKey": "naturezas/quimica/termoquimica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 1043,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T11:40:09.331Z"
+    },
+    "art-content/arte-brasileira": {
+      "subject": "Artes",
+      "slug": "arte-brasileira",
+      "deckKey": "outros/artes/arte-brasileira",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": -2,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T11:41:28.158Z"
     }
   },
-  "lastRunAt": "2026-12-08T11:25:18.935Z",
+  "lastRunAt": "2026-12-08T11:41:28.158Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

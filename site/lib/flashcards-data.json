@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:25:18.935Z",
+  "updatedAt": "2026-12-08T11:41:28.158Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13478,6 +13478,124 @@
           "front": "Qual a pegadinha comum entre pichação, grafite e stencil em vestibulares?",
           "back": "Nem toda intervenção urbana é arte legalmente protegida. A delimitação entre vandalismo, arte urbana e protesto depende de autorização, intenção artística e contexto institucional, não apenas da estética.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/quimica/termoquimica": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "termoquimica",
+      "updatedAt": "2026-12-08T11:40:09.331Z",
+      "cards": [
+        {
+          "front": "Em um processo a pressão constante, o que a variação de entalpia ΔH representa para o sistema?",
+          "back": "A variação de entalpia ΔH corresponde ao calor trocado com o entorno. Se ΔH < 0, o processo é exotérmico e libera calor; se ΔH > 0, é endotérmico e absorve calor.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual fórmula calcula o calor sensível trocado sem mudança de fase? Quais são as unidades de cada grandeza?",
+          "back": "q = m·c·ΔT, com q em joules, m em gramas, c em J·g⁻¹·°C⁻¹ e ΔT em °C. ΔT é sempre T_final menos T_inicial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Ao inverter uma equação termoquímica, o que acontece com o sinal de ΔH? E ao multiplicar os coeficientes por 2?",
+          "back": "Inverter a equação inverte o sinal de ΔH. Multiplicar os coeficientes por 2 multiplica ΔH por 2, pois a entalpia é uma função extensiva.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a fórmula da Lei de Hess para calcular ΔH de reação a partir de entalpias padrão de formação?",
+          "back": "ΔH_reação = Σ n·ΔHf°(produtos) − Σ n·ΔHf°(reagentes), onde n são os coeficientes estequiométricos da equação balanceada.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o valor da entalpia padrão de formação de um elemento químico em seu estado de referência padrão?",
+          "back": "É zero por convenção. Por exemplo, ΔHf° de O2(g), C(grafite) e Fe(s) é igual a 0 kJ/mol.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que a estimativa de ΔH por energias médias de ligação pode diferir do valor experimental?",
+          "back": "Porque as energias de ligação são médias obtidas de vários compostos e dependem do ambiente molecular, não sendo exatas para uma molécula específica.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Uma reação endotérmica é necessariamente não espontânea? Justifique com a equação de Gibbs.",
+          "back": "Não. A espontaneidade depende de ΔG = ΔH − TΔS. Uma reação endotérmica (ΔH > 0) pode ser espontânea se ΔS for suficientemente positiva e a temperatura for alta.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que afirma a equação diferencial de Kirchhoff sobre a variação da entalpia com a temperatura?",
+          "back": "dΔH/dT = ΔCp, ou seja, a variação da entalpia de reação com a temperatura é igual à diferença entre as capacidades térmicas de produtos e reagentes.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o critério de espontaneidade segundo a variação da energia livre de Gibbs?",
+          "back": "Um processo é espontâneo se ΔG < 0, não espontâneo se ΔG > 0 e está em equilíbrio se ΔG = 0, a temperatura e pressão constantes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a relação entre a variação padrão de energia livre de Gibbs e a constante de equilíbrio?",
+          "back": "ΔG° = −RT ln K, na qual R é a constante dos gases ideais, T é a temperatura absoluta em kelvin e K é a constante de equilíbrio termodinâmica.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "outros/artes/arte-brasileira": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "arte-brasileira",
+      "updatedAt": "2026-12-08T11:41:28.158Z",
+      "cards": [
+        {
+          "front": "Qual a principal crítica historiográfica à Semana de Arte Moderna de 1922 como marco absoluto da modernidade brasileira?",
+          "back": "A Semana de 1922 é um marco simbólico, não o começo absoluto da modernidade, pois houve núcleos regionais e artistas precursores com produções paralelas ou anteriores, descentralizando São Paulo como único centro irradiador.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença fundamental entre a pintura rupestre brasileira e a arte ocidental de museu?",
+          "back": "A pintura rupestre não era um objeto contemplativo isolado, mas uma manifestação integrada ao cotidiano, ao ritual e à cosmologia dos povos originários, registrada em abrigos sob rocha.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a principal função política da pintura histórica acadêmica no Brasil do século XIX?",
+          "back": "A pintura histórica ajudou a construir imagens oficiais da nação, idealizando a monarquia e omitindo conflitos sociais, servindo ao projeto de legitimação do Estado Imperial.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença técnica entre Arte Concreta e Neoconcretismo quanto ao papel do espectador?",
+          "back": "Enquanto a Concreta vê a obra como estrutura autônoma e fechada, o Neoconcretismo propõe o objeto aberto, cuja experiência é ativada pela presença e participação corporal do espectador no espaço.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual artista do Neoconcretismo criou obras como 'Bichos' e 'Parangolés', enfatizando a participação do corpo?",
+          "back": "Hélio Oiticica é o artista neoconcreto conhecido por 'Bichos' e 'Parangolés', obras que rompem com a contemplação passiva e inserem o espectador como co-autor da experiência sensorial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual movimento artístico de Recife está ligado ao regionalismo de Gilberto Freyre e à busca por repertório formal nordestino?",
+          "back": "O Movimento Armorial, idealizado por Ariano Suassuna, está ligado ao regionalismo de Gilberto Freyre e busca valorizar a cultura popular e as raízes do Nordeste brasileiro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o papel da Bienal de São Paulo no ecossistema da arte contemporânea brasileira?",
+          "back": "Fundada em 1951, é a mais antiga bienal das Américas e funciona como plataforma de legitimação internacional, termômetro de tendências globais e vitrine para artistas brasileiros.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao comparar o Barroco Mineiro com toda a produção colonial brasileira?",
+          "back": "O Barroco Mineiro é uma referência regional importante, mas não representa toda a produção colonial, que incluiu diversas oficinas, regiões e manifestações sob diferentes patronatos e influências.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a principal crítica à canonização seletiva de Tarsila do Amaral, Anita Malfatti e Oswald de Andrade?",
+          "back": "A canonização seletiva exclui vozes populares, regionais e artistas afro-brasileiros e indígenas, reforçando uma narrativa centrada na elite intelectual de São Paulo e na fase heroica do modernismo.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o impacto das leis de incentivo e da precarização no mercado da arte contemporânea brasileiro?",
+          "back": "Leis de incentivo viabilizam projetos, mas a precarização afeta artistas e profissionais, criando desigualdades no acesso a galerias, coleções e circuitos de validação institucional.",
+          "tag": "Exceção"
         }
       ]
     }
