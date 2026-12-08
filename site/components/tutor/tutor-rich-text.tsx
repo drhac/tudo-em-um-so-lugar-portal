@@ -2,9 +2,10 @@
 
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, BarChart3, Loader2 } from "lucide-react";
 
 import { renderRawLatexDisplay, renderRawLatexInline } from "@/lib/katex-formula";
+import { TutorChart, parseTutorChartSpec } from "./tutor-chart";
 
 function renderInlineSegment(text: string, keyPrefix: string): ReactNode[] {
   const nodes: ReactNode[] = [];
@@ -82,11 +83,8 @@ function renderInlineSegment(text: string, keyPrefix: string): ReactNode[] {
   return nodes;
 }
 
-export function TutorRichText({ content }: { content: string }): ReactNode {
-  const normalized = content.replace(/\r\n/g, "\n").trim();
-  if (!normalized) return null;
-
-  const blocks = normalized.split(/(\$\$[\s\S]*?\$\$)/g);
+function renderMarkdownAndMath(text: string, prefix: string): ReactNode[] {
+  const blocks = text.split(/(\$\$[\s\S]*?\$\$)/g);
   const out: ReactNode[] = [];
 
   blocks.forEach((part, bIdx) => {
@@ -98,7 +96,7 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
       if (html) {
         out.push(
           <div
-            key={`math-${bIdx}`}
+            key={`${prefix}-math-${bIdx}`}
             className="my-2 overflow-x-auto rounded-xl border border-line bg-deep/75 px-3 py-2 text-center"
             dangerouslySetInnerHTML={{ __html: html }}
           />,
@@ -117,13 +115,13 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
       const Tag = isOrdered ? "ol" : "ul";
       out.push(
         <Tag
-          key={`list-${bIdx}-${listKey++}-${suffix}`}
+          key={`${prefix}-list-${bIdx}-${listKey++}-${suffix}`}
           className={`my-1.5 space-y-1 pl-4 text-[12.5px] leading-relaxed text-text-soft ${
             isOrdered ? "list-decimal" : "list-disc"
           }`}
         >
           {listItems.map((it, li) => (
-            <li key={li}>{renderInlineSegment(it.text, `li-${bIdx}-${listKey}-${li}`)}</li>
+            <li key={li}>{renderInlineSegment(it.text, `${prefix}-li-${bIdx}-${listKey}-${li}`)}</li>
           ))}
         </Tag>,
       );
@@ -156,10 +154,10 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
       if (hMatch) {
         out.push(
           <h4
-            key={`h-${bIdx}-${lIdx}`}
+            key={`${prefix}-h-${bIdx}-${lIdx}`}
             className="mt-2.5 mb-1 font-display text-[13.5px] font-semibold text-text"
           >
-            {renderInlineSegment(hMatch[1], `h-${bIdx}-${lIdx}`)}
+            {renderInlineSegment(hMatch[1], `${prefix}-h-${bIdx}-${lIdx}`)}
           </h4>,
         );
         return;
@@ -168,23 +166,70 @@ export function TutorRichText({ content }: { content: string }): ReactNode {
       if (line.startsWith(">")) {
         out.push(
           <blockquote
-            key={`q-${bIdx}-${lIdx}`}
+            key={`${prefix}-q-${bIdx}-${lIdx}`}
             className="my-1.5 border-l-2 border-outros/70 pl-2.5 text-[12.5px] italic text-text-soft"
           >
-            {renderInlineSegment(line.replace(/^>\s*/, ""), `q-${bIdx}-${lIdx}`)}
+            {renderInlineSegment(line.replace(/^>\s*/, ""), `${prefix}-q-${bIdx}-${lIdx}`)}
           </blockquote>,
         );
         return;
       }
 
       out.push(
-        <p key={`p-${bIdx}-${lIdx}`} className="my-1 text-[12.5px] leading-relaxed text-text-soft">
-          {renderInlineSegment(line, `p-${bIdx}-${lIdx}`)}
+        <p key={`${prefix}-p-${bIdx}-${lIdx}`} className="my-1 text-[12.5px] leading-relaxed text-text-soft">
+          {renderInlineSegment(line, `${prefix}-p-${bIdx}-${lIdx}`)}
         </p>,
       );
     });
 
     flushList("end");
+  });
+
+  return out;
+}
+
+export function TutorRichText({ content }: { content: string }): ReactNode {
+  const normalized = content.replace(/\r\n/g, "\n").trim();
+  if (!normalized) return null;
+
+  // Separate completed ```omega-chart ... ``` fenced blocks first
+  const chartSegments = normalized.split(/(```omega-chart[ \t]*\n[\s\S]*?```)/gi);
+  const out: ReactNode[] = [];
+
+  chartSegments.forEach((seg, sIdx) => {
+    const trimmed = seg.trim();
+    if (!trimmed) return;
+
+    const completeMatch = trimmed.match(/^```omega-chart[ \t]*\n([\s\S]*?)```$/i);
+    if (completeMatch) {
+      const spec = parseTutorChartSpec(completeMatch[1]);
+      if (spec) {
+        out.push(<TutorChart key={`chart-${sIdx}`} spec={spec} />);
+      }
+      return;
+    }
+
+    // Handle an in-progress streaming ```omega-chart block so raw JSON never flashes
+    const pendingIdx = seg.search(/```omega-chart/i);
+    if (pendingIdx !== -1) {
+      const before = seg.slice(0, pendingIdx).trim();
+      if (before) {
+        out.push(...renderMarkdownAndMath(before, `pre-${sIdx}`));
+      }
+      out.push(
+        <div
+          key={`chart-loading-${sIdx}`}
+          className="my-2 flex items-center gap-2 rounded-xl border border-exatas/40 bg-deep/85 px-3 py-2.5 text-xs text-text-soft"
+        >
+          <Loader2 size={14} aria-hidden="true" className="animate-spin text-outros" />
+          <BarChart3 size={14} aria-hidden="true" className="text-exatas" />
+          <span>Montando gráfico interativo…</span>
+        </div>,
+      );
+      return;
+    }
+
+    out.push(...renderMarkdownAndMath(seg, `seg-${sIdx}`));
   });
 
   return <div className="space-y-0.5">{out}</div>;

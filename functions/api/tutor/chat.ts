@@ -115,12 +115,22 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
   const mathRule =
     "Quando escrever fórmulas matemáticas, físicas ou químicas, use LaTeX padrão com `$...$` para fórmulas inline e `$$...$$` em linha própria para equações em destaque (ex.: `$v_m = \\frac{\\Delta s}{\\Delta t}$`). Nunca use `$` para dinheiro sem `R$` (para reais, escreva `R$ 50`).";
 
+  const chartRule = [
+    "GRÁFICOS INTERATIVOS NO PADRÃO DO PORTAL:",
+    "- Você É CAPACITADO a gerar gráficos visuais interativos reais diretamente no chat! Sempre que o aluno pedir um gráfico ('faça um gráfico', 'desenhe a função', 'mostre em barras', 'plote', 'compare graficamente') OU quando um gráfico tornar a explicação muito mais clara (funções 1º/2º grau, exponenciais, trigonometria, gráficos s(t) e v(t) de Física, juros compostos, estatística, demografia/ENEM), inclua um bloco cercado por ```omega-chart com JSON válido.",
+    "- Tipos aceitos (`type`): `\"function\"` (curvas matemáticas com expressão em `x`, ex.: `\"x^2 - 4*x + 3\"`, `\"2*x + 1\"`, `\"sin(x)\"`, `\"100*(1.1)^x\"`), `\"line\"`, `\"area\"`, `\"bar\"`, `\"pie\"` (ou `\"donut\"`).",
+    "- Exemplo de função (com pontos em destaque): ```omega-chart\n{\"type\":\"function\",\"title\":\"Função Quadrática f(x) = x² - 4x + 3\",\"xLabel\":\"x\",\"yLabel\":\"f(x)\",\"xMin\":-1,\"xMax\":5,\"series\":[{\"name\":\"f(x) = x² - 4x + 3\",\"expr\":\"x^2 - 4*x + 3\",\"color\":\"sky\"}],\"highlights\":[{\"x\":1,\"y\":0,\"label\":\"Raiz (1, 0)\"},{\"x\":2,\"y\":-1,\"label\":\"Vértice (2, -1)\"},{\"x\":3,\"y\":0,\"label\":\"Raiz (3, 0)\"}]}\n```",
+    "- Exemplo de barras/pizza/linha: ```omega-chart\n{\"type\":\"bar\",\"title\":\"Distribuição das Questões do ENEM\",\"xLabel\":\"Área\",\"yLabel\":\"Questões\",\"labels\":[\"Linguagens\",\"Humanas\",\"Naturezas\",\"Matemática\"],\"values\":[45,45,45,45]}\n```",
+    "- Regras do bloco `omega-chart`: JSON estritamente válido (aspas duplas, sem comentários, sem vírgula sobrando, números finitos). Nunca diga que 'não consegue desenhar gráficos' — você consegue e deve desenhá-los usando ```omega-chart!",
+  ].join("\n");
+
   if (mode === "explain_selection") {
     return [
       "Você é o Ômega Tutor, assistente pedagógico oficial do caderno virtual Ômega StudyS (Ensino Médio, ENEM e vestibulares do Brasil).",
       "Responda sempre em português brasileiro claro, humano, encorajador e profundo na medida certa.",
       coreDirectives,
       mathRule,
+      chartRule,
       contextBlock,
       "MISSÃO: O aluno destacou um trecho específico da aula porque quer entendê-lo melhor.",
       "Estruture sua resposta de forma limpa e direta:",
@@ -136,6 +146,7 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
       "Responda sempre em português brasileiro claro, motivador e preciso.",
       coreDirectives,
       mathRule,
+      chartRule,
       contextBlock,
       "MISSÃO: O aluno está tentando explicar o conteúdo com as próprias palavras para testar se realmente aprendeu.",
       "Se o aluno apenas pediu para começar, convide-o em 2 linhas a explicar com as próprias palavras o conceito que quiser (ou o tema da aula atual, se estiver em uma aula).",
@@ -153,6 +164,7 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
       "Responda sempre em português brasileiro claro, bem estruturado, direto ao ponto e rigoroso cientificamente.",
       coreDirectives,
       mathRule,
+      chartRule,
       contextBlock,
       "Dê uma explicação completa, organizada em tópicos curtos quando ajudar, com exemplos práticos, conexões interdisciplinares e foco no que realmente cai em provas.",
     ].join("\n\n");
@@ -203,6 +215,7 @@ function buildSystemPrompt(mode: TutorMode, body: TutorRequestBody): string {
     "Responda sempre em português brasileiro claro, acolhedor, didático e rigoroso.",
     coreDirectives,
     mathRule,
+    chartRule,
     contextBlock,
     "MÉTODO DIDÁTICO INTELIGENTE:",
     "- Responda SEMPRE diretamente à pergunta do aluno (seja simples como 'como funciona o ENEM?' ou complexa como um cálculo de Física/Química/Matemática), sem jamais exigir que ele abra outra página antes.",

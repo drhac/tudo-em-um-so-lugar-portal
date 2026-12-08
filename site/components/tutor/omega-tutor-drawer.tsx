@@ -18,6 +18,8 @@ import {
   Brain,
   Check,
   CheckCircle2,
+  ChevronsLeft,
+  ChevronsRight,
   ClipboardCheck,
   Copy,
   FilePenLine,
@@ -535,10 +537,14 @@ export function OmegaTutorDrawer({
   );
   const [tutorOnline, setTutorOnline] = useState<boolean>(true);
 
-  // Draggable floating window state
+  // Draggable & resizable floating window state
   const panelRef = useRef<HTMLDivElement>(null);
   const [dragPos, setDragPos] = useState<DragPosition | null>(null);
   const [isDragging, setIsDragging] = useState(false);
+  const [panelWidth, setPanelWidth] = useState<number>(400);
+  const [panelHeight, setPanelHeight] = useState<number | null>(null);
+  const [isResizing, setIsResizing] = useState(false);
+
   const dragMetaRef = useRef<{
     pointerId: number;
     startX: number;
@@ -547,6 +553,18 @@ export function OmegaTutorDrawer({
     originTop: number;
     width: number;
     height: number;
+  } | null>(null);
+
+  const resizeMetaRef = useRef<{
+    pointerId: number;
+    edge: "left" | "right" | "bottom";
+    startX: number;
+    startY: number;
+    originWidth: number;
+    originHeight: number;
+    originLeft: number;
+    originTop: number;
+    wasDragged: boolean;
   } | null>(null);
 
   // Chat state
@@ -590,10 +608,15 @@ export function OmegaTutorDrawer({
     setAnimateOpen(false);
   }, [open]);
 
-  // Keep dragged panel cleanly inside viewport on window resize
+  // Keep dragged/resized panel cleanly inside viewport on window resize
   useEffect(() => {
-    if (!dragPos) return;
     const onResize = () => {
+      const maxAllowedW = Math.max(320, Math.min(760, window.innerWidth - 24));
+      setPanelWidth((prev) => Math.min(prev, maxAllowedW));
+      setPanelHeight((prev) =>
+        prev === null ? null : Math.min(prev, Math.max(360, window.innerHeight - 80)),
+      );
+      if (!dragPos) return;
       const el = panelRef.current;
       if (!el) return;
       const rect = el.getBoundingClientRect();
@@ -611,6 +634,102 @@ export function OmegaTutorDrawer({
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, [dragPos]);
+
+  const handleResizePointerDown = (
+    edge: "left" | "right" | "bottom",
+    e: ReactPointerEvent<HTMLDivElement>,
+  ) => {
+    if (e.button !== 0 && e.pointerType === "mouse") return;
+    e.stopPropagation();
+    const el = panelRef.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    resizeMetaRef.current = {
+      pointerId: e.pointerId,
+      edge,
+      startX: e.clientX,
+      startY: e.clientY,
+      originWidth: rect.width,
+      originHeight: rect.height,
+      originLeft: rect.left,
+      originTop: rect.top,
+      wasDragged: dragPos !== null,
+    };
+    setIsResizing(true);
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {
+      // ignore
+    }
+  };
+
+  const handleResizePointerMove = (e: ReactPointerEvent<HTMLDivElement>) => {
+    const meta = resizeMetaRef.current;
+    if (!meta || meta.pointerId !== e.pointerId) return;
+    const dx = e.clientX - meta.startX;
+    const dy = e.clientY - meta.startY;
+    const minW = 340;
+    const maxW = Math.max(minW, Math.min(760, window.innerWidth - 24));
+
+    if (meta.edge === "left") {
+      const rightEdge = meta.originLeft + meta.originWidth;
+      const maxLeftWidth = Math.min(maxW, rightEdge - 12);
+      const nextWidth = Math.round(
+        Math.min(Math.max(minW, meta.originWidth - dx), maxLeftWidth),
+      );
+      setPanelWidth(nextWidth);
+      if (meta.wasDragged) {
+        const nextLeft = Math.max(12, Math.round(rightEdge - nextWidth));
+        setDragPos({ left: nextLeft, top: meta.originTop });
+      }
+    } else if (meta.edge === "right") {
+      const maxRightWidth = meta.wasDragged
+        ? Math.min(maxW, window.innerWidth - meta.originLeft - 12)
+        : maxW;
+      const nextWidth = Math.round(
+        Math.min(Math.max(minW, meta.originWidth + dx), maxRightWidth),
+      );
+      setPanelWidth(nextWidth);
+    } else if (meta.edge === "bottom") {
+      const minH = 380;
+      const maxH = meta.wasDragged
+        ? Math.max(minH, window.innerHeight - meta.originTop - 16)
+        : Math.max(minH, window.innerHeight - (isLessonRoute ? 152 : 96));
+      const nextHeight = Math.round(
+        Math.min(Math.max(minH, meta.originHeight + dy), maxH),
+      );
+      setPanelHeight(nextHeight);
+    }
+  };
+
+  const handleResizePointerEnd = (e: ReactPointerEvent<HTMLDivElement>) => {
+    const meta = resizeMetaRef.current;
+    if (!meta || meta.pointerId !== e.pointerId) return;
+    resizeMetaRef.current = null;
+    setIsResizing(false);
+    try {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    } catch {
+      // ignore
+    }
+  };
+
+  const isWideMode = panelWidth >= 500;
+  const handleToggleLateralSize = () => {
+    if (typeof window === "undefined") return;
+    const maxW = Math.max(340, Math.min(760, window.innerWidth - 24));
+    const targetW = isWideMode ? 400 : Math.min(580, maxW);
+    if (dragPos && panelRef.current) {
+      const rect = panelRef.current.getBoundingClientRect();
+      const rightEdge = rect.left + rect.width;
+      const nextLeft = Math.min(
+        Math.max(12, Math.round(rightEdge - targetW)),
+        Math.max(12, window.innerWidth - targetW - 12),
+      );
+      setDragPos({ left: nextLeft, top: dragPos.top });
+    }
+    setPanelWidth(targetW);
+  };
 
   const handleDragPointerDown = (e: ReactPointerEvent<HTMLDivElement>) => {
     if (e.button !== 0 && e.pointerType === "mouse") return;
@@ -1099,21 +1218,25 @@ export function OmegaTutorDrawer({
             mode: "free",
           },
           {
-            label: "Montar plano de revisão",
-            prompt: "Me ajude a montar um plano rápido de revisão usando as matérias e aulas deste portal.",
+            label: "Gráfico de função 2º grau",
+            prompt: "Faça um gráfico da função f(x) = x² - 4x + 3 destacando as raízes e o vértice, e explique passo a passo.",
+            mode: "free",
           },
           {
-            label: "Explicar um tema difícil",
-            prompt: "Explique de forma simples como Física, Química e Biologia se conectam nas provas de Naturezas.",
-            mode: "free",
+            label: "Montar plano de revisão",
+            prompt: "Me ajude a montar um plano rápido de revisão usando as matérias e aulas deste portal.",
           },
         ];
 
   const dockedClass = isLessonRoute
-    ? "bottom-[128px] right-3 sm:right-4 h-[min(510px,calc(100dvh-148px))]"
-    : "bottom-[74px] right-3 sm:right-5 h-[min(545px,calc(100dvh-96px))]";
+    ? "bottom-[128px] right-3 sm:right-4"
+    : "bottom-[74px] right-3 sm:right-5";
 
-  const draggedSizeClass = "h-[min(530px,calc(100dvh-32px))]";
+  const defaultHeightClass = dragPos
+    ? "h-[min(530px,calc(100dvh-32px))]"
+    : isLessonRoute
+      ? "h-[min(510px,calc(100dvh-148px))]"
+      : "h-[min(545px,calc(100dvh-96px))]";
 
   const contextSubtitle = pageCtx.isInsideLesson
     ? `${pageCtx.subject} · ${pageCtx.topic}${pageCtx.currentPage ? ` (${pageCtx.currentPage})` : ""}`
@@ -1125,15 +1248,88 @@ export function OmegaTutorDrawer({
       role="complementary"
       aria-label="Ômega Tutor — Assistente de Estudos"
       aria-hidden={!open}
-      style={dragPos ? { left: `${dragPos.left}px`, top: `${dragPos.top}px` } : undefined}
-      className={`fixed z-50 flex w-[min(400px,calc(100vw-24px))] flex-col overflow-hidden rounded-2xl border border-[#FACC15]/40 bg-bg/98 shadow-[0_24px_60px_rgba(0,0,0,0.62),0_0_26px_rgba(250,204,21,0.14)] backdrop-blur-xl origin-bottom-right transition-[opacity,transform] duration-200 ease-out ${
-        dragPos ? draggedSizeClass : dockedClass
-      } ${
+      style={{
+        width: `min(${panelWidth}px, calc(100vw - 24px))`,
+        ...(panelHeight !== null ? { height: `${panelHeight}px` } : {}),
+        ...(dragPos ? { left: `${dragPos.left}px`, top: `${dragPos.top}px` } : {}),
+      }}
+      className={`fixed z-50 rounded-2xl border border-[#FACC15]/40 bg-bg/98 shadow-[0_24px_60px_rgba(0,0,0,0.62),0_0_26px_rgba(250,204,21,0.14)] backdrop-blur-xl origin-bottom-right transition-[opacity,transform] duration-200 ease-out ${
+        panelHeight === null ? defaultHeightClass : ""
+      } ${dragPos ? "" : dockedClass} ${
         animateOpen && open
           ? "pointer-events-auto scale-100 translate-y-0 opacity-100"
           : "pointer-events-none scale-90 translate-y-4 opacity-0"
-      } ${isDragging ? "ring-2 ring-[#FACC15]/55 select-none" : ""}`}
+      } ${isDragging || isResizing ? "ring-2 ring-[#FACC15]/55 select-none" : ""}`}
     >
+      {/* Left Lateral Resize Rail + Visible Expand/Shrink Control */}
+      <div
+        data-testid="omega-tutor-resize-left"
+        onPointerDown={(e) => handleResizePointerDown("left", e)}
+        onPointerMove={handleResizePointerMove}
+        onPointerUp={handleResizePointerEnd}
+        onPointerCancel={handleResizePointerEnd}
+        title="Arraste a lateral esquerda para aumentar ou diminuir a largura"
+        className="group/resize-l absolute inset-y-8 -left-2 z-30 hidden w-4 cursor-ew-resize items-center justify-center touch-none sm:flex"
+      >
+        <span
+          aria-hidden="true"
+          className="h-14 w-1 rounded-full bg-line-strong/80 transition-colors group-hover/resize-l:bg-[#FACC15]"
+        />
+        <button
+          type="button"
+          data-testid="omega-tutor-size-toggle"
+          onPointerDown={(e) => e.stopPropagation()}
+          onClick={handleToggleLateralSize}
+          aria-label={
+            isWideMode
+              ? "Diminuir largura da janela do Ômega Tutor"
+              : "Aumentar largura da janela do Ômega Tutor"
+          }
+          title={isWideMode ? "Diminuir janela" : "Aumentar janela"}
+          className="absolute -left-2.5 top-1/2 flex h-9 w-5 -translate-y-1/2 items-center justify-center rounded-l-lg border border-r-0 border-[#FACC15]/45 bg-deep/95 text-[#FACC15] shadow-md transition-colors hover:bg-[#FACC15] hover:text-[#080A0F] focus-visible:outline-none focus-visible:shadow-focus"
+        >
+          {isWideMode ? (
+            <ChevronsRight size={12} aria-hidden="true" />
+          ) : (
+            <ChevronsLeft size={12} aria-hidden="true" />
+          )}
+        </button>
+      </div>
+
+      {/* Right Lateral Resize Rail (useful when dragged toward left side of screen) */}
+      <div
+        data-testid="omega-tutor-resize-right"
+        onPointerDown={(e) => handleResizePointerDown("right", e)}
+        onPointerMove={handleResizePointerMove}
+        onPointerUp={handleResizePointerEnd}
+        onPointerCancel={handleResizePointerEnd}
+        title="Arraste a lateral direita para ajustar a largura"
+        className="group/resize-r absolute inset-y-8 -right-1.5 z-30 hidden w-3 cursor-ew-resize items-center justify-center touch-none sm:flex"
+      >
+        <span
+          aria-hidden="true"
+          className="h-12 w-1 rounded-full bg-transparent transition-colors group-hover/resize-r:bg-[#FACC15]/80"
+        />
+      </div>
+
+      {/* Bottom Edge Vertical Resize Rail */}
+      <div
+        data-testid="omega-tutor-resize-bottom"
+        onPointerDown={(e) => handleResizePointerDown("bottom", e)}
+        onPointerMove={handleResizePointerMove}
+        onPointerUp={handleResizePointerEnd}
+        onPointerCancel={handleResizePointerEnd}
+        title="Arraste a borda inferior para ajustar a altura"
+        className="group/resize-b absolute inset-x-10 -bottom-1.5 z-30 hidden h-3 cursor-ns-resize items-center justify-center touch-none sm:flex"
+      >
+        <span
+          aria-hidden="true"
+          className="h-1 w-12 rounded-full bg-transparent transition-colors group-hover/resize-b:bg-[#FACC15]/80"
+        />
+      </div>
+
+      {/* Inner Clipped Content Wrapper */}
+      <div className="flex h-full w-full flex-col overflow-hidden rounded-2xl">
       {/* Top Drag Handle Bar ABOVE the widget header */}
       <div
         data-testid="omega-tutor-drag-bar"
@@ -1925,6 +2121,7 @@ export function OmegaTutorDrawer({
           )}
         </div>
       ) : null}
+      </div>
     </aside>
   );
 }
