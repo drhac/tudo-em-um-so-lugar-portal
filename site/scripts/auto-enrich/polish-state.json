@@ -2255,9 +2255,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T06:10:10.015Z"
+    },
+    "sociology-content/racismo-e-desigualdade-racial": {
+      "subject": "Sociologia",
+      "slug": "racismo-e-desigualdade-racial",
+      "deckKey": "humanas/sociologia/racismo-e-desigualdade-racial",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 77,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T06:25:27.216Z"
+    },
+    "math-content/funcao-quadratica": {
+      "subject": "Matemática",
+      "slug": "funcao-quadratica",
+      "deckKey": "exatas/matematica/funcao-quadratica",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 233,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T06:25:25.991Z"
     }
   },
-  "lastRunAt": "2026-12-08T06:10:10.015Z",
+  "lastRunAt": "2026-12-08T06:25:25.991Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

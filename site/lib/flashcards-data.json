@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:10:10.015Z",
+  "updatedAt": "2026-12-08T06:25:25.991Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10999,6 +10999,124 @@
         {
           "front": "Qual é a pegadinha comum ao resolver equações logarítmicas nos reais?",
           "back": "Esquecer de declarar o domínio e validar as soluções. Valores que tornam o argumento menor ou igual a zero devem ser rejeitados, mesmo que satisfaçam a equação algébrica após manipulações.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/sociologia/racismo-e-desigualdade-racial": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "racismo-e-desigualdade-racial",
+      "updatedAt": "2026-12-08T06:25:27.216Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre preconceito e discriminação segundo a aula?",
+          "back": "Preconceito é atitude ou julgamento prévio; discriminação é o tratamento desigual em situação concreta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza o racismo institucional segundo a aula?",
+          "back": "Está embutido em regras e procedimentos de organizações, não exigindo intenção discriminatória individual para reproduzir desvantagens.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é racismo estrutural?",
+          "back": "Conjunto de desigualdades acumuladas historicamente que se reproduzem por regras e rotinas institucionais, sem ordem explícita de exclusão em cada interação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre discriminação direta e indireta?",
+          "back": "Direta trata pessoas de forma desigual por raça; indireta usa critérios aparentemente neutros que afetam desproporcionalmente grupos racializados.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é racismo aversivo?",
+          "back": "Preconceito velado em pessoas que se declaram não racistas, mas evitam interação com grupos racializados em situações específicas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é racismo ambiental segundo Benjamin Chavis?",
+          "back": "Exposição desigual de grupos racializados a riscos ambientais, degradação territorial e exclusão de bens naturais, como em Warren County com PCB.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é interesse convergente na Teoria Crítica da Raça?",
+          "back": "Direitos de negros avançam apenas quando convergem com interesses dos grupos brancos dominantes, segundo Derrick Bell.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é branquitude como propriedade segundo Cheryl Harris?",
+          "back": "Posição estrutural que confere privilégios e vantagens materiais e simbólicas, tratada como uma forma de propriedade racial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é interseccionalidade segundo Kimberlé Crenshaw?",
+          "back": "Identidades múltiplas se articulam produzindo desvantagens não aditivas; raça, classe e gênero não se somam como parcelas idênticas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é a matriz de dominação de Patricia Hill Collins?",
+          "back": "Modelo que explica como racismo, sexismo, classismo e heteronormatividade operam simultaneamente em domínios estrutural, disciplinar, hegemônico e interpessoal.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/matematica/funcao-quadratica": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "funcao-quadratica",
+      "updatedAt": "2026-12-08T06:25:25.991Z",
+      "cards": [
+        {
+          "front": "Para f(x)=ax²+bx+c com a≠0, qual é o número de raízes reais quando Δ=b²−4ac é negativo?",
+          "back": "Nenhuma raiz real. A parábola não intercepta o eixo x e mantém o sinal de a para todo x real.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula do vértice (xv,yv) da parábola f(x)=ax²+bx+c?",
+          "back": "xv=−b/(2a) e yv=f(xv)=c−b²/(4a). É mínimo se a>0 e máximo se a<0.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Em domínio restrito [α,β], o extremo global de uma quadrática ocorre sempre no vértice?",
+          "back": "Não. Se o vértice estiver fora do intervalo, o extremo ocorre em uma das bordas α ou β. Compare f(α), f(β) e f(xv) se xv∈[α,β].",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais são as relações de Vieta para as raízes r1 e r2 de ax²+bx+c=0?",
+          "back": "Soma r1+r2=−b/a e produto r1·r2=c/a. Valem para raízes reais ou complexas conjugadas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Se Δ<0 para ax²+bx+c, qual é o sinal da função para todo x real?",
+          "back": "O sinal é o de a para todo x real: positiva se a>0 e negativa se a<0. Não há zeros reais.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Para a cônica bivariada Ax²+Bxy+Cy²+Dx+Ey+F=0, o que classifica elipse, parábola e hipérbole?",
+          "back": "O discriminante Δ=B²−4AC: Δ<0 elipse, Δ=0 parábola, Δ>0 hipérbole. Degenerações exigem análise da matriz ampliada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a condição para eliminar o termo cruzado Bxy em uma cônica por rotação de coordenadas?",
+          "back": "Escolher o ângulo θ tal que tan(2θ)=B/(A−C), quando A≠C. Se A=C, θ=45 graus.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Na iteração de f(x)=ax²+bx+c, o que determina se um ponto fixo é atrativo ou repulsivo?",
+          "back": "O módulo da derivada no ponto fixo: |f′(p)|<1 atrativo, |f′(p)|>1 repulsivo e |f′(p)|=1 neutro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a cota de Cauchy para o módulo das raízes de um polinômio?",
+          "back": "Toda raiz r satisfaz |r|<1+max{|ai/an|} para i=0,...,n−1, onde an é o coeficiente líder.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o erro comum ao resolver inequações quadráticas com Δ<0?",
+          "back": "Acreditar que não há solução. Se Δ<0 e a>0, ax²+bx+c>0 vale para todo x real; se a<0, é negativa para todo x.",
           "tag": "Pegadinha"
         }
       ]

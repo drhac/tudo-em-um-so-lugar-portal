@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T06:10:10.015Z",
+  "lastRunAt": "2026-12-08T06:25:25.991Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11694,6 +11694,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T06:10:10.015Z"
+    },
+    {
+      "id": "sociology-content/racismo-e-desigualdade-racial-p3-2026-12-08T06:25:27.216Z",
+      "phase": 3,
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "slug": "racismo-e-desigualdade-racial",
+      "href": "/humanas/sociologia/racismo-e-desigualdade-racial/",
+      "beforeChars": 51253,
+      "addedChars": 77,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T06:25:27.216Z"
+    },
+    {
+      "id": "math-content/funcao-quadratica-p3-2026-12-08T06:25:25.991Z",
+      "phase": 3,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "funcao-quadratica",
+      "href": "/exatas/matematica/funcao-quadratica/",
+      "beforeChars": 39471,
+      "addedChars": 233,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T06:25:25.991Z"
     }
   ]
 }
