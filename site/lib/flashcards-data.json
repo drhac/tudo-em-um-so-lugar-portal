@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:25:18.384Z",
+  "updatedAt": "2026-12-08T05:40:30.499Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10655,6 +10655,114 @@
         {
           "front": "Qual a condição de existência e unicidade na interpolação de Lagrange?",
           "back": "Para n+1 nós xᵢ distintos, existe um único polinômio de grau ≤ n passando por todos os pontos (xᵢ,yᵢ).",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/sociologia/midia-e-sociedade-em-rede": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "midia-e-sociedade-em-rede",
+      "updatedAt": "2026-12-08T05:40:43.231Z",
+      "cards": [
+        {
+          "front": "Qual a principal crítica da Escola de Frankfurt à indústria cultural segundo Adorno e Horkheimer?",
+          "back": "A produção cultural em escala industrial subordina a cultura à lógica de mercado, gerando padronização e transformando bens culturais em mercadorias, sem anular a capacidade de interpretação e contestação do público.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença central entre redes de comunicação de massa e redes horizontais na teoria de Manuel Castells?",
+          "back": "Redes de comunicação de massa são centralizadas e unidirecionais, com emissor único e receptores passivos. Redes horizontais permitem comunicação interativa, descentralizada e co-produção de conteúdos entre os nós.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são espaços de fluxos e espaços de lugares na sociedade em rede de Castells?",
+          "back": "Espaço de lugares é a localização física fixa. Espaço de fluxos é a organização social dominada por redes de comunicação e transporte que conectam pontos distantes de forma simultânea e descentralizada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o objetivo técnico dos algoritmos de recomendação nas plataformas digitais?",
+          "back": "Calcular a probabilidade de engajamento do usuário com conteúdos com base em dados comportamentais, organizando o fluxo informativo para maximizar retenção, não necessariamente veracidade ou diversidade.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre o modelo de negócios baseado em atenção nas plataformas digitais?",
+          "back": "O modelo baseado em atenção incentiva o prolongamento do engajamento, mas não determina que todo conteúdo recomendado seja falso ou nocivo; o problema está nos critérios, incentivos e efeitos observáveis.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que caracteriza o capitalismo de vigilância segundo Shoshana Zuboff?",
+          "back": "Extração de dados comportamentais dos usuários para prever e modificar ações, monetizando a atenção e transformando experiências pessoais em mercadoria para anunciantes e clientes empresariais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o princípio central do Marco Civil da Internet brasileiro?",
+          "back": "Estabelece direitos, deveres e princípios para o uso da internet no Brasil, garantindo neutralidade de rede, privacidade, proteção de dados pessoais e responsabilidade civil das plataformas por conteúdos de terceiros sob condições específicas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre ciberativismo e hacktivismo?",
+          "back": "Ciberativismo usa ferramentas digitais para mobilização e divulgação de causas. Hacktivismo combina hacking com ativismo, podendo incluir invasões de sistemas, negação de serviço e quebra de sigilos como protesto político.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o papel das redes horizontais nas Jornadas de Junho de 2013 no Brasil?",
+          "back": "Permitiram articulação descentralizada, divulgação rápida de protestos e mobilização sem liderança central única, ampliando a visibilidade pública e a pressão sobre autoridades por meio de conectividade horizontal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a pegadinha sobre a neutralidade tecnológica nas infraestruturas de rede?",
+          "back": "A tecnologia não é neutra: infraestruturas de rede incorporam escolhas políticas e econômicas que geram assimetrias de poder, favorecendo alguns atores e restringindo a participação de outros na sociedade em rede.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/matematica/numeros-complexos": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "numeros-complexos",
+      "updatedAt": "2026-12-08T05:40:30.499Z",
+      "cards": [
+        {
+          "front": "Qual é a definição da unidade imaginária i e qual é o erro comum ao calcular i²?",
+          "back": "i é definida por i² = -1. O erro comum é afirmar i² = 1, confundindo com raiz quadrada de 1.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula para dividir dois números complexos z1/z2 e qual é o papel do conjugado?",
+          "back": "Multiplica-se numerador e denominador pelo conjugado de z2. O denominador se torna |z2|², um número real, eliminando i do denominador.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a condição necessária e suficiente para que uma transformação de Möbius f(z)=(az+b)/(cz+d) não seja constante e possua inversa?",
+          "back": "O determinante ad - bc deve ser diferente de zero. Se ad - bc = 0, a transformação degenera e não é bijetiva.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a condição de Cauchy-Riemann para que f(z)=u(x,y)+iv(x,y) seja diferenciável em um ponto?",
+          "back": "As derivadas parciais devem existir e satisfazer ∂u/∂x = ∂v/∂y e ∂u/∂y = -∂v/∂x.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha ao calcular o limite de f(z)=Re(z)/|z| quando z tende à origem?",
+          "back": "O limite não existe porque depende do caminho: tende a 1 pelo eixo real e a 0 pelo eixo imaginário.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quantas raízes primitivas enésimas da unidade existem e qual é a condição para ζk ser primitiva?",
+          "back": "Existem φ(n) raízes primitivas. ζk é primitiva se e somente se mdc(k,n)=1.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a exceção à regra de que transformações de Möbius mapeiam círculos em círculos?",
+          "back": "Círculos que passam pela origem são mapeados em retas sob a inversão z ↦ 1/z, e retas podem ser vistas como círculos passando pelo infinito.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que afirma o Teorema Fundamental da Álgebra sobre polinômios não constantes com coeficientes complexos?",
+          "back": "Todo polinômio não constante com coeficientes em ℂ possui pelo menos uma raiz em ℂ, tornando ℂ um corpo algebricamente fechado.",
           "tag": "Conceito"
         }
       ]

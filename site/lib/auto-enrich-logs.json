@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T05:25:18.384Z",
+  "lastRunAt": "2026-12-08T05:40:30.499Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11592,6 +11592,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T05:25:18.384Z"
+    },
+    {
+      "id": "sociology-content/midia-e-sociedade-em-rede-p3-2026-12-08T05:40:43.231Z",
+      "phase": 3,
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "slug": "midia-e-sociedade-em-rede",
+      "href": "/humanas/sociologia/midia-e-sociedade-em-rede/",
+      "beforeChars": 52805,
+      "addedChars": 650,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T05:40:43.231Z"
+    },
+    {
+      "id": "math-content/numeros-complexos-p3-2026-12-08T05:40:30.499Z",
+      "phase": 3,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "numeros-complexos",
+      "href": "/exatas/matematica/numeros-complexos/",
+      "beforeChars": 40485,
+      "addedChars": 179,
+      "pagesPolished": 1,
+      "flashcardsCount": 8,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T05:40:30.499Z"
     }
   ]
 }

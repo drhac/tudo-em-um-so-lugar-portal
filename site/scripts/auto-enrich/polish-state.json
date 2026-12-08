@@ -2183,9 +2183,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T05:25:18.384Z"
+    },
+    "sociology-content/midia-e-sociedade-em-rede": {
+      "subject": "Sociologia",
+      "slug": "midia-e-sociedade-em-rede",
+      "deckKey": "humanas/sociologia/midia-e-sociedade-em-rede",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 650,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T05:40:43.231Z"
+    },
+    "math-content/numeros-complexos": {
+      "subject": "Matemática",
+      "slug": "numeros-complexos",
+      "deckKey": "exatas/matematica/numeros-complexos",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 179,
+      "flashcardsCount": 8,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T05:40:30.499Z"
     }
   },
-  "lastRunAt": "2026-12-08T05:25:18.384Z",
+  "lastRunAt": "2026-12-08T05:40:30.499Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
