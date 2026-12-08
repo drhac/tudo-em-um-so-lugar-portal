@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:25:01.618Z",
+  "updatedAt": "2026-12-08T14:40:00.253Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -14893,6 +14893,124 @@
         {
           "front": "Qual é a pegadinha comum ao aplicar o Princípio da Diferença de Rawls a políticas públicas?",
           "back": "O princípio não exige igualdade absoluta de resultados, mas permite desigualdades econômicas apenas se estiverem vinculadas a posições abertas a todos em igualdade de oportunidade e beneficiarem os menos favorecidos.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/fisica/magnetismo": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "magnetismo",
+      "updatedAt": "2026-12-08T14:40:45.565Z",
+      "cards": [
+        {
+          "front": "Qual a unidade do SI do campo magnético B e o sentido das linhas de campo fora de um ímã?",
+          "back": "Tesla (T). Fora do ímã, as linhas de campo magnético vão convencionalmente do polo norte ao polo sul.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Uma carga se move paralelamente a um campo magnético uniforme. Qual é a força magnética sobre ela?",
+          "back": "Zero, pois F = |q|vB senθ e θ = 0°, logo senθ = 0. A força magnética só existe se houver componente de velocidade perpendicular a B.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o raio da trajetória circular de uma carga em movimento perpendicular a um campo magnético?",
+          "back": "r = mv/(|q|B), obtido igualando a força magnética |q|vB à força centrípeta mv²/r.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a direção da força magnética sobre uma carga negativa em movimento em campo magnético?",
+          "back": "Oposta à direção dada pela regra da mão direita aplicada a uma carga positiva, devido ao sinal negativo de q no produto vetorial q(v × B).",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Diferencie diamagnéticos, paramagnéticos e ferromagnéticos quanto à retenção de magnetização após retirar o campo externo.",
+          "back": "Diamagnéticos e paramagnéticos perdem praticamente toda a magnetização ao retirar o campo. Ferromagnéticos podem permanecer magnetizados (remanência) devido aos domínios de Weiss.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são coercitividade e remanência no ciclo de histerese de um ferromagnético?",
+          "back": "Remanência é a magnetização que permanece com campo externo nulo. Coercitividade é o campo inverso necessário para anular essa magnetização remanente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a origem do campo magnético terrestre segundo a teoria do dinamo?",
+          "back": "Movimento convectivo do fluido condutor de ferro-níquel líquido no núcleo externo, gerando correntes elétricas que sustentam o campo magnético.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são os cinturões de Van Allen e como se relacionam com a magnetosfera?",
+          "back": "Regiões de partículas carregadas presas pelo campo magnético terrestre. A magnetosfera desvia o vento solar e confina essas partículas nos cinturões.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a origem quântica do momento magnético do elétron no átomo?",
+          "back": "Movimento orbital em torno do núcleo e spin intrínseco do elétron, ambos gerando momentos magnéticos atômicos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o magnetismo animal de Mesmer foi descartado como ciência pela Comissão Real de 1784?",
+          "back": "Falta de falsificabilidade e evidências de placebo; os efeitos desapareciam quando os pacientes não sabiam se estavam sendo magnetizados, desmascarando o fluido magnético.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/filosofia/escolastica-e-tomas-de-aquino": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "escolastica-e-tomas-de-aquino",
+      "updatedAt": "2026-12-08T14:40:00.253Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre essência e existência nas criaturas segundo Tomás de Aquino?",
+          "back": "Nas criaturas, essência e existência são reais e distintas: a essência é o quid o que é, enquanto a existência (esse) é o ato pelo qual a essência é actuada e recebida de um princípio exterior. Em Deus, essência e existência são idênticas, pois Ele é ato puro, ipsum esse subsistens.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como Tomás de Aquino estrutura os artigos da Suma de Teologia?",
+          "back": "Cada artigo apresenta objeções, cita uma autoridade em sentido contrário, oferece a resposta de Aquino e depois replica a cada objeção, tornando visíveis os passos do argumento e as distinções conceituais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a posição tomista sobre razão e revelação?",
+          "back": "Razão e revelação vêm de Deus e não podem contradizer-se. A razão pode demonstrar a existência de Deus e atributos naturais, enquanto a revelação trata de mistérios como a Trindade e a Encarnação.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são as cinco vias de Tomás de Aquino?",
+          "back": "São cinco argumentos a partir do movimento, da causalidade eficiente, da contingência, dos graus de perfeição e da finalidade na natureza para demonstrar a existência de Deus, baseados em premissas metafísicas, não em experimentos de laboratório.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a distinção entre malum culpae e malum poenae?",
+          "back": "Malum culpae é o mal da culpa, ou seja, o pecado moral decorrente da livre escolha do agente. Malum poenae é o mal da pena, ou seja, o sofrimento ou castigo que pode ser permitido por Deus como consequência ou correção.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Por que o mal não é uma substância segundo Tomás de Aquino?",
+          "back": "O mal é privação de um bem devido (privatio boni), não uma entidade ou substância autônoma. Ele existe apenas como ausência ou corrupção de um bem que deveria estar presente em um sujeito.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que defendia o averroísmo latino de Siger de Brabante?",
+          "back": "Defendia a doutrina da dupla verdade, separando radicalmente filosofia e teologia, de modo que algo poderia ser verdadeiro na filosofia e falso na teologia, ou vice-versa, posição rejeitada por Tomás de Aquino.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o alcance da condenação de 219 artigos por Étienne Tempier em 1277?",
+          "back": "Condenou proposições do aristotelismo radical e do tomismo na Universidade de Paris, incluindo a eternidade do mundo, a unidade do intelecto agente para todos os homens e a impossibilidade de Deus criar outros mundos ou mover o universo de modo diverso.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a diferença entre tomismo e agostinismo?",
+          "back": "O tomismo harmoniza fé e razão, valorizando a demonstração racional da existência de Deus. O agostinismo prioriza a iluminação divina e a graça sobre a razão autônoma para o conhecimento de Deus.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre mal moral, mal físico e a permissão divina?",
+          "back": "O mal moral decorre da livre escolha humana; o mal físico pode ser permitido por Deus como consequência ou meio de correção, sem que Deus seja autor do pecado, pois o mal é privação de bem devido.",
           "tag": "Pegadinha"
         }
       ]

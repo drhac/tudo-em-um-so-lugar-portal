@@ -3047,9 +3047,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T14:25:01.618Z"
+    },
+    "physics-content/magnetismo": {
+      "subject": "Física",
+      "slug": "magnetismo",
+      "deckKey": "naturezas/fisica/magnetismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 618,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T14:40:45.565Z"
+    },
+    "philosophy-content/escolastica-e-tomas-de-aquino": {
+      "subject": "Filosofia",
+      "slug": "escolastica-e-tomas-de-aquino",
+      "deckKey": "humanas/filosofia/escolastica-e-tomas-de-aquino",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 381,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T14:40:00.253Z"
     }
   },
-  "lastRunAt": "2026-12-08T14:25:01.618Z",
+  "lastRunAt": "2026-12-08T14:40:00.253Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

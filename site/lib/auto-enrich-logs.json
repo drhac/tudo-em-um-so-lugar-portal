@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T14:25:01.618Z",
+  "lastRunAt": "2026-12-08T14:40:00.253Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12816,6 +12816,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T14:25:01.618Z"
+    },
+    {
+      "id": "physics-content/magnetismo-p3-2026-12-08T14:40:45.565Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "magnetismo",
+      "href": "/naturezas/fisica/magnetismo/",
+      "beforeChars": 50590,
+      "addedChars": 618,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T14:40:45.565Z"
+    },
+    {
+      "id": "philosophy-content/escolastica-e-tomas-de-aquino-p3-2026-12-08T14:40:00.253Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "escolastica-e-tomas-de-aquino",
+      "href": "/humanas/filosofia/escolastica-e-tomas-de-aquino/",
+      "beforeChars": 50577,
+      "addedChars": 381,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T14:40:00.253Z"
     }
   ]
 }
