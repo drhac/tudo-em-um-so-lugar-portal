@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:40:29.074Z",
+  "updatedAt": "2026-12-08T07:54:59.155Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -11708,6 +11708,124 @@
           "front": "Qual é a diferença entre conjunto finito e conjunto contável? Dê exemplo de cada um.",
           "back": "Finito tem cardinal igual a um natural. Contável pode ser finito ou infinito, desde que exista bijeção com ℕ (ou subconjunto de ℕ). Exemplo finito: {1,2,3}. Exemplo contável infinito: ℤ. Exemplo incontável: ℝ.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/quimica/equilibrio-quimico": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "equilibrio-quimico",
+      "updatedAt": "2026-12-08T07:54:55.140Z",
+      "cards": [
+        {
+          "front": "Para N2(g)+3H2(g)⇌2NH3(g), sólidos e líquidos puros aparecem na expressão de Kc?",
+          "back": "Não. Sólidos e líquidos puros têm atividade unitária e são omitidos da expressão de Kc. Kc=[NH3]^2/([N2][H2]^3).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Um catalisador altera a posição do equilíbrio químico?",
+          "back": "Não. O catalisador apenas acelera o alcance do equilíbrio, diminuindo a energia de ativação, sem alterar Kc nem as concentrações de equilíbrio.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Se Qc<Kc para uma reação, em que sentido ocorre a variação líquida?",
+          "back": "Ocorre variação líquida no sentido direto, formando produtos, até que Qc seja igual a Kc.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para reação endotérmica, o aumento de temperatura altera Kc de que forma?",
+          "back": "Aumenta Kc, pois o calor age como reagente e o equilíbrio se desloca para os produtos, segundo Le Châtelier.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para o sal AB2(s)⇌A2+(aq)+2B-(aq), qual a relação entre Ksp e solubilidade molar s?",
+          "back": "Ksp=[A2+][B-]^2=s(2s)^2=4s^3.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "No efeito íon comum, a adição de um íon já presente no equilíbrio de solubilidade aumenta a solubilidade do sal?",
+          "back": "Não. Aumenta a concentração do íon comum, deslocando o equilíbrio para o sólido e diminuindo a solubilidade.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "A 25 °C, uma solução tem pH=3. Qual é o pOH?",
+          "back": "pOH=14-pH=11. A relação pH+pOH=14 vale a 25 °C para soluções aquosas diluídas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Kc muito grande indica que a reação atinge o equilíbrio rapidamente?",
+          "back": "Não. Kc muito grande indica predominância de produtos no equilíbrio, mas não informa sobre a velocidade da reação, que é questão de cinética.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Para HA(aq)⇌H+(aq)+A-(aq), a expressão de Kc inclui [HA] no denominador?",
+          "back": "Sim. HA é um ácido fraco em solução aquosa, não um sólido ou líquido puro, portanto aparece na expressão de Kc.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Adicionar um gás inerte a volume constante altera o equilíbrio gasoso?",
+          "back": "Não. A pressão total aumenta, mas as pressões parciais dos reagentes e produtos permanecem inalteradas, sem deslocar o equilíbrio.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/matematica/conceito-de-funcao": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "conceito-de-funcao",
+      "updatedAt": "2026-12-08T07:54:59.155Z",
+      "cards": [
+        {
+          "front": "Qual a condição essencial para uma correspondência f:A→B ser uma função?",
+          "back": "Cada elemento x do domínio A deve ter exatamente uma imagem f(x) no contradomínio B. Uma entrada não pode gerar duas saídas distintas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para f(x)=x² com domínio e contradomínio ℝ, a função é injetiva? Justifique.",
+          "back": "Não. Não é injetiva porque 2 e -2 pertencem a ℝ e f(2)=f(-2)=4, ou seja, entradas distintas geram a mesma imagem.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o domínio de definição de f(x)=√x considerada como função parcial sobre ℝ?",
+          "back": "O domínio de definição é D(f)=[0,+∞), pois não existe raiz quadrada real de número negativo. Elementos de ℝ fora desse conjunto não possuem imagem.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a diferença entre a notação f:X→Y e x↦f(x)?",
+          "back": "f:X→Y declara o tipo da função (domínio X e contradomínio Y), enquanto x↦f(x) especifica a regra de atribuição ponto a ponto. A função é a tripla (X,Y,f).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Duas funções com mesma regra x↦x², mas domínios ou contradomínios diferentes, são a mesma função?",
+          "back": "Não. A função é definida pela tripla (domínio, contradomínio, regra). Alterar domínio ou contradomínio produz funções distintas, mesmo com a mesma regra de atribuição.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o vértice da parábola f(x)=ax²+bx+c, a≠0, e como a concavidade é determinada?",
+          "back": "O vértice tem abscissa x=-b/(2a). A parábola é côncava para cima se a>0 e côncava para baixo se a<0.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a imagem da função exponencial f(x)=a^x, com a>0 e a≠1?",
+          "back": "A imagem é o intervalo (0,+∞). A exponencial nunca assume valor zero nem valores negativos, independentemente da base a.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o domínio da função logarítmica f(x)=log_a(x), com a>0 e a≠1?",
+          "back": "O domínio é (0,+∞). O logaritmo só está definido para argumentos estritamente positivos. x=0 e x<0 estão fora do domínio.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que é uma função bijetiva?",
+          "back": "É aquela que é simultaneamente injetiva (imagens distintas para entradas distintas) e sobrejetiva (todo elemento do contradomínio é imagem de algum elemento do domínio). Possui inversa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "A função parte inteira f(x)=⌊x⌋ é contínua em ℝ?",
+          "back": "Não. É constante em cada intervalo [n,n+1) e apresenta descontinuidades nos pontos inteiros, onde há saltos na função.",
+          "tag": "Pegadinha"
         }
       ]
     }

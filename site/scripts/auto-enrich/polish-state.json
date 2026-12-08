@@ -2399,9 +2399,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T07:40:29.074Z"
+    },
+    "chemistry-content/equilibrio-quimico": {
+      "subject": "Química",
+      "slug": "equilibrio-quimico",
+      "deckKey": "naturezas/quimica/equilibrio-quimico",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": -2,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T07:54:55.140Z"
+    },
+    "math-content/conceito-de-funcao": {
+      "subject": "Matemática",
+      "slug": "conceito-de-funcao",
+      "deckKey": "exatas/matematica/conceito-de-funcao",
+      "pagesChecked": 4,
+      "pagesPolished": 4,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 530,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T07:54:59.155Z"
     }
   },
-  "lastRunAt": "2026-12-08T07:40:29.074Z",
+  "lastRunAt": "2026-12-08T07:54:59.155Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

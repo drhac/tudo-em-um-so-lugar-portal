@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T07:40:29.074Z",
+  "lastRunAt": "2026-12-08T07:54:59.155Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11898,6 +11898,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T07:40:29.074Z"
+    },
+    {
+      "id": "chemistry-content/equilibrio-quimico-p3-2026-12-08T07:54:55.140Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "equilibrio-quimico",
+      "href": "/naturezas/quimica/equilibrio-quimico/",
+      "beforeChars": 43259,
+      "addedChars": -2,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T07:54:55.140Z"
+    },
+    {
+      "id": "math-content/conceito-de-funcao-p3-2026-12-08T07:54:59.155Z",
+      "phase": 3,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "conceito-de-funcao",
+      "href": "/exatas/matematica/conceito-de-funcao/",
+      "beforeChars": 33213,
+      "addedChars": 530,
+      "pagesPolished": 4,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T07:54:59.155Z"
     }
   ]
 }
