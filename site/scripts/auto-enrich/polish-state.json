@@ -2567,9 +2567,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T09:24:08.030Z"
+    },
+    "chemistry-content/materia-e-separacao-de-misturas": {
+      "subject": "Química",
+      "slug": "materia-e-separacao-de-misturas",
+      "deckKey": "naturezas/quimica/materia-e-separacao-de-misturas",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 344,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T09:40:04.700Z"
+    },
+    "art-content/musica-e-som": {
+      "subject": "Artes",
+      "slug": "musica-e-som",
+      "deckKey": "outros/artes/musica-e-som",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 5,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T09:40:48.530Z"
     }
   },
-  "lastRunAt": "2026-12-08T09:24:08.030Z",
+  "lastRunAt": "2026-12-08T09:40:48.530Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

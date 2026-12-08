@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:24:08.030Z",
+  "updatedAt": "2026-12-08T09:40:48.530Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -12534,6 +12534,124 @@
           "front": "Quais elementos compõem o registro arqueológico industrial?",
           "back": "Artefatos, ecofatos, arquitetura e paisagens culturais, como linhas férreas, canais e áreas de mineração.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "naturezas/quimica/materia-e-separacao-de-misturas": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "materia-e-separacao-de-misturas",
+      "updatedAt": "2026-12-08T09:40:04.700Z",
+      "cards": [
+        {
+          "front": "Qual propriedade distingue mistura homogênea de heterogênea e qual exemplo de duas fases de um mesmo componente?",
+          "back": "Homogênea tem uma fase visível e composição uniforme; heterogênea tem duas ou mais fases. Água líquida e gelo são duas fases do mesmo componente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a filtração não separa sal dissolvido em água e qual método recupera o soluto?",
+          "back": "O sal dissolvido passa pelo meio poroso com o solvente. A evaporação remove a água e recupera o sal, podendo haver perda do solvente volátil.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a fórmula da densidade e por que ela é uma propriedade intensiva?",
+          "back": "ρ = m/V. Não depende da quantidade de massa da amostra, sendo útil para identificar ou comparar materiais.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual método retira material ferromagnético com ímã e qual erro comum deve ser evitado?",
+          "back": "Imantação. Não atrai todo metal nem qualquer sólido escuro; apenas materiais ferromagnéticos como ferro, níquel e cobalto.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que a lei de Nernst estabelece para o coeficiente de partição K de um soluto entre solvente orgânico e aquoso?",
+          "back": "K = [A]org/[A]aq é constante à temperatura fixa, desde que o soluto não se associe, dissocie ou reaja quimicamente em nenhuma das fases.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são azeótropos e por que impedem separação completa por destilação fracionada comum?",
+          "back": "Misturas que se comportam como substância pura, com ponto de ebulição mínimo ou máximo e composição idêntica nas fases líquida e vapor, impossibilitando enriquecimento além do ponto azeotrópico.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre osmose e osmose reversa e em qual delas é necessária pressão externa?",
+          "back": "Osmose é a passagem espontânea de solvente por membrana semipermeável da solução mais diluída para a mais concentrada. Osmose reversa exige pressão externa superior à pressão osmótica.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que mede o fator de retenção Rf em cromatografia em camada delgada e como é calculado?",
+          "back": "Rf mede a afinidade do analito pela fase móvel em relação à estacionária. Rf = distância percorrida pelo soluto / distância percorrida pelo solvente frente.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual princípio físico-químico rege a flotação por espuma e o papel dos agentes de superfície?",
+          "back": "Diferença de hidrofobicidade entre partículas. Coletores tornam o mineral alvo hidrofóbico, fixando-se a bolhas de ar, enquanto espumantes estabilizam a espuma.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que determina a mobilidade eletroforética de uma molécula em gel e como o pH influencia proteínas?",
+          "back": "Carga líquida, tamanho e forma da molécula, além da viscosidade do meio. O pH determina o grau de ionização de grupos amino e carboxila, podendo inverter o sentido da migração.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/musica-e-som": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "musica-e-som",
+      "updatedAt": "2026-12-08T09:40:48.530Z",
+      "cards": [
+        {
+          "front": "Qual a diferença física entre som musical e ruído em termos de forma de onda e periodicidade?",
+          "back": "Som musical é onda periódica com forma de onda regular e espectro harmônico definido; ruído é onda não periódica, irregular, sem padrão repetitivo e com espectro contínuo ou aleatório.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o intervalo audível do ser humano e como são chamados sons abaixo de 20 Hz e acima de 20.000 Hz?",
+          "back": "O intervalo audível é aproximadamente 20 Hz a 20.000 Hz. Sons abaixo de 20 Hz são infrassons e acima de 20.000 Hz são ultrassons.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula da onda senoidal pura e o que representam A, f e φ?",
+          "back": "y(t) = A sen(2πft + φ), onde A é a amplitude máxima, f a frequência em hertz e φ a fase inicial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a relação entre período T e frequência f de uma onda sonora?",
+          "back": "O período é o inverso da frequência: T = 1/f. Mede o tempo de um ciclo completo e é expresso em segundos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a velocidade do som no ar a 20 °C e como ela varia com elasticidade e densidade do meio?",
+          "back": "No ar a 20 °C é cerca de 343 m/s. A velocidade aumenta com maior módulo de elasticidade e diminui com maior densidade do meio.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o padrão intervalar da escala diatônica maior e qual grau funciona como sensível?",
+          "back": "Tom-tom-semitom-tom-tom-tom-semitom (TTSTTTS). A sétima grau elevada a semitom abaixo da tônica funciona como sensível.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre compasso e ritmo na organização musical do tempo?",
+          "back": "Compasso é a agrupamento métrico regular de pulsos; ritmo é a organização das durações e acentos dos sons dentro desse quadro, podendo incluir síncopes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o som não se propaga no vácuo?",
+          "back": "O som é uma onda mecânica longitudinal que necessita de um meio material (sólido, líquido ou gasoso) para se propagar por compressões e rarefações das partículas.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual classificação Hornbostel-Sachs do berimbau e por que?",
+          "back": "Idiofone, porque produz som pela vibração do próprio corpo do instrumento (a corda e a cabaça), não por membrana, corda esticada ou coluna de ar.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é o efeito Doppler e como ele altera a frequência percebida de uma fonte sonora em aproximação?",
+          "back": "É a mudança na frequência percebida devido ao movimento relativo entre fonte e observador. Em aproximação, a frequência percebida aumenta (som mais agudo).",
+          "tag": "Pegadinha"
         }
       ]
     }
