@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:55:04.667Z",
+  "updatedAt": "2026-12-08T07:10:21.339Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -11354,6 +11354,124 @@
           "front": "Qual é a definição da exponencial complexa e^z para z∈C?",
           "back": "e^z=Σ_{n=0}^{∞} z^n/n! = 1+z+z²/2!+z³/3!+..., série que converge absolutamente para todo número complexo z.",
           "tag": "Fórmula"
+        }
+      ]
+    },
+    "humanas/sociologia/weber": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "weber",
+      "updatedAt": "2026-12-08T07:10:06.183Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre ação social e mera reação corporal para Weber?",
+          "back": "Ação social é conduta a que o sujeito atribui sentido e que considera a conduta de outros, passada, presente ou futura. Um espirro ou reflexo involuntário não é ação social porque não envolve sentido atribuído nem orientação para o outro.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os quatro tipos ideais de ação social de Weber?",
+          "back": "Racional em relação a fins, racional em relação a valores, afetiva e tradicional. São construções analíticas que podem se combinar na ação concreta, servindo para destacar dimensões motivacionais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é tipo ideal weberiano?",
+          "back": "Construto heurístico unilateralmente acentuado, não encontrado na realidade pura. Serve como referência analítica para comparar casos concretos, não para classificá-los rigidamente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre ciências nomotéticas e idiográficas?",
+          "back": "Notéticas buscam leis gerais e universais, como as ciências da natureza. Idiográficas compreendem fenômenos históricos singulares, como as ciências da cultura. Weber afirma que a divisão não é absoluta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é Verstehen na sociologia de Weber?",
+          "back": "Compreensão interpretativa do sentido atribuído pelos agentes à própria ação social. Não é adivinhar mentes nem aceitar justificativas declaradas como causa suficiente; exige confronto com contexto e documentos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a definição sociológica de Estado para Weber?",
+          "back": "Comunidade humana que, com êxito, pretende o monopólio do uso legítimo da violência física dentro de um território. Outros grupos podem usar força de fato, mas apenas sob delegação estatal ou ilegalmente.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as três espécies legítimas de dominação de Weber?",
+          "back": "Tradicional, carismática e racional-legal. Baseiam-se respectivamente em crença na santidade de tradições, devoção à excepcionalidade de um líder e crença na legalidade de normas e competências.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a tese central de A ética protestante e o espírito do capitalismo?",
+          "back": "Afinidade eletiva, não determinação linear, entre ética protestante (especialmente calvinista) e espírito do capitalismo moderno. Predestinação e ascetismo mundano geraram racionalização da conduta econômica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é desencantamento do mundo para Weber?",
+          "back": "Processo pelo qual a magia e os valores místicos são substituídos pela racionalidade instrumental e científica. O mundo deixa de ser visto como povoado por forças espirituais imprevisíveis.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre racionalização formal e substantiva?",
+          "back": "Formal diz respeito a meios, cálculos e procedimentos (ex.: burocracia). Substantiva diz respeito a valores finais e sentido último da ação. A racionalização formal pode esvaziar a substantiva.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/matematica/funcao-afim": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "funcao-afim",
+      "updatedAt": "2026-12-08T07:10:21.339Z",
+      "cards": [
+        {
+          "front": "Qual a condição necessária e suficiente para que duas funções afins f(x)=ax+b e g(x)=cx+d sejam iguais?",
+          "back": "São iguais se e somente se os coeficientes angulares e os termos independentes coincidem, ou seja, a=c e b=d.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o domínio e o tipo de reta representada pelo gráfico de uma função afim f(x)=ax+b?",
+          "back": "O domínio é ℝ e o gráfico é sempre uma reta não vertical, pois cada valor de x corresponde a exatamente um valor de y.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença fundamental entre uma função afim f(x)=ax+b e uma função linear f(x)=ax?",
+          "back": "A função linear é um caso particular da afim onde b=0, fazendo com que o gráfico passe pela origem e satisfaça aditividade e homogeneidade.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a fórmula da interpolação linear para estimar y dado x, utilizando dois pontos (x₀,y₀) e (x₁,y₁)?",
+          "back": "y = y₀ + [(y₁ − y₀) / (x₁ − x₀)](x − x₀), válido para x₀ ≠ x₁.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que caracteriza a interpolação em oposição à extrapolação em uma função afim?",
+          "back": "Interpolação ocorre quando x pertence ao intervalo fechado [x₀, x₁]; extrapolação ocorre quando x está fora desse intervalo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como uma aplicação afim F(x)=Ax+b é representada por uma única matriz usando coordenadas homogêneas?",
+          "back": "Através da matriz aumentada [A | b] multiplicada pelo vetor aumentado [x; 1], resultando em Ax + b.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula para o inverso de um elemento (A, b) do grupo de afinidade Aff(n,ℝ)?",
+          "back": "O inverso de (A, b) é dado por (A⁻¹, −A⁻¹b), onde A é uma matriz invertível de GL(n,ℝ).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual propriedade geométrica é preservada por transformações afins, mas distâncias e ângulos não são?",
+          "back": "Transformações afins preservam colinearidade, razão de divisão de pontos em uma reta e paralelismo, mas não são isometrias.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que acontece com o grau de uma função afim f(x)=ax+b quando o coeficiente a é igual a zero?",
+          "back": "Quando a=0, a função degenera em uma função constante, cujo grau é 0 ou indefinido, dependendo da convenção adotada.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o resultado do produto de duas funções afins f(x)=ax+b e g(x)=cx+d?",
+          "back": "O produto, em geral, resulta em uma função do segundo grau (polinomial de grau 2), não sendo uma função afim.",
+          "tag": "Pegadinha"
         }
       ]
     }
