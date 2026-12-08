@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T05:40:30.499Z",
+  "lastRunAt": "2026-12-08T05:55:39.057Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11626,6 +11626,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T05:40:30.499Z"
+    },
+    {
+      "id": "sociology-content/movimentos-sociais-p3-2026-12-08T05:56:24.385Z",
+      "phase": 3,
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "slug": "movimentos-sociais",
+      "href": "/humanas/sociologia/movimentos-sociais/",
+      "beforeChars": 64475,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T05:56:24.385Z"
+    },
+    {
+      "id": "math-content/matrizes-e-determinantes-p3-2026-12-08T05:55:39.057Z",
+      "phase": 3,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "matrizes-e-determinantes",
+      "href": "/exatas/matematica/matrizes-e-determinantes/",
+      "beforeChars": 45227,
+      "addedChars": 1000,
+      "pagesPolished": 4,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T05:55:39.057Z"
     }
   ]
 }

@@ -2207,9 +2207,33 @@
       "flashcardsCount": 8,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T05:40:30.499Z"
+    },
+    "sociology-content/movimentos-sociais": {
+      "subject": "Sociologia",
+      "slug": "movimentos-sociais",
+      "deckKey": "humanas/sociologia/movimentos-sociais",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T05:56:24.385Z"
+    },
+    "math-content/matrizes-e-determinantes": {
+      "subject": "Matemática",
+      "slug": "matrizes-e-determinantes",
+      "deckKey": "exatas/matematica/matrizes-e-determinantes",
+      "pagesChecked": 4,
+      "pagesPolished": 4,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 1000,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T05:55:39.057Z"
     }
   },
-  "lastRunAt": "2026-12-08T05:40:30.499Z",
+  "lastRunAt": "2026-12-08T05:55:39.057Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

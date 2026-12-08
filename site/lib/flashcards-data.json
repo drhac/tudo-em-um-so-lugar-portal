@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:40:30.499Z",
+  "updatedAt": "2026-12-08T05:55:39.057Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10763,6 +10763,124 @@
         {
           "front": "O que afirma o Teorema Fundamental da Álgebra sobre polinômios não constantes com coeficientes complexos?",
           "back": "Todo polinômio não constante com coeficientes em ℂ possui pelo menos uma raiz em ℂ, tornando ℂ um corpo algebricamente fechado.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/sociologia/movimentos-sociais": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "movimentos-sociais",
+      "updatedAt": "2026-12-08T05:56:24.385Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre privação absoluta e privação relativa na explicação de movimentos sociais?",
+          "back": "Privação absoluta é a falta objetiva de recursos básicos para sobrevivência. Privação relativa é a percepção subjetiva de desvantagem em comparação a um grupo de referência, gerando sentimento de injustiça independentemente da miséria absoluta.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que a teoria da privação relativa é insuficiente para explicar o surgimento de movimentos sociais?",
+          "back": "Porque condições de privação são constantes, mas movimentos não emergem continuamente. Grupos igualmente desfavorecidos podem permanecer inativos, enquanto menos privados mobilizam-se, mostrando que privação não é condição necessária nem suficiente.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais são os elementos centrais da teoria da mobilização de recursos?",
+          "back": "O surgimento de movimentos depende menos do grau de insatisfação e mais da capacidade de mobilizar recursos como dinheiro, liderança, comunicação, mão de obra e apoio de elites, além de redes pré-existentes que facilitam a organização coletiva.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são estruturas de oportunidades políticas e como influenciam movimentos sociais?",
+          "back": "São condições do sistema político que afetam o surgimento e sucesso de movimentos, como abertura do sistema político, instabilidade das elites estatais, disponibilidade de aliados influentes e disposição do Estado a tolerar ou reprimir a ação coletiva.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a principal diferença entre novos movimentos sociais e movimentos operários clássicos?",
+          "back": "Movimentos clássicos focam demandas econômicas e materiais como salários e jornada. Novos movimentos enfatizam identidade, qualidade de vida, valores culturais e reconhecimento, com pautas pós-materiais e menos centradas na luta de classes.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a importância das sociedades de resistência no Brasil do século XIX?",
+          "back": "Eram associações operárias mutualistas e de classe que ofereciam caixa de socorro, bibliotecas e escolas noturnas, operando sob vigilância policial. Precederam os sindicatos modernos e protagonizaram mobilizações como a greve dos tipógrafos de 1880.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracterizou as greves do ABC paulista entre 1978 e 1980?",
+          "back": "Greves operárias por reajuste salarial e redução da jornada durante a ditadura militar, lideradas por Luiz Inácio Lula da Silva. Marcam o renascimento do movimento sindical brasileiro e a articulação entre trabalhadores e oposição política ao regime.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre movimentos reformistas e revolucionários segundo o escopo das transformações?",
+          "back": "Reformistas buscam mudanças parciais dentro da ordem vigente, negociando com o Estado. Revolucionários ou radicais visam transformações estruturais profundas, questionando os fundamentos políticos, econômicos ou sociais da sociedade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são repertórios de ação em movimentos sociais?",
+          "back": "São o conjunto de formas de ação coletiva disponíveis e utilizadas por um movimento, como petições, greves, marchas, ocupações, campanhas digitais e desobediência civil, variando conforme contexto histórico e estratégia do grupo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o risco de classificar todos os movimentos sociais como um bloco homogêneo?",
+          "back": "Oculta diferenças estratégicas, objetivos e origens entre movimentos de trabalho, identidade, ambientais, estudantis e conservadores, prejudicando a análise de suas pautas, recursos, relação com o Estado e formas de mobilização.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/matematica/matrizes-e-determinantes": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "matrizes-e-determinantes",
+      "updatedAt": "2026-12-08T05:55:39.057Z",
+      "cards": [
+        {
+          "front": "Qual a condição necessária e suficiente para que uma matriz quadrada A seja invertível em relação ao seu determinante?",
+          "back": "A matriz A é invertível se e somente se det(A) diferente de zero. Se det(A)=0, a matriz é singular e não possui inversa.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Se duas linhas de uma matriz quadrada são trocadas de posição, o que acontece com o valor do seu determinante?",
+          "back": "O determinante muda de sinal. Trocar duas linhas (ou colunas) multiplica o determinante por -1, conforme a propriedade de alternância.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é o determinante de uma matriz triangular de ordem n?",
+          "back": "O determinante de uma matriz triangular (superior ou inferior) é igual ao produto dos elementos de sua diagonal principal.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Para matrizes quadradas A e B de mesma ordem, qual é a relação entre det(AB), det(A) e det(B)?",
+          "back": "det(AB) = det(A) · det(B). O determinante do produto é igual ao produto dos determinantes.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Se multiplicarmos uma única linha de uma matriz de ordem n por um escalar c, como o determinante é alterado?",
+          "back": "O determinante é multiplicado por c. A linearidade em cada linha implica que fatorar c de uma linha multiplica o determinante por c.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o determinante de uma matriz antissimétrica de ordem ímpar?",
+          "back": "O determinante é sempre zero. Como det(A) = det(A^T) = det(-A) = (-1)^n det(A) e n é ímpar, resulta det(A) = -det(A), logo det(A)=0.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a condição para que uma matriz real Q seja ortogonal?",
+          "back": "Q é ortogonal se Q^T Q = I, o que é equivalente a Q^{-1} = Q^T. Suas colunas formam uma base ortonormal.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o valor do determinante de uma matriz ortogonal Q?",
+          "back": "det(Q) é igual a 1 ou -1. Como Q^T Q = I, tem-se (det Q)^2 = 1, portanto o determinante é ±1.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que a Regra de Cramer afirma para resolver um sistema AX = B com det(A) diferente de zero?",
+          "back": "Cada incógnita x_i é dada por x_i = det(A_i) / det(A), onde A_i é a matriz A com a i-ésima coluna substituída pelo vetor B.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a interpretação geométrica do valor absoluto do determinante de uma matriz 2x2?",
+          "back": "|det(A)| representa a área do paralelogramo gerado pelos vetores colunas de A. Em n dimensões, representa o n-volume do paralelepípedo.",
           "tag": "Conceito"
         }
       ]
