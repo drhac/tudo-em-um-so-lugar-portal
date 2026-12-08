@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T05:55:39.057Z",
+  "lastRunAt": "2026-12-08T06:10:10.015Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11660,6 +11660,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T05:55:39.057Z"
+    },
+    {
+      "id": "sociology-content/poder-estado-e-cidadania-p3-2026-12-08T06:10:15.107Z",
+      "phase": 3,
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "slug": "poder-estado-e-cidadania",
+      "href": "/humanas/sociologia/poder-estado-e-cidadania/",
+      "beforeChars": 49467,
+      "addedChars": 510,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T06:10:15.107Z"
+    },
+    {
+      "id": "math-content/logaritmos-p3-2026-12-08T06:10:10.015Z",
+      "phase": 3,
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "slug": "logaritmos",
+      "href": "/exatas/matematica/logaritmos/",
+      "beforeChars": 36190,
+      "addedChars": 204,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T06:10:10.015Z"
     }
   ]
 }

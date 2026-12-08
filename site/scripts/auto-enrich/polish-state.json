@@ -2231,9 +2231,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T05:55:39.057Z"
+    },
+    "sociology-content/poder-estado-e-cidadania": {
+      "subject": "Sociologia",
+      "slug": "poder-estado-e-cidadania",
+      "deckKey": "humanas/sociologia/poder-estado-e-cidadania",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 510,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T06:10:15.107Z"
+    },
+    "math-content/logaritmos": {
+      "subject": "Matemática",
+      "slug": "logaritmos",
+      "deckKey": "exatas/matematica/logaritmos",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 204,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T06:10:10.015Z"
     }
   },
-  "lastRunAt": "2026-12-08T05:55:39.057Z",
+  "lastRunAt": "2026-12-08T06:10:10.015Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

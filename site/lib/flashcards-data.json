@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:55:39.057Z",
+  "updatedAt": "2026-12-08T06:10:10.015Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -10882,6 +10882,124 @@
           "front": "Qual é a interpretação geométrica do valor absoluto do determinante de uma matriz 2x2?",
           "back": "|det(A)| representa a área do paralelogramo gerado pelos vetores colunas de A. Em n dimensões, representa o n-volume do paralelepípedo.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/sociologia/poder-estado-e-cidadania": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "poder-estado-e-cidadania",
+      "updatedAt": "2026-12-08T06:10:15.107Z",
+      "cards": [
+        {
+          "front": "Segundo Max Weber, qual é a definição clássica de Estado e por que os termos reivindicar e legítimo são essenciais?",
+          "back": "Estado é a organização política que reivindica com êxito o monopólio do uso legítimo da força física sobre um território. Reivindicar não implica que toda violência estatal seja legal ou aceita; legítimo distingue autoridade reconhecida de coerção momentânea. Estado difere de governo, nação e sociedade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são os três tipos puros de dominação legítima de Max Weber e em que se baseia a obediência em cada um?",
+          "back": "Tradicional: crença na santidade de tradições imemoriais e autoridade por herança ou costume. Carismática: devoção à excepcional santidade, heroísmo ou exemplaridade de uma pessoa. Legal-racional: obediência a regras impessoais e legalmente estabelecidas, não à pessoa do governante.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a diferença entre cidadania universalista e cidadania diferencial segundo a aula?",
+          "back": "A universalista pressupõe um sujeito abstrato e homogêneo, focada na igualdade formal. A diferencial reconhece obstáculos específicos de grupos subalternizados (raça, etnia, gênero, origem) e defende medidas compensatórias e ação afirmativa para garantir igualdade material de condições.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais dispositivos constitucionais brasileiros garantem direitos territoriais a indígenas e quilombolas?",
+          "back": "Artigo 231 da Constituição de 1988 reconhece aos índios as terras que tradicionalmente ocupam. Artigo 68 do Ato das Disposições Constitucionais Transitórias garante às comunidades remanescentes de quilombos a propriedade definitiva de seus territórios.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao comparar União Europeia e Mercosul em questões de vestibular?",
+          "back": "A União Europeia possui integração avançada com autoridade supranacional, moeda comum em parte dos membros e normas vinculantes. O Mercosul é uma integração parcial, intergovernamental, com desafios institucionais e sem supranacionalidade equivalente. Não os trate como iguais.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como as corporações multinacionais exercem poder transnacional além do controle estatal?",
+          "back": "Por meio do controle de cadeias globais de valor, mobilidade de capital e influência regulária. Transferem lucros, patentes e sedes fiscais para jurisdições com tributação menor ou regulação mais flexível, reconfigurando a soberania estatal e a governança mundial.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a crítica anarquista ao Estado segundo Proudhon e Bakunin?",
+          "back": "O Estado não é neutro nem a serviço do bem comum, mas estrutura de dominação fundada no monopólio legítimo da violência e na autoridade hierárquica. Para Proudhon, a liberdade é a mãe, não a filha, da ordem. Bakunin critica todo Estado, mesmo os democráticos, como opressão.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são atores não estatais em conflitos armados e como afetam a soberania?",
+          "back": "São empresas militares e de segurança privadas, milícias e grupos insurgentes que exercem violência fora do controle estatal exclusivo. Sua atuação fragmenta a soberania e desafia o monopólio estatal da força, especialmente em zonas de conflito ou governança fraca.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a perspectiva decolonial sobre o Estado-nacional e a colonialidade do poder?",
+          "back": "Critica o Estado-nacional como herança colonial que reproduz hierarquias raciais, epistêmicas e territoriais. A colonialidade do poder persiste após o fim formal dos impérios, mantendo o domínio eurocêntrico sobre conhecimento, trabalho e subjetividades nos países periféricos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as barreiras institucionais ao acesso à justiça e à saúde mencionadas na aula?",
+          "back": "São obstáculos burocráticos, geográficos, financeiros e culturais que impedem grupos vulneráveis de acessar efetivamente serviços públicos. A igualdade formal perante a lei não garante acesso real quando há falta de transporte, informação, representação jurídica ou atendimento adequado.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "exatas/matematica/logaritmos": {
+      "subject": "Matemática",
+      "areaId": "exatas",
+      "subjectSlug": "matematica",
+      "slug": "logaritmos",
+      "updatedAt": "2026-12-08T06:10:10.015Z",
+      "cards": [
+        {
+          "front": "Qual a definição de log_b(a)=c e as condições para b e a nos reais?",
+          "back": "log_b(a)=c é equivalente a b^c=a, com b>0, b≠1 e a>0. A base não pode ser 1 nem negativa, e o argumento deve ser estritamente positivo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a fórmula de mudança de base para logaritmos?",
+          "back": "log_b(a) = log_c(a) / log_c(b), válida para bases b,c>0, diferentes de 1, e argumento a>0. Útil para calcular logaritmos em bases não disponíveis na calculadora.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que a base do logaritmo não pode ser igual a 1?",
+          "back": "Porque 1 elevado a qualquer expoente é sempre 1, não havendo expoente único que satisfaça 1^c=a para a diferente de 1, inviabilizando a definição de função inversa.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o domínio da função logarítmica real f(x)=log_b(x)?",
+          "back": "O domínio é o intervalo (0, ∞), ou seja, todos os números reais estritamente positivos. Valores nulos ou negativos não possuem logaritmo real.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o valor de log_b(1) para qualquer base válida b?",
+          "back": "log_b(1)=0, pois b^0=1 para todo b>0, b≠1. Essa propriedade é independente da escolha da base.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a derivada de ln(x) e a integral de 1/x dx?",
+          "back": "d/dx[ln(x)] = 1/x para x>0. ∫(1/x)dx = ln|x| + C, válido em intervalos que não contenham x=0.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O logaritmo complexo é univalorado ou multivalorado? Justifique brevemente.",
+          "back": "É multivalorado porque a exponencial complexa é periódica de período 2πi, ou seja, e^(z+2πi)=e^z. Logo, log z = ln|z| + i(arg z + 2kπ), com k∈Z.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é o logaritmo complexo principal Log z e seu domínio?",
+          "back": "Log z = ln|z| + i Arg z, com Arg z ∈ (-π, π]. Seu domínio é C\\{0}, excluindo a origem onde o módulo é zero e o argumento é indefinido.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a série de potências de ln(1+x) e seu raio de convergência?",
+          "back": "ln(1+x) = x - x²/2 + x³/3 - x⁴/4 + ... = Σ(-1)^(n+1)x^n/n, válida para |x|<1. O raio de convergência é R=1 devido à singularidade em x=-1.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum ao resolver equações logarítmicas nos reais?",
+          "back": "Esquecer de declarar o domínio e validar as soluções. Valores que tornam o argumento menor ou igual a zero devem ser rejeitados, mesmo que satisfaçam a equação algébrica após manipulações.",
+          "tag": "Pegadinha"
         }
       ]
     }
