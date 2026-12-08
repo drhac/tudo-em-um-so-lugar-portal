@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T03:36:15.145Z",
+  "lastRunAt": "2026-12-08T03:54:56.729Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11354,6 +11354,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T03:36:15.145Z"
+    },
+    {
+      "id": "sociology-content/comte-e-o-positivismo-p3-2026-12-08T03:55:05.388Z",
+      "phase": 3,
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "slug": "comte-e-o-positivismo",
+      "href": "/humanas/sociologia/comte-e-o-positivismo/",
+      "beforeChars": 55793,
+      "addedChars": 606,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T03:55:05.388Z"
+    },
+    {
+      "id": "geometry-content/areas-e-perimetros-p3-2026-12-08T03:54:56.729Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "areas-e-perimetros",
+      "href": "/exatas/geometria/areas-e-perimetros/",
+      "beforeChars": 32362,
+      "addedChars": 236,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T03:54:56.729Z"
     }
   ]
 }

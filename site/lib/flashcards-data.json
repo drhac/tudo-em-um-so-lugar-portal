@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:36:15.145Z",
+  "updatedAt": "2026-12-08T03:54:56.729Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9840,6 +9840,124 @@
           "front": "Qual é a pegadinha comum ao usar a fórmula do comprimento de arco s igual a r theta?",
           "back": "A pegadinha é usar o ângulo em graus na fórmula s igual a r theta; o ângulo deve estar em radianos para a fórmula ser válida.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/sociologia/comte-e-o-positivismo": {
+      "subject": "Sociologia",
+      "areaId": "humanas",
+      "subjectSlug": "sociologia",
+      "slug": "comte-e-o-positivismo",
+      "updatedAt": "2026-12-08T03:55:05.388Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre estado teológico e metafísico na lei dos três estados de Comte?",
+          "back": "No teológico, fenômenos são explicados por agentes sobrenaturais (fetichismo, politeísmo, monoteísmo). No metafísico, causas sobrenaturais são substituídas por entidades abstratas, essências ou forças impessoais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que Comte entende por estática social e dinâmica social?",
+          "back": "Estática social estuda condições de existência e conservação das sociedades (ordem, instituições, coesão). Dinâmica social investiga leis do desenvolvimento e progresso histórico (mudança, evolução, transição entre estados).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a ordem da hierarquia das ciências segundo Comte, da mais simples à mais complexa?",
+          "back": "Matemática, astronomia, física, química, biologia e sociologia. Cada ciência depende dos resultados das anteriores e a sociologia ocupa o topo como ciência mais complexa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o princípio de verificação do Círculo de Viena e o que acontece com proposições que não o cumprem?",
+          "back": "Uma proposição tem significado cognitivo se for analiticamente verdadeira ou verificável empiricamente. Proposições que não atendem a nenhum critério são declaradas sem sentido, não meramente falsas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre explicação (Erklären) e compreensão (Verstehen) segundo Dilthey e Weber?",
+          "back": "Explicação é própria às ciências da natureza, baseada em leis gerais de causa e efeito. Compreensão é própria às ciências do espírito, parte da experiência vivida e interpreta o sentido da ação humana.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que são tipos ideais na metodologia de Max Weber?",
+          "back": "Constructos mentais que acentuam certos elementos da realidade para compará-los com o caso concreto. Não são hipóteses nem descrições da realidade empírica, mas ferramentas heurísticas.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a relação entre o lema Ordem e Progresso da bandeira brasileira e o positivismo de Comte?",
+          "back": "O lema foi inspirado no lema positivista Amor por princípio e ordem por base; progresso por fim. Benjamin Constant disseminou o positivismo no Brasil e influenciou a Primeira República.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a crítica de Karl Popper ao verificacionismo lógico?",
+          "back": "Popper substituiu a verificação pela falsificabilidade como critério de demarcação científica. Para ele, nenhuma quantidade de observações confirma uma teoria, mas um único contraexemplo pode refutá-la.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a posição de Comte sobre causas primeiras e finais no estado positivo?",
+          "back": "No estado positivo, abandonam-se a busca por causas primeiras e finais, consideradas inacessíveis, em favor das leis de coexistência e sucessão observáveis entre fenômenos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o papel de Benjamin Constant na introdução do positivismo no Brasil?",
+          "back": "Foi o principal divulgador sistemático do positivismo brasileiro, professor da Escola Militar da Praia Vermelha, articulou redes de influência e adaptou o pensamento de Comte ao contexto nacional.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/areas-e-perimetros": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "areas-e-perimetros",
+      "updatedAt": "2026-12-08T03:54:56.729Z",
+      "cards": [
+        {
+          "front": "Qual a relação entre perímetro e área de figuras com mesmo contorno?",
+          "back": "Figuras de mesmo perímetro podem ter áreas diferentes. O perímetro mede o contorno (unidimensional) e a área mede a região fechada (bidimensional).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a fórmula da área de um trapézio e o que representam B e b?",
+          "back": "A = (B + b)h / 2, onde B e b são as bases paralelas e h é a altura perpendicular entre elas.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a fórmula da área de um polígono regular usando perímetro e apótema?",
+          "back": "A = P · a / 2, onde P é o perímetro e a é o apótema, distância perpendicular do centro a um lado.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a desigualdade isoperimétrica para curva fechada simples de comprimento L e área A?",
+          "back": "4πA ≤ L². A igualdade ocorre se e apenas se a curva for um círculo.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O perímetro de uma elipse admite expressão em funções elementares?",
+          "back": "Não. O perímetro exato da elipse é dado por P = 4a E(e), onde E(e) é a integral elíptica completa de segunda espécie.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a aproximação de Ramanujan para o perímetro de uma elipse de semieixos a e b?",
+          "back": "P ≈ π[3(a+b) - √((3a+b)(a+3b))], uma fórmula de fechamento altamente precisa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Na geometria esférica de raio R, qual é a curvatura de Gauss K?",
+          "back": "K = 1/R², positiva e constante. A soma dos ângulos internos de um triângulo esférico excede π.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o excesso angular de Girard para triângulo esférico de área A em esfera raio R?",
+          "back": "E = A/R². A soma dos ângulos internos é π + E, diferentemente da geometria euclidiana.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a pegadinha comum ao converter unidades de área entre m² e cm²?",
+          "back": "1 m² = 10.000 cm², não 100 cm². A conversão de área é o quadrado da conversão linear.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que ocorre com a área de um polígono regular fixo o perímetro ao aumentar o número de lados?",
+          "back": "A área aumenta e aproxima-se da área do círculo, que maximiza a área para perímetro fixo.",
+          "tag": "Conceito"
         }
       ]
     }

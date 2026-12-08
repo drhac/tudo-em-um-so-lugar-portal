@@ -2015,9 +2015,33 @@
       "flashcardsCount": 8,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T03:36:15.145Z"
+    },
+    "sociology-content/comte-e-o-positivismo": {
+      "subject": "Sociologia",
+      "slug": "comte-e-o-positivismo",
+      "deckKey": "humanas/sociologia/comte-e-o-positivismo",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 606,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T03:55:05.388Z"
+    },
+    "geometry-content/areas-e-perimetros": {
+      "subject": "Geometria",
+      "slug": "areas-e-perimetros",
+      "deckKey": "exatas/geometria/areas-e-perimetros",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 3,
+      "netCharDelta": 236,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T03:54:56.729Z"
     }
   },
-  "lastRunAt": "2026-12-08T03:36:15.145Z",
+  "lastRunAt": "2026-12-08T03:54:56.729Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
