@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:40:07.523Z",
+  "updatedAt": "2026-12-08T01:55:18.959Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -8906,6 +8906,124 @@
           "front": "Qual a exceção à fórmula V - E + F = 2?",
           "back": "Não vale para qualquer superfície; requer que o poliedro seja convexo e topologicamente equivalente a uma esfera. Para superfícies com gênero g, a generalização é V - E + F = 2 - 2g.",
           "tag": "Exceção"
+        }
+      ]
+    },
+    "humanas/historia/republica-velha": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "republica-velha",
+      "updatedAt": "2026-12-08T01:54:51.974Z",
+      "cards": [
+        {
+          "front": "Qual grupo foi excluído do voto pela Constituição de 1891, apesar do fim do voto censitário?",
+          "back": "Mulheres e analfabetos permaneceram excluídos do corpo eleitoral, além de soldados em serviço ativo e mendigos, restringindo a participação política a proprietários e profissionais liberais.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que era a Política dos Governadores na República Velha?",
+          "back": "Acordo sob Campos Sales em que o governo federal apoiava bancadas governistas estaduais em troca de controle local das oligarquias sobre eleições e administração.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual mecanismo sustentava artificialmente os preços do café na República Velha?",
+          "back": "O Convênio de Taubaté (1906) comprava excedentes de safra para reduzir oferta internacional e elevar cotações, socializando riscos dos cafeicultores.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi a principal causa da Guerra de Canudos (1896-1897)?",
+          "back": "Conflito socio-religioso no sertão baiano liderado por Antônio Conselheiro, reprimido violentamente pelo Exército republicano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual revolta denunciou castigos corporais e discriminação racial na Marinha?",
+          "back": "A Revolta da Chibata (1910), liderada por João Cândido, protestou contra a chibata e o racismo contra marinheiros negros.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual movimento operário de 1917 teve forte influência anarquista?",
+          "back": "A Greve Geral de 1917, nas grandes cidades, foi marcada por greves operárias e repressão estatal, com influência anarquista.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual revolta de tenentes ocorreu em 1922 contra as oligarquias?",
+          "back": "A revolta do Forte de Copacabana, parte do tenentismo, criticou o regime oligárquico e antecipou a Revolução de 1930.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual foi o impacto da Primeira Guerra Mundial na economia brasileira?",
+          "back": "Provocou substituição de importações, endividamento externo e alterações no comércio devido ao bloqueio e à queda das exportações.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracterizava o federalismo de fachada na República Velha?",
+          "back": "Formalmente federativo, na prática concentrava poder nas oligarquias estaduais, com autonomia limitada e controle central indireto.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual política econômica de Juarez Távora visava estabilizar o câmbio?",
+          "back": "A política de defesa do câmbio, com intervenção do Banco do Brasil para conter desvalorização do mil-réis e atrair capitais.",
+          "tag": "Fórmula"
+        }
+      ]
+    },
+    "exatas/geometria/ponto-reta-e-plano": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "ponto-reta-e-plano",
+      "updatedAt": "2026-12-08T01:55:18.959Z",
+      "cards": [
+        {
+          "front": "Quais são as três relações possíveis entre duas retas distintas no espaço tridimensional?",
+          "back": "Concorrentes (um ponto comum, coplanares), paralelas (coplanares, sem ponto comum, vetores diretores proporcionais) e reversas (não coplanares, sem ponto comum). Retas reversas não existem em um mesmo plano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a condição para uma reta ser perpendicular a um plano?",
+          "back": "Uma reta é perpendicular a um plano quando é perpendicular a toda reta do plano que passa pelo pé da perpendicular. Na prática, basta verificar perpendicularidade a duas retas concorrentes desse plano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Quais são as três posições exaustivas entre uma reta e um plano?",
+          "back": "Contida (infinitos pontos comuns), secante (exatamente um ponto comum) e paralela (sem ponto comum e não contida no plano).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como determinar um plano no espaço R3?",
+          "back": "Um plano é determinado por três pontos não colineares, por dois pontos distintos (reta) ou por uma reta e um ponto fora dela. Essas condições definem unicamente o plano.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a equação cartesiana de um plano dado um ponto e um vetor normal?",
+          "back": "Dado ponto P0(x0,y0,z0) e vetor normal n=(A,B,C), a equação é A(x-x0)+B(y-y0)+C(z-z0)=0, equivalente a Ax+By+Cz+D=0 com D=-(Ax0+By0+Cz0).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a fórmula da distância de um ponto a um plano?",
+          "back": "Para plano Ax+By+Cz+D=0 e ponto P(x1,y1,z1), a distância é d=|Ax1+By1+Cz1+D|/raiz(A²+B²+C²).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como calcular o ângulo entre dois planos?",
+          "back": "O ângulo entre planos é o ângulo entre seus vetores normais n1 e n2, dado por cos(theta)=|n1·n2|/(||n1||·||n2||). Planos perpendiculares têm normais ortogonais (produto escalar zero).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre retas reversas no espaço?",
+          "back": "Retas reversas não são coplanares e não se intersectam. Não se deve aplicar a elas raciocínio plano de interseção ou paralelismo; sua distância mínima é obtida pelo segmento perpendicular a ambas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são coordenadas homogêneas em P3(R) e como passa do afim para o projetivo?",
+          "back": "Um ponto projetivo é classe [x0:x1:x2:x3] com vetores proporcionais identificados. O ponto afim (x,y,z) vira [1:x:y:z]. Reciprocamente, [x0:x1:x2:x3] com x0≠0 representa (x1/x0,x2/x0,x3/x0).",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Como obter o vetor normal unitário de uma superfície paramétrica r(u,v)?",
+          "back": "O vetor normal é r_u × r_v, onde r_u e r_v são derivadas parciais linearmente independentes. O vetor normal unitário é n=(r_u × r_v)/||r_u × r_v||.",
+          "tag": "Fórmula"
         }
       ]
     }

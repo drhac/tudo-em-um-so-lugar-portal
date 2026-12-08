@@ -1823,9 +1823,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T01:40:07.523Z"
+    },
+    "history-content/republica-velha": {
+      "subject": "História",
+      "slug": "republica-velha",
+      "deckKey": "humanas/historia/republica-velha",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 628,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T01:54:51.974Z"
+    },
+    "geometry-content/ponto-reta-e-plano": {
+      "subject": "Geometria",
+      "slug": "ponto-reta-e-plano",
+      "deckKey": "exatas/geometria/ponto-reta-e-plano",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T01:55:18.959Z"
     }
   },
-  "lastRunAt": "2026-12-08T01:40:07.523Z",
+  "lastRunAt": "2026-12-08T01:55:18.959Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

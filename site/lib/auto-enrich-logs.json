@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T01:40:07.523Z",
+  "lastRunAt": "2026-12-08T01:55:18.959Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11082,6 +11082,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T01:40:07.523Z"
+    },
+    {
+      "id": "history-content/republica-velha-p3-2026-12-08T01:54:51.974Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "republica-velha",
+      "href": "/humanas/historia/republica-velha/",
+      "beforeChars": 47810,
+      "addedChars": 628,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T01:54:51.974Z"
+    },
+    {
+      "id": "geometry-content/ponto-reta-e-plano-p3-2026-12-08T01:55:18.959Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "ponto-reta-e-plano",
+      "href": "/exatas/geometria/ponto-reta-e-plano/",
+      "beforeChars": 44013,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T01:55:18.959Z"
     }
   ]
 }
