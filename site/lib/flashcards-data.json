@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:54:48.011Z",
+  "updatedAt": "2026-12-08T14:09:50.532Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -14658,6 +14658,124 @@
           "front": "Por que a dialética do senhor e do escravo não é uma lei empírica de emancipação?",
           "back": "É uma análise conceitual das formas de reconhecimento, não uma previsão histórica de que toda dominação leva necessariamente à libertação do dominado.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/fisica/inducao-e-ondas-eletromagneticas": {
+      "subject": "Física",
+      "areaId": "naturezas",
+      "subjectSlug": "fisica",
+      "slug": "inducao-e-ondas-eletromagneticas",
+      "updatedAt": "2026-12-08T14:10:11.564Z",
+      "cards": [
+        {
+          "front": "Uma espira de 0,020 m² passa de B=0,50 T perpendicular para zero em 0,10 s. Qual o módulo da fem média induzida?",
+          "back": "0,10 V. Usando |ε|=|ΔΦ|/Δt=(0,50×0,020)/0,10=0,10 V. O sinal negativo de Faraday indica apenas a direção dada por Lenz.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é a direção do campo magnético induzido segundo a lei de Lenz quando o fluxo através de um laço aumenta?",
+          "back": "O campo induzido se opõe à variação do fluxo, ou seja, aponta no sentido contrário ao campo externo que está aumentando, conservando a energia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Um segmento condutor de comprimento l se move com velocidade v perpendicular a B. Qual a fem motriz se B, l e v são mutuamente perpendiculares?",
+          "back": "ε = Blv. Se houver ângulo θ, usa-se a componente de v perpendicular a B. Corrente só flui se o circuito estiver fechado.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença fundamental entre o campo elétrico induzido por variação de B e o campo eletrostático?",
+          "back": "O campo elétrico induzido é não conservativo e possui linhas em laços fechados, com circulação ∮E·dl diferente de zero. O eletrostático é conservativo.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que afirma a equação de Maxwell-Faraday na forma diferencial ∇×E = −∂B/∂t?",
+          "back": "Um campo magnético variável no tempo gera um campo elétrico rotacional ponto a ponto no espaço, independentemente da existência de condutores.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em um circuito RL em série ligado a fonte contínua V, qual a expressão da corrente i(t) e a constante de tempo τ?",
+          "back": "i(t) = V/R + A e^(−t/τ), com τ = L/R. A indutência se opõe à variação brusca da corrente, causando transiente exponencial.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a velocidade de propagação de ondas eletromagnéticas no vácuo segundo Maxwell?",
+          "back": "c = 1/√(μ₀ε₀) ≈ 3×10⁸ m/s. Em meios dielétricos não magnéticos, v = c/n, sendo n o índice de refração.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que representa o vetor de Poynting S = (1/μ₀) E×B e qual sua unidade?",
+          "back": "Representa a densidade de fluxo de potência eletromagnética, ou seja, a energia transportada por unidade de área e tempo. Unidade: W/m².",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Em circuitos RL em corrente alternada, o que acontece com a corrente em relação à tensão?",
+          "back": "A corrente atrasa em relação à tensão devido à indutância. A impedância é Z = √(R² + (ωL)²) e existe deslocamento de fase φ.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a pegadinha comum sobre bobina aberta submetida a variação de fluxo magnético?",
+          "back": "Pode haver diferença de potencial (fem induzida) entre as extremidades, mas não há corrente sustentada porque o circuito não está fechado.",
+          "tag": "Pegadinha"
+        }
+      ]
+    },
+    "humanas/filosofia/existencialismo": {
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "subjectSlug": "filosofia",
+      "slug": "existencialismo",
+      "updatedAt": "2026-12-08T14:09:50.532Z",
+      "cards": [
+        {
+          "front": "Qual a tese central de Sartre ao afirmar que a existência precede a essência?",
+          "back": "Significa que não há natureza humana pré-definida nem essência moral pronta. O ser humano existe primeiro e se define por suas escolhas situadas, sendo responsável por projetar a si mesmo a partir da facticidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre ser-em-si e ser-para-si em Sartre?",
+          "back": "Ser-em-si é o ser dos objetos, pleno e idêntico a si mesmo. Ser-para-si é a consciência humana, vazia, livre e que se define por negação e projeção, nunca se identificando totalmente com nenhuma essência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é má-fé para Sartre e qual exemplo clássico ilustra esse conceito?",
+          "back": "É o autoengano em que a pessoa nega sua liberdade ou sua facticidade, tratando-se como objeto fixo. Exemplo: o garçom que exagera os gestos de sua função para fugir da responsabilidade de escolher quem ser.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Por que Camus é classificado como absurdistas e não propriamente existencialista?",
+          "back": "Camus rejeita o rótulo de existencialista. Para ele, o absurdo surge do confronto entre a sede de sentido humano e o silêncio irracional do mundo, e a resposta adequada é a revolta, não o salto de fé nem a negação do sentido.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que Heidegger entende por Dasein e por ser-para-a-morte?",
+          "back": "Dasein é o ente para quem seu próprio ser está em questão, existindo a partir de possibilidades. Ser-para-a-morte é a antecipação da finitude que individualiza o Dasein e possibilita a autenticidade.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre angústia e medo segundo o existencialismo?",
+          "back": "O medo tem objeto determinado no mundo; a angústia não tem objeto específico e revela a liberdade radical do Dasein diante de suas possibilidades e da finitude, expondo a responsabilidade existencial.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a tese central de Simone de Beauvoir em O Segundo Sexo?",
+          "back": "“Não se nasce mulher, torna-se mulher.” A condição feminina é construída socialmente, não determinada pela biologia. A mulher é tratada como Outro em uma sociedade patriarcal que restringe sua liberdade e transcendência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre existencialismo ateu e existencialismo cristão?",
+          "back": "O ateu (Sartre) nega Deus e essência prévia, afirmando liberdade absoluta e responsabilidade total. O cristão (Kierkegaard) afirma a subjetividade como verdade e o salto de fé na relação direta do indivíduo com Deus.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Por que o existencialismo critica o positivismo lógico?",
+          "back": "Porque o positivismo reduz o conhecimento à verificabilidade empírica e expulsa a existência concreta, a liberdade, a culpa e a finitude do horizonte do saber, tratando ética e metafísica como pseudo-proposições.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a consequência ética da escolha sartreana?",
+          "back": "Ao escolher, o indivíduo não escolhe apenas para si, mas para toda a humanidade, pois sua escolha expressa uma imagem do que considera valioso para o ser humano, ampliando a responsabilidade além do interesse privado.",
+          "tag": "Conceito"
         }
       ]
     }

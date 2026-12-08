@@ -2999,9 +2999,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T13:54:48.011Z"
+    },
+    "physics-content/inducao-e-ondas-eletromagneticas": {
+      "subject": "Física",
+      "slug": "inducao-e-ondas-eletromagneticas",
+      "deckKey": "naturezas/fisica/inducao-e-ondas-eletromagneticas",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 0,
+      "netCharDelta": 856,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T14:10:11.564Z"
+    },
+    "philosophy-content/existencialismo": {
+      "subject": "Filosofia",
+      "slug": "existencialismo",
+      "deckKey": "humanas/filosofia/existencialismo",
+      "pagesChecked": 4,
+      "pagesPolished": 1,
+      "pagesKeptOriginal": 2,
+      "netCharDelta": 1,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T14:09:50.532Z"
     }
   },
-  "lastRunAt": "2026-12-08T13:54:48.011Z",
+  "lastRunAt": "2026-12-08T14:09:50.532Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

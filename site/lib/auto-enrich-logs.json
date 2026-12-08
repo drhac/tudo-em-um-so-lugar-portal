@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T13:54:48.011Z",
+  "lastRunAt": "2026-12-08T14:09:50.532Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12748,6 +12748,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T13:54:48.011Z"
+    },
+    {
+      "id": "physics-content/inducao-e-ondas-eletromagneticas-p3-2026-12-08T14:10:11.564Z",
+      "phase": 3,
+      "subject": "Física",
+      "areaId": "naturezas",
+      "slug": "inducao-e-ondas-eletromagneticas",
+      "href": "/naturezas/fisica/inducao-e-ondas-eletromagneticas/",
+      "beforeChars": 31745,
+      "addedChars": 856,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T14:10:11.564Z"
+    },
+    {
+      "id": "philosophy-content/existencialismo-p3-2026-12-08T14:09:50.532Z",
+      "phase": 3,
+      "subject": "Filosofia",
+      "areaId": "humanas",
+      "slug": "existencialismo",
+      "href": "/humanas/filosofia/existencialismo/",
+      "beforeChars": 55885,
+      "addedChars": 1,
+      "pagesPolished": 1,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T14:09:50.532Z"
     }
   ]
 }
