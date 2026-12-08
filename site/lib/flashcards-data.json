@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:06:08.627Z",
+  "updatedAt": "2026-12-08T02:22:07.943Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9141,6 +9141,124 @@
         {
           "front": "Qual relação geométrica une a lei dos senos à circunferência circunscrita?",
           "back": "A razão lado/seno do ângulo oposto é constante e igual ao diâmetro 2R da circunferência que passa pelos três vértices.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/revolucao-francesa": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "revolucao-francesa",
+      "updatedAt": "2026-12-08T02:25:00.961Z",
+      "cards": [
+        {
+          "front": "Qual era a principal divisão social do Antigo Regime francês e quem era isento da maior parte dos impostos reais?",
+          "back": "O Antigo Regime dividia a sociedade em três Estados: clero, nobreza e Terceiro Estado. A nobreza, tanto de espada quanto de toga, era isenta da maior parte dos impostos reais, enquanto o Terceiro Estado suportava a carga tributária e os direitos senhoriais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o significado político da tomada da Bastilha em 14 de julho de 1789?",
+          "back": "A tomada da Bastilha simbolizou o fim do arbítrio monárquico e a contestação popular ao Antigo Regime, marcando o início efetivo da Revolução Francesa e pressionando as autoridades diante da mobilização de Paris.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi a principal limitação da Declaração dos Direitos do Homem e do Cidadão de 1789 quanto à cidadania?",
+          "back": "A Declaração proclamou liberdade e igualdade jurídica, mas não garantiu cidadania plena a mulheres, escravizados coloniais nem a todos os homens, restringindo os direitos por critérios de propriedade, sexo e raça.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "O que foi a Levée en masse e qual sua inovação militar durante a Revolução Francesa?",
+          "back": "A Levée en masse foi a mobilização total de recursos humanos e materiais decretada pela Convenção em 1793, transformando a guerra em esforço nacional e permitindo à França enfrentar as coalizões europeias com exércitos de massa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual foi o impacto da Revolução Haitiana iniciada em 1791 sobre os direitos universais proclamados na França?",
+          "back": "A revolta de escravizados em Saint-Domingue converteu a linguagem revolucionária em luta antiescravista, expondo a contradição entre os direitos universais franceses e a manutenção da escravidão colonial, culminando na independência do Haiti em 1804.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que Napoleão restabeleceu nas colônias francesas em 1802, apesar dos ideais revolucionários?",
+          "back": "Napoleão restabeleceu a escravidão nas colônias francesas em 1802, preservando algumas reformas legais, mas revertendo a abolição decretada durante a revolução e reforçando o autoritarismo e os interesses coloniais.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual foi o resultado dos Tratados de Campo Formio (1797) e Lunéville (1801) para o Sacro Império Romano-Germânico?",
+          "back": "Esses tratados reconfiguraram o Sacro Império, reconhecendo repúblicas irmãs e satélites francesas, enfraquecendo a autoridade imperial e acelerando a reorganização territorial da Europa sob influência francesa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como a imprensa periódica contribuiu para a formação da esfera pública na Revolução Francesa?",
+          "back": "A abolição da censura prévia e a proliferação de jornais, panfletos e leituras coletivas transformaram a política em mobilização de massa, permitindo que informações circulassem por cafés, sociedades populares e correios provinciais, inclusive entre analfabetos.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel de Olympe de Gouges no contexto da Revolução Francesa?",
+          "back": "Olympe de Gouges criticou a exclusão das mulheres dos direitos proclamados pela Declaração de 1789, defendendo a igualdade de gênero e a cidadania feminina em um contexto de direitos universais restritos.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual evento encerrou formalmente a fase revolucionária francesa em 1799?",
+          "back": "O golpe de Estado de Napoleão Bonaparte em 1799, conhecido como 18 de Brumário, encerrou o Diretório e a fase revolucionária, estabelecendo o Consulado e posteriormente o Império, sem resolver as contradições entre direitos proclamados e exclusões efetivas.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "exatas/geometria/identidades-e-equacoes": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "identidades-e-equacoes",
+      "updatedAt": "2026-12-08T02:22:07.943Z",
+      "cards": [
+        {
+          "front": "Qual é o domínio da identidade 1 + tan²θ = sec²θ?",
+          "back": "Vale para todo θ real tal que cosθ ≠ 0, ou seja, θ diferente de π/2 + kπ, k inteiro, pois tan e sec exigem cosθ não nulo.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Simplifique (1 - cos²x)/sen x e diga se x = kπ pode ser solução.",
+          "back": "Usando sen²x + cos²x = 1, temos 1 - cos²x = sen²x, logo a expressão vale sen x, mas apenas se sen x ≠ 0. Os valores x = kπ estão excluídos do domínio original.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Se tan θ = 3/4 e θ está no 3º quadrante, qual é sen θ?",
+          "back": "No 3º quadrante seno e cosseno são negativos. Com catetos 3 e 4, hipotenusa 5, temos sen θ = -3/5 e cos θ = -4/5.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Escreva a fórmula do seno da diferença de dois arcos.",
+          "back": "sen(α - β) = sen α cos β - cos α sen β.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Escreva a fórmula do cosseno do arco duplo.",
+          "back": "cos 2α = cos²α - sen²α = 2cos²α - 1 = 1 - 2sen²α.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Escreva a fórmula da tangente do arco duplo.",
+          "back": "tan 2α = 2tan α / (1 - tan²α), válido quando cos α ≠ 0 e tan 2α definido, ou seja, 1 - tan²α ≠ 0.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Ao dividir uma equação trigonométrica por cos θ, que cuidado deve ser tomado?",
+          "back": "Devemos verificar se cos θ = 0 é ou não solução da equação original, pois dividir por uma expressão que pode ser zero pode eliminar raízes válidas.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Como resolver sen²x = sen x no intervalo [0, 2π]?",
+          "back": "Fatorar: sen x(sen x - 1) = 0. Logo sen x = 0 ou sen x = 1, resultando em x = 0, π/2, π, 2π.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a identidade fundamental da trigonometria e sua origem?",
+          "back": "sen²α + cos²α = 1, derivada do Teorema de Pitágoras no círculo unitário, onde um ponto (cos α, sen α) está à distância 1 da origem.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é a relação entre cotangente e cosseno/seno?",
+          "back": "cot α = cos α / sen α, válida para sen α ≠ 0, ou seja, α diferente de kπ, k inteiro.",
           "tag": "Conceito"
         }
       ]

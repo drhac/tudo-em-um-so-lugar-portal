@@ -1871,9 +1871,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T02:06:08.627Z"
+    },
+    "history-content/revolucao-francesa": {
+      "subject": "História",
+      "slug": "revolucao-francesa",
+      "deckKey": "humanas/historia/revolucao-francesa",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 64,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T02:25:00.961Z"
+    },
+    "geometry-content/identidades-e-equacoes": {
+      "subject": "Geometria",
+      "slug": "identidades-e-equacoes",
+      "deckKey": "exatas/geometria/identidades-e-equacoes",
+      "pagesChecked": 1,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T02:22:07.943Z"
     }
   },
-  "lastRunAt": "2026-12-08T02:06:08.627Z",
+  "lastRunAt": "2026-12-08T02:22:07.943Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
