@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T02:22:07.943Z",
+  "lastRunAt": "2026-12-08T02:40:26.101Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -11184,6 +11184,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T02:22:07.943Z"
+    },
+    {
+      "id": "history-content/revolucao-industrial-p3-2026-12-08T02:40:10.432Z",
+      "phase": 3,
+      "subject": "História",
+      "areaId": "humanas",
+      "slug": "revolucao-industrial",
+      "href": "/humanas/historia/revolucao-industrial/",
+      "beforeChars": 52927,
+      "addedChars": 684,
+      "pagesPolished": 3,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T02:40:10.432Z"
+    },
+    {
+      "id": "geometry-content/geometria-analitica-p3-2026-12-08T02:40:26.101Z",
+      "phase": 3,
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "slug": "geometria-analitica",
+      "href": "/exatas/geometria/geometria-analitica/",
+      "beforeChars": 41208,
+      "addedChars": 0,
+      "pagesPolished": 0,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T02:40:26.101Z"
     }
   ]
 }

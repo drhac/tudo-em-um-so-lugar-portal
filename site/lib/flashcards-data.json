@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:22:07.943Z",
+  "updatedAt": "2026-12-08T02:40:26.101Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -9260,6 +9260,124 @@
           "front": "Qual é a relação entre cotangente e cosseno/seno?",
           "back": "cot α = cos α / sen α, válida para sen α ≠ 0, ou seja, α diferente de kπ, k inteiro.",
           "tag": "Conceito"
+        }
+      ]
+    },
+    "humanas/historia/revolucao-industrial": {
+      "subject": "História",
+      "areaId": "humanas",
+      "subjectSlug": "historia",
+      "slug": "revolucao-industrial",
+      "updatedAt": "2026-12-08T02:40:10.432Z",
+      "cards": [
+        {
+          "front": "Qual conjunto de fatores explica por que a Revolução Industrial começou na Grã-Bretanha e não em outro país europeu?",
+          "back": "Revolução agrícola que liberou mão de obra, acumulação de capital pelo comércio triangular e escravidão, sistema financeiro e crédito, proteção à propriedade intelectual, reservas de carvão e ferro, transporte pré-ferroviário e mercados coloniais.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o efeito imediato do tear voador de John Kay na cadeia produtiva têxtil britânica?",
+          "back": "Dobrou a produtividade do tecelão e eliminou a necessidade de dois operários em tecidos largos, mas criou desequilíbrio: a tecelagem consumia fio mais rápido do que os fiandeiros domésticos conseguiam produzir, estimulando máquinas de fiação.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a diferença essencial entre o sistema doméstico (putting-out) e o sistema fabril?",
+          "back": "No sistema doméstico, o trabalho era realizado em residências com controle artesanal sobre ritmo e produto; no sistema fabril, máquinas e trabalhadores concentravam-se sob horários, disciplina e supervisão comuns, com perda de controle operário.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o papel dos cercamentos (enclosure acts) na Revolução Industrial britânica?",
+          "back": "Extinguiram campos abertos e comunas camponesas, convertendo terras coletivas em propriedades privadas, o que permitiu investimentos em drenagem e adubação e liberou excedente de mão de obra para os centros manufatureiros.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual inovação da rotação de Norfolk permitiu alimentar o gado no inverno e manter o solo produtivo durante todo o ano?",
+          "back": "O nabo servia de forragem no inverno, enquanto o trevo fixava nitrogênio no solo, substituindo o pousio e elevando os rendimentos por hectare.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Por que o ludismo não deve ser interpretado como hostilidade irracional à máquina?",
+          "back": "Era resposta organizada à perda de ofícios, redução de renda e enfraquecimento do poder de negociação dos trabalhadores, ligada à disputa por salários e condições de trabalho na fábrica.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual é a pegadinha ao afirmar que maior produtividade na Revolução Industrial prova melhora imediata do padrão de vida para todos?",
+          "back": "Produtividade pode subir sem aumento de salários, redução de jornadas ou maior segurança; o debate entre otimistas e pessimistas mostra que condições concretas de trabalho e saúde urbana nem sempre melhoraram.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual a principal diferença energética entre a Primeira e a Segunda Revolução Industrial?",
+          "back": "A Primeira baseou-se no carvão e na máquina a vapor; a Segunda introduziu eletricidade, petróleo e combustão interna como novas fontes de energia.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual foi o impacto da máquina a vapor aperfeiçoada por James Watt na localização das fábricas?",
+          "back": "Permitiu que fábricas se instalassem longe de cursos d'água, pois não dependiam mais apenas de rodas hidráulicas, expandindo a produção fabril e os transportes ferroviários e marítimos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como o comércio triangular se relacionou com a acumulação primitiva de capital para a industrialização britânica?",
+          "back": "O comércio de escravizados, açúcar e manufaturados entre Europa, África e Américas gerou lucros que financiaram a indústria britânica, conectando a mecanização ao trabalho escravizado nas colônias.",
+          "tag": "Exceção"
+        }
+      ]
+    },
+    "exatas/geometria/geometria-analitica": {
+      "subject": "Geometria",
+      "areaId": "exatas",
+      "subjectSlug": "geometria",
+      "slug": "geometria-analitica",
+      "updatedAt": "2026-12-08T02:40:26.101Z",
+      "cards": [
+        {
+          "front": "Qual a distância entre A(1,2) e B(4,6) no plano cartesiano?",
+          "back": "d=√((4-1)²+(6-2)²)=√(9+16)=√25=5.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a inclinação da reta que passa por (1,2) e (3,8)?",
+          "back": "m=Δy/Δx=(8-2)/(3-1)=6/2=3.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a equação vetorial da reta no espaço passando por P0(1,2,3) com vetor diretor v=(2,-1,4)?",
+          "back": "r=(1,2,3)+t(2,-1,4), ou equivalentemente x=1+2t, y=2-t, z=3+4t.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Duas retas no espaço com vetores diretores proporcionais são necessariamente paralelas?",
+          "back": "Não. Podem ser coincidentes se compartilham um ponto; são paralelas distintas apenas se não se intersectam.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual a distância do ponto P(1,2,3) ao plano x+2y+2z-9=0?",
+          "back": "d=|1+4+6-9|/√(1²+2²+2²)=|2|/3=2/3.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "O que são retas cegas na geometria analítica do espaço?",
+          "back": "Retas que não são paralelas e não se intersectam, situação exclusiva do espaço tridimensional.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Uma reta no espaço pode ser representada por uma única equação linear em x, y e z?",
+          "back": "Não. Uma única equação linear define um plano; a reta requer sistema de duas equações ou forma paramétrica.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual o ponto médio do segmento com extremos A(-2,4) e B(6,-8)?",
+          "back": "M=((-2+6)/2,(4-8)/2)=(2,-2).",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a equação simétrica da reta no espaço com x=1+2t, y=3-t, z=5+4t?",
+          "back": "(x-1)/2=(y-3)/(-1)=(z-5)/4, válido pois todos os coeficientes do vetor diretor são não nulos.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual a distância entre A(1,2,3) e B(4,6,8) no espaço tridimensional?",
+          "back": "d=√((4-1)²+(6-2)²+(8-3)²)=√(9+16+25)=√50=5√2.",
+          "tag": "Fórmula"
         }
       ]
     }

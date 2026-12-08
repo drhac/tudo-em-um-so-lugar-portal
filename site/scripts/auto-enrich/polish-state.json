@@ -1895,9 +1895,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T02:22:07.943Z"
+    },
+    "history-content/revolucao-industrial": {
+      "subject": "História",
+      "slug": "revolucao-industrial",
+      "deckKey": "humanas/historia/revolucao-industrial",
+      "pagesChecked": 4,
+      "pagesPolished": 3,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 684,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T02:40:10.432Z"
+    },
+    "geometry-content/geometria-analitica": {
+      "subject": "Geometria",
+      "slug": "geometria-analitica",
+      "deckKey": "exatas/geometria/geometria-analitica",
+      "pagesChecked": 4,
+      "pagesPolished": 0,
+      "pagesKeptOriginal": 4,
+      "netCharDelta": 0,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T02:40:26.101Z"
     }
   },
-  "lastRunAt": "2026-12-08T02:22:07.943Z",
+  "lastRunAt": "2026-12-08T02:40:26.101Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",
