@@ -7,7 +7,7 @@
     "Projeto de Vida"
   ],
   "totalQueueTarget": 243,
-  "lastRunAt": "2026-12-08T10:55:51.931Z",
+  "lastRunAt": "2026-12-08T11:10:34.638Z",
   "entries": [
     {
       "id": "biology-content/protistas-e-fungos-2026-12-03T03:17:11.638Z",
@@ -12340,6 +12340,40 @@
       "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "enrichedAt": "2026-12-08T10:55:51.931Z"
+    },
+    {
+      "id": "chemistry-content/solucoes-e-concentracao-p3-2026-12-08T11:10:01.780Z",
+      "phase": 3,
+      "subject": "Química",
+      "areaId": "naturezas",
+      "slug": "solucoes-e-concentracao",
+      "href": "/naturezas/quimica/solucoes-e-concentracao/",
+      "beforeChars": 54108,
+      "addedChars": 864,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 1 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T11:10:01.780Z"
+    },
+    {
+      "id": "art-content/artes-integradas-e-tecnologia-p3-2026-12-08T11:10:34.638Z",
+      "phase": 3,
+      "subject": "Artes",
+      "areaId": "outros",
+      "slug": "artes-integradas-e-tecnologia",
+      "href": "/outros/artes/artes-integradas-e-tecnologia/",
+      "beforeChars": 57939,
+      "addedChars": 1037,
+      "pagesPolished": 2,
+      "flashcardsCount": 10,
+      "h2Count": 0,
+      "chaptersAdded": 0,
+      "robotLabel": "Nemotron 2 · Revisão + Flashcards (Fase 3A)",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enrichedAt": "2026-12-08T11:10:34.638Z"
     }
   ]
 }

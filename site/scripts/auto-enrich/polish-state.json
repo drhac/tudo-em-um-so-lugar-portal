@@ -2711,9 +2711,33 @@
       "flashcardsCount": 10,
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "polishedAt": "2026-12-08T10:55:51.931Z"
+    },
+    "chemistry-content/solucoes-e-concentracao": {
+      "subject": "Química",
+      "slug": "solucoes-e-concentracao",
+      "deckKey": "naturezas/quimica/solucoes-e-concentracao",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 864,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T11:10:01.780Z"
+    },
+    "art-content/artes-integradas-e-tecnologia": {
+      "subject": "Artes",
+      "slug": "artes-integradas-e-tecnologia",
+      "deckKey": "outros/artes/artes-integradas-e-tecnologia",
+      "pagesChecked": 4,
+      "pagesPolished": 2,
+      "pagesKeptOriginal": 1,
+      "netCharDelta": 1037,
+      "flashcardsCount": 10,
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "polishedAt": "2026-12-08T11:10:34.638Z"
     }
   },
-  "lastRunAt": "2026-12-08T10:55:51.931Z",
+  "lastRunAt": "2026-12-08T11:10:34.638Z",
   "gapsFilled": {
     "geography-content/geopolitica-e-conflitos": {
       "subject": "Geografia",

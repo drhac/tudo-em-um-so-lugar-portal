@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:55:51.931Z",
+  "updatedAt": "2026-12-08T11:10:34.638Z",
   "decks": {
     "naturezas/biologia/protistas-e-fungos": {
       "subject": "Biologia",
@@ -13242,6 +13242,124 @@
           "front": "Qual a função do silêncio coreográfico na relação música-movimento?",
           "back": "O silêncio cria pausa rítmica e enfatiza movimentos, funcionando como elemento expressivo que contrasta com o som e organiza o fraseado coreográfico.",
           "tag": "Pegadinha"
+        }
+      ]
+    },
+    "naturezas/quimica/solucoes-e-concentracao": {
+      "subject": "Química",
+      "areaId": "naturezas",
+      "subjectSlug": "quimica",
+      "slug": "solucoes-e-concentracao",
+      "updatedAt": "2026-12-08T11:10:01.780Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre solução saturada e solução concentrada?",
+          "back": "Saturada significa equilíbrio com soluto não dissolvido para certa temperatura; concentrada refere-se à grande quantidade de soluto por unidade de volume ou massa. Uma solução diluída pode ser saturada se o soluto for pouco solúvel, como BaSO4 em água.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Na fórmula C = m_soluto / V_solução, qual volume deve ser usado?",
+          "back": "O volume final da solução após o preparo, não o volume inicial do solvente. Em balão volumétrico, dissolve-se e completa-se até a marca de volume final.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Qual unidade de concentração é independente da temperatura?",
+          "back": "Molalidade (mol de soluto por kg de solvente) e fração mássica são independentes da temperatura, pois usam massa. A molaridade depende da temperatura porque o volume da solução varia com a dilatação térmica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que acontece com a concentração molar se o volume da solução dobra por diluição?",
+          "back": "Cai à metade, pois a quantidade de soluto permanece constante (n = c.V). Aplica-se C1.V1 = C2.V2, com V2 = 2.V1, logo c2 = c1/2.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Qual é o efeito da temperatura na solubilidade de gases em líquidos?",
+          "back": "A solubilidade de gases diminui com o aumento da temperatura e cresce com a pressão parcial do gás sobre o líquido, conforme a Lei de Henry. Para sólidos iônicos, geralmente aumenta com a temperatura.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que é o efeito íon comum em sais pouco solúveis?",
+          "back": "A presença de um íon já existente no equilíbrio de saturação desloca o equilíbrio para a formação do sólido, reduzindo a solubilidade do sal pouco solúvel.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Qual é a relação entre 1 mg/L e ppm em soluções aquosas diluídas?",
+          "back": "Em água diluída, com densidade aproximada de 1 kg/L, 1 mg/L equivale aproximadamente a 1 ppm em massa, mas a conversão exata depende da densidade da solução.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que são propriedades coligativas e cite um exemplo.",
+          "back": "São propriedades que dependem apenas do número de partículas de soluto dissolvidas, não de sua natureza. Exemplos: baixamento da pressão de vapor (Raoult), elevamento da ebulição, abaixamento do congelamento e pressão osmótica.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Para que serve o fator de van't Hoff (i) nas propriedades coligativas?",
+          "back": "Corrige o número de partículas efetivas em solução: i > 1 para eletrólitos que se dissociam, i < 1 para solutos que se associam e i = 1 para não eletrólitos. Afeta diretamente o cálculo da massa molar coligativa.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Quais são as regras de Hume-Rothery para soluções sólidas substitucionais?",
+          "back": "Exigem semelhança entre solvente e soluto: raios atômicos com diferença menor que 15%, mesma estrutura cristalina, eletronegatividades próximas e mesma valência, favorecendo a substituição na rede cristalina.",
+          "tag": "Conceito"
+        }
+      ]
+    },
+    "outros/artes/artes-integradas-e-tecnologia": {
+      "subject": "Artes",
+      "areaId": "outros",
+      "subjectSlug": "artes",
+      "slug": "artes-integradas-e-tecnologia",
+      "updatedAt": "2026-12-08T11:10:34.638Z",
+      "cards": [
+        {
+          "front": "Qual a diferença entre artes integradas e mídia única?",
+          "back": "Artes integradas combinam linguagens distintas, como escultura, som, vídeo e texto, sem fundi-las em um único código. Cada meio mantém sua especificidade e função distinta na obra, como o som orientando deslocamentos e o vídeo introduzindo duração.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "O que caracteriza a arte generativa?",
+          "back": "É aquela em que o artista define sistemas, regras ou parâmetros que produzem resultados variáveis. A autoria reside na concepção do sistema e nas escolhas de curadoria, podendo ou não envolver intervenção direta do público durante a execução.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual o critério para classificar uma obra como arte da deficiência?",
+          "back": "Não basta ser feita por pessoa com deficiência. A obra deve estabelecer relação reconhecível com a experiência da deficiência, barreiras enfrentadas ou identidade cultural e política, com perspectiva elaborada pelo próprio artista com deficiência.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual a diferença entre arte da deficiência e arteterapia?",
+          "back": "Arte da deficiência tem intencionalidade artística e finalidade de expressão, autorrepresentação e disputa de narrativas. Arteterapia utiliza a criação artística como instrumento terapêutico, focando no processo de cuidado e reabilitação, não na obra como produto artístico.",
+          "tag": "Exceção"
+        },
+        {
+          "front": "Quais são os três eixos das tecnologias assistivas para criação artística?",
+          "back": "Dispositivos de entrada, que traduzem comandos e gestos em dados digitais; dispositivos de saída, que retornam feedback sensorial da obra; e adaptação de interface, que ajusta o ambiente de trabalho às condições corporais do artista.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Apertar um botão em uma obra interativa define participação significativa?",
+          "back": "Não. Interatividade ocorre quando ações do público alteram estados da obra de forma significativa. Apenas acionar um botão sem impacto real na obra ou na experiência não configura participação artística relevante.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "O que é net art?",
+          "back": "É a arte digital que utiliza a internet como suporte e contexto, explorando hipertextos, navegadores, redes sociais e protocolos de rede como matéria-prima estética. A obra depende da rede para existir e ser experimentada.",
+          "tag": "Conceito"
+        },
+        {
+          "front": "Qual é o risco das obras em rede e digitais?",
+          "back": "Enfrentam questões de acesso, privacidade, dependência de plataformas e obsolescência tecnológica. Trabalhos digitais podem deixar de funcionar ou ficar inacessíveis quando servidores, softwares ou hardwares deixam de ser suportados.",
+          "tag": "Pegadinha"
+        },
+        {
+          "front": "Quais exemplos de dispositivos de entrada em tecnologia assistiva artística?",
+          "back": "Teclados adaptados com teclas ampliadas, trackballs, joysticks de precisão, switches de mínima pressão, rastreamento ocular, sensores de movimento e interfaces cérebro-computador que interpretam atividade elétrica cerebral.",
+          "tag": "Fórmula"
+        },
+        {
+          "front": "Como a acessibilidade funciona como linguagem artística?",
+          "back": "Por meio da integração de legendas, audiodescrição e Libras na obra. Esses recursos não são apenas adaptações, mas componentes estéticos que ampliam o significado e a experiência da obra para diferentes públicos.",
+          "tag": "Conceito"
         }
       ]
     }
