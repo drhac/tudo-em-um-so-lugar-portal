@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Brain, CheckCircle2, Compass, Flame, LayoutGrid, Search, Shield } from "lucide-react";
+import { Brain, CheckCircle2, Compass, Flame, LayoutGrid, Newspaper, Search, Shield } from "lucide-react";
 
 import { TOTAL_CATALOG_LESSONS } from "@/lib/catalog-index";
 import { useFlashcardsStore } from "@/lib/flashcards-sm2";
@@ -178,6 +178,21 @@ export function Header() {
           >
             <Compass aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-humanas" />
             <span className="hidden lg:inline">Explorar</span>
+          </Link>
+
+          <Link
+            href="/atualidades/"
+            aria-current={pathname?.startsWith("/atualidades") ? "page" : undefined}
+            aria-label="Atualidades & Repertório Oficial — Notícias verificadas a cada 30 minutos"
+            title="Atualidades & Repertório Oficial (checagem automática a cada 30 min)"
+            className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3 ${
+              pathname?.startsWith("/atualidades")
+                ? "border-naturezas/55 bg-naturezas/15 text-text"
+                : "border-line-strong bg-surface/80 text-text-soft hover:border-naturezas/45 hover:bg-surface-2 hover:text-text"
+            }`}
+          >
+            <Newspaper aria-hidden="true" focusable="false" size={14} strokeWidth={1.9} className="text-naturezas" />
+            <span className="hidden xl:inline">Atualidades</span>
           </Link>
 
           <Link

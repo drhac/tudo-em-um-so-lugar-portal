@@ -1,0 +1,74 @@
+name: "Curadoria de Notícias Oficiais (30 min)"
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      bootstrap:
+        description: "Modo inicial com mais candidatos oficiais (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  deployments: write
+
+concurrency:
+  group: auto-news-curate
+  cancel-in-progress: false
+
+jobs:
+  curate-official-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Baixar repositório"
+        uses: actions/checkout@v4
+
+      - name: "Configurar Node.js 22"
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: "Executar curadoria oficial (1 Nemotron ocioso · 13 fontes oficiais)"
+        id: curate
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://integrate.api.nvidia.com/v1' }}
+          AI_MODEL: ${{ vars.AI_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          NEWS_BOOTSTRAP: ${{ inputs.bootstrap || 'false' }}
+        run: node site/scripts/auto-news/curate-news.mjs
+
+      - name: "Trava anti-design (fallback estático só pode alterar atualidades-feed.json)"
+        if: ${{ steps.curate.outputs.needs_static_deploy == 'true' }}
+        run: |
+          CHANGED=$(git status --porcelain | awk '{print $2}')
+          for f in $CHANGED; do
+            case "$f" in
+              site/public/data/atualidades-feed.json)
+                ;;
+              *)
+                echo "ERRO DE SEGURANÇA — arquivo fora do escopo permitido alterado: $f"
+                exit 1
+                ;;
+            esac
+          done
+
+      - name: "Commitar e publicar fallback estático (somente se D1 não estiver disponível)"
+        if: ${{ steps.curate.outputs.needs_static_deploy == 'true' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          git config user.name "drhac"
+          git config user.email "16511742+drhac@users.noreply.github.com"
+          git add site/public/data/atualidades-feed.json
+          if ! git diff --cached --quiet; then
+            git commit -m "news(atualidades): curadoria oficial (+${{ steps.curate.outputs.items_added }} notícias verificadas)"
+            git pull --rebase origin main || true
+            git push origin main
+          fi
+          cd site && npm ci && npm run build && cd ..
+          npx --yes wrangler@3 pages deploy site/out --project-name=tudo-em-um-so-lugar --commit-dirty=true

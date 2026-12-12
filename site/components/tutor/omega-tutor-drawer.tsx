@@ -123,6 +123,14 @@ const SUBJECT_SLUG_LABELS: Record<string, string> = {
 
 const SPECIAL_PORTAL_HUBS: PortalLessonRef[] = [
   {
+    title: "Atualidades & Repertório Oficial (ENEM e Vestibulares)",
+    subject: "Atualidades",
+    area: "Portal",
+    href: "/atualidades/",
+    description:
+      "Notícias recentes e verificadas de agências oficiais (Agência Brasil, IBGE, ONU, Fiocruz, Senado, Câmara, BBC e DW) organizadas por eixos de repertório, tópicos e datas.",
+  },
+  {
     title: "Guia Completo de Redação ENEM e Vestibulares",
     subject: "Redação",
     area: "Outros",

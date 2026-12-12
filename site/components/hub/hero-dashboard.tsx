@@ -18,6 +18,7 @@ import {
   Dices,
   Flame,
   Lock,
+  Newspaper,
   PenLine,
   Search,
   Sparkles,
@@ -92,8 +93,15 @@ const CROWN_HIGHLIGHTS: {
   meta: string;
   href: string;
   area: AreaId;
-  icon: "pen" | "book" | "cube" | "calc";
+  icon: "pen" | "book" | "cube" | "calc" | "news";
 }[] = [
+  {
+    title: "Atualidades & Repertório",
+    meta: "Fontes oficiais a cada 30 min",
+    href: "/atualidades/",
+    area: "naturezas",
+    icon: "news",
+  },
   {
     title: "Redação na UEM",
     meta: "5 mapas mentais individuais",
@@ -848,7 +856,9 @@ export function HeroDashboard() {
                               color: st.textHex,
                             }}
                           >
-                            {item.icon === "pen" ? (
+                            {item.icon === "news" ? (
+                              <Newspaper size={15} aria-hidden="true" />
+                            ) : item.icon === "pen" ? (
                               <PenLine size={15} aria-hidden="true" />
                             ) : item.icon === "book" ? (
                               <BookMarked size={15} aria-hidden="true" />
