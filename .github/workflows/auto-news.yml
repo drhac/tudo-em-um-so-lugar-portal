@@ -30,7 +30,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: "Executar curadoria oficial (1 Nemotron ocioso · 13 fontes oficiais)"
+      - name: "Executar curadoria oficial (1 Nemotron ocioso · 33 feeds oficiais, universitários e abertos sem paywall)"
         id: curate
         env:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}

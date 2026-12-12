@@ -31,6 +31,7 @@ import {
   OFFICIAL_AGENCIES_LIST,
   REPERTORY_AXES,
   REPERTORY_AXIS_MAP,
+  TOTAL_MONITORED_FEEDS,
   type CuratedNewsItem,
   type PublicNewsPayload,
   type RepertoryAxisId,
@@ -121,7 +122,7 @@ export function AtualidadesView(): ReactNode {
     setErrorMsg(null);
 
     try {
-      const res = await fetch("/api/public/news?limit=150", {
+      const res = await fetch("/api/public/news?limit=220", {
         cache: isManualRefresh ? "no-store" : "default",
       });
       if (!res.ok) {
@@ -330,10 +331,11 @@ export function AtualidadesView(): ReactNode {
             </h1>
 
             <p className="mt-2.5 text-sm leading-relaxed text-text-soft sm:text-[15px]">
-              Notícias recentes capturadas diretamente de agências públicas e veículos de referência
-              usados nas bancas do <strong>ENEM, FUVEST, UNICAMP, UFPR e UEM</strong> — organizadas
-              por <strong>eixos de repertório</strong>, <strong>tópicos</strong> e{" "}
-              <strong>datas</strong>, sempre com link direto para a fonte oficial.
+              Notícias recentes e <strong>100% gratuitas (sem paywall)</strong> capturadas diretamente
+              de agências oficiais, universidades públicas (<strong>UFPR, UEL, UEM, USP, Unicamp</strong>),
+              divulgação científica (<strong>FAPESP, Fiocruz, OPAS/OMS</strong>) e jornalismo aberto
+              usado no <strong>ENEM e vestibulares</strong> — organizadas por{" "}
+              <strong>eixos de repertório</strong>, <strong>tópicos</strong> e <strong>datas</strong>.
             </p>
           </div>
 
@@ -353,7 +355,7 @@ export function AtualidadesView(): ReactNode {
                 Acervo verificado
               </p>
               <p className="mt-0.5 font-mono text-xs font-semibold tabular-nums text-text">
-                {payload?.totalCatalog ?? 0} notícias · 13 feeds
+                {payload?.totalCatalog ?? 0} notícias · {TOTAL_MONITORED_FEEDS} feeds
               </p>
             </div>
 
@@ -631,7 +633,7 @@ export function AtualidadesView(): ReactNode {
             <p className="mx-auto mt-1.5 max-w-md text-xs leading-relaxed text-text-muted">
               {hasActiveFilters
                 ? "Experimente limpar um dos filtros de eixo, tópico, data ou agência oficial."
-                : "O curador automático verifica as 13 fontes oficiais de 30 em 30 minutos e publica aqui apenas notícias verificadas de alta relevância para vestibulares."}
+                : `O curador automático verifica os ${TOTAL_MONITORED_FEEDS} feeds oficiais e abertos de 30 em 30 minutos e publica aqui apenas notícias verificadas de alta relevância para vestibulares.`}
             </p>
             {hasActiveFilters ? (
               <button
@@ -814,11 +816,12 @@ export function AtualidadesView(): ReactNode {
           <div>
             <h2 className="flex items-center gap-2 font-display text-base font-semibold text-text">
               <ShieldCheck size={16} aria-hidden="true" className="text-naturezas" />
-              Compromisso Anti-Fake News · Fontes Oficiais Monitoradas
+              Compromisso Anti-Fake News · {OFFICIAL_AGENCIES_LIST.length} Instituições ({TOTAL_MONITORED_FEEDS} Feeds 100% Gratuitos)
             </h2>
             <p className="mt-1 text-xs text-text-muted">
               A IA curadora verifica estas fontes a cada 30 minutos e está bloqueada em código para
-              nunca publicar links fora desta lista oficial nem alterar datas ou URLs originais.
+              nunca publicar links fora desta lista oficial e aberta (zero paywall) nem alterar datas
+              ou URLs originais.
             </p>
           </div>
         </div>
@@ -829,7 +832,12 @@ export function AtualidadesView(): ReactNode {
               key={ag.name}
               className="rounded-xl border border-line bg-deep/65 p-3 text-xs"
             >
-              <p className="font-semibold text-text">{ag.name}</p>
+              <div className="flex items-center justify-between gap-2">
+                <p className="font-semibold text-text">{ag.name}</p>
+                <span className="shrink-0 rounded-full border border-line-strong bg-surface px-1.5 py-0.5 text-[9.5px] font-medium text-text-muted">
+                  {ag.category}
+                </span>
+              </div>
               <p className="mt-0.5 font-mono text-[10px] text-naturezas">{ag.domain}</p>
               <p className="mt-1 text-[11px] leading-snug text-text-muted">{ag.scope}</p>
             </div>

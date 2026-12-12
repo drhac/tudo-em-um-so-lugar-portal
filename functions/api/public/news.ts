@@ -61,7 +61,7 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
   const dateParam = (url.searchParams.get("date") || "").trim();
   const qParam = normalizeSearch(url.searchParams.get("q") || "");
   const rawLimit = Number(url.searchParams.get("limit") || 60);
-  const limit = Number.isFinite(rawLimit) ? Math.min(150, Math.max(1, Math.floor(rawLimit))) : 60;
+  const limit = Number.isFinite(rawLimit) ? Math.min(220, Math.max(1, Math.floor(rawLimit))) : 60;
 
   let allItems: NormalizedNewsItem[] = [];
   let syncRuns: NormalizedSyncRun[] = [];
@@ -77,7 +77,7 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
                 published_at, published_date, curated_at, relevance_score
          FROM curated_news
          ORDER BY published_at DESC
-         LIMIT 200`,
+         LIMIT 250`,
       ).all<CuratedNewsRow>();
 
       const runsRes = await context.env.ADMIN_DB.prepare(

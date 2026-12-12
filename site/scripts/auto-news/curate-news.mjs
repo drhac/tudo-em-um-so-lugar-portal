@@ -49,9 +49,26 @@ const ALLOWED_HOSTNAMES = new Set([
   "www.camara.leg.br",
   "www.dw.com",
   "dw.com",
+  "ufpr.br",
+  "www.ufpr.br",
+  "operobal.uel.br",
+  "noticias.uem.br",
+  "jornal.usp.br",
+  "jornal.unicamp.br",
+  "revistapesquisa.fapesp.br",
+  "theconversation.com",
+  "www.paho.org",
+  "paho.org",
+  "brasil.mongabay.com",
+  "oeco.org.br",
+  "www.oeco.org.br",
+  "apublica.org",
+  "www.apublica.org",
+  "g1.globo.com",
 ]);
 
 const OFFICIAL_SOURCES = [
+  // Agências Oficiais & Internacionais (100% abertas)
   {
     id: "ebc-educacao",
     name: "Agência Brasil (EBC)",
@@ -95,6 +112,34 @@ const OFFICIAL_SOURCES = [
     url: "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
   },
   {
+    id: "ebc-economia",
+    name: "Agência Brasil (EBC)",
+    kind: "rss",
+    hintAxis: "geografico",
+    url: "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+  },
+  {
+    id: "ebc-politica",
+    name: "Agência Brasil (EBC)",
+    kind: "rss",
+    hintAxis: "historico",
+    url: "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+  },
+  {
+    id: "ebc-justica",
+    name: "Agência Brasil (EBC)",
+    kind: "rss",
+    hintAxis: "social",
+    url: "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml",
+  },
+  {
+    id: "ebc-cultura",
+    name: "Agência Brasil (EBC)",
+    kind: "rss",
+    hintAxis: "historico",
+    url: "https://agenciabrasil.ebc.com.br/rss/cultura/feed.xml",
+  },
+  {
     id: "ibge-api",
     name: "Agência IBGE Notícias",
     kind: "ibge_json",
@@ -102,18 +147,18 @@ const OFFICIAL_SOURCES = [
     url: "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=12",
   },
   {
-    id: "bbc-brasil",
-    name: "BBC News Brasil",
-    kind: "rss",
-    hintAxis: "geografico",
-    url: "https://feeds.bbci.co.uk/portuguese/rss.xml",
-  },
-  {
     id: "onu-news",
     name: "ONU News Português",
     kind: "rss",
     hintAxis: "ambiental",
     url: "https://news.un.org/feed/subscribe/pt/news/all/rss.xml",
+  },
+  {
+    id: "opas-oms",
+    name: "OPAS / OMS Brasil",
+    kind: "rss",
+    hintAxis: "saude",
+    url: "https://www.paho.org/pt/rss.xml",
   },
   {
     id: "fiocruz",
@@ -136,12 +181,126 @@ const OFFICIAL_SOURCES = [
     hintAxis: "social",
     url: "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
   },
+  // Universidades Públicas (PR & Brasil) + Divulgação Científica (100% abertas)
+  {
+    id: "ufpr",
+    name: "UFPR Notícias",
+    kind: "rss",
+    hintAxis: "educacao",
+    url: "https://ufpr.br/feed/",
+  },
+  {
+    id: "uel-perobal",
+    name: "O Perobal (UEL)",
+    kind: "rss",
+    hintAxis: "educacao",
+    url: "https://operobal.uel.br/feed/",
+  },
+  {
+    id: "uem-asc",
+    name: "UEM Notícias",
+    kind: "rss",
+    hintAxis: "educacao",
+    url: "https://noticias.uem.br/index.php?format=feed&type=rss",
+  },
+  {
+    id: "jornal-usp",
+    name: "Jornal da USP",
+    kind: "rss",
+    hintAxis: "saude",
+    url: "https://jornal.usp.br/feed/",
+  },
+  {
+    id: "jornal-unicamp",
+    name: "Jornal da Unicamp",
+    kind: "rss",
+    hintAxis: "educacao",
+    url: "https://jornal.unicamp.br/feed/",
+  },
+  {
+    id: "pesquisa-fapesp",
+    name: "Pesquisa FAPESP",
+    kind: "rss",
+    hintAxis: "saude",
+    url: "https://revistapesquisa.fapesp.br/feed/",
+  },
+  {
+    id: "the-conversation",
+    name: "The Conversation Brasil",
+    kind: "rss",
+    hintAxis: "social",
+    url: "https://theconversation.com/br/articles.atom",
+  },
+  // Jornalismo Socioambiental, Investigativo & Aberto (0 paywall)
+  {
+    id: "mongabay",
+    name: "Mongabay Brasil",
+    kind: "rss",
+    hintAxis: "ambiental",
+    url: "https://brasil.mongabay.com/feed/",
+  },
+  {
+    id: "oeco",
+    name: "((o))eco",
+    kind: "rss",
+    hintAxis: "ambiental",
+    url: "https://oeco.org.br/feed/",
+  },
+  {
+    id: "agencia-publica",
+    name: "Agência Pública",
+    kind: "rss",
+    hintAxis: "social",
+    url: "https://apublica.org/feed/",
+  },
+  {
+    id: "bbc-brasil",
+    name: "BBC News Brasil",
+    kind: "rss",
+    hintAxis: "geografico",
+    url: "https://feeds.bbci.co.uk/portuguese/rss.xml",
+  },
   {
     id: "dw-brasil",
     name: "DW Brasil",
     kind: "rss",
     hintAxis: "geografico",
     url: "https://rss.dw.com/rdf/rss-br-all",
+  },
+  {
+    id: "g1-educacao",
+    name: "G1 Educação",
+    kind: "rss",
+    hintAxis: "educacao",
+    url: "https://g1.globo.com/rss/g1/educacao/",
+  },
+  {
+    id: "g1-natureza",
+    name: "G1 Meio Ambiente",
+    kind: "rss",
+    hintAxis: "ambiental",
+    url: "https://g1.globo.com/rss/g1/natureza/",
+  },
+  {
+    id: "g1-ciencia-saude",
+    name: "G1 Ciência e Saúde",
+    kind: "rss",
+    hintAxis: "saude",
+    url: "https://g1.globo.com/rss/g1/ciencia-e-saude/",
+  },
+  {
+    id: "g1-mundo",
+    name: "G1 Mundo",
+    kind: "rss",
+    hintAxis: "geografico",
+    url: "https://g1.globo.com/rss/g1/mundo/",
+  },
+  {
+    id: "g1-economia",
+    name: "G1 Economia",
+    kind: "rss",
+    hintAxis: "geografico",
+    url: "https://g1.globo.com/rss/g1/economia/",
   },
 ];
 
@@ -183,6 +342,10 @@ function extractTag(block, tagNames) {
 }
 
 function extractAtomLink(block) {
+  const alt1 = block.match(/<link\b[^>]*\brel=["']alternate["'][^>]*\bhref=["']([^"']+)["'][^>]*\/?>/i);
+  if (alt1 && alt1[1]) return decodeHtmlEntities(alt1[1]).trim();
+  const alt2 = block.match(/<link\b[^>]*\bhref=["']([^"']+)["'][^>]*\brel=["']alternate["'][^>]*\/?>/i);
+  if (alt2 && alt2[1]) return decodeHtmlEntities(alt2[1]).trim();
   const m = block.match(/<link\b[^>]*\bhref=["']([^"']+)["'][^>]*\/?>/i);
   if (m && m[1]) return decodeHtmlEntities(m[1]).trim();
   return stripTags(extractTag(block, ["link", "guid"]));
@@ -445,22 +608,22 @@ async function curateWithNemotron(candidates) {
     .join("\n\n");
 
   const systemPrompt = [
-    "Você é o Curador Editorial Oficial de Atualidades & Repertório para ENEM, FUVEST, UNICAMP, UFPR e UEM do portal Ômega StudyS.",
+    "Você é o Curador Editorial Oficial de Atualidades & Repertório para ENEM, FUVEST, UNICAMP, UFPR, UEL e UEM do portal Ômega StudyS.",
     "REGRAS INEGOCIÁVEIS ANTI-FAKE-NEWS:",
-    "1. Você recebe APENAS notícias reais capturadas agora de agências oficiais (Agência Brasil/EBC, IBGE, ONU News, Fiocruz, Senado, Câmara, BBC Brasil, DW Brasil).",
+    "1. Você recebe APENAS notícias reais capturadas agora de 33 feeds oficiais, universitários, científicos e jornalísticos abertos (Agência Brasil/EBC, IBGE, ONU News, OPAS/OMS, Fiocruz, Senado, Câmara, UFPR, UEL, UEM, Jornal da USP, Jornal da Unicamp, Pesquisa FAPESP, The Conversation Brasil, Mongabay Brasil, ((o))eco, Agência Pública, BBC Brasil, DW Brasil e G1).",
     "2. NUNCA invente dados, porcentagens, datas ou fatos que não estejam no título/resumo oficial fornecido.",
-    "3. REJEITE qualquer item fútil ou sem valor de prova: resultados esportivos, celebridades, loterias, trânsito local, crime comum sem recorte estrutural ou entretenimento.",
-    "4. SELECIONE apenas notícias relevantes para provas de Ensino Médio, Redação ENEM e vestibulares, distribuídas entre os 6 eixos de repertório:",
+    "3. REJEITE qualquer item fútil, administrativo interno ou sem valor de prova: resultados esportivos, celebridades, loterias, trânsito local, crime comum sem recorte estrutural, entretenimento ou avisos burocráticos internos de universidade (ex.: férias de servidores, licitação, horário de biblioteca, solenidade interna sem pesquisa).",
+    "4. SELECIONE apenas notícias relevantes para provas de Ensino Médio, Redação ENEM e vestibulares (pesquisa científica, políticas públicas, meio ambiente, geopolítica, economia, dados sociais, saúde pública, educação e tecnologia), buscando equilíbrio entre as fontes e os 6 eixos de repertório:",
     '   - "educacao" (Educação, ENEM, escolas, tecnologia educacional, ciência escolar)',
     '   - "ambiental" (Clima, Amazônia, biomas, energia limpa, desastres ambientais, sustentabilidade)',
     '   - "geografico" (Geopolítica, urbanização, dados IBGE, demografia, economia global, migrações)',
     '   - "social" (Desigualdade, direitos humanos, trabalho, renda, inclusão, cidadania)',
     '   - "historico" (Democracia, legislação, marcos históricos, patrimônio cultural, relações internacionais)',
-    '   - "saude" (Saúde pública, SUS, vacinação, epidemiologia, pesquisa Fiocruz, saúde mental)',
+    '   - "saude" (Saúde pública, SUS, vacinação, epidemiologia, pesquisa Fiocruz/OMS, saúde mental)',
     "5. Para cada notícia selecionada, retorne EXATAMENTE o seu `cid` (ex.: \"C1\") e produza em português brasileiro:",
     "   - `title`: título jornalístico claro e 100% fiel ao fato oficial (máx. 130 caracteres).",
     "   - `summary`: resumo factual objetivo em 2 a 3 frases curtas, estritamente fiel à fonte oficial.",
-    "   - `repertoryTip`: 1 a 2 frases práticas explicando como citar este fato como repertório sociocultural na Redação ENEM ou em questões de vestibular.",
+    "   - `repertoryTip`: 1 a 2 frases práticas explicando como citar este fato como repertório sociocultural na Redação ENEM, UFPR, UEL ou UEM.",
     "   - `axis`: eixo principal (exatamente um dos 6 IDs acima).",
     "   - `secondaryAxes`: 0 a 2 eixos secundários válidos (diferentes do principal).",
     "   - `topics`: 2 a 4 tópicos curtos padronizados (ex.: [\"Mudanças Climáticas\", \"Amazônia\", \"Energia Limpa\"]).",
@@ -470,7 +633,7 @@ async function curateWithNemotron(candidates) {
   ].join("\n");
 
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 90000);
+  const timeout = setTimeout(() => controller.abort(), 110000);
 
   try {
     const res = await fetch(`${AI_BASE_URL}/chat/completions`, {
@@ -483,7 +646,7 @@ async function curateWithNemotron(candidates) {
       body: JSON.stringify({
         model: AI_MODEL,
         temperature: 0.15,
-        max_tokens: 4000,
+        max_tokens: 5500,
         response_format: { type: "json_object" },
         chat_template_kwargs: { enable_thinking: false },
         messages: [
@@ -601,10 +764,10 @@ async function curateWithNemotron(candidates) {
 }
 
 function selectBalancedCandidates(allFresh, maxCount) {
-  // Interleave across official sources & hint axes so no single agency dominates
+  // Interleave fairly by sourceName so all 19+ free agencies & universities get representation
   const bySource = new Map();
   for (const item of allFresh) {
-    const key = `${item.sourceName}:${item.hintAxis}`;
+    const key = item.sourceName;
     if (!bySource.has(key)) bySource.set(key, []);
     bySource.get(key).push(item);
   }
@@ -702,7 +865,7 @@ async function main() {
 
   console.log(`[auto-news] Total capturado=${allRaw.length} | Inéditos=${unseen.length}`);
 
-  const batchLimit = BOOTSTRAP || existingIds.size < 16 ? 24 : 14;
+  const batchLimit = BOOTSTRAP || existingIds.size < 25 ? 36 : 18;
   const candidates = selectBalancedCandidates(unseen, batchLimit);
 
   let curatedItems = [];
@@ -760,10 +923,10 @@ async function main() {
       [checkedAt, okFeeds.length, candidates.length, itemsAdded, status, errorNote],
     );
 
-    // Keep D1 lean: retain newest 250 curated official articles
+    // Keep D1 lean: retain newest 300 curated official articles
     await d1Query(
       `DELETE FROM curated_news WHERE url_hash NOT IN (
-        SELECT url_hash FROM curated_news ORDER BY published_at DESC LIMIT 250
+        SELECT url_hash FROM curated_news ORDER BY published_at DESC LIMIT 300
       )`,
     );
 
@@ -787,7 +950,7 @@ async function main() {
 
     const mergedItems = Array.from(mergedMap.values())
       .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
-      .slice(0, 160);
+      .slice(0, 220);
 
     const nextRun = {
       id: (staticFeed.syncRuns[0]?.id || 0) + 1,

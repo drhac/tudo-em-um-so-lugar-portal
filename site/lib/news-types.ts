@@ -135,13 +135,27 @@ export type PublicNewsPayload = {
   storageSource: "d1" | "static_fallback";
 };
 
+export const TOTAL_MONITORED_FEEDS = 33;
+
 export const OFFICIAL_AGENCIES_LIST = [
-  { name: "Agência Brasil (EBC)", domain: "agenciabrasil.ebc.com.br", scope: "Educação, Meio Ambiente, Saúde, Direitos Humanos, Geral e Internacional" },
-  { name: "Agência IBGE Notícias", domain: "agenciadenoticias.ibge.gov.br", scope: "Dados oficiais de demografia, economia, inflação e geografia" },
-  { name: "ONU News Português", domain: "news.un.org", scope: "Organização das Nações Unidas — clima, direitos humanos e geopolítica" },
-  { name: "Agência Fiocruz", domain: "agencia.fiocruz.br", scope: "Pesquisa científica, saúde pública, SUS e epidemiologia" },
-  { name: "Agência Senado", domain: "www12.senado.leg.br", scope: "Legislação federal, políticas públicas e debates constitucionais" },
-  { name: "Agência Câmara", domain: "www.camara.leg.br", scope: "Projetos de lei, direitos sociais, educação e cidadania" },
-  { name: "BBC News Brasil", domain: "www.bbc.com", scope: "Reportagens aprofundadas de geopolítica, ciência e atualidades" },
-  { name: "DW Brasil", domain: "www.dw.com", scope: "Análises internacionais de clima, história, economia e Europa/América Latina" },
+  { name: "Agência Brasil (EBC)", domain: "agenciabrasil.ebc.com.br", category: "Oficial", scope: "10 editorias: Educação, Meio Ambiente, Saúde, Direitos Humanos, Economia, Política, Justiça, Cultura, Geral e Internacional" },
+  { name: "Agência IBGE Notícias", domain: "agenciadenoticias.ibge.gov.br", category: "Oficial", scope: "Dados oficiais de demografia, censo, inflação, renda e geografia" },
+  { name: "ONU News Português", domain: "news.un.org", category: "Oficial", scope: "Organização das Nações Unidas — clima, direitos humanos e geopolítica" },
+  { name: "OPAS / OMS Brasil", domain: "www.paho.org", category: "Oficial", scope: "Organização Pan-Americana da Saúde / OMS — saúde pública global" },
+  { name: "Agência Fiocruz", domain: "agencia.fiocruz.br", category: "Universidade & Ciência", scope: "Pesquisa científica, SUS, vacinação e epidemiologia" },
+  { name: "Agência Senado", domain: "www12.senado.leg.br", category: "Oficial", scope: "Legislação federal, políticas públicas e debates constitucionais" },
+  { name: "Agência Câmara", domain: "www.camara.leg.br", category: "Oficial", scope: "Projetos de lei, direitos sociais, educação e cidadania" },
+  { name: "UFPR Notícias", domain: "ufpr.br", category: "Universidade & Ciência", scope: "Pesquisas e pautas da Universidade Federal do Paraná" },
+  { name: "O Perobal (UEL)", domain: "operobal.uel.br", category: "Universidade & Ciência", scope: "Portal jornalístico oficial da Universidade Estadual de Londrina" },
+  { name: "UEM Notícias", domain: "noticias.uem.br", category: "Universidade & Ciência", scope: "Pesquisas científicas e extensão da Universidade Estadual de Maringá" },
+  { name: "Jornal da USP", domain: "jornal.usp.br", category: "Universidade & Ciência", scope: "Ciência, saúde, meio ambiente e sociedade pela USP" },
+  { name: "Jornal da Unicamp", domain: "jornal.unicamp.br", category: "Universidade & Ciência", scope: "Divulgação científica, tecnologia e humanidades pela Unicamp" },
+  { name: "Pesquisa FAPESP", domain: "revistapesquisa.fapesp.br", category: "Universidade & Ciência", scope: "Referência em divulgação científica brasileira para Biologia, Química e Física" },
+  { name: "The Conversation Brasil", domain: "theconversation.com", category: "Universidade & Ciência", scope: "Análises abertas escritas por professores e pesquisadores universitários" },
+  { name: "Mongabay Brasil", domain: "brasil.mongabay.com", category: "Socioambiental", scope: "Jornalismo ambiental independente — Amazônia, Cerrado, Pantanal e clima" },
+  { name: "((o))eco", domain: "oeco.org.br", category: "Socioambiental", scope: "Cobertura aprofundada de conservação, biomas e política ambiental" },
+  { name: "Agência Pública", domain: "apublica.org", category: "Socioambiental", scope: "Jornalismo investigativo aberto sobre direitos humanos e políticas públicas" },
+  { name: "BBC News Brasil", domain: "www.bbc.com", category: "Jornalismo Aberto", scope: "Reportagens de geopolítica, ciência, história e atualidades globais" },
+  { name: "DW Brasil", domain: "www.dw.com", category: "Jornalismo Aberto", scope: "Análises internacionais de clima, economia e relações internacionais" },
+  { name: "G1 (5 editorias abertas)", domain: "g1.globo.com", category: "Jornalismo Aberto", scope: "Educação, Meio Ambiente, Ciência e Saúde, Mundo e Economia (sem paywall)" },
 ] as const;
