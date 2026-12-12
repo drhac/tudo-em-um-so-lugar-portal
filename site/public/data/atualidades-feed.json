@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "7d476ec765584bf9cde2f113",
+      "title": "Onças-pintadas do Pantanal são mais sociáveis do que se imaginava",
+      "summary": "Estudo no Pantanal norte constatou que onças-pintadas (Panthera onca), tradicionalmente consideradas solitárias, costumam formar duplas e são mais sociáveis do que se imaginava, ampliando o conhecimento sobre a espécie.",
+      "repertoryTip": "Use como exemplo de pesquisa científica sobre biodiversidade brasileira e conservação de biomas, especialmente o Pantanal, maior área úmida do mundo.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Onça-pintada",
+        "Pantanal",
+        "Biodiversidade",
+        "Conservação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/oncas-pintadas-do-pantanal-sao-mais-sociaveis-do-que-se-imaginava-revela-estudo/",
+      "publishedAt": "2026-12-12T17:29:51.625Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3438b19dc58d6d8ccc160adf",
+      "title": "Saúde inaugura base em Recife para agilizar resposta a emergências",
+      "summary": "O Ministério da Saúde inaugurou uma base da Força Nacional do SUS no Recife para reforçar a resposta da rede pública às consequências do aumento de eventos climáticos extremos no Nordeste. A unidade integra um conjunto de nove bases no país, com investimento de R$ 31,5 milhões, e aumenta em 20 vezes a capacidade de resposta imediata.",
+      "repertoryTip": "Cite como exemplo de política pública de adaptação climática e fortalecimento do SUS diante de desastres ambientais, conectando saúde pública e gestão de riscos.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "SUS",
+        "Eventos Climáticos Extremos",
+        "Nordeste",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias",
+      "publishedAt": "2026-12-12T17:09:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a0949f2c37c3e4c16822cc32",
+      "title": "Milhares protestam na Alemanha após vitória da extrema direita",
+      "summary": "Milhares de pessoas protestaram em toda a Alemanha após a eleição do primeiro governador de um partido de extrema-direita desde a era nazista. Ulrich Siegmund, da AfD, venceu o segundo turno na Saxônia-Anhalt.",
+      "repertoryTip": "Use como exemplo de ascensão de movimentos de extrema direita na Europa, conectando geopolítica, democracia e memória histórica do nazismo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Extrema Direita",
+        "Alemanha",
+        "Democracia",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/12/milhares-protestam-na-alemanha-apos-vitoria-da-extrema-direita-em-eleicao-estadual.ghtml",
+      "publishedAt": "2026-12-12T17:00:31.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "012e6f5e290f84210ed6f501",
       "title": "Pesquisadora defende combate permanente a incêndios na Amazônia",
       "summary": "Geógrafa do Ipam afirma que o combate a incêndios florestais não pode se restringir a períodos de emergência e defende financiamento permanente para prevenção ao longo de todo o ano.",
@@ -26,6 +112,62 @@
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-12T17:09:34.244Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "1f24dd304afe83d21398b809",
+      "title": "Lucro privado, prejuízo público: energia em São Paulo e Porto Alegre",
+      "summary": "Entre apagões e eventos extremos, o episódio questiona se Enel e CEEE Equatorial estão preparadas para garantir energia, trazendo à tona a responsabilidade de concessionárias privadas em serviços essenciais.",
+      "repertoryTip": "Use para discutir privatização de serviços essenciais, responsabilidade socioambiental de empresas e impacto de eventos climáticos extremos na infraestrutura urbana.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Energia Elétrica",
+        "Apagões",
+        "Concessionárias",
+        "Eventos Extremos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/podcast/2026/12/big-problema-podcast/lucro-privado-prejuizo-publico-energia-em-sao-paulo-e-porto-alegre/",
+      "publishedAt": "2026-12-12T09:00:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b7ce872f3a5ea1df2cdd2044",
+      "title": "Cursos da UEM conquistam nota máxima no Conceito Enade",
+      "summary": "Direito da UEM tem o melhor desempenho entre públicas e privadas do Paraná e está entre os 10 melhores do país; Psicologia é o sexto melhor do Brasil, segundo o Conceito Enade.",
+      "repertoryTip": "Use como exemplo de qualidade do ensino superior público no Paraná e desempenho de cursos de graduação em avaliações nacionais.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Enade",
+        "UEM",
+        "Direito"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/cursos-da-uem-conquistam-nota-maxima-no-conceito-enade",
+      "publishedAt": "2026-12-11T22:34:34.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 3
     },
     {
       "id": "7cc702f322671d9bdd070c7b",
@@ -55,6 +197,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "d39391b4acb184f6aa916394",
+      "title": "PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
+      "summary": "O texto aprovado da PEC do ajuste fiscal inclui a permissão para doação de empresas a campanhas eleitorais, gerando debate entre parlamentares sobre financiamento de campanhas e democracia.",
+      "repertoryTip": "Explore na redação como repertório sobre financiamento de campanhas, influência do capital privado na política e desafios à democracia brasileira.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Financiamento de Campanhas",
+        "Democracia",
+        "PEC",
+        "Política"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
+      "publishedAt": "2026-12-11T22:02:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c542258ec061e080acd5af3e",
       "title": "Congresso promulga emenda do ajuste fiscal com gatilhos de gastos",
       "summary": "Emenda Constitucional 143/2026 estabelece contenção de despesas quando a dívida pública aumenta em relação ao PIB. Promulgação ocorreu em sessão solene do Congresso Nacional.",
@@ -79,6 +250,91 @@
       "publishedAt": "2026-12-11T21:28:44.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:09:34.244Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "688a06be5021c883bb35e8ee",
+      "title": "Congresso promulga a Emenda 143/2026, do ajuste fiscal",
+      "summary": "O Congresso Nacional se reuniu para promulgar a Emenda Constitucional 143/2026, relacionada ao ajuste fiscal, marcando um marco legislativo na política econômica do país.",
+      "repertoryTip": "Cite como exemplo de processo legislativo e ajuste fiscal, conectando orçamento público, política econômica e funcionamento das instituições democráticas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Emenda Constitucional",
+        "Ajuste Fiscal",
+        "Congresso Nacional",
+        "Orçamento Público"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-congresso-se-reune-para-promulgar-a-emenda-143-2026-do-ajuste-fiscal-2013-11-12-26",
+      "publishedAt": "2026-12-11T20:39:50.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9c97d33ada1708f143131fe5",
+      "title": "Título de Doutor Honoris Causa da USP reconhece legado de Vladimir Herzog",
+      "summary": "Cerimônia emocionante marcou a entrega do título a Ivo Herzog, filho do jornalista Vladimir Herzog, destacando o papel do pai na luta pela democracia e pelos direitos humanos.",
+      "repertoryTip": "Cite como marco da luta pela democracia no Brasil, conectando memória histórica, jornalismo e direitos humanos na ditadura militar.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Vladimir Herzog",
+        "Democracia",
+        "Direitos Humanos",
+        "USP"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/comunicados/titulo-de-doutor-honoris-causa-da-usp-reconhece-legado-do-jornalista-vladimir-herzog/",
+      "publishedAt": "2026-12-11T20:34:08.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "775f7d7dc940bf1e0ba54f97",
+      "title": "Mato Grosso cria área protegida para conservação da onça-pintada",
+      "summary": "Mato Grosso criou uma unidade de conservação que completa um corredor protegido internacional de 3,5 milhões de hectares para a onça-pintada, o maior felino das Américas.",
+      "repertoryTip": "Cite como iniciativa de conservação de biomas e criação de corredores ecológicos, conectando proteção ambiental e políticas públicas estaduais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Onça-pintada",
+        "Unidade de Conservação",
+        "Corredor Ecológico",
+        "Mato Grosso"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/noticias/mato-grosso-cria-area-protegida-para-conservacao-da-onca-pintada/",
+      "publishedAt": "2026-12-11T20:32:37.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 4
     },
     {
@@ -162,6 +418,89 @@
       "relevanceScore": 4
     },
     {
+      "id": "188a47faee1fdb2a59d7804e",
+      "title": "Unicamp incentiva formação e pesquisa para Hub Nacional de Tecnologias Quânticas",
+      "summary": "Encontro reúne Ministério, Prefeitura e instituições de pesquisa da região de Campinas para discutir formação e pesquisa no Hub Nacional de Tecnologias Quânticas, promovendo ciência e inovação.",
+      "repertoryTip": "Use para discutir ciência, tecnologia e inovação no Brasil, conectando pesquisa universitária, políticas públicas de CT&I e desenvolvimento tecnológico nacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Tecnologias Quânticas",
+        "Ciência e Tecnologia",
+        "Unicamp",
+        "Inovação"
+      ],
+      "subjects": [
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/11/unicamp-incentiva-formacao-e-pesquisa-para-hub-nacional-de-tecnologias-quanticas/",
+      "publishedAt": "2026-12-11T16:06:07.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "87d020c6618d3a586e4139ef",
+      "title": "4 em cada 10 já pensaram em desistir do mestrado, doutorado ou pós-doc",
+      "summary": "Pesquisa da Capes mostra que 39,4% de estudantes de mestrado, doutorado e pós-doutorado no Brasil já consideraram abandonar a formação. Dificuldades financeiras, pessoais ou familiares são o principal motivo, citado por 67,6%.",
+      "repertoryTip": "Cite para discutir desafios da educação superior no Brasil, evasão acadêmica e a necessidade de políticas de permanência estudantil e financiamento à pesquisa.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Superior",
+        "Evasão Acadêmica",
+        "Capes",
+        "Pesquisa"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/11/censo-da-pos-graduacao-2025.ghtml",
+      "publishedAt": "2026-12-11T14:00:01.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a825c58e446d7d7c46f90e26",
+      "title": "Parceria que aprisiona: empresas capacitam comunidades da Amazônia",
+      "summary": "Em seis cooperativas e associações que fornecem para uma multinacional de cosméticos, o apoio recebido melhorou a produção, mas quase não ensinou a negociar preço ou a buscar outros compradores, gerando dependência.",
+      "repertoryTip": "Cite para discutir desenvolvimento sustentável, dependência econômica de comunidades tradicionais e relações assimétricas entre empresas e povos da floresta.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Cooperativas",
+        "Dependência Econômica",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/parceria-que-aprisiona-empresas-capacitam-comunidades-da-amazonia-mas-tambem-podem-torna-las-mais-dependentes-297616",
+      "publishedAt": "2026-12-11T12:14:24.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c25db1f45a25259d52a6d083",
       "title": "Inflação acelera para 0,36% em novembro com alta de alimentos",
       "summary": "IPCA subiu de 0,14% em outubro para 0,36% em novembro, puxado por Alimentação e bebidas. Tomate registrou maior impacto individual e acumula alta de 172,04% em 2026.",
@@ -186,6 +525,34 @@
       "publishedAt": "2026-12-11T12:00:00.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:09:34.244Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "dd5f3e669c0b3b6a9b54a0d3",
+      "title": "IPCA fica em 0,36% em novembro",
+      "summary": "O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual acima de outubro. O acumulado no ano é de 4,47% e em 12 meses de 4,82%.",
+      "repertoryTip": "Cite como dado econômico para discutir inflação, poder de compra e políticas econômicas, conectando economia e impacto social na população.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inflação",
+        "IPCA",
+        "IBGE",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 4
     },
     {
@@ -214,9 +581,74 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:09:34.244Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "1e1ca2f65b10c4eb787085ba",
+      "title": "OPAS adverte que risco de dengue persiste apesar da queda de casos",
+      "summary": "A OPAS alerta que o risco de dengue persiste apesar da queda de casos e pede preparação diante dos possíveis efeitos do El Niño, que pode favorecer a proliferação do mosquito transmissor.",
+      "repertoryTip": "Use para discutir vigilância epidemiológica, mudanças climáticas e saúde pública, mostrando a relação entre fenômenos climáticos e surtos de doenças.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Dengue",
+        "El Niño",
+        "OPAS/OMS",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "OPAS / OMS Brasil",
+      "sourceDomain": "www.paho.org",
+      "sourceUrl": "https://www.paho.org/en/news/9-12-2026-paho-warns-dengue-risk-persists-despite-decline-cases-urges-preparedness-potential",
+      "publishedAt": "2026-12-09T15:58:11.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "4340870eef4816947d638047",
+      "title": "Mortes por sarampo atingem mínimo histórico, mas lacunas de imunização ameaçam avanços",
+      "summary": "A OPAS/OMS informa que as mortes por sarampo atingiram um mínimo histórico, mas lacunas de imunização ameaçam os avanços conquistados no controle da doença.",
+      "repertoryTip": "Use para discutir vacinação, saúde pública e a importância da imunização na prevenção de doenças, conectando ciência e políticas de saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Sarampo",
+        "Vacinação",
+        "Imunização",
+        "OPAS/OMS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "OPAS / OMS Brasil",
+      "sourceDomain": "www.paho.org",
+      "sourceUrl": "https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
+      "publishedAt": "2026-11-30T21:18:00.000Z",
+      "publishedDate": "2026-11-30",
+      "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 2,
+      "checkedAt": "2026-12-12T17:29:48.761Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 36,
+      "itemsAdded": 15,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 1,
       "checkedAt": "2026-12-12T17:09:13.371Z",
@@ -227,5 +659,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-12T17:09:13.371Z"
+  "updatedAt": "2026-12-12T17:29:48.761Z"
 }
