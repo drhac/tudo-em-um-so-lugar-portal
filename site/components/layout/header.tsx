@@ -221,7 +221,7 @@ export function Header() {
               className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line-strong bg-surface/80 px-2.5 text-xs font-medium text-text-soft transition-[background-color,border-color,color,transform] duration-base ease-standard hover:border-line-ui hover:bg-surface-2 hover:text-text focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3"
             >
               <LayoutGrid aria-hidden="true" focusable="false" size={14} strokeWidth={1.75} />
-              <span className="hidden sm:inline">Painel</span>
+              <span className="hidden lg:inline">Painel</span>
             </Link>
           ) : null}
 
