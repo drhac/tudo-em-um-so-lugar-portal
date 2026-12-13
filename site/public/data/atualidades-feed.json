@@ -1438,6 +1438,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "f43cd760bbe1347db86303a5",
+      "title": "Livro resgata história recente de pesquisadores e laboratórios da Fiocruz",
+      "summary": "O livro 'Fundação Oswaldo Cruz, seus cientistas e laboratórios: uma história do tempo presente', de Jaime Larry Benchimol, documenta a trajetória recente da Fiocruz, a atuação de seus cientistas e o desenvolvimento de seus laboratórios.",
+      "repertoryTip": "Use para destacar o papel da Fiocruz na ciência brasileira, saúde pública e produção de conhecimento nacional em textos sobre desenvolvimento e tecnologia.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Saúde Pública",
+        "Ciência Brasileira",
+        "Pesquisa"
+      ],
+      "subjects": [
+        "Biologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/livro-resgata-historia-recente-de-pesquisadores-e-laboratorios-da-fiocruz",
+      "publishedAt": "2026-12-11T14:35:29.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T06:21:36.460Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "87d020c6618d3a586e4139ef",
       "title": "4 em cada 10 já pensaram em desistir do mestrado, doutorado ou pós-doc",
       "summary": "Pesquisa da Capes mostra que 39,4% de estudantes de mestrado, doutorado e pós-doutorado no Brasil já consideraram abandonar a formação. Dificuldades financeiras, pessoais ou familiares são o principal motivo, citado por 67,6%.",
@@ -1832,6 +1861,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "3cb38450ca87e3dda655d987",
+      "title": "Senado aprova transformação da única reserva biológica de Sergipe em parque nacional",
+      "summary": "O Senado aprovou a transformação da Resbio de Santa Isabel, única reserva biológica de Sergipe, em parque nacional, permitindo visitação; a área é importante para reprodução de tartarugas marinhas.",
+      "repertoryTip": "Cite como exemplo de unidade de conservação, tensão entre turismo e preservação, e proteção de ecossistemas costeiros e marinhos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Unidades de Conservação",
+        "Tartarugas Marinhas",
+        "Sergipe",
+        "Parque Nacional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/senado-aprova-transformacao-da-unica-reserva-biologica-de-sergipe-em-parque-nacional/",
+      "publishedAt": "2026-12-11T11:21:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T06:21:36.460Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7296b07c010b50b985820f67",
       "title": "Caminhos para a mobilização política – com Natália Boulos",
       "summary": "Fundadora da Frente Povo Sem Medo fala sobre a importância da participação popular para além das eleições. A entrevista aborda mobilização política e engajamento cidadão.",
@@ -1887,6 +1944,34 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:21:36.202Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "7342aecddb63950c0d049f9a",
+      "title": "Ajuste fiscal no Congresso: custo não deve ser da população mais vulnerável, diz professor",
+      "summary": "O professor da UFRJ Euzébio Jorge de Sousa defende que o ajuste fiscal no Congresso não recaia sobre a população mais vulnerável, propondo tributação das big techs e taxação de mais ricos.",
+      "repertoryTip": "Use como argumento sobre justiça fiscal, desigualdade de renda e papel do Estado na redistribuição de renda em textos dissertativos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Ajuste Fiscal",
+        "Desigualdade",
+        "Tributação",
+        "Big Techs"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/ajuste-fiscal-custo-nao-deve-ser-da-populacao-mais-vulneravel/",
+      "publishedAt": "2026-12-10T19:39:10.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T06:21:36.460Z",
+      "relevanceScore": 5
     },
     {
       "id": "0aeb39f47438133645a04626",
@@ -2140,6 +2225,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "6f343f15ae5ebfb0e8d071ad",
+      "title": "IBGE lança plataforma colaborativa para o 1º Censo Nacional da População em Situação de Rua",
+      "summary": "O IBGE lançou a plataforma SOMAR, Sistema de Mapeamento Colaborativo, durante a Conferência Nacional de Estatística (CONFEST), permitindo que a sociedade contribua para o primeiro censo nacional da população em situação de rua.",
+      "repertoryTip": "Cite como exemplo de política pública baseada em dados e participação social para enfrentar a exclusão urbana e a invisibilidade estatística de grupos vulneráveis.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "IBGE",
+        "População em Situação de Rua",
+        "Censo",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48976-ibge-lanca-plataforma-de-mapeamento-colaborativo-para-preparar-o-1-censo-nacional-da-populacao-em-situacao-de-rua.html",
+      "publishedAt": "2026-12-09T13:45:14.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T06:21:36.460Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0d0c1af788bf8cd83df4229e",
       "title": "Calor de hoje já condena parte do gelo do planeta e vai elevar nível do mar, dizem relatórios",
       "summary": "Relatórios indicam que o aquecimento global vai superar 1,5 °C e que o tempo acima desse limite definirá perdas de gelo e elevação do nível do mar. O aquecimento atual já condena parte do gelo do planeta.",
@@ -2251,6 +2364,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "37b846d5de50c74be7774aad",
+      "title": "Dalila Luiz é a primeira indígena cotista a defender doutorado na Faculdade de Educação da Unicamp",
+      "summary": "A professora Dalila Luiz tornou-se a primeira indígena cotista a defender doutorado na Faculdade de Educação da Unicamp, investigando o lugar da língua materna do povo Terena em escolas de três aldeias de Mato Grosso do Sul.",
+      "repertoryTip": "Use como repertório sobre políticas de cotas, educação indígena e valorização de línguas maternas no contexto escolar brasileiro.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Educação Indígena",
+        "Cotas",
+        "Unicamp",
+        "Língua Materna"
+      ],
+      "subjects": [
+        "Educação",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/03/dalila-luiz-e-a-primeira-indigena-cotista-defender-doutorado-na-faculdade-de-educacao/",
+      "publishedAt": "2026-12-03T15:25:14.000Z",
+      "publishedDate": "2026-12-03",
+      "curatedAt": "2026-12-13T06:21:36.460Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4340870eef4816947d638047",
       "title": "Mortes por sarampo atingem mínimo histórico, mas lacunas de imunização ameaçam avanços",
       "summary": "A OPAS/OMS informa que as mortes por sarampo atingiram um mínimo histórico, mas lacunas de imunização ameaçam os avanços conquistados no controle da doença.",
@@ -2276,6 +2418,36 @@
       "publishedDate": "2026-11-30",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "859e0262a55a3b1a86a0fe4b",
+      "title": "Indígenas Pataxó vivem rotina de violência com avanço da especulação imobiliária e turismo na Bahia",
+      "summary": "Povos Pataxó na Costa do Descobrimento, sul da Bahia, enfrentam violência decorrente da expansão de resorts, pousadas e especulação imobiliária no litoral entre Prado, Cumuruxatiba e Porto Seguro.",
+      "repertoryTip": "Cite para discutir conflitos fundiários, direitos dos povos indígenas e impactos socioambientais do turismo predatório no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Especulação Imobiliária",
+        "Turismo",
+        "Conflitos Fundiários"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/11/indigenas-pataxo-vivem-rotina-de-violencia-com-avanco-da-especulacao-imobiliaria-e-turismo-na-bahia/",
+      "publishedAt": "2026-11-30T19:03:05.000Z",
+      "publishedDate": "2026-11-30",
+      "curatedAt": "2026-12-13T06:21:36.460Z",
+      "relevanceScore": 5
     },
     {
       "id": "345a3b710543eae8a742eb52",
@@ -2365,6 +2537,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 11,
+      "checkedAt": "2026-12-13T06:21:13.441Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 10,
       "checkedAt": "2026-12-13T05:51:10.449Z",
@@ -2456,5 +2637,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T05:51:10.449Z"
+  "updatedAt": "2026-12-13T06:21:13.441Z"
 }
