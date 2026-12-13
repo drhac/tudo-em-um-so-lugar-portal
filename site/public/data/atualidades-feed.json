@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "ec3b7d59b5928c16e792ba88",
+      "title": "Corrida espacial expõe falhas nas leis que regulam o espaço",
+      "summary": "O aumento de satélites em órbita eleva os riscos de colisões e o acúmulo de lixo espacial. Tratados internacionais possuem poucas regras obrigatórias e quase não preveem sanções, enquanto a União Europeia busca impor limites.",
+      "repertoryTip": "Cite como exemplo de desafio de governança global e necessidade de regulação internacional para bens comuns, útil em redações sobre tecnologia, meio ambiente e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Lixo Espacial",
+        "Regulação Internacional",
+        "Corrida Espacial",
+        "Satélites"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/corrida-espacial-exp%C3%B5e-falhas-nas-leis-que-regulam-o-espa%C3%A7o/a-80212837?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-13T16:14:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T16:51:24.388Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "79fc924b1ed7aac5db0e83a6",
       "title": "Anatel abre concurso sobre cidadania digital e proteção de dados",
       "summary": "A Anatel abriu inscrições para o 4º Concurso de Fotos e Vídeos com o tema 'Mundo Digital: Mais Respeito e Proteção'. O concurso propõe reflexão sobre proteção de dados, combate à desinformação, prevenção ao cyberbullying e uso consciente da tecnologia.",
@@ -3710,6 +3739,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "5b9c121680059dae2863a44d",
+      "title": "Políticas cegas às dimensões sociais reforçam exclusões, diz Helena Lastres",
+      "summary": "Referência em economia da inovação e do desenvolvimento, Helena Lastres discute soberania digital e o papel das políticas públicas na redução de exclusões sociais.",
+      "repertoryTip": "Aplique em redações sobre inclusão digital, desigualdade social e a importância de políticas públicas que considerem recortes sociais na ciência e tecnologia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Desigualdade Social",
+        "Soberania Digital",
+        "Políticas Públicas",
+        "Inovação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/as-politicas-cegas-as-dimensoes-sociais-sao-reforcadoras-de-exclusoes-helena-lastres/",
+      "publishedAt": "2026-12-10T22:02:32.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T16:51:24.388Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "dfc548c7738447261815eef0",
       "title": "Montes oceânicos: ICMBio propõe unidades de conservação no fundo do mar",
       "summary": "O ICMBio propõe três unidades de conservação sobre montanhas submarinas que abrigam recifes, baleias e aves migratórias. A área desperta interesse da pesca, do petróleo e da mineração, gerando conflito entre conservação e exploração econômica.",
@@ -4997,6 +5055,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "1c4fbb14ae882e9b60d8d10a",
+      "title": "Ar 'dentro da lei' não significa ar saudável, mostram dados de Minas Gerais",
+      "summary": "Estudo com as 52 estações de monitoramento de Minas Gerais mostra que o ar cumpre quase sempre as normas brasileiras, mas fica acima das diretrizes da Organização Mundial da Saúde em todas as regiões avaliadas.",
+      "repertoryTip": "Use para discutir a diferença entre legalidade e saúde pública, a insuficiência de normas ambientais nacionais e o impacto da poluição atmosférica na população.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Poluição do Ar",
+        "OMS",
+        "Saúde Pública",
+        "Normas Ambientais"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Química"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/ar-dentro-da-lei-nao-significa-ar-saudavel-e-dados-de-cidades-de-minas-gerais-mostram-essa-contradicao-297953",
+      "publishedAt": "2026-12-09T10:27:36.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T16:51:24.388Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "6ce9e653bd6055309cae6d1b",
       "title": "Jovem devoto de Carlo Acutis fica em 1º lugar no ITA",
       "summary": "Felipe Brandão Souto, de 19 anos, conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA).",
@@ -5107,6 +5194,35 @@
       "publishedAt": "2026-12-08T20:25:37.000Z",
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T16:21:18.392Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b97569dd634538f4cc0a4829",
+      "title": "Projeto Saberes do Brasil dá voz à ciência brasileira pouco conhecida",
+      "summary": "O projeto Saberes do Brasil é uma série de artigos que apresentam estudos sobre defesa de terras, florestas, cursos d'água, recursos minerais, povos originários e riquezas genuinamente brasileiras.",
+      "repertoryTip": "Cite para valorizar a produção científica nacional, os conhecimentos tradicionais e a importância da divulgação científica para a cidadania.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Ciência Brasileira",
+        "Povos Originários",
+        "Divulgação Científica",
+        "Biodiversidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/acompanhe-o-projeto-que-da-voz-a-ciencia-brasileira-que-o-brasil-ainda-precisa-conhecer-298696",
+      "publishedAt": "2026-12-08T20:20:45.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T16:51:24.388Z",
       "relevanceScore": 4
     },
     {
@@ -5840,6 +5956,15 @@
   ],
   "syncRuns": [
     {
+      "id": 32,
+      "checkedAt": "2026-12-13T16:51:10.561Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 31,
       "checkedAt": "2026-12-13T16:21:03.364Z",
       "sourcesChecked": 33,
@@ -6009,16 +6134,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 12,
-      "checkedAt": "2026-12-13T06:51:07.138Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T16:21:03.364Z"
+  "updatedAt": "2026-12-13T16:51:10.561Z"
 }
