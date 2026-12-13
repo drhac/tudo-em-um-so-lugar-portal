@@ -114,6 +114,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "d33baa69a83511663a06f470",
+      "title": "Presa foge de prisão na Bélgica trocando de roupa com a filha",
+      "summary": "Mulher condenada a 30 anos por assassinato fugiu da prisão após trocar de roupa e de lugar com sua filha adolescente durante visita.",
+      "repertoryTip": "Cite como exemplo de falhas no sistema prisional e direitos humanos, discutindo a eficiência do sistema carcerário e a proteção à infância.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Sistema Prisional",
+        "Direitos Humanos",
+        "Geopolítica Europeia",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/a-assassina-que-fugiu-da-prisao-na-belgica-apos-trocar-de-roupa-com-a-filha-adolescente.ghtml",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T10:21:31.882Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a5ee919b1669e307e568dbb6",
       "title": "Busca por terras raras avança em Minas Gerais sob riscos de contaminação",
       "summary": "Projetos de mineração de terras raras avançam em Minas Gerais impulsionados pela transição energética global, trazendo riscos ambientais. Um dos projetos, Caldeira, da mineradora australiana Meteoric Resources, fica próximo a uma mina de urânio desativada em Caldas.",
@@ -1127,6 +1156,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "fc28cd28f74713389bdcaff9",
+      "title": "Literacia algorítmica coletiva: o efeito colateral do Exército do Lula",
+      "summary": "Artigo da professora da ECA-USP discute literacia algorítmica e seus impactos na sociedade e na comunicação.",
+      "repertoryTip": "Use para discutir o impacto dos algoritmos na formação de opinião, fake news e a necessidade de educação midiática crítica.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Literacia Algorítmica",
+        "Educação Midiática",
+        "Tecnologia e Sociedade",
+        "Comunicação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/artigos/literacia-algoritmica-coletiva-o-efeito-colateral-do-exercito-do-lula/",
+      "publishedAt": "2026-12-11T20:30:11.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T10:21:31.882Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1b43e9c0fc5599518a539d18",
       "title": "Debatedores na CDH: consumo de pornografia é problema de saúde pública",
       "summary": "Pesquisas apontam que o consumo de pornografia começa cada vez mais precocemente, facilitado por plataformas digitais, com impactos individuais e sociais discutidos em audiência pública do Senado.",
@@ -1434,6 +1492,34 @@
       "publishedAt": "2026-12-11T19:34:22.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T03:51:34.625Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "54e388dafedfe4b5f9d83a7b",
+      "title": "Senado analisa indicações para chefiar seis embaixadas brasileiras",
+      "summary": "Comissão de Relações Exteriores examina indicação de seis diplomatas para embaixadas, incluindo Costa do Marfim e Egito.",
+      "repertoryTip": "Use para discutir diplomacia brasileira, relações internacionais e a atuação do Itamaraty na geopolítica global.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Diplomacia",
+        "Itamaraty",
+        "Embaixadas"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/comissao-de-relacoes-exteriores-aprecia-indicacoes-para-chefiar-seis-embaixadas",
+      "publishedAt": "2026-12-11T19:13:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T10:21:31.882Z",
       "relevanceScore": 4
     },
     {
@@ -2052,6 +2138,33 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "0d926a90670c8c82a085b0e0",
+      "title": "Leite integral ou desnatado: estamos removendo a gordura errada?",
+      "summary": "Estudos apontam que a gordura do leite integral não é necessariamente prejudicial, mas a opção desnatada interessa a quem reduz calorias ou gorduras saturadas.",
+      "repertoryTip": "Cite para discutir desinformação nutricional, políticas de alimentação saudável e o papel da ciência na orientação da população.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Nutrição",
+        "Alimentação Saudável",
+        "Saúde Pública",
+        "Ciência da Alimentação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/leite-integral-ou-desnatado-estamos-removendo-a-gordura-errada-298690",
+      "publishedAt": "2026-12-11T12:13:57.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T10:21:31.882Z",
+      "relevanceScore": 4
     },
     {
       "id": "f76adeee77e44ae4f13adc4e",
@@ -2871,6 +2984,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "2d669b44ff6dc76467aae961",
+      "title": "Biblioteca digital reúne materiais gratuitos sobre Ecopsicologia",
+      "summary": "Iniciativa busca democratizar o conhecimento em Ecopsicologia, abordagem interdisciplinar que integra psicologia, ecologia e sustentabilidade.",
+      "repertoryTip": "Use para discutir a relação entre saúde mental e meio ambiente, mostrando como a ecologia influencia o bem-estar coletivo e individual.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "educacao"
+      ],
+      "topics": [
+        "Ecopsicologia",
+        "Sustentabilidade",
+        "Saúde Mental",
+        "Educação Ambiental"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/biblioteca-digital-reune-materiais-gratuitos-sobre-ecopsicologia/",
+      "publishedAt": "2026-12-10T13:58:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T10:21:31.882Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3512b3b5815a851de29e3ffe",
       "title": "Moradores de um em cada cinco domicílios do Brasil viajaram em 2025",
       "summary": "Em 2025, foram registradas 21,5 milhões de viagens realizadas por moradores de domicílios brasileiros, ante 20,6 milhões em 2024. Destinos de sol e praia permaneceram como principal tipo de lazer.",
@@ -2981,6 +3123,34 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T03:51:34.625Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "2fd8645728246cd958df5a80",
+      "title": "Conferência da ONU sobre água encerra com apelo à ação e US$ 53 bilhões",
+      "summary": "Conferência de três dias nos Emirados Árabes Unidos anunciou US$ 53 bilhões em financiamento e novas parcerias. Atingir a meta global de água e saneamento exigirá cerca de US$ 1 trilhão por ano.",
+      "repertoryTip": "Cite como exemplo de cooperação internacional e desafio de financiamento para o acesso universal à água e saneamento, vinculando ao ODS 6 e à desigualdade global.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Água e Saneamento",
+        "Cooperação Internacional",
+        "ODS 6",
+        "Financiamento Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855142",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T10:21:31.882Z",
+      "relevanceScore": 5
     },
     {
       "id": "cba34af734b4eab79732184c",
@@ -3291,6 +3461,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "6ce9e653bd6055309cae6d1b",
+      "title": "Jovem devoto de Carlo Acutis fica em 1º lugar no ITA",
+      "summary": "Felipe Brandão Souto, de 19 anos, conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA).",
+      "repertoryTip": "Use para discutir meritocracia, acesso à educação de excelência e o papel da família e da fé na trajetória educacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Vestibular",
+        "ITA",
+        "Educação de Excelência",
+        "Meritocracia"
+      ],
+      "subjects": [
+        "Matemática",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/devoto-de-carlo-acutis-e-nossa-senhora-jovem-recebe-noticia-do-1o-lugar-no-ita-com-terco-nas-maos-vou-a-aparecida-agradecer.ghtml",
+      "publishedAt": "2026-12-09T10:23:52.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T10:21:31.882Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "bf1f6bde6a97e39882ef44ab",
       "title": "IBGE abre consulta pública para o 14º Censo Demográfico Domiciliar",
       "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou consulta pública temática para reunir contribuições da sociedade sobre o conteúdo dos questionários do 14º Censo Demográfico Domiciliar. A iniciativa busca definir os temas que serão investigados no próximo censo brasileiro.",
@@ -3317,6 +3515,34 @@
       "publishedAt": "2026-12-09T08:21:33.000Z",
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2078f9048aab06f4c7a8413f",
+      "title": "Engenheiro físico da Unicamp viraliza com defesa de doutorado",
+      "summary": "Criado em Heliópolis, Gregory Ferreira teve a defesa de doutorado acompanhada por mais de 15 mil pessoas, gerando discussão sobre representação.",
+      "repertoryTip": "Cite como exemplo de inclusão social e democratização do acesso à ciência e ao ensino superior, destacando a representatividade de periféricos na academia.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Inclusão Social",
+        "Pesquisa Científica",
+        "Representatividade"
+      ],
+      "subjects": [
+        "Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/e-uma-questao-de-representacao-diz-gregory-ferreira-apos-viralizar-com-convite-de-defesa-de-seu-doutorado/",
+      "publishedAt": "2026-12-08T12:20:20.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T10:21:31.882Z",
       "relevanceScore": 5
     },
     {
@@ -3805,6 +4031,15 @@
   ],
   "syncRuns": [
     {
+      "id": 19,
+      "checkedAt": "2026-12-13T10:21:13.945Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 18,
       "checkedAt": "2026-12-13T09:51:04.238Z",
       "sourcesChecked": 33,
@@ -3967,5 +4202,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T09:51:04.238Z"
+  "updatedAt": "2026-12-13T10:21:13.945Z"
 }
