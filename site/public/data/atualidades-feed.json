@@ -112,6 +112,34 @@
       "relevanceScore": 3
     },
     {
+      "id": "fed2866bb819c0cce4a29c70",
+      "title": "Imprensa estrangeira pede acesso a Gaza a novo governo de Israel",
+      "summary": "A Associação da Imprensa Estrangeira em Israel pediu ao primeiro-ministro Gadi Eisenkot que abra a Faixa de Gaza aos jornalistas estrangeiros, impedidos de acessar o território de forma independente há mais de três anos.",
+      "repertoryTip": "Use como repertório sobre liberdade de imprensa, conflitos geopolíticos no Oriente Médio e direitos humanos em zonas de guerra.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Liberdade de Imprensa",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/imprensa-estrangeira-pede-a-eisenkot-retorno-do-acesso-a-gaza.ghtml",
+      "publishedAt": "2026-12-13T13:03:26.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T16:21:18.392Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d9bdececb3f7257079efb17f",
       "title": "Sérvia investiga possível sabotagem em explosões que devastaram cidade",
       "summary": "Autoridades sérvias investigam causas de explosões em fábrica de explosivos perto de Belgrado que feriram mais de 1,7 mil pessoas. O número de mortos subiu para 13 e o governo decretou três dias de luto.",
@@ -2418,6 +2446,32 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T12:21:28.293Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "05d5dc01cd75078b88fcd80c",
+      "title": "UFPR abre 366 vagas com ingresso pela nota do Enem, sem vestibular",
+      "summary": "A UFPR abriu inscrições para 366 vagas distribuídas em 37 cursos, em Curitiba, Jandaia do Sul, Matinhos, Palotina e Pontal do Paraná, com ingresso pela nota do Enem, sem necessidade de vestibular.",
+      "repertoryTip": "Cite como exemplo de democratização do acesso ao ensino superior e uso do Enem como mecanismo de inclusão educacional na redação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Enem",
+        "Ensino Superior",
+        "Acesso à Educação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/ufpr-abre-inscricoes-para-366-vagas-com-ingresso-pela-nota-do-enem-sem-vestibular/",
+      "publishedAt": "2026-12-11T17:55:02.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T16:21:18.392Z",
+      "relevanceScore": 5
     },
     {
       "id": "917235f4108b3216c80ff130",
@@ -4889,6 +4943,60 @@
       "relevanceScore": 4
     },
     {
+      "id": "9fe9ce7298c205b21ea8604f",
+      "title": "Quatro mitos sobre tubarões que Hollywood não para de ressuscitar",
+      "summary": "Filmes retratam tubarões de formas fictícias, desde assassinos sanguinários até vegetarianos adoráveis, distorcendo a percepção sobre os tubarões reais e sua importância ecológica.",
+      "repertoryTip": "Cite para discutir desinformação científica, impacto da mídia na percepção ambiental e conservação da biodiversidade marinha.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Conservação Marinha",
+        "Desinformação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/quatro-mitos-sobre-tubaroes-que-hollywood-nao-para-de-ressuscitar-298699",
+      "publishedAt": "2026-12-09T11:06:03.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T16:21:18.392Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d95022b5a4fb1e0ba4f49b45",
+      "title": "Assistentes de IA falam português, mas não conversam com brasileiros",
+      "summary": "Pesquisa da PUC-Rio investigou assistentes de IA automotivos com 60 motoristas brasileiros e 38 falantes nativos de inglês; os brasileiros consideraram o assistente significativamente mais agradável que os anglófonos.",
+      "repertoryTip": "Cite na redação para discutir inteligência artificial, adaptação cultural de tecnologias e inclusão digital no contexto brasileiro.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Tecnologia Educacional",
+        "Inclusão Digital"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/assistentes-de-ia-falam-portugues-mas-sabem-conversar-com-brasileiros-297812",
+      "publishedAt": "2026-12-09T11:01:03.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T16:21:18.392Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "6ce9e653bd6055309cae6d1b",
       "title": "Jovem devoto de Carlo Acutis fica em 1º lugar no ITA",
       "summary": "Felipe Brandão Souto, de 19 anos, conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA).",
@@ -4971,6 +5079,34 @@
       "publishedAt": "2026-12-09T05:01:08.000Z",
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T11:21:29.121Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "92b298e4bbef8736831a351f",
+      "title": "UEL cria Núcleo de Aplicações das Radiações e consolida parcerias no PR",
+      "summary": "A UEL criou um Núcleo de Aplicações das Radiações com 32 pesquisadores, sendo 26 da universidade e seis de instituições externas, como IDR-PR e Polícia Científica, consolidando parcerias no Paraná.",
+      "repertoryTip": "Use como exemplo de pesquisa científica aplicada e articulação entre universidade e instituições estaduais em áreas como saúde e segurança.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Pesquisa Científica",
+        "Radiações",
+        "Parcerias Institucionais"
+      ],
+      "subjects": [
+        "Física",
+        "Química",
+        "Biologia"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/ciencia-e-tecnologia/2026/12/08/uel-cria-o-nucleo-de-aplicacoes-das-radiacoes/",
+      "publishedAt": "2026-12-08T20:25:37.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T16:21:18.392Z",
       "relevanceScore": 4
     },
     {
@@ -5704,6 +5840,15 @@
   ],
   "syncRuns": [
     {
+      "id": 31,
+      "checkedAt": "2026-12-13T16:21:03.364Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 30,
       "checkedAt": "2026-12-13T15:51:10.882Z",
       "sourcesChecked": 32,
@@ -5873,16 +6018,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 11,
-      "checkedAt": "2026-12-13T06:21:13.441Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T15:51:10.882Z"
+  "updatedAt": "2026-12-13T16:21:03.364Z"
 }
