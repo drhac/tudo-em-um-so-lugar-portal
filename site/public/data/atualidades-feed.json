@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "a75a617b3ccd0faf046cf34a",
+      "title": "Governo de Israel critica situação humanitária em Gaza",
+      "summary": "O ministro das Relações Exteriores de Israel, Yair Lapid, classificou a situação dos palestinos em Gaza como 'tragédia humana' e criticou 'colonos terroristas', mas descartou a criação de um Estado palestino nos próximos anos.",
+      "repertoryTip": "Cite em redações sobre conflitos geopolíticos, direitos humanos e a questão do Oriente Médio, explorando tensões entre segurança nacional e direito internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Geopolítica",
+        "Direitos Humanos",
+        "Faixa de Gaza"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/novo-governo-de-israel-critica-trag%C3%A9dia-humana-em-gaza/a-80213922?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-13T19:21:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T19:51:20.371Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0eb6cda60d9b16c2f077c738",
       "title": "Presidente do IBGE defende criação de 'big tech' pública nacional",
       "summary": "O presidente do IBGE, Marcio Pochmann, defendeu a criação de uma empresa pública nacional envolvendo Correios, Telebras, Serpro e Dataprev. A proposta visa modernizar o Estado e prepará-lo para governar o desenvolvimento tecnológico.",
@@ -5782,6 +5811,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "67eae9ce4ddbe374f2a3f4c5",
+      "title": "UEL fortalece parcerias internacionais e mobilidade acadêmica",
+      "summary": "A Universidade Estadual de Londrina (UEL) realizou missão na Hungria para fortalecer parcerias e ampliar oportunidades de mobilidade acadêmica, com agenda seguinte em Barcelona para diversificar convênios na Península Ibérica.",
+      "repertoryTip": "Cite como exemplo de internacionalização do ensino superior brasileiro e políticas de mobilidade estudantil em redações sobre educação e ciência.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mobilidade Acadêmica",
+        "Internacionalização",
+        "Ensino Superior",
+        "UEL"
+      ],
+      "subjects": [
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/institucional/2026/12/08/uel-fortalece-parcerias-missao-hungria-e-avanca-oportunidades-mobilidade/",
+      "publishedAt": "2026-12-08T12:47:03.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T19:51:20.371Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "065d8d1c97810c7748d4fcda",
       "title": "Dois professores brasileiros estão na lista de finalistas para o 'Nobel da Educação'",
       "summary": "Dois professores brasileiros estão entre os 50 finalistas do Global Teacher Prize 2027, premiação internacional conhecida como o 'Nobel da Educação'. Rodrigo da Vitória Gomes ensina química em escola pública dentro de presídio em Linhares (ES); Paulo Roberto Jubilut criou plataforma de ensino online com videoaulas gratuitas.",
@@ -6113,66 +6169,18 @@
       "publishedDate": "2026-12-01",
       "curatedAt": "2026-12-13T07:21:36.961Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "4340870eef4816947d638047",
-      "title": "Mortes por sarampo atingem mínimo histórico, mas lacunas de imunização ameaçam avanços",
-      "summary": "A OPAS/OMS informa que as mortes por sarampo atingiram um mínimo histórico, mas lacunas de imunização ameaçam os avanços conquistados no controle da doença.",
-      "repertoryTip": "Use para discutir vacinação, saúde pública e a importância da imunização na prevenção de doenças, conectando ciência e políticas de saúde.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Sarampo",
-        "Vacinação",
-        "Imunização",
-        "OPAS/OMS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "OPAS / OMS Brasil",
-      "sourceDomain": "www.paho.org",
-      "sourceUrl": "https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
-      "publishedAt": "2026-11-30T21:18:00.000Z",
-      "publishedDate": "2026-11-30",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "859e0262a55a3b1a86a0fe4b",
-      "title": "Indígenas Pataxó vivem rotina de violência com avanço da especulação imobiliária e turismo na Bahia",
-      "summary": "Povos Pataxó na Costa do Descobrimento, sul da Bahia, enfrentam violência decorrente da expansão de resorts, pousadas e especulação imobiliária no litoral entre Prado, Cumuruxatiba e Porto Seguro.",
-      "repertoryTip": "Cite para discutir conflitos fundiários, direitos dos povos indígenas e impactos socioambientais do turismo predatório no Brasil.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Especulação Imobiliária",
-        "Turismo",
-        "Conflitos Fundiários"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/11/indigenas-pataxo-vivem-rotina-de-violencia-com-avanco-da-especulacao-imobiliaria-e-turismo-na-bahia/",
-      "publishedAt": "2026-11-30T19:03:05.000Z",
-      "publishedDate": "2026-11-30",
-      "curatedAt": "2026-12-13T06:21:36.460Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 38,
+      "checkedAt": "2026-12-13T19:51:04.052Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 37,
       "checkedAt": "2026-12-13T19:21:02.305Z",
@@ -6343,16 +6351,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 18,
-      "checkedAt": "2026-12-13T09:51:04.238Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T19:21:02.305Z"
+  "updatedAt": "2026-12-13T19:51:04.052Z"
 }
