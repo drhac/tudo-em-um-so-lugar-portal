@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "0eb6cda60d9b16c2f077c738",
+      "title": "Presidente do IBGE defende criação de 'big tech' pública nacional",
+      "summary": "O presidente do IBGE, Marcio Pochmann, defendeu a criação de uma empresa pública nacional envolvendo Correios, Telebras, Serpro e Dataprev. A proposta visa modernizar o Estado e prepará-lo para governar o desenvolvimento tecnológico.",
+      "repertoryTip": "Cite em redações sobre papel do Estado, soberania tecnológica, digitalização de serviços públicos e empresas estatais no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "IBGE",
+        "Tecnologia Pública",
+        "Estatais",
+        "Transformação Digital"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
+      "publishedAt": "2026-12-13T19:11:15.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T19:21:23.411Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "24a5a32cc56f7d072a0a18c0",
+      "title": "Guerra contra o narcotráfico no México deixa 500 mil mortos e 130 mil desaparecidos em 20 anos",
+      "summary": "Duas décadas após o início da Operação Conjunta Michoacán, o México acumula meio milhão de mortos e 130 mil desaparecidos devido à violência do crime organizado. A BBC destaca que os assassinatos continuam sem perspectiva de fim próximo.",
+      "repertoryTip": "Aplique em redações sobre segurança pública, falência da guerra às drogas, direitos humanos e geopolítica das Américas, com dados concretos de impacto social.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Narcotráfico",
+        "México",
+        "Direitos Humanos",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm702y551d99o",
+      "publishedAt": "2026-12-13T18:58:04.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T19:21:23.411Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "6de3044e2a662ccce88f77d6",
       "title": "União Europeia sinaliza retomada de relações com Israel",
       "summary": "A presidente da Comissão Europeia, Ursula von der Leyen, afirmou que a UE está pronta para restabelecer relações com Israel após a eleição de Gadi Eisenkot como novo primeiro-ministro. O novo premiê promete endurecer o combate à violência de colonos judeus na Cisjordânia.",
@@ -5695,6 +5753,35 @@
       "relevanceScore": 3
     },
     {
+      "id": "205f3232731d1b0ba88e09b5",
+      "title": "SETI investe R$ 2,5 milhões em formação com drones para tecnologias avançadas",
+      "summary": "A SETI investiu mais R$ 2,5 milhões em equipamentos e bolsas para formação em tecnologias avançadas com drones. A iniciativa capacita estudantes, profissionais e gestores em aplicações para agricultura, meio ambiente e planejamento urbano.",
+      "repertoryTip": "Aplique como exemplo de educação tecnológica, inovação no campo e preparação para o mercado de trabalho, vinculando à BNCC e ao ensino técnico-profissionalizante.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Drones",
+        "Educação Tecnológica",
+        "Agricultura",
+        "Planejamento Urbano"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/08/seti-investe-r-25-milhoes-bolsas-tecnologias-avancadas-com-drones/",
+      "publishedAt": "2026-12-08T13:29:06.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T19:21:23.411Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "065d8d1c97810c7748d4fcda",
       "title": "Dois professores brasileiros estão na lista de finalistas para o 'Nobel da Educação'",
       "summary": "Dois professores brasileiros estão entre os 50 finalistas do Global Teacher Prize 2027, premiação internacional conhecida como o 'Nobel da Educação'. Rodrigo da Vitória Gomes ensina química em escola pública dentro de presídio em Linhares (ES); Paulo Roberto Jubilut criou plataforma de ensino online com videoaulas gratuitas.",
@@ -6083,94 +6170,18 @@
       "publishedDate": "2026-11-30",
       "curatedAt": "2026-12-13T06:21:36.460Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "d4bbb1d8830795889c7bab1c",
-      "title": "Indígenas Xikrin lutam por água potável no Pará",
-      "summary": "54 aldeias do povo Mẽbêngôkre-Xikrin na Terra Indígena Trincheira Bacajá, no Pará, denunciam falta de acesso regular à água potável, com poços secos e rio Bacajá impróprio para consumo.",
-      "repertoryTip": "Cite como caso de racismo ambiental e violação de direitos indígenas em redações sobre meio ambiente, saúde e políticas públicas.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Água Potável",
-        "Amazônia",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/11/pocos-secos-rios-poluidos-no-para-indigenas-xikrin-lutam-por-agua-potavel/",
-      "publishedAt": "2026-11-30T07:31:26.000Z",
-      "publishedDate": "2026-11-30",
-      "curatedAt": "2026-12-13T06:51:23.408Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "40b7ef041324ba17ab94205d",
-      "title": "Jornalismo ajuda a transformar informação em resultados ambientais",
-      "summary": "Reportagem mostra como o jornalismo ambiental ajudou a comunidade de Massaha, no norte do Gabão, a resistir a uma concessão madeireira que ameaçava a floresta e os túmulos ancestrais, transformando informação em resultados concretos.",
-      "repertoryTip": "Cite como exemplo de imprensa como ferramenta de defesa ambiental e direitos de comunidades tradicionais, conectando jornalismo, meio ambiente e cidadania.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Desmatamento",
-        "Comunidades Tradicionais",
-        "Jornalismo Ambiental",
-        "Direitos Ambientais"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/11/como-o-jornalismo-ajuda-a-transformar-informacao-em-resultados/",
-      "publishedAt": "2026-11-27T16:01:53.000Z",
-      "publishedDate": "2026-11-27",
-      "curatedAt": "2026-12-13T07:21:36.961Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "bfa7e804b93b5812b327a679",
-      "title": "Angola pretende reduzir o uso de plástico no país até 2028",
-      "summary": "Angola recolhe apenas 24,8% dos cerca de 8,3 milhões de toneladas de resíduos sólidos urbanos que produz anualmente. Os plásticos representam 17% dos resíduos e a reciclagem não chega a 10% do total produzido.",
-      "repertoryTip": "Cite como caso internacional de gestão de resíduos e poluição plástica em redações sobre meio ambiente, sustentabilidade e consumo consciente.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Poluição Plástica",
-        "Resíduos Sólidos",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/11/como-angola-pretende-reduzir-o-uso-de-plastico-no-pais-ate-2028/",
-      "publishedAt": "2026-11-27T07:00:03.000Z",
-      "publishedDate": "2026-11-27",
-      "curatedAt": "2026-12-13T07:51:31.783Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 37,
+      "checkedAt": "2026-12-13T19:21:02.305Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 36,
       "checkedAt": "2026-12-13T18:51:06.991Z",
@@ -6341,16 +6352,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 17,
-      "checkedAt": "2026-12-13T09:21:11.529Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T18:51:06.991Z"
+  "updatedAt": "2026-12-13T19:21:02.305Z"
 }
