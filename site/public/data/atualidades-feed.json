@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "29fde3fe7be388b86627e42c",
+      "title": "Fotos e IA documentam regresso de baleias-jubarte ao Rio de Janeiro",
+      "summary": "Pesquisadora utiliza inteligência artificial e fotografia para documentar o retorno de baleias-jubarte à costa do Rio de Janeiro, registrando caudas dos animais no Atlântico.",
+      "repertoryTip": "Use como exemplo de tecnologia a serviço da conservação marinha e recuperação da biodiversidade em biomas costeiros.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Baleias-jubarte",
+        "Inteligência Artificial",
+        "Biodiversidade",
+        "Oceano Atlântico"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/fotos-e-ia-documentam-regresso-de-baleias-jubarte-ao-rio-de-janeiro/",
+      "publishedAt": "2026-12-13T04:21:11.779Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T04:21:27.876Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "501c8284719499da52ccae6b",
       "title": "Bombas movidas a energia solar levam água limpa ao interior de Moçambique",
       "summary": "Sistema de bombeamento à base de energia solar substitui o uso de água de poços, turva e imprópria para o consumo, em Hindane, distrito de Matutuíne, província de Maputo, Moçambique. A tecnologia leva água limpa para comunidades locais, melhorando o acesso a saneamento básico. A iniciativa demonstra o potencial da energia renovável para desenvolvimento social.",
@@ -172,6 +200,34 @@
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-13T03:21:46.513Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "17499f484b1349c8da7b4b6a",
+      "title": "Explosões em fábrica na Sérvia deixam mortos e mais de 1,7 mil feridos",
+      "summary": "Série de detonações em complexo de produção de explosivos perto de Belgrado deixa ao menos 11 mortos, incluindo um bombeiro, destrói casas e força evacuação de cidade. Entre os feridos estão 41 menores de idade.",
+      "repertoryTip": "Use para abordar riscos industriais, segurança do trabalho e impactos urbanos de acidentes em zonas de produção de explosivos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Acidentes Industriais",
+        "Sérvia",
+        "Segurança do Trabalho",
+        "Urbanização"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/explos%C3%B5es-em-f%C3%A1brica-na-s%C3%A9rvia-deixam-mortos-e-mais-de-1-7-mil-feridos/a-80207494?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-12T21:55:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T04:21:27.876Z",
+      "relevanceScore": 3
     },
     {
       "id": "7d476ec765584bf9cde2f113",
@@ -1020,6 +1076,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "d0fdcf5c7c262ae504a7c4ca",
+      "title": "Brasil registra alta nos nascimentos e suspende venda de dois antibióticos",
+      "summary": "Último episódio de 2026 do Giro Saúde da Fiocruz destaca aumento nos nascimentos no Brasil e a suspensão da venda e distribuição de dois antibióticos.",
+      "repertoryTip": "Cite como exemplo de desafios da saúde pública brasileira, vinculando políticas de atenção ao nascimento e regulação sanitária de medicamentos no SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "SUS",
+        "Antibióticos",
+        "Nascimentos"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-giro-saude-11-de-dezembro-de-2026",
+      "publishedAt": "2026-12-11T15:46:34.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T04:21:27.876Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "87d020c6618d3a586e4139ef",
       "title": "4 em cada 10 já pensaram em desistir do mestrado, doutorado ou pós-doc",
       "summary": "Pesquisa da Capes mostra que 39,4% de estudantes de mestrado, doutorado e pós-doutorado no Brasil já consideraram abandonar a formação. Dificuldades financeiras, pessoais ou familiares são o principal motivo, citado por 67,6%.",
@@ -1044,6 +1128,34 @@
       "publishedAt": "2026-12-11T14:00:01.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "300f3859be3c44a1de9789c8",
+      "title": "Polícia classifica como 'rixa' ataque de homens armados a mulheres em ocupação",
+      "summary": "Primeira ação da polícia foi ilegal e sem mandado judicial; mulheres se sentem duplamente desprotegidas após ataque de homens armados em ocupação.",
+      "repertoryTip": "Cite para discutir violações de direitos humanos, gênero e atuação policial, temas frequentes em redações de direitos humanos e cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Gênero",
+        "Segurança Pública",
+        "Ocupações"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/para-a-policia-ataque-de-homens-armados-a-mulheres-em-ocupacao-e-uma-rixa/",
+      "publishedAt": "2026-12-11T13:58:27.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T04:21:27.876Z",
       "relevanceScore": 4
     },
     {
@@ -1417,6 +1529,61 @@
       "relevanceScore": 5
     },
     {
+      "id": "0c94d6d284ef008392c72e5b",
+      "title": "Estudo revela que pão já estava na dieta amazônica antes da colonização",
+      "summary": "Pesquisa da FAPESP identificou variedades de técnicas e ingredientes na Amazônia, confrontando a ideia de que a floresta sempre foi um ambiente hostil à alimentação humana.",
+      "repertoryTip": "Cite para desconstruir estereótipos sobre povos originários e a Amazônia, mostrando complexidade histórica e alimentar pré-colonial.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Amazônia",
+        "Povos Originários",
+        "Alimentação",
+        "Arqueologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Biologia"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/pao-quentinho-ja-estava-na-dieta-amazonica-desde-antes-da-colonizacao-revela-estudo/",
+      "publishedAt": "2026-12-10T19:01:22.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T04:21:27.876Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a1c903d7293ecc73316f5b05",
+      "title": "Novo curso do MEC usa pesquisa do IEL sobre educação digital",
+      "summary": "Tese de doutorado de Priscila Gonsales ajudou a repensar o uso de tecnologias nas escolas, especialmente da inteligência artificial, servindo de base para novo curso do MEC.",
+      "repertoryTip": "Use como repertório sobre a inserção de tecnologias digitais e IA na educação básica, tema recorrente em redações de ENEM e vestibulares.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Educação Digital",
+        "Inteligência Artificial",
+        "MEC",
+        "Escolas"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/10/novo-curso-do-mec-usa-como-base-pesquisa-do-iel-sobre-educacao-digital/",
+      "publishedAt": "2026-12-10T18:53:22.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T04:21:27.876Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "3512b3b5815a851de29e3ffe",
       "title": "Moradores de um em cada cinco domicílios do Brasil viajaram em 2025",
       "summary": "Em 2025, foram registradas 21,5 milhões de viagens realizadas por moradores de domicílios brasileiros, ante 20,6 milhões em 2024. Destinos de sol e praia permaneceram como principal tipo de lazer.",
@@ -1644,6 +1811,15 @@
   ],
   "syncRuns": [
     {
+      "id": 7,
+      "checkedAt": "2026-12-13T04:21:08.409Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 6,
       "checkedAt": "2026-12-13T03:51:02.986Z",
       "sourcesChecked": 33,
@@ -1698,5 +1874,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T03:51:02.986Z"
+  "updatedAt": "2026-12-13T04:21:08.409Z"
 }
