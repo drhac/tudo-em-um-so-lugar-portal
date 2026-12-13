@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "ea3f3f5be49662a71f086729",
+      "title": "Do ecoturismo ao 'egoturismo': a 'tempestade perfeita' que levou paraíso mexicano de Tulum ao colapso",
+      "summary": "Tulum, destino turístico do Caribe mexicano, enfrenta uma forte crise com múltiplas causas, levando moradores a questionar o que deu errado e o que precisa ser corrigido na região.",
+      "repertoryTip": "Use como exemplo de turismo de massa, degradação ambiental e os riscos do desenvolvimento turístico desordenado em ecossistemas frágeis.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Turismo de Massa",
+        "Sustentabilidade",
+        "Degradação Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmwy807639zlo",
+      "publishedAt": "2026-12-13T22:57:36.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T23:21:19.939Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1c9ea7716056d01ebddd8067",
       "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
       "summary": "Recém-formados chineses enfrentam dificuldades para inserção no mercado de trabalho enquanto a economia chinesa passa por desaceleração e transição, desafiando a expectativa de que diplomas garantam emprego.",
@@ -6151,37 +6177,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T10:21:31.882Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "6e6a21b650caaf2e64328b6f",
-      "title": "Matrículas em Engenharia Civil caem 50% em 10 anos no Brasil",
-      "summary": "O número de estudantes de Engenharia Civil caiu de cerca de 360 mil matriculados em 2015 para 163 mil em 2025, segundo o Censo da Educação Superior do Inep. A queda ocorre em cenário que construtoras classificam como 'extremamente crítico'.",
-      "repertoryTip": "Use como dado concreto sobre desinteresse por áreas estratégicas e desafios da educação superior e do mercado de trabalho no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Engenharia Civil",
-        "Mercado de Trabalho"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/08/numero-de-alunos-de-civil-cai-50percent-em-10-anos-construtoras-falam-em-cenario-extremamente-critico.ghtml",
-      "publishedAt": "2026-12-08T09:00:00.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T14:51:33.684Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 45,
+      "checkedAt": "2026-12-13T23:21:04.078Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 44,
       "checkedAt": "2026-12-13T22:51:07.081Z",
@@ -6352,16 +6359,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 25,
-      "checkedAt": "2026-12-13T13:21:03.553Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T22:51:07.081Z"
+  "updatedAt": "2026-12-13T23:21:04.078Z"
 }
