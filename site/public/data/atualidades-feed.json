@@ -506,6 +506,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "7d302214264fc773faad5557",
+      "title": "Trump sanciona projeto que evita paralisação do governo dos EUA",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, sancionou medida para evitar uma paralisação do governo que poderia causar sérios prejuízos. O Senado aprovou por 82 votos a 14 o projeto de lei, que já havia passado pela Câmara.",
+      "repertoryTip": "Cite para abordar geopolítica dos EUA, funcionamento do sistema presidencialista americano e impactos de crises orçamentárias na economia global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Estados Unidos",
+        "Política Internacional",
+        "Governo dos EUA",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
+      "publishedAt": "2026-12-12T19:47:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "7d476ec765584bf9cde2f113",
       "title": "Onças-pintadas do Pantanal são mais sociáveis do que se imaginava",
       "summary": "Estudo no Pantanal norte constatou que onças-pintadas (Panthera onca), tradicionalmente consideradas solitárias, costumam formar duplas e são mais sociáveis do que se imaginava, ampliando o conhecimento sobre a espécie.",
@@ -729,6 +757,35 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "cae8b127ad77b212cfafe6ab",
+      "title": "USP concede doutorado honoris causa a Gilberto Gil",
+      "summary": "A Universidade de São Paulo concedeu o título de doutor honoris causa ao cantor Gilberto Gil. A homenagem ultrapassa a pessoa do artista e simboliza reparação racial e valorização da cultura popular brasileira.",
+      "repertoryTip": "Repertório cultural para redações sobre reparação racial, valorização da cultura popular e reconhecimento acadêmico de saberes tradicionais e populares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Reparação Racial",
+        "Cultura Popular",
+        "USP",
+        "Doutorado Honoris Causa"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/noticias/gilberto-gil-concede-a-usp-a-honra-de-ser-um-de-seus-doutores/",
+      "publishedAt": "2026-12-11T21:29:53.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 4
     },
     {
       "id": "c542258ec061e080acd5af3e",
@@ -1350,6 +1407,35 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:51:30.070Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "2afecf509a7a9622b058c7df",
+      "title": "Câmara aprova tratado sobre propriedade intelectual de recursos genéticos e conhecimento tradicional",
+      "summary": "A Câmara dos Deputados aprovou tratado internacional sobre propriedade intelectual relacionado a recursos genéticos e conhecimento tradicional. O texto será enviado para votação no Senado Federal.",
+      "repertoryTip": "Use para discutir biopirataria, proteção de conhecimentos indígenas e tradicionais e soberania sobre a biodiversidade brasileira em redações de ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Propriedade Intelectual",
+        "Conhecimento Tradicional",
+        "Recursos Genéticos",
+        "Biodiversidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Direito"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328844-camara-aprova-tratado-sobre-propriedade-intelectual-de-recursos-geneticos-e-conhecimento-tradicional",
+      "publishedAt": "2026-12-11T18:19:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 5
     },
     {
       "id": "eaff21e06c9bbbf40d03c6ff",
@@ -2164,6 +2250,63 @@
       "relevanceScore": 4
     },
     {
+      "id": "dfc548c7738447261815eef0",
+      "title": "Montes oceânicos: ICMBio propõe unidades de conservação no fundo do mar",
+      "summary": "O ICMBio propõe três unidades de conservação sobre montanhas submarinas que abrigam recifes, baleias e aves migratórias. A área desperta interesse da pesca, do petróleo e da mineração, gerando conflito entre conservação e exploração econômica.",
+      "repertoryTip": "Cite para abordar governança oceânica, áreas marinhas protegidas e tensão entre preservação ambiental e interesses econômicos em redações de Geografia e Redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Montes Oceânicos",
+        "Unidades de Conservação",
+        "Biodiversidade Marinha",
+        "ICMBio"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/montes-oceanicos-conheca-as-montanhas-no-fundo-do-mar-e-o-que-ameaca-o-seu-futuro/",
+      "publishedAt": "2026-12-10T21:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5c76248d255d82b55a51051e",
+      "title": "Inep divulga Conceito Enade 2025 de 8.711 graduações",
+      "summary": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulgou o Conceito Enade de 8.711 cursos de graduação que participaram do exame em 2025, incluindo Administração, Psicologia e Direito. O G1 disponibilizou ferramenta de busca por curso, instituição ou cidade.",
+      "repertoryTip": "Use para discutir qualidade do ensino superior brasileiro, avaliação institucional e desafios da educação pública e privada no país.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Enade 2025",
+        "Ensino Superior",
+        "Avaliação Educacional",
+        "Inep"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Educação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/10/conceito-enade-ferramenta-do-g1-busca.ghtml",
+      "publishedAt": "2026-12-10T20:06:11.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fba3309b091faf23921e70b9",
       "title": "Fiocruz sedia Conferência Internacional sobre Química Integrativa, Biologia e Medicina Translacional em Pernambuco",
       "summary": "A Fiocruz Pernambuco sedia, de 15 a 18 de março de 2027, a Conferência Internacional sobre Química Integrativa, Biologia e Medicina Translacional (ICBTM). O evento promove colaboração científica interdisciplinar e estimula descobertas na área da saúde.",
@@ -2470,6 +2613,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "c4f883dadc9c1490056634dc",
+      "title": "Colunistas relacionam política econômica, emergência climática e políticas públicas",
+      "summary": "Colunistas da Agência Pública discutem a interseção entre política econômica, emergência climática e políticas públicas, propondo reflexão sobre modelos de desenvolvimento diante da crise ambiental.",
+      "repertoryTip": "Útil para redações que exigem articulação entre economia verde, justiça climática e papel do Estado na regulação ambiental e social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Emergência Climática",
+        "Política Econômica",
+        "Políticas Públicas",
+        "Desenvolvimento Sustentável"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/podcast/2026/12/bom-dia-fim-do-mundo/se-e-pra-falar-de-economia-e-o-nosso-planeta-com-clara-marinho-e-eliane-barbosa/",
+      "publishedAt": "2026-12-10T09:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "cffb5fb45257a9618a1138ac",
       "title": "Espírito Santo realiza seminário 'Meu Parceiro, Meu Brasil, Nosso IBGE'",
       "summary": "O estado do Espírito Santo recebe o Seminário 'Meu Espírito Santo, Meu Brasil, Nosso IBGE' no dia 14 de dezembro. O evento faz parte da programação comemorativa aos 90 anos do IBGE.",
@@ -2663,6 +2835,35 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T07:51:31.783Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "bf1f6bde6a97e39882ef44ab",
+      "title": "IBGE abre consulta pública para o 14º Censo Demográfico Domiciliar",
+      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou consulta pública temática para reunir contribuições da sociedade sobre o conteúdo dos questionários do 14º Censo Demográfico Domiciliar. A iniciativa busca definir os temas que serão investigados no próximo censo brasileiro.",
+      "repertoryTip": "Cite como exemplo de participação social na definição de políticas públicas e importância de dados demográficos precisos para planejamento de saúde, educação e infraestrutura.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Censo Demográfico",
+        "IBGE",
+        "Dados Sociais",
+        "Planejamento Público"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Matemática"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48996-ibge-abre-consulta-publica-para-discutir-conteudo-dos-questionarios-do-14-censo-demografico-domiciliar.html",
+      "publishedAt": "2026-12-09T08:21:33.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 5
     },
     {
       "id": "52ff8877aee35a9e3d555dd2",
@@ -2975,6 +3176,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "2df58f0884326e4f8431f536",
+      "title": "Fruto da juçara redesenha economia e conservação da palmeira na Mata Atlântica",
+      "summary": "A palmeira juçara (Euterpe edulis), prima do açaí amazônico, não rebrota após o corte, diferentemente da espécie amazônica. Seu fruto está redesenhando a economia e a conservação da espécie na Mata Atlântica, ameaçada pelo extrativismo.",
+      "repertoryTip": "Repertório excelente para redações sobre biomas, desenvolvimento sustentável e conservação da Mata Atlântica, contrastando modelos extrativos e de conservação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mata Atlântica",
+        "Juçara",
+        "Conservação Ambiental",
+        "Economia Sustentável"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/11/fruto-da-jucara-redesenha-economia-e-conservacao-da-palmeira-na-mata-atlantica/",
+      "publishedAt": "2026-11-26T08:02:59.000Z",
+      "publishedDate": "2026-11-26",
+      "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "345a3b710543eae8a742eb52",
       "title": "OPAS alerta para aumento da resistência a antibióticos nas Américas",
       "summary": "A OPAS/OMS alertou sobre o aumento da resistência a antibióticos utilizados para tratar infecções graves nas Américas. O cenário exige atenção da saúde pública para o controle de infecções resistentes.",
@@ -3062,6 +3292,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 15,
+      "checkedAt": "2026-12-13T08:21:10.839Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 14,
       "checkedAt": "2026-12-13T07:51:07.241Z",
@@ -3189,5 +3428,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T07:51:07.241Z"
+  "updatedAt": "2026-12-13T08:21:10.839Z"
 }
