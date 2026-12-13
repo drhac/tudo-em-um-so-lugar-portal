@@ -116,6 +116,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "7632c6f48a7114ae7f2b8633",
+      "title": "Buscas por 15 pescadores desaparecidos continuam no litoral norte do RS",
+      "summary": "A Marinha do Brasil, com apoio da FAB, mantém buscas por 15 pescadores após o naufrágio da embarcação Alalunga V em área de 6 mil km² próximo a Tramandaí, durante formação de ciclone.",
+      "repertoryTip": "Use para discutir eventos climáticos extremos, vulnerabilidade de trabalhadores da pesca e a atuação de órgãos de defesa civil e Marinha em desastres ambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Desastres Ambientais",
+        "Pescadores",
+        "Defesa Civil"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+      "publishedAt": "2026-12-13T19:37:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T21:51:33.380Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a75a617b3ccd0faf046cf34a",
       "title": "Governo de Israel critica situação humanitária em Gaza",
       "summary": "O ministro das Relações Exteriores de Israel, Yair Lapid, classificou a situação dos palestinos em Gaza como 'tragédia humana' e criticou 'colonos terroristas', mas descartou a criação de um Estado palestino nos próximos anos.",
@@ -763,6 +792,35 @@
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-13T11:21:29.121Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "9fdd1726e73c7fbc972f33d7",
+      "title": "Explosões em fábrica de explosivos na Sérvia deixam 13 mortos e mais de 1,7 mil feridos",
+      "summary": "Série de explosões em fábrica de explosivos nos arredores de Belgrado causa 13 mortes, mais de 1.700 feridos e destruição de casas; governo investiga as causas do incidente.",
+      "repertoryTip": "Aborde como exemplo de acidente industrial, riscos de armazenamento de materiais perigosos e regulação de setores de risco para discussões de segurança e meio ambiente.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Acidente Industrial",
+        "Segurança no Trabalho",
+        "Regulação Industrial",
+        "Europa"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/explosao-fabrica-servia.ghtml",
+      "publishedAt": "2026-12-13T11:11:01.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T21:51:33.380Z",
+      "relevanceScore": 4
     },
     {
       "id": "c8daa01e1348b9836346a267",
@@ -6119,63 +6177,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T15:21:19.972Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "e3ff78bc88a551b76303adbd",
-      "title": "Locais de prova da reaplicação do Enem 2026 são divulgados",
-      "summary": "Os locais de prova dos participantes da reaplicação do Exame Nacional do Ensino Médio (Enem) 2026 foram divulgados e podem ser consultados no cartão de confirmação de inscrição e na página do participante. A reaplicação acontece nos dias 15 e 16 de dezembro.",
-      "repertoryTip": "Cite o Enem como porta de entrada para o ensino superior público e discuta a importância do acesso democrático à universidade como direito social e mecanismo de mobilidade.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Enem",
-        "Acesso ao Ensino Superior",
-        "Política Educacional"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/enem/2026/noticia/2026/12/07/local-de-prova-da-reaplicacao-do-enem-2026-e-divulgado.ghtml",
-      "publishedAt": "2026-12-07T17:39:02.000Z",
-      "publishedDate": "2026-12-07",
-      "curatedAt": "2026-12-13T15:51:51.811Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "28ae4bf8371520554d8dc9b7",
-      "title": "Inteligência artificial resolve problemas em aberto e divide matemáticos",
-      "summary": "Em um ano, modelos da OpenAI e da Anthropic derrubaram conjecturas que resistiam há décadas e puseram em discussão o papel dos pesquisadores humanos na área.",
-      "repertoryTip": "Use como exemplo de impacto da IA na ciência e debates éticos sobre o papel do pesquisador humano em provas de Redação e Filosofia.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Matemática",
-        "Pesquisa Científica"
-      ],
-      "subjects": [
-        "Matemática",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Pesquisa FAPESP",
-      "sourceDomain": "revistapesquisa.fapesp.br",
-      "sourceUrl": "https://revistapesquisa.fapesp.br/inteligencia-artificial-resolve-problemas-em-aberto-e-divide-matematicos/",
-      "publishedAt": "2026-12-07T13:40:43.000Z",
-      "publishedDate": "2026-12-07",
-      "curatedAt": "2026-12-13T11:51:30.618Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 42,
+      "checkedAt": "2026-12-13T21:51:04.992Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 41,
       "checkedAt": "2026-12-13T21:21:08.332Z",
@@ -6346,16 +6359,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 22,
-      "checkedAt": "2026-12-13T11:51:09.731Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T21:21:08.332Z"
+  "updatedAt": "2026-12-13T21:51:04.992Z"
 }
