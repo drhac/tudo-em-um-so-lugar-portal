@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "ab575d35196d342fda12b297",
+      "title": "Ataques com drones agravam onda de violência na Colômbia",
+      "summary": "Seis militares morreram e outros ficaram feridos em ofensivas com explosivos na Colômbia. Ataques também atingiram civis, enquanto o governo promete resposta contundente contra guerrilhas e organizações criminosas.",
+      "repertoryTip": "Cite como exemplo de conflito armado contemporâneo e instabilidade política na América Latina, abordando a violência urbana e a atuação de grupos armados em redações de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Violência na Colômbia",
+        "Conflito Armado",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ataques-com-drones-agravam-onda-de-viol%C3%AAncia-na-col%C3%B4mbia/a-80213457?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-13T17:10:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T17:21:24.667Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f4018151e49e40058b1b8673",
+      "title": "Torcida grita 'Mussolini' em jogo do Campeonato Italiano",
+      "summary": "Coro em estádio de Roma veio após jogador bisneto do ditador fascista italiano marcar um gol em partida do Lazio contra o AS Roma. Nos gramados, ele usa apenas o primeiro nome, Romano.",
+      "repertoryTip": "Use para discutir o neonazismo, o fascismo contemporâneo e a banalização de símbolos autoritários no esporte e na sociedade europeia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Fascismo",
+        "Neonazismo",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/torcida-grita-mussolini-em-jogo-do-campeonato-italiano/a-80213460?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-13T17:01:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T17:21:24.667Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f73186d777b5ab3b79d33a27",
+      "title": "Corrida espacial expõe falhas nas leis que regulam o espaço",
+      "summary": "A expansão de países e empresas no espaço, como a SpaceX que pretende colocar um milhão de satélites em órbita, expõe problemas regulatórios. Há alertas sobre satélites que refletem a luz solar e interferem em observações astronômicas.",
+      "repertoryTip": "Use para discutir a falta de regulação internacional sobre o uso do espaço ultraterrestre e os impactos da tecnologia na ciência e no meio ambiente.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "ambiental"
+      ],
+      "topics": [
+        "Exploração Espacial",
+        "Regulação Internacional",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/corrida-espacial-expoe-falhas-nas-leis-que-regulam-o-espaco.ghtml",
+      "publishedAt": "2026-12-13T16:39:04.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T17:21:24.667Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ec3b7d59b5928c16e792ba88",
       "title": "Corrida espacial expõe falhas nas leis que regulam o espaço",
       "summary": "O aumento de satélites em órbita eleva os riscos de colisões e o acúmulo de lixo espacial. Tratados internacionais possuem poucas regras obrigatórias e quase não preveem sanções, enquanto a União Europeia busca impor limites.",
@@ -5253,6 +5337,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "6c7749b320e2141ae7f10c7e",
+      "title": "Um ano após restrição de redes sociais para menores de 16 anos na Austrália, estudo mostra que maioria dos adolescentes ainda navega nelas",
+      "summary": "Estudo analisa o impacto das restrições às redes sociais implementadas pela Austrália, as primeiras do mundo. Mostra que grandes plataformas de tecnologia não estão fazendo o suficiente para manter crianças longe dos riscos.",
+      "repertoryTip": "Cite em redações sobre proteção de crianças e adolescentes na internet, regulação de big techs e impacto das redes sociais na saúde mental juvenil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "educacao"
+      ],
+      "topics": [
+        "Redes Sociais",
+        "Infância e Adolescência",
+        "Regulação Tecnológica"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas-298592",
+      "publishedAt": "2026-12-08T17:07:06.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T17:21:24.667Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "47263f58c4424f495454bd91",
       "title": "Estudante cearense é aprovado em 1º lugar no vestibular 2027 do ITA após estudar 13 horas por dia",
       "summary": "Felipe Brandão Souto, de 19 anos, conquistou o 1º lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA), divulgado nesta terça-feira (8). O cearense estudava até 13 horas por dia e chegou à colocação mais alta depois de três tentativas.",
@@ -5956,6 +6068,15 @@
   ],
   "syncRuns": [
     {
+      "id": 33,
+      "checkedAt": "2026-12-13T17:21:09.316Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 32,
       "checkedAt": "2026-12-13T16:51:10.561Z",
       "sourcesChecked": 33,
@@ -6125,16 +6246,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 13,
-      "checkedAt": "2026-12-13T07:21:13.036Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T16:51:10.561Z"
+  "updatedAt": "2026-12-13T17:21:09.316Z"
 }
