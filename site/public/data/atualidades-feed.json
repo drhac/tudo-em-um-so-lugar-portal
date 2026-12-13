@@ -1492,6 +1492,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "0eb50f01c5b11d6ba055ddd8",
+      "title": "USP homenageia trajetórias que se destacam na defesa dos direitos humanos e da democracia",
+      "summary": "Concedida pela Comissão de Direitos Humanos da Universidade, honraria premiou pessoas e instituições nas categorias individual e institucional nas edições de 2025 e 2026.",
+      "repertoryTip": "Use como exemplo de defesa da democracia e direitos humanos no âmbito acadêmico brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Democracia",
+        "USP"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/institucional/premio-usp-de-direitos-humanos-reconhece-trajetorias-ligadas-a-luta-pela-democracia-e-a-inclusao-social/",
+      "publishedAt": "2026-12-11T20:04:09.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T11:51:30.618Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "976640a104b48787e6252de4",
       "title": "Ibama rejeita último recurso e encerra licenciamento de termelétrica a gás no DF",
       "summary": "O Ibama barrou o projeto de termelétrica a gás de 1.470 MW previsto para Samambaia, no Distrito Federal, por inviabilidade ambiental e social. Questionamentos sobre impactos no Rio Melchior e ameaça a uma escola rural levaram ao encerramento do licenciamento.",
@@ -3409,6 +3436,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "3ab881fbf1457b79da73760a",
+      "title": "Haiti na corrida para salvar crianças da desnutrição em meio à violência",
+      "summary": "Grupos armados deixaram quase 1,5 milhão de deslocados e 5,9 milhões de pessoas em insegurança alimentar aguda; equipes tratam milhares de menores e gestantes com apoio do Fundo Humanitário para o Haiti.",
+      "repertoryTip": "Use como repertório de crise humanitária, violação de direitos humanos e insegurança alimentar em provas de Geografia e Redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Desnutrição",
+        "Crise Humanitária",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855133",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T11:51:30.618Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cba34af734b4eab79732184c",
       "title": "Fotografias de borboletas e peixes na Amazônia são premiadas pela Royal Society",
       "summary": "Um cientista brasileiro foi premiado pela Royal Society por fotografias que registram a migração de borboletas e a densa concentração de peixes na ilha de Marajó, na Amazônia.",
@@ -3461,6 +3516,62 @@
       "publishedAt": "2026-12-10T11:56:35.000Z",
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T11:21:29.121Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "98550c573074120397f3cbd7",
+      "title": "Pesquisadores defendem regras para compartilhamento dos benefícios do patrimônio genético",
+      "summary": "Antes de escala industrial, é preciso estudar quem ganha e quem perde com rotas biotecnológicas, apoiando o beneficiamento local e a certificação de origem para reconhecer o valor da floresta em pé.",
+      "repertoryTip": "Cite em redações sobre biopirataria, desenvolvimento sustentável e valorização da biodiversidade brasileira.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Patrimônio Genético",
+        "Biotecnologia",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/pesquisadores-defendem-regras-para-compartilhamento-dos-beneficios-do-patrimonio-genetico-298410",
+      "publishedAt": "2026-12-10T11:56:07.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T11:51:30.618Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b70a2959128c8fdec776fd46",
+      "title": "O calor tem CEP: por que alguns bairros apresentam maiores temperaturas do que outros?",
+      "summary": "Bairros nobres apresentam menor temperatura que bairros pobres, tornando o calor um resultado de desigualdade social e não apenas um fenômeno natural.",
+      "repertoryTip": "Cite como exemplo de desigualdade urbana e justiça climática na Redação do ENEM, vinculando meio ambiente e direitos sociais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Desigualdade Urbana",
+        "Ilhas de Calor",
+        "Justiça Climática"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-calor-tem-cep-por-que-alguns-bairros-apresentam-maiores-temperaturas-do-que-outros-298805",
+      "publishedAt": "2026-12-10T11:55:34.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T11:51:30.618Z",
       "relevanceScore": 5
     },
     {
@@ -3830,6 +3941,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "1c9b907cc880c32862b66fca",
+      "title": "Nota máxima em matemática, medalha de prata em Paris e rotina de estudos de 13h por dia: como foi a preparação de jovem que ficou em 1º lugar no ITA",
+      "summary": "Felipe Brandão Souto, de 19 anos, conquistou o 1º lugar no vestibular 2027 do ITA, com rotina de até 13 horas de estudo diárias e medalha de prata em competição internacional de física.",
+      "repertoryTip": "Cite como exemplo de esforço individual, meritocracia e desafios do acesso ao ensino superior público de excelência.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Vestibular",
+        "Ensino Superior",
+        "Estudo"
+      ],
+      "subjects": [
+        "Matemática",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/08/nota-maxima-em-matematica-medalha-de-prata-em-paris-e-rotina-de-estudos-de-13h-por-dia-como-foi-a-preparacao-de-jovem-que-ficou-em-1o-lugar-no-ita.ghtml",
+      "publishedAt": "2026-12-08T17:14:30.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T11:51:30.618Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2078f9048aab06f4c7a8413f",
       "title": "Engenheiro físico da Unicamp viraliza com defesa de doutorado",
       "summary": "Criado em Heliópolis, Gregory Ferreira teve a defesa de doutorado acompanhada por mais de 15 mil pessoas, gerando discussão sobre representação.",
@@ -3855,6 +3993,34 @@
       "publishedAt": "2026-12-08T12:20:20.000Z",
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T10:21:31.882Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "28ae4bf8371520554d8dc9b7",
+      "title": "Inteligência artificial resolve problemas em aberto e divide matemáticos",
+      "summary": "Em um ano, modelos da OpenAI e da Anthropic derrubaram conjecturas que resistiam há décadas e puseram em discussão o papel dos pesquisadores humanos na área.",
+      "repertoryTip": "Use como exemplo de impacto da IA na ciência e debates éticos sobre o papel do pesquisador humano em provas de Redação e Filosofia.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Matemática",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Matemática",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/inteligencia-artificial-resolve-problemas-em-aberto-e-divide-matematicos/",
+      "publishedAt": "2026-12-07T13:40:43.000Z",
+      "publishedDate": "2026-12-07",
+      "curatedAt": "2026-12-13T11:51:30.618Z",
       "relevanceScore": 5
     },
     {
@@ -4343,6 +4509,15 @@
   ],
   "syncRuns": [
     {
+      "id": 22,
+      "checkedAt": "2026-12-13T11:51:09.731Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 21,
       "checkedAt": "2026-12-13T11:21:08.592Z",
       "sourcesChecked": 33,
@@ -4512,16 +4687,7 @@
       "itemsAdded": 11,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 2,
-      "checkedAt": "2026-12-12T17:29:48.761Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 36,
-      "itemsAdded": 15,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T11:21:08.592Z"
+  "updatedAt": "2026-12-13T11:51:09.731Z"
 }
