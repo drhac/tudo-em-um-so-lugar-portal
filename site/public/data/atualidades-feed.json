@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "1c9ea7716056d01ebddd8067",
+      "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
+      "summary": "Recém-formados chineses enfrentam dificuldades para inserção no mercado de trabalho enquanto a economia chinesa passa por desaceleração e transição, desafiando a expectativa de que diplomas garantam emprego.",
+      "repertoryTip": "Use para abordar crises econômicas globais, transição produtiva, desemprego juvenil e os desafios da inserção de jovens no mercado de trabalho em diferentes contextos geopolíticos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Desemprego Juvenil",
+        "Economia da China",
+        "Mercado de Trabalho",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6z74zv2e7e8o",
+      "publishedAt": "2026-12-13T22:22:04.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T22:51:21.085Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e2547d695857680d2551c899",
       "title": "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
       "summary": "A China autorizou sete estabelecimentos brasileiros a exportar carnes bovina, de aves e suína para o mercado asiático. O anúncio foi feito pela Administração-Geral de Aduanas da China (GACC) após auditorias sanitárias remotas em 17 unidades. Os frigoríficos estão distribuídos em cinco estados brasileiros.",
@@ -6150,36 +6179,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T14:51:33.684Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "eb76b33f99e84a8297f0fd1b",
-      "title": "Meninas superdotadas podem passar despercebidas nas escolas por bom comportamento",
-      "summary": "Especialistas apontam que meninas com altas habilidades podem não ser identificadas na escola porque são vistas apenas como alunas dedicadas e bem-comportadas. A superdotação pode permanecer escondida por anos, mesmo com sinais dentro da sala de aula.",
-      "repertoryTip": "Cite como exemplo de desigualdade de gênero na educação e invisibilidade de talentos femininos, abordando inclusão e políticas educacionais na redação.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Superdotação",
-        "Desigualdade de Gênero",
-        "Educação Inclusiva"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Educação",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/globo-reporter/noticia/2026/12/08/por-que-meninas-superdotadas-podem-passar-mais-despercebidas-nas-escolas-educadas-para-serem-mais-comportadas.ghtml",
-      "publishedAt": "2026-12-08T06:00:00.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T15:21:19.972Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 44,
+      "checkedAt": "2026-12-13T22:51:07.081Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 43,
       "checkedAt": "2026-12-13T22:21:02.795Z",
@@ -6350,16 +6361,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 24,
-      "checkedAt": "2026-12-13T12:51:07.548Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T22:21:02.795Z"
+  "updatedAt": "2026-12-13T22:51:07.081Z"
 }
