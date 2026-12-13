@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "a47200d88c7bd1fbeda100d0",
+      "title": "Coreia do Norte coloca bases militares japonesas na mira",
+      "summary": "Pyongyang reage à instalação de mísseis de longo alcance no Japão e anuncia novas coordenadas para suas armas estratégicas. O governo japonês afirma que os armamentos têm finalidade defensiva.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas na Ásia-Pacífico e corrida armamentista regional, abordando segurança nacional e relações internacionais em redações de Geografia e História.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Coreia do Norte",
+        "Japão",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/coreia-do-norte-coloca-bases-militares-japonesas-na-mira/a-80212108?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-13T11:18:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T11:21:29.121Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "656afd18ab226f76bbbb013c",
       "title": "Super El Niño levanta novas perguntas sobre mudanças climáticas",
       "summary": "Cientistas investigam os efeitos do fenômeno El Niño intensificado, descrito como 'gigantesco' e 'turbinado', e suas implicações para as mudanças climáticas globais.",
@@ -673,6 +701,34 @@
       "publishedAt": "2026-12-12T19:47:00.000Z",
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-13T08:21:33.172Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "c59c3d2a78f11bda243b9651",
+      "title": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
+      "summary": "Ethel Caterham, a britânica que detinha o título de pessoa mais velha já registrada no mundo, morreu aos 117 anos e 111 dias. O LongeviQuest, banco de dados das pessoas mais velhas do mundo, anunciou o óbito nesta sexta-feira (11).",
+      "repertoryTip": "Use como dado sobre longevidade global e envelhecimento populacional, conectando a temas de demografia, saúde pública e qualidade de vida na terceira idade.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Longevidade",
+        "Envelhecimento Populacional",
+        "Demografia",
+        "Idade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
+      "publishedAt": "2026-12-12T19:36:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T11:21:29.121Z",
       "relevanceScore": 3
     },
     {
@@ -1776,6 +1832,35 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:51:30.070Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c1496f7cb1cdaea539ef6cfe",
+      "title": "Projeto libera crédito rural para usinas solares de cooperativas",
+      "summary": "A Comissão de Agricultura e Reforma Agrária aprovou projeto que permite o uso do crédito rural por cooperativas de agricultores familiares para construção de pequenas usinas de energia solar. O PL 1.707/2024 também cria programas para incentivar agricultores familiares e assentados da reforma agrária a combinarem cultivo e geração de energia.",
+      "repertoryTip": "Use como exemplo de política pública de incentivo à energia renovável e agricultura familiar, vinculando desenvolvimento sustentável, inclusão social e transição energética no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Energia Solar",
+        "Agricultura Familiar",
+        "Crédito Rural",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-libera-credito-rural-para-usinas-solares-de-cooperativas",
+      "publishedAt": "2026-12-11T18:30:40.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T11:21:29.121Z",
+      "relevanceScore": 5
     },
     {
       "id": "2afecf509a7a9622b058c7df",
@@ -3296,6 +3381,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "059b3b7ba71e5e666adcbeea",
+      "title": "No Dia dos Direitos Humanos, ONU ressalta 'bússola moral' pela justiça e paz",
+      "summary": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais. Vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de pessoas, segundo António Guterres.",
+      "repertoryTip": "Use como repertório sobre direitos humanos, justiça social e igualdade de gênero e racial, citando a ONU como instância internacional de proteção e promoção desses valores.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "ONU",
+        "Igualdade de Gênero",
+        "Justiça Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855134",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T11:21:29.121Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cba34af734b4eab79732184c",
       "title": "Fotografias de borboletas e peixes na Amazônia são premiadas pela Royal Society",
       "summary": "Um cientista brasileiro foi premiado pela Royal Society por fotografias que registram a migração de borboletas e a densa concentração de peixes na ilha de Marajó, na Amazônia.",
@@ -3321,6 +3434,34 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T05:21:21.500Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "490cea60dfa52009150afa5e",
+      "title": "Ancestrais humanos retalharam um elefante gigante 2,6 milhões de anos atrás",
+      "summary": "Sítio arqueológico na Etiópia fornece um retrato inédito do comportamento dos hominídeos antigos. Pesquisadores reuniram diferentes linhas de evidência para reconstruir a cena de retalhamento de um elefante gigante há 2,6 milhões de anos.",
+      "repertoryTip": "Cite em redações sobre evolução humana, origem da espécie e comportamento dos hominídeos, trazendo evidências arqueológicas como repertório científico e histórico.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Evolução Humana",
+        "Arqueologia",
+        "Hominídeos",
+        "Etiópia"
+      ],
+      "subjects": [
+        "História",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/ancestrais-humanos-retalharam-um-elefante-gigante-2-6-milhoes-de-anos-atras-298837",
+      "publishedAt": "2026-12-10T11:56:35.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T11:21:29.121Z",
+      "relevanceScore": 5
     },
     {
       "id": "c4f883dadc9c1490056634dc",
@@ -3659,6 +3800,34 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T08:21:33.172Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "92d2484fd6fb18d2e2e2712b",
+      "title": "O que é 'a criança que se afoga', experimento mental da filosofia contemporânea",
+      "summary": "Experimento mental influente da filosofia contemporânea questiona obrigações morais e o dever de resgate. O cenário coloca uma criança se afogando em lago raso e o dilema de salvar a vida mesmo com prejuízo material pessoal.",
+      "repertoryTip": "Cite como referência filosófica em redações de ENEM e vestibulares sobre ética, responsabilidade moral, solidariedade e dever de resgate, especialmente em temas de direitos humanos e cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Ética",
+        "Filosofia",
+        "Responsabilidade Moral",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/09/o-que-e-a-crianca-que-se-afoga-um-dos-experimentos-mentais-mais-influentes-da-filosofia-contemporanea.ghtml",
+      "publishedAt": "2026-12-09T05:01:08.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T11:21:29.121Z",
+      "relevanceScore": 4
     },
     {
       "id": "2078f9048aab06f4c7a8413f",
@@ -4174,6 +4343,15 @@
   ],
   "syncRuns": [
     {
+      "id": 21,
+      "checkedAt": "2026-12-13T11:21:08.592Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 20,
       "checkedAt": "2026-12-13T10:51:04.194Z",
       "sourcesChecked": 33,
@@ -4343,16 +4521,7 @@
       "itemsAdded": 15,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 1,
-      "checkedAt": "2026-12-12T17:09:13.371Z",
-      "sourcesChecked": 13,
-      "candidatesFound": 24,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T10:51:04.194Z"
+  "updatedAt": "2026-12-13T11:21:08.592Z"
 }
