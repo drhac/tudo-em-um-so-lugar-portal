@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "c8c77e9314e7ebb587f7e12b",
+      "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+      "summary": "O cianeto usado na mineração ilegal de ouro na Terra Indígena Raposa Serra do Sol, em Roraima, cria poças de água altamente letais para humanos e animais, representando um novo desafio ambiental e sanitário para os povos indígenas.",
+      "repertoryTip": "Use como repertório sobre impactos do garimpo ilegal, violação de direitos indígenas e conflitos socioambientais na Amazônia, temas recorrentes em ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Garminpo Ilegal",
+        "Amazônia",
+        "Direitos Indígenas",
+        "Contaminação Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
+      "publishedAt": "2026-12-13T05:21:06.954Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T05:21:21.500Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "996bcfa84362fdf63b771dfa",
       "title": "Brasil ganha plataforma gratuita para restauração com espécies nativas",
       "summary": "Ferramenta 'O que plantar' orienta a escolha de espécies nativas para projetos de restauração ecológica, evitando o uso inadequado de plantas em biomas onde não são adaptadas.",
@@ -281,6 +310,33 @@
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-13T03:21:46.513Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "f90c8bf9117547383e678f35",
+      "title": "Explosão em fábrica de explosivos na Sérvia deixa mortos e feridos",
+      "summary": "Uma explosão de grandes proporções em uma fábrica de explosivos perto de Belgrado, na Sérvia, causou pelo menos 11 mortes e mais de 1,7 mil feridos, segundo o ministro do Interior do país.",
+      "repertoryTip": "Cite como exemplo de acidente industrial e riscos de segurança em zonas urbanas, podendo ser relacionado a geografia econômica e gestão de riscos em redações.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Acidente Industrial",
+        "Segurança no Trabalho",
+        "Sérvia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c94gn6z4gpk2o",
+      "publishedAt": "2026-12-12T21:55:25.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T05:21:21.500Z",
+      "relevanceScore": 3
     },
     {
       "id": "17499f484b1349c8da7b4b6a",
@@ -1241,6 +1297,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "fb96676680c65299b09b2e0a",
+      "title": "Fiocruz e TDR prorrogam acordo de cooperação em doenças tropicais por cinco anos",
+      "summary": "A Fiocruz e o TDR prorrogaram por cinco anos um acordo de cooperação voltado ao estudo e combate de doenças tropicais, reforçando a parceria institucional na área de saúde pública.",
+      "repertoryTip": "Cite como exemplo de cooperação internacional e atuação da Fiocruz no enfrentamento de doenças negligenciadas, relevante para redações sobre saúde pública e ciência brasileira.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Doenças Tropicais",
+        "Cooperação Internacional",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-e-tdr-prorrogam-por-cinco-anos-acordo-de-cooperacao-em-doencas-tropicais",
+      "publishedAt": "2026-12-11T15:17:05.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T05:21:21.500Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "87d020c6618d3a586e4139ef",
       "title": "4 em cada 10 já pensaram em desistir do mestrado, doutorado ou pós-doc",
       "summary": "Pesquisa da Capes mostra que 39,4% de estudantes de mestrado, doutorado e pós-doutorado no Brasil já consideraram abandonar a formação. Dificuldades financeiras, pessoais ou familiares são o principal motivo, citado por 67,6%.",
@@ -1321,6 +1404,33 @@
       "publishedAt": "2026-12-11T13:18:16.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T03:51:34.625Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "abf12f8197009c72ec9991b9",
+      "title": "Agência Pública investiga campanha da imprensa por interesses de fontes na formação de ministérios",
+      "summary": "A Agência Pública denuncia que a imprensa tem feito campanha para adivinhar nomes do próximo ministério, priorizando interesses das fontes em vez do interesse público.",
+      "repertoryTip": "Use como repertório sobre ética jornalística, concentração de poder na mídia e transparência na formação de governos, relevante para redações sobre cidadania e democracia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Ética Jornalística",
+        "Transparência Pública",
+        "Democracia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/e-tempo-de-plantar-noticias/",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T05:21:21.500Z",
       "relevanceScore": 4
     },
     {
@@ -1804,6 +1914,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "cba34af734b4eab79732184c",
+      "title": "Fotografias de borboletas e peixes na Amazônia são premiadas pela Royal Society",
+      "summary": "Um cientista brasileiro foi premiado pela Royal Society por fotografias que registram a migração de borboletas e a densa concentração de peixes na ilha de Marajó, na Amazônia.",
+      "repertoryTip": "Use como exemplo de biodiversidade amazônica e reconhecimento internacional da ciência brasileira, útil em redações sobre meio ambiente e valorização da pesquisa nacional.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Amazônia",
+        "Ciência Brasileira"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/fotografias-de-borboletas-e-peixes-na-amazonia-sao-premiadas-pela-royal-society/",
+      "publishedAt": "2026-12-10T11:57:28.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T05:21:21.500Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1e1ca2f65b10c4eb787085ba",
       "title": "OPAS adverte que risco de dengue persiste apesar da queda de casos",
       "summary": "A OPAS alerta que o risco de dengue persiste apesar da queda de casos e pede preparação diante dos possíveis efeitos do El Niño, que pode favorecer a proliferação do mosquito transmissor.",
@@ -1859,6 +1996,32 @@
       "publishedDate": "2026-12-04",
       "curatedAt": "2026-12-13T04:51:41.021Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "526f185b7a22217adc11f462",
+      "title": "Pesquisadora da Unicamp recebe título de professora emérita por trabalho em biodiversidade marinha",
+      "summary": "Antônia Cecília Amaral recebeu o título de professora emérita da Unicamp por sua trajetória ligada à produção científica, formação de pesquisadores e defesa de ecossistemas marinhos.",
+      "repertoryTip": "Cite como exemplo de valorização da ciência brasileira, pesquisa em biodiversidade e papel das universidades públicas na formação de pesquisadores.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Biodiversidade Marinha",
+        "Universidade Pública",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/03/antonia-cecilia-amaral-recebe-titulo-de-professora-emerita-da-unicamp/",
+      "publishedAt": "2026-12-03T18:44:24.000Z",
+      "publishedDate": "2026-12-03",
+      "curatedAt": "2026-12-13T05:21:21.500Z",
+      "relevanceScore": 4
     },
     {
       "id": "4340870eef4816947d638047",
@@ -1976,6 +2139,15 @@
   ],
   "syncRuns": [
     {
+      "id": 9,
+      "checkedAt": "2026-12-13T05:21:04.049Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 8,
       "checkedAt": "2026-12-13T04:51:15.443Z",
       "sourcesChecked": 32,
@@ -2048,5 +2220,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T04:51:15.443Z"
+  "updatedAt": "2026-12-13T05:21:04.049Z"
 }
