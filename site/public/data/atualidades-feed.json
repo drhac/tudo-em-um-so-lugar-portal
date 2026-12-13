@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "656afd18ab226f76bbbb013c",
+      "title": "Super El Niño levanta novas perguntas sobre mudanças climáticas",
+      "summary": "Cientistas investigam os efeitos do fenômeno El Niño intensificado, descrito como 'gigantesco' e 'turbinado', e suas implicações para as mudanças climáticas globais.",
+      "repertoryTip": "Use como repertório científico sobre eventos climáticos extremos, vulnerabilidade ambiental e a urgência de políticas de adaptação e mitigação climática.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "El Niño",
+        "Mudanças Climáticas",
+        "Eventos Extremos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências da Natureza",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cxp80rydl174o",
+      "publishedAt": "2026-12-13T09:49:10.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T09:51:23.245Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "34d3d0d0b764debb4b3e5695",
+      "title": "Games retratam nazismo e Holocausto para novas gerações",
+      "summary": "Desenvolvedores de videogames usam narrativas sobre caçadores de nazistas e sobreviventes do Holocausto para discutir memória histórica, culpa e responsabilidade com novos públicos.",
+      "repertoryTip": "Útil para redações sobre memória histórica, educação sobre o Holocausto, uso da tecnologia na educação e responsabilidade social da cultura digital.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Memória Histórica",
+        "Holocausto",
+        "Tecnologia e Educação"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-games-retratam-o-nazismo-para-novas-gera%C3%A7%C3%B5es/a-80193147?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-13T09:34:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T09:51:23.245Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c20ebf526bc06a027670e3a9",
       "title": "Cubanos deportados dos EUA para países africanos vivem em limbo legal",
       "summary": "Imigrantes cubanos deportados dos Estados Unidos para países africanos com os quais não possuem vínculos afirmam ter ficado em um limbo, sem saber qual é a sua situação legal nesses países. As expulsões ocorreram sob o programa de deportações para países terceiros.",
@@ -1159,6 +1214,34 @@
       "relevanceScore": 3
     },
     {
+      "id": "3f68af23045c3cf019a98f42",
+      "title": "Senado aprova regulamentação de serviços de streaming com taxa de 3% e cota nacional",
+      "summary": "O Senado aprovou a regulamentação dos serviços de streaming no Brasil. As empresas deverão pagar 3% do faturamento anual para financiar a indústria cinematográfica nacional e reservar 10% do catálogo para produções nacionais, sendo metade para produtoras independentes.",
+      "repertoryTip": "Cite como exemplo de política pública de fomento à cultura nacional e proteção da indústria audiovisual frente às plataformas globais, útil para redações sobre cultura, soberania cultural e economia criativa.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Regulação de Streaming",
+        "Cultura Nacional",
+        "Indústria Cinematográfica"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-regras-para-servicos-de-streaming",
+      "publishedAt": "2026-12-11T20:15:27.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T09:51:23.245Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f0c01f1f35b33fa07cd691aa",
       "title": "UEM forma técnicos em irrigação para fortalecer produção agrícola",
       "summary": "Formação aborda diferentes sistemas de irrigação e prepara estudantes para ampliar a produtividade no campo. O curso técnico visa fortalecer a produção agrícola na região.",
@@ -1238,6 +1321,34 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:09:34.244Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "bdb0b66f8e33d2a28cce6051",
+      "title": "Senado avança em planos de defesa contra o 'novo cangaço'",
+      "summary": "Comissão do Senado aprovou proposta que pode obrigar bancos, transportadoras de valores e presídios a elaborar planos de defesa contra ações criminosas de alta complexidade, condicionando adesão ao Pronasci.",
+      "repertoryTip": "Aplique em discussões sobre segurança pública, violência urbana, papel do Estado e desafios para a cidadania e direitos humanos no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Crime Organizado",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/bancos-e-presidios-podem-ter-de-manter-planos-contra-o-novo-cangaco",
+      "publishedAt": "2026-12-11T20:06:52.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T09:51:23.245Z",
+      "relevanceScore": 4
     },
     {
       "id": "976640a104b48787e6252de4",
@@ -2229,6 +2340,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "31a67f5ad9ac69cc05c20e2d",
+      "title": "Dia Internacional das Montanhas destaca pastores e regeneração de solos",
+      "summary": "A data celebra o papel de pastores na regeneração de solos, manutenção de ciclos da água e enfrentamento da mudança climática, unindo mobilidade e saberes locais.",
+      "repertoryTip": "Use como exemplo de saberes tradicionais, agroecologia e soluções baseadas na natureza para adaptação climática em ecossistemas de montanha.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Montanhas",
+        "Saberes Tradicionais",
+        "Mudança Climática"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855138",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T09:51:23.245Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "68d145d934ba03e6423d2b83",
       "title": "Irã proíbe navegação em Ormuz de navios com escala em Israel",
       "summary": "Autoridade iraniana anuncia proibição por 24 meses de passagem pelo Estreito de Ormuz para navios que façam escala em portos israelenses, a partir de 1º de janeiro.",
@@ -2675,6 +2814,34 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T09:21:31.567Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "1757fce262eed822665fe856",
+      "title": "Projeto une conservação, carbono e terras privadas no Acre",
+      "summary": "Pesquisa no Seringal Guajará, no Acre, combina conservação florestal, créditos de carbono e manejo em terras privadas, buscando aliar preservação ambiental e uso sustentável da terra.",
+      "repertoryTip": "Cite como exemplo de economia florestal, REDD+ e conflitos entre conservação ambiental e propriedade privada na Amazônia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Amazônia",
+        "Créditos de Carbono",
+        "Conservação Florestal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/as-florestas-do-seringal-guajara/",
+      "publishedAt": "2026-12-10T16:40:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T09:51:23.245Z",
+      "relevanceScore": 4
     },
     {
       "id": "437c67d9ac7918e7c6161a3c",
@@ -3638,6 +3805,15 @@
   ],
   "syncRuns": [
     {
+      "id": 18,
+      "checkedAt": "2026-12-13T09:51:04.238Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 17,
       "checkedAt": "2026-12-13T09:21:11.529Z",
       "sourcesChecked": 33,
@@ -3791,5 +3967,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T09:21:11.529Z"
+  "updatedAt": "2026-12-13T09:51:04.238Z"
 }
