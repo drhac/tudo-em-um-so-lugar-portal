@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "208a2983075507d425423d7f",
+      "title": "Inmetro alerta para escolha de brinquedos seguros no Natal",
+      "summary": "Brinquedos sem certificação ou inadequados à idade podem causar acidentes como intoxicação e engasgo. No Brasil, produtos para crianças de até 14 anos precisam ser registrados pelo Inmetro.",
+      "repertoryTip": "Cite como exemplo de proteção ao consumidor, regulação estatal e direitos da criança em redações sobre saúde pública e políticas de proteção social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "segurança do consumidor",
+        "Inmetro",
+        "direitos da criança",
+        "brinquedos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+      "publishedAt": "2026-12-13T12:40:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T12:51:23.607Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "703cea761ddf66df144c4078",
+      "title": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
+      "summary": "De 2023 a 2026, o Fundo para o Desenvolvimento Tecnológico das Telecomunicações destinou R$ 1,43 bilhão a mais de 160 operações de financiamento em áreas como 5G, inteligência artificial, telemedicina e data centers.",
+      "repertoryTip": "Use como repertório de investimento público em ciência, tecnologia e inovação, conectando digitalização e desenvolvimento nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Funttel",
+        "5G",
+        "inovação tecnológica",
+        "telecomunicações"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
+      "publishedAt": "2026-12-13T12:30:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T12:51:23.607Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c3261990f80472f1b18f39e2",
       "title": "Lula embarca para o G20 nos EUA e terá reuniões com Xi Jinping e sindicatos americanos",
       "summary": "O presidente Luiz Inácio Lula da Silva embarca para Miami, nos Estados Unidos, para participar da cúpula do G20, marcada para segunda (14) e terça-feira (15). A previsão é que o presidente inicie a viagem às 10h30. Lula afirmou que terá reuniões com o presidente da China, Xi Jinping, e com representantes de sindicatos americanos durante a visita.",
@@ -2090,6 +2146,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "40c923ca46b71278c5daf96b",
+      "title": "Câmara aprova PEC do ajuste fiscal com limites a despesas públicas e emendas",
+      "summary": "A Câmara dos Deputados aprovou a PEC 26/2026, que estabelece limites para o crescimento das despesas públicas e prevê cortes no custeio administrativo e nas emendas parlamentares. O texto será promulgado após retirada de trechos aprovados pelo Senado.",
+      "repertoryTip": "Cite como exemplo de controle fiscal e responsabilidade orçamentária em redações sobre gestão pública, crise econômica ou papel do Estado na economia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "PEC do ajuste fiscal",
+        "despesas públicas",
+        "emendas parlamentares"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao",
+      "publishedAt": "2026-12-11T17:09:46.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T12:51:23.607Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cd357c0f8c9c3607b2d47c36",
       "title": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado",
       "summary": "A Câmara dos Deputados aprovou a Proposta de Emenda à Constituição do ajuste fiscal em dois turnos, e o texto foi promulgado. A proposta impõe cortes de 30% de despesas caso tenha havido aumento da dívida bruta em relação ao PIB.",
@@ -3944,6 +4027,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "b30fb6e21ceb40731116560a",
+      "title": "Desabamentos de casarões históricos expõem falta de políticas de patrimônio no Rio",
+      "summary": "Desabamentos de casarões históricos no Rio de Janeiro, incluindo a casa do pintor Cândido Portinari, revelam ausência de políticas de financiamento para recuperação do patrimônio arquitetônico.",
+      "repertoryTip": "Cite em redações sobre patrimônio cultural, preservação histórica e responsabilidade do poder público com a memória urbana.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "patrimônio histórico",
+        "arquitetura",
+        "Cândido Portinari",
+        "políticas públicas"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/desabamentos-de-casaroes-historicos-expoem-falta-de-politicas-de-patrimonio-arquitetonico-no-rio-de-janeiro-298710",
+      "publishedAt": "2026-12-09T12:46:07.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T12:51:23.607Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0d0c1af788bf8cd83df4229e",
       "title": "Calor de hoje já condena parte do gelo do planeta e vai elevar nível do mar, dizem relatórios",
       "summary": "Relatórios indicam que o aquecimento global vai superar 1,5 °C e que o tempo acima desse limite definirá perdas de gelo e elevação do nível do mar. O aquecimento atual já condena parte do gelo do planeta.",
@@ -4027,6 +4138,34 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T12:21:28.293Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "13f53dafbba2961dd897afc2",
+      "title": "Alto comissário da ONU defende ouvida a defensores de direitos humanos",
+      "summary": "Volker Türk fez balanço anual na véspera do Dia Mundial dos Direitos Humanos, abordando eleições, protestos, inteligência artificial, armas autônomas e ação climática.",
+      "repertoryTip": "Use como referência internacional sobre direitos humanos, democracia e desafios tecnológicos contemporâneos em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "direitos humanos",
+        "ONU",
+        "democracia",
+        "tecnologia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855130",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T12:51:23.607Z",
+      "relevanceScore": 4
     },
     {
       "id": "6ce9e653bd6055309cae6d1b",
@@ -4710,6 +4849,15 @@
   ],
   "syncRuns": [
     {
+      "id": 24,
+      "checkedAt": "2026-12-13T12:51:07.548Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 23,
       "checkedAt": "2026-12-13T12:21:08.538Z",
       "sourcesChecked": 33,
@@ -4879,16 +5027,7 @@
       "itemsAdded": 10,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 4,
-      "checkedAt": "2026-12-13T02:51:07.420Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T12:21:08.538Z"
+  "updatedAt": "2026-12-13T12:51:07.548Z"
 }
