@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "88a72c4b5714616c37948f92",
+      "title": "Série da Mongabay sobre microplásticos na Amazônia leva prata da ONU",
+      "summary": "Série jornalística da Mongabay Brasil sobre microplásticos na Amazônia recebeu medalha de prata do prêmio de correspondentes da ONU. A reportagem abordou contaminação por microplásticos na região amazônica.",
+      "repertoryTip": "Cite como exemplo de jornalismo ambiental e impacto da poluição plástica na Amazônia, vinculando a direitos da natureza e saúde ambiental.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Microplásticos",
+        "Amazônia",
+        "Poluição Plástica",
+        "Jornalismo Ambiental"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/serie-da-mongabay-sobre-microplasticos-na-amazonia-leva-prata-de-correspondentes-da-onu/",
+      "publishedAt": "2026-12-13T02:21:09.461Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5b1326dcf86ae6174888520d",
+      "title": "Bélgica: premiê de ultradireita renuncia após impasse orçamentário",
+      "summary": "Bart De Wever renunciou ao cargo de primeiro-ministro da Bélgica após racha na coalizão sobre cortes de 10 bilhões de euros até 2029. Discussões sobre plano de austeridade desencadearam protestos e greves nacionais.",
+      "repertoryTip": "Use para ilustrar crises políticas na Europa, tensões entre ultradireita e democracia, e impactos de políticas de austeridade.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Europa",
+        "Ultradireita",
+        "Crise Política",
+        "Austeridade"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/b%C3%A9lgica-premi%C3%AA-de-ultradireita-renuncia-ap%C3%B3s-impasse-no-or%C3%A7amento/a-80210729?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-12T23:06:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7d476ec765584bf9cde2f113",
       "title": "Onças-pintadas do Pantanal são mais sociáveis do que se imaginava",
       "summary": "Estudo no Pantanal norte constatou que onças-pintadas (Panthera onca), tradicionalmente consideradas solitárias, costumam formar duplas e são mais sociáveis do que se imaginava, ampliando o conhecimento sobre a espécie.",
@@ -338,6 +396,92 @@
       "relevanceScore": 4
     },
     {
+      "id": "97e637b1df0d25857e232dd1",
+      "title": "Pão-de-índio preservado por quase 800 anos na Amazônia desafia mitos coloniais",
+      "summary": "Análise de vestígios arqueológicos mostra que povos amazônicos dominavam técnicas de fermentação e estocagem sob o solo no século 13. O achado ilumina debates atuais sobre soberania alimentar e desmatamento.",
+      "repertoryTip": "Use para contestar narrativas coloniais sobre povos indígenas e destacar conhecimento tradicional e soberania alimentar amazônica.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Arqueologia",
+        "Amazônia",
+        "Soberania Alimentar"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/ciencias/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos-coloniais/",
+      "publishedAt": "2026-12-11T20:31:08.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0de5581b81b3eff41e2ed7ad",
+      "title": "Grilagem de terras avança com devastação do Cerrado no Matopiba",
+      "summary": "Pesquisa identificou quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região Matopiba. O avanço da grilagem está associado à devastação do Cerrado.",
+      "repertoryTip": "Use para discutir conflitos fundiários, proteção de biomas e impactos socioambientais do agronegócio no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Cerrado",
+        "Desmatamento",
+        "Grilagem de Terras",
+        "Matopiba"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/noticias/grilagem-de-terras-avanca-junto-com-a-devastacao-do-cerrado-no-matopiba/",
+      "publishedAt": "2026-12-11T20:19:21.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f0c01f1f35b33fa07cd691aa",
+      "title": "UEM forma técnicos em irrigação para fortalecer produção agrícola",
+      "summary": "Formação aborda diferentes sistemas de irrigação e prepara estudantes para ampliar a produtividade no campo. O curso técnico visa fortalecer a produção agrícola na região.",
+      "repertoryTip": "Cite como exemplo de educação técnica profissionalizante e tecnologia aplicada à agricultura no contexto do Paraná.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Educação Técnica",
+        "Irrigação",
+        "Agricultura",
+        "UEM"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-forma-tecnicos-em-irrigacao-para-fortalecer-producao-agricola",
+      "publishedAt": "2026-12-11T20:10:31.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "3c76a62064cbd49cb14ff8eb",
       "title": "TV Brasil vence prêmio FEAC com reportagem sobre violência de gênero",
       "summary": "Programa Caminhos da Reportagem venceu o 26º Prêmio FEAC de Jornalismo na categoria Honorário Nacional, destacando matérias sobre violência de gênero em todo o país.",
@@ -389,6 +533,35 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:09:34.244Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "81b92c558f86eb26ed4b0152",
+      "title": "PEC do ajuste fiscal cria regras mais rígidas para acesso ao BPC",
+      "summary": "A Câmara dos Deputados aprovou proposta que estabelece regras mais rígidas para acesso ao Benefício de Prestação Continuada por idosos e pessoas com deficiência. A PEC será promulgada.",
+      "repertoryTip": "Cite em redações sobre desigualdade social, proteção a grupos vulneráveis e papel do Estado na garantia de renda mínima.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "BPC",
+        "Direitos Humanos",
+        "Ajuste Fiscal",
+        "Pessoas com Deficiência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia",
+      "publishedAt": "2026-12-11T19:45:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 5
     },
     {
       "id": "eaff21e06c9bbbf40d03c6ff",
@@ -501,6 +674,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "f76adeee77e44ae4f13adc4e",
+      "title": "Como evitar o 'Climacídio': luta contra efeitos desiguais das mudanças climáticas",
+      "summary": "A juventude periférica compreende que as mudanças climáticas atingem de maneira desigual diferentes áreas e grupos sociais. A luta é para que o poder público aja antes que o risco se transforme em tragédia.",
+      "repertoryTip": "Cite para discutir racismo ambiental, justiça climática e vulnerabilidade social diante de desastres climáticos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Justiça Climática",
+        "Periferias",
+        "Desigualdade Social"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/como-evitar-o-climacidio-a-luta-para-que-os-efeitos-desiguais-das-mudancas-climaticas-nao-se-transformem-em-tragedia-298806",
+      "publishedAt": "2026-12-11T12:13:39.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c25db1f45a25259d52a6d083",
       "title": "Inflação acelera para 0,36% em novembro com alta de alimentos",
       "summary": "IPCA subiu de 0,14% em outubro para 0,36% em novembro, puxado por Alimentação e bebidas. Tomate registrou maior impacto individual e acumula alta de 172,04% em 2026.",
@@ -583,6 +785,62 @@
       "relevanceScore": 4
     },
     {
+      "id": "8c61d9c67213a7f27096994c",
+      "title": "Fortaleza concentra quase 40% dos aprovados no ITA 2027",
+      "summary": "Fortaleza foi local de prova de 78 dos 200 candidatos aprovados nas duas primeiras fases do vestibular do ITA para 2027, representando 39% do total. A capital cearense também é origem do primeiro colocado da seleção.",
+      "repertoryTip": "Use para discutir descentralização do ensino de excelência, políticas educacionais regionais e meritocracia no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "ITA",
+        "Ensino Superior",
+        "Ceará",
+        "Vestibular"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Geografia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/fortaleza-concentra-quase-40percent-dos-aprovados-no-ita-2027-entenda-por-que-o-ceara-se-destaca.ghtml",
+      "publishedAt": "2026-12-11T07:00:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3512b3b5815a851de29e3ffe",
+      "title": "Moradores de um em cada cinco domicílios do Brasil viajaram em 2025",
+      "summary": "Em 2025, foram registradas 21,5 milhões de viagens realizadas por moradores de domicílios brasileiros, ante 20,6 milhões em 2024. Destinos de sol e praia permaneceram como principal tipo de lazer.",
+      "repertoryTip": "Use para ilustrar dados do IBGE sobre turismo interno, mobilidade e lazer da população brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Turismo",
+        "IBGE",
+        "Mobilidade",
+        "Lazer"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48977-moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025.html",
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "1e1ca2f65b10c4eb787085ba",
       "title": "OPAS adverte que risco de dengue persiste apesar da queda de casos",
       "summary": "A OPAS alerta que o risco de dengue persiste apesar da queda de casos e pede preparação diante dos possíveis efeitos do El Niño, que pode favorecer a proliferação do mosquito transmissor.",
@@ -637,9 +895,75 @@
       "publishedDate": "2026-11-30",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "345a3b710543eae8a742eb52",
+      "title": "OPAS alerta para aumento da resistência a antibióticos nas Américas",
+      "summary": "A OPAS/OMS alertou sobre o aumento da resistência a antibióticos utilizados para tratar infecções graves nas Américas. O cenário exige atenção da saúde pública para o controle de infecções resistentes.",
+      "repertoryTip": "Cite como exemplo de desafio global de saúde pública e ameaça ao SUS, vinculando ao direito à saúde e à necessidade de políticas de controle de medicamentos.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Resistência a Antibióticos",
+        "Saúde Pública",
+        "OPAS/OMS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "OPAS / OMS Brasil",
+      "sourceDomain": "www.paho.org",
+      "sourceUrl": "https://www.paho.org/en/news/18-11-2026-paho-warns-increasing-resistance-antibiotics-used-treat-serious-infections-americas",
+      "publishedAt": "2026-11-18T20:00:14.000Z",
+      "publishedDate": "2026-11-18",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "c354cb00f5872dc063f82549",
+      "title": "OPAS pede intensificação de esforços para interromper surtos de sarampo",
+      "summary": "A OPAS/OMS fez chamado para que países intensifiquem esforços para interromper surtos de sarampo e avancem rumo à sua eliminação nas Américas. A medida visa conter o retorno da doença na região.",
+      "repertoryTip": "Cite como exemplo de desafio de imunização e vigilância epidemiológica, vinculando ao SUS e à importância da vacinação.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Sarampo",
+        "Vacinação",
+        "Epidemiologia",
+        "OPAS/OMS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "OPAS / OMS Brasil",
+      "sourceDomain": "www.paho.org",
+      "sourceUrl": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+      "publishedAt": "2026-11-17T15:47:24.000Z",
+      "publishedDate": "2026-11-17",
+      "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 3,
+      "checkedAt": "2026-12-13T02:21:05.309Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 36,
+      "itemsAdded": 11,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 2,
       "checkedAt": "2026-12-12T17:29:48.761Z",
@@ -659,5 +983,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-12T17:29:48.761Z"
+  "updatedAt": "2026-12-13T02:21:05.309Z"
 }
