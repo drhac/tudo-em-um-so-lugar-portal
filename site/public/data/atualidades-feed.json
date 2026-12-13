@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "e2547d695857680d2551c899",
+      "title": "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
+      "summary": "A China autorizou sete estabelecimentos brasileiros a exportar carnes bovina, de aves e suína para o mercado asiático. O anúncio foi feito pela Administração-Geral de Aduanas da China (GACC) após auditorias sanitárias remotas em 17 unidades. Os frigoríficos estão distribuídos em cinco estados brasileiros.",
+      "repertoryTip": "Cite como exemplo de agronegócio brasileiro e relações comerciais internacionais, abordando a dependência de mercados externos e a balança comercial do Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Agronegócio",
+        "Comércio Exterior",
+        "China",
+        "Segurança Alimentar"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+      "publishedAt": "2026-12-13T20:44:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T20:51:26.703Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e5aabf7f1c6bb187774d3197",
+      "title": "Força Nacional do SUS amplia assistência a atingidos por queimadas no Pará",
+      "summary": "Mais 34 profissionais da Força Nacional do SUS reforçam o atendimento a populações afetadas por queimadas e estiagem em Santarém, no oeste do Pará. O efetivo totaliza 44 pessoas, incluindo equipes que atuam em territórios indígenas e áreas remotas. Os profissionais têm experiência no atendimento a comunidades tradicionais.",
+      "repertoryTip": "Use para discutir mudanças climáticas, eventos extremos e o papel do SUS na proteção de populações vulneráveis e comunidades tradicionais.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Queimadas",
+        "SUS",
+        "Estiagem",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+      "publishedAt": "2026-12-13T20:25:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T20:51:26.703Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "00c0b20b8ef55e06fe442c33",
       "title": "Trump se encontra com novo premiê de Israel na Flórida; Irã e Gaza na pauta",
       "summary": "O presidente dos EUA, Donald Trump, receberá o novo primeiro-ministro de Israel, Gadi Eisenkot, para discutir a situação no Irã, a guerra em Gaza e outros assuntos bilaterais.",
@@ -6113,66 +6170,18 @@
       "publishedDate": "2026-12-03",
       "curatedAt": "2026-12-13T05:21:21.500Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "5ffb27a666ce0e9842712d2d",
-      "title": "Livro resgata a história dos sistemas de bibliotecas e de arquivos da Universidade",
-      "summary": "Obra recupera a atuação de Ataliba Teixeira de Castilho na criação dos sistemas de bibliotecas e arquivos da Unicamp. Aborda a relação entre acesso à informação e democracia.",
-      "repertoryTip": "Use como repertório sobre democratização do acesso à informação, papel da universidade pública e patrimônio cultural e intelectual institucional.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Acesso à Informação",
-        "Bibliotecas",
-        "Democracia",
-        "Universidade Pública"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da Unicamp",
-      "sourceDomain": "jornal.unicamp.br",
-      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/03/livro-resgata-a-historia-dos-sistemas-de-bibliotecas-e-de-arquivos-da-universidade/",
-      "publishedAt": "2026-12-03T18:32:41.000Z",
-      "publishedDate": "2026-12-03",
-      "curatedAt": "2026-12-13T05:51:30.435Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "37b846d5de50c74be7774aad",
-      "title": "Dalila Luiz é a primeira indígena cotista a defender doutorado na Faculdade de Educação da Unicamp",
-      "summary": "A professora Dalila Luiz tornou-se a primeira indígena cotista a defender doutorado na Faculdade de Educação da Unicamp, investigando o lugar da língua materna do povo Terena em escolas de três aldeias de Mato Grosso do Sul.",
-      "repertoryTip": "Use como repertório sobre políticas de cotas, educação indígena e valorização de línguas maternas no contexto escolar brasileiro.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Educação Indígena",
-        "Cotas",
-        "Unicamp",
-        "Língua Materna"
-      ],
-      "subjects": [
-        "Educação",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da Unicamp",
-      "sourceDomain": "jornal.unicamp.br",
-      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/03/dalila-luiz-e-a-primeira-indigena-cotista-defender-doutorado-na-faculdade-de-educacao/",
-      "publishedAt": "2026-12-03T15:25:14.000Z",
-      "publishedDate": "2026-12-03",
-      "curatedAt": "2026-12-13T06:21:36.460Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 40,
+      "checkedAt": "2026-12-13T20:51:08.037Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 39,
       "checkedAt": "2026-12-13T20:21:06.955Z",
@@ -6343,16 +6352,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 20,
-      "checkedAt": "2026-12-13T10:51:04.194Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T20:21:06.955Z"
+  "updatedAt": "2026-12-13T20:51:08.037Z"
 }
