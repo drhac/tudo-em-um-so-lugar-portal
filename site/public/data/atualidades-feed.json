@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "3cb1ff817a8013c4c6dede5d",
+      "title": "Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'",
+      "summary": "O governo dos Estados Unidos publicou nas redes sociais uma mensagem direcionada a imigrantes em situação irregular, usando uma montagem de Natal com referências ao Papai Noel e ao Serviço de Imigração e Alfândega (ICE). A publicação chama os imigrantes de \"ilegais\" e incentiva a entrarem na lista dos comportados do Papai Noel.",
+      "repertoryTip": "Cite como exemplo de políticas migratórias restritivas e uso de simbolismos políticos para criminalizar a imigração, abordando direitos humanos e geopolítica contemporânea.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Imigração",
+        "Direitos Humanos",
+        "Política Migratória dos EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/governo-dos-eua-ameaca-prender-imigrantes-no-natal-com-imagem-de-papai-noel-do-ice.ghtml",
+      "publishedAt": "2026-12-13T17:26:38.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T17:51:17.359Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ab575d35196d342fda12b297",
       "title": "Ataques com drones agravam onda de violência na Colômbia",
       "summary": "Seis militares morreram e outros ficaram feridos em ofensivas com explosivos na Colômbia. Ataques também atingiram civis, enquanto o governo promete resposta contundente contra guerrilhas e organizações criminosas.",
@@ -27,6 +55,33 @@
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-13T17:21:24.667Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "3688d369331aa0970a948d8c",
+      "title": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
+      "summary": "Em tributo à cantora Alaíde Costa, que completou 91 anos, o programa Recordar TV apresenta o encontro da artista com Maurício Tapajós e Hermínio Bello de Carvalho. O especial Água Viva mescla entrevista e performance com imagens raras gravadas pela extinta TVE do Rio em 1981.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e valorização da música popular brasileira, conectando memória histórica e identidade nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Música Popular Brasileira",
+        "Patrimônio Cultural",
+        "Memória Histórica"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+      "publishedAt": "2026-12-13T17:05:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T17:51:17.359Z",
+      "relevanceScore": 3
     },
     {
       "id": "f4018151e49e40058b1b8673",
@@ -82,6 +137,35 @@
       "publishedAt": "2026-12-13T16:39:04.000Z",
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-13T17:21:24.667Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6a6ba370cb79767adb4f8ea5",
+      "title": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+      "summary": "O Rio de Janeiro recebeu dois prêmios internacionais do World Travel Awards, conhecido como o \"Oscar do Turismo\". A cidade venceu na categoria de principal destino de praia da América do Sul, reconhecida por sua orla icônica, como Copacabana.",
+      "repertoryTip": "Utilize para discutir turismo como vetor de desenvolvimento econômico, sustentabilidade urbana e projeção internacional do Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "ambiental"
+      ],
+      "topics": [
+        "Turismo",
+        "Rio de Janeiro",
+        "Economia",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+      "publishedAt": "2026-12-13T16:28:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T17:51:17.359Z",
       "relevanceScore": 4
     },
     {
@@ -5337,6 +5421,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "ed68f533c04ec8bffd1e3dea",
+      "title": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
+      "summary": "Um novo catálogo de ondas gravitacionais está ajudando os astrônomos a compreender como buracos negros cósmicos invisíveis nascem e crescem, ampliando o conhecimento sobre a formação do Universo.",
+      "repertoryTip": "Use como exemplo de avanço científico e tecnológico na astronomia, discutindo o papel da ciência na compreensão da existência e o investimento em pesquisa básica.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Astronomia",
+        "Ondas Gravitacionais",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Física",
+        "Ciências da Natureza",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo-298427",
+      "publishedAt": "2026-12-08T17:07:25.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T17:51:17.359Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "6c7749b320e2141ae7f10c7e",
       "title": "Um ano após restrição de redes sociais para menores de 16 anos na Austrália, estudo mostra que maioria dos adolescentes ainda navega nelas",
       "summary": "Estudo analisa o impacto das restrições às redes sociais implementadas pela Austrália, as primeiras do mundo. Mostra que grandes plataformas de tecnologia não estão fazendo o suficiente para manter crianças longe dos riscos.",
@@ -6068,6 +6179,15 @@
   ],
   "syncRuns": [
     {
+      "id": 34,
+      "checkedAt": "2026-12-13T17:51:04.409Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 33,
       "checkedAt": "2026-12-13T17:21:09.316Z",
       "sourcesChecked": 32,
@@ -6237,16 +6357,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 14,
-      "checkedAt": "2026-12-13T07:51:07.241Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T17:21:09.316Z"
+  "updatedAt": "2026-12-13T17:51:04.409Z"
 }
