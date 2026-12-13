@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "00bc4bb3a85ce93577470220",
+      "title": "Menos carne bovina, mais frango: preços devem mudar prato dos brasileiros em 2027",
+      "summary": "Segundo relatório da Consultoria Agro do Itaú BBA, cada brasileiro deve consumir, em média, 31,4 quilos de carne bovina em 2026, contra 32,2 quilos em 2025, com projeção de queda para 2027.",
+      "repertoryTip": "Cite como exemplo de consumo alimentar, economia de preços relativos e segurança alimentar em redações sobre economia, nutrição e hábitos da população.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Consumo de Alimentos",
+        "Economia",
+        "Pecuária",
+        "Preços"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T08:51:27.896Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a5ee919b1669e307e568dbb6",
       "title": "Busca por terras raras avança em Minas Gerais sob riscos de contaminação",
       "summary": "Projetos de mineração de terras raras avançam em Minas Gerais impulsionados pela transição energética global, trazendo riscos ambientais. Um dos projetos, Caldeira, da mineradora australiana Meteoric Resources, fica próximo a uma mina de urânio desativada em Caldas.",
@@ -1011,6 +1040,35 @@
       "publishedAt": "2026-12-11T20:31:08.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1b43e9c0fc5599518a539d18",
+      "title": "Debatedores na CDH: consumo de pornografia é problema de saúde pública",
+      "summary": "Pesquisas apontam que o consumo de pornografia começa cada vez mais precocemente, facilitado por plataformas digitais, com impactos individuais e sociais discutidos em audiência pública do Senado.",
+      "repertoryTip": "Use como exemplo de debate sobre saúde mental, infância e regulação de plataformas digitais em redações sobre tecnologia e sociedade.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Plataformas Digitais",
+        "Infância",
+        "Senado"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/debatedores-na-cdh-consumo-de-pornografia-e-problema-de-saude-publica",
+      "publishedAt": "2026-12-11T20:28:45.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T08:51:27.896Z",
       "relevanceScore": 4
     },
     {
@@ -2335,6 +2393,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "59bb7ec7cdd0d8d17f338121",
+      "title": "Mais de 30% dos cursos de Direito no Brasil têm notas insatisfatórias no Enade 2025",
+      "summary": "Uma de cada três graduações em Direito no Brasil tirou nota insatisfatória no Conceito Enade 2025, divulgado pelo Inep. Foram 445 cursos com avaliações ruins, nos quais se formaram cerca de 19 mil alunos no ano passado.",
+      "repertoryTip": "Use como dado concreto sobre qualidade do ensino superior e formação jurídica no Brasil em redações sobre educação, desigualdade de acesso à justiça ou valorização do ensino público.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Superior",
+        "Enade",
+        "Direito",
+        "Qualidade do Ensino"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/10/conceito-enade-cursos-de-direito-tem-notas-insatisfatorias-veja-lista.ghtml",
+      "publishedAt": "2026-12-10T20:04:51.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T08:51:27.896Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7342aecddb63950c0d049f9a",
       "title": "Ajuste fiscal no Congresso: custo não deve ser da população mais vulnerável, diz professor",
       "summary": "O professor da UFRJ Euzébio Jorge de Sousa defende que o ajuste fiscal no Congresso não recaia sobre a população mais vulnerável, propondo tributação das big techs e taxação de mais ricos.",
@@ -2444,6 +2530,34 @@
       "publishedAt": "2026-12-10T18:53:22.000Z",
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T04:21:27.876Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "05f8238edb8b46f2a30d6bc8",
+      "title": "Governo reconhece mosaico de áreas protegidas na Chapada dos Veadeiros",
+      "summary": "O Mosaico Veadeiros-Paranã abrange 51 unidades de conservação e mais de 1 milhão de hectares no Cerrado em Goiás, segundo reconhecimento governamental.",
+      "repertoryTip": "Cite como exemplo de política de conservação de biomas e proteção ambiental em redações sobre Cerrado, mudanças climáticas e desenvolvimento sustentável.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Cerrado",
+        "Unidades de Conservação",
+        "Meio Ambiente",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/governo-reconhece-mosaico-de-areas-protegidas-na-chapada-dos-veadeiros/",
+      "publishedAt": "2026-12-10T17:34:05.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T08:51:27.896Z",
       "relevanceScore": 5
     },
     {
@@ -2668,6 +2782,34 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T05:51:30.435Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "3dc708423c7911fc1a4089d4",
+      "title": "Cotas dão nova cara à diplomacia, mas 9 em 10 chefes do Itamaraty ainda são brancos",
+      "summary": "O Ministério das Relações Exteriores recebe indígenas e negros na turma mais diversa da história, mas 91% dos Ministros de Primeira-classe ainda são brancos, segundo a Agência Pública.",
+      "repertoryTip": "Use como repertório sobre desigualdade racial, cotas e representatividade em instituições estatais em redações sobre racismo estrutural e democracia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cotas Raciais",
+        "Diplomacia",
+        "Desigualdade Racial",
+        "Itamaraty"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/cotas-dao-nova-cara-a-diplomacia-mas-9-em-10-chefes-do-itamaraty-ainda-sao-brancos/",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T08:51:27.896Z",
+      "relevanceScore": 5
     },
     {
       "id": "1e1ca2f65b10c4eb787085ba",
@@ -3205,6 +3347,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "98fc538edd1f8cba8117dbb2",
+      "title": "Desmatamento afeta acesso a plantas medicinais em Moçambique",
+      "summary": "O rápido crescimento habitacional em Maputo substitui espécies de plantas medicinais locais, tornando remédios tradicionais mais difíceis de encontrar, segundo comerciantes ouvidos pela Mongabay Brasil.",
+      "repertoryTip": "Use como exemplo internacional de como degradação ambiental impacta diretamente a saúde pública e comunidades locais em redações sobre meio ambiente e saúde.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Desmatamento",
+        "Plantas Medicinais",
+        "Saúde Pública",
+        "Moçambique"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/11/remedios-mais-distantes-quando-o-desmatamento-afeta-a-saude-em-mocambique/",
+      "publishedAt": "2026-11-25T17:45:56.000Z",
+      "publishedDate": "2026-11-25",
+      "curatedAt": "2026-12-13T08:51:27.896Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "345a3b710543eae8a742eb52",
       "title": "OPAS alerta para aumento da resistência a antibióticos nas Américas",
       "summary": "A OPAS/OMS alertou sobre o aumento da resistência a antibióticos utilizados para tratar infecções graves nas Américas. O cenário exige atenção da saúde pública para o controle de infecções resistentes.",
@@ -3292,6 +3463,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 16,
+      "checkedAt": "2026-12-13T08:51:07.494Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 15,
       "checkedAt": "2026-12-13T08:21:10.839Z",
@@ -3428,5 +3608,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T08:21:10.839Z"
+  "updatedAt": "2026-12-13T08:51:07.494Z"
 }
