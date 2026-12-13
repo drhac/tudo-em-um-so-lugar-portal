@@ -27,6 +27,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "bf424139d540989fed89517b",
+      "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
+      "summary": "Após perder o controle do Congresso nas últimas eleições, Trump recebe líderes das principais economias mundiais em Miami. O encontro deve resultar em poucos acordos comerciais.",
+      "repertoryTip": "Use como exemplo de geopolítica dos Estados Unidos, papel do G20 e instabilidade política interna afetando a liderança internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "G20",
+        "Estados Unidos",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/enfraquecido-trump-abre-c%C3%BApula-do-g20-em-busca-de-holofotes/a-80214163?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-13T22:26:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T23:51:25.194Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1c9ea7716056d01ebddd8067",
       "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
       "summary": "Recém-formados chineses enfrentam dificuldades para inserção no mercado de trabalho enquanto a economia chinesa passa por desaceleração e transição, desafiando a expectativa de que diplomas garantam emprego.",
@@ -6149,37 +6177,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T14:21:35.646Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "2078f9048aab06f4c7a8413f",
-      "title": "Engenheiro físico da Unicamp viraliza com defesa de doutorado",
-      "summary": "Criado em Heliópolis, Gregory Ferreira teve a defesa de doutorado acompanhada por mais de 15 mil pessoas, gerando discussão sobre representação.",
-      "repertoryTip": "Cite como exemplo de inclusão social e democratização do acesso à ciência e ao ensino superior, destacando a representatividade de periféricos na academia.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Inclusão Social",
-        "Pesquisa Científica",
-        "Representatividade"
-      ],
-      "subjects": [
-        "Física",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Pesquisa FAPESP",
-      "sourceDomain": "revistapesquisa.fapesp.br",
-      "sourceUrl": "https://revistapesquisa.fapesp.br/e-uma-questao-de-representacao-diz-gregory-ferreira-apos-viralizar-com-convite-de-defesa-de-seu-doutorado/",
-      "publishedAt": "2026-12-08T12:20:20.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T10:21:31.882Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 46,
+      "checkedAt": "2026-12-13T23:51:09.468Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 45,
       "checkedAt": "2026-12-13T23:21:04.078Z",
@@ -6350,16 +6359,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 26,
-      "checkedAt": "2026-12-13T13:51:07.759Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T23:21:04.078Z"
+  "updatedAt": "2026-12-13T23:51:09.468Z"
 }
