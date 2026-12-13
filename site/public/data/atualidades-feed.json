@@ -787,6 +787,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "045658a0991a30929daf2d2d",
+      "title": "Senado homenageia auditores independentes pelos 55 anos do Ibracon",
+      "summary": "O Senado realizou sessão especial para comemorar os 55 anos do Instituto de Auditoria Independente do Brasil (Ibracon), fundado em 1971. A entidade representa profissionais contábeis e atua junto a órgãos reguladores do país.",
+      "repertoryTip": "Cite como marco institucional de transparência e controle em redações sobre governança, combate à corrupção e responsabilidade fiscal.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Controle Externo",
+        "Transparência Pública",
+        "Instituições"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/sessao-especial-requerida-por-izalci-homenageia-auditores-independentes",
+      "publishedAt": "2026-12-11T20:49:23.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T07:51:31.783Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "688a06be5021c883bb35e8ee",
       "title": "Congresso promulga a Emenda 143/2026, do ajuste fiscal",
       "summary": "O Congresso Nacional se reuniu para promulgar a Emenda Constitucional 143/2026, relacionada ao ajuste fiscal, marcando um marco legislativo na política econômica do país.",
@@ -1266,6 +1293,33 @@
       "publishedAt": "2026-12-11T18:51:00.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T03:21:46.513Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "fcc9c3ebfadc8dfc85db988e",
+      "title": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
+      "summary": "Medida Provisória altera a destinação de recursos das loterias, ampliando repasses ao esporte e destinando parte da arrecadação à Embratur. A parcela para prêmios e Imposto de Renda sobre premiações cai de 43,79% para 41,68%.",
+      "repertoryTip": "Use como exemplo de política pública de fomento ao turismo e ao esporte em redações sobre economia, cultura e desenvolvimento nacional.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Política Pública",
+        "Turismo",
+        "Esporte"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur",
+      "publishedAt": "2026-12-11T18:49:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T07:51:31.783Z",
       "relevanceScore": 3
     },
     {
@@ -2056,6 +2110,88 @@
       "relevanceScore": 4
     },
     {
+      "id": "e55e3a479d85c531bbceb201",
+      "title": "Matemáticos debatem impacto da IA e risco de extinção da profissão",
+      "summary": "O avanço rápido da inteligência artificial na matemática deixa a comunidade global apreensiva. O medalhista Fields Hugo Duminil-Copin expressou incertezas sobre o futuro da área diante das novas tecnologias.",
+      "repertoryTip": "Cite como debate contemporâneo sobre tecnologia, trabalho e futuro da educação em redações sobre IA, mercado de trabalho e ciência.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Matemática",
+        "Tecnologia e Trabalho"
+      ],
+      "subjects": [
+        "Matemática",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/11/matematicos-em-choque-ia-vai-leva-los-a-extincao.ghtml",
+      "publishedAt": "2026-12-11T07:00:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T07:51:31.783Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d6eb824a54cb99b935b8e2b5",
+      "title": "Jiboia-do-Ribeira mobiliza pesquisadores contra ameaça do tráfico de animais",
+      "summary": "Academia e representantes do poder público se unem para prevenir o tráfico da Jiboia-do-Ribeira, espécie endêmica do sul de São Paulo que pode despertar interesse de traficantes de animais silvestres.",
+      "repertoryTip": "Use como exemplo de conservação da biodiversidade e combate ao tráfico de fauna em redações sobre meio ambiente e biomas brasileiros.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Tráfico de Animais",
+        "Espécies Endêmicas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/jiboia-do-ribeira-mobiliza-pesquisadores-contra-ameaca-do-trafico/",
+      "publishedAt": "2026-12-10T22:48:03.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T07:51:31.783Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "fba3309b091faf23921e70b9",
+      "title": "Fiocruz sedia Conferência Internacional sobre Química Integrativa, Biologia e Medicina Translacional em Pernambuco",
+      "summary": "A Fiocruz Pernambuco sedia, de 15 a 18 de março de 2027, a Conferência Internacional sobre Química Integrativa, Biologia e Medicina Translacional (ICBTM). O evento promove colaboração científica interdisciplinar e estimula descobertas na área da saúde.",
+      "repertoryTip": "Use como exemplo de investimento em pesquisa científica e biotecnologia no Nordeste em redações sobre saúde pública, ciência e desenvolvimento regional.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Pesquisa Científica",
+        "Fiocruz",
+        "Medicina Translacional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-vai-sediar-conferencia-internacional-sobre-quimica-integrativa-biologia-e-medicina",
+      "publishedAt": "2026-12-10T20:05:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T07:51:31.783Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7342aecddb63950c0d049f9a",
       "title": "Ajuste fiscal no Congresso: custo não deve ser da população mais vulnerável, diz professor",
       "summary": "O professor da UFRJ Euzébio Jorge de Sousa defende que o ajuste fiscal no Congresso não recaia sobre a população mais vulnerável, propondo tributação das big techs e taxação de mais ricos.",
@@ -2502,6 +2638,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "5eedcdb360eab60d017db0ce",
+      "title": "Produção industrial recua em 9 dos 15 locais pesquisados pelo IBGE em outubro",
+      "summary": "A produção industrial apresentou taxas negativas em 9 dos 15 locais pesquisados pelo IBGE em outubro, na comparação com setembro. O Ceará registrou a queda mais intensa entre os estados analisados.",
+      "repertoryTip": "Cite como dado empírico de retração industrial regional em redações sobre desenvolvimento econômico, desindustrialização ou políticas de incentivo à produção nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Produção Industrial",
+        "IBGE",
+        "Desenvolvimento Regional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T07:51:31.783Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "52ff8877aee35a9e3d555dd2",
       "title": "Unicamp lança atlas escolar sobre território, história e cultura Guarani-Mbya",
       "summary": "Obra fruto de 13 anos de extensão da Unicamp no litoral paulista supre falta de materiais didáticos e fortalece a educação indígena Guarani-Mbya na aldeia Ribeirão Silveira.",
@@ -2785,6 +2948,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "bfa7e804b93b5812b327a679",
+      "title": "Angola pretende reduzir o uso de plástico no país até 2028",
+      "summary": "Angola recolhe apenas 24,8% dos cerca de 8,3 milhões de toneladas de resíduos sólidos urbanos que produz anualmente. Os plásticos representam 17% dos resíduos e a reciclagem não chega a 10% do total produzido.",
+      "repertoryTip": "Cite como caso internacional de gestão de resíduos e poluição plástica em redações sobre meio ambiente, sustentabilidade e consumo consciente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Poluição Plástica",
+        "Resíduos Sólidos",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/11/como-angola-pretende-reduzir-o-uso-de-plastico-no-pais-ate-2028/",
+      "publishedAt": "2026-11-27T07:00:03.000Z",
+      "publishedDate": "2026-11-27",
+      "curatedAt": "2026-12-13T07:51:31.783Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "345a3b710543eae8a742eb52",
       "title": "OPAS alerta para aumento da resistência a antibióticos nas Américas",
       "summary": "A OPAS/OMS alertou sobre o aumento da resistência a antibióticos utilizados para tratar infecções graves nas Américas. O cenário exige atenção da saúde pública para o controle de infecções resistentes.",
@@ -2872,6 +3062,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 14,
+      "checkedAt": "2026-12-13T07:51:07.241Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 13,
       "checkedAt": "2026-12-13T07:21:13.036Z",
@@ -2990,5 +3189,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T07:21:13.036Z"
+  "updatedAt": "2026-12-13T07:51:07.241Z"
 }
