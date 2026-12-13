@@ -57,6 +57,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "21a33ce4cff522e6cfba8a85",
+      "title": "Presidente de Cuba afirma que partido unido é invencível",
+      "summary": "O presidente de Cuba, Miguel Díaz-Canel, declarou que, enquanto o partido estiver unido, nenhuma força no mundo será capaz de derrotá-lo. A declaração ocorre em meio a notícias sobre pressão do governo dos EUA sobre a liderança cubana.",
+      "repertoryTip": "Use como repertório de geopolítica, soberania nacional, relações internacionais e tensões entre Cuba e Estados Unidos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Cuba",
+        "Geopolítica",
+        "Relações Internacionais",
+        "Soberania"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/presidente-de-cuba-diz-que-enquanto-partido-estiver-unido-nenhuma-forca-no-mundo-sera-capaz-de-derrota-lo.ghtml",
+      "publishedAt": "2026-12-13T17:25:22.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T18:51:22.790Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ab575d35196d342fda12b297",
       "title": "Ataques com drones agravam onda de violência na Colômbia",
       "summary": "Seis militares morreram e outros ficaram feridos em ofensivas com explosivos na Colômbia. Ataques também atingiram civis, enquanto o governo promete resposta contundente contra guerrilhas e organizações criminosas.",
@@ -5506,6 +5535,31 @@
       "relevanceScore": 3
     },
     {
+      "id": "5f53e1c0e0a7ad9038d5b850",
+      "title": "Evento na UEL debate Ciência e Educação Matemática",
+      "summary": "O Programa de Pós-Graduação da UEL promoveu encontro reunindo estudantes, egressos e docentes para debater Ciência e Educação Matemática, estimulando a troca de experiências acadêmicas.",
+      "repertoryTip": "Cite como exemplo de valorização do ensino de ciências e matemática, relevante para discussões sobre educação básica e formação de professores no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Educação Matemática",
+        "Ensino de Ciências",
+        "Universidade Pública"
+      ],
+      "subjects": [
+        "Matemática",
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/pos-graduacao/2026/12/08/evento-reune-estudantes-egressos-e-docentes-para-debater-ciencia-e-educacao-matematica/",
+      "publishedAt": "2026-12-08T17:31:27.000Z",
+      "publishedDate": "2026-12-08",
+      "curatedAt": "2026-12-13T18:51:22.790Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "1c9b907cc880c32862b66fca",
       "title": "Nota máxima em matemática, medalha de prata em Paris e rotina de estudos de 13h por dia: como foi a preparação de jovem que ficou em 1º lugar no ITA",
       "summary": "Felipe Brandão Souto, de 19 anos, conquistou o 1º lugar no vestibular 2027 do ITA, com rotina de até 13 horas de estudo diárias e medalha de prata em competição internacional de física.",
@@ -6114,67 +6168,18 @@
       "publishedDate": "2026-11-27",
       "curatedAt": "2026-12-13T07:51:31.783Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "2df58f0884326e4f8431f536",
-      "title": "Fruto da juçara redesenha economia e conservação da palmeira na Mata Atlântica",
-      "summary": "A palmeira juçara (Euterpe edulis), prima do açaí amazônico, não rebrota após o corte, diferentemente da espécie amazônica. Seu fruto está redesenhando a economia e a conservação da espécie na Mata Atlântica, ameaçada pelo extrativismo.",
-      "repertoryTip": "Repertório excelente para redações sobre biomas, desenvolvimento sustentável e conservação da Mata Atlântica, contrastando modelos extrativos e de conservação.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Mata Atlântica",
-        "Juçara",
-        "Conservação Ambiental",
-        "Economia Sustentável"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/11/fruto-da-jucara-redesenha-economia-e-conservacao-da-palmeira-na-mata-atlantica/",
-      "publishedAt": "2026-11-26T08:02:59.000Z",
-      "publishedDate": "2026-11-26",
-      "curatedAt": "2026-12-13T08:21:33.172Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "98fc538edd1f8cba8117dbb2",
-      "title": "Desmatamento afeta acesso a plantas medicinais em Moçambique",
-      "summary": "O rápido crescimento habitacional em Maputo substitui espécies de plantas medicinais locais, tornando remédios tradicionais mais difíceis de encontrar, segundo comerciantes ouvidos pela Mongabay Brasil.",
-      "repertoryTip": "Use como exemplo internacional de como degradação ambiental impacta diretamente a saúde pública e comunidades locais em redações sobre meio ambiente e saúde.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "saude",
-        "geografico"
-      ],
-      "topics": [
-        "Desmatamento",
-        "Plantas Medicinais",
-        "Saúde Pública",
-        "Moçambique"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/11/remedios-mais-distantes-quando-o-desmatamento-afeta-a-saude-em-mocambique/",
-      "publishedAt": "2026-11-25T17:45:56.000Z",
-      "publishedDate": "2026-11-25",
-      "curatedAt": "2026-12-13T08:51:27.896Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 36,
+      "checkedAt": "2026-12-13T18:51:06.991Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 35,
       "checkedAt": "2026-12-13T18:21:16.256Z",
@@ -6345,16 +6350,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 16,
-      "checkedAt": "2026-12-13T08:51:07.494Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T18:21:16.256Z"
+  "updatedAt": "2026-12-13T18:51:06.991Z"
 }
