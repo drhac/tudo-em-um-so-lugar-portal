@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "7d5f372b983f25a4dcc53994",
+      "title": "Fibra óptica avança por rios da Amazônia em meio a desafios estruturais",
+      "summary": "A instalação de cabos de fibra óptica nos rios da Amazônia expande a infraestrutura de telecomunicações na região. O Programa Norte Conectado já entregou seis infovias e instalou redes em 40 municípios da Região Norte.",
+      "repertoryTip": "Cite para discutir inclusão digital, desenvolvimento regional e os desafios de levar tecnologia a áreas remotas da Amazônia, conectando meio ambiente e tecnologia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Amazônia",
+        "Fibra Óptica",
+        "Inclusão Digital",
+        "Norte Conectado"
+      ],
+      "subjects": [
+        "Geografia",
+        "Tecnologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/fibra-optica-avanca-por-rios-da-amazonia-em-meio-a-desafios-estruturais/",
+      "publishedAt": "2026-12-13T02:51:10.788Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T02:51:30.070Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "88a72c4b5714616c37948f92",
       "title": "Série da Mongabay sobre microplásticos na Amazônia leva prata da ONU",
       "summary": "Série jornalística da Mongabay Brasil sobre microplásticos na Amazônia recebeu medalha de prata do prêmio de correspondentes da ONU. A reportagem abordou contaminação por microplásticos na região amazônica.",
@@ -535,6 +564,35 @@
       "relevanceScore": 3
     },
     {
+      "id": "976640a104b48787e6252de4",
+      "title": "Ibama rejeita último recurso e encerra licenciamento de termelétrica a gás no DF",
+      "summary": "O Ibama barrou o projeto de termelétrica a gás de 1.470 MW previsto para Samambaia, no Distrito Federal, por inviabilidade ambiental e social. Questionamentos sobre impactos no Rio Melchior e ameaça a uma escola rural levaram ao encerramento do licenciamento.",
+      "repertoryTip": "Use como exemplo de licenciamento ambiental, precaução frente a impactos socioambientais e conflitos entre desenvolvimento energético e proteção de comunidades e mananciais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Ibama",
+        "Termelétrica",
+        "Licenciamento Ambiental",
+        "Distrito Federal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/noticias/ibama-rejeita-ultimo-recurso-e-encerra-licenciamento-de-termeletrica-a-gas-no-df/",
+      "publishedAt": "2026-12-11T19:54:55.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:51:30.070Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "81b92c558f86eb26ed4b0152",
       "title": "PEC do ajuste fiscal cria regras mais rígidas para acesso ao BPC",
       "summary": "A Câmara dos Deputados aprovou proposta que estabelece regras mais rígidas para acesso ao Benefício de Prestação Continuada por idosos e pessoas com deficiência. A PEC será promulgada.",
@@ -564,6 +622,64 @@
       "relevanceScore": 5
     },
     {
+      "id": "9e3072f344b9240134be77a6",
+      "title": "Fiocruz recebe presidente eleito da IANPHI",
+      "summary": "A Fiocruz recebeu o presidente eleito da Associação Internacional de Institutos Nacionais de Saúde Pública (IANPHI), Eduardo Samo Gudo, diretor-geral do Instituto Nacional de Saúde de Moçambique. Ele assume o mandato em janeiro de 2027 e conheceu o Castelo Mourisco da Fiocruz no Rio de Janeiro.",
+      "repertoryTip": "Use para ilustrar cooperação internacional em saúde pública e o papel de instituições nacionais de pesquisa no enfrentamento de desafios epidemiológicos globais.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Saúde Pública",
+        "IANPHI",
+        "Cooperação Internacional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-recebe-presidente-eleito-da-ianphi",
+      "publishedAt": "2026-12-11T18:57:37.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:51:30.070Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "976cfc6e0a28e6b2b5808770",
+      "title": "Jornalismo da Unicamp ganha Prêmio Feac 2026",
+      "summary": "O jornalismo da Unicamp foi premiado pelo Prêmio Feac 2026 por reportagem sobre aborto legal e vítimas de violência sexual. A matéria aborda um tema de saúde pública e direitos humanos.",
+      "repertoryTip": "Use como repertório sobre direitos reprodutivos, saúde da mulher e o papel do jornalismo na cobertura de políticas públicas e temas polêmicos.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Unicamp",
+        "Aborto Legal",
+        "Violência Sexual",
+        "Jornalismo"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/11/jornalismo-da-unicamp-ganha-premio-feac-2026/",
+      "publishedAt": "2026-12-11T18:40:53.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:51:30.070Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "eaff21e06c9bbbf40d03c6ff",
       "title": "Brasil quase triplica programas de pós-graduação em 23 anos",
       "summary": "Censo da Capes mostra que o país saltou de 1.683 programas stricto sensu em 2002 para 4.892 em 2025. Os dados são da primeira edição do levantamento divulgado nesta sexta-feira (11).",
@@ -589,6 +705,35 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:09:34.244Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "959a5a1b63707e8ceec607a2",
+      "title": "‘Privatizamos os lucros e democratizamos a decisão que nos trouxe à crise climática’",
+      "summary": "Clara Marinho e Eliane Barbosa, da rede ‘Novas Vozes Econômicas’, defendem um futuro com maior participação social nas decisões econômicas. A crítica aponta a privatização dos lucros e a socialização dos riscos da crise climática.",
+      "repertoryTip": "Cite para trabalhar justiça climática, participação popular e responsabilidade socioambiental na redação, conectando economia, meio ambiente e cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Crise Climática",
+        "Participação Social",
+        "Justiça Climática",
+        "Economia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/privatizamos-os-lucros-e-democratizamos-a-decisao-que-nos-trouxe-a-crise-climatica/",
+      "publishedAt": "2026-12-11T17:30:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:51:30.070Z",
+      "relevanceScore": 5
     },
     {
       "id": "188a47faee1fdb2a59d7804e",
@@ -755,6 +900,35 @@
       "publishedAt": "2026-12-11T12:00:00.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:30:15.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "813bdbf759e76bdd6e52e376",
+      "title": "Enviado da ONU pede diálogo e ordem para superar crises na Guiné-Bissau",
+      "summary": "O representante especial do secretário-geral da ONU esteve na capital da Guiné-Bissau para acompanhar a transição política, que agora se estende até novembro de 2027. Leonardo Simão defendeu saídas para romper o ciclo de crises e garantir uma transição estável no país africano.",
+      "repertoryTip": "Cite como exemplo de mediação internacional e desafios de governança em países pós-conflito, útil para argumentar sobre soberania, democracia e cooperação global na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guiné-Bissau",
+        "ONU",
+        "Transição Política",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855158",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T02:51:30.070Z",
       "relevanceScore": 4
     },
     {
@@ -956,6 +1130,15 @@
   ],
   "syncRuns": [
     {
+      "id": 4,
+      "checkedAt": "2026-12-13T02:51:07.420Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 3,
       "checkedAt": "2026-12-13T02:21:05.309Z",
       "sourcesChecked": 33,
@@ -983,5 +1166,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T02:21:05.309Z"
+  "updatedAt": "2026-12-13T02:51:07.420Z"
 }
