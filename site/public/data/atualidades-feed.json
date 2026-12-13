@@ -1214,6 +1214,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "9e849ac0f8ab64edee981a46",
+      "title": "42 cursos de graduação da USP foram considerados excelentes no Enade",
+      "summary": "O Exame Nacional de Desempenho dos Estudantes avalia o rendimento dos estudantes concluintes dos cursos de graduação. Em sua primeira participação no Enade, a USP teve 42 dos 48 cursos avaliados em 2025 considerados excelentes.",
+      "repertoryTip": "Utilize como dado sobre qualidade do ensino superior brasileiro e avaliação institucional em redações sobre educação e meritocracia.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Enade",
+        "Avaliação",
+        "USP"
+      ],
+      "subjects": [
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/institucional/42-dos-cursos-de-graduacao-da-usp-foram-considerados-excelentes-no-enade/",
+      "publishedAt": "2026-12-11T20:25:07.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T10:51:18.017Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "0de5581b81b3eff41e2ed7ad",
       "title": "Grilagem de terras avança com devastação do Cerrado no Matopiba",
       "summary": "Pesquisa identificou quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região Matopiba. O avanço da grilagem está associado à devastação do Cerrado.",
@@ -1638,6 +1665,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "d2e43c5824de0e18e36c90a9",
+      "title": "Mineração divide lideranças indígenas e setor produtivo em audiência",
+      "summary": "O Grupo de Trabalho sobre a Regulamentação da Mineração em Terras Indígenas debateu critérios e desafios para a consulta prévia às comunidades indígenas antes de eventual autorização de empreendimentos minerários. Representantes do setor produtivo defenderam regras e prazos claros para garantir segurança jurídica a investimentos.",
+      "repertoryTip": "Use para discutir o conflito entre desenvolvimento econômico e direitos dos povos originários, garantidos pela Constituição Federal, em redações sobre meio ambiente e direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Mineração",
+        "Direitos Humanos",
+        "Consulta Prévia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Geografia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mineracao-divide-liderancas-indigenas-e-setor-produtivo-em-audiencia",
+      "publishedAt": "2026-12-11T18:52:39.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T10:51:18.017Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "29cbcd2f56a3845f88c869d5",
       "title": "Comissão aprova projeto que garante atendimento direto e gratuito ao consumidor",
       "summary": "A Comissão de Defesa do Consumidor da Câmara aprovou projeto que garante atendimento direto e gratuito ao consumidor. A proposta continua em análise na Câmara dos Deputados.",
@@ -1805,6 +1861,35 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:51:30.070Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "cd357c0f8c9c3607b2d47c36",
+      "title": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado",
+      "summary": "A Câmara dos Deputados aprovou a Proposta de Emenda à Constituição do ajuste fiscal em dois turnos, e o texto foi promulgado. A proposta impõe cortes de 30% de despesas caso tenha havido aumento da dívida bruta em relação ao PIB.",
+      "repertoryTip": "Aplique em redações sobre gestão econômica pública, responsabilidade fiscal e o papel do Estado no equilíbrio das contas públicas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Economia",
+        "Política Pública",
+        "Dívida Pública",
+        "Gestão Fiscal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira",
+      "publishedAt": "2026-12-11T16:48:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T10:51:18.017Z",
+      "relevanceScore": 4
     },
     {
       "id": "188a47faee1fdb2a59d7804e",
@@ -2193,6 +2278,35 @@
       "publishedAt": "2026-12-11T12:13:39.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:21:36.202Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5a2189679eed6601f3677965",
+      "title": "O dilema da IA e do jornalismo: como o Brasil quer fazer as “Big Techs” pagarem pelo conteúdo",
+      "summary": "O Congresso e o Conselho Administrativo de Defesa Econômica (Cade) buscam respostas sobre como as plataformas devem usar o conteúdo jornalístico e como devem pagar por ele. O Cade investiga o Google nesse contexto.",
+      "repertoryTip": "Explore em redações sobre regulação de plataformas digitais, liberdade de imprensa e a relação entre tecnologia, economia e democracia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Jornalismo",
+        "Regulação",
+        "Big Tech"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-dilema-da-ia-e-do-jornalismo-como-o-brasil-quer-fazer-as-big-techs-pagarem-pelo-conteudo-298301",
+      "publishedAt": "2026-12-11T12:13:23.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T10:51:18.017Z",
       "relevanceScore": 4
     },
     {
@@ -3153,6 +3267,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "4e6af5ef586792cec766407f",
+      "title": "Jovens brasileiros ganham prêmio global com solução para captar água da chuva",
+      "summary": "O Instituto Águas Resilientes, liderado por Erley Bispo e Verena Meirelles, foi premiado durante a Conferência da ONU sobre Água, em Abu Dhabi, com um projeto de captação de água da chuva. Os idealizadores compartilharam a inspiração por trás da solução e os planos para 2027 em entrevista à ONU News.",
+      "repertoryTip": "Cite como exemplo de inovação socioambiental brasileira e juventude engajada na resolução de problemas de saneamento e escassez hídrica, alinhado aos ODS da ONU.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Água",
+        "Sustentabilidade",
+        "Juventude",
+        "Inovação"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Biologia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855137",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T10:51:18.017Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cba34af734b4eab79732184c",
       "title": "Fotografias de borboletas e peixes na Amazônia são premiadas pela Royal Society",
       "summary": "Um cientista brasileiro foi premiado pela Royal Society por fotografias que registram a migração de borboletas e a densa concentração de peixes na ilha de Marajó, na Amazônia.",
@@ -4031,6 +4174,15 @@
   ],
   "syncRuns": [
     {
+      "id": 20,
+      "checkedAt": "2026-12-13T10:51:04.194Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 19,
       "checkedAt": "2026-12-13T10:21:13.945Z",
       "sourcesChecked": 33,
@@ -4202,5 +4354,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T10:21:13.945Z"
+  "updatedAt": "2026-12-13T10:51:04.194Z"
 }
