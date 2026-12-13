@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "c20ebf526bc06a027670e3a9",
+      "title": "Cubanos deportados dos EUA para países africanos vivem em limbo legal",
+      "summary": "Imigrantes cubanos deportados dos Estados Unidos para países africanos com os quais não possuem vínculos afirmam ter ficado em um limbo, sem saber qual é a sua situação legal nesses países. As expulsões ocorreram sob o programa de deportações para países terceiros.",
+      "repertoryTip": "Cite como exemplo de crise migratória e violação de direitos humanos em redações sobre geopolítica, xenofobia e políticas de imigração dos EUA.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "Deportação",
+        "Direitos Humanos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/cubanos-expulsos-dos-eua-vivem-em-limbo-em-pais-da-africa-tememos-pelas-nossas-vidas.ghtml",
+      "publishedAt": "2026-12-13T09:00:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T09:21:31.567Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "00bc4bb3a85ce93577470220",
       "title": "Menos carne bovina, mais frango: preços devem mudar prato dos brasileiros em 2027",
       "summary": "Segundo relatório da Consultoria Agro do Itaú BBA, cada brasileiro deve consumir, em média, 31,4 quilos de carne bovina em 2026, contra 32,2 quilos em 2025, com projeção de queda para 2027.",
@@ -1101,6 +1130,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "9b0f90d9b4cbb265b34dca7a",
+      "title": "Senado aprova 14 concessões para emissoras de rádio comunitárias",
+      "summary": "A Comissão de Ciência e Tecnologia do Senado aprovou 14 projetos de decreto legislativo que tratam de concessão, permissão e autorização para o funcionamento de emissoras de rádio em seis estados. Dos 14 projetos, 11 são de rádios comunitárias.",
+      "repertoryTip": "Use como exemplo de comunicação popular, democratização da informação e papel das rádios comunitárias na inclusão social e cultural.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Rádios Comunitárias",
+        "Comunicação",
+        "Concessões Públicas",
+        "Cultura"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/cct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio",
+      "publishedAt": "2026-12-11T20:18:43.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T09:21:31.567Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "f0c01f1f35b33fa07cd691aa",
       "title": "UEM forma técnicos em irrigação para fortalecer produção agrícola",
       "summary": "Formação aborda diferentes sistemas de irrigação e prepara estudantes para ampliar a produtividade no campo. O curso técnico visa fortalecer a produção agrícola na região.",
@@ -2142,6 +2200,35 @@
       "relevanceScore": 3
     },
     {
+      "id": "6c171cbeb35d7f8a8db92825",
+      "title": "América Latina e Caribe desaceleram criação de vagas em meio à informalidade",
+      "summary": "Desemprego diminui mais lentamente e criação de empregos perde ritmo na região; novo relatório da Organização Internacional do Trabalho, OIT, também alerta para persistência da informalidade e destaca necessidade de antecipar mudanças.",
+      "repertoryTip": "Aplique em redações sobre trabalho precário, informalidade, desigualdade econômica e políticas de emprego na América Latina.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Informalidade",
+        "Desemprego",
+        "OIT",
+        "América Latina"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Geografia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855143",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T09:21:31.567Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "68d145d934ba03e6423d2b83",
       "title": "Irã proíbe navegação em Ormuz de navios com escala em Israel",
       "summary": "Autoridade iraniana anuncia proibição por 24 meses de passagem pelo Estreito de Ormuz para navios que façam escala em portos israelenses, a partir de 1º de janeiro.",
@@ -2561,6 +2648,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "faab1ff3c593427f740d240a",
+      "title": "Pesquisa investiga currais de pesca e perda de manguezais no litoral",
+      "summary": "Pesquisas em Salinópolis investigam como estruturas de currais de pesca podem ajudar a recuperar áreas costeiras, enquanto estimam em R$ 76,2 milhões os custos sociais da perda de manguezais no município.",
+      "repertoryTip": "Use como repertório sobre conservação de biomas costeiros, serviços ecossistêmicos e impacto socioambiental da degradação de manguezais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Manguezais",
+        "Sustentabilidade",
+        "Biomas Costeiros",
+        "Economia Ambiental"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/e-se-a-protecao-do-litoral-estivesse-nos-currais-de-pesca/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-13T09:21:31.567Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "437c67d9ac7918e7c6161a3c",
       "title": "Áreas de garimpo crescem 27% na Amazônia em 2026",
       "summary": "Ferramenta de inteligência artificial detecta aumento de 27% na atividade de garimpo na Amazônia de janeiro a setembro de 2026, segundo a Agência Pública.",
@@ -2810,6 +2926,35 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T08:51:27.896Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "c1032c71f01779097d16d347",
+      "title": "Estudante é aprovado em 1º lugar no vestibular 2027 do ITA",
+      "summary": "O estudante Felipe Brandão Souto, de 19 anos, descobriu que conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA), em São José dos Campos (SP), por ligação direta do reitor da instituição.",
+      "repertoryTip": "Cite como exemplo de meritocracia, acesso à educação pública de excelência e incentivo a carreiras em ciência e tecnologia no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Vestibular",
+        "ITA",
+        "Educação Pública",
+        "Ciência e Tecnologia"
+      ],
+      "subjects": [
+        "Matemática",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/video-mostra-momento-em-que-reitor-do-ita-liga-para-jovem-e-revela-aprovacao-em-1o-lugar-parabens.ghtml",
+      "publishedAt": "2026-12-09T20:35:34.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T09:21:31.567Z",
+      "relevanceScore": 4
     },
     {
       "id": "1e1ca2f65b10c4eb787085ba",
@@ -3376,6 +3521,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "6e11ddfcbf5642424f0e4152",
+      "title": "Biólogo descobre 'Amazônia rosa' no mar de Ipanema",
+      "summary": "O biólogo Ricardo Gomes, diretor do Instituto Mar Urbano, documenta a vida marinha do Rio de Janeiro há 33 anos. Em abril, fotografou um grupo de raias-viola-de-focinho-curto perto das ilhas Cagarras.",
+      "repertoryTip": "Cite como exemplo de biodiversidade marinha, conservação de ecossistemas costeiros e importância da pesquisa científica em biomas marinhos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade Marinha",
+        "Conservação",
+        "Raias",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/11/biologo-descobre-uma-amazonia-rosa-no-mar-de-ipanema/",
+      "publishedAt": "2026-11-24T15:31:34.000Z",
+      "publishedDate": "2026-11-24",
+      "curatedAt": "2026-12-13T09:21:31.567Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "345a3b710543eae8a742eb52",
       "title": "OPAS alerta para aumento da resistência a antibióticos nas Américas",
       "summary": "A OPAS/OMS alertou sobre o aumento da resistência a antibióticos utilizados para tratar infecções graves nas Américas. O cenário exige atenção da saúde pública para o controle de infecções resistentes.",
@@ -3463,6 +3637,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 17,
+      "checkedAt": "2026-12-13T09:21:11.529Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 16,
       "checkedAt": "2026-12-13T08:51:07.494Z",
@@ -3608,5 +3791,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T08:51:07.494Z"
+  "updatedAt": "2026-12-13T09:21:11.529Z"
 }
