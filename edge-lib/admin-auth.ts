@@ -27,6 +27,18 @@ export interface TutorConfig {
   welcomeMessage: string;
 }
 
+export interface NewsCuratorConfig {
+  enabled: boolean;
+  intervalMinutes: number;
+  maxCandidatesPerCycle: number;
+}
+
+export const DEFAULT_NEWS_CURATOR_CONFIG: NewsCuratorConfig = {
+  enabled: true,
+  intervalMinutes: 30,
+  maxCandidatesPerCycle: 18,
+};
+
 export const DEFAULT_TUTOR_CONFIG: TutorConfig = {
   enabled: true,
   maxRequestsPerHour: 25,
@@ -337,6 +349,36 @@ export async function getTutorConfig(env: AdminEnv): Promise<TutorConfig> {
     return normalizeTutorConfig(JSON.parse(row.value_json));
   } catch {
     return DEFAULT_TUTOR_CONFIG;
+  }
+}
+
+export function normalizeNewsCuratorConfig(input: unknown): NewsCuratorConfig {
+  const obj = (input && typeof input === "object" ? input : {}) as Record<string, unknown>;
+  const rawInterval = Number(obj.intervalMinutes);
+  const intervalMinutes = Number.isFinite(rawInterval)
+    ? Math.min(240, Math.max(15, Math.floor(rawInterval)))
+    : DEFAULT_NEWS_CURATOR_CONFIG.intervalMinutes;
+  const rawMax = Number(obj.maxCandidatesPerCycle);
+  const maxCandidatesPerCycle = Number.isFinite(rawMax)
+    ? Math.min(36, Math.max(6, Math.floor(rawMax)))
+    : DEFAULT_NEWS_CURATOR_CONFIG.maxCandidatesPerCycle;
+  return {
+    enabled: obj.enabled !== false,
+    intervalMinutes,
+    maxCandidatesPerCycle,
+  };
+}
+
+export async function getNewsCuratorConfig(env: AdminEnv): Promise<NewsCuratorConfig> {
+  if (!env.ADMIN_DB) return DEFAULT_NEWS_CURATOR_CONFIG;
+  try {
+    const row = await env.ADMIN_DB.prepare(
+      `SELECT value_json FROM site_config WHERE key = 'news_curator_config'`,
+    ).first<{ value_json: string }>();
+    if (!row?.value_json) return DEFAULT_NEWS_CURATOR_CONFIG;
+    return normalizeNewsCuratorConfig(JSON.parse(row.value_json));
+  } catch {
+    return DEFAULT_NEWS_CURATOR_CONFIG;
   }
 }
 

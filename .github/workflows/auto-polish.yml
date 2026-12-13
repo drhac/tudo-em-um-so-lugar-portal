@@ -73,7 +73,18 @@ jobs:
           POLISH_SLUG: ${{ inputs.slug || '' }}
         run: node scripts/auto-enrich/run-polish.mjs --skip-build
 
-      - name: "Garantir que apenas arquivos de revisão e flashcards foram alterados (trava anti-design)"
+      - name: "Curadoria de Notícias Oficiais (ciclo 30 min via Cron Cloudflare)"
+        continue-on-error: true
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://integrate.api.nvidia.com/v1' }}
+          AI_MODEL: ${{ vars.AI_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b' }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          NEWS_BOOTSTRAP: "false"
+        run: node site/scripts/auto-news/curate-news.mjs
+
+      - name: "Garantir que apenas arquivos de revisão, flashcards e atualidades foram alterados (trava anti-design)"
         run: |
           CHANGED=$(git status --porcelain | awk '{print $2}')
           if [ -z "$CHANGED" ]; then
@@ -82,7 +93,7 @@ jobs:
           fi
           for f in $CHANGED; do
             case "$f" in
-              site/lib/topics/*-content/*.ts|site/lib/flashcards-data.json|site/lib/curriculum-audit-status.json|site/scripts/auto-enrich/polish-state.json|site/scripts/auto-enrich/curriculum-gaps.json|site/lib/auto-enrich-logs.json|site/scripts/auto-enrich/last-run*.json)
+              site/lib/topics/*-content/*.ts|site/lib/flashcards-data.json|site/lib/curriculum-audit-status.json|site/scripts/auto-enrich/polish-state.json|site/scripts/auto-enrich/curriculum-gaps.json|site/lib/auto-enrich-logs.json|site/scripts/auto-enrich/last-run*.json|site/public/data/atualidades-feed.json)
                 ;;
               *)
                 echo "ERRO DE SEGURANÇA — arquivo fora do escopo permitido alterado: $f"
@@ -127,7 +138,14 @@ jobs:
                 console.log(`polish(${x.slug}): revisão Fase 3A em ${x.subject} (${x.pagesPolished} págs, ${x.flashcardsCount} cards)`);
               }
             } else {
-              console.log("polish+gaps(fase-3): revisão editorial, flashcards e completude canônica");
+              const newsPath = "site/public/data/atualidades-feed.json";
+              const newsData = fs.existsSync(newsPath) ? JSON.parse(fs.readFileSync(newsPath, "utf8")) : null;
+              const lastRun = newsData?.syncRuns?.[0];
+              if (lastRun) {
+                console.log(`news(atualidades): checagem oficial (+${lastRun.itemsAdded || 0} notícias · ${lastRun.sourcesChecked || 33}/33 fontes)`);
+              } else {
+                console.log("polish+gaps(fase-3): revisão editorial, flashcards e completude canônica");
+              }
             }
           ')
           COMMIT_MSG="$COMMIT_MSG" node site/scripts/auto-enrich/sync-commit-push.mjs

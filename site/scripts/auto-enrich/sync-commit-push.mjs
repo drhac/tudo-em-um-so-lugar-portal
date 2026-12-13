@@ -24,6 +24,7 @@ const FLASHCARDS_REL = "site/lib/flashcards-data.json";
 const LOGS_REL = "site/lib/auto-enrich-logs.json";
 const GAPS_REL = "site/scripts/auto-enrich/curriculum-gaps.json";
 const AUDIT_STATUS_REL = "site/lib/curriculum-audit-status.json";
+const NEWS_FEED_REL = "site/public/data/atualidades-feed.json";
 const MCP_ENGINE_ABS = path.join(REPO_ROOT, "mcp", "curriculum-audit-mcp", "engine.mjs");
 const TOPIC_RE = /^site\/lib\/topics\/[^/]+-content\/[^/]+\.ts$/;
 
@@ -122,8 +123,14 @@ async function main() {
   const headLogIds = new Set((headLogs.entries || []).map((e) => e.id));
   const deltaLogEntries = (currLogs.entries || []).filter((e) => e?.id && !headLogIds.has(e.id));
 
+  // 5B. Delta de atualidades-feed.json (Curadoria de Notícias Oficiais)
+  const newsFeedChanged = changedFiles.some((f) => f.replace(/\\/g, "/") === NEWS_FEED_REL);
+  const currNewsFeed = newsFeedChanged
+    ? readJsonSafe(path.join(REPO_ROOT, NEWS_FEED_REL), { items: [], syncRuns: [], updatedAt: null })
+    : null;
+
   console.log(
-    `[sync-push] Delta: ${topicContents.size} .ts, +${Object.keys(deltaEnriched).length} F1, +${Object.keys(deltaPhase2).length} F2, +${Object.keys(deltaPolished).length} F3A, +${Object.keys(deltaGapsFilled).length} F3B, +${Object.keys(deltaDecks).length} deck(s), +${deltaLogEntries.length} log(s).`,
+    `[sync-push] Delta: ${topicContents.size} .ts, +${Object.keys(deltaEnriched).length} F1, +${Object.keys(deltaPhase2).length} F2, +${Object.keys(deltaPolished).length} F3A, +${Object.keys(deltaGapsFilled).length} F3B, +${Object.keys(deltaDecks).length} deck(s), +${deltaLogEntries.length} log(s), newsFeed=${newsFeedChanged}.`,
   );
 
   // 6. Loop resiliente de sincronização + merge semântico + push direto em main
@@ -227,6 +234,48 @@ async function main() {
           "utf8",
         );
         toStage.push(LOGS_REL);
+      }
+
+      if (currNewsFeed) {
+        const latestNews = readJsonSafe(path.join(REPO_ROOT, NEWS_FEED_REL), {
+          items: [],
+          syncRuns: [],
+          updatedAt: null,
+        });
+        const mergedMap = new Map();
+        for (const it of latestNews.items || []) {
+          if (it?.id) mergedMap.set(it.id, it);
+        }
+        for (const it of currNewsFeed.items || []) {
+          if (it?.id && !mergedMap.has(it.id)) mergedMap.set(it.id, it);
+        }
+        const mergedItems = Array.from(mergedMap.values())
+          .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
+          .slice(0, 220);
+
+        const runSeen = new Set();
+        const mergedRuns = [...(currNewsFeed.syncRuns || []), ...(latestNews.syncRuns || [])]
+          .filter((r) => {
+            const key = r?.checkedAt || "";
+            if (!key || runSeen.has(key)) return false;
+            runSeen.add(key);
+            return true;
+          })
+          .sort((a, b) => (b.checkedAt || "").localeCompare(a.checkedAt || ""))
+          .slice(0, 20);
+
+        const nextNews = {
+          items: mergedItems,
+          syncRuns: mergedRuns,
+          updatedAt: currNewsFeed.updatedAt || latestNews.updatedAt || null,
+        };
+        fs.mkdirSync(path.dirname(path.join(REPO_ROOT, NEWS_FEED_REL)), { recursive: true });
+        fs.writeFileSync(
+          path.join(REPO_ROOT, NEWS_FEED_REL),
+          `${JSON.stringify(nextNews, null, 2)}\n`,
+          "utf8",
+        );
+        toStage.push(NEWS_FEED_REL);
       }
 
       if (toStage.length === 0) {

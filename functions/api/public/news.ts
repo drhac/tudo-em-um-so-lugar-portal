@@ -1,5 +1,6 @@
 import {
   BASE_SECURITY_HEADERS,
+  getNewsCuratorConfig,
   type AdminEnv,
   type PagesEventContext,
 } from "../../../edge-lib/admin-auth";
@@ -216,6 +217,8 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
     return true;
   });
 
+  const curatorConfig = await getNewsCuratorConfig(context.env);
+
   return new Response(
     JSON.stringify({
       items: filtered.slice(0, limit),
@@ -227,7 +230,8 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
       availableDates,
       lastSync: syncRuns[0] || null,
       syncRuns,
-      intervalMinutes: 30,
+      intervalMinutes: curatorConfig.intervalMinutes,
+      curatorConfig,
       storageSource,
     }),
     { status: 200, headers },

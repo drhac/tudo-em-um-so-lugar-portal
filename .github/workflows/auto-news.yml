@@ -39,6 +39,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           NEWS_BOOTSTRAP: ${{ inputs.bootstrap || 'false' }}
+          NEWS_FORCE: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}
         run: node site/scripts/auto-news/curate-news.mjs
 
       - name: "Trava anti-design (fallback estático só pode alterar atualidades-feed.json)"

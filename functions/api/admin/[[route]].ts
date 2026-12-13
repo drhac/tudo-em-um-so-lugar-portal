@@ -16,9 +16,11 @@ import {
   clearRateLimit,
   createSession,
   getClientIp,
+  getNewsCuratorConfig,
   getTutorConfig,
   isSameOriginMutation,
   jsonResponse,
+  normalizeNewsCuratorConfig,
   normalizeTutorConfig,
   recordAudit,
   recordFailedAttempt,
@@ -28,6 +30,18 @@ import {
   verifyPbkdf2,
   verifySession,
 } from "../../../edge-lib/admin-auth";
+
+import {
+  EDGE_VALID_AXES,
+  ensureNewsTables,
+  mapNewsRow,
+  mapSyncRunRow,
+  type CuratedNewsRow,
+  type EdgeRepertoryAxisId,
+  type NewsSyncRunRow,
+  type NormalizedNewsItem,
+  type NormalizedSyncRun,
+} from "../../../edge-lib/news-db";
 
 const DEFAULT_ANNOUNCEMENT = {
   active: false,
@@ -508,6 +522,110 @@ export async function onRequest(context: PagesEventContext<AdminEnv>): Promise<R
       await recordAudit(env, "info", "tutor_config_updated", ip, {
         enabled: config.enabled,
         maxRequestsPerHour: config.maxRequestsPerHour,
+      });
+      return jsonResponse({ ok: true, config });
+    }
+
+    // 10B. News Curator AI Control & Telemetry (D1 + static fallback)
+    if (subPath === "news-curator" && method === "GET") {
+      const config = await getNewsCuratorConfig(env);
+      let items: NormalizedNewsItem[] = [];
+      let syncRuns: NormalizedSyncRun[] = [];
+      let storageSource: "d1" | "static_fallback" = "d1";
+
+      try {
+        await ensureNewsTables(env.ADMIN_DB);
+        const [newsRes, runsRes] = await Promise.all([
+          env.ADMIN_DB.prepare(
+            `SELECT url_hash, title, summary, repertory_tip, axis, secondary_axes_json,
+                    topics_json, subjects_json, source_name, source_domain, source_url,
+                    published_at, published_date, curated_at, relevance_score
+             FROM curated_news ORDER BY published_at DESC LIMIT 250`,
+          ).all<CuratedNewsRow>(),
+          env.ADMIN_DB.prepare(
+            `SELECT id, checked_at, sources_checked, candidates_found, items_added, status, error_note
+             FROM news_sync_runs ORDER BY id DESC LIMIT 10`,
+          ).all<NewsSyncRunRow>(),
+        ]);
+        items = (newsRes.results || []).map(mapNewsRow);
+        syncRuns = (runsRes.results || []).map(mapSyncRunRow);
+      } catch {
+        items = [];
+        syncRuns = [];
+      }
+
+      if (items.length === 0) {
+        try {
+          const origin = new URL(request.url).origin;
+          const fb = await fetch(`${origin}/data/atualidades-feed.json`, {
+            headers: { Accept: "application/json" },
+          });
+          if (fb.ok) {
+            const parsed = (await fb.json()) as {
+              items?: NormalizedNewsItem[];
+              syncRuns?: NormalizedSyncRun[];
+            };
+            if (Array.isArray(parsed.items)) {
+              items = parsed.items;
+              storageSource = "static_fallback";
+            }
+            if (Array.isArray(parsed.syncRuns) && syncRuns.length === 0) {
+              syncRuns = parsed.syncRuns.slice(0, 10);
+            }
+          }
+        } catch {
+          // ignore fallback read errors
+        }
+      }
+
+      const axisCounts: Record<EdgeRepertoryAxisId, number> = {
+        educacao: 0,
+        ambiental: 0,
+        geografico: 0,
+        social: 0,
+        historico: 0,
+        saude: 0,
+      };
+      const sourceCounts = new Map<string, number>();
+      for (const it of items) {
+        if (EDGE_VALID_AXES.has(it.axis)) axisCounts[it.axis] += 1;
+        if (it.sourceName) sourceCounts.set(it.sourceName, (sourceCounts.get(it.sourceName) || 0) + 1);
+      }
+
+      const topSources = Array.from(sourceCounts.entries())
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 8)
+        .map(([name, count]) => ({ name, count }));
+
+      return jsonResponse({
+        config,
+        model: env.TUTOR_AI_MODEL || "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        feedsCount: 33,
+        institutionsCount: 20,
+        storageSource,
+        stats: {
+          totalItems: items.length,
+          distinctSources: sourceCounts.size,
+          axisCounts,
+          topSources,
+          lastSync: syncRuns[0] || null,
+          syncRuns: syncRuns.slice(0, 8),
+        },
+      });
+    }
+
+    if (subPath === "news-curator" && method === "PUT") {
+      const body = (await request.json().catch(() => ({}))) as { config?: unknown };
+      const config = normalizeNewsCuratorConfig(body.config);
+      await env.ADMIN_DB.prepare(
+        `INSERT OR REPLACE INTO site_config (key, value_json, updated_at) VALUES ('news_curator_config', ?, datetime('now'))`,
+      )
+        .bind(JSON.stringify(config))
+        .run();
+      await recordAudit(env, "info", "news_curator_config_updated", ip, {
+        enabled: config.enabled,
+        intervalMinutes: config.intervalMinutes,
+        maxCandidatesPerCycle: config.maxCandidatesPerCycle,
       });
       return jsonResponse({ ok: true, config });
     }

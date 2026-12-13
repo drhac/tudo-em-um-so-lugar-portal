@@ -26,6 +26,7 @@ const AI_BASE_URL = (process.env.AI_BASE_URL || "https://integrate.api.nvidia.co
 const AI_MODEL = (process.env.AI_MODEL || "nvidia/nemotron-3.5-super-vl-120b-a12b").trim();
 const LIVE_NEWS_API = (process.env.LIVE_NEWS_API || "https://tudo-em-um-so-lugar.pages.dev/api/public/news?limit=200").trim();
 const BOOTSTRAP = String(process.env.NEWS_BOOTSTRAP || "false").toLowerCase() === "true";
+const FORCE_RUN = String(process.env.NEWS_FORCE || "false").toLowerCase() === "true";
 
 const VALID_AXES = new Set([
   "educacao",
@@ -808,10 +809,78 @@ function selectBalancedCandidates(allFresh, maxCount) {
 async function main() {
   const startedAt = Date.now();
   const checkedAt = new Date().toISOString();
-  console.log(`[auto-news] Iniciando checagem oficial (${checkedAt}) · modelo=${AI_MODEL} · bootstrap=${BOOTSTRAP}`);
+  console.log(`[auto-news] Iniciando checagem oficial (${checkedAt}) · modelo=${AI_MODEL} · bootstrap=${BOOTSTRAP} · force=${FORCE_RUN}`);
+
+  const staticFeed = readStaticFeed();
+
+  // 0. Check live Admin panel configuration (enabled, intervalMinutes, maxCandidatesPerCycle)
+  let curatorConfig = { enabled: true, intervalMinutes: 30, maxCandidatesPerCycle: 18 };
+  let liveLastCheckedAt = null;
+  const existingIds = new Set();
+
+  for (const item of staticFeed.items) {
+    if (item?.id) existingIds.add(String(item.id));
+  }
+
+  if (LIVE_NEWS_API) {
+    try {
+      const cfgUrl = LIVE_NEWS_API.includes("?")
+        ? `${LIVE_NEWS_API}&_t=${Date.now()}`
+        : `${LIVE_NEWS_API}?_t=${Date.now()}`;
+      const liveRes = await fetch(cfgUrl, {
+        headers: { Accept: "application/json", "Cache-Control": "no-cache" },
+      });
+      if (liveRes.ok) {
+        const liveData = await liveRes.json();
+        if (liveData?.curatorConfig && typeof liveData.curatorConfig === "object") {
+          curatorConfig = {
+            enabled: liveData.curatorConfig.enabled !== false,
+            intervalMinutes: Math.min(240, Math.max(15, Number(liveData.curatorConfig.intervalMinutes) || 30)),
+            maxCandidatesPerCycle: Math.min(36, Math.max(6, Number(liveData.curatorConfig.maxCandidatesPerCycle) || 18)),
+          };
+        }
+        if (liveData?.lastSync?.checkedAt) {
+          liveLastCheckedAt = String(liveData.lastSync.checkedAt);
+        }
+        for (const it of liveData?.items || []) {
+          if (it?.id) existingIds.add(String(it.id));
+        }
+      }
+    } catch {
+      // keep safe defaults if portal edge is momentarily unreachable
+    }
+  }
+
+  if (!curatorConfig.enabled && !BOOTSTRAP && !FORCE_RUN) {
+    console.log("[auto-news] Curadoria pausada pelo painel /admin/. Saindo sem alterações.");
+    writeGithubOutput("storage_mode", "paused");
+    writeGithubOutput("items_added", "0");
+    writeGithubOutput("needs_static_deploy", "false");
+    return;
+  }
+
+  // Cooldown guard so 15-min Cloudflare cron runs execute news curation every ~intervalMinutes (default 30 min)
+  if (!BOOTSTRAP && !FORCE_RUN) {
+    const lastTs = Math.max(
+      Date.parse(staticFeed.updatedAt || "") || 0,
+      Date.parse(liveLastCheckedAt || "") || 0,
+    );
+    if (lastTs > 0) {
+      const elapsedMin = (Date.now() - lastTs) / 60000;
+      const minGap = Math.max(10, curatorConfig.intervalMinutes - 2);
+      if (elapsedMin < minGap) {
+        console.log(
+          `[auto-news] Cooldown ativo (${elapsedMin.toFixed(1)}/${curatorConfig.intervalMinutes} min desde última checagem). Pulando ciclo.`,
+        );
+        writeGithubOutput("storage_mode", "cooldown");
+        writeGithubOutput("items_added", "0");
+        writeGithubOutput("needs_static_deploy", "false");
+        return;
+      }
+    }
+  }
 
   // 1. Check D1 availability & load existing URL hashes
-  const existingIds = new Set();
   let d1Available = false;
 
   const schemaCheck = await ensureD1NewsSchema();
@@ -828,27 +897,7 @@ async function main() {
     console.log(`[auto-news] D1 API indisponível (${schemaCheck.error}). Usando fallback estático.`);
   }
 
-  const staticFeed = readStaticFeed();
-  for (const item of staticFeed.items) {
-    if (item?.id) existingIds.add(String(item.id));
-  }
-
-  // Also check live public API if we have 0 local hashes
-  if (existingIds.size === 0 && LIVE_NEWS_API) {
-    try {
-      const liveRes = await fetch(LIVE_NEWS_API, { headers: { Accept: "application/json" } });
-      if (liveRes.ok) {
-        const liveData = await liveRes.json();
-        for (const it of liveData?.items || []) {
-          if (it?.id) existingIds.add(String(it.id));
-        }
-      }
-    } catch {
-      // ignore
-    }
-  }
-
-  // 2. Fetch all 13 official verified feeds in parallel
+  // 2. Fetch all 33 official & open verified feeds in parallel
   const feedResults = await Promise.all(OFFICIAL_SOURCES.map(fetchOfficialFeed));
   const okFeeds = feedResults.filter((r) => r.ok);
   const failedFeeds = feedResults.filter((r) => !r.ok);
@@ -865,7 +914,7 @@ async function main() {
 
   console.log(`[auto-news] Total capturado=${allRaw.length} | Inéditos=${unseen.length}`);
 
-  const batchLimit = BOOTSTRAP || existingIds.size < 25 ? 36 : 18;
+  const batchLimit = BOOTSTRAP || existingIds.size < 25 ? 36 : curatorConfig.maxCandidatesPerCycle;
   const candidates = selectBalancedCandidates(unseen, batchLimit);
 
   let curatedItems = [];
@@ -971,7 +1020,7 @@ async function main() {
     fs.mkdirSync(path.dirname(STATIC_FEED_PATH), { recursive: true });
     fs.writeFileSync(STATIC_FEED_PATH, `${JSON.stringify(nextPayload, null, 2)}\n`, "utf8");
 
-    const needsDeploy = itemsAdded > 0 || BOOTSTRAP;
+    const needsDeploy = true;
     console.log(
       `STORAGE_MODE=static_fallback ITEMS_ADDED=${itemsAdded} TOTAL_STORED=${mergedItems.length} SOURCES_OK=${okFeeds.length}/${OFFICIAL_SOURCES.length} ELAPSED_MS=${Date.now() - startedAt}`,
     );

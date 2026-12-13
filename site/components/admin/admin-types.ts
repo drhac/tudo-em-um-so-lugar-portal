@@ -118,6 +118,38 @@ export type AdminTutorPayload = {
   };
 };
 
+export type AdminNewsCuratorConfig = {
+  enabled: boolean;
+  intervalMinutes: number;
+  maxCandidatesPerCycle: number;
+};
+
+export type AdminNewsSyncRun = {
+  id: number;
+  checkedAt: string;
+  sourcesChecked: number;
+  candidatesFound: number;
+  itemsAdded: number;
+  status: string;
+  storageMode?: string;
+};
+
+export type AdminNewsCuratorPayload = {
+  config: AdminNewsCuratorConfig;
+  model: string;
+  feedsCount: number;
+  institutionsCount: number;
+  storageSource: "d1" | "static_fallback";
+  stats: {
+    totalItems: number;
+    distinctSources: number;
+    axisCounts: Record<string, number>;
+    topSources: Array<{ name: string; count: number }>;
+    lastSync: AdminNewsSyncRun | null;
+    syncRuns: AdminNewsSyncRun[];
+  };
+};
+
 export function formatBrtFromIso(iso: string | null | undefined): string {
   if (!iso) return "—";
   try {

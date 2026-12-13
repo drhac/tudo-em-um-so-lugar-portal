@@ -31,7 +31,6 @@ import {
   OFFICIAL_AGENCIES_LIST,
   REPERTORY_AXES,
   REPERTORY_AXIS_MAP,
-  TOTAL_MONITORED_FEEDS,
   type CuratedNewsItem,
   type PublicNewsPayload,
   type RepertoryAxisId,
@@ -304,7 +303,7 @@ export function AtualidadesView(): ReactNode {
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-naturezas opacity-75" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-naturezas" />
           </span>
-          Checagem automática a cada 30 min · 100% Fontes Oficiais
+          Fontes Oficiais Verificadas · Acervo Atualizado
         </span>
       </div>
 
@@ -331,10 +330,10 @@ export function AtualidadesView(): ReactNode {
             </h1>
 
             <p className="mt-2.5 text-sm leading-relaxed text-text-soft sm:text-[15px]">
-              Notícias recentes e <strong>100% gratuitas (sem paywall)</strong> capturadas diretamente
-              de agências oficiais, universidades públicas (<strong>UFPR, UEL, UEM, USP, Unicamp</strong>),
-              divulgação científica (<strong>FAPESP, Fiocruz, OPAS/OMS</strong>) e jornalismo aberto
-              usado no <strong>ENEM e vestibulares</strong> — organizadas por{" "}
+              Notícias recentes selecionadas diretamente de agências públicas, universidades federais
+              e estaduais (<strong>UFPR, UEL, UEM, USP, Unicamp</strong>), instituições científicas
+              (<strong>FAPESP, Fiocruz, OPAS/OMS</strong>) e veículos de referência usados no{" "}
+              <strong>ENEM e vestibulares</strong> — organizadas por{" "}
               <strong>eixos de repertório</strong>, <strong>tópicos</strong> e <strong>datas</strong>.
             </p>
           </div>
@@ -342,7 +341,7 @@ export function AtualidadesView(): ReactNode {
           <div className="flex flex-wrap items-center gap-2.5">
             <div className="rounded-2xl border border-line bg-deep/75 px-3.5 py-2.5 text-xs">
               <p className="text-[10px] font-semibold uppercase tracking-wider text-text-muted">
-                Última checagem
+                Última atualização
               </p>
               <p className="mt-0.5 flex items-center gap-1.5 font-mono text-xs font-semibold text-text">
                 <Clock size={12} aria-hidden="true" className="text-naturezas" />
@@ -355,7 +354,7 @@ export function AtualidadesView(): ReactNode {
                 Acervo verificado
               </p>
               <p className="mt-0.5 font-mono text-xs font-semibold tabular-nums text-text">
-                {payload?.totalCatalog ?? 0} notícias · {TOTAL_MONITORED_FEEDS} feeds
+                {payload?.totalCatalog ?? 0} notícias · {OFFICIAL_AGENCIES_LIST.length} instituições
               </p>
             </div>
 
@@ -633,7 +632,7 @@ export function AtualidadesView(): ReactNode {
             <p className="mx-auto mt-1.5 max-w-md text-xs leading-relaxed text-text-muted">
               {hasActiveFilters
                 ? "Experimente limpar um dos filtros de eixo, tópico, data ou agência oficial."
-                : `O curador automático verifica os ${TOTAL_MONITORED_FEEDS} feeds oficiais e abertos de 30 em 30 minutos e publica aqui apenas notícias verificadas de alta relevância para vestibulares.`}
+                : "Novas notícias oficiais de alta relevância para ENEM e vestibulares são incorporadas continuamente ao acervo."}
             </p>
             {hasActiveFilters ? (
               <button
@@ -816,12 +815,11 @@ export function AtualidadesView(): ReactNode {
           <div>
             <h2 className="flex items-center gap-2 font-display text-base font-semibold text-text">
               <ShieldCheck size={16} aria-hidden="true" className="text-naturezas" />
-              Compromisso Anti-Fake News · {OFFICIAL_AGENCIES_LIST.length} Instituições ({TOTAL_MONITORED_FEEDS} Feeds 100% Gratuitos)
+              Compromisso Anti-Fake News · {OFFICIAL_AGENCIES_LIST.length} Instituições Oficiais e de Referência
             </h2>
             <p className="mt-1 text-xs text-text-muted">
-              A IA curadora verifica estas fontes a cada 30 minutos e está bloqueada em código para
-              nunca publicar links fora desta lista oficial e aberta (zero paywall) nem alterar datas
-              ou URLs originais.
+              Todas as matérias publicadas têm origem direta nas instituições listadas abaixo,
+              preservando links, créditos e datas originais de publicação.
             </p>
           </div>
         </div>

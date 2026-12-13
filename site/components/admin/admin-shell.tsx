@@ -26,6 +26,8 @@ import { AdminOverviewTab } from "./admin-overview-tab";
 import { AdminSecurityTab } from "./admin-security-tab";
 import {
   formatBrtFromUnix,
+  type AdminNewsCuratorConfig,
+  type AdminNewsCuratorPayload,
   type AdminNote,
   type AdminTabId,
   type AdminTutorConfig,
@@ -86,6 +88,7 @@ export function AdminShell(): ReactNode {
   const [announcement, setAnnouncement] = useState<SiteAnnouncement>(DEFAULT_ANNOUNCEMENT);
   const [notes, setNotes] = useState<AdminNote[]>([]);
   const [tutorData, setTutorData] = useState<AdminTutorPayload | null>(null);
+  const [newsCuratorData, setNewsCuratorData] = useState<AdminNewsCuratorPayload | null>(null);
   const [githubRuns, setGithubRuns] = useState<GithubWorkflowRun[]>([]);
   const [githubError, setGithubError] = useState<string | null>(null);
 
@@ -109,7 +112,7 @@ export function AdminShell(): ReactNode {
         }
       };
 
-      const [logsRes, auditRes, manifestRes, secRes, cfgRes, notesRes, ghRes, tutorRes] = await Promise.all([
+      const [logsRes, auditRes, manifestRes, secRes, cfgRes, notesRes, ghRes, tutorRes, newsCuratorRes] = await Promise.all([
         fetchJson<LogsPayload>("/admin-data/auto-enrich-logs.json"),
         fetchJson<CurriculumAuditStatus>("/admin-data/curriculum-audit-status.json"),
         fetchJson<PortalManifest>("/admin-data/portal-manifest.json"),
@@ -118,6 +121,7 @@ export function AdminShell(): ReactNode {
         fetchJson<{ notes: AdminNote[] }>("/api/admin/notes"),
         fetchJson<{ runs: GithubWorkflowRun[]; error?: string }>("/api/admin/github-status"),
         fetchJson<AdminTutorPayload>("/api/admin/tutor"),
+        fetchJson<AdminNewsCuratorPayload>("/api/admin/news-curator"),
       ]);
 
       if (secRes.status === 401) {
@@ -132,6 +136,7 @@ export function AdminShell(): ReactNode {
       if (cfgRes.data?.announcement) setAnnouncement(cfgRes.data.announcement);
       if (notesRes.data?.notes) setNotes(notesRes.data.notes);
       if (tutorRes.data) setTutorData(tutorRes.data);
+      if (newsCuratorRes.data) setNewsCuratorData(newsCuratorRes.data);
       if (ghRes.data) {
         setGithubRuns(ghRes.data.runs || []);
         setGithubError(ghRes.data.error || null);
@@ -327,6 +332,22 @@ export function AdminShell(): ReactNode {
     }
     const data = (await res.json()) as { config: AdminTutorConfig };
     setTutorData((prev) => (prev ? { ...prev, config: data.config } : prev));
+    void loadProtectedData();
+  };
+
+  const handleSaveNewsCuratorConfig = async (next: AdminNewsCuratorConfig) => {
+    const res = await fetch("/api/admin/news-curator", {
+      method: "PUT",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ config: next }),
+    });
+    if (!res.ok) {
+      const err = (await res.json().catch(() => ({}))) as { error?: string };
+      throw new Error(err.error || "Erro ao salvar configuração da IA de Atualidades.");
+    }
+    const data = (await res.json()) as { config: AdminNewsCuratorConfig };
+    setNewsCuratorData((prev) => (prev ? { ...prev, config: data.config } : prev));
     void loadProtectedData();
   };
 
@@ -592,8 +613,10 @@ export function AdminShell(): ReactNode {
               announcement={announcement}
               notes={notes}
               tutorData={tutorData}
+              newsCuratorData={newsCuratorData}
               onSaveAnnouncement={handleSaveAnnouncement}
               onSaveTutorConfig={handleSaveTutorConfig}
+              onSaveNewsCuratorConfig={handleSaveNewsCuratorConfig}
               onCreateNote={handleCreateNote}
               onTogglePinNote={handleTogglePinNote}
               onDeleteNote={handleDeleteNote}

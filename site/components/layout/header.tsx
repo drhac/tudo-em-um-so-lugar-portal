@@ -183,8 +183,8 @@ export function Header() {
           <Link
             href="/atualidades/"
             aria-current={pathname?.startsWith("/atualidades") ? "page" : undefined}
-            aria-label="Atualidades & Repertório Oficial — Notícias verificadas a cada 30 minutos"
-            title="Atualidades & Repertório Oficial (checagem automática a cada 30 min)"
+            aria-label="Atualidades & Repertório Oficial — Notícias verificadas"
+            title="Atualidades & Repertório Oficial"
             className={`inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-base ease-standard focus-visible:outline-none focus-visible:shadow-focus active:scale-[0.97] sm:px-3 ${
               pathname?.startsWith("/atualidades")
                 ? "border-naturezas/55 bg-naturezas/15 text-text"

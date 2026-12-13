@@ -1,8 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type ChangeEvent, type FormEvent, type ReactNode } from "react";
+import Link from "next/link";
 import {
   AlertTriangle,
+  ArrowUpRight,
   Bell,
   Bot,
   CheckCircle2,
@@ -10,6 +12,7 @@ import {
   Database,
   Download,
   Eye,
+  Newspaper,
   Pin,
   PinOff,
   Plus,
@@ -24,6 +27,8 @@ import {
 import {
   downloadTextFile,
   formatBrtFromIso,
+  type AdminNewsCuratorConfig,
+  type AdminNewsCuratorPayload,
   type AdminNote,
   type AdminTutorConfig,
   type AdminTutorPayload,
@@ -164,8 +169,10 @@ export function AdminDataTab({
   announcement,
   notes,
   tutorData,
+  newsCuratorData,
   onSaveAnnouncement,
   onSaveTutorConfig,
+  onSaveNewsCuratorConfig,
   onCreateNote,
   onTogglePinNote,
   onDeleteNote,
@@ -173,8 +180,10 @@ export function AdminDataTab({
   announcement: SiteAnnouncement;
   notes: AdminNote[];
   tutorData: AdminTutorPayload | null;
+  newsCuratorData: AdminNewsCuratorPayload | null;
   onSaveAnnouncement: (next: SiteAnnouncement) => Promise<void>;
   onSaveTutorConfig: (next: AdminTutorConfig) => Promise<void>;
+  onSaveNewsCuratorConfig: (next: AdminNewsCuratorConfig) => Promise<void>;
   onCreateNote: (input: { title: string; body: string; category: string; pinned: boolean }) => Promise<void>;
   onTogglePinNote: (id: number, pinned: boolean) => Promise<void>;
   onDeleteNote: (id: number) => Promise<void>;
@@ -201,6 +210,16 @@ export function AdminDataTab({
   );
   const [savingTutor, setSavingTutor] = useState(false);
 
+  // News Curator AI form state
+  const [formNewsCurator, setFormNewsCurator] = useState<AdminNewsCuratorConfig>(
+    newsCuratorData?.config || {
+      enabled: true,
+      intervalMinutes: 30,
+      maxCandidatesPerCycle: 18,
+    },
+  );
+  const [savingNewsCurator, setSavingNewsCurator] = useState(false);
+
   // New note form state
   const [noteTitle, setNoteTitle] = useState("");
   const [noteBody, setNoteBody] = useState("");
@@ -223,6 +242,10 @@ export function AdminDataTab({
   useEffect(() => {
     if (tutorData?.config) setFormTutor(tutorData.config);
   }, [tutorData]);
+
+  useEffect(() => {
+    if (newsCuratorData?.config) setFormNewsCurator(newsCuratorData.config);
+  }, [newsCuratorData]);
 
   const showMsg = (kind: "ok" | "err", text: string) => {
     setFeedback({ kind, text });
@@ -367,6 +390,19 @@ export function AdminDataTab({
 
   const totalLocalBytes = slots.reduce((sum, s) => sum + s.bytes, 0);
 
+  const handleNewsCuratorSubmit = async (e: FormEvent) => {
+    e.preventDefault();
+    setSavingNewsCurator(true);
+    try {
+      await onSaveNewsCuratorConfig(formNewsCurator);
+      showMsg("ok", "Configuração da IA de Atualidades salva no Cloudflare D1.");
+    } catch (err) {
+      showMsg("err", err instanceof Error ? err.message : "Erro ao salvar configuração da IA de Atualidades.");
+    } finally {
+      setSavingNewsCurator(false);
+    }
+  };
+
   return (
     <div className="space-y-6">
       {feedback ? (
@@ -496,6 +532,151 @@ export function AdminDataTab({
             </div>
           </div>
         </form>
+      </section>
+
+      {/* News Curator AI Control Card (Cloudflare D1 + Cron Telemetry) */}
+      <section
+        aria-labelledby="admin-news-curator-heading"
+        className="rounded-2xl border border-naturezas/40 bg-surface p-5 shadow-card"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5">
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-naturezas/50 bg-[#080A0F] text-naturezas">
+              <Newspaper size={15} aria-hidden="true" />
+            </span>
+            <div>
+              <h2 id="admin-news-curator-heading" className="text-sm font-semibold text-text">
+                Controle da IA de Atualidades (Notícias Oficiais)
+              </h2>
+              <p className="text-[11px] text-text-muted">
+                Modelo dedicado: <strong className="font-mono text-text-soft">{newsCuratorData?.model || "nvidia/nemotron-3.5-super-vl-120b-a12b"}</strong> ·{" "}
+                {newsCuratorData?.feedsCount ?? 33} feeds ({newsCuratorData?.institutionsCount ?? 20} instituições oficiais) · Cron Cloudflare a cada{" "}
+                {formNewsCurator.intervalMinutes} min
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 text-[11px]">
+            <span
+              className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 font-semibold ${
+                formNewsCurator.enabled
+                  ? "border-naturezas/45 bg-naturezas/15 text-text"
+                  : "border-outros/50 bg-outros/15 text-text"
+              }`}
+            >
+              <Bot size={11} aria-hidden="true" />
+              {formNewsCurator.enabled ? "Curadoria ativa" : "Pausada pelo admin"}
+            </span>
+            <span className="rounded-full border border-line-ui bg-surface-2 px-2.5 py-0.5 tabular-nums text-text-soft">
+              Acervo: <strong className="text-text">{newsCuratorData?.stats.totalItems ?? 0}</strong> notícias ·{" "}
+              <strong className="text-text">{newsCuratorData?.stats.distinctSources ?? 0}</strong> fontes ativas
+            </span>
+            <Link
+              href="/atualidades/"
+              className="inline-flex items-center gap-1 rounded-full border border-line-strong bg-surface-2 px-2.5 py-0.5 font-semibold text-text transition-colors hover:border-naturezas/60"
+            >
+              Ver /atualidades/
+              <ArrowUpRight size={11} aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+
+        <form onSubmit={handleNewsCuratorSubmit} className="mt-4 grid grid-cols-1 gap-3.5 lg:grid-cols-12">
+          <label className="flex cursor-pointer items-center justify-between rounded-xl border border-line bg-surface-2/80 px-3.5 py-2.5 lg:col-span-4">
+            <span className="text-xs font-medium text-text">Curadoria automática ligada</span>
+            <input
+              type="checkbox"
+              checked={formNewsCurator.enabled}
+              onChange={(e) => setFormNewsCurator((prev) => ({ ...prev, enabled: e.target.checked }))}
+              className="h-4 w-4 accent-emerald-400"
+            />
+          </label>
+
+          <div className="lg:col-span-3">
+            <label htmlFor="news-interval" className="block text-[11px] font-medium text-text-muted">
+              Intervalo de checagem (min)
+            </label>
+            <input
+              id="news-interval"
+              type="number"
+              min={15}
+              max={240}
+              value={formNewsCurator.intervalMinutes}
+              onChange={(e) =>
+                setFormNewsCurator((prev) => ({
+                  ...prev,
+                  intervalMinutes: Math.max(15, Math.min(240, Number(e.target.value) || 30)),
+                }))
+              }
+              className="mt-1 h-9 w-full rounded-lg border border-line-ui bg-deep px-3 text-xs tabular-nums text-text focus:border-naturezas/70 focus:outline-none"
+            />
+          </div>
+
+          <div className="lg:col-span-5">
+            <label htmlFor="news-candidates" className="block text-[11px] font-medium text-text-muted">
+              Candidatos avaliados por ciclo (6–36)
+            </label>
+            <div className="mt-1 flex items-center gap-2">
+              <input
+                id="news-candidates"
+                type="number"
+                min={6}
+                max={36}
+                value={formNewsCurator.maxCandidatesPerCycle}
+                onChange={(e) =>
+                  setFormNewsCurator((prev) => ({
+                    ...prev,
+                    maxCandidatesPerCycle: Math.max(6, Math.min(36, Number(e.target.value) || 18)),
+                  }))
+                }
+                className="h-9 min-w-0 flex-1 rounded-lg border border-line-ui bg-deep px-3 text-xs tabular-nums text-text focus:border-naturezas/70 focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={savingNewsCurator}
+                className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border border-naturezas/60 bg-naturezas/18 px-3.5 text-xs font-semibold text-text transition-colors hover:bg-naturezas/28 disabled:opacity-50"
+              >
+                <Save size={13} aria-hidden="true" />
+                {savingNewsCurator ? "Salvando..." : "Salvar"}
+              </button>
+            </div>
+          </div>
+        </form>
+
+        {/* Recent 30-min Sync Runs Log */}
+        {newsCuratorData?.stats.syncRuns && newsCuratorData.stats.syncRuns.length > 0 ? (
+          <div className="mt-4 rounded-xl border border-line bg-deep/65 p-3">
+            <div className="flex items-center justify-between text-[11px] font-semibold text-text-muted">
+              <span>Últimas checagens automáticas</span>
+              <span className="font-mono text-[10px]">
+                Última: {formatBrtFromIso(newsCuratorData.stats.lastSync?.checkedAt)}
+              </span>
+            </div>
+            <div className="mt-2 divide-y divide-line/60">
+              {newsCuratorData.stats.syncRuns.slice(0, 5).map((run, idx) => (
+                <div
+                  key={`${run.checkedAt}-${idx}`}
+                  className="flex flex-wrap items-center justify-between gap-2 py-1.5 text-[11px]"
+                >
+                  <span className="font-mono text-text-soft">{formatBrtFromIso(run.checkedAt)}</span>
+                  <span className="text-text-muted">
+                    {run.sourcesChecked}/33 feeds · {run.candidatesFound} avaliados ·{" "}
+                    <strong className="text-text">+{run.itemsAdded} publicadas</strong>
+                  </span>
+                  <span
+                    className={`rounded-full border px-2 py-0.5 text-[10px] font-semibold ${
+                      run.status === "ok"
+                        ? "border-naturezas/40 bg-naturezas/12 text-text"
+                        : "border-danger/45 bg-danger/12 text-danger"
+                    }`}
+                  >
+                    {run.status === "ok" ? "OK" : run.status}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        ) : null}
       </section>
 
       {/* Cloud Controls: Announcement Banner + Operational Notes */}
