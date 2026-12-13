@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "d9bdececb3f7257079efb17f",
+      "title": "Sérvia investiga possível sabotagem em explosões que devastaram cidade",
+      "summary": "Autoridades sérvias investigam causas de explosões em fábrica de explosivos perto de Belgrado que feriram mais de 1,7 mil pessoas. O número de mortos subiu para 13 e o governo decretou três dias de luto.",
+      "repertoryTip": "Cite em discussões sobre segurança industrial, desastres tecnológicos e gestão de riscos em áreas urbanas e industriais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desastre Industrial",
+        "Segurança Pública",
+        "Sérvia",
+        "Investigação"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/s%C3%A9rvia-investiga-poss%C3%ADvel-sabotagem-em-explos%C3%B5es-que-devastaram-cidade/a-80212287?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-13T13:03:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T13:21:19.555Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "208a2983075507d425423d7f",
       "title": "Inmetro alerta para escolha de brinquedos seguros no Natal",
       "summary": "Brinquedos sem certificação ou inadequados à idade podem causar acidentes como intoxicação e engasgo. No Brasil, produtos para crianças de até 14 anos precisam ser registrados pelo Inmetro.",
@@ -843,6 +871,35 @@
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-13T12:21:28.293Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "df32d906a53fda6f46c6b672",
+      "title": "EUA abrem caminho para excluir migrantes ilegais do censo",
+      "summary": "O Departamento de Justiça dos Estados Unidos divulgou memorando afirmando que o governo não é obrigado a contabilizar migrantes ilegais no censo decenal. O documento revoga orientação de 1988 que exigia a contagem de indivíduos em situação irregular.",
+      "repertoryTip": "Cite como exemplo de política migratória e exclusão demográfica em redações sobre direitos humanos, desigualdade e geopolítica populacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migração",
+        "Censo Populacional",
+        "Direitos Humanos",
+        "Política Migratória"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
+      "publishedAt": "2026-12-12T18:58:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T13:21:19.555Z",
+      "relevanceScore": 5
     },
     {
       "id": "7d476ec765584bf9cde2f113",
@@ -2146,6 +2203,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "b3ad9e83bf695cd8458019d4",
+      "title": "Comissão de Esporte aprova 70 projetos no biênio 2025-2026",
+      "summary": "A Comissão de Esporte do Senado aprovou 70 propostas no biênio 2025-2026, incluindo a criação da Universidade Federal do Esporte e organização da Copa do Mundo Feminina. Foram realizadas 42 reuniões entre deliberativas e audiências públicas.",
+      "repertoryTip": "Cite como exemplo de políticas públicas para esporte, educação e grandes eventos esportivos no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Política Pública",
+        "Esporte",
+        "Educação Superior",
+        "Legislação"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-esporte-aprova-70-projetos-no-bienio-2025-2026",
+      "publishedAt": "2026-12-11T17:28:41.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T13:21:19.555Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "40c923ca46b71278c5daf96b",
       "title": "Câmara aprova PEC do ajuste fiscal com limites a despesas públicas e emendas",
       "summary": "A Câmara dos Deputados aprovou a PEC 26/2026, que estabelece limites para o crescimento das despesas públicas e prevê cortes no custeio administrativo e nas emendas parlamentares. O texto será promulgado após retirada de trechos aprovados pelo Senado.",
@@ -2199,6 +2285,35 @@
       "publishedAt": "2026-12-11T16:48:00.000Z",
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T10:51:18.017Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "640d981ea0e21047cc35f094",
+      "title": "Câmara aprova urgência para proposta de política de tecnologia social e outros projetos",
+      "summary": "A Câmara dos Deputados aprovou urgência para proposta de política de tecnologia social. Outra proposta obriga academias de ginástica a exigir preenchimento de questionário de saúde antes da matrícula.",
+      "repertoryTip": "Use como exemplo de inovação social e políticas públicas voltadas à inclusão e ao bem-estar da população.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "saude"
+      ],
+      "topics": [
+        "Tecnologia Social",
+        "Políticas Públicas",
+        "Inclusão Social",
+        "Saúde"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação Física"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328814-camara-aprova-urgencia-para-proposta-de-politica-de-tecnologia-social-e-outros-projetos",
+      "publishedAt": "2026-12-11T16:40:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T13:21:19.555Z",
       "relevanceScore": 4
     },
     {
@@ -4168,6 +4283,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "554b5d681cfb914a923f6035",
+      "title": "Ataques desalojam quase 55 mil pessoas no norte de Moçambique",
+      "summary": "Escritório da ONU para Coordenação de Assuntos Humanitários informa que ataques deslocaram quase 55 mil pessoas no norte de Moçambique, mais da metade crianças. A resposta humanitária enfrenta falta de recursos, chuvas e surto de cólera.",
+      "repertoryTip": "Use como repertório sobre crises humanitárias, deslocamento forçado e vulnerabilidade infantil em contextos de conflito armado.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Deslocamento Forçado",
+        "Crise Humanitária",
+        "Moçambique",
+        "Cólera"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855123",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-13T13:21:19.555Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "6ce9e653bd6055309cae6d1b",
       "title": "Jovem devoto de Carlo Acutis fica em 1º lugar no ITA",
       "summary": "Felipe Brandão Souto, de 19 anos, conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA).",
@@ -4849,6 +4993,15 @@
   ],
   "syncRuns": [
     {
+      "id": 25,
+      "checkedAt": "2026-12-13T13:21:03.553Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 24,
       "checkedAt": "2026-12-13T12:51:07.548Z",
       "sourcesChecked": 33,
@@ -5018,16 +5171,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 5,
-      "checkedAt": "2026-12-13T03:21:08.177Z",
-      "sourcesChecked": 15,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T12:51:07.548Z"
+  "updatedAt": "2026-12-13T13:21:03.553Z"
 }
