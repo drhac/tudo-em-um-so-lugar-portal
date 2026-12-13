@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "996bcfa84362fdf63b771dfa",
+      "title": "Brasil ganha plataforma gratuita para restauração com espécies nativas",
+      "summary": "Ferramenta 'O que plantar' orienta a escolha de espécies nativas para projetos de restauração ecológica, evitando o uso inadequado de plantas em biomas onde não são adaptadas.",
+      "repertoryTip": "Use como repertório sobre políticas ambientais, recuperação de biomas e desenvolvimento sustentável, temas frequentes em Redação ENEM e provas de Geografia e Biologia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Restauração Ecológica",
+        "Espécies Nativas",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/brasil-ganha-plataforma-para-orientar-restauracao-com-especies-nativas/",
+      "publishedAt": "2026-12-13T04:51:19.570Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-13T04:51:41.021Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "29fde3fe7be388b86627e42c",
       "title": "Fotos e IA documentam regresso de baleias-jubarte ao Rio de Janeiro",
       "summary": "Pesquisadora utiliza inteligência artificial e fotografia para documentar o retorno de baleias-jubarte à costa do Rio de Janeiro, registrando caudas dos animais no Atlântico.",
@@ -116,6 +143,60 @@
       "relevanceScore": 4
     },
     {
+      "id": "cd39942d6cd768a15360b98d",
+      "title": "Roubo da Mona Lisa em 1911 tornou a obra a mais famosa do mundo",
+      "summary": "Em agosto de 1911, a Mona Lisa foi roubada do Museu do Louvre, em Paris, e ficou desaparecida por dois anos; o crime transformou o retrato de Leonardo da Vinci na obra-prima mais famosa da história.",
+      "repertoryTip": "Cite como marco histórico do patrimônio cultural e da relação entre crime, mídia e valorização da arte, relevante para Redação ENEM e provas de História e Arte.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "História da Arte",
+        "Roubo da Mona Lisa"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmd91p74nllyo",
+      "publishedAt": "2026-12-13T00:38:39.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T04:51:41.021Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8f7e93c87ebdf06dfdd86599",
+      "title": "Palácio do Alvorada inaugura árvore e programação especial de Natal",
+      "summary": "A área de visitação do Palácio da Alvorada, em Brasília, recebeu pela primeira vez uma programação especial de Natal, gratuita e aberta ao público, com apresentações da Banda Pé do Cerrado e da Orquestra Ouro Preto.",
+      "repertoryTip": "Use como exemplo de patrimônio cultural brasileiro e abertura de espaços institucionais à população, conectando à discussão sobre cultura e cidadania na Redação ENEM.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Cultura Brasileira",
+        "Palácio do Alvorada"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal",
+      "publishedAt": "2026-12-13T00:32:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T04:51:41.021Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "5b1326dcf86ae6174888520d",
       "title": "Bélgica: premiê de ultradireita renuncia após impasse orçamentário",
       "summary": "Bart De Wever renunciou ao cargo de primeiro-ministro da Bélgica após racha na coalizão sobre cortes de 10 bilhões de euros até 2029. Discussões sobre plano de austeridade desencadearam protestos e greves nacionais.",
@@ -228,6 +309,34 @@
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-13T04:21:27.876Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "ab6ce40ce6eddddf2cbe3d08",
+      "title": "Alemães protestam após AfD eleger primeiro governador de ultradireita",
+      "summary": "Atos ocorreram em mais de 40 cidades da Alemanha dias depois de Ulrich Siegmund assumir o governo da Saxônia-Anhalt; manifestantes cobram procedimento para banir o partido anti-imigração.",
+      "repertoryTip": "Cite para discutir ascensão de extremismos, democracia e xenofobia na geopolítica contemporânea, útil para Redação ENEM e questões de Sociologia e História.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Extrema Direita",
+        "Democracia",
+        "Imigração"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/alem%C3%A3es-protestam-ap%C3%B3s-afd-eleger-1%C2%BA-governador-de-ultradireita/a-80210453?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-12T21:11:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-13T04:51:41.021Z",
+      "relevanceScore": 5
     },
     {
       "id": "7d476ec765584bf9cde2f113",
@@ -1104,6 +1213,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "1ba5b8618a4183a753073ac8",
+      "title": "Brasil registra alta nos nascimentos e Anvisa suspende dois antibióticos",
+      "summary": "O país teve o primeiro aumento no número de nascimentos em seis anos; a Anvisa suspendeu venda e distribuição de lotes de dois antibióticos, enquanto o Ministério da Saúde liberou R$ 1,08 milhão.",
+      "repertoryTip": "Use para abordar políticas de saúde pública, acesso a medicamentos e desafios demográficos do SUS em Redação ENEM e provas de Biologia e Sociologia.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Demografia",
+        "Anvisa"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/giro-saude-destaca-alta-nos-nascimentos-no-brasil-e-suspensao-de-venda-e-distribuicao-de-dois",
+      "publishedAt": "2026-12-11T15:36:07.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-13T04:51:41.021Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "87d020c6618d3a586e4139ef",
       "title": "4 em cada 10 já pensaram em desistir do mestrado, doutorado ou pós-doc",
       "summary": "Pesquisa da Capes mostra que 39,4% de estudantes de mestrado, doutorado e pós-doutorado no Brasil já consideraram abandonar a formação. Dificuldades financeiras, pessoais ou familiares são o principal motivo, citado por 67,6%.",
@@ -1696,6 +1833,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "52ff8877aee35a9e3d555dd2",
+      "title": "Unicamp lança atlas escolar sobre território, história e cultura Guarani-Mbya",
+      "summary": "Obra fruto de 13 anos de extensão da Unicamp no litoral paulista supre falta de materiais didáticos e fortalece a educação indígena Guarani-Mbya na aldeia Ribeirão Silveira.",
+      "repertoryTip": "Cite como exemplo de educação inclusiva e valorização de povos originários, conectando à discussão sobre direito à educação diferenciada e reparação histórica na Redação ENEM e vestibulares.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Educação Indígena",
+        "Povos Originários",
+        "Direito à Educação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/04/atlas-escolar-guarani-mbya-retrata-territorio-historia-e-cultura-da-aldeia-ribeirao-silveira/",
+      "publishedAt": "2026-12-04T14:44:33.000Z",
+      "publishedDate": "2026-12-04",
+      "curatedAt": "2026-12-13T04:51:41.021Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4340870eef4816947d638047",
       "title": "Mortes por sarampo atingem mínimo histórico, mas lacunas de imunização ameaçam avanços",
       "summary": "A OPAS/OMS informa que as mortes por sarampo atingiram um mínimo histórico, mas lacunas de imunização ameaçam os avanços conquistados no controle da doença.",
@@ -1811,6 +1976,15 @@
   ],
   "syncRuns": [
     {
+      "id": 8,
+      "checkedAt": "2026-12-13T04:51:15.443Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 7,
       "checkedAt": "2026-12-13T04:21:08.409Z",
       "sourcesChecked": 33,
@@ -1874,5 +2048,5 @@
       "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T04:21:08.409Z"
+  "updatedAt": "2026-12-13T04:51:15.443Z"
 }
