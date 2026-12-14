@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "84f460b182a21f6de20ad1b4",
+      "title": "Reino Unido acusa Rússia de ataque cibernético contra setor energético",
+      "summary": "Reino Unido impôs sanções a unidade russa considerada responsável por ataque cibernético contra o setor energético, ocorrido em junho. Comitê especializado acredita que guerra híbrida se intensificará em 2027.",
+      "repertoryTip": "Cite em redações sobre geopolítica, guerra híbrida, segurança energética e conflitos internacionais contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Guerra Cibernética",
+        "Reino Unido",
+        "Rússia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/reino-unido-acusa-r%C3%BAssia-de-ataque-cibern%C3%A9tico-contra-setor-energ%C3%A9tico/a-80218905?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T12:07:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T12:21:25.310Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b7c64b0e109f42eec8f282f8",
+      "title": "Debate aponta preocupação com avanço da IA e vulnerabilidade cibernética",
+      "summary": "Avanço acelerado da inteligência artificial elevou frequência e complexidade de ataques cibernéticos, com perdas que podem chegar a R$ 45 bilhões por ano no Brasil. Audiência pública da CCT do Senado discutiu soberania digital e disputa geopolítica entre China e Estados Unidos.",
+      "repertoryTip": "Use como repertório sobre tecnologia, segurança nacional, soberania digital e regulação da inteligência artificial em redações sobre ciência, tecnologia e inovação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Segurança Cibernética",
+        "Soeiranidade Digital",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/debate-aponta-preocupacao-com-avanco-da-ia-e-vulnerabilidade-cibernetica",
+      "publishedAt": "2026-12-14T12:02:44.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T12:21:25.310Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4bc9d862740bd360d275f4fb",
       "title": "Consulta a indígenas sobre mineração divide opiniões no Senado",
       "summary": "O Grupo de Trabalho sobre Regulamentação da Mineração em Terras Indígenas debateu a consulta às comunidades. A Articulação dos Povos Indígenas do Brasil é contra a atividade, enquanto a União Nacional dos Produtores e Agricultores Indígenas defende o interesse de algumas comunidades.",
@@ -28,6 +86,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T11:51:34.490Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "4aae9c756b8116a8918315a4",
+      "title": "Rio Grande do Sul tem aviso de grande perigo de tempestades",
+      "summary": "Aviso de grande perigo para tempestades permanece ativo no Rio Grande do Sul, abrangendo faixa do extremo oeste ao extremo sul do estado. Pancadas fortes de chuva, trovoadas, rajadas de vento, eventual queda de granizo e episódios de tempo severo são esperados na Região Sul nos próximos dias, segundo o Instituto Nacional de Meteorologia.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e vulnerabilidade socioambiental em redações sobre mudanças climáticas, desastres naturais e políticas de prevenção e adaptação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Eventos Climáticos Extremos",
+        "Rio Grande do Sul",
+        "Meteorologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências da Natureza",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-grande-do-sul-tem-aviso-de-grande-perigo-de-tempestades",
+      "publishedAt": "2026-12-14T11:35:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T12:21:25.310Z",
+      "relevanceScore": 4
     },
     {
       "id": "2f116e45f1c0bc4dd6bdafc0",
@@ -6101,90 +6188,18 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T09:21:31.567Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "dabca11b31c43770bc16d11f",
-      "title": "Mostra de Pesquisas Científicas reúne mais de 300 alunos de especializações EaD da UEL",
-      "summary": "O encontro reuniu pesquisas científicas e relatos de experiências de alunos de cinco cursos de especialização a distância da UEL, em diversas áreas do conhecimento.",
-      "repertoryTip": "Cite como exemplo de expansão da educação a distância e produção científica no ensino superior público paranaense.",
-      "axis": "educacao",
-      "secondaryAxes": [],
-      "topics": [
-        "Educação a Distância",
-        "Pesquisa Científica",
-        "Ensino Superior"
-      ],
-      "subjects": [
-        "Educação",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/ultimas/2026/12/09/mostra-pesquisas-cientificas-alunos-das-especializacoes-ead-da-uel/",
-      "publishedAt": "2026-12-09T20:24:13.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T14:51:33.684Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "1e1ca2f65b10c4eb787085ba",
-      "title": "OPAS adverte que risco de dengue persiste apesar da queda de casos",
-      "summary": "A OPAS alerta que o risco de dengue persiste apesar da queda de casos e pede preparação diante dos possíveis efeitos do El Niño, que pode favorecer a proliferação do mosquito transmissor.",
-      "repertoryTip": "Use para discutir vigilância epidemiológica, mudanças climáticas e saúde pública, mostrando a relação entre fenômenos climáticos e surtos de doenças.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Dengue",
-        "El Niño",
-        "OPAS/OMS",
-        "Epidemiologia"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "OPAS / OMS Brasil",
-      "sourceDomain": "www.paho.org",
-      "sourceUrl": "https://www.paho.org/en/news/9-12-2026-paho-warns-dengue-risk-persists-despite-decline-cases-urges-preparedness-potential",
-      "publishedAt": "2026-12-09T15:58:11.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "34377fa68c38a41e63abcc1a",
-      "title": "Selo Clima Paraná reconhece ações da UEL na agenda climática",
-      "summary": "A UEL recebeu o Selo Clima Paraná, certificado dado a organizações públicas e privadas que realizam ações comprometidas com práticas ambientais, sociais e de governança. A iniciativa reconhece o compromisso institucional com a agenda climática.",
-      "repertoryTip": "Use como exemplo de governança ambiental e sustentabilidade em instituições de ensino, ligando educação e políticas públicas climáticas.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao",
-        "geografico"
-      ],
-      "topics": [
-        "Mudanças Climáticas",
-        "Sustentabilidade",
-        "Governança Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/institucional/2026/12/09/universidade-ganha-certificacao-selo-clima-parana/",
-      "publishedAt": "2026-12-09T14:47:05.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T15:21:19.972Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 71,
+      "checkedAt": "2026-12-14T12:21:08.384Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 70,
       "checkedAt": "2026-12-14T11:51:05.448Z",
@@ -6355,16 +6370,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 51,
-      "checkedAt": "2026-12-14T02:21:08.015Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T11:51:05.448Z"
+  "updatedAt": "2026-12-14T12:21:08.384Z"
 }
