@@ -29,6 +29,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "4e984ca71d31483bf9dfb575",
+      "title": "Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos",
+      "summary": "O ex-primeiro-ministro do Canadá Paul Martin morreu aos 88 anos. A morte foi anunciada pelo atual chefe de governo canadense, Mark Carney, que lamentou a perda do ex-governante.",
+      "repertoryTip": "Cite como exemplo de liderança política em sistemas parlamentares e relações internacionais, útil para temas de geopolítica e democracia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Canadá",
+        "Relações Internacionais",
+        "Liderança Política",
+        "Democracia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
+      "publishedAt": "2026-12-14T00:43:18.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-14T02:21:32.444Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "ce2334e8fcf82ecb4aafbde8",
       "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
       "summary": "O presidente dos Estados Unidos, Donald Trump, recebe líderes mundiais para a cúpula do G20 em Miami após perder o controle do Congresso nas eleições de meio de mandato.",
@@ -6152,37 +6179,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T17:51:17.359Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "6c7749b320e2141ae7f10c7e",
-      "title": "Um ano após restrição de redes sociais para menores de 16 anos na Austrália, estudo mostra que maioria dos adolescentes ainda navega nelas",
-      "summary": "Estudo analisa o impacto das restrições às redes sociais implementadas pela Austrália, as primeiras do mundo. Mostra que grandes plataformas de tecnologia não estão fazendo o suficiente para manter crianças longe dos riscos.",
-      "repertoryTip": "Cite em redações sobre proteção de crianças e adolescentes na internet, regulação de big techs e impacto das redes sociais na saúde mental juvenil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "educacao"
-      ],
-      "topics": [
-        "Redes Sociais",
-        "Infância e Adolescência",
-        "Regulação Tecnológica"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas-298592",
-      "publishedAt": "2026-12-08T17:07:06.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T17:21:24.667Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 51,
+      "checkedAt": "2026-12-14T02:21:08.015Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 50,
       "checkedAt": "2026-12-14T01:51:09.750Z",
@@ -6353,16 +6361,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 31,
-      "checkedAt": "2026-12-13T16:21:03.364Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T01:51:09.750Z"
+  "updatedAt": "2026-12-14T02:21:08.015Z"
 }
