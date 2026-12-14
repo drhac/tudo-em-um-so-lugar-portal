@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "fba41a27afb1c38c7da3a250",
+      "title": "Irã ataca centro de comunicações de drones dos EUA no Kuwait",
+      "summary": "A Guarda Revolucionária Islâmica do Irã atacou um centro de comunicações usado para guiar drones americanos na base aérea de Ali Al Salem, no Kuwait, segundo a agência estatal IRNA.",
+      "repertoryTip": "Utilize em redações sobre geopolítica do Oriente Médio, tensões internacionais e o uso de tecnologia militar em conflitos contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Conflito Irã-EUA",
+        "Tecnologia Militar"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/guarda-revolucionaria-islamica-do-ira-afirma-ter-atacado-o-centro-de-comunicacoes-de-drones-dos-eua-no-kuwait.ghtml",
+      "publishedAt": "2026-12-14T03:44:01.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T03:51:24.642Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "732602ce3c89f747049610aa",
       "title": "Trump barra participação da África do Sul no G20 deste ano",
       "summary": "Os Estados Unidos impediram a participação do presidente Cyril Ramaphosa e do governo sul-africano na cúpula do G20 em Miami, acusando o país de 'genocídio branco'.",
@@ -6157,34 +6184,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T18:21:34.298Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "5f53e1c0e0a7ad9038d5b850",
-      "title": "Evento na UEL debate Ciência e Educação Matemática",
-      "summary": "O Programa de Pós-Graduação da UEL promoveu encontro reunindo estudantes, egressos e docentes para debater Ciência e Educação Matemática, estimulando a troca de experiências acadêmicas.",
-      "repertoryTip": "Cite como exemplo de valorização do ensino de ciências e matemática, relevante para discussões sobre educação básica e formação de professores no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [],
-      "topics": [
-        "Educação Matemática",
-        "Ensino de Ciências",
-        "Universidade Pública"
-      ],
-      "subjects": [
-        "Matemática",
-        "Educação",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/pos-graduacao/2026/12/08/evento-reune-estudantes-egressos-e-docentes-para-debater-ciencia-e-educacao-matematica/",
-      "publishedAt": "2026-12-08T17:31:27.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T18:51:22.790Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 54,
+      "checkedAt": "2026-12-14T03:51:10.386Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 53,
       "checkedAt": "2026-12-14T03:21:03.167Z",
@@ -6355,16 +6366,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 34,
-      "checkedAt": "2026-12-13T17:51:04.409Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T03:21:03.167Z"
+  "updatedAt": "2026-12-14T03:51:10.386Z"
 }
