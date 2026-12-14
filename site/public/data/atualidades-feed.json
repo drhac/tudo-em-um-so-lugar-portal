@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "c013e32213e2ca4d9e8d42a9",
+      "title": "Explosão em mina de carvão mata uma pessoa e deixa 50 desaparecidas na Índia",
+      "summary": "Uma explosão na Mina de Carvão Chinakuri nº 3, em Bengala Ocidental, Índia, deixou pelo menos 50 trabalhadores presos. O acúmulo de gás perigoso dificulta os resgates.",
+      "repertoryTip": "Use para discutir condições de trabalho precárias, mineração, segurança do trabalhador e impactos da extração de combustíveis fósseis.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mineração",
+        "Direitos Trabalhistas",
+        "Acidentes Industriais",
+        "Índia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml",
+      "publishedAt": "2026-12-14T05:31:18.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T05:51:24.915Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "30761e51f123c78cce187ad3",
       "title": "Amigo secreto na firma: trabalhador não é obrigado a participar",
       "summary": "Reportagem do G1 Economia esclarece que a participação em amigo secreto corporativo é opcional e orienta sobre como recusar sem prejudicar a carreira, abordando relações de trabalho e convívio profissional.",
@@ -3117,6 +3145,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "359b0ccaee41a07881f5b65d",
+      "title": "Mineração urbana: a riqueza do lixo que o Brasil deixa escapar",
+      "summary": "O Brasil recupera apenas 3% dos resíduos de eletroeletrônicos. A falta de fiscalização, infraestrutura e tecnologia limita o aproveitamento de metais valiosos.",
+      "repertoryTip": "Use como exemplo de economia circular, gestão de resíduos sólidos e a necessidade de políticas públicas para reciclagem e mineração urbana.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Resíduos Sólidos",
+        "Reciclagem",
+        "Economia Circular",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/minera%C3%A7%C3%A3o-urbana-a-riqueza-do-lixo-que-o-brasil-deixa-escapar/a-80197575?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-11T19:10:00.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-14T05:51:24.915Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cd4007add6c184e2f87bb0f8",
       "title": "Pesca artesanal na Baía de Guanabara ganha reforço com formatura de aprendizes em carpintaria naval",
       "summary": "26 participantes de sete municípios da Bacia Hidrográfica da Baía de Guanabara se formam em carpintaria naval no Hangar Náutico da UFRJ, na Ilha do Fundão. A iniciativa fortalece a pesca artesanal local.",
@@ -6123,66 +6180,18 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T16:51:24.388Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "6ce9e653bd6055309cae6d1b",
-      "title": "Jovem devoto de Carlo Acutis fica em 1º lugar no ITA",
-      "summary": "Felipe Brandão Souto, de 19 anos, conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA).",
-      "repertoryTip": "Use para discutir meritocracia, acesso à educação de excelência e o papel da família e da fé na trajetória educacional.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Vestibular",
-        "ITA",
-        "Educação de Excelência",
-        "Meritocracia"
-      ],
-      "subjects": [
-        "Matemática",
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/devoto-de-carlo-acutis-e-nossa-senhora-jovem-recebe-noticia-do-1o-lugar-no-ita-com-terco-nas-maos-vou-a-aparecida-agradecer.ghtml",
-      "publishedAt": "2026-12-09T10:23:52.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T10:21:31.882Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "bf1f6bde6a97e39882ef44ab",
-      "title": "IBGE abre consulta pública para o 14º Censo Demográfico Domiciliar",
-      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou consulta pública temática para reunir contribuições da sociedade sobre o conteúdo dos questionários do 14º Censo Demográfico Domiciliar. A iniciativa busca definir os temas que serão investigados no próximo censo brasileiro.",
-      "repertoryTip": "Cite como exemplo de participação social na definição de políticas públicas e importância de dados demográficos precisos para planejamento de saúde, educação e infraestrutura.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Censo Demográfico",
-        "IBGE",
-        "Dados Sociais",
-        "Planejamento Público"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Matemática"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48996-ibge-abre-consulta-publica-para-discutir-conteudo-dos-questionarios-do-14-censo-demografico-domiciliar.html",
-      "publishedAt": "2026-12-09T08:21:33.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T08:21:33.172Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 58,
+      "checkedAt": "2026-12-14T05:51:08.317Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 57,
       "checkedAt": "2026-12-14T05:21:08.951Z",
@@ -6353,16 +6362,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 38,
-      "checkedAt": "2026-12-13T19:51:04.052Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T05:21:08.951Z"
+  "updatedAt": "2026-12-14T05:51:08.317Z"
 }
