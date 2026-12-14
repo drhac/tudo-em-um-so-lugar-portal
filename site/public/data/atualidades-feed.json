@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "2a17418643240a4ba98bfa0d",
+      "title": "Terremoto de magnitude 5,6 deixa 14 mortos na província de Gansu, na China",
+      "summary": "Tremor atingiu o condado de Huining, na cidade de Baiyin, noroeste da China, deixando pelo menos 14 mortos segundo a agência estatal Xinhua. Redes sismológicas registraram magnitudes entre 5,6 e 5,8.",
+      "repertoryTip": "Use como exemplo de desastre natural, vulnerabilidade socioambiental e gestão de riscos em provas de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Terremoto",
+        "Desastre Natural",
+        "China",
+        "Gestão de Riscos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
+      "publishedAt": "2026-12-14T01:00:59.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-14T01:51:29.726Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ce2334e8fcf82ecb4aafbde8",
       "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
       "summary": "O presidente dos Estados Unidos, Donald Trump, recebe líderes mundiais para a cúpula do G20 em Miami após perder o controle do Congresso nas eleições de meio de mandato.",
@@ -6152,37 +6180,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T17:21:24.667Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "47263f58c4424f495454bd91",
-      "title": "Estudante cearense é aprovado em 1º lugar no vestibular 2027 do ITA após estudar 13 horas por dia",
-      "summary": "Felipe Brandão Souto, de 19 anos, conquistou o 1º lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA), divulgado nesta terça-feira (8). O cearense estudava até 13 horas por dia e chegou à colocação mais alta depois de três tentativas.",
-      "repertoryTip": "Cite como exemplo de superação, meritocracia e desigualdade de oportunidades no acesso ao ensino superior, útil para redações sobre educação e mobilidade social.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Vestibular",
-        "Ensino Superior",
-        "Desigualdade Educacional",
-        "Superação"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Educação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/08/jovem-que-estudava-ate-13-horas-por-dia-e-aprovado-em-1o-lugar-no-vestibular-do-ita-ainda-nao-caiu-a-ficha.ghtml",
-      "publishedAt": "2026-12-08T16:42:39.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T12:21:28.293Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 50,
+      "checkedAt": "2026-12-14T01:51:09.750Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 49,
       "checkedAt": "2026-12-14T01:21:12.443Z",
@@ -6353,16 +6362,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 30,
-      "checkedAt": "2026-12-13T15:51:10.882Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T01:21:12.443Z"
+  "updatedAt": "2026-12-14T01:51:09.750Z"
 }
