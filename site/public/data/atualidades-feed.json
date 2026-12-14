@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "997a08ef4bd145352e425fbd",
+      "title": "Data center no Cerrado mineiro acende alerta de risco à biodiversidade",
+      "summary": "Projeto de data center em Paracatu, Minas Gerais, está em área de escassez hídrica e envolve derrubada de árvores no Cerrado.",
+      "repertoryTip": "Use para discutir tensão entre desenvolvimento tecnológico, consumo de recursos hídricos e preservação da biodiversidade no bioma Cerrado.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Cerrado",
+        "Escassez Hídrica",
+        "Data Centers",
+        "Biodiversidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/data-center-no-cerrado-mineiro-acende-alerta-de-risco-a-biodiversidade/",
+      "publishedAt": "2026-12-14T23:39:56.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T23:51:25.018Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d40e43777b768c93352a8a87",
+      "title": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
+      "summary": "O Estado brasileiro pediu desculpas pela Chacina da Candelária, ocorrida em 1993, e por atentados contra sobreviventes. Autoridades federais e estaduais pactuaram medidas de reparação, incluindo pagamento de indenizações e formalização de políticas públicas.",
+      "repertoryTip": "Cite como exemplo de reparação histórica e responsabilidade do Estado por violações de direitos humanos, abordando justiça de transição e memória social na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Reparação Histórica",
+        "Chacina da Candelária"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
+      "publishedAt": "2026-12-14T23:37:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T23:51:25.018Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "853c06dc96f4390f63a99e10",
+      "title": "Câmara aprova acordo entre Brasil e França sobre segurança na troca de informações protegidas",
+      "summary": "A Câmara dos Deputados aprovou acordo entre Brasil e França sobre segurança na troca de informações protegidas; o texto segue para análise do Senado.",
+      "repertoryTip": "Cite como exemplo de cooperação internacional, soberania e proteção de dados em acordos bilaterais entre nações.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Brasil e França",
+        "Segurança da Informação"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329428-camara-aprova-acordo-entre-brasil-e-franca-sobre-seguranca-na-troca-de-informacoes-protegidas",
+      "publishedAt": "2026-12-14T23:36:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T23:51:25.018Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "c6f6f21111d400c908491ae7",
       "title": "Morte de Raoni é destaque na imprensa internacional",
       "summary": "Veículos estrangeiros exaltam trajetória do cacique Kayapó e sua luta de décadas em defesa dos povos indígenas e pela Amazônia.",
@@ -501,6 +583,32 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T19:51:26.709Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "70e098ed48fae045f5c79f24",
+      "title": "Como células de outros seres humanos vivem dentro de você — e moldam a sua saúde",
+      "summary": "Células quiméricas, de outros seres humanos, podem oferecer pistas sobre herança genética e funcionamento do corpo humano.",
+      "repertoryTip": "Apresente como exemplo de avanço científico em genética e biologia celular, útil para redações sobre ciência, saúde e corpo humano.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Células Quiméricas",
+        "Genética",
+        "Saúde Humana"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6742kwl7gwpo",
+      "publishedAt": "2026-12-14T19:45:12.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T23:51:25.018Z",
+      "relevanceScore": 3
     },
     {
       "id": "1ac5e30bc5df6f584bc114d8",
@@ -1346,6 +1454,33 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T14:51:27.379Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "e17f63bc849d4c7a6b7824bc",
+      "title": "Cientistas discutem primeiros resultados de pesquisa com comunidades da África",
+      "summary": "Cientistas da Fiocruz discutem os primeiros resultados de uma pesquisa desenvolvida com comunidades africanas.",
+      "repertoryTip": "Apresente como exemplo de cooperação científica internacional e pesquisa em saúde pública voltada a populações específicas.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Pesquisa Científica",
+        "África",
+        "Cooperação Internacional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/cientistas-discutem-primeiros-resultados-de-pesquisa-com-comunidades-da-africa",
+      "publishedAt": "2026-12-14T14:32:30.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T23:51:25.018Z",
+      "relevanceScore": 3
     },
     {
       "id": "fbcdd5c5ea72278d5cf26661",
@@ -6044,149 +6179,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T13:51:24.213Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "188a47faee1fdb2a59d7804e",
-      "title": "Unicamp incentiva formação e pesquisa para Hub Nacional de Tecnologias Quânticas",
-      "summary": "Encontro reúne Ministério, Prefeitura e instituições de pesquisa da região de Campinas para discutir formação e pesquisa no Hub Nacional de Tecnologias Quânticas, promovendo ciência e inovação.",
-      "repertoryTip": "Use para discutir ciência, tecnologia e inovação no Brasil, conectando pesquisa universitária, políticas públicas de CT&I e desenvolvimento tecnológico nacional.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Tecnologias Quânticas",
-        "Ciência e Tecnologia",
-        "Unicamp",
-        "Inovação"
-      ],
-      "subjects": [
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "Jornal da Unicamp",
-      "sourceDomain": "jornal.unicamp.br",
-      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/11/unicamp-incentiva-formacao-e-pesquisa-para-hub-nacional-de-tecnologias-quanticas/",
-      "publishedAt": "2026-12-11T16:06:07.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d0fdcf5c7c262ae504a7c4ca",
-      "title": "Brasil registra alta nos nascimentos e suspende venda de dois antibióticos",
-      "summary": "Último episódio de 2026 do Giro Saúde da Fiocruz destaca aumento nos nascimentos no Brasil e a suspensão da venda e distribuição de dois antibióticos.",
-      "repertoryTip": "Cite como exemplo de desafios da saúde pública brasileira, vinculando políticas de atenção ao nascimento e regulação sanitária de medicamentos no SUS.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "SUS",
-        "Antibióticos",
-        "Nascimentos"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-giro-saude-11-de-dezembro-de-2026",
-      "publishedAt": "2026-12-11T15:46:34.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T04:21:27.876Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "fba71415d93da080b9f1d775",
-      "title": "Deputados retiram da PEC do ajuste fiscal limite para repasses de fundos a estados e municípios",
-      "summary": "A Câmara dos Deputados aprovou destaque que retira da PEC 26/26 (ajuste fiscal) trecho que poderia prejudicar estados e municípios. O trecho retirado previa limites até 2030 para repasses dos fundos de participação dos estados e dos municípios (FPE e FPM) e complementação.",
-      "repertoryTip": "Use para discutir federalismo, gestão fiscal e impacto de políticas públicas na distribuição de recursos entre União, estados e municípios.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Ajuste Fiscal",
-        "Federalismo",
-        "Política Pública",
-        "Repasses Municipais"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328746-deputados-retiram-da-pec-do-ajuste-fiscal-limite-para-repasses-de-fundos-a-estados-e-municipios-acompanhe",
-      "publishedAt": "2026-12-11T15:40:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T14:21:35.646Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1ba5b8618a4183a753073ac8",
-      "title": "Brasil registra alta nos nascimentos e Anvisa suspende dois antibióticos",
-      "summary": "O país teve o primeiro aumento no número de nascimentos em seis anos; a Anvisa suspendeu venda e distribuição de lotes de dois antibióticos, enquanto o Ministério da Saúde liberou R$ 1,08 milhão.",
-      "repertoryTip": "Use para abordar políticas de saúde pública, acesso a medicamentos e desafios demográficos do SUS em Redação ENEM e provas de Biologia e Sociologia.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Demografia",
-        "Anvisa"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/giro-saude-destaca-alta-nos-nascimentos-no-brasil-e-suspensao-de-venda-e-distribuicao-de-dois",
-      "publishedAt": "2026-12-11T15:36:07.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T04:51:41.021Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0f8ddd0893c0c3d052bc81bf",
-      "title": "Comissão aprova proposta de punição para desafios de consumo excessivo de alimentos",
-      "summary": "A Comissão da Câmara dos Deputados aprovou proposta que prevê punição para desafios de consumo excessivo de alimentos. O projeto segue em análise na Câmara dos Deputados.",
-      "repertoryTip": "Cite para debater saúde pública, consumo consciente e regulação de comportamentos de risco associados a redes sociais e desafios virais.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Consumo Excessivo",
-        "Regulação",
-        "Redes Sociais"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328713-comissao-aprova-proposta-de-punicao-para-desafios-de-consumo-excessivo-de-alimentos",
-      "publishedAt": "2026-12-11T15:23:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T14:21:35.646Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 94,
+      "checkedAt": "2026-12-14T23:51:07.496Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 93,
       "checkedAt": "2026-12-14T23:21:10.041Z",
@@ -6357,16 +6361,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 74,
-      "checkedAt": "2026-12-14T13:51:05.643Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T23:21:10.041Z"
+  "updatedAt": "2026-12-14T23:51:07.496Z"
 }
