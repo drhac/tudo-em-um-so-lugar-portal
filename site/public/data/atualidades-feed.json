@@ -3184,6 +3184,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "392c66715d77dff877550d0f",
+      "title": "Nova lei nos EUA limita THC e retira produtos de cannabis das prateleiras",
+      "summary": "Balas de goma, bebidas e cigarros eletrônicos com THC serão retirados do mercado nos Estados Unidos com a entrada em vigor de nova proibição federal.",
+      "repertoryTip": "Cite para debater regulação de drogas, políticas públicas de saúde e comparação entre abordagens proibicionista e de redução de danos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Política de Drogas",
+        "Estados Unidos",
+        "Saúde Pública",
+        "Legislação"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o",
+      "publishedAt": "2026-12-11T18:05:40.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-14T01:21:26.147Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "05d5dc01cd75078b88fcd80c",
       "title": "UFPR abre 366 vagas com ingresso pela nota do Enem, sem vestibular",
       "summary": "A UFPR abriu inscrições para 366 vagas distribuídas em 37 cursos, em Curitiba, Jandaia do Sul, Matinhos, Palotina e Pontal do Paraná, com ingresso pela nota do Enem, sem necessidade de vestibular.",
@@ -6151,34 +6180,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T12:21:28.293Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "8097e26d75b50a91f4f661fc",
-      "title": "ITA divulga lista de aprovados no vestibular 2027 com 200 nomes",
-      "summary": "O Instituto Tecnológico de Aeronáutica divulgou a lista final de aprovados no vestibular 2027, reunindo 200 nomes da segunda fase. As provas foram aplicadas em São José dos Campos, interior de São Paulo, onde fica a sede do ITA.",
-      "repertoryTip": "Cite como exemplo de excelência no ensino superior público e competitividade nos vestibulares, relevante para redações sobre educação e meritocracia.",
-      "axis": "educacao",
-      "secondaryAxes": [],
-      "topics": [
-        "Vestibular",
-        "Ensino Superior",
-        "ITA",
-        "Educação Pública"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/08/ita-divulga-a-lista-de-aprovados-no-vestibular-2027-confira-os-200-nomes.ghtml",
-      "publishedAt": "2026-12-08T14:29:17.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T13:51:24.213Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 49,
+      "checkedAt": "2026-12-14T01:21:12.443Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 48,
       "checkedAt": "2026-12-14T00:51:10.903Z",
@@ -6349,16 +6362,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 29,
-      "checkedAt": "2026-12-13T15:21:05.242Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T00:51:10.903Z"
+  "updatedAt": "2026-12-14T01:21:12.443Z"
 }
