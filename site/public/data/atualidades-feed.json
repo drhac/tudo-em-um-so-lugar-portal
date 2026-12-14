@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "0ee8f4223d60ba7986e8b4bb",
+      "title": "Debatedores apontam riscos de restrições à liberdade de expressão",
+      "summary": "Participantes de audiência pública na Comissão de Direitos Humanos do Senado manifestaram preocupação com possíveis restrições à liberdade de expressão no Brasil, citando riscos para a democracia, o jornalismo e decisões consideradas de censura.",
+      "repertoryTip": "Utilize como repertório sobre direitos fundamentais, Estado Democrático de Direito e o papel da imprensa na sociedade.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Liberdade de Expressão",
+        "Democracia",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-apontam-riscos-de-restricoes-a-liberdade-de-expressao",
+      "publishedAt": "2026-12-14T21:14:11.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T21:21:26.958Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e35488d95dbfa8733f6c0cfc",
+      "title": "Trabalhador fica com apenas 15% do valor da indústria de superchips de IA",
+      "summary": "De cada R$ 100 gerados pela cadeia de produção dos superchips de inteligência artificial, pouco menos de R$ 15 ficam com os trabalhadores, enquanto R$ 68 viram lucro da principal fabricante dos aceleradores de IA. Impostos consomem 12,4% do valor gerado e 5,4% vão para fornecedores de suprimentos, memórias, armazenamento, montagem e testes.",
+      "repertoryTip": "Use como exemplo de desigualdade na distribuição de renda e concentração de lucros na economia digital, abordando a relação entre tecnologia, trabalho e capital na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Desigualdade Social",
+        "Economia Digital"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalhador-fica-so-com-15-do-valor-da-industria-de-superchip-de-ia",
+      "publishedAt": "2026-12-14T21:05:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T21:21:26.958Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a73690dfc2f52ac6c63182ea",
+      "title": "Fazendeiros são multados em R$ 108,8 milhões por queimadas no Pará",
+      "summary": "Órgão ambiental multou fazendeiros em R$ 108,8 milhões por queimadas e solicitou abertura de inquérito à Polícia Federal para um produtor que teria impedido a regeneração natural de cerca de 2.500 hectares de vegetação em Prainha.",
+      "repertoryTip": "Use para discutir crimes ambientais, desmatamento na Amazônia e a atuação do Ministério Público e órgãos de fiscalização.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Queimadas",
+        "Amazônia",
+        "Crime Ambiental",
+        "Fiscalização"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/fazendeiros-sao-multados-em-r1088-milhoes-por-queimadas-e-entram-na-mira-do-mpf-no-para/",
+      "publishedAt": "2026-12-14T21:01:25.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T21:21:26.958Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0c6ba3933cae30b00217af88",
       "title": "Organizações e lideranças indígenas lamentam morte do cacique Raoni",
       "summary": "Organizações e lideranças indígenas lamentaram a morte do cacique Raoni Metyktire nesta segunda-feira (14). Ele é reverenciado como exemplo para quem luta pelos direitos dos povos tradicionais. Muitos usaram o termo \"ancestralizar\" no lugar de \"morte\", indicando que o legado e a memória continuam.",
@@ -27,6 +109,33 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T20:51:25.508Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "49bce10ab20df91b430d665a",
+      "title": "Comissão aprova projeto que cria monitoramento de estudantes com deficiência nas universidades",
+      "summary": "A comissão da Câmara dos Deputados aprovou proposta que cria monitoramento de estudantes com deficiência nas universidades; o projeto segue em análise na Casa.",
+      "repertoryTip": "Aplique em discussões sobre inclusão educacional, acessibilidade no ensino superior e políticas públicas de garantia de direitos.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Inclusiva",
+        "Deficiência",
+        "Ensino Superior"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329022-comissao-aprova-projeto-que-cria-monitoramento-de-estudantes-com-deficiencia-nas-universidades",
+      "publishedAt": "2026-12-14T20:29:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T21:21:26.958Z",
+      "relevanceScore": 4
     },
     {
       "id": "df47e5318baad1a5ccf2a675",
@@ -6070,123 +6179,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "0d926a90670c8c82a085b0e0",
-      "title": "Leite integral ou desnatado: estamos removendo a gordura errada?",
-      "summary": "Estudos apontam que a gordura do leite integral não é necessariamente prejudicial, mas a opção desnatada interessa a quem reduz calorias ou gorduras saturadas.",
-      "repertoryTip": "Cite para discutir desinformação nutricional, políticas de alimentação saudável e o papel da ciência na orientação da população.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Nutrição",
-        "Alimentação Saudável",
-        "Saúde Pública",
-        "Ciência da Alimentação"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/leite-integral-ou-desnatado-estamos-removendo-a-gordura-errada-298690",
-      "publishedAt": "2026-12-11T12:13:57.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T10:21:31.882Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f76adeee77e44ae4f13adc4e",
-      "title": "Como evitar o 'Climacídio': luta contra efeitos desiguais das mudanças climáticas",
-      "summary": "A juventude periférica compreende que as mudanças climáticas atingem de maneira desigual diferentes áreas e grupos sociais. A luta é para que o poder público aja antes que o risco se transforme em tragédia.",
-      "repertoryTip": "Cite para discutir racismo ambiental, justiça climática e vulnerabilidade social diante de desastres climáticos.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Mudanças Climáticas",
-        "Justiça Climática",
-        "Periferias",
-        "Desigualdade Social"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/como-evitar-o-climacidio-a-luta-para-que-os-efeitos-desiguais-das-mudancas-climaticas-nao-se-transformem-em-tragedia-298806",
-      "publishedAt": "2026-12-11T12:13:39.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:21:36.202Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "5a2189679eed6601f3677965",
-      "title": "O dilema da IA e do jornalismo: como o Brasil quer fazer as “Big Techs” pagarem pelo conteúdo",
-      "summary": "O Congresso e o Conselho Administrativo de Defesa Econômica (Cade) buscam respostas sobre como as plataformas devem usar o conteúdo jornalístico e como devem pagar por ele. O Cade investiga o Google nesse contexto.",
-      "repertoryTip": "Explore em redações sobre regulação de plataformas digitais, liberdade de imprensa e a relação entre tecnologia, economia e democracia.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Jornalismo",
-        "Regulação",
-        "Big Tech"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/o-dilema-da-ia-e-do-jornalismo-como-o-brasil-quer-fazer-as-big-techs-pagarem-pelo-conteudo-298301",
-      "publishedAt": "2026-12-11T12:13:23.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T10:51:18.017Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ab5ed57faa65a6b1a9607df8",
-      "title": "Serviços de saúde podem ampliar acolhimento a mulheres em situação de violência",
-      "summary": "Pesquisa da Fiocruz aponta que serviços de saúde podem ampliar o acolhimento a mulheres em situação de violência, integrando atenção à saúde e proteção aos direitos humanos.",
-      "repertoryTip": "Cite como repertório sobre violência de gênero e o papel do SUS na proteção de mulheres, conectando saúde pública e direitos humanos.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "historico"
-      ],
-      "topics": [
-        "Violência contra a Mulher",
-        "SUS",
-        "Direitos Humanos",
-        "Saúde Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/servicos-de-saude-podem-ampliar-acolhimento-mulheres-em-situacao-de-violencia",
-      "publishedAt": "2026-12-11T12:13:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T07:21:36.961Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 89,
+      "checkedAt": "2026-12-14T21:21:08.556Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 88,
       "checkedAt": "2026-12-14T20:51:06.179Z",
@@ -6357,16 +6361,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 69,
-      "checkedAt": "2026-12-14T11:21:11.517Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T20:51:06.179Z"
+  "updatedAt": "2026-12-14T21:21:08.556Z"
 }
