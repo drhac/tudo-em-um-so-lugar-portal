@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "ce2334e8fcf82ecb4aafbde8",
+      "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, recebe líderes mundiais para a cúpula do G20 em Miami após perder o controle do Congresso nas eleições de meio de mandato.",
+      "repertoryTip": "Use para discutir geopolítica global, papel do G20 na governança mundial e a influência dos Estados Unidos na economia e política internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Estados Unidos",
+        "Geopolítica",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
+      "publishedAt": "2026-12-14T00:36:30.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-14T00:51:29.665Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "110bb4ea717e1d58b9d51a31",
       "title": "Desafio com xícara de chá transformou estatística e abriu caminho para ciência de dados",
       "summary": "Um desafio entre colegas deu origem a regras estatísticas que sustentam experimentos científicos modernos, contribuindo para o desenvolvimento da ciência de dados.",
@@ -2587,6 +2615,35 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T09:51:23.245Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "d74210ad65e66f579f2f705c",
+      "title": "Cubanos expulsos dos EUA vivem em limbo em país da África",
+      "summary": "Oito cubanos entrevistados pela BBC relatam viver em limbo jurídico após serem expulsos dos Estados Unidos e enviados para diferentes países africanos.",
+      "repertoryTip": "Use como exemplo de crise migratória, geopolítica das Américas e vulnerabilidade de pessoas em situação de refúgio ou expulsão internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migração",
+        "Estados Unidos",
+        "Direitos Humanos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8qlq1wel933o",
+      "publishedAt": "2026-12-11T20:04:23.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-14T00:51:29.665Z",
+      "relevanceScore": 5
     },
     {
       "id": "0eb50f01c5b11d6ba055ddd8",
@@ -6119,65 +6176,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T13:51:24.213Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "205f3232731d1b0ba88e09b5",
-      "title": "SETI investe R$ 2,5 milhões em formação com drones para tecnologias avançadas",
-      "summary": "A SETI investiu mais R$ 2,5 milhões em equipamentos e bolsas para formação em tecnologias avançadas com drones. A iniciativa capacita estudantes, profissionais e gestores em aplicações para agricultura, meio ambiente e planejamento urbano.",
-      "repertoryTip": "Aplique como exemplo de educação tecnológica, inovação no campo e preparação para o mercado de trabalho, vinculando à BNCC e ao ensino técnico-profissionalizante.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Drones",
-        "Educação Tecnológica",
-        "Agricultura",
-        "Planejamento Urbano"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/08/seti-investe-r-25-milhoes-bolsas-tecnologias-avancadas-com-drones/",
-      "publishedAt": "2026-12-08T13:29:06.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T19:21:23.411Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "67eae9ce4ddbe374f2a3f4c5",
-      "title": "UEL fortalece parcerias internacionais e mobilidade acadêmica",
-      "summary": "A Universidade Estadual de Londrina (UEL) realizou missão na Hungria para fortalecer parcerias e ampliar oportunidades de mobilidade acadêmica, com agenda seguinte em Barcelona para diversificar convênios na Península Ibérica.",
-      "repertoryTip": "Cite como exemplo de internacionalização do ensino superior brasileiro e políticas de mobilidade estudantil em redações sobre educação e ciência.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Mobilidade Acadêmica",
-        "Internacionalização",
-        "Ensino Superior",
-        "UEL"
-      ],
-      "subjects": [
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/institucional/2026/12/08/uel-fortalece-parcerias-missao-hungria-e-avanca-oportunidades-mobilidade/",
-      "publishedAt": "2026-12-08T12:47:03.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T19:51:20.371Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 48,
+      "checkedAt": "2026-12-14T00:51:10.903Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 47,
       "checkedAt": "2026-12-14T00:21:05.161Z",
@@ -6348,16 +6358,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 28,
-      "checkedAt": "2026-12-13T14:51:09.906Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T00:21:05.161Z"
+  "updatedAt": "2026-12-14T00:51:10.903Z"
 }
