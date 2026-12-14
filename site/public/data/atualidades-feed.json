@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "4bc9d862740bd360d275f4fb",
+      "title": "Consulta a indígenas sobre mineração divide opiniões no Senado",
+      "summary": "O Grupo de Trabalho sobre Regulamentação da Mineração em Terras Indígenas debateu a consulta às comunidades. A Articulação dos Povos Indígenas do Brasil é contra a atividade, enquanto a União Nacional dos Produtores e Agricultores Indígenas defende o interesse de algumas comunidades.",
+      "repertoryTip": "Use para discutir conflitos entre desenvolvimento econômico, direitos dos povos indígenas e soberania sobre territórios tradicionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Mineração",
+        "Povos Indígenas",
+        "Terras Indígenas",
+        "Consulta Prévia"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/consulta-a-indigenas-sobre-mineracao-divide-opinioes-no-senado",
+      "publishedAt": "2026-12-14T11:42:52.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T11:51:34.490Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2f116e45f1c0bc4dd6bdafc0",
       "title": "Trump reúne líderes mundiais no sul da Flórida para cúpula do G20",
       "summary": "O presidente dos Estados Unidos, Donald Trump, receberá líderes do Grupo dos 20 em seu clube de golfe no sul da Flórida para dois dias de negociações focadas em comércio e fortalecimento de relações. O encontro ocorre após derrotas nas eleições de meio de mandato.",
@@ -6153,35 +6182,18 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T15:21:19.972Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "835904ec41bc8b6413990535",
-      "title": "UEL é reconhecida com Prêmio de Inovação pela Prefeitura de Assaí",
-      "summary": "A UEL recebeu o Prêmio de Inovação da Prefeitura de Assaí durante cerimônia nesta terça-feira. O prêmio foi entregue pelo prefeito Michel Ângelo Bomtempo ao reitor em exercício, Miguel Belinati Piccirilo.",
-      "repertoryTip": "Use como exemplo de parceria entre universidade pública e poder municipal para fomentar inovação e desenvolvimento regional no interior do Paraná.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Inovação",
-        "Universidade Pública",
-        "Desenvolvimento Regional"
-      ],
-      "subjects": [
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/inovacao/2026/12/09/uel-e-reconhecida-com-premio-de-inovacao-pela-prefeitura-de-assai/",
-      "publishedAt": "2026-12-09T14:34:10.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T15:51:51.811Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 70,
+      "checkedAt": "2026-12-14T11:51:05.448Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 69,
       "checkedAt": "2026-12-14T11:21:11.517Z",
@@ -6352,16 +6364,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 50,
-      "checkedAt": "2026-12-14T01:51:09.750Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T11:21:11.517Z"
+  "updatedAt": "2026-12-14T11:51:05.448Z"
 }
