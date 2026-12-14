@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "d9446edec6bea5e07fe797ba",
+      "title": "Violência política mundial aumenta 16% em 2026 e afeta 1,4 bi de pessoas",
+      "summary": "A violência política cresceu 16% em 2026, com uma em cada seis pessoas no mundo expostas a conflitos, segundo o Acled. Myanmar substituiu a Palestina como o território com o conflito mais extremo, com mais de 50 grupos armados.",
+      "repertoryTip": "Cite como exemplo de crise de segurança global e fragilidade de Estados na Redação ENEM, vinculando à discussão sobre direitos humanos e ordem internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Violência Política",
+        "Conflitos Armados",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/violencia-politica-mundial-aumenta-em-2026-e-afeta-14-bi-de-pessoas",
+      "publishedAt": "2026-12-14T10:02:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T10:20:44.253Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8ffab1b446af56f66a474930",
+      "title": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
+      "summary": "Os presidentes dos EUA, Donald Trump, e do Brasil, Luiz Inácio Lula da Silva, devem se encontrar no G20, com tensões diplomáticas após a reeleição brasileira.",
+      "repertoryTip": "Aplique em redações sobre relações internacionais, geopolítica e o papel do Brasil no cenário global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "G20",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
+      "publishedAt": "2026-12-14T09:57:01.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T10:20:44.253Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b46b03f627a09ab3f9eaa05f",
       "title": "Lula e Trump: arestas entre presidentes que se encontrarão no G20",
       "summary": "Presidentes do Brasil e dos Estados Unidos chegam à Flórida em momentos distintos e com impasses persistentes; diplomatas e especialistas veem espaço para normalização da relação bilateral.",
@@ -6120,66 +6175,18 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T07:51:31.783Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "5c0c110553b191ff476b04cf",
-      "title": "Unicef destaca que 203 milhões de crianças precisarão de ajuda humanitária no próximo ano",
-      "summary": "Cerca de 203 milhões de crianças precisarão de ajuda humanitária no próximo ano, segundo apelo do Unicef. O novo pedido procura garantir apoio essencial a 73 milhões de menores nos contextos mais afetados do mundo.",
-      "repertoryTip": "Use como dado sobre crises humanitárias globais e vulnerabilidade infantil, conectando direitos humanos e responsabilidade internacional em redações sobre desigualdade social.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "geografico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Crise Humanitária",
-        "Infância",
-        "Unicef"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855131",
-      "publishedAt": "2026-12-09T12:00:00.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T12:21:28.293Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "13f53dafbba2961dd897afc2",
-      "title": "Alto comissário da ONU defende ouvida a defensores de direitos humanos",
-      "summary": "Volker Türk fez balanço anual na véspera do Dia Mundial dos Direitos Humanos, abordando eleições, protestos, inteligência artificial, armas autônomas e ação climática.",
-      "repertoryTip": "Use como referência internacional sobre direitos humanos, democracia e desafios tecnológicos contemporâneos em redações de ENEM e vestibulares.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "direitos humanos",
-        "ONU",
-        "democracia",
-        "tecnologia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855130",
-      "publishedAt": "2026-12-09T12:00:00.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T12:51:23.607Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 67,
+      "checkedAt": "2026-12-14T10:20:29.384Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 66,
       "checkedAt": "2026-12-14T09:51:07.643Z",
@@ -6350,16 +6357,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 47,
-      "checkedAt": "2026-12-14T00:21:05.161Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T09:51:07.643Z"
+  "updatedAt": "2026-12-14T10:20:29.384Z"
 }
