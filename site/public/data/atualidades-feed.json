@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "110bb4ea717e1d58b9d51a31",
+      "title": "Desafio com xícara de chá transformou estatística e abriu caminho para ciência de dados",
+      "summary": "Um desafio entre colegas deu origem a regras estatísticas que sustentam experimentos científicos modernos, contribuindo para o desenvolvimento da ciência de dados.",
+      "repertoryTip": "Cite como exemplo da importância do método científico, estatística e inovação tecnológica para o avanço da ciência e da sociedade contemporânea.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Ciência de Dados",
+        "Estatística",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Matemática",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo",
+      "publishedAt": "2026-12-14T00:11:23.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-14T00:21:22.873Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ea3f3f5be49662a71f086729",
       "title": "Do ecoturismo ao 'egoturismo': a 'tempestade perfeita' que levou paraíso mexicano de Tulum ao colapso",
       "summary": "Tulum, destino turístico do Caribe mexicano, enfrenta uma forte crise com múltiplas causas, levando moradores a questionar o que deu errado e o que precisa ser corrigido na região.",
@@ -6149,37 +6175,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T19:51:20.371Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "065d8d1c97810c7748d4fcda",
-      "title": "Dois professores brasileiros estão na lista de finalistas para o 'Nobel da Educação'",
-      "summary": "Dois professores brasileiros estão entre os 50 finalistas do Global Teacher Prize 2027, premiação internacional conhecida como o 'Nobel da Educação'. Rodrigo da Vitória Gomes ensina química em escola pública dentro de presídio em Linhares (ES); Paulo Roberto Jubilut criou plataforma de ensino online com videoaulas gratuitas.",
-      "repertoryTip": "Cite como exemplo de inovação educacional, inclusão e valorização do magistrado público na redação de ENEM e vestibulares sobre educação no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Educação",
-        "Global Teacher Prize",
-        "Ensino Público",
-        "Inclusão"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Educação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/08/professores-brasileiros-estao-na-lista-de-finalistas-para-o-nobel-da-educacao-veja-quem-sao.ghtml",
-      "publishedAt": "2026-12-08T12:36:46.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T14:21:35.646Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 47,
+      "checkedAt": "2026-12-14T00:21:05.161Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 46,
       "checkedAt": "2026-12-13T23:51:09.468Z",
@@ -6350,16 +6357,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 27,
-      "checkedAt": "2026-12-13T14:21:18.806Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-13T23:51:09.468Z"
+  "updatedAt": "2026-12-14T00:21:05.161Z"
 }
