@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "30761e51f123c78cce187ad3",
+      "title": "Amigo secreto na firma: trabalhador não é obrigado a participar",
+      "summary": "Reportagem do G1 Economia esclarece que a participação em amigo secreto corporativo é opcional e orienta sobre como recusar sem prejudicar a carreira, abordando relações de trabalho e convívio profissional.",
+      "repertoryTip": "Cite para discutir relações de trabalho, direitos do trabalhador, pressão social no ambiente corporativo e limites entre vida profissional e pessoal.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Direitos do Trabalhador",
+        "Relações de Trabalho",
+        "Convivência Corporativa"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/amigo-secreto-na-firma-veja-como-recusar.ghtml",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T05:21:24.124Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "0ed99b6338d975af3447e41c",
       "title": "Trump sugere Ivanka como próxima embaixadora na ONU; filha recusa",
       "summary": "O presidente dos EUA, Donald Trump, sugeriu que sua filha Ivanka Trump fosse a próxima embaixadora dos Estados Unidos nas Nações Unidas; ela recusou o convite.",
@@ -2081,6 +2107,34 @@
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "287837d5361358e999110f45",
+      "title": "Morreu de quê?: morte desperta curiosidade nas redes e incomoda familiares",
+      "summary": "A DW Brasil analisa a curiosidade gerada por publicações sobre falecimentos nas redes sociais, que pode incomodar parentes, e traz orientações de especialistas sobre como lidar com posts sobre morte.",
+      "repertoryTip": "Use para debater luto digital, ética nas redes sociais, privacidade e o impacto das tecnologias nas relações humanas e no processo de enfrentamento da morte.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Redes Sociais",
+        "Luto Digital",
+        "Ética",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/morreu-de-qu%C3%AA-por-que-a-morte-desperta-curiosidade-nas-redes/a-80159910?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-12T13:23:00.000Z",
+      "publishedDate": "2026-12-12",
+      "curatedAt": "2026-12-14T05:21:24.124Z",
+      "relevanceScore": 3
     },
     {
       "id": "012e6f5e290f84210ed6f501",
@@ -6126,65 +6180,18 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T08:21:33.172Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "92d2484fd6fb18d2e2e2712b",
-      "title": "O que é 'a criança que se afoga', experimento mental da filosofia contemporânea",
-      "summary": "Experimento mental influente da filosofia contemporânea questiona obrigações morais e o dever de resgate. O cenário coloca uma criança se afogando em lago raso e o dilema de salvar a vida mesmo com prejuízo material pessoal.",
-      "repertoryTip": "Cite como referência filosófica em redações de ENEM e vestibulares sobre ética, responsabilidade moral, solidariedade e dever de resgate, especialmente em temas de direitos humanos e cidadania.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Ética",
-        "Filosofia",
-        "Responsabilidade Moral",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/09/o-que-e-a-crianca-que-se-afoga-um-dos-experimentos-mentais-mais-influentes-da-filosofia-contemporanea.ghtml",
-      "publishedAt": "2026-12-09T05:01:08.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T11:21:29.121Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "92b298e4bbef8736831a351f",
-      "title": "UEL cria Núcleo de Aplicações das Radiações e consolida parcerias no PR",
-      "summary": "A UEL criou um Núcleo de Aplicações das Radiações com 32 pesquisadores, sendo 26 da universidade e seis de instituições externas, como IDR-PR e Polícia Científica, consolidando parcerias no Paraná.",
-      "repertoryTip": "Use como exemplo de pesquisa científica aplicada e articulação entre universidade e instituições estaduais em áreas como saúde e segurança.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "Pesquisa Científica",
-        "Radiações",
-        "Parcerias Institucionais"
-      ],
-      "subjects": [
-        "Física",
-        "Química",
-        "Biologia"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/ciencia-e-tecnologia/2026/12/08/uel-cria-o-nucleo-de-aplicacoes-das-radiacoes/",
-      "publishedAt": "2026-12-08T20:25:37.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T16:21:18.392Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 57,
+      "checkedAt": "2026-12-14T05:21:08.951Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 56,
       "checkedAt": "2026-12-14T04:51:08.924Z",
@@ -6355,16 +6362,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 37,
-      "checkedAt": "2026-12-13T19:21:02.305Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T04:51:08.924Z"
+  "updatedAt": "2026-12-14T05:21:08.951Z"
 }
