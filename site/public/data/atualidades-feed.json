@@ -55,6 +55,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "111419e81c58dc9225e0fb45",
+      "title": "Senado analisa drones, fronteira e acesso de refugiados ao SUS",
+      "summary": "Comissões do Senado analisam nesta semana matérias sobre drones, divisão da faixa de fronteira e acesso de refugiados ao Sistema Único de Saúde (SUS).",
+      "repertoryTip": "Use para abordar soberania nacional, políticas de imigração, direitos humanos e acesso universal à saúde em redações de direito e ciências humanas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Refugiados",
+        "SUS",
+        "Fronteira",
+        "Legislação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/comissoes-do-senado-veja-as-principais-materias-em-analise-nesta-semana",
+      "publishedAt": "2026-12-14T16:07:10.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T16:51:25.878Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8c84c537795d526e249157fb",
       "title": "Sarna humana se dissemina no Brasil e especialistas alertam para diagnóstico tardio",
       "summary": "Casos de escabiose se multiplicam em Minas Gerais, Mato Grosso do Sul e São Paulo. Especialistas apontam confusão com alergias e diagnóstico tardio como fatores que ajudam a doença a circular.",
@@ -532,6 +561,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T15:21:27.826Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "a619287df0d33157419ace1d",
+      "title": "Turismo internacional cresce 1,3% nos primeiros nove meses de 2026",
+      "summary": "Dados do Barômetro Mundial do Turismo da ONU mostram alta de 1,3% nas chegadas internacionais nos primeiros nove meses de 2026, com exceção do Oriente Médio. El Salvador, Butão e Palau registraram os maiores aumentos.",
+      "repertoryTip": "Cite para discutir geografia do turismo, desigualdades regionais na economia global e impactos de tensões geopolíticas em setores econômicos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Turismo Internacional",
+        "Economia Global",
+        "ONU",
+        "Geografia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855155",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T16:51:25.878Z",
+      "relevanceScore": 3
     },
     {
       "id": "8a0ab913b1a1f54dba4d84e7",
@@ -6128,66 +6186,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T18:21:34.298Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "05f8238edb8b46f2a30d6bc8",
-      "title": "Governo reconhece mosaico de áreas protegidas na Chapada dos Veadeiros",
-      "summary": "O Mosaico Veadeiros-Paranã abrange 51 unidades de conservação e mais de 1 milhão de hectares no Cerrado em Goiás, segundo reconhecimento governamental.",
-      "repertoryTip": "Cite como exemplo de política de conservação de biomas e proteção ambiental em redações sobre Cerrado, mudanças climáticas e desenvolvimento sustentável.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Cerrado",
-        "Unidades de Conservação",
-        "Meio Ambiente",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/governo-reconhece-mosaico-de-areas-protegidas-na-chapada-dos-veadeiros/",
-      "publishedAt": "2026-12-10T17:34:05.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T08:51:27.896Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "faab1ff3c593427f740d240a",
-      "title": "Pesquisa investiga currais de pesca e perda de manguezais no litoral",
-      "summary": "Pesquisas em Salinópolis investigam como estruturas de currais de pesca podem ajudar a recuperar áreas costeiras, enquanto estimam em R$ 76,2 milhões os custos sociais da perda de manguezais no município.",
-      "repertoryTip": "Use como repertório sobre conservação de biomas costeiros, serviços ecossistêmicos e impacto socioambiental da degradação de manguezais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Manguezais",
-        "Sustentabilidade",
-        "Biomas Costeiros",
-        "Economia Ambiental"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/reportagens/e-se-a-protecao-do-litoral-estivesse-nos-currais-de-pesca/",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T09:21:31.567Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 80,
+      "checkedAt": "2026-12-14T16:51:10.098Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 79,
       "checkedAt": "2026-12-14T16:21:05.625Z",
@@ -6358,16 +6368,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 60,
-      "checkedAt": "2026-12-14T06:51:10.530Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T16:21:05.625Z"
+  "updatedAt": "2026-12-14T16:51:10.098Z"
 }
