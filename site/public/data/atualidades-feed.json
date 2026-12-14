@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "e64ce44bb293c7d18de3efaa",
+      "title": "Lula decreta luto oficial de 3 dias por morte do cacique Raoni",
+      "summary": "O presidente Lula decretou luto oficial pela morte do cacique Raoni, líder Kayapó e voz global da Amazônia. Reações de líderes como Macron e Sônia Guajajara destacam sua importância internacional.",
+      "repertoryTip": "Use como marco da luta indígena e ambiental, citando a defesa da Amazônia e a articulação internacional dos povos originários.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmglr7j4xx4ko",
+      "publishedAt": "2026-12-14T20:19:18.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T20:21:34.977Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f712d5aafaaa76c59fde38bf",
+      "title": "Governo da Argentina diz que vai classificar PCC e Comando Vermelho como grupos terroristas",
+      "summary": "O governo da Argentina anunciou que classificará o Primeiro Comando da Capital (PCC) e o Comando Vermelho (CV) como organizações terroristas.",
+      "repertoryTip": "Cite para debater crime organizado transnacional, cooperação internacional em segurança e os desafios do combate ao tráfico de drogas na América do Sul.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Crime Organizado",
+        "Relações Internacionais",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/governo-da-argentina-diz-que-vai-classificar-pcc-e-comando-vermelho-como-grupos-terroristas.ghtml",
+      "publishedAt": "2026-12-14T20:14:12.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T20:21:34.977Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5357aabd1d6bf5cd8d72a771",
       "title": "Início da redução da carga de trabalho semanal está previsto para quarta-feira",
       "summary": "A Emenda Constitucional nº 141 prevê redução da jornada semanal de 44 para 42 horas, com duas folgas e sem redução de salários, iniciando nesta quarta-feira (16).",
@@ -109,6 +165,62 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T19:51:26.709Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "cb6a976949a7f0ce45f7014e",
+      "title": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
+      "summary": "A fintech norte-americana Circle Internet Group solicitou licença ao Banco Central para atuar como prestadora de serviços de ativos virtuais no Brasil e planeja abrir escritório regional em 2027.",
+      "repertoryTip": "Use para discutir regulação de criptoativos, inclusão financeira digital e a inserção do Brasil na economia global de ativos virtuais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Criptomoedas",
+        "Banco Central",
+        "Economia Digital"
+      ],
+      "subjects": [
+        "Economia",
+        "Matemática",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
+      "publishedAt": "2026-12-14T19:05:32.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T20:21:34.977Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "485b967f7ad967a0352c8a45",
+      "title": "Morre o cacique Raoni, voz global da luta indígena e da natureza",
+      "summary": "O líder do povo Kayapó, por décadas principal voz da Amazônia no mundo, faleceu. Era recebido como chefe de Estado no exterior por sua atuação ambiental e indígena.",
+      "repertoryTip": "Cite para reforçar argumentos sobre a proteção de biomas, lideranças indígenas e a relação entre direitos humanos e meio ambiente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Liderança Indígena",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/morre-o-cacique-raoni-voz-global-da-luta-ind%C3%ADgena-e-da-natureza/a-54264770?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T19:03:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T20:21:34.977Z",
+      "relevanceScore": 5
     },
     {
       "id": "e3ce6a03d4bf72a561ad3385",
@@ -337,6 +449,34 @@
       "publishedAt": "2026-12-14T18:02:00.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T18:21:36.982Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b219f9ef52e6862cf0b4099d",
+      "title": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
+      "summary": "O Instituto Nacional de Inteligência Artificial (Inia) iniciará atividades no Recife na primeira semana de janeiro. O investimento inicial é de R$ 120 milhões, com recursos do FNDCT e apoio da Finep, conforme divulgado pelo MCTI.",
+      "repertoryTip": "Cite como exemplo de política pública de ciência, tecnologia e inovação para discutir soberania tecnológica, desenvolvimento regional e o papel do Estado na promoção da IA no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Ciência e Tecnologia",
+        "Desenvolvimento Regional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife",
+      "publishedAt": "2026-12-14T18:01:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T20:21:34.977Z",
       "relevanceScore": 5
     },
     {
@@ -6045,153 +6185,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:51:30.070Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "2d4762d8117e4b225c4e15a3",
-      "title": "Custos da construção variam 0,23% em novembro e registram menor taxa do ano",
-      "summary": "O Índice Nacional da Construção Civil (Sinapi), divulgado pelo IBGE, variou 0,23% em novembro de 2026, ficando 0,06 ponto percentual abaixo da taxa de outubro (0,29%). É a menor variação registrada no ano.",
-      "repertoryTip": "Use como dado concreto de economia e infraestrutura em redações sobre desenvolvimento urbano, habitação popular ou crise habitacional, citando o IBGE como fonte oficial.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Economia Brasileira",
-        "Construção Civil",
-        "IBGE",
-        "Infraestrutura"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49010-custos-da-construcao-variam-0-23-em-novembro-e-registram-menor-taxa-do-ano.html",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:21:46.513Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "188e000f762445a9ddc5bf6e",
-      "title": "Acnur lança apelo para apoiar deslocados internos em inverno extremo",
-      "summary": "Milhões de pessoas em países como Afeganistão, Síria, Ucrânia e Líbano enfrentam temperaturas extremamente baixas em casas destruídas e abrigos improvisados. O Acnur busca US$ 50 milhões para proteger os afetados.",
-      "repertoryTip": "Cite em redações sobre crises humanitárias, refugiados, direitos humanos e impactos das mudanças climáticas em populações vulneráveis.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Refugiados",
-        "Direitos Humanos",
-        "Acnur",
-        "Crise Humanitária"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855151",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:21:46.513Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "344190064eea21d98b0c7754",
-      "title": "Escalada de ataques e rigor do inverno pioram crise em Kyiv, diz ONU",
-      "summary": "Subsecretário-geral da ONU alertou para os efeitos dos confrontos sobre infraestruturas de energia, água e alimentos em Kyiv. A missão testemunhou desgaste extremo das equipes e riscos do bloqueio no Mar Negro para a segurança alimentar.",
-      "repertoryTip": "Use como repertório de geopolítica contemporânea, guerra na Ucrânia, crise humanitária e segurança alimentar em redações de relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Guerra na Ucrânia",
-        "ONU",
-        "Segurança Alimentar",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855145",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:21:46.513Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "79bfad43c50488914ec8ef58",
-      "title": "Moçambique: Unodc treina 300 jovens para travar crimes e fraudes digitais",
-      "summary": "O Escritório das Nações Unidas sobre Drogas e Crime lançou, em Maputo, a segunda fase do projeto SaferCyber, que forma jovens em literacia financeira digital, tecnologias blockchain e prevenção contra o recrutamento pelo crime organizado.",
-      "repertoryTip": "Use em redações sobre educação digital, cibersegurança, inclusão tecnológica e combate ao crime organizado em contextos globais.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Educação Digital",
-        "Cibersegurança",
-        "UNODC",
-        "Crime Organizado"
-      ],
-      "subjects": [
-        "Tecnologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855146",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:21:46.513Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "6c171cbeb35d7f8a8db92825",
-      "title": "América Latina e Caribe desaceleram criação de vagas em meio à informalidade",
-      "summary": "Desemprego diminui mais lentamente e criação de empregos perde ritmo na região; novo relatório da Organização Internacional do Trabalho, OIT, também alerta para persistência da informalidade e destaca necessidade de antecipar mudanças.",
-      "repertoryTip": "Aplique em redações sobre trabalho precário, informalidade, desigualdade econômica e políticas de emprego na América Latina.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico",
-        "educacao"
-      ],
-      "topics": [
-        "Informalidade",
-        "Desemprego",
-        "OIT",
-        "América Latina"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Geografia"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855143",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T09:21:31.567Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 87,
+      "checkedAt": "2026-12-14T20:21:12.759Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 86,
       "checkedAt": "2026-12-14T19:51:08.068Z",
@@ -6362,16 +6367,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 67,
-      "checkedAt": "2026-12-14T10:20:29.384Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T19:51:08.068Z"
+  "updatedAt": "2026-12-14T20:21:12.759Z"
 }
