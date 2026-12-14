@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "af4ba3efb80a1d843429d9e1",
+      "title": "Senado vota sanção a bancos que recusarem contas de políticos",
+      "summary": "O Plenário do Senado analisa projeto que busca impedir a discriminação bancária contra pessoas expostas politicamente, além de novas regras para sistemas de pagamentos e transferências financeiras.",
+      "repertoryTip": "Aplique em redações sobre democracia, transparência, combate à corrupção e regulação do setor financeiro no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Democracia",
+        "Legislação",
+        "Sistema Financeiro",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/plenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos",
+      "publishedAt": "2026-12-14T14:44:39.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T14:51:27.379Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ab4cfc13bea61c947d5d3dd9",
+      "title": "Comissão externa pode votar relatório sobre medidas para recuperação de cidades atingidas por enchentes em Minas Gerais",
+      "summary": "A comissão externa da Câmara dos Deputados que acompanha os impactos das chuvas intensas na Zona da Mata de Minas Gerais reúne-se para discutir e votar o parecer da relatora sobre medidas de recuperação.",
+      "repertoryTip": "Cite em redações sobre desastres ambientais, gestão de riscos, políticas públicas de reconstrução e desigualdade territorial.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Enchentes",
+        "Mudanças Climáticas",
+        "Políticas Públicas",
+        "Desastres Ambientais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329019-comissao-externa-pode-votar-relatorio-sobre-medidas-para-recuperacao-de-cidades-atingidas-por-enchentes-em-minas-gerais",
+      "publishedAt": "2026-12-14T14:34:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T14:51:27.379Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9cddfb09ff8dba0a38349e32",
       "title": "Comissão aprova projeto que obriga escolas a prevenir violência contra alunos com deficiência",
       "summary": "A comissão da Câmara dos Deputados aprovou texto que determina que escolas adotem medidas de prevenção à violência contra estudantes com deficiência; o projeto segue em análise.",
@@ -6132,66 +6190,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T10:21:31.882Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "4e6af5ef586792cec766407f",
-      "title": "Jovens brasileiros ganham prêmio global com solução para captar água da chuva",
-      "summary": "O Instituto Águas Resilientes, liderado por Erley Bispo e Verena Meirelles, foi premiado durante a Conferência da ONU sobre Água, em Abu Dhabi, com um projeto de captação de água da chuva. Os idealizadores compartilharam a inspiração por trás da solução e os planos para 2027 em entrevista à ONU News.",
-      "repertoryTip": "Cite como exemplo de inovação socioambiental brasileira e juventude engajada na resolução de problemas de saneamento e escassez hídrica, alinhado aos ODS da ONU.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Água",
-        "Sustentabilidade",
-        "Juventude",
-        "Inovação"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação",
-        "Biologia"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855137",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T10:51:18.017Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "059b3b7ba71e5e666adcbeea",
-      "title": "No Dia dos Direitos Humanos, ONU ressalta 'bússola moral' pela justiça e paz",
-      "summary": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais. Vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de pessoas, segundo António Guterres.",
-      "repertoryTip": "Use como repertório sobre direitos humanos, justiça social e igualdade de gênero e racial, citando a ONU como instância internacional de proteção e promoção desses valores.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "ONU",
-        "Igualdade de Gênero",
-        "Justiça Social"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855134",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T11:21:29.121Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 76,
+      "checkedAt": "2026-12-14T14:51:07.405Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 75,
       "checkedAt": "2026-12-14T14:21:15.126Z",
@@ -6362,16 +6372,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 56,
-      "checkedAt": "2026-12-14T04:51:08.924Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T14:21:15.126Z"
+  "updatedAt": "2026-12-14T14:51:07.405Z"
 }
