@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "0ed99b6338d975af3447e41c",
+      "title": "Trump sugere Ivanka como próxima embaixadora na ONU; filha recusa",
+      "summary": "O presidente dos EUA, Donald Trump, sugeriu que sua filha Ivanka Trump fosse a próxima embaixadora dos Estados Unidos nas Nações Unidas; ela recusou o convite.",
+      "repertoryTip": "Use para discutir nepotismo em cargos públicos, relações diplomáticas e o papel dos EUA na governança global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Organização das Nações Unidas",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/trump-sugere-ivanka-como-proxima-embaixadora-na-onu.ghtml",
+      "publishedAt": "2026-12-14T04:06:53.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T04:21:24.263Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fba41a27afb1c38c7da3a250",
       "title": "Irã ataca centro de comunicações de drones dos EUA no Kuwait",
       "summary": "A Guarda Revolucionária Islâmica do Irã atacou um centro de comunicações usado para guiar drones americanos na base aérea de Ali Al Salem, no Kuwait, segundo a agência estatal IRNA.",
@@ -6156,37 +6183,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T16:51:24.388Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "771bf0bd699736f4efaee1ac",
-      "title": "UEL divulga 1ª convocação do Vestibular 2027",
-      "summary": "A UEL divulgou a primeira convocação do Vestibular 2027, com grande público no VestibaFest. Os classificados devem efetivar a pré-matrícula via Portal do Estudante até 8 de janeiro.",
-      "repertoryTip": "Use para discutir acesso ao ensino superior, políticas de inclusão universitária e o papel dos vestibulares na mobilidade social no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Vestibular",
-        "Ensino Superior",
-        "Acesso à Universidade",
-        "Paraná"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/08/uel-divulga-1a-convocacao-vestibular-2027-durante-vestiba-fest/",
-      "publishedAt": "2026-12-08T19:59:48.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T18:21:34.298Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 55,
+      "checkedAt": "2026-12-14T04:21:09.220Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 54,
       "checkedAt": "2026-12-14T03:51:10.386Z",
@@ -6357,16 +6365,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 35,
-      "checkedAt": "2026-12-13T18:21:16.256Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T03:51:10.386Z"
+  "updatedAt": "2026-12-14T04:21:09.220Z"
 }
