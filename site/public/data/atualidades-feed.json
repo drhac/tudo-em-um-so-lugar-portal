@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "14e561d31de24b01cf66a8e3",
+      "title": "Senado destaca excelência e inclusão nos 50 anos da Unesp",
+      "summary": "A Universidade Estadual Paulista (Unesp) foi homenageada pelos seus 50 anos em sessão especial do Senado. Parlamentares destacaram o impacto da universidade na sociedade, sua presença em diversas regiões de São Paulo, a excelência acadêmica e a inclusão.",
+      "repertoryTip": "Cite como marco da expansão do ensino superior público brasileiro, vinculando à democratização do acesso à educação e ao papel histórico das universidades estaduais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Ensino Superior Público",
+        "Unesp",
+        "Inclusão",
+        "História da Educação"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/sessao-especial-do-senado-homenageia-unesp-pelos-seus-50-anos",
+      "publishedAt": "2026-12-14T16:56:08.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T17:21:24.273Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bcbe61643b5294743201605e",
+      "title": "Comissão debate enquadrar auxiliares de enfermagem como técnicos",
+      "summary": "Comissão de Saúde da Câmara realiza audiência pública sobre proposta que permite enquadrar servidores públicos federais ocupantes de cargos de auxiliar de enfermagem na carreira de técnico, desde que tenham diploma de formação técnica.",
+      "repertoryTip": "Use para discutir valorização do trabalho na saúde, condições de trabalho no SUS e políticas de qualificação profissional no setor público.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "educacao"
+      ],
+      "topics": [
+        "Trabalho",
+        "Saúde",
+        "SUS",
+        "Formação Técnica"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328207-comissao-debate-proposta-que-permite-enquadrar-auxiliares-de-enfermagem-como-tecnicos",
+      "publishedAt": "2026-12-14T16:53:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T17:21:24.273Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "26dd09e83b25dff0c0b54846",
       "title": "Senado aprova criação do Observatório do Desenvolvimento Nacional",
       "summary": "A CCJ do Senado aprovou projeto de resolução que cria o Observatório do Desenvolvimento Nacional. O colegiado acompanhará objetivos estratégicos, indicadores-chave e metas do planejamento de longo prazo do país.",
@@ -111,6 +169,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T16:21:29.562Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "a4a335442377ba96473f7143",
+      "title": "Especialistas debatem mídia, representação e saúde mental de grupos minoritários",
+      "summary": "Especialistas abordam a relação entre mídia, representação e saúde mental de pessoas negras, indígenas e trans. O debate destaca o impacto da mídia na construção de identidades e no bem-estar psicológico.",
+      "repertoryTip": "Aplique em redações sobre racismo, LGBTfobia, representatividade e saúde mental, conectando mídia, direitos humanos e políticas de inclusão.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Mental",
+        "Representatividade",
+        "Minorias",
+        "Mídia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/especialistas-abordam-relacao-entre-midia-representacao-e-saude-mental-de-pessoas-negras-indigenas",
+      "publishedAt": "2026-12-14T15:39:54.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T17:21:24.273Z",
+      "relevanceScore": 5
     },
     {
       "id": "8aec3e237aea5898705ae9d4",
@@ -6103,92 +6190,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T03:51:34.625Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "0c94d6d284ef008392c72e5b",
-      "title": "Estudo revela que pão já estava na dieta amazônica antes da colonização",
-      "summary": "Pesquisa da FAPESP identificou variedades de técnicas e ingredientes na Amazônia, confrontando a ideia de que a floresta sempre foi um ambiente hostil à alimentação humana.",
-      "repertoryTip": "Cite para desconstruir estereótipos sobre povos originários e a Amazônia, mostrando complexidade histórica e alimentar pré-colonial.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Amazônia",
-        "Povos Originários",
-        "Alimentação",
-        "Arqueologia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Biologia"
-      ],
-      "sourceName": "Pesquisa FAPESP",
-      "sourceDomain": "revistapesquisa.fapesp.br",
-      "sourceUrl": "https://revistapesquisa.fapesp.br/pao-quentinho-ja-estava-na-dieta-amazonica-desde-antes-da-colonizacao-revela-estudo/",
-      "publishedAt": "2026-12-10T19:01:22.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T04:21:27.876Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a1c903d7293ecc73316f5b05",
-      "title": "Novo curso do MEC usa pesquisa do IEL sobre educação digital",
-      "summary": "Tese de doutorado de Priscila Gonsales ajudou a repensar o uso de tecnologias nas escolas, especialmente da inteligência artificial, servindo de base para novo curso do MEC.",
-      "repertoryTip": "Use como repertório sobre a inserção de tecnologias digitais e IA na educação básica, tema recorrente em redações de ENEM e vestibulares.",
-      "axis": "educacao",
-      "secondaryAxes": [],
-      "topics": [
-        "Educação Digital",
-        "Inteligência Artificial",
-        "MEC",
-        "Escolas"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Filosofia"
-      ],
-      "sourceName": "Jornal da Unicamp",
-      "sourceDomain": "jornal.unicamp.br",
-      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/10/novo-curso-do-mec-usa-como-base-pesquisa-do-iel-sobre-educacao-digital/",
-      "publishedAt": "2026-12-10T18:53:22.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T04:21:27.876Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "3830f65e7fc601b0e4e71774",
-      "title": "MAE-UFPR usa caixas didáticas para ensinar memória arqueológica",
-      "summary": "O Museu de Arqueologia e Etnologia da UFPR leva crianças a uma aventura educativa por meio de caixas didáticas, aproximando o público escolar do patrimônio arqueológico e etnológico.",
-      "repertoryTip": "Aplique em redações sobre educação patrimonial, acesso à cultura e metodologias ativas de ensino para crianças e jovens.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Educação Patrimonial",
-        "Arqueologia",
-        "Museus",
-        "Ensino Fundamental"
-      ],
-      "subjects": [
-        "História",
-        "Arte",
-        "Redação"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/as-aventuras-da-memoria-nas-caixas-didaticas-do-mae/",
-      "publishedAt": "2026-12-10T17:38:23.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T18:21:34.298Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 81,
+      "checkedAt": "2026-12-14T17:21:07.789Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 80,
       "checkedAt": "2026-12-14T16:51:10.098Z",
@@ -6359,16 +6372,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 61,
-      "checkedAt": "2026-12-14T07:21:06.714Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T16:51:10.098Z"
+  "updatedAt": "2026-12-14T17:21:07.789Z"
 }
