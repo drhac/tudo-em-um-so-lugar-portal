@@ -84,6 +84,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "c03c686d2bf196e892c562f2",
+      "title": "G20 começa com Brasil podendo liderar resistência à agenda de Trump",
+      "summary": "Líderes das principais economias se reúnem em Miami para cúpula do G20, em resort de Donald Trump. O encontro ocorre em meio a divisões globais e uma agenda imposta pelos Estados Unidos, com o Brasil podendo liderar resistência.",
+      "repertoryTip": "Cite como exemplo de geopolítica contemporânea, multilateralismo e disputa de influência entre blocos econômicos em Redação e Geografia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Geopolítica",
+        "Relações Internacionais",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml",
+      "publishedAt": "2026-12-14T03:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T04:51:23.826Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2a17418643240a4ba98bfa0d",
       "title": "Terremoto de magnitude 5,6 deixa 14 mortos na província de Gansu, na China",
       "summary": "Tremor atingiu o condado de Huining, na cidade de Baiyin, noroeste da China, deixando pelo menos 14 mortos segundo a agência estatal Xinhua. Redes sismológicas registraram magnitudes entre 5,6 e 5,8.",
@@ -6154,38 +6182,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T16:21:18.392Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "b97569dd634538f4cc0a4829",
-      "title": "Projeto Saberes do Brasil dá voz à ciência brasileira pouco conhecida",
-      "summary": "O projeto Saberes do Brasil é uma série de artigos que apresentam estudos sobre defesa de terras, florestas, cursos d'água, recursos minerais, povos originários e riquezas genuinamente brasileiras.",
-      "repertoryTip": "Cite para valorizar a produção científica nacional, os conhecimentos tradicionais e a importância da divulgação científica para a cidadania.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Ciência Brasileira",
-        "Povos Originários",
-        "Divulgação Científica",
-        "Biodiversidade"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/acompanhe-o-projeto-que-da-voz-a-ciencia-brasileira-que-o-brasil-ainda-precisa-conhecer-298696",
-      "publishedAt": "2026-12-08T20:20:45.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T16:51:24.388Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 56,
+      "checkedAt": "2026-12-14T04:51:08.924Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 55,
       "checkedAt": "2026-12-14T04:21:09.220Z",
@@ -6356,16 +6364,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 36,
-      "checkedAt": "2026-12-13T18:51:06.991Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T04:21:09.220Z"
+  "updatedAt": "2026-12-14T04:51:08.924Z"
 }
