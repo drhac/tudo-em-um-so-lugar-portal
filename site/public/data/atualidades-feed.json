@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "e3ce6a03d4bf72a561ad3385",
+      "title": "Comissão debate violência vicária e proteção a mulheres e crianças",
+      "summary": "Audiência pública será realizada no Senado Federal para debater a violência vicária e formas de proteger mulheres e crianças, com participação de representantes da sociedade.",
+      "repertoryTip": "Use como exemplo de violação de direitos de gênero e infância em redações sobre violência doméstica, feminicídio e políticas de proteção social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência contra a Mulher",
+        "Direitos da Criança",
+        "Segurança Pública",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328579-comissao-debate-violencia-vicaria-e-formas-de-proteger-mulheres-e-criancas",
+      "publishedAt": "2026-12-14T18:55:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T19:21:22.766Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "94ed10a9e16b5e763d7811d6",
+      "title": "Fiocruz lamenta morte do cacique Raoni, liderança indígena dos Kayapó",
+      "summary": "A Fiocruz lamenta profundamente o falecimento, aos 94 anos, do cacique Raoni Metuktire, da etnia kayapó, em Peixoto de Azevedo (MT). Uma das principais lideranças indígenas do país, Raoni atuou por décadas na defesa dos povos indígenas, dos territórios e da floresta.",
+      "repertoryTip": "Cite como símbolo da luta indígena, ambiental e dos direitos dos povos originários em redações sobre socioambientalismo e cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Direitos Humanos",
+        "Meio Ambiente",
+        "Liderança Indígena"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-lamenta-profundamente-morte-do-cacique-raoni",
+      "publishedAt": "2026-12-14T18:51:33.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T19:21:22.766Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "acb2d6eabb65245f65a40620",
       "title": "Comissão aprova projeto que barra condenados por violência contra mulheres a estádios",
       "summary": "A comissão da Câmara dos Deputados aprovou proposta que impede condenados por violência contra mulheres de acessar estádios. O projeto segue em análise na Casa.",
@@ -55,6 +112,35 @@
       "publishedAt": "2026-12-14T18:41:00.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T18:51:27.435Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "408eea52bfe6a9490f3e4372",
+      "title": "Lula no G20 critica desregulamentação e alerta para 'receita para catástrofe'",
+      "summary": "O presidente Luiz Inácio Lula da Silva discursou na Cúpula do G20 e criticou a defesa da desregulamentação das grandes economias mundiais para acelerar o desenvolvimento global, proposta defendida pelo presidente dos EUA, Donald Trump. Lula afirmou que apostar na desregulamentação é receita para catástrofe.",
+      "repertoryTip": "Cite como exemplo de tensão entre regulação estatal e livre mercado em redações sobre economia global, desenvolvimento sustentável e governança internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "G20",
+        "Desregulamentação",
+        "Economia Global",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
+      "publishedAt": "2026-12-14T18:34:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T19:21:22.766Z",
       "relevanceScore": 5
     },
     {
@@ -6105,93 +6191,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T06:21:36.460Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "7296b07c010b50b985820f67",
-      "title": "Caminhos para a mobilização política – com Natália Boulos",
-      "summary": "Fundadora da Frente Povo Sem Medo fala sobre a importância da participação popular para além das eleições. A entrevista aborda mobilização política e engajamento cidadão.",
-      "repertoryTip": "Cite para discutir participação política, democracia direta e movimentos sociais como instrumentos de transformação social além do voto.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Participação Popular",
-        "Mobilização Política",
-        "Democracia",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/podcast/2026/12/podcast-pauta-publica/caminhos-para-a-mobilizacao-politica-com-natalia-boulos/",
-      "publishedAt": "2026-12-11T11:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T05:51:30.435Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "8c61d9c67213a7f27096994c",
-      "title": "Fortaleza concentra quase 40% dos aprovados no ITA 2027",
-      "summary": "Fortaleza foi local de prova de 78 dos 200 candidatos aprovados nas duas primeiras fases do vestibular do ITA para 2027, representando 39% do total. A capital cearense também é origem do primeiro colocado da seleção.",
-      "repertoryTip": "Use para discutir descentralização do ensino de excelência, políticas educacionais regionais e meritocracia no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "ITA",
-        "Ensino Superior",
-        "Ceará",
-        "Vestibular"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Geografia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/fortaleza-concentra-quase-40percent-dos-aprovados-no-ita-2027-entenda-por-que-o-ceara-se-destaca.ghtml",
-      "publishedAt": "2026-12-11T07:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:21:36.202Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "e55e3a479d85c531bbceb201",
-      "title": "Matemáticos debatem impacto da IA e risco de extinção da profissão",
-      "summary": "O avanço rápido da inteligência artificial na matemática deixa a comunidade global apreensiva. O medalhista Fields Hugo Duminil-Copin expressou incertezas sobre o futuro da área diante das novas tecnologias.",
-      "repertoryTip": "Cite como debate contemporâneo sobre tecnologia, trabalho e futuro da educação em redações sobre IA, mercado de trabalho e ciência.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Matemática",
-        "Tecnologia e Trabalho"
-      ],
-      "subjects": [
-        "Matemática",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/11/matematicos-em-choque-ia-vai-leva-los-a-extincao.ghtml",
-      "publishedAt": "2026-12-11T07:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T07:51:31.783Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 85,
+      "checkedAt": "2026-12-14T19:21:05.007Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 84,
       "checkedAt": "2026-12-14T18:51:05.498Z",
@@ -6362,16 +6373,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 65,
-      "checkedAt": "2026-12-14T09:21:09.819Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T18:51:05.498Z"
+  "updatedAt": "2026-12-14T19:21:05.007Z"
 }
