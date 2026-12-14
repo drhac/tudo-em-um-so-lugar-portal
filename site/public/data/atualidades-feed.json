@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "9cddfb09ff8dba0a38349e32",
+      "title": "Comissão aprova projeto que obriga escolas a prevenir violência contra alunos com deficiência",
+      "summary": "A comissão da Câmara dos Deputados aprovou texto que determina que escolas adotem medidas de prevenção à violência contra estudantes com deficiência; o projeto segue em análise.",
+      "repertoryTip": "Cite como exemplo de política pública de inclusão e proteção de direitos de pessoas com deficiência no ambiente escolar, relevante para Redação e Sociologia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Inclusão Escolar",
+        "Direitos da Pessoa com Deficiência",
+        "Prevenção à Violência",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328995-comissao-aprova-projeto-que-obriga-escolas-a-prevenir-violencia-contra-alunos-com-deficiencia",
+      "publishedAt": "2026-12-14T14:19:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T14:21:39.070Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "725bf8259e67b7febee18f36",
+      "title": "Peru declara emergência sanitária por 90 dias devido a dengue e El Niño",
+      "summary": "O Peru decretou emergência sanitária nacional por 90 dias em razão do aumento de casos e mortes por dengue, associado a altas temperaturas e ao fenômeno El Niño 2026-2027.",
+      "repertoryTip": "Cite como exemplo de crise de saúde pública vinculada a mudanças climáticas e fenômenos meteorológicos extremos, mostrando a interdependência entre meio ambiente e saúde na Redação ENEM.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "saude",
+        "ambiental"
+      ],
+      "topics": [
+        "Dengue",
+        "El Niño",
+        "Emergência Sanitária",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/peru-declara-emergencia-sanitaria-por-90-dias",
+      "publishedAt": "2026-12-14T14:03:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T14:21:39.070Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e73661067681023bc7702c9c",
       "title": "Relatório da Receita prevê acréscimo de R$ 52,2 bilhões no Orçamento de 2027",
       "summary": "Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões e deve ser analisado pela Comissão Mista de Orçamento.",
@@ -6131,64 +6189,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T11:21:29.121Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "3ab881fbf1457b79da73760a",
-      "title": "Haiti na corrida para salvar crianças da desnutrição em meio à violência",
-      "summary": "Grupos armados deixaram quase 1,5 milhão de deslocados e 5,9 milhões de pessoas em insegurança alimentar aguda; equipes tratam milhares de menores e gestantes com apoio do Fundo Humanitário para o Haiti.",
-      "repertoryTip": "Use como repertório de crise humanitária, violação de direitos humanos e insegurança alimentar em provas de Geografia e Redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Desnutrição",
-        "Crise Humanitária",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855133",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T11:51:30.618Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "cba34af734b4eab79732184c",
-      "title": "Fotografias de borboletas e peixes na Amazônia são premiadas pela Royal Society",
-      "summary": "Um cientista brasileiro foi premiado pela Royal Society por fotografias que registram a migração de borboletas e a densa concentração de peixes na ilha de Marajó, na Amazônia.",
-      "repertoryTip": "Use como exemplo de biodiversidade amazônica e reconhecimento internacional da ciência brasileira, útil em redações sobre meio ambiente e valorização da pesquisa nacional.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Biodiversidade",
-        "Amazônia",
-        "Ciência Brasileira"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Pesquisa FAPESP",
-      "sourceDomain": "revistapesquisa.fapesp.br",
-      "sourceUrl": "https://revistapesquisa.fapesp.br/fotografias-de-borboletas-e-peixes-na-amazonia-sao-premiadas-pela-royal-society/",
-      "publishedAt": "2026-12-10T11:57:28.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T05:21:21.500Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 75,
+      "checkedAt": "2026-12-14T14:21:15.126Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 74,
       "checkedAt": "2026-12-14T13:51:05.643Z",
@@ -6359,16 +6371,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 55,
-      "checkedAt": "2026-12-14T04:21:09.220Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T13:51:05.643Z"
+  "updatedAt": "2026-12-14T14:21:15.126Z"
 }
