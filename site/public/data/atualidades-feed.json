@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "8ec8ce17019b4c513d54f64e",
+      "title": "Lei destina R$ 300 milhões a ações de defesa civil e desastres",
+      "summary": "Foi publicada lei que abre crédito extraordinário de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional, destinado a socorro a vítimas de desastres, abrigo, alimentos, reconstrução e limpeza de áreas atingidas.",
+      "repertoryTip": "Use como exemplo de política pública de gestão de riscos e resposta a desastres ambientais, conectando à responsabilidade do Estado com a população vulnerável e à adaptação climática.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Defesa Civil",
+        "Desastres Ambientais",
+        "Política Pública",
+        "Gestão de Riscos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/promulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil",
+      "publishedAt": "2026-12-14T12:51:51.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T13:21:29.681Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "00ede6cba9f40dee19b6cd90",
       "title": "Terremoto de magnitude 5,8 mata pelo menos 61 pessoas no noroeste da China",
       "summary": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China. O abalo atingiu uma área rural e montanhosa da província de Gansu, perto da fronteira com Ningxia, a uma profundidade de 10 km.",
@@ -84,6 +113,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T12:21:25.310Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "8a0ab913b1a1f54dba4d84e7",
+      "title": "Incêndio atinge prédios próximos à Rua 25 de Março em São Paulo",
+      "summary": "Três ruas foram interditadas pelo Corpo de Bombeiros no entorno da Rua 25 de Março, no centro de São Paulo, devido a um incêndio que atingiu pelo menos sete imóveis. Um prédio de cerca de dez andares continua em chamas com risco de desabamento.",
+      "repertoryTip": "Cite como exemplo de risco urbano, precariedade de edificações antigas e desafios da gestão de centros históricos, conectando à ocupação do solo e à segurança pública nas cidades.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Risco Urbano",
+        "Centro Histórico",
+        "Segurança Pública",
+        "São Paulo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
+      "publishedAt": "2026-12-14T11:58:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T13:21:29.681Z",
+      "relevanceScore": 4
     },
     {
       "id": "4bc9d862740bd360d275f4fb",
@@ -6129,66 +6187,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T20:21:23.189Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "c4f883dadc9c1490056634dc",
-      "title": "Colunistas relacionam política econômica, emergência climática e políticas públicas",
-      "summary": "Colunistas da Agência Pública discutem a interseção entre política econômica, emergência climática e políticas públicas, propondo reflexão sobre modelos de desenvolvimento diante da crise ambiental.",
-      "repertoryTip": "Útil para redações que exigem articulação entre economia verde, justiça climática e papel do Estado na regulação ambiental e social.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Emergência Climática",
-        "Política Econômica",
-        "Políticas Públicas",
-        "Desenvolvimento Sustentável"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/podcast/2026/12/bom-dia-fim-do-mundo/se-e-pra-falar-de-economia-e-o-nosso-planeta-com-clara-marinho-e-eliane-barbosa/",
-      "publishedAt": "2026-12-10T09:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T08:21:33.172Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "cffb5fb45257a9618a1138ac",
-      "title": "Espírito Santo realiza seminário 'Meu Parceiro, Meu Brasil, Nosso IBGE'",
-      "summary": "O estado do Espírito Santo recebe o Seminário 'Meu Espírito Santo, Meu Brasil, Nosso IBGE' no dia 14 de dezembro. O evento faz parte da programação comemorativa aos 90 anos do IBGE.",
-      "repertoryTip": "Cite para discutir a importância do IBGE na produção de dados sociais e demográficos que embasam políticas públicas e planejamento estatal.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "IBGE",
-        "Dados Demográficos",
-        "Políticas Públicas",
-        "Estatística"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48374-espirito-santo-realiza-seminario-meu-parceiro-meu-brasil-nosso-ibge.html",
-      "publishedAt": "2026-12-10T07:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T05:51:30.435Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 73,
+      "checkedAt": "2026-12-14T13:21:09.280Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 72,
       "checkedAt": "2026-12-14T12:51:04.208Z",
@@ -6359,16 +6369,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 53,
-      "checkedAt": "2026-12-14T03:21:03.167Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T12:51:04.208Z"
+  "updatedAt": "2026-12-14T13:21:09.280Z"
 }
