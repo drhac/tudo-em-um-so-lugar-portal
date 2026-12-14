@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "4382f7b4ca7d0ace2c7cf50a",
+      "title": "Cidade de Goiás está no centro da disputa entre EUA e China por terras raras",
+      "summary": "A compra de uma mineradora por empresa dos EUA mudou o destino da produção brasileira de terras raras em Minaçu, Goiás, em meio à disputa geopolítica com a China. Um documentário mostra como a atividade afeta a vida dos moradores locais.",
+      "repertoryTip": "Cite como exemplo de geopolítica dos minerais críticos, disputa entre potências globais e impactos locais da extração mineral.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "ambiental"
+      ],
+      "topics": [
+        "Terras Raras",
+        "Geopolítica",
+        "EUA",
+        "China"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Economia"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/watch/cm2kl70ygw0xo",
+      "publishedAt": "2026-12-14T08:04:40.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T08:21:20.394Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c013e32213e2ca4d9e8d42a9",
       "title": "Explosão em mina de carvão mata uma pessoa e deixa 50 desaparecidas na Índia",
       "summary": "Uma explosão na Mina de Carvão Chinakuri nº 3, em Bengala Ocidental, Índia, deixou pelo menos 50 trabalhadores presos. O acúmulo de gás perigoso dificulta os resgates.",
@@ -6151,38 +6180,18 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T16:21:18.392Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "1c4fbb14ae882e9b60d8d10a",
-      "title": "Ar 'dentro da lei' não significa ar saudável, mostram dados de Minas Gerais",
-      "summary": "Estudo com as 52 estações de monitoramento de Minas Gerais mostra que o ar cumpre quase sempre as normas brasileiras, mas fica acima das diretrizes da Organização Mundial da Saúde em todas as regiões avaliadas.",
-      "repertoryTip": "Use para discutir a diferença entre legalidade e saúde pública, a insuficiência de normas ambientais nacionais e o impacto da poluição atmosférica na população.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Poluição do Ar",
-        "OMS",
-        "Saúde Pública",
-        "Normas Ambientais"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Química"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/ar-dentro-da-lei-nao-significa-ar-saudavel-e-dados-de-cidades-de-minas-gerais-mostram-essa-contradicao-297953",
-      "publishedAt": "2026-12-09T10:27:36.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T16:51:24.388Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 63,
+      "checkedAt": "2026-12-14T08:21:03.626Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 62,
       "checkedAt": "2026-12-14T07:51:04.986Z",
@@ -6353,16 +6362,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 43,
-      "checkedAt": "2026-12-13T22:21:02.795Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T07:51:04.986Z"
+  "updatedAt": "2026-12-14T08:21:03.626Z"
 }
