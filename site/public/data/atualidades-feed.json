@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "e73661067681023bc7702c9c",
+      "title": "Relatório da Receita prevê acréscimo de R$ 52,2 bilhões no Orçamento de 2027",
+      "summary": "Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões e deve ser analisado pela Comissão Mista de Orçamento.",
+      "repertoryTip": "Citar em redações sobre gestão fiscal, orçamento público, política econômica e papel do Estado na alocação de recursos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Economia Brasileira",
+        "Receita Federal",
+        "Política Fiscal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329027-novo-relatorio-da-receita-do-orcamento-de-2027-preve-acrescimo-total-de-r-522-bilhoes",
+      "publishedAt": "2026-12-14T13:35:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T13:51:25.440Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3b03ee66cdba43b2d1a14079",
+      "title": "Patente verde transforma retalhos de poliamida em resina de engenharia",
+      "summary": "Pesquisa cria processo sem rejeitos que substitui polímero fóssil por resina reciclada, ampliando o reaproveitamento de resíduos têxteis e redes de pesca.",
+      "repertoryTip": "Exemplo de inovação tecnológica sustentável e economia circular para redações sobre meio ambiente, indústria e desenvolvimento tecnológico.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Economia Circular",
+        "Reciclagem",
+        "Poluição Plástica",
+        "Pesquisa Universitária"
+      ],
+      "subjects": [
+        "Química",
+        "Biologia",
+        "Geografia"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/inovacao/2026/12/14/patente-verde-transforma-retalhos-de-poliamida-descartados-pela-industria-textil-em-resina-de-engenharia/",
+      "publishedAt": "2026-12-14T13:32:35.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T13:51:25.440Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8ec8ce17019b4c513d54f64e",
       "title": "Lei destina R$ 300 milhões a ações de defesa civil e desastres",
       "summary": "Foi publicada lei que abre crédito extraordinário de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional, destinado a socorro a vítimas de desastres, abrigo, alimentos, reconstrução e limpeza de áreas atingidas.",
@@ -115,6 +173,32 @@
       "relevanceScore": 5
     },
     {
+      "id": "9be3f24d073c507155c2e165",
+      "title": "IBGE divulga agenda semanal de programações para 14 a 18 de dezembro",
+      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) disponibilizou a agenda semanal com os principais compromissos da instituição para a semana de 14 a 18 de dezembro de 2026.",
+      "repertoryTip": "Pode ser citado como exemplo de transparência institucional e planejamento de políticas públicas baseadas em dados oficiais do IBGE.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "IBGE",
+        "Dados Públicos",
+        "Planejamento Institucional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49037-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-14-a-18-de-dezembro.html",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T13:51:25.440Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "8a0ab913b1a1f54dba4d84e7",
       "title": "Incêndio atinge prédios próximos à Rua 25 de Março em São Paulo",
       "summary": "Três ruas foram interditadas pelo Corpo de Bombeiros no entorno da Rua 25 de Março, no centro de São Paulo, devido a um incêndio que atingiu pelo menos sete imóveis. Um prédio de cerca de dez andares continua em chamas com risco de desabamento.",
@@ -141,6 +225,63 @@
       "publishedAt": "2026-12-14T11:58:00.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T13:21:29.681Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b09a415db2c1feb0c7c127fb",
+      "title": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
+      "summary": "Reclassificação brasileira reacende o debate sobre os parâmetros da hipertensão arterial e os novos critérios para diagnóstico da doença.",
+      "repertoryTip": "Útil para redações sobre saúde pública, SUS, prevenção de doenças crônicas e acesso à informação médica confiável.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Hipertensão",
+        "Saúde Pública",
+        "SUS",
+        "Medicina Preventiva"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes/",
+      "publishedAt": "2026-12-14T11:57:53.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T13:51:25.440Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7c1e1d52aaca72ec8240bfc6",
+      "title": "Derrotado nas urnas, Netanyahu incita protestos contra novo governo",
+      "summary": "Protestos violentos marcam fim de semana em Israel, com prisões e slogans contra árabes; ex-premiê Netanyahu, agora na oposição, diz que 'está só começando'.",
+      "repertoryTip": "Repertório de geopolítica do Oriente Médio, democracia, conflitos étnico-religiosos e transição de poder para redações de Relações Internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Geopolítica",
+        "Democracia",
+        "Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/derrotado-nas-urnas-netanyahu-incita-protestos-contra-novo-governo/a-80218287?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T11:45:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T13:51:25.440Z",
       "relevanceScore": 4
     },
     {
@@ -6045,151 +6186,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T05:21:21.500Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "490cea60dfa52009150afa5e",
-      "title": "Ancestrais humanos retalharam um elefante gigante 2,6 milhões de anos atrás",
-      "summary": "Sítio arqueológico na Etiópia fornece um retrato inédito do comportamento dos hominídeos antigos. Pesquisadores reuniram diferentes linhas de evidência para reconstruir a cena de retalhamento de um elefante gigante há 2,6 milhões de anos.",
-      "repertoryTip": "Cite em redações sobre evolução humana, origem da espécie e comportamento dos hominídeos, trazendo evidências arqueológicas como repertório científico e histórico.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Evolução Humana",
-        "Arqueologia",
-        "Hominídeos",
-        "Etiópia"
-      ],
-      "subjects": [
-        "História",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/ancestrais-humanos-retalharam-um-elefante-gigante-2-6-milhoes-de-anos-atras-298837",
-      "publishedAt": "2026-12-10T11:56:35.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T11:21:29.121Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "98550c573074120397f3cbd7",
-      "title": "Pesquisadores defendem regras para compartilhamento dos benefícios do patrimônio genético",
-      "summary": "Antes de escala industrial, é preciso estudar quem ganha e quem perde com rotas biotecnológicas, apoiando o beneficiamento local e a certificação de origem para reconhecer o valor da floresta em pé.",
-      "repertoryTip": "Cite em redações sobre biopirataria, desenvolvimento sustentável e valorização da biodiversidade brasileira.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Patrimônio Genético",
-        "Biotecnologia",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/pesquisadores-defendem-regras-para-compartilhamento-dos-beneficios-do-patrimonio-genetico-298410",
-      "publishedAt": "2026-12-10T11:56:07.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T11:51:30.618Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "b70a2959128c8fdec776fd46",
-      "title": "O calor tem CEP: por que alguns bairros apresentam maiores temperaturas do que outros?",
-      "summary": "Bairros nobres apresentam menor temperatura que bairros pobres, tornando o calor um resultado de desigualdade social e não apenas um fenômeno natural.",
-      "repertoryTip": "Cite como exemplo de desigualdade urbana e justiça climática na Redação do ENEM, vinculando meio ambiente e direitos sociais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Desigualdade Urbana",
-        "Ilhas de Calor",
-        "Justiça Climática"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/o-calor-tem-cep-por-que-alguns-bairros-apresentam-maiores-temperaturas-do-que-outros-298805",
-      "publishedAt": "2026-12-10T11:55:34.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T11:51:30.618Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "a9265fdf544383aad09d4fa0",
-      "title": "Estudo analisa quais aspectos da cultura brasileira circulam mais nas plataformas digitais",
-      "summary": "O estudo de patentes, relatórios e publicações técnicas permite recuperar os interesses que orientam a concepção de sistemas de recomendação de conteúdo que fazem circular mais determinados aspectos da cultura brasileira, em detrimento de outros.",
-      "repertoryTip": "Cite como exemplo de algoritmos, bolhas de filtros e representatividade cultural na era digital, relevante para redações sobre comunicação e tecnologia.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Plataformas Digitais",
-        "Algoritmos",
-        "Cultura Brasileira",
-        "Recomendação de Conteúdo"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/qual-e-o-brasil-que-se-revela-nas-imagens-promovidas-pelas-plataformas-digitais-298580",
-      "publishedAt": "2026-12-10T11:54:49.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T12:21:28.293Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "5ec244499e4bec0077ac81a8",
-      "title": "Clube Lesbos promove encontros de leitura e valorização de narrativas lésbicas na UFPR",
-      "summary": "O Clube Lesbos Curitiba realiza encontros de leitura e diálogo na UFPR para construir espaços de identificação e acolhimento por meio da literatura e cultura lésbicas.",
-      "repertoryTip": "Cite como exemplo de políticas de inclusão, diversidade e combate à discriminação no ambiente universitário e na sociedade.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Inclusão",
-        "Diversidade",
-        "Direitos LGBTQIA+",
-        "Literatura"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Filosofia"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/clube-lesbos-curitiba-promove-encontros-de-leitura-dialogo-e-valorizacao-de-narrativas-lesbicas-na-ufpr/",
-      "publishedAt": "2026-12-10T11:39:14.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T20:21:23.189Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 74,
+      "checkedAt": "2026-12-14T13:51:05.643Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 73,
       "checkedAt": "2026-12-14T13:21:09.280Z",
@@ -6360,16 +6368,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 54,
-      "checkedAt": "2026-12-14T03:51:10.386Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T13:21:09.280Z"
+  "updatedAt": "2026-12-14T13:51:05.643Z"
 }
