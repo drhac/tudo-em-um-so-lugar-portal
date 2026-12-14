@@ -1041,6 +1041,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "53253dc57525122b02a77a72",
+      "title": "Como games retratam o nazismo para novas gerações",
+      "summary": "Reportagem analisa jogos que abordam o nazismo para públicos mais jovens, como 'Nekome: Nazi Hunter'. A matéria discute diferentes abordagens, de caçadores de nazistas a sobreviventes, na representação histórica do período.",
+      "repertoryTip": "Cite como exemplo de uso de cultura digital e games como ferramenta de ensino de história e memória sobre o Holocausto e o nazismo em redações sobre educação e memória histórica.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Nazismo",
+        "Memória Histórica",
+        "Games Educacionais",
+        "Holocausto"
+      ],
+      "subjects": [
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/como-games-retratam-o-nazismo-para-novas-geracoes.ghtml",
+      "publishedAt": "2026-12-13T10:35:08.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-14T02:51:23.303Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "656afd18ab226f76bbbb013c",
       "title": "Super El Niño levanta novas perguntas sobre mudanças climáticas",
       "summary": "Cientistas investigam os efeitos do fenômeno El Niño intensificado, descrito como 'gigantesco' e 'turbinado', e suas implicações para as mudanças climáticas globais.",
@@ -6152,36 +6180,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T11:51:30.618Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "ed68f533c04ec8bffd1e3dea",
-      "title": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
-      "summary": "Um novo catálogo de ondas gravitacionais está ajudando os astrônomos a compreender como buracos negros cósmicos invisíveis nascem e crescem, ampliando o conhecimento sobre a formação do Universo.",
-      "repertoryTip": "Use como exemplo de avanço científico e tecnológico na astronomia, discutindo o papel da ciência na compreensão da existência e o investimento em pesquisa básica.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "saude"
-      ],
-      "topics": [
-        "Astronomia",
-        "Ondas Gravitacionais",
-        "Pesquisa Científica"
-      ],
-      "subjects": [
-        "Física",
-        "Ciências da Natureza",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo-298427",
-      "publishedAt": "2026-12-08T17:07:25.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T17:51:17.359Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 52,
+      "checkedAt": "2026-12-14T02:51:05.266Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 51,
       "checkedAt": "2026-12-14T02:21:08.015Z",
@@ -6352,16 +6362,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 32,
-      "checkedAt": "2026-12-13T16:51:10.561Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T02:21:08.015Z"
+  "updatedAt": "2026-12-14T02:51:05.266Z"
 }
