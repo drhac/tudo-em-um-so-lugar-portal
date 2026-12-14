@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "e954bc9b7191d1d7ec5293cb",
+      "title": "Cacique Raoni sensibilizou o mundo sobre a Amazônia",
+      "summary": "O cacique do povo Kayapó se tornou uma das principais lideranças indígenas do mundo e símbolo da luta pela preservação da Amazônia e pelos direitos dos povos originários.",
+      "repertoryTip": "Cite como símbolo da defesa ambiental e dos direitos indígenas, conectando luta histórica dos povos originários à preservação da Amazônia e à geopolítica ambiental global.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Povos indígenas",
+        "Amazônia",
+        "Direitos humanos",
+        "Liderança indígena"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6pw0zxxkn7o",
+      "publishedAt": "2026-12-14T18:17:57.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T18:21:36.982Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "22b517ba4f5565221a3edc13",
+      "title": "Bolsas de mestrado e doutorado crescem quatro vezes desde 2002 no Brasil",
+      "summary": "O total de bolsas de pós-graduação no Brasil cresceu 4,4 vezes em 23 anos, passando de 23,2 mil em 2002 para 101,7 mil no ano passado. Desde 2020, o doutorado tem mais bolsas que o mestrado, com 53,3 mil contra 48,5 mil em 2025.",
+      "repertoryTip": "Cite como exemplo de expansão da educação superior e pós-graduação no Brasil, indicando investimento em ciência e formação de capital humano qualificado para o desenvolvimento nacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Pós-graduação",
+        "Bolsas de estudo",
+        "Educação superior",
+        "Ciência e tecnologia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsas-de-mestrado-e-doutorado-cresceram-quatro-vezes-desde-2002",
+      "publishedAt": "2026-12-14T18:10:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T18:21:36.982Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "878f00627e6319dd70ebde24",
+      "title": "Comissão aprova projeto que proíbe substituir professores por inteligência artificial",
+      "summary": "A proposta aprovada na Câmara dos Deputados veda a substituição de professores por inteligência artificial e segue em análise legislativa.",
+      "repertoryTip": "Use como exemplo do debate sobre IA na educação, valorização do magistério e limites da tecnologia no ensino, relevante para redações sobre tecnologia e futuro do trabalho.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência artificial",
+        "Educação",
+        "Professores",
+        "Tecnologia educacional"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329038-comissao-aprova-projeto-que-proibe-substituir-professores-por-inteligencia-artificial",
+      "publishedAt": "2026-12-14T18:02:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T18:21:36.982Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "14e561d31de24b01cf66a8e3",
       "title": "Senado destaca excelência e inclusão nos 50 anos da Unesp",
       "summary": "A Universidade Estadual Paulista (Unesp) foi homenageada pelos seus 50 anos em sessão especial do Senado. Parlamentares destacaram o impacto da universidade na sociedade, sua presença em diversas regiões de São Paulo, a excelência acadêmica e a inclusão.",
@@ -6102,93 +6188,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T08:21:33.172Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "5c76248d255d82b55a51051e",
-      "title": "Inep divulga Conceito Enade 2025 de 8.711 graduações",
-      "summary": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulgou o Conceito Enade de 8.711 cursos de graduação que participaram do exame em 2025, incluindo Administração, Psicologia e Direito. O G1 disponibilizou ferramenta de busca por curso, instituição ou cidade.",
-      "repertoryTip": "Use para discutir qualidade do ensino superior brasileiro, avaliação institucional e desafios da educação pública e privada no país.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Enade 2025",
-        "Ensino Superior",
-        "Avaliação Educacional",
-        "Inep"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Educação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/10/conceito-enade-ferramenta-do-g1-busca.ghtml",
-      "publishedAt": "2026-12-10T20:06:11.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T08:21:33.172Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "fba3309b091faf23921e70b9",
-      "title": "Fiocruz sedia Conferência Internacional sobre Química Integrativa, Biologia e Medicina Translacional em Pernambuco",
-      "summary": "A Fiocruz Pernambuco sedia, de 15 a 18 de março de 2027, a Conferência Internacional sobre Química Integrativa, Biologia e Medicina Translacional (ICBTM). O evento promove colaboração científica interdisciplinar e estimula descobertas na área da saúde.",
-      "repertoryTip": "Use como exemplo de investimento em pesquisa científica e biotecnologia no Nordeste em redações sobre saúde pública, ciência e desenvolvimento regional.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao",
-        "geografico"
-      ],
-      "topics": [
-        "Pesquisa Científica",
-        "Fiocruz",
-        "Medicina Translacional"
-      ],
-      "subjects": [
-        "Biologia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-vai-sediar-conferencia-internacional-sobre-quimica-integrativa-biologia-e-medicina",
-      "publishedAt": "2026-12-10T20:05:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T07:51:31.783Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "59bb7ec7cdd0d8d17f338121",
-      "title": "Mais de 30% dos cursos de Direito no Brasil têm notas insatisfatórias no Enade 2025",
-      "summary": "Uma de cada três graduações em Direito no Brasil tirou nota insatisfatória no Conceito Enade 2025, divulgado pelo Inep. Foram 445 cursos com avaliações ruins, nos quais se formaram cerca de 19 mil alunos no ano passado.",
-      "repertoryTip": "Use como dado concreto sobre qualidade do ensino superior e formação jurídica no Brasil em redações sobre educação, desigualdade de acesso à justiça ou valorização do ensino público.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Educação Superior",
-        "Enade",
-        "Direito",
-        "Qualidade do Ensino"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/10/conceito-enade-cursos-de-direito-tem-notas-insatisfatorias-veja-lista.ghtml",
-      "publishedAt": "2026-12-10T20:04:51.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T08:51:27.896Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 83,
+      "checkedAt": "2026-12-14T18:21:17.282Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 82,
       "checkedAt": "2026-12-14T17:51:07.952Z",
@@ -6359,16 +6370,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 63,
-      "checkedAt": "2026-12-14T08:21:03.626Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T17:51:07.952Z"
+  "updatedAt": "2026-12-14T18:21:17.282Z"
 }
