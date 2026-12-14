@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "e80cc90861d966875841ed38",
+      "title": "Dólar fecha em alta a R$ 5,77 e Ibovespa renova mínima desde janeiro",
+      "summary": "O dólar subiu 0,40% e fechou a R$ 5,77, acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve pregão de perdas, pressionada principalmente pelas ações de mineradoras, com o Ibovespa recuando quase 1% para a faixa dos 163 mil pontos.",
+      "repertoryTip": "Use este dado para ilustrar a volatilidade da economia brasileira frente a pressões externas e o impacto sobre o mercado financeiro em redações sobre economia global ou desenvolvimento nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [],
+      "topics": [
+        "Economia Global",
+        "Mercado Financeiro",
+        "Dólar"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+      "publishedAt": "2026-12-14T22:44:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T22:51:16.642Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "417931aabfe8dae491172a18",
+      "title": "Morre a liderança indígena cacique Raoni, aos 94 anos",
+      "summary": "O cacique Raoni, liderança do povo Kayapó, morreu aos 94 anos. Dedicou décadas à defesa dos territórios indígenas, da Amazônia e dos direitos dos povos originários. O presidente Lula decretou luto oficial de três dias.",
+      "repertoryTip": "Use como símbolo da luta ambiental e indígena no Brasil, conectando defesa da Amazônia, direitos humanos e soberania sobre territórios tradicionais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Direitos Humanos",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/morre-a-lideranca-indigena-cacique-raoni-aos-94-anos/",
+      "publishedAt": "2026-12-14T22:36:34.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T22:51:16.642Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "089fb63942e87575b479ce0e",
       "title": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
       "summary": "Estudo da Câmara Brasileira do Livro mostra que o setor editorial e livreiro gerava 73.818 empregos formais com carteira assinada em 2025, movimentando R$ 4 bilhões em massa salarial. A cadeia era composta por 56.976 empresas e estabelecimentos em todas as etapas, como editoras e livrarias.",
@@ -613,6 +667,33 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T18:51:27.435Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "266afccdfc4ec50133c6377a",
+      "title": "Comissão aprova projeto que barra condenados por violência contra mulheres em estádios",
+      "summary": "A comissão da Câmara dos Deputados aprovou proposta que permite impedir a entrada de condenados por violência contra mulheres em estádios. O projeto segue em análise na Casa.",
+      "repertoryTip": "Cite como avanço legislativo no combate à violência de gênero e na promoção de espaços públicos seguros para mulheres no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência contra a Mulher",
+        "Direitos Humanos",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329180-comissao-aprova-projeto-que-permite-barrar-condenados-por-violencia-contra-mulheres-em-estadios",
+      "publishedAt": "2026-12-14T18:45:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T22:51:16.642Z",
+      "relevanceScore": 5
     },
     {
       "id": "8e4337ef1474c8f905175930",
@@ -1574,6 +1655,33 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T16:51:25.878Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "06df4e06660db56e496a11a0",
+      "title": "El Niño forte coloca mais de 2 milhões de crianças em risco no Burundi",
+      "summary": "O evento climático extremo El Niño está causando risco de inundações e deslizamentos de terra no Burundi. A situação compromete o acesso das crianças a água potável, serviços de saúde, nutrição, educação e proteção.",
+      "repertoryTip": "Cite como exemplo de como fenômenos climáticos extremos agravam vulnerabilidades sociais e afetam direitos básicos de populações em países em desenvolvimento.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "El Niño",
+        "Mudanças Climáticas",
+        "Direitos da Criança"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855165",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T22:51:16.642Z",
+      "relevanceScore": 5
     },
     {
       "id": "8a0ab913b1a1f54dba4d84e7",
@@ -6073,121 +6181,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T14:51:33.684Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "fa0a69a2ceaf56d9b3b3eea6",
-      "title": "Comissão aprova regras para facilitar matrícula de irmãos na mesma escola pública",
-      "summary": "A comissão da Câmara aprovou regras que visam facilitar a matrícula de irmãos na mesma escola pública. O texto continua sendo analisado na Câmara dos Deputados.",
-      "repertoryTip": "Aplique como exemplo de política pública voltada à inclusão educacional e organização familiar na rede pública de ensino.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Educação Pública",
-        "Matrícula Escolar",
-        "Política Educacional"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Educação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328577-comissao-aprova-regras-para-facilitar-matricula-de-irmaos-na-mesma-escola-publica",
-      "publishedAt": "2026-12-11T15:10:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T14:51:33.684Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d7bb7747c5755745f1839baa",
-      "title": "Estante: história recente da Fiocruz",
-      "summary": "Obra aborda transformações institucionais e científicas da Fiocruz a partir da década de 1970, com destaque para a trajetória de pesquisadores e laboratórios. Publicação registra a história recente da instituição.",
-      "repertoryTip": "Cite como exemplo de instituição científica brasileira de referência, seu papel na saúde pública e contribuições para pesquisa e desenvolvimento nacional.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Fiocruz",
-        "Saúde Pública",
-        "Pesquisa Científica",
-        "História da Ciência"
-      ],
-      "subjects": [
-        "Biologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-estante-historia-da-fiocruz",
-      "publishedAt": "2026-12-11T14:46:38.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T05:51:30.435Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f43cd760bbe1347db86303a5",
-      "title": "Livro resgata história recente de pesquisadores e laboratórios da Fiocruz",
-      "summary": "O livro 'Fundação Oswaldo Cruz, seus cientistas e laboratórios: uma história do tempo presente', de Jaime Larry Benchimol, documenta a trajetória recente da Fiocruz, a atuação de seus cientistas e o desenvolvimento de seus laboratórios.",
-      "repertoryTip": "Use para destacar o papel da Fiocruz na ciência brasileira, saúde pública e produção de conhecimento nacional em textos sobre desenvolvimento e tecnologia.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Fiocruz",
-        "Saúde Pública",
-        "Ciência Brasileira",
-        "Pesquisa"
-      ],
-      "subjects": [
-        "Biologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/livro-resgata-historia-recente-de-pesquisadores-e-laboratorios-da-fiocruz",
-      "publishedAt": "2026-12-11T14:35:29.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T06:21:36.460Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "87d020c6618d3a586e4139ef",
-      "title": "4 em cada 10 já pensaram em desistir do mestrado, doutorado ou pós-doc",
-      "summary": "Pesquisa da Capes mostra que 39,4% de estudantes de mestrado, doutorado e pós-doutorado no Brasil já consideraram abandonar a formação. Dificuldades financeiras, pessoais ou familiares são o principal motivo, citado por 67,6%.",
-      "repertoryTip": "Cite para discutir desafios da educação superior no Brasil, evasão acadêmica e a necessidade de políticas de permanência estudantil e financiamento à pesquisa.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Educação Superior",
-        "Evasão Acadêmica",
-        "Capes",
-        "Pesquisa"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/11/censo-da-pos-graduacao-2025.ghtml",
-      "publishedAt": "2026-12-11T14:00:01.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 92,
+      "checkedAt": "2026-12-14T22:51:01.685Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 91,
       "checkedAt": "2026-12-14T22:21:06.519Z",
@@ -6358,16 +6363,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 72,
-      "checkedAt": "2026-12-14T12:51:04.208Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T22:21:06.519Z"
+  "updatedAt": "2026-12-14T22:51:01.685Z"
 }
