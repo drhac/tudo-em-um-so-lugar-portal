@@ -171,6 +171,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "598b7be007a3d508b6cbbc38",
+      "title": "Qual era a real aparência de Jesus, segundo historiadores",
+      "summary": "Historiadores explicam que a dificuldade para determinar a aparência física de Jesus decorre da ausência de descrições físicas na Bíblia. A matéria aborda a base histórica e cultural das representações cristãs ao longo do tempo.",
+      "repertoryTip": "Use como repertório de patrimônio cultural, história das religiões e construção de narrativas históricas em redações sobre cultura e identidade.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "História das Religiões",
+        "Patrimônio Cultural",
+        "Narrativas Históricas"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cv2jxgkyykro",
+      "publishedAt": "2026-12-14T13:55:07.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T15:51:29.717Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "e73661067681023bc7702c9c",
       "title": "Relatório da Receita prevê acréscimo de R$ 52,2 bilhões no Orçamento de 2027",
       "summary": "Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões e deve ser analisado pela Comissão Mista de Orçamento.",
@@ -6159,38 +6186,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T02:21:36.202Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "630f494f93b5e2f28e859cc2",
-      "title": "Maioria no país quer lei proibindo bets em 2026",
-      "summary": "Pesquisa aponta que 61% dos brasileiros querem que parlamentares transformem a proibição das apostas online em lei ainda este ano, mas o Congresso deve adiar a votação para o próximo ano.",
-      "repertoryTip": "Use como exemplo de regulação de apostas online, pressão social por legislação e impacto das bets na sociedade brasileira, conectando economia e direitos do consumidor.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Apostas Online",
-        "Regulação",
-        "Bets",
-        "Legislação"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/maioria-no-pais-quer-lei-proibindo-bets-em-2026-mas-congresso-deve-adiar-para-proximo-ano/",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T07:21:36.961Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 78,
+      "checkedAt": "2026-12-14T15:51:04.312Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 77,
       "checkedAt": "2026-12-14T15:21:11.431Z",
@@ -6361,16 +6368,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 58,
-      "checkedAt": "2026-12-14T05:51:08.317Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T15:21:11.431Z"
+  "updatedAt": "2026-12-14T15:51:04.312Z"
 }
