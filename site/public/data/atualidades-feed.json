@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "26dd09e83b25dff0c0b54846",
+      "title": "Senado aprova criação do Observatório do Desenvolvimento Nacional",
+      "summary": "A CCJ do Senado aprovou projeto de resolução que cria o Observatório do Desenvolvimento Nacional. O colegiado acompanhará objetivos estratégicos, indicadores-chave e metas do planejamento de longo prazo do país.",
+      "repertoryTip": "Use como exemplo de institucionalização do planejamento estatal e monitoramento de políticas públicas em redações sobre desenvolvimento e cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Planejamento Público",
+        "Desenvolvimento Nacional",
+        "Senado Federal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-podera-ter-observatorio-do-desenvolvimento-nacional",
+      "publishedAt": "2026-12-14T16:16:25.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T16:21:29.562Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a92b72733630a002df9d0f96",
+      "title": "Comissão aprova atendimento telefônico prioritário para idosos em bancos",
+      "summary": "A comissão da Câmara dos Deputados aprovou proposta que garante atendimento telefônico prioritário para idosos em instituições bancárias. O texto segue em análise na Casa.",
+      "repertoryTip": "Cite em redações sobre envelhecimento populacional, direitos do idoso e acessibilidade nos serviços essenciais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos do Idoso",
+        "Acessibilidade",
+        "Serviços Bancários"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329044-comissao-aprova-proposta-sobre-atendimento-telefonico-prioritario-para-idosos-em-bancos",
+      "publishedAt": "2026-12-14T16:08:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T16:21:29.562Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8c84c537795d526e249157fb",
+      "title": "Sarna humana se dissemina no Brasil e especialistas alertam para diagnóstico tardio",
+      "summary": "Casos de escabiose se multiplicam em Minas Gerais, Mato Grosso do Sul e São Paulo. Especialistas apontam confusão com alergias e diagnóstico tardio como fatores que ajudam a doença a circular.",
+      "repertoryTip": "Cite em redações sobre saúde pública, SUS e condições socioambientais que favorecem doenças negligenciadas.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Escabiose",
+        "Saúde Pública",
+        "SUS",
+        "Doenças Negligenciadas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/sarna-humana-o-que-explica-a-dissemina%C3%A7%C3%A3o-da-doen%C3%A7a-no-brasil/a-80221651?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T15:58:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T16:21:29.562Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8aec3e237aea5898705ae9d4",
       "title": "Como 'Trumpolândia' que recebe o G20 virou saia-justa para delegações",
       "summary": "A cúpula do G20 será realizada em hotel da família Trump, reacendendo questionamentos sobre conflito de interesses. Brasil e França optaram por se hospedar em outros locais.",
@@ -111,6 +194,33 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T14:51:27.379Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "fbcdd5c5ea72278d5cf26661",
+      "title": "Tráfico internacional ameaça mais de 47 mil espécies de animais, aponta USP",
+      "summary": "Pesquisa da USP alerta que o comércio global de animais silvestres e exóticos coloca mais de 47 mil espécies em risco. O tráfico pode comprometer a biodiversidade e desequilibrar ecossistemas.",
+      "repertoryTip": "Use em redações sobre meio ambiente, crimes ambientais e proteção da biodiversidade, trazendo dados científicos da USP.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Tráfico de Animais",
+        "Biodiversidade",
+        "Crime Ambiental"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/radio-usp/trafico-internacional-ameaca-mais-de-47-mil-especies-de-animais/",
+      "publishedAt": "2026-12-14T14:31:28.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T16:21:29.562Z",
+      "relevanceScore": 5
     },
     {
       "id": "9cddfb09ff8dba0a38349e32",
@@ -6075,120 +6185,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T09:21:31.567Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "1757fce262eed822665fe856",
-      "title": "Projeto une conservação, carbono e terras privadas no Acre",
-      "summary": "Pesquisa no Seringal Guajará, no Acre, combina conservação florestal, créditos de carbono e manejo em terras privadas, buscando aliar preservação ambiental e uso sustentável da terra.",
-      "repertoryTip": "Cite como exemplo de economia florestal, REDD+ e conflitos entre conservação ambiental e propriedade privada na Amazônia.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Amazônia",
-        "Créditos de Carbono",
-        "Conservação Florestal"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/colunas/as-florestas-do-seringal-guajara/",
-      "publishedAt": "2026-12-10T16:40:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T09:51:23.245Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "437c67d9ac7918e7c6161a3c",
-      "title": "Áreas de garimpo crescem 27% na Amazônia em 2026",
-      "summary": "Ferramenta de inteligência artificial detecta aumento de 27% na atividade de garimpo na Amazônia de janeiro a setembro de 2026, segundo a Agência Pública.",
-      "repertoryTip": "Use como evidência de crime ambiental e pressão sobre a Amazônia em redações sobre desenvolvimento sustentável e fiscalização ambiental.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Garimpo",
-        "Amazônia",
-        "Crime Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/areas-de-garimpo-voltaram-a-crescer-em-2026/",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T06:51:23.408Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "2d669b44ff6dc76467aae961",
-      "title": "Biblioteca digital reúne materiais gratuitos sobre Ecopsicologia",
-      "summary": "Iniciativa busca democratizar o conhecimento em Ecopsicologia, abordagem interdisciplinar que integra psicologia, ecologia e sustentabilidade.",
-      "repertoryTip": "Use para discutir a relação entre saúde mental e meio ambiente, mostrando como a ecologia influencia o bem-estar coletivo e individual.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "saude",
-        "educacao"
-      ],
-      "topics": [
-        "Ecopsicologia",
-        "Sustentabilidade",
-        "Saúde Mental",
-        "Educação Ambiental"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/biblioteca-digital-reune-materiais-gratuitos-sobre-ecopsicologia/",
-      "publishedAt": "2026-12-10T13:58:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T10:21:31.882Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3512b3b5815a851de29e3ffe",
-      "title": "Moradores de um em cada cinco domicílios do Brasil viajaram em 2025",
-      "summary": "Em 2025, foram registradas 21,5 milhões de viagens realizadas por moradores de domicílios brasileiros, ante 20,6 milhões em 2024. Destinos de sol e praia permaneceram como principal tipo de lazer.",
-      "repertoryTip": "Use para ilustrar dados do IBGE sobre turismo interno, mobilidade e lazer da população brasileira.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Turismo",
-        "IBGE",
-        "Mobilidade",
-        "Lazer"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48977-moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025.html",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T02:21:36.202Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 79,
+      "checkedAt": "2026-12-14T16:21:05.625Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 78,
       "checkedAt": "2026-12-14T15:51:04.312Z",
@@ -6359,16 +6367,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 59,
-      "checkedAt": "2026-12-14T06:21:08.070Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T15:51:04.312Z"
+  "updatedAt": "2026-12-14T16:21:05.625Z"
 }
