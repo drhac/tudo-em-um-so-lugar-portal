@@ -331,6 +331,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "d8b823dbe969fa759f9225f9",
+      "title": "Comissão Mista de Orçamento aprova revisão da receita prevista no Orçamento de 2027",
+      "summary": "A Comissão Mista de Orçamento aprovou ajuste fiscal que elevou a receita prevista para 2027 em R$ 15,1 bilhões.",
+      "repertoryTip": "Cite para discutir política fiscal, orçamento público e o papel do Congresso na alocação de recursos do Estado.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Ajuste Fiscal",
+        "Economia Brasileira"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329327-comissao-mista-de-orcamento-aprova-revisao-da-receita-prevista-no-orcamento-de-2027",
+      "publishedAt": "2026-12-14T19:23:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T21:51:26.438Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4ae0a49e94b8c44a0dc174c2",
       "title": "Aluno da USP desenvolve ferramenta que transforma dados do SUS em informações para a saúde pública",
       "summary": "Plataforma integra registros de diferentes bases de dados do SUS e pode contribuir para pesquisas científicas, políticas públicas e atendimentos mais individualizados.",
@@ -6150,38 +6178,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T05:21:21.500Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "a825c58e446d7d7c46f90e26",
-      "title": "Parceria que aprisiona: empresas capacitam comunidades da Amazônia",
-      "summary": "Em seis cooperativas e associações que fornecem para uma multinacional de cosméticos, o apoio recebido melhorou a produção, mas quase não ensinou a negociar preço ou a buscar outros compradores, gerando dependência.",
-      "repertoryTip": "Cite para discutir desenvolvimento sustentável, dependência econômica de comunidades tradicionais e relações assimétricas entre empresas e povos da floresta.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Amazônia",
-        "Cooperativas",
-        "Dependência Econômica",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/parceria-que-aprisiona-empresas-capacitam-comunidades-da-amazonia-mas-tambem-podem-torna-las-mais-dependentes-297616",
-      "publishedAt": "2026-12-11T12:14:24.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 90,
+      "checkedAt": "2026-12-14T21:51:08.691Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 89,
       "checkedAt": "2026-12-14T21:21:08.556Z",
@@ -6352,16 +6360,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 70,
-      "checkedAt": "2026-12-14T11:51:05.448Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T21:21:08.556Z"
+  "updatedAt": "2026-12-14T21:51:08.691Z"
 }
