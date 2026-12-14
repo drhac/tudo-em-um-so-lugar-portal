@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "c6f6f21111d400c908491ae7",
+      "title": "Morte de Raoni é destaque na imprensa internacional",
+      "summary": "Veículos estrangeiros exaltam trajetória do cacique Kayapó e sua luta de décadas em defesa dos povos indígenas e pela Amazônia.",
+      "repertoryTip": "Use como reforço ao item C1 para mostrar repercussão internacional da luta ambiental e indígena brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Imprensa Internacional",
+        "Luta Ambiental"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/morte-de-raoni-%C3%A9-destaque-na-imprensa-internacional/a-80225149?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T23:18:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T23:21:46.651Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0cb80cf9e05b9c766525950e",
+      "title": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
+      "summary": "A morte do cacique Raoni Metuktire, em Mato Grosso, repercutiu em veículos de comunicação de diferentes países. Jornais como The New York Times, The Guardian, Le Monde e El País destacaram a trajetória da liderança indígena brasileira na defesa dos territórios tradicionais e na luta contra a destruição da Amazônia.",
+      "repertoryTip": "Cite como exemplo de liderança indígena e mobilização socioambiental global na defesa dos povos originários e do bioma amazônico.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Direitos Humanos",
+        "Legado Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia",
+      "publishedAt": "2026-12-14T23:11:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T23:21:46.651Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e80cc90861d966875841ed38",
       "title": "Dólar fecha em alta a R$ 5,77 e Ibovespa renova mínima desde janeiro",
       "summary": "O dólar subiu 0,40% e fechou a R$ 5,77, acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve pregão de perdas, pressionada principalmente pelas ações de mineradoras, com o Ibovespa recuando quase 1% para a faixa dos 163 mil pontos.",
@@ -6126,64 +6184,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T14:21:35.646Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "fb96676680c65299b09b2e0a",
-      "title": "Fiocruz e TDR prorrogam acordo de cooperação em doenças tropicais por cinco anos",
-      "summary": "A Fiocruz e o TDR prorrogaram por cinco anos um acordo de cooperação voltado ao estudo e combate de doenças tropicais, reforçando a parceria institucional na área de saúde pública.",
-      "repertoryTip": "Cite como exemplo de cooperação internacional e atuação da Fiocruz no enfrentamento de doenças negligenciadas, relevante para redações sobre saúde pública e ciência brasileira.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Doenças Tropicais",
-        "Cooperação Internacional",
-        "Saúde Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-e-tdr-prorrogam-por-cinco-anos-acordo-de-cooperacao-em-doencas-tropicais",
-      "publishedAt": "2026-12-11T15:17:05.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T05:21:21.500Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "6845980edd065a0d100275b8",
-      "title": "Câmara retira limite para doações de empresas em campanhas eleitorais",
-      "summary": "O Plenário da Câmara dos Deputados suprimiu o trecho da PEC 26/26 que impunha limite para doação de pessoas jurídicas para campanhas eleitorais. Foram 212 votos favoráveis à manutenção do texto e 174 contrários. A medida altera a regulação do financiamento de campanhas no Brasil.",
-      "repertoryTip": "Cite como exemplo de debate sobre influência do capital privado na democracia e desigualdade de oportunidades entre candidatos na Redação ENEM ou UFPR.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Financiamento de Campanhas",
-        "Democracia",
-        "PEC do Ajuste Fiscal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328691-limite-para-doacoes-de-empresas-em-campanhas-sai-da-pec-do-ajuste-fiscal-acompanhe",
-      "publishedAt": "2026-12-11T15:12:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T14:51:33.684Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 93,
+      "checkedAt": "2026-12-14T23:21:10.041Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 92,
       "checkedAt": "2026-12-14T22:51:01.685Z",
@@ -6354,16 +6366,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 73,
-      "checkedAt": "2026-12-14T13:21:09.280Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T22:51:01.685Z"
+  "updatedAt": "2026-12-14T23:21:10.041Z"
 }
