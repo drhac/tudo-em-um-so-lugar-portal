@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "732602ce3c89f747049610aa",
+      "title": "Trump barra participação da África do Sul no G20 deste ano",
+      "summary": "Os Estados Unidos impediram a participação do presidente Cyril Ramaphosa e do governo sul-africano na cúpula do G20 em Miami, acusando o país de 'genocídio branco'.",
+      "repertoryTip": "Utilize para discutir geopolítica global, racismo institucional, relações internacionais e o papel dos blocos econômicos como o G20.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Racismo",
+        "Relações Internacionais",
+        "G20"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml",
+      "publishedAt": "2026-12-14T03:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T03:21:15.621Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2a17418643240a4ba98bfa0d",
       "title": "Terremoto de magnitude 5,6 deixa 14 mortos na província de Gansu, na China",
       "summary": "Tremor atingiu o condado de Huining, na cidade de Baiyin, noroeste da China, deixando pelo menos 14 mortos segundo a agência estatal Xinhua. Redes sismológicas registraram magnitudes entre 5,6 e 5,8.",
@@ -6153,36 +6182,18 @@
       "publishedDate": "2026-12-08",
       "curatedAt": "2026-12-13T18:51:22.790Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "1c9b907cc880c32862b66fca",
-      "title": "Nota máxima em matemática, medalha de prata em Paris e rotina de estudos de 13h por dia: como foi a preparação de jovem que ficou em 1º lugar no ITA",
-      "summary": "Felipe Brandão Souto, de 19 anos, conquistou o 1º lugar no vestibular 2027 do ITA, com rotina de até 13 horas de estudo diárias e medalha de prata em competição internacional de física.",
-      "repertoryTip": "Cite como exemplo de esforço individual, meritocracia e desafios do acesso ao ensino superior público de excelência.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Vestibular",
-        "Ensino Superior",
-        "Estudo"
-      ],
-      "subjects": [
-        "Matemática",
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/08/nota-maxima-em-matematica-medalha-de-prata-em-paris-e-rotina-de-estudos-de-13h-por-dia-como-foi-a-preparacao-de-jovem-que-ficou-em-1o-lugar-no-ita.ghtml",
-      "publishedAt": "2026-12-08T17:14:30.000Z",
-      "publishedDate": "2026-12-08",
-      "curatedAt": "2026-12-13T11:51:30.618Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 53,
+      "checkedAt": "2026-12-14T03:21:03.167Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 52,
       "checkedAt": "2026-12-14T02:51:05.266Z",
@@ -6353,16 +6364,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 33,
-      "checkedAt": "2026-12-13T17:21:09.316Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T02:51:05.266Z"
+  "updatedAt": "2026-12-14T03:21:03.167Z"
 }
