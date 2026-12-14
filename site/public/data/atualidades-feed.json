@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "c5384d1cd41b16300e896501",
+      "title": "Como o cacau vem se expandindo na Amazônia sem derrubar a floresta",
+      "summary": "Estudo da Embrapa mostra que o cacau na Amazônia brasileira avança sobre terras já desmatadas, ao contrário da África Ocidental, onde leva à derrubada de florestas nativas. A área cultivada no Pará cresceu um terço.",
+      "repertoryTip": "Cite como exemplo de agricultura sustentável, recuperação de áreas degradadas e desenvolvimento econômico sem desmatamento na Amazônia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Agrofloresta",
+        "Desmatamento Zero"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/como-o-cacau-vem-se-expandindo-na-amazonia-sem-derrubar-a-floresta/",
+      "publishedAt": "2026-12-14T09:21:13.985Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T09:21:23.857Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "91308d4ce33b0bef0e7ba381",
+      "title": "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas”",
+      "summary": "Gregory Alexandre Ferreira, engenheiro físico de 32 anos criado na favela de Heliópolis, ficou conhecido como Dr. Cria. Ele busca se tornar professor para ajudar outras pessoas de comunidades periféricas.",
+      "repertoryTip": "Cite como exemplo de mobilidade social pela educação pública e superação de desigualdades territoriais na Redação ENEM e vestibulares.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Pública",
+        "Mobilidade Social",
+        "Periferias"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T09:21:23.857Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4382f7b4ca7d0ace2c7cf50a",
       "title": "Cidade de Goiás está no centro da disputa entre EUA e China por terras raras",
       "summary": "A compra de uma mineradora por empresa dos EUA mudou o destino da produção brasileira de terras raras em Minaçu, Goiás, em meio à disputa geopolítica com a China. Um documentário mostra como a atividade afeta a vida dos moradores locais.",
@@ -6126,63 +6179,18 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T13:51:24.213Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "9fe9ce7298c205b21ea8604f",
-      "title": "Quatro mitos sobre tubarões que Hollywood não para de ressuscitar",
-      "summary": "Filmes retratam tubarões de formas fictícias, desde assassinos sanguinários até vegetarianos adoráveis, distorcendo a percepção sobre os tubarões reais e sua importância ecológica.",
-      "repertoryTip": "Cite para discutir desinformação científica, impacto da mídia na percepção ambiental e conservação da biodiversidade marinha.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Biodiversidade",
-        "Conservação Marinha",
-        "Desinformação"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/quatro-mitos-sobre-tubaroes-que-hollywood-nao-para-de-ressuscitar-298699",
-      "publishedAt": "2026-12-09T11:06:03.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T16:21:18.392Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d95022b5a4fb1e0ba4f49b45",
-      "title": "Assistentes de IA falam português, mas não conversam com brasileiros",
-      "summary": "Pesquisa da PUC-Rio investigou assistentes de IA automotivos com 60 motoristas brasileiros e 38 falantes nativos de inglês; os brasileiros consideraram o assistente significativamente mais agradável que os anglófonos.",
-      "repertoryTip": "Cite na redação para discutir inteligência artificial, adaptação cultural de tecnologias e inclusão digital no contexto brasileiro.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Tecnologia Educacional",
-        "Inclusão Digital"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/assistentes-de-ia-falam-portugues-mas-sabem-conversar-com-brasileiros-297812",
-      "publishedAt": "2026-12-09T11:01:03.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T16:21:18.392Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 65,
+      "checkedAt": "2026-12-14T09:21:09.819Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 64,
       "checkedAt": "2026-12-14T08:51:08.701Z",
@@ -6353,16 +6361,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 45,
-      "checkedAt": "2026-12-13T23:21:04.078Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T08:51:08.701Z"
+  "updatedAt": "2026-12-14T09:21:09.819Z"
 }
