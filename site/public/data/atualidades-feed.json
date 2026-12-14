@@ -1,6 +1,118 @@
 {
   "items": [
     {
+      "id": "2f116e45f1c0bc4dd6bdafc0",
+      "title": "Trump reúne líderes mundiais no sul da Flórida para cúpula do G20",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, receberá líderes do Grupo dos 20 em seu clube de golfe no sul da Flórida para dois dias de negociações focadas em comércio e fortalecimento de relações. O encontro ocorre após derrotas nas eleições de meio de mandato.",
+      "repertoryTip": "Cite como exemplo de geopolítica contemporânea e papel dos EUA na governança global, abordando comércio internacional e relações diplomáticas na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Geopolítica",
+        "Comércio Internacional",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-reune-lideres-mundiais-no-sul-da-florida-para-cupula-do-g20",
+      "publishedAt": "2026-12-14T11:16:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T11:21:30.742Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a89a259ccedfcd1cf06977cb",
+      "title": "Projeto assegura condições equivalentes na formação de mulheres e homens no esporte",
+      "summary": "Foi apresentado no Senado projeto que assegura às atletas mulheres condições equivalentes de formação, preparação e desenvolvimento esportivo no futebol. O texto prevê igualdade em instalações, uniformes, calçados, equipamentos, alimentação e transporte.",
+      "repertoryTip": "Use como marco de igualdade de gênero e combate à discriminação no esporte, conectando a direitos sociais e cidadania na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Igualdade de Gênero",
+        "Esporte",
+        "Direitos Humanos",
+        "Senado"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-assegura-condicoes-equivalentes-na-formacao-de-mulheres-e-homens-no-esporte",
+      "publishedAt": "2026-12-14T11:07:09.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T11:21:30.742Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "411a6dced60dee3d5df3f61d",
+      "title": "Por que a Rússia pode estar por trás de ciberataque ao Reino Unido, segundo o governo britânico",
+      "summary": "O governo britânico afirma que a Rússia pode estar por trás de um ciberataque ao Reino Unido. O impacto do ataque de junho foi considerado limitado e não envolveu instalação nuclear.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas contemporâneas e cibersegurança, abordando relações internacionais e conflitos não convencionais na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cibersegurança",
+        "Rússia",
+        "Reino Unido",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cv702dl14rjwo",
+      "publishedAt": "2026-12-14T11:03:17.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T11:21:30.742Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1e1a8c10a506b0100e5511d4",
+      "title": "Europeus em situação de rua enfrentam pressão para deixar a Alemanha",
+      "summary": "O número de pessoas em situação de rua continua a aumentar nas maiores cidades da Alemanha. Muitos são oriundos de outros países da União Europeia, e setores políticos pressionam por deportações enquanto ONGs criticam os planos.",
+      "repertoryTip": "Use como exemplo de crise migratória intra-europeia, exclusão social e políticas de imigração, conectando a direitos humanos e urbanização na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Migração",
+        "População em Situação de Rua",
+        "Alemanha",
+        "União Europeia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/europeus-em-situa%C3%A7%C3%A3o-de-rua-enfrentam-press%C3%A3o-para-deixar-a-alemanha/a-80216941?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T10:45:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T11:21:30.742Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d9446edec6bea5e07fe797ba",
       "title": "Violência política mundial aumenta 16% em 2026 e afeta 1,4 bi de pessoas",
       "summary": "A violência política cresceu 16% em 2026, com uma em cada seis pessoas no mundo expostas a conflitos, segundo o Acled. Myanmar substituiu a Palestina como o território com o conflito mais extremo, com mais de 50 grupos armados.",
@@ -6067,119 +6179,18 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-13T15:51:51.811Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "6f343f15ae5ebfb0e8d071ad",
-      "title": "IBGE lança plataforma colaborativa para o 1º Censo Nacional da População em Situação de Rua",
-      "summary": "O IBGE lançou a plataforma SOMAR, Sistema de Mapeamento Colaborativo, durante a Conferência Nacional de Estatística (CONFEST), permitindo que a sociedade contribua para o primeiro censo nacional da população em situação de rua.",
-      "repertoryTip": "Cite como exemplo de política pública baseada em dados e participação social para enfrentar a exclusão urbana e a invisibilidade estatística de grupos vulneráveis.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "IBGE",
-        "População em Situação de Rua",
-        "Censo",
-        "Políticas Públicas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48976-ibge-lanca-plataforma-de-mapeamento-colaborativo-para-preparar-o-1-censo-nacional-da-populacao-em-situacao-de-rua.html",
-      "publishedAt": "2026-12-09T13:45:14.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T06:21:36.460Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "5d20a9956a1137afd8e1a157",
-      "title": "Número de nascimentos cresce no Brasil após seis anos de queda",
-      "summary": "O Brasil registrou 2.447.694 nascimentos em 2025, aumento de 3,0% (70.793 registros a mais) em relação ao ano anterior, interrompendo sequência de seis anos de queda, segundo dados do IBGE.",
-      "repertoryTip": "Cite como dado demográfico concreto em redações sobre envelhecimento populacional, políticas de infância ou planejamento familiar, mostrando inversão de tendência recente.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Demografia",
-        "Nascimentos",
-        "IBGE"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48949-numero-de-nascimentos-aumenta-em-2025-apos-seis-anos-de-queda.html",
-      "publishedAt": "2026-12-09T13:00:00.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T06:51:23.408Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "207fa7ba5cc815ac3cfae7d1",
-      "title": "IBGE lança Base Cartográfica Contínua do Rio Grande do Norte",
-      "summary": "O IBGE lança a Base Cartográfica Vetorial Contínua do Estado do Rio Grande do Norte (BC100_RN), na escala 1:100.000. O produto integra o Projeto BC100, iniciativa que tem como objetivo produzir bases cartográficas contínuas nessa escala para as 27 unidades da federação.",
-      "repertoryTip": "Use como exemplo de produção de dados geográficos e planejamento territorial pelo IBGE, relevante para questões de Geografia e cartografia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "IBGE",
-        "Cartografia",
-        "Mapeamento",
-        "Rio Grande do Norte"
-      ],
-      "subjects": [
-        "Geografia",
-        "Matemática"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48973-ibge-lanca-base-cartografica-continua-do-rio-grande-do-norte-na-escala-1-100-000.html",
-      "publishedAt": "2026-12-09T13:00:00.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T07:21:36.961Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b30fb6e21ceb40731116560a",
-      "title": "Desabamentos de casarões históricos expõem falta de políticas de patrimônio no Rio",
-      "summary": "Desabamentos de casarões históricos no Rio de Janeiro, incluindo a casa do pintor Cândido Portinari, revelam ausência de políticas de financiamento para recuperação do patrimônio arquitetônico.",
-      "repertoryTip": "Cite em redações sobre patrimônio cultural, preservação histórica e responsabilidade do poder público com a memória urbana.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "patrimônio histórico",
-        "arquitetura",
-        "Cândido Portinari",
-        "políticas públicas"
-      ],
-      "subjects": [
-        "História",
-        "Arte",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/desabamentos-de-casaroes-historicos-expoem-falta-de-politicas-de-patrimonio-arquitetonico-no-rio-de-janeiro-298710",
-      "publishedAt": "2026-12-09T12:46:07.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T12:51:23.607Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 69,
+      "checkedAt": "2026-12-14T11:21:11.517Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 68,
       "checkedAt": "2026-12-14T10:51:02.473Z",
@@ -6350,16 +6361,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 49,
-      "checkedAt": "2026-12-14T01:21:12.443Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T10:51:02.473Z"
+  "updatedAt": "2026-12-14T11:21:11.517Z"
 }
