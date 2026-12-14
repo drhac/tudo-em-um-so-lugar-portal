@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "8aec3e237aea5898705ae9d4",
+      "title": "Como 'Trumpolândia' que recebe o G20 virou saia-justa para delegações",
+      "summary": "A cúpula do G20 será realizada em hotel da família Trump, reacendendo questionamentos sobre conflito de interesses. Brasil e França optaram por se hospedar em outros locais.",
+      "repertoryTip": "Use como exemplo de geopolítica, conflitos de interesse em fóruns internacionais e relações diplomáticas em redações sobre política global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Geopolítica",
+        "Relações internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ck1wrx2ngyqno",
+      "publishedAt": "2026-12-14T15:17:47.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T15:21:27.826Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "fdbbc390edec8ec95b3b04c2",
+      "title": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+      "summary": "A previsão do mercado financeiro para o IPCA passou de 5,18% para 5,2% este ano, segundo o Boletim Focus do Banco Central. As tensões com o câmbio e a guerra no Oriente Médio influenciam a estimativa.",
+      "repertoryTip": "Cite como exemplo de indicador macroeconômico e impacto da inflação no poder de compra e no orçamento familiar em redações sobre economia e desigualdade.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inflação",
+        "Economia",
+        "IPCA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+      "publishedAt": "2026-12-14T15:05:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T15:21:27.826Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "af4ba3efb80a1d843429d9e1",
       "title": "Senado vota sanção a bancos que recusarem contas de políticos",
       "summary": "O Plenário do Senado analisa projeto que busca impedir a discriminação bancária contra pessoas expostas politicamente, além de novas regras para sistemas de pagamentos e transferências financeiras.",
@@ -313,6 +367,34 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T13:51:25.440Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "96fbee90919ccf1ad62e4bf4",
+      "title": "Brasil mostra como prevenir a violência contra mulheres e meninas",
+      "summary": "O Banco Mundial destaca o exemplo de São Paulo, onde o metrô criou um canal padronizado para denunciar assédio sexual. A violência de gênero pode custar até 3,7% do PIB por ano.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de combate à violência de gênero e a importância de serviços integrados de saúde, educação e transporte.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "educacao"
+      ],
+      "topics": [
+        "Violência contra a mulher",
+        "Direitos humanos",
+        "Políticas públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855160",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T15:21:27.826Z",
+      "relevanceScore": 5
     },
     {
       "id": "8a0ab913b1a1f54dba4d84e7",
@@ -6106,93 +6188,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T07:21:36.961Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "327a0092d5e7c247c167d869",
-      "title": "Volume dos Serviços varia -0,3% em outubro",
-      "summary": "Em outubro de 2026, o volume de serviços no Brasil recuou 0,3% frente a setembro, na série com ajuste sazonal. No acumulado de 12 meses, houve alta de 1,5%.",
-      "repertoryTip": "Utilize como indicador do setor terciário da economia brasileira em redações sobre desempenho econômico, setor de serviços e mercado de trabalho.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Setor de Serviços",
-        "IBGE",
-        "Economia Brasileira",
-        "Indicadores Econômicos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T03:21:46.513Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "2cd834d03139e84490652b3f",
-      "title": "Serviços recuam 0,3% em outubro, puxados pelo setor de Informação e Comunicação",
-      "summary": "Em outubro de 2026, o volume das atividades de serviços no país recuou 0,3% frente a setembro, na série com ajuste sazonal. O setor de Informação e Comunicação apresentou queda de 1,2%, sendo um dos principais responsáveis pelo recuo. Três dos cinco setores pesquisados tiveram redução no período.",
-      "repertoryTip": "Cite este dado para discutir a instabilidade do setor de serviços e a importância da economia digital na formação do PIB brasileiro, abordando desafios econômicos contemporâneos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Economia Brasileira",
-        "Setor de Serviços",
-        "Tecnologia da Informação",
-        "PIB"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T03:51:34.625Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "2fd8645728246cd958df5a80",
-      "title": "Conferência da ONU sobre água encerra com apelo à ação e US$ 53 bilhões",
-      "summary": "Conferência de três dias nos Emirados Árabes Unidos anunciou US$ 53 bilhões em financiamento e novas parcerias. Atingir a meta global de água e saneamento exigirá cerca de US$ 1 trilhão por ano.",
-      "repertoryTip": "Cite como exemplo de cooperação internacional e desafio de financiamento para o acesso universal à água e saneamento, vinculando ao ODS 6 e à desigualdade global.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Água e Saneamento",
-        "Cooperação Internacional",
-        "ODS 6",
-        "Financiamento Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855142",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T10:21:31.882Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 77,
+      "checkedAt": "2026-12-14T15:21:11.431Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 76,
       "checkedAt": "2026-12-14T14:51:07.405Z",
@@ -6363,16 +6370,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 57,
-      "checkedAt": "2026-12-14T05:21:08.951Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T14:51:07.405Z"
+  "updatedAt": "2026-12-14T15:21:11.431Z"
 }
