@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "00ede6cba9f40dee19b6cd90",
+      "title": "Terremoto de magnitude 5,8 mata pelo menos 61 pessoas no noroeste da China",
+      "summary": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China. O abalo atingiu uma área rural e montanhosa da província de Gansu, perto da fronteira com Ningxia, a uma profundidade de 10 km.",
+      "repertoryTip": "Cite como exemplo de desastre natural e vulnerabilidade de regiões montanhosas e rurais, abordando gestão de riscos, infraestrutura e resposta humanitária em redações de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Terremoto",
+        "Desastre Natural",
+        "China",
+        "Gestão de Riscos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+      "publishedAt": "2026-12-14T12:39:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T12:51:18.318Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "84f460b182a21f6de20ad1b4",
       "title": "Reino Unido acusa Rússia de ataque cibernético contra setor energético",
       "summary": "Reino Unido impôs sanções a unidade russa considerada responsável por ataque cibernético contra o setor energético, ocorrido em junho. Comitê especializado acredita que guerra híbrida se intensificará em 2027.",
@@ -114,6 +141,34 @@
       "publishedAt": "2026-12-14T11:35:00.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T12:21:25.310Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "516c5634289ad3214efb88a6",
+      "title": "Congresso promulga emenda constitucional do ajuste fiscal (EC 143)",
+      "summary": "O Congresso Nacional promulgou a emenda à Constituição do ajuste fiscal (EC 143). A Câmara retirou do texto três pontos aprovados pelo Senado, incluindo limite a doações de empresas a campanhas e restrições a repasses da União.",
+      "repertoryTip": "Use como exemplo de política fiscal, federalismo e relação entre Executivo e Legislativo em redações de Economia, História e Redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Ajuste Fiscal",
+        "Emenda Constitucional",
+        "Federalismo",
+        "Política Pública"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/promulgada-emenda-a-constituicao-do-ajuste-fiscal",
+      "publishedAt": "2026-12-14T11:26:19.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T12:51:18.318Z",
       "relevanceScore": 4
     },
     {
@@ -6131,66 +6186,18 @@
       "publishedDate": "2026-12-10",
       "curatedAt": "2026-12-13T05:51:30.435Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "3dc708423c7911fc1a4089d4",
-      "title": "Cotas dão nova cara à diplomacia, mas 9 em 10 chefes do Itamaraty ainda são brancos",
-      "summary": "O Ministério das Relações Exteriores recebe indígenas e negros na turma mais diversa da história, mas 91% dos Ministros de Primeira-classe ainda são brancos, segundo a Agência Pública.",
-      "repertoryTip": "Use como repertório sobre desigualdade racial, cotas e representatividade em instituições estatais em redações sobre racismo estrutural e democracia.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Cotas Raciais",
-        "Diplomacia",
-        "Desigualdade Racial",
-        "Itamaraty"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/cotas-dao-nova-cara-a-diplomacia-mas-9-em-10-chefes-do-itamaraty-ainda-sao-brancos/",
-      "publishedAt": "2026-12-10T07:00:00.000Z",
-      "publishedDate": "2026-12-10",
-      "curatedAt": "2026-12-13T08:51:27.896Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "c1032c71f01779097d16d347",
-      "title": "Estudante é aprovado em 1º lugar no vestibular 2027 do ITA",
-      "summary": "O estudante Felipe Brandão Souto, de 19 anos, descobriu que conquistou o primeiro lugar no vestibular 2027 do Instituto Tecnológico de Aeronáutica (ITA), em São José dos Campos (SP), por ligação direta do reitor da instituição.",
-      "repertoryTip": "Cite como exemplo de meritocracia, acesso à educação pública de excelência e incentivo a carreiras em ciência e tecnologia no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Vestibular",
-        "ITA",
-        "Educação Pública",
-        "Ciência e Tecnologia"
-      ],
-      "subjects": [
-        "Matemática",
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/video-mostra-momento-em-que-reitor-do-ita-liga-para-jovem-e-revela-aprovacao-em-1o-lugar-parabens.ghtml",
-      "publishedAt": "2026-12-09T20:35:34.000Z",
-      "publishedDate": "2026-12-09",
-      "curatedAt": "2026-12-13T09:21:31.567Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 72,
+      "checkedAt": "2026-12-14T12:51:04.208Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 71,
       "checkedAt": "2026-12-14T12:21:08.384Z",
@@ -6361,16 +6368,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 52,
-      "checkedAt": "2026-12-14T02:51:05.266Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T12:21:08.384Z"
+  "updatedAt": "2026-12-14T12:51:04.208Z"
 }
