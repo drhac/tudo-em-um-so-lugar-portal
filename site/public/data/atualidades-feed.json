@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "089fb63942e87575b479ce0e",
+      "title": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
+      "summary": "Estudo da Câmara Brasileira do Livro mostra que o setor editorial e livreiro gerava 73.818 empregos formais com carteira assinada em 2025, movimentando R$ 4 bilhões em massa salarial. A cadeia era composta por 56.976 empresas e estabelecimentos em todas as etapas, como editoras e livrarias.",
+      "repertoryTip": "Cite como exemplo de economia criativa e geração de emprego formal no Brasil, vinculando cultura, trabalho e desenvolvimento nacional em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Economia Criativa",
+        "Emprego Formal",
+        "Setor Editorial",
+        "Massa Salarial"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
+      "publishedAt": "2026-12-14T22:07:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T22:21:21.488Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "70acdf9bda179b33bebb0936",
+      "title": "Raoni Metuktire: uma vida em defesa da floresta",
+      "summary": "Reportagem da BBC News Brasil destaca a trajetória do líder indígena Raoni Metuktire em defesa da floresta e das causas indígena e ambiental em nível mundial.",
+      "repertoryTip": "Cite como símbolo da luta indígena e ambientalista brasileira, conectando ativismo, preservação da Amazônia e direitos dos povos originários em redações.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Ativismo Ambiental",
+        "Direitos Indígenas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/watch/c804w6095rn5o",
+      "publishedAt": "2026-12-14T21:53:38.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T22:21:21.488Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "c8e898ff05216f4a399cd081",
+      "title": "Comissão aprova projeto que considera custo de produção na definição do preço mínimo do leite",
+      "summary": "A comissão da Câmara dos Deputados aprovou proposta que prevê a inclusão do custo de produção na definição do preço mínimo do leite. O projeto segue em análise na Casa.",
+      "repertoryTip": "Use para discutir política agrícola, segurança alimentar, renda do campo e desigualdade regional em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Preço Mínimo",
+        "Agricultura Familiar",
+        "Segurança Alimentar",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329187-comissao-aprova-projeto-que-considera-custo-de-producao-na-definicao-do-preco-minimo-do-leite",
+      "publishedAt": "2026-12-14T21:51:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T22:21:21.488Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0ee8f4223d60ba7986e8b4bb",
       "title": "Debatedores apontam riscos de restrições à liberdade de expressão",
       "summary": "Participantes de audiência pública na Comissão de Direitos Humanos do Senado manifestaram preocupação com possíveis restrições à liberdade de expressão no Brasil, citando riscos para a democracia, o jornalismo e decisões consideradas de censura.",
@@ -584,6 +671,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T19:21:22.766Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "52ee8546aa1892638c4c81fd",
+      "title": "Fiocruz e Universidade de Lisboa iniciam estudo no Pantanal",
+      "summary": "Pesquisadores da Fiocruz e da Universidade de Lisboa iniciam estudo científico no Pantanal, bioma brasileiro de grande relevância ambiental e socioeconômica.",
+      "repertoryTip": "Cite como exemplo de cooperação científica internacional e pesquisa aplicada à conservação de biomas, útil para redações sobre meio ambiente e ciência no Brasil.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Pantanal",
+        "Pesquisa Científica",
+        "Cooperação Internacional",
+        "Biomas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-e-universidade-de-lisboa-iniciam-estudo-no-pantanal",
+      "publishedAt": "2026-12-14T18:22:27.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-14T22:21:21.488Z",
+      "relevanceScore": 4
     },
     {
       "id": "e954bc9b7191d1d7ec5293cb",
@@ -6069,118 +6185,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "300f3859be3c44a1de9789c8",
-      "title": "Polícia classifica como 'rixa' ataque de homens armados a mulheres em ocupação",
-      "summary": "Primeira ação da polícia foi ilegal e sem mandado judicial; mulheres se sentem duplamente desprotegidas após ataque de homens armados em ocupação.",
-      "repertoryTip": "Cite para discutir violações de direitos humanos, gênero e atuação policial, temas frequentes em redações de direitos humanos e cidadania.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Gênero",
-        "Segurança Pública",
-        "Ocupações"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/para-a-policia-ataque-de-homens-armados-a-mulheres-em-ocupacao-e-uma-rixa/",
-      "publishedAt": "2026-12-11T13:58:27.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T04:21:27.876Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f8c6d18e66d723d0b9b3e8e6",
-      "title": "MS e Fiocruz mantêm alerta para aumento de casos de Covid-19",
-      "summary": "Ministério da Saúde e Fiocruz reforçam alerta para o aumento de casos de Covid-19, destacando medidas de prevenção e a importância da vacinação dos grupos recomendados.",
-      "repertoryTip": "Use como exemplo de vigilância epidemiológica e papel do SUS e da Fiocruz na saúde pública em redações sobre pandemia e prevenção.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Covid-19",
-        "Vacinação",
-        "Saúde Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/covid-19-ms-e-fiocruz-mantem-alerta-para-aumento-de-casos-reforcam-medidas-de-prevencao-e",
-      "publishedAt": "2026-12-11T13:51:21.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T06:51:23.408Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b40a3b7e4e7a453fb1bdc3f8",
-      "title": "O boletim Notícias FAPESP e os caminhos para uma quimioterapia menos agressiva",
-      "summary": "O boletim Notícias FAPESP anunciou um caminho para uma quimioterapia menos agressiva. A pesquisa busca reduzir os efeitos colaterais do tratamento oncológico, melhorando a qualidade de vida dos pacientes. A descoberta representa avanço significativo na área da saúde e medicina.",
-      "repertoryTip": "Utilize como exemplo de avanço científico brasileiro na área da saúde, discutindo o investimento em pesquisa e o direito à saúde com tratamentos mais humanizados.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Quimioterapia",
-        "Pesquisa Médica",
-        "Tratamento do Câncer",
-        "FAPESP"
-      ],
-      "subjects": [
-        "Biologia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "Pesquisa FAPESP",
-      "sourceDomain": "revistapesquisa.fapesp.br",
-      "sourceUrl": "https://revistapesquisa.fapesp.br/o-boletim-noticias-fapesp-e-os-caminhos-para-uma-quimioterapia-menos-agressiva/",
-      "publishedAt": "2026-12-11T13:18:16.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:51:34.625Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "abf12f8197009c72ec9991b9",
-      "title": "Agência Pública investiga campanha da imprensa por interesses de fontes na formação de ministérios",
-      "summary": "A Agência Pública denuncia que a imprensa tem feito campanha para adivinhar nomes do próximo ministério, priorizando interesses das fontes em vez do interesse público.",
-      "repertoryTip": "Use como repertório sobre ética jornalística, concentração de poder na mídia e transparência na formação de governos, relevante para redações sobre cidadania e democracia.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Ética Jornalística",
-        "Transparência Pública",
-        "Democracia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/e-tempo-de-plantar-noticias/",
-      "publishedAt": "2026-12-11T13:00:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T05:21:21.500Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 91,
+      "checkedAt": "2026-12-14T22:21:06.519Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 90,
       "checkedAt": "2026-12-14T21:51:08.691Z",
@@ -6351,16 +6367,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 71,
-      "checkedAt": "2026-12-14T12:21:08.384Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T21:51:08.691Z"
+  "updatedAt": "2026-12-14T22:21:06.519Z"
 }
