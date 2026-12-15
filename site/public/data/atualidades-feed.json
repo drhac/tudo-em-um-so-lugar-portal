@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "a5ee919b1669e307e568dbb6",
+      "title": "Busca por terras raras avança em Minas Gerais sob riscos de contaminação",
+      "summary": "Projetos de mineração de terras raras avançam em Minas Gerais na transição energética, trazendo riscos ambientais. O projeto Caldeira, da mineradora australiana Meteoric Resources, fica próximo a uma mina de urânio desativada em Caldas.",
+      "repertoryTip": "Cite para discutir o conflito entre desenvolvimento econômico, mineração e preservação ambiental, abordando sustentabilidade e responsabilidade socioambiental de empresas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mineração",
+        "Terras Raras",
+        "Contaminação Ambiental",
+        "Minas Gerais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/busca-por-terras-raras-avanca-em-minas-gerais-sob-riscos-de-contaminacao/",
+      "publishedAt": "2026-12-15T20:21:11.544Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T20:21:30.032Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "fca3e9da4865a503c8de5d3e",
+      "title": "Apenas 4 em cada 10 brasileiros conhecem alguma etnia indígena",
+      "summary": "Pesquisa do Instituto Socioambiental (ISA) e Plano CDE revela que apenas 41% dos entrevistados conhecem alguma etnia indígena. Os quase 400 povos originários do Brasil tendem a ser reduzidos a uma única denominação, com Guarani e Tupi entre os mais citados.",
+      "repertoryTip": "Cite como evidência do desconhecimento histórico e cultural dos povos indígenas no Brasil, útil para argumentar sobre a necessidade de educação antirracista e valorização da diversidade cultural na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Diversidade Cultural",
+        "Educação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/apenas-4-em-cada-10-brasileiros-conhecem-alguma-etnia-indigena",
+      "publishedAt": "2026-12-15T20:07:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T20:21:30.032Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c8c77e9314e7ebb587f7e12b",
       "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
       "summary": "Garimpo ilegal usa cianeto na Terra Indígena Raposa Serra do Sol, em Roraima, deixando piscinas de água contaminada que ameaçam indígenas e animais.",
@@ -1496,6 +1553,34 @@
       "publishedAt": "2026-12-15T12:24:03.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T12:51:27.419Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "922ff42a991ab395303e5c9a",
+      "title": "\"Quantos soldados Moscou ainda quer sacrificar?\", questiona Merz",
+      "summary": "Na cúpula do G20 em Miami, o chanceler federal alemão critica a guerra \"sem sentido\" na Ucrânia, confronta o ministro russo Sergei Lavrov, cobra fim dos combates e rejeita justificativas de Moscou para a invasão.",
+      "repertoryTip": "Apresente como exemplo de tensões geopolíticas atuais e o papel de organizações internacionais como o G20 na mediação de conflitos, útil para redações sobre relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra na Ucrânia",
+        "G20",
+        "Relações Internacionais",
+        "Alemanha"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/quantos-soldados-moscou-ainda-quer-sacrificar-questiona-merz/a-80228811?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-15T12:21:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T20:21:30.032Z",
       "relevanceScore": 4
     },
     {
@@ -6105,94 +6190,18 @@
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-13T19:21:23.411Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "6de3044e2a662ccce88f77d6",
-      "title": "União Europeia sinaliza retomada de relações com Israel",
-      "summary": "A presidente da Comissão Europeia, Ursula von der Leyen, afirmou que a UE está pronta para restabelecer relações com Israel após a eleição de Gadi Eisenkot como novo primeiro-ministro. O novo premiê promete endurecer o combate à violência de colonos judeus na Cisjordânia.",
-      "repertoryTip": "Cite para abordar conflitos no Oriente Médio, diplomacia internacional e o papel de blocos econômicos e políticos nas relações entre nações.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "União Europeia",
-        "Israel",
-        "Diplomacia",
-        "Oriente Médio"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Sociologia"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/von-der-leyen-europa-israel.ghtml",
-      "publishedAt": "2026-12-13T18:10:18.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T18:21:34.298Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3cb1ff817a8013c4c6dede5d",
-      "title": "Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'",
-      "summary": "O governo dos Estados Unidos publicou nas redes sociais uma mensagem direcionada a imigrantes em situação irregular, usando uma montagem de Natal com referências ao Papai Noel e ao Serviço de Imigração e Alfândega (ICE). A publicação chama os imigrantes de \"ilegais\" e incentiva a entrarem na lista dos comportados do Papai Noel.",
-      "repertoryTip": "Cite como exemplo de políticas migratórias restritivas e uso de simbolismos políticos para criminalizar a imigração, abordando direitos humanos e geopolítica contemporânea.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Imigração",
-        "Direitos Humanos",
-        "Política Migratória dos EUA"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/governo-dos-eua-ameaca-prender-imigrantes-no-natal-com-imagem-de-papai-noel-do-ice.ghtml",
-      "publishedAt": "2026-12-13T17:26:38.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T17:51:17.359Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "21a33ce4cff522e6cfba8a85",
-      "title": "Presidente de Cuba afirma que partido unido é invencível",
-      "summary": "O presidente de Cuba, Miguel Díaz-Canel, declarou que, enquanto o partido estiver unido, nenhuma força no mundo será capaz de derrotá-lo. A declaração ocorre em meio a notícias sobre pressão do governo dos EUA sobre a liderança cubana.",
-      "repertoryTip": "Use como repertório de geopolítica, soberania nacional, relações internacionais e tensões entre Cuba e Estados Unidos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Cuba",
-        "Geopolítica",
-        "Relações Internacionais",
-        "Soberania"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/presidente-de-cuba-diz-que-enquanto-partido-estiver-unido-nenhuma-forca-no-mundo-sera-capaz-de-derrota-lo.ghtml",
-      "publishedAt": "2026-12-13T17:25:22.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T18:51:22.790Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 135,
+      "checkedAt": "2026-12-15T20:21:08.615Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 134,
       "checkedAt": "2026-12-15T19:51:08.201Z",
@@ -6363,16 +6372,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 115,
-      "checkedAt": "2026-12-15T10:21:19.329Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T19:51:08.201Z"
+  "updatedAt": "2026-12-15T20:21:08.615Z"
 }
