@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "ca56fc30bd526d5ef4df5fca",
+      "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+      "summary": "O Brasil não aparece entre os signatários da “Declaração de Doral”, texto divulgado pela Casa Branca após a Cúpula do G20 em Miami e assinado por todos os outros países participantes, além da União Europeia e da União Africana. O Itamaraty divulgou comunicado afirmando que não reconhece o documento.",
+      "repertoryTip": "Cite como exemplo de divergência diplomática e autonomia brasileira em fóruns multilaterais, abordando geopolítica e soberania nacional na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Diplomacia",
+        "Relações Internacionais",
+        "Soberania"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+      "publishedAt": "2026-12-15T23:02:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T23:21:31.360Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "bc7baf83bb5ca458a92deacf",
+      "title": "Comissão aprova projeto que garante informações claras sobre atendimento a pessoas com autismo no SUS",
+      "summary": "A comissão da Câmara aprovou proposta que assegura informações claras sobre o atendimento a pessoas com autismo no Sistema Único de Saúde.",
+      "repertoryTip": "Cite para trabalhar inclusão, direitos das pessoas com deficiência e acesso universal à saúde na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Autismo",
+        "SUS",
+        "Inclusão",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329214-comissao-aprova-projeto-que-garante-informacoes-claras-sobre-atendimento-a-pessoas-com-autismo-no-sus",
+      "publishedAt": "2026-12-15T22:53:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T23:21:31.360Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4628e7e407073e623c6b34aa",
       "title": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
       "summary": "O Senado aprovou projeto que amplia a Lei da Reciprocidade Econômica, permitindo que o governo responda a tarifas com restrições a capitais, contratos públicos e concessões. O texto cria marco legal da política industrial, tecnológica, de inovação e comércio exterior e segue para sanção.",
@@ -399,6 +455,34 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T20:51:30.837Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "3c8093273234858ed033e5a4",
+      "title": "Conama abre consulta pública para ampliar transparência do licenciamento ambiental",
+      "summary": "Proposta prevê padronização e integração de dados dos órgãos ambientais ao Portal Nacional de Licenciamento Ambiental (PNLA); contribuições podem ser enviadas até 15 de janeiro de 2027.",
+      "repertoryTip": "Use para discutir governança ambiental, transparência pública e licenciamento de empreendimentos no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Licenciamento Ambiental",
+        "Transparência Pública",
+        "Conama",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/conama-abre-consulta-publica-para-ampliar-transparencia-do-licenciamento-ambiental/",
+      "publishedAt": "2026-12-15T20:23:42.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T23:21:31.360Z",
+      "relevanceScore": 4
     },
     {
       "id": "a5ee919b1669e307e568dbb6",
@@ -1670,6 +1754,34 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T16:21:32.830Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "39a5855f1a2296645865e7bd",
+      "title": "Corretores das redações do Encceja ainda não foram pagos pela Cesgranrio",
+      "summary": "Quase quatro meses após o Encceja 2026, professores que corrigiram redações ainda não foram remunerados pela Cesgranrio, contratada por R$ 59,2 milhões pelo INEP.",
+      "repertoryTip": "Cite para discutir gestão de recursos públicos, valorização da educação e problemas na aplicação de exames nacionais.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Encceja",
+        "Educação de Jovens e Adultos",
+        "Gestão Pública",
+        "Valorização Docente"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/15/corretores-das-redacoes-do-encceja-sem-pagamento.ghtml",
+      "publishedAt": "2026-12-15T14:18:05.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T23:21:31.360Z",
+      "relevanceScore": 3
     },
     {
       "id": "2de167804b6c6c12a794195a",
@@ -6088,120 +6200,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T03:51:32.275Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "4382f7b4ca7d0ace2c7cf50a",
-      "title": "Cidade de Goiás está no centro da disputa entre EUA e China por terras raras",
-      "summary": "A compra de uma mineradora por empresa dos EUA mudou o destino da produção brasileira de terras raras em Minaçu, Goiás, em meio à disputa geopolítica com a China. Um documentário mostra como a atividade afeta a vida dos moradores locais.",
-      "repertoryTip": "Cite como exemplo de geopolítica dos minerais críticos, disputa entre potências globais e impactos locais da extração mineral.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "ambiental"
-      ],
-      "topics": [
-        "Terras Raras",
-        "Geopolítica",
-        "EUA",
-        "China"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Economia"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/watch/cm2kl70ygw0xo",
-      "publishedAt": "2026-12-14T08:04:40.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T08:21:20.394Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "ebef0d04e0fb8b165944d4ae",
-      "title": "Na véspera do fim da escala 6×1, ministros julgam como transição vai acontecer",
-      "summary": "Ministros discutem a transição para o fim da escala de trabalho 6×1, enquanto Congresso vota Orçamento de 2027 e Senado ouve envolvidos no caso Banco Master.",
-      "repertoryTip": "Use em redações sobre direitos trabalhistas, jornada de trabalho, escala 6×1 e relações de trabalho no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Escala 6×1",
-        "Direitos Trabalhistas",
-        "Jornada de Trabalho",
-        "Congresso Nacional"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/nota/agenda-na-vespera-do-fim-da-escala-6x1-ministros-julgam-como-transicao-vai-acontecer/",
-      "publishedAt": "2026-12-14T07:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T04:21:38.235Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "c013e32213e2ca4d9e8d42a9",
-      "title": "Explosão em mina de carvão mata uma pessoa e deixa 50 desaparecidas na Índia",
-      "summary": "Uma explosão na Mina de Carvão Chinakuri nº 3, em Bengala Ocidental, Índia, deixou pelo menos 50 trabalhadores presos. O acúmulo de gás perigoso dificulta os resgates.",
-      "repertoryTip": "Use para discutir condições de trabalho precárias, mineração, segurança do trabalhador e impactos da extração de combustíveis fósseis.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Mineração",
-        "Direitos Trabalhistas",
-        "Acidentes Industriais",
-        "Índia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml",
-      "publishedAt": "2026-12-14T05:31:18.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T05:51:24.915Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "30761e51f123c78cce187ad3",
-      "title": "Amigo secreto na firma: trabalhador não é obrigado a participar",
-      "summary": "Reportagem do G1 Economia esclarece que a participação em amigo secreto corporativo é opcional e orienta sobre como recusar sem prejudicar a carreira, abordando relações de trabalho e convívio profissional.",
-      "repertoryTip": "Cite para discutir relações de trabalho, direitos do trabalhador, pressão social no ambiente corporativo e limites entre vida profissional e pessoal.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Direitos do Trabalhador",
-        "Relações de Trabalho",
-        "Convivência Corporativa"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Economia",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/amigo-secreto-na-firma-veja-como-recusar.ghtml",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T05:21:24.124Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 141,
+      "checkedAt": "2026-12-15T23:21:08.982Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 140,
       "checkedAt": "2026-12-15T22:51:09.487Z",
@@ -6372,16 +6382,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 121,
-      "checkedAt": "2026-12-15T13:21:08.630Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T22:51:09.487Z"
+  "updatedAt": "2026-12-15T23:21:08.982Z"
 }
