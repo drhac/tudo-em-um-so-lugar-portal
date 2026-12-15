@@ -341,6 +341,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "863e329980bc1ed9e8f13b15",
+      "title": "Câmara aprova três acordos internacionais e encerra votações",
+      "summary": "Deputados aprovaram acordos entre Brasil e França sobre informações classificadas e entre Brasil e Finlândia sobre proteção e troca de dados.",
+      "repertoryTip": "Use como exemplo de cooperação internacional, diplomacia e troca de informações entre Estados na esfera geopolítica.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Acordos Internacionais",
+        "Diplomacia",
+        "Brasil e França",
+        "Brasil e Finlândia"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329422-deputados-aprovam-tres-acordos-internacionais-e-encerram-votacoes-de-hoje",
+      "publishedAt": "2026-12-14T23:03:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T02:51:31.152Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "e80cc90861d966875841ed38",
       "title": "Dólar fecha em alta a R$ 5,77 e Ibovespa renova mínima desde janeiro",
       "summary": "O dólar subiu 0,40% e fechou a R$ 5,77, acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve pregão de perdas, pressionada principalmente pelas ações de mineradoras, com o Ibovespa recuando quase 1% para a faixa dos 163 mil pontos.",
@@ -506,6 +534,34 @@
       "publishedAt": "2026-12-14T21:27:54.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T00:21:18.381Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "128a2df58fa8746aa44f6a3c",
+      "title": "CMO eleva previsão de receita para 2027 em R$ 15,1 bilhões",
+      "summary": "A Comissão Mista de Orçamento aprovou aumento na previsão de receitas primárias da União para 2027, impulsionado pela contribuição sobre plataformas digitais.",
+      "repertoryTip": "Cite para debater reforma tributária, arrecadação pública e o papel do Estado na economia digital brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Plataformas Digitais",
+        "Receita Federal",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/cmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027",
+      "publishedAt": "2026-12-14T21:26:17.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T02:51:31.152Z",
       "relevanceScore": 4
     },
     {
@@ -836,6 +892,34 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T23:51:25.018Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "9a54255b2522a8b0eb7775db",
+      "title": "Músico relata infecção por HIV em hospital infantil aos 7 anos",
+      "summary": "O ativista Andy Gunn conta que foi infectado com HIV por sangue contaminado em um hospital infantil quando tinha sete anos de idade.",
+      "repertoryTip": "Use para abordar erros médicos, direitos do paciente e a importância da segurança transfusional nos sistemas de saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "HIV",
+        "Segurança do Paciente",
+        "Direitos Humanos",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq8j4dnwgwgro",
+      "publishedAt": "2026-12-14T19:38:43.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T02:51:31.152Z",
+      "relevanceScore": 4
     },
     {
       "id": "1ac5e30bc5df6f584bc114d8",
@@ -6096,93 +6180,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T08:21:33.172Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "c1412250ab90f5d6fa3983b0",
-      "title": "Audiência no Senado alerta para efeitos do consumo de pornografia e uso de inteligência artificial",
-      "summary": "Pesquisas apontam aumento do consumo de pornografia nos últimos anos. As plataformas digitais facilitaram o acesso a esse tipo de conteúdo, enquanto a inteligência artificial abriu novas possibilidades de produção e exploração. As informações foram apresentadas em audiência pública da Comissão de Direitos Humanos do Senado.",
-      "repertoryTip": "Use como recorte sobre impactos da tecnologia na saúde mental e na sociedade, abordando ética digital e proteção de crianças e adolescentes na redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "historico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Saúde Mental",
-        "Direitos Humanos",
-        "Tecnologia e Sociedade"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia",
-      "publishedAt": "2026-12-11T18:11:26.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T12:21:28.293Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "392c66715d77dff877550d0f",
-      "title": "Nova lei nos EUA limita THC e retira produtos de cannabis das prateleiras",
-      "summary": "Balas de goma, bebidas e cigarros eletrônicos com THC serão retirados do mercado nos Estados Unidos com a entrada em vigor de nova proibição federal.",
-      "repertoryTip": "Cite para debater regulação de drogas, políticas públicas de saúde e comparação entre abordagens proibicionista e de redução de danos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "Política de Drogas",
-        "Estados Unidos",
-        "Saúde Pública",
-        "Legislação"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o",
-      "publishedAt": "2026-12-11T18:05:40.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-14T01:21:26.147Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "05d5dc01cd75078b88fcd80c",
-      "title": "UFPR abre 366 vagas com ingresso pela nota do Enem, sem vestibular",
-      "summary": "A UFPR abriu inscrições para 366 vagas distribuídas em 37 cursos, em Curitiba, Jandaia do Sul, Matinhos, Palotina e Pontal do Paraná, com ingresso pela nota do Enem, sem necessidade de vestibular.",
-      "repertoryTip": "Cite como exemplo de democratização do acesso ao ensino superior e uso do Enem como mecanismo de inclusão educacional na redação.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Enem",
-        "Ensino Superior",
-        "Acesso à Educação"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/ufpr-abre-inscricoes-para-366-vagas-com-ingresso-pela-nota-do-enem-sem-vestibular/",
-      "publishedAt": "2026-12-11T17:55:02.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T16:21:18.392Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 100,
+      "checkedAt": "2026-12-15T02:51:16.847Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 99,
       "checkedAt": "2026-12-15T02:21:07.216Z",
@@ -6353,16 +6362,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 80,
-      "checkedAt": "2026-12-14T16:51:10.098Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T02:21:07.216Z"
+  "updatedAt": "2026-12-15T02:51:16.847Z"
 }
