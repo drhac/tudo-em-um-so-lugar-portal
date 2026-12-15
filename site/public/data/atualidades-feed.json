@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "0f9073e66e9e3038050a217a",
+      "title": "Lula negocia com vizinhos de Trump para driblar efeitos do tarifaço dos EUA",
+      "summary": "Líderes do Brasil, Canadá e México se encontram no G20 para discutir estratégias diante das tarifas impostas pelos Estados Unidos.",
+      "repertoryTip": "Use como exemplo de geopolítica comercial, blocos regionais e negociação internacional diante de protecionismo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Tarifas dos EUA",
+        "Comércio Internacional",
+        "Brasil, Canadá, México"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro",
+      "publishedAt": "2026-12-15T08:34:17.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T08:51:22.568Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "578979a73779802b6e8fd0f8",
       "title": "Governo anuncia prioridades para última semana de votações no Congresso",
       "summary": "Entre as prioridades estão regulação da inteligência artificial, criminalização da misoginia, incentivo a catadores de lixo e Copa do Mundo Feminina de 2027.",
@@ -786,6 +814,34 @@
       "publishedAt": "2026-12-14T21:01:25.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T21:21:26.958Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ee6a78d6cd74cb447ef7ef4a",
+      "title": "Senador pede votação de MP que proíbe bets antes de perder validade",
+      "summary": "A MP 1.394/2026 proíbe exploração, oferta, intermediação e publicidade de apostas online e perde validade em março de 2027 se não for votada.",
+      "repertoryTip": "Use para discutir regulação de apostas online, proteção do consumidor e impacto social das bets.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Apostas Online",
+        "Medida Provisória",
+        "Regulação",
+        "Jogo Responsável"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/girao-pede-votacao-da-mp-que-proibe-as-bets-antes-que-ela-perca-a-validade",
+      "publishedAt": "2026-12-14T20:56:39.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T08:51:22.568Z",
       "relevanceScore": 4
     },
     {
@@ -6119,65 +6175,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T15:51:51.811Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "a321405b3c28e157a5537efc",
-      "title": "USP busca voluntários LGBTQIA+ para avaliar barreiras à atividade física",
-      "summary": "A USP busca pessoas LGBTQIA+ com 18 anos ou mais para participar de rodas de conversa em dezembro e janeiro. O estudo avalia questionário sobre barreiras à atividade física enfrentadas por esse público.",
-      "repertoryTip": "Cite como exemplo de inclusão e direitos da população LGBTQIA+ na saúde pública, abordando desigualdades e acesso a políticas de bem-estar.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Direitos LGBTQIA+",
-        "Atividade Física"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/campus-ribeirao-preto/usp-busca-voluntarios-para-avaliar-questionario-sobre-barreiras-a-atividade-fisica/",
-      "publishedAt": "2026-12-11T19:46:14.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T15:21:19.972Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ad612c4108b39b286da3e301",
-      "title": "Congresso Nacional pode votar LDO de 2027 e 34 vetos presidenciais na terça",
-      "summary": "Em sessão conjunta nesta terça-feira (15), às 10h, o Congresso Nacional pode votar o projeto da Lei de Diretrizes Orçamentárias (LDO) do próximo ano. Os senadores e deputados deverão analisar ainda 34 vetos presidenciais, além de projetos de abertura de créditos orçamentários e projetos de resolução.",
-      "repertoryTip": "Use como exemplo do processo orçamentário brasileiro, separação de poderes e papel do Congresso na definição de políticas públicas e prioridades do Estado.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "LDO",
-        "Vetos Presidenciais",
-        "Congresso Nacional"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca",
-      "publishedAt": "2026-12-11T19:45:14.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T12:21:28.293Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 112,
+      "checkedAt": "2026-12-15T08:51:04.211Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 111,
       "checkedAt": "2026-12-15T08:21:10.723Z",
@@ -6348,16 +6357,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 92,
-      "checkedAt": "2026-12-14T22:51:01.685Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T08:21:10.723Z"
+  "updatedAt": "2026-12-15T08:51:04.211Z"
 }
