@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "5f0a51220a468fbfc3f04f32",
+      "title": "Fazendeiros em recuperação judicial mantêm padrão de luxo",
+      "summary": "O agronegócio registra escalada de pedidos de recuperação judicial, com suspeitas de produtores que deixam de pagar dívidas para proteger patrimônio.",
+      "repertoryTip": "Use para debater crise no agronegócio, endividamento rural e desigualdade no campo brasileiro.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Agronegócio",
+        "Recuperação Judicial",
+        "Dívida Rural",
+        "Campo Brasileiro"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6n0l97949ljo",
+      "publishedAt": "2026-12-15T09:25:36.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T09:51:35.417Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "194048aeda2be9a5c79e1c94",
+      "title": "Empresa de IA falida põe à venda chats privados de milhões de usuários",
+      "summary": "Após falência, a Character.AI transforma conversas privadas de usuários em produto a ser vendido, sob críticas de procuradores nos EUA. O Brasil está entre os maiores mercados da plataforma.",
+      "repertoryTip": "Cite para discutir privacidade de dados, ética em inteligência artificial e proteção de menores de idade na internet.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Privacidade de Dados",
+        "Ética Digital",
+        "Menores de Idade"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/empresa-de-ia-falida-p%C3%B5e-%C3%A0-venda-chats-privados-de-milh%C3%B5es-de-usu%C3%A1rios/a-80223287?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-15T09:19:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T09:51:35.417Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0f9073e66e9e3038050a217a",
       "title": "Lula negocia com vizinhos de Trump para driblar efeitos do tarifaço dos EUA",
       "summary": "Líderes do Brasil, Canadá e México se encontram no G20 para discutir estratégias diante das tarifas impostas pelos Estados Unidos.",
@@ -870,6 +927,33 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T09:21:37.821Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "08cf030ef22b5266885f8956",
+      "title": "Senadora apresenta projetos para ampliar cooperação científica internacional",
+      "summary": "PL 6.156/2026 simplifica reconhecimento de diplomas de mestrado e doutorado obtidos no exterior; PL 6.201/2026 prevê recursos para pesquisas em parceria com universidades estrangeiras.",
+      "repertoryTip": "Use para discutir internacionalização do ensino superior, reconhecimento de diplomas e cooperação científica no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Diplomas Estrangeiros",
+        "Cooperação Científica",
+        "Legislação"
+      ],
+      "subjects": [
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/leany-apresenta-projetos-para-ampliar-a-cooperacao-cientifica-internacional",
+      "publishedAt": "2026-12-14T20:49:42.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T09:51:35.417Z",
+      "relevanceScore": 4
     },
     {
       "id": "0c6ba3933cae30b00217af88",
@@ -6091,94 +6175,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T09:51:23.245Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "d74210ad65e66f579f2f705c",
-      "title": "Cubanos expulsos dos EUA vivem em limbo em país da África",
-      "summary": "Oito cubanos entrevistados pela BBC relatam viver em limbo jurídico após serem expulsos dos Estados Unidos e enviados para diferentes países africanos.",
-      "repertoryTip": "Use como exemplo de crise migratória, geopolítica das Américas e vulnerabilidade de pessoas em situação de refúgio ou expulsão internacional.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Migração",
-        "Estados Unidos",
-        "Direitos Humanos",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8qlq1wel933o",
-      "publishedAt": "2026-12-11T20:04:23.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-14T00:51:29.665Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "0eb50f01c5b11d6ba055ddd8",
-      "title": "USP homenageia trajetórias que se destacam na defesa dos direitos humanos e da democracia",
-      "summary": "Concedida pela Comissão de Direitos Humanos da Universidade, honraria premiou pessoas e instituições nas categorias individual e institucional nas edições de 2025 e 2026.",
-      "repertoryTip": "Use como exemplo de defesa da democracia e direitos humanos no âmbito acadêmico brasileiro.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Democracia",
-        "USP"
-      ],
-      "subjects": [
-        "História",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/institucional/premio-usp-de-direitos-humanos-reconhece-trajetorias-ligadas-a-luta-pela-democracia-e-a-inclusao-social/",
-      "publishedAt": "2026-12-11T20:04:09.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T11:51:30.618Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "976640a104b48787e6252de4",
-      "title": "Ibama rejeita último recurso e encerra licenciamento de termelétrica a gás no DF",
-      "summary": "O Ibama barrou o projeto de termelétrica a gás de 1.470 MW previsto para Samambaia, no Distrito Federal, por inviabilidade ambiental e social. Questionamentos sobre impactos no Rio Melchior e ameaça a uma escola rural levaram ao encerramento do licenciamento.",
-      "repertoryTip": "Use como exemplo de licenciamento ambiental, precaução frente a impactos socioambientais e conflitos entre desenvolvimento energético e proteção de comunidades e mananciais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Ibama",
-        "Termelétrica",
-        "Licenciamento Ambiental",
-        "Distrito Federal"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/noticias/ibama-rejeita-ultimo-recurso-e-encerra-licenciamento-de-termeletrica-a-gas-no-df/",
-      "publishedAt": "2026-12-11T19:54:55.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:51:30.070Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 114,
+      "checkedAt": "2026-12-15T09:51:13.131Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 113,
       "checkedAt": "2026-12-15T09:21:15.291Z",
@@ -6349,16 +6357,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 94,
-      "checkedAt": "2026-12-14T23:51:07.496Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T09:21:15.291Z"
+  "updatedAt": "2026-12-15T09:51:13.131Z"
 }
