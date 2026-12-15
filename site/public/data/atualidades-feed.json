@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "1d7b1945e90048408b113298",
+      "title": "Professor diz que Raoni ensinou que alegria é forma de resistência",
+      "summary": "O professor Marcos Colón, da Universidade Estadual do Arizona, participou de uma viagem de Raoni ao Reino Unido em 2020 para ampliar a visibilidade internacional das lutas indígenas e buscar indicação ao Nobel da Paz.",
+      "repertoryTip": "Use a trajetória de Raoni e a mobilização internacional como exemplo de articulação global em defesa dos direitos indígenas e do meio ambiente.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "ambiental"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Resistência",
+        "Mobilização Internacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor",
+      "publishedAt": "2026-12-15T00:42:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T00:51:24.653Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d365ee4123e64da05aa06d4e",
+      "title": "Morre aos 94 anos o cacique Raoni Metuktire, referência mundial dos povos indígenas",
+      "summary": "O cacique Raoni Metuktire, liderança do povo Mẽbêngôkre (Kayapó), faleceu aos 94 anos. O presidente do Senado, Davi Alcolumbre, lamentou a morte e destacou o legado de coragem e perseverança do indígena.",
+      "repertoryTip": "Cite a morte de Raoni como símbolo da luta indígena e da defesa socioambiental, conectando ao tema dos direitos dos povos originários e à resistência histórica no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Direitos Humanos",
+        "Liderança Indígena"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/davi-alcolumbre-lamenta-morte-de-raoni-referencia-mundial-dos-povos-indigenas",
+      "publishedAt": "2026-12-15T00:38:20.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T00:51:24.653Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cb7a3ca2606b990c6c171008",
       "title": "Assassinatos de crianças superam média global na América Latina",
       "summary": "A taxa de homicídios de crianças e adolescentes na América Latina e no Caribe é três vezes maior que a média global, com cerca de sete homicídios a cada 100 mil habitantes na região, contra aproximadamente dois a cada 100 mil no mundo, segundo relatório Infância em Perigo do Unicef.",
@@ -6121,65 +6177,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T13:21:19.555Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "40c923ca46b71278c5daf96b",
-      "title": "Câmara aprova PEC do ajuste fiscal com limites a despesas públicas e emendas",
-      "summary": "A Câmara dos Deputados aprovou a PEC 26/2026, que estabelece limites para o crescimento das despesas públicas e prevê cortes no custeio administrativo e nas emendas parlamentares. O texto será promulgado após retirada de trechos aprovados pelo Senado.",
-      "repertoryTip": "Cite como exemplo de controle fiscal e responsabilidade orçamentária em redações sobre gestão pública, crise econômica ou papel do Estado na economia.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "PEC do ajuste fiscal",
-        "despesas públicas",
-        "emendas parlamentares"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao",
-      "publishedAt": "2026-12-11T17:09:46.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T12:51:23.607Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "cd357c0f8c9c3607b2d47c36",
-      "title": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado",
-      "summary": "A Câmara dos Deputados aprovou a Proposta de Emenda à Constituição do ajuste fiscal em dois turnos, e o texto foi promulgado. A proposta impõe cortes de 30% de despesas caso tenha havido aumento da dívida bruta em relação ao PIB.",
-      "repertoryTip": "Aplique em redações sobre gestão econômica pública, responsabilidade fiscal e o papel do Estado no equilíbrio das contas públicas.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Economia",
-        "Política Pública",
-        "Dívida Pública",
-        "Gestão Fiscal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira",
-      "publishedAt": "2026-12-11T16:48:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T10:51:18.017Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 96,
+      "checkedAt": "2026-12-15T00:51:09.353Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 95,
       "checkedAt": "2026-12-15T00:21:04.481Z",
@@ -6350,16 +6359,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 76,
-      "checkedAt": "2026-12-14T14:51:07.405Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T00:21:04.481Z"
+  "updatedAt": "2026-12-15T00:51:09.353Z"
 }
