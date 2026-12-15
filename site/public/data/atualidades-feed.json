@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "578979a73779802b6e8fd0f8",
+      "title": "Governo anuncia prioridades para última semana de votações no Congresso",
+      "summary": "Entre as prioridades estão regulação da inteligência artificial, criminalização da misoginia, incentivo a catadores de lixo e Copa do Mundo Feminina de 2027.",
+      "repertoryTip": "Use para debater regulação tecnológica, igualdade de gênero e inclusão social como pautas legislativas atuais no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Misoginia",
+        "Legislação",
+        "Direitos das Mulheres"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/governo-anuncia-prioridades-para-ultima-semana-de-votacoes-no-congresso",
+      "publishedAt": "2026-12-15T00:59:54.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T01:21:23.056Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1d7b1945e90048408b113298",
       "title": "Professor diz que Raoni ensinou que alegria é forma de resistência",
       "summary": "O professor Marcos Colón, da Universidade Estadual do Arizona, participou de uma viagem de Raoni ao Reino Unido em 2020 para ampliar a visibilidade internacional das lutas indígenas e buscar indicação ao Nobel da Paz.",
@@ -27,6 +56,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T00:51:24.653Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "b7c8dbcb68356f5a7e0cdc87",
+      "title": "Deputados lamentam morte de Raoni e exaltam legado de luta pelos povos indígenas",
+      "summary": "O cacique da etnia Kayapó, Raoni, morreu aos 94 anos. Parlamentares destacaram sua trajetória de defesa dos direitos indígenas e do meio ambiente.",
+      "repertoryTip": "Use como referência de liderança indígena, luta por terras e preservação ambiental em redações sobre direitos humanos e socioambientalismo.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Direitos Humanos",
+        "Meio Ambiente",
+        "Liderança Indígena"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329463-deputados-lamentam-morte-de-raoni-e-exaltam-legado-de-luta-pelos-povos-indigenas",
+      "publishedAt": "2026-12-15T00:40:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T01:21:23.056Z",
+      "relevanceScore": 5
     },
     {
       "id": "d365ee4123e64da05aa06d4e",
@@ -6119,67 +6177,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:09:34.244Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "959a5a1b63707e8ceec607a2",
-      "title": "‘Privatizamos os lucros e democratizamos a decisão que nos trouxe à crise climática’",
-      "summary": "Clara Marinho e Eliane Barbosa, da rede ‘Novas Vozes Econômicas’, defendem um futuro com maior participação social nas decisões econômicas. A crítica aponta a privatização dos lucros e a socialização dos riscos da crise climática.",
-      "repertoryTip": "Cite para trabalhar justiça climática, participação popular e responsabilidade socioambiental na redação, conectando economia, meio ambiente e cidadania.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Crise Climática",
-        "Participação Social",
-        "Justiça Climática",
-        "Economia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/privatizamos-os-lucros-e-democratizamos-a-decisao-que-nos-trouxe-a-crise-climatica/",
-      "publishedAt": "2026-12-11T17:30:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:51:30.070Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "b3ad9e83bf695cd8458019d4",
-      "title": "Comissão de Esporte aprova 70 projetos no biênio 2025-2026",
-      "summary": "A Comissão de Esporte do Senado aprovou 70 propostas no biênio 2025-2026, incluindo a criação da Universidade Federal do Esporte e organização da Copa do Mundo Feminina. Foram realizadas 42 reuniões entre deliberativas e audiências públicas.",
-      "repertoryTip": "Cite como exemplo de políticas públicas para esporte, educação e grandes eventos esportivos no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Política Pública",
-        "Esporte",
-        "Educação Superior",
-        "Legislação"
-      ],
-      "subjects": [
-        "Educação Física",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-esporte-aprova-70-projetos-no-bienio-2025-2026",
-      "publishedAt": "2026-12-11T17:28:41.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T13:21:19.555Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 97,
+      "checkedAt": "2026-12-15T01:21:08.714Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 96,
       "checkedAt": "2026-12-15T00:51:09.353Z",
@@ -6350,16 +6359,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 77,
-      "checkedAt": "2026-12-14T15:21:11.431Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T00:51:09.353Z"
+  "updatedAt": "2026-12-15T01:21:08.714Z"
 }
