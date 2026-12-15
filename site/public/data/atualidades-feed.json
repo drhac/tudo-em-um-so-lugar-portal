@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "cb7a3ca2606b990c6c171008",
+      "title": "Assassinatos de crianças superam média global na América Latina",
+      "summary": "A taxa de homicídios de crianças e adolescentes na América Latina e no Caribe é três vezes maior que a média global, com cerca de sete homicídios a cada 100 mil habitantes na região, contra aproximadamente dois a cada 100 mil no mundo, segundo relatório Infância em Perigo do Unicef.",
+      "repertoryTip": "Cite este dado do Unicef para discutir violações de direitos humanos, violência urbana e a necessidade de políticas públicas de proteção à infância e adolescência na redação do ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Violência contra Crianças",
+        "América Latina",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina",
+      "publishedAt": "2026-12-15T00:01:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T00:21:18.381Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "997a08ef4bd145352e425fbd",
       "title": "Data center no Cerrado mineiro acende alerta de risco à biodiversidade",
       "summary": "Projeto de data center em Paracatu, Minas Gerais, está em área de escassez hídrica e envolve derrubada de árvores no Cerrado.",
@@ -279,6 +308,33 @@
       "publishedAt": "2026-12-14T21:51:00.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T22:21:21.488Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f6295b9fc2509b6f529d009f",
+      "title": "Senado celebra os 50 anos da Universidade Estadual Paulista",
+      "summary": "O Senado realizou sessão especial para comemorar os 50 anos da Unesp, instituição com mais de 130 cursos de graduação e 140 programas de pós-graduação, reconhecida em rankings internacionais de ensino superior.",
+      "repertoryTip": "Use este marco para discutir a expansão do ensino superior público, a democratização do acesso à universidade e o papel das universidades estaduais no desenvolvimento científico do Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Unesp",
+        "Democratização da Educação",
+        "Pesquisa Universitária"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-celebra-os-50-anos-da-universidade-estadual-paulista",
+      "publishedAt": "2026-12-14T21:27:54.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T00:21:18.381Z",
       "relevanceScore": 4
     },
     {
@@ -6121,67 +6177,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T10:51:18.017Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "640d981ea0e21047cc35f094",
-      "title": "Câmara aprova urgência para proposta de política de tecnologia social e outros projetos",
-      "summary": "A Câmara dos Deputados aprovou urgência para proposta de política de tecnologia social. Outra proposta obriga academias de ginástica a exigir preenchimento de questionário de saúde antes da matrícula.",
-      "repertoryTip": "Use como exemplo de inovação social e políticas públicas voltadas à inclusão e ao bem-estar da população.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao",
-        "saude"
-      ],
-      "topics": [
-        "Tecnologia Social",
-        "Políticas Públicas",
-        "Inclusão Social",
-        "Saúde"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Educação Física"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328814-camara-aprova-urgencia-para-proposta-de-politica-de-tecnologia-social-e-outros-projetos",
-      "publishedAt": "2026-12-11T16:40:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T13:21:19.555Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "9d3c4101a397adc7d338309a",
-      "title": "Comissão debate inclusão de doulas no Sistema Único de Saúde",
-      "summary": "A Comissão de Defesa dos Direitos da Mulher da Câmara realiza audiência pública para discutir a inclusão de doulas no SUS. A doula oferece suporte físico, informativo e emocional à gestante, ampliando o atendimento na saúde pública.",
-      "repertoryTip": "Use como repertório sobre humanização do parto, saúde da mulher e ampliação do acesso ao SUS em redações de ENEM, UFPR, UEL e UEM.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "SUS",
-        "Saúde da Mulher",
-        "Parto Humanizado",
-        "Políticas Públicas"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328198-comissao-debate-inclusao-de-doulas-no-sistema-unico-de-saude",
-      "publishedAt": "2026-12-11T16:14:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T13:51:24.213Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 95,
+      "checkedAt": "2026-12-15T00:21:04.481Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 94,
       "checkedAt": "2026-12-14T23:51:07.496Z",
@@ -6352,16 +6359,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 75,
-      "checkedAt": "2026-12-14T14:21:15.126Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-14T23:51:07.496Z"
+  "updatedAt": "2026-12-15T00:21:04.481Z"
 }
