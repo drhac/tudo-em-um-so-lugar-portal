@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "72ab4cd1d68ae902b8e80a69",
+      "title": "Câmara pode votar propostas de combate à violência contra a mulher",
+      "summary": "Estão em pauta na Câmara projetos sobre combate à violência contra a mulher, além de educação inclusiva e o Estatuto do Aprendiz, com sessão marcada para as 11 horas.",
+      "repertoryTip": "Use para argumentar sobre direitos das mulheres, políticas de enfrentamento à violência de gênero e papel do Legislativo na proteção de grupos vulneráveis.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Violência contra a mulher",
+        "Direitos humanos",
+        "Câmara dos Deputados",
+        "Política pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher",
+      "publishedAt": "2026-12-15T12:39:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T12:51:27.419Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "92131982a696f0e49a4ea1c6",
+      "title": "Pesquisadores apresentam projetos no Encontro Amazônia + 10, em Belém",
+      "summary": "Pesquisadores apresentaram projetos desenvolvidos em cooperação com instituições de ensino e pesquisa de diferentes Estados durante o Encontro Amazônia + 10, em Belém.",
+      "repertoryTip": "Cite como exemplo de pesquisa científica aplicada à Amazônia e cooperação interinstitucional para desenvolvimento sustentável da região.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Pesquisa científica",
+        "Sustentabilidade",
+        "UEL"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/ciencia/2026/12/15/pesquisadores-uel-resultados-projetos-encontro-amazonia-10-realizado-em-belem-no-para/",
+      "publishedAt": "2026-12-15T12:26:55.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T12:51:27.419Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "fdc32bc98c7c02edaa02a43b",
+      "title": "Lei institui Plano Nacional de Cultura com duração de dez anos",
+      "summary": "Foi sancionada e publicada no Diário Oficial da União a lei que institui o Plano Nacional de Cultura (PNC) com duração de dez anos, estabelecendo diretrizes para a política cultural do país e integração das ações do poder público.",
+      "repertoryTip": "Cite como marco institucional recente para discutir cultura como direito, diversidade cultural e políticas públicas de cultura no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Política cultural",
+        "Plano Nacional de Cultura",
+        "Direitos culturais",
+        "Legislação"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-institui-plano-nacional-de-cultura-com-duracao-de-dez-anos",
+      "publishedAt": "2026-12-15T12:24:03.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T12:51:27.419Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0e805d900c7171451164dd69",
       "title": "Reação de Trump ao discurso de Putin no G20 e críticas de líderes europeus",
       "summary": "O presidente dos Estados Unidos rebateu críticas de líderes europeus ao presidente russo Vladimir Putin durante a cúpula do G20 em Miami.",
@@ -55,6 +142,35 @@
       "publishedAt": "2026-12-15T12:00:00.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T12:21:25.429Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e86793cc6c890a29018a4472",
+      "title": "Abate de bovinos recua no 3º trimestre, enquanto suínos e frangos atingem recorde da série histórica",
+      "summary": "No terceiro trimestre de 2026, 9,82 milhões de cabeças de bovinos foram abatidas, queda de 13,4% na comparação anual. Suínos e frangos atingiram recorde da série histórica no mesmo período, segundo o IBGE.",
+      "repertoryTip": "Use como dado concreto de geografia e economia para discutir mudanças nos padrões de produção agropecuária, segurança alimentar e transição de matriz proteica no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Agropecuária",
+        "Pecuária",
+        "IBGE",
+        "Produção de alimentos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Biologia"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49059-abate-de-bovinos-recua-no-3-trimestre-enquanto-suinos-e-frangos-atingem-recorde-da-serie-historica.html",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T12:51:27.419Z",
       "relevanceScore": 5
     },
     {
@@ -1674,6 +1790,63 @@
       "publishedAt": "2026-12-14T19:22:01.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T19:51:26.709Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "650e69b879a4bb782e86a86c",
+      "title": "A ilha onde jovens são forçadas a ter filhos para serem escravizados",
+      "summary": "Na ilha de Sumba, na Indonésia, pessoas sofrem abusos devido a um antigo sistema de crenças que trata alguns indivíduos como objetos de posse dos ricos, incluindo trabalho forçado e exploração.",
+      "repertoryTip": "Cite como exemplo internacional de violações de direitos humanos, trabalho escravo contemporâneo e exploração de grupos vulneráveis.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Direitos humanos",
+        "Trabalho escravo",
+        "Indonésia",
+        "Exploração"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ck62p4nl5897o",
+      "publishedAt": "2026-12-14T19:08:06.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T12:51:27.419Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "405f49fa47a83bb1611231c9",
+      "title": "Novo teste amplia perspectiva no diagnóstico e monitoramento da leishmaniose",
+      "summary": "Pesquisa da Fiocruz desenvolve novo teste que amplia as perspectivas para o diagnóstico e monitoramento da leishmaniose, doença negligenciada de importância para a saúde pública.",
+      "repertoryTip": "Use como exemplo de avanço científico brasileiro em doenças negligenciadas e fortalecimento da vigilância epidemiológica pelo SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Leishmaniose",
+        "Fiocruz",
+        "Diagnóstico",
+        "Doenças negligenciadas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/novo-teste-amplia-perspectiva-no-diagnostico-e-monitoramento-da-leishmaniose",
+      "publishedAt": "2026-12-14T19:07:43.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T12:51:27.419Z",
       "relevanceScore": 4
     },
     {
@@ -6006,178 +6179,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T08:21:33.172Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "c542258ec061e080acd5af3e",
-      "title": "Congresso promulga emenda do ajuste fiscal com gatilhos de gastos",
-      "summary": "Emenda Constitucional 143/2026 estabelece contenção de despesas quando a dívida pública aumenta em relação ao PIB. Promulgação ocorreu em sessão solene do Congresso Nacional.",
-      "repertoryTip": "Use como marco recente da política fiscal brasileira, debatendo responsabilidade fiscal, gasto público e sustentabilidade da dívida.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Ajuste Fiscal",
-        "Emenda Constitucional",
-        "Dívida Pública"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Filosofia"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
-      "publishedAt": "2026-12-11T21:28:44.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:09:34.244Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "37f2c2110c0b3c80745b3d5c",
-      "title": "Comissão debate abertura plena da Ponte Internacional da Integração Brasil-Paraguai",
-      "summary": "A Representação Brasileira no Parlamento do Mercosul realiza audiência pública para discutir entraves à abertura plena da ponte que liga Foz do Iguaçu (PR) a Presidente Franco, no Paraguai.",
-      "repertoryTip": "Use como exemplo de integração regional, Mercosul, infraestrutura de fronteira e geopolítica sul-americana em redações de geografia e relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Mercosul",
-        "Integração Regional",
-        "Fronteira Brasil-Paraguai",
-        "Infraestrutura"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328247-comissao-debate-abertura-plena-da-ponte-internacional-da-integracao-brasil-paraguai-participe",
-      "publishedAt": "2026-12-11T21:21:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:21:46.513Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "045658a0991a30929daf2d2d",
-      "title": "Senado homenageia auditores independentes pelos 55 anos do Ibracon",
-      "summary": "O Senado realizou sessão especial para comemorar os 55 anos do Instituto de Auditoria Independente do Brasil (Ibracon), fundado em 1971. A entidade representa profissionais contábeis e atua junto a órgãos reguladores do país.",
-      "repertoryTip": "Cite como marco institucional de transparência e controle em redações sobre governança, combate à corrupção e responsabilidade fiscal.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Controle Externo",
-        "Transparência Pública",
-        "Instituições"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/sessao-especial-requerida-por-izalci-homenageia-auditores-independentes",
-      "publishedAt": "2026-12-11T20:49:23.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T07:51:31.783Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "688a06be5021c883bb35e8ee",
-      "title": "Congresso promulga a Emenda 143/2026, do ajuste fiscal",
-      "summary": "O Congresso Nacional se reuniu para promulgar a Emenda Constitucional 143/2026, relacionada ao ajuste fiscal, marcando um marco legislativo na política econômica do país.",
-      "repertoryTip": "Cite como exemplo de processo legislativo e ajuste fiscal, conectando orçamento público, política econômica e funcionamento das instituições democráticas.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Emenda Constitucional",
-        "Ajuste Fiscal",
-        "Congresso Nacional",
-        "Orçamento Público"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-congresso-se-reune-para-promulgar-a-emenda-143-2026-do-ajuste-fiscal-2013-11-12-26",
-      "publishedAt": "2026-12-11T20:39:50.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "c412125da8393da19af4a44e",
-      "title": "Locais de grande circulação poderão ter campanhas sobre câncer de próstata",
-      "summary": "A Comissão de Assuntos Sociais do Senado aprovou projeto que inclui divulgação de campanhas de conscientização e diagnóstico precoce do câncer de próstata em locais de grande circulação de homens adultos. O câncer de próstata responde por 30,5% dos casos masculinos da doença.",
-      "repertoryTip": "Use em redações sobre saúde pública, prevenção, políticas de saúde do homem e campanhas de conscientização no SUS.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Saúde do Homem",
-        "Câncer de Próstata",
-        "Prevenção",
-        "SUS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/locais-de-grande-circulacao-poderao-ter-campanhas-sobre-cancer-de-prostata",
-      "publishedAt": "2026-12-11T20:37:53.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:21:46.513Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "9c97d33ada1708f143131fe5",
-      "title": "Título de Doutor Honoris Causa da USP reconhece legado de Vladimir Herzog",
-      "summary": "Cerimônia emocionante marcou a entrega do título a Ivo Herzog, filho do jornalista Vladimir Herzog, destacando o papel do pai na luta pela democracia e pelos direitos humanos.",
-      "repertoryTip": "Cite como marco da luta pela democracia no Brasil, conectando memória histórica, jornalismo e direitos humanos na ditadura militar.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Vladimir Herzog",
-        "Democracia",
-        "Direitos Humanos",
-        "USP"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/comunicados/titulo-de-doutor-honoris-causa-da-usp-reconhece-legado-do-jornalista-vladimir-herzog/",
-      "publishedAt": "2026-12-11T20:34:08.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 120,
+      "checkedAt": "2026-12-15T12:51:07.676Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 119,
       "checkedAt": "2026-12-15T12:21:07.721Z",
@@ -6348,16 +6361,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 100,
-      "checkedAt": "2026-12-15T02:51:16.847Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T12:21:07.721Z"
+  "updatedAt": "2026-12-15T12:51:07.676Z"
 }
