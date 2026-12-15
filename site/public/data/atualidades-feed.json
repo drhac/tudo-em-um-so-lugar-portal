@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "501c8284719499da52ccae6b",
+      "title": "Bombas solares levam água limpa ao interior de Moçambique",
+      "summary": "Sistema de bombeamento movido a energia solar substitui o uso de água turva e imprópria de poços em Hindane, distrito de Matutuíne, província de Maputo. A tecnologia fornece água canalizada para consumo doméstico na comunidade local.",
+      "repertoryTip": "Use como exemplo de tecnologia social sustentável e acesso à água potável em regiões vulneráveis, ligando energia renovável a direitos humanos e desenvolvimento.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Energia Limpa",
+        "Água Potável",
+        "Energia Solar",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/bombas-movidas-a-energia-solar-levam-agua-limpa-ao-interior-de-mocambique/",
+      "publishedAt": "2026-12-15T16:51:14.706Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T16:51:33.062Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "610f380b8e596b28d677202c",
+      "title": "Novas imagens de espécie de macaco descoberta em Mato Grosso",
+      "summary": "Projeto que construiu pontes suspensas para animais arborícolas na Amazônia capturou os primeiros registros do bugio-vermelho-do-Mato-Grosso. A espécie foi descrita no final de outubro de 2026.",
+      "repertoryTip": "Cite como exemplo de biodiversidade amazônica e importância de corredores ecológicos para conservação de espécies em regiões de desmatamento e fragmentação florestal.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Amazônia",
+        "Fauna",
+        "Conservação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6wy9wjxdew7o",
+      "publishedAt": "2026-12-15T16:49:28.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T16:51:33.062Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "33ead6f35a009319b33e7376",
+      "title": "Acolhimento de migrantes e refugiados sem exigência de CPF avança",
+      "summary": "Projeto de lei aprovado pela Comissão de Relações Exteriores do Senado permite que migrantes, refugiados e apátridas acessem serviços de acolhimento da assistência social sem CPF, comprovante de residência ou prova de regularidade migratória. O PL 5.235/2026 é de autoria do senador Paulo Paim.",
+      "repertoryTip": "Cite como avanço na garantia de direitos humanos e acesso à assistência social para populações vulneráveis, independentemente de status migratório ou documentação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "Direitos Humanos",
+        "Assistência Social",
+        "Refugiados"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/acolhimento-de-migrantes-e-refugiados-sem-exigencia-de-cpf-avanca",
+      "publishedAt": "2026-12-15T16:38:15.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T16:51:33.062Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "68a180430b903dba5d17f3a9",
       "title": "Lula participa de reuniões bilaterais na cúpula do G20",
       "summary": "O presidente Lula realizou reunião trilateral com líderes do México e Canadá e terá bilateral com o presidente chinês Xi Jinping. Os encontros ocorrem às margens da cúpula do G20, abordando cooperação internacional e temas econômicos.",
@@ -6098,93 +6183,18 @@
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-13T10:21:31.882Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "a5ee919b1669e307e568dbb6",
-      "title": "Busca por terras raras avança em Minas Gerais sob riscos de contaminação",
-      "summary": "Projetos de mineração de terras raras avançam em Minas Gerais impulsionados pela transição energética global, trazendo riscos ambientais. Um dos projetos, Caldeira, da mineradora australiana Meteoric Resources, fica próximo a uma mina de urânio desativada em Caldas.",
-      "repertoryTip": "Cite como exemplo de conflito entre desenvolvimento econômico e preservação ambiental na transição energética, abordando mineração sustentável e licenciamento ambiental.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Terras Raras",
-        "Mineração",
-        "Transição Energética",
-        "Meio Ambiente"
-      ],
-      "subjects": [
-        "Geografia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/busca-por-terras-raras-avanca-em-minas-gerais-sob-riscos-de-contaminacao/",
-      "publishedAt": "2026-12-13T05:51:13.415Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T05:51:30.435Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "c8c77e9314e7ebb587f7e12b",
-      "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
-      "summary": "O cianeto usado na mineração ilegal de ouro na Terra Indígena Raposa Serra do Sol, em Roraima, cria poças de água altamente letais para humanos e animais, representando um novo desafio ambiental e sanitário para os povos indígenas.",
-      "repertoryTip": "Use como repertório sobre impactos do garimpo ilegal, violação de direitos indígenas e conflitos socioambientais na Amazônia, temas recorrentes em ENEM e vestibulares.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Garminpo Ilegal",
-        "Amazônia",
-        "Direitos Indígenas",
-        "Contaminação Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
-      "publishedAt": "2026-12-13T05:21:06.954Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T05:21:21.500Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "996bcfa84362fdf63b771dfa",
-      "title": "Brasil ganha plataforma gratuita para restauração com espécies nativas",
-      "summary": "Ferramenta 'O que plantar' orienta a escolha de espécies nativas para projetos de restauração ecológica, evitando o uso inadequado de plantas em biomas onde não são adaptadas.",
-      "repertoryTip": "Use como repertório sobre políticas ambientais, recuperação de biomas e desenvolvimento sustentável, temas frequentes em Redação ENEM e provas de Geografia e Biologia.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Restauração Ecológica",
-        "Espécies Nativas",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/brasil-ganha-plataforma-para-orientar-restauracao-com-especies-nativas/",
-      "publishedAt": "2026-12-13T04:51:19.570Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T04:51:41.021Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 128,
+      "checkedAt": "2026-12-15T16:51:09.978Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 127,
       "checkedAt": "2026-12-15T16:21:05.984Z",
@@ -6355,16 +6365,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 108,
-      "checkedAt": "2026-12-15T06:51:05.255Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T16:21:05.984Z"
+  "updatedAt": "2026-12-15T16:51:09.978Z"
 }
