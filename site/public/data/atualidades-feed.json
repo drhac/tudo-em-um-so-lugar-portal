@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "29fde3fe7be388b86627e42c",
+      "title": "Fotos e IA documentam regresso de baleias-jubarte ao Rio de Janeiro",
+      "summary": "Pesquisadoras utilizam fotografia e inteligência artificial para registrar o retorno de baleias-jubarte à costa do Rio de Janeiro, monitorando a presença da espécie no Oceano Atlântico.",
+      "repertoryTip": "Cite para abordar conservação marinha, uso de tecnologia na ciência e recuperação de espécies ameaçadas em redações sobre meio ambiente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Baleias-Jubarte",
+        "Conservação Marinha",
+        "Inteligência Artificial",
+        "Biodiversidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/fotos-e-ia-documentam-regresso-de-baleias-jubarte-ao-rio-de-janeiro/",
+      "publishedAt": "2026-12-15T17:21:06.985Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T17:21:23.904Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "49e661dcd6863a3245a46f1d",
+      "title": "Senado aprova projeto que autoriza abate de drones por forças de segurança",
+      "summary": "A Comissão de Segurança Pública do Senado concluiu votação do PL 5.646/2025, que estabelece regras para interceptação, neutralização e abate de drones quando houver ameaça à segurança pública, à vida humana ou à ordem nacional.",
+      "repertoryTip": "Use para debater segurança pública, uso de tecnologia por forças de segurança e limites entre ordem nacional e direitos civis em redações de direito e sociologia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Drones",
+        "Legislação",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-projeto-autoriza-abate-de-drones-por-forcas-de-seguranca",
+      "publishedAt": "2026-12-15T17:15:09.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T17:21:23.904Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "caea6a9fe431919f35bb5199",
+      "title": "Comissão aprova projeto que facilita retomada de telecomunicações em emergências",
+      "summary": "A Câmara dos Deputados analisa proposta que facilita a retomada dos serviços de telecomunicações em situações de emergência e após desastres, visando garantir comunicação em momentos críticos.",
+      "repertoryTip": "Cite para discutir infraestrutura de comunicação, gestão de desastres e direito à informação em situações de crise ambiental ou humanitária.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Telecomunicações",
+        "Desastres Naturais",
+        "Emergências",
+        "Direito à Informação"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329529-comissao-aprova-projeto-que-facilita-a-retomada-das-telecomunicacoes-em-emergencias-e-apos-desastres",
+      "publishedAt": "2026-12-15T17:12:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T17:21:23.904Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "501c8284719499da52ccae6b",
       "title": "Bombas solares levam água limpa ao interior de Moçambique",
       "summary": "Sistema de bombeamento movido a energia solar substitui o uso de água turva e imprópria de poços em Hindane, distrito de Matutuíne, província de Maputo. A tecnologia fornece água canalizada para consumo doméstico na comunidade local.",
@@ -55,6 +139,34 @@
       "publishedAt": "2026-12-15T16:49:28.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T16:51:33.062Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ff3e89183b6ad5b467503a41",
+      "title": "IA agrava violência online contra mulheres no Oriente Médio",
+      "summary": "Mulheres no Oriente Médio enfrentam níveis acima da média mundial de assédio e violência online, situação que se agrava com a proliferação de ferramentas baseadas em inteligência artificial.",
+      "repertoryTip": "Use para discutir violência de gênero, ética em inteligência artificial e direitos digitais de mulheres em contextos internacionais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Violência de Gênero",
+        "Inteligência Artificial",
+        "Oriente Médio",
+        "Direitos Digitais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Filosofia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ia-agrava-viol%C3%AAncia-online-contra-mulheres-no-oriente-m%C3%A9dio/a-80230699?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-15T16:46:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T17:21:23.904Z",
       "relevanceScore": 4
     },
     {
@@ -6068,124 +6180,18 @@
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-13T09:51:23.245Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "34d3d0d0b764debb4b3e5695",
-      "title": "Games retratam nazismo e Holocausto para novas gerações",
-      "summary": "Desenvolvedores de videogames usam narrativas sobre caçadores de nazistas e sobreviventes do Holocausto para discutir memória histórica, culpa e responsabilidade com novos públicos.",
-      "repertoryTip": "Útil para redações sobre memória histórica, educação sobre o Holocausto, uso da tecnologia na educação e responsabilidade social da cultura digital.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "educacao",
-        "social"
-      ],
-      "topics": [
-        "Memória Histórica",
-        "Holocausto",
-        "Tecnologia e Educação"
-      ],
-      "subjects": [
-        "História",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/como-games-retratam-o-nazismo-para-novas-gera%C3%A7%C3%B5es/a-80193147?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-13T09:34:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T09:51:23.245Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "c20ebf526bc06a027670e3a9",
-      "title": "Cubanos deportados dos EUA para países africanos vivem em limbo legal",
-      "summary": "Imigrantes cubanos deportados dos Estados Unidos para países africanos com os quais não possuem vínculos afirmam ter ficado em um limbo, sem saber qual é a sua situação legal nesses países. As expulsões ocorreram sob o programa de deportações para países terceiros.",
-      "repertoryTip": "Cite como exemplo de crise migratória e violação de direitos humanos em redações sobre geopolítica, xenofobia e políticas de imigração dos EUA.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Migrações",
-        "Deportação",
-        "Direitos Humanos",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/cubanos-expulsos-dos-eua-vivem-em-limbo-em-pais-da-africa-tememos-pelas-nossas-vidas.ghtml",
-      "publishedAt": "2026-12-13T09:00:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T09:21:31.567Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "00bc4bb3a85ce93577470220",
-      "title": "Menos carne bovina, mais frango: preços devem mudar prato dos brasileiros em 2027",
-      "summary": "Segundo relatório da Consultoria Agro do Itaú BBA, cada brasileiro deve consumir, em média, 31,4 quilos de carne bovina em 2026, contra 32,2 quilos em 2025, com projeção de queda para 2027.",
-      "repertoryTip": "Cite como exemplo de consumo alimentar, economia de preços relativos e segurança alimentar em redações sobre economia, nutrição e hábitos da população.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Consumo de Alimentos",
-        "Economia",
-        "Pecuária",
-        "Preços"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "G1 Economia",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml",
-      "publishedAt": "2026-12-13T08:00:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T08:51:27.896Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d33baa69a83511663a06f470",
-      "title": "Presa foge de prisão na Bélgica trocando de roupa com a filha",
-      "summary": "Mulher condenada a 30 anos por assassinato fugiu da prisão após trocar de roupa e de lugar com sua filha adolescente durante visita.",
-      "repertoryTip": "Cite como exemplo de falhas no sistema prisional e direitos humanos, discutindo a eficiência do sistema carcerário e a proteção à infância.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Sistema Prisional",
-        "Direitos Humanos",
-        "Geopolítica Europeia",
-        "Segurança Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/a-assassina-que-fugiu-da-prisao-na-belgica-apos-trocar-de-roupa-com-a-filha-adolescente.ghtml",
-      "publishedAt": "2026-12-13T08:00:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T10:21:31.882Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 129,
+      "checkedAt": "2026-12-15T17:21:03.256Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 128,
       "checkedAt": "2026-12-15T16:51:09.978Z",
@@ -6356,16 +6362,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 109,
-      "checkedAt": "2026-12-15T07:21:03.994Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T16:51:09.978Z"
+  "updatedAt": "2026-12-15T17:21:03.256Z"
 }
