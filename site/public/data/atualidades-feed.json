@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "5f0dfb161792058f18e2b58e",
+      "title": "Exportações de diesel russo disparam com ajuda do Brasil",
+      "summary": "O Brasil está entre os principais compradores de diesel russo; as importações brasileiras somaram R$ 1,9 bilhão em novembro, apesar dos ataques ucranianos a refinarias.",
+      "repertoryTip": "Cite em redações sobre geopolítica energética, guerra na Ucrânia e inserção do Brasil no comércio internacional de combustíveis.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Energia",
+        "Comércio Internacional",
+        "Rússia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/exporta%C3%A7%C3%B5es-de-diesel-russo-disparam-com-ajuda-do-brasil/a-80218933?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-15T10:05:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T10:21:41.153Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5f0a51220a468fbfc3f04f32",
       "title": "Fazendeiros em recuperação judicial mantêm padrão de luxo",
       "summary": "O agronegócio registra escalada de pedidos de recuperação judicial, com suspeitas de produtores que deixam de pagar dívidas para proteger patrimônio.",
@@ -981,6 +1009,35 @@
       "publishedAt": "2026-12-14T20:35:00.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T20:51:25.508Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "04b4e16ad17d8bfb74c27187",
+      "title": "Senado lamenta morte do cacique Raoni Metuktire aos 94 anos",
+      "summary": "O presidente do Senado, Davi Alcolumbre, lamentou a morte do líder indígena Raoni, referência na defesa dos direitos dos povos indígenas e da preservação da Amazônia.",
+      "repertoryTip": "Use como repertório sobre luta indígena, demarcação de terras e proteção ambiental em redações de direitos humanos e meio ambiente.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Direitos Humanos",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/em-nota-davi-destaca-legado-de-coragem-do-cacique-raoni",
+      "publishedAt": "2026-12-14T20:32:49.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T10:21:41.153Z",
       "relevanceScore": 5
     },
     {
@@ -6121,63 +6178,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:09:34.244Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "d60fbb1504c5429ac9fae972",
-      "title": "Quatro estados estão em alerta para alta de covid-19",
-      "summary": "Casos de SRAG por covid-19 crescem nas últimas seis semanas. Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais entraram recentemente no nível de alerta.",
-      "repertoryTip": "Cite em discussões sobre saúde pública, vigilância epidemiológica e preparação do SUS para surtos e emergências sanitárias.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Covid-19",
-        "Saúde Pública",
-        "SUS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/quatro-estados-est%C3%A3o-em-nivel-de-alerta-para-alta-de-covid-19",
-      "publishedAt": "2026-12-11T20:07:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:09:34.244Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "bdb0b66f8e33d2a28cce6051",
-      "title": "Senado avança em planos de defesa contra o 'novo cangaço'",
-      "summary": "Comissão do Senado aprovou proposta que pode obrigar bancos, transportadoras de valores e presídios a elaborar planos de defesa contra ações criminosas de alta complexidade, condicionando adesão ao Pronasci.",
-      "repertoryTip": "Aplique em discussões sobre segurança pública, violência urbana, papel do Estado e desafios para a cidadania e direitos humanos no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Segurança Pública",
-        "Crime Organizado",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/bancos-e-presidios-podem-ter-de-manter-planos-contra-o-novo-cangaco",
-      "publishedAt": "2026-12-11T20:06:52.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T09:51:23.245Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 115,
+      "checkedAt": "2026-12-15T10:21:19.329Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 114,
       "checkedAt": "2026-12-15T09:51:13.131Z",
@@ -6348,16 +6360,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 95,
-      "checkedAt": "2026-12-15T00:21:04.481Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T09:51:13.131Z"
+  "updatedAt": "2026-12-15T10:21:19.329Z"
 }
