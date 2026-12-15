@@ -1202,6 +1202,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "1d130148fcc0bb555b4060b6",
+      "title": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+      "summary": "A Comissão de Finanças e Tributação da Câmara debate os impactos do PLP 16/25 na reforma tributária do consumo e na base de cálculo do ICMS.",
+      "repertoryTip": "Use para discutir reforma tributária, justiça fiscal e impactos na arrecadação e no consumo no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "ICMS",
+        "Política Econômica",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+      "publishedAt": "2026-12-14T18:41:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T03:21:22.682Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "408eea52bfe6a9490f3e4372",
       "title": "Lula no G20 critica desregulamentação e alerta para 'receita para catástrofe'",
       "summary": "O presidente Luiz Inácio Lula da Silva discursou na Cúpula do G20 e criticou a defesa da desregulamentação das grandes economias mundiais para acelerar o desenvolvimento global, proposta defendida pelo presidente dos EUA, Donald Trump. Lula afirmou que apostar na desregulamentação é receita para catástrofe.",
@@ -1736,6 +1764,34 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T14:51:27.379Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "67c1e09bf03453e26bd6581b",
+      "title": "IBGE fecha agenda anual com eventos no Rio e em Vitória após conferência em Natal",
+      "summary": "Após a CONFEST/CONFEGE no Rio Grande do Norte, o IBGE encerra a agenda anual de eventos com atividades no Rio de Janeiro e em Vitória.",
+      "repertoryTip": "Cite como exemplo da atuação do IBGE na produção de dados estatísticos e demográficos para políticas públicas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "IBGE",
+        "Dados Demográficos",
+        "Políticas Públicas",
+        "Estatística"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49050-apos-conferencia-em-natal-ibge-fecha-agenda-anual-com-eventos-no-rio-brasilia-sao-paulo-e-vitoria.html",
+      "publishedAt": "2026-12-14T14:35:26.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T03:21:22.682Z",
+      "relevanceScore": 3
     },
     {
       "id": "ab4cfc13bea61c947d5d3dd9",
@@ -6122,67 +6178,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:51:30.070Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "c1496f7cb1cdaea539ef6cfe",
-      "title": "Projeto libera crédito rural para usinas solares de cooperativas",
-      "summary": "A Comissão de Agricultura e Reforma Agrária aprovou projeto que permite o uso do crédito rural por cooperativas de agricultores familiares para construção de pequenas usinas de energia solar. O PL 1.707/2024 também cria programas para incentivar agricultores familiares e assentados da reforma agrária a combinarem cultivo e geração de energia.",
-      "repertoryTip": "Use como exemplo de política pública de incentivo à energia renovável e agricultura familiar, vinculando desenvolvimento sustentável, inclusão social e transição energética no Brasil.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Energia Solar",
-        "Agricultura Familiar",
-        "Crédito Rural",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-libera-credito-rural-para-usinas-solares-de-cooperativas",
-      "publishedAt": "2026-12-11T18:30:40.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T11:21:29.121Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "2afecf509a7a9622b058c7df",
-      "title": "Câmara aprova tratado sobre propriedade intelectual de recursos genéticos e conhecimento tradicional",
-      "summary": "A Câmara dos Deputados aprovou tratado internacional sobre propriedade intelectual relacionado a recursos genéticos e conhecimento tradicional. O texto será enviado para votação no Senado Federal.",
-      "repertoryTip": "Use para discutir biopirataria, proteção de conhecimentos indígenas e tradicionais e soberania sobre a biodiversidade brasileira em redações de ENEM e vestibulares.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Propriedade Intelectual",
-        "Conhecimento Tradicional",
-        "Recursos Genéticos",
-        "Biodiversidade"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Direito"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328844-camara-aprova-tratado-sobre-propriedade-intelectual-de-recursos-geneticos-e-conhecimento-tradicional",
-      "publishedAt": "2026-12-11T18:19:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T08:21:33.172Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 101,
+      "checkedAt": "2026-12-15T03:21:06.978Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 100,
       "checkedAt": "2026-12-15T02:51:16.847Z",
@@ -6353,16 +6360,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 81,
-      "checkedAt": "2026-12-14T17:21:07.789Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T02:51:16.847Z"
+  "updatedAt": "2026-12-15T03:21:06.978Z"
 }
