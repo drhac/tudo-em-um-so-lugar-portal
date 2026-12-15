@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "0e805d900c7171451164dd69",
+      "title": "Reação de Trump ao discurso de Putin no G20 e críticas de líderes europeus",
+      "summary": "O presidente dos Estados Unidos rebateu críticas de líderes europeus ao presidente russo Vladimir Putin durante a cúpula do G20 em Miami.",
+      "repertoryTip": "Útil para Geopolítica e Redação sobre relações internacionais, guerra na Ucrânia, papel do G20 e tensões entre blocos econômicos e políticos globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Relações Internacionais",
+        "EUA",
+        "Rússia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/crgj392y16zpo",
+      "publishedAt": "2026-12-15T12:03:35.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T12:21:25.429Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "359ec5e73eeffabf5b2e4e6e",
+      "title": "Brasil registra queda no abate de bovinos e recorde no de suínos e frangos no 3º trimestre",
+      "summary": "No 3º trimestre de 2026, foram abatidas 9,82 milhões de cabeças de bovinos, queda de 13,4% em relação ao mesmo período de 2025 e de 9,1% frente ao 2º trimestre de 2026. O total ficou abaixo de 10 milhões de cabeças, enquanto houve recorde no abate de suínos e frangos.",
+      "repertoryTip": "Use como dado de Geografia e Economia para discutir mudanças na matriz produtiva agropecuária brasileira, substituição de proteínas e impactos ambientais da pecuária versus avicultura e suinocultura.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Agronegócio",
+        "Pecuária",
+        "Produção de Alimentos",
+        "IBGE"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Biologia"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T12:21:25.429Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "6ccab48706de2b3f19d87cac",
+      "title": "Comissão aprova projeto que estabelece formação continuada de profissionais para fortalecer educação inclusiva",
+      "summary": "A comissão da Câmara dos Deputados aprovou projeto que prevê formação continuada de profissionais para fortalecer a educação inclusiva. O texto segue em análise na Casa.",
+      "repertoryTip": "Repertório forte para Redação sobre direito à educação, inclusão de pessoas com deficiência e responsabilidade do Estado na formação de professores e acessibilidade escolar.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Educação Inclusiva",
+        "Formação de Professores",
+        "Direitos Humanos",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329172-comissao-aprova-projeto-que-estabelece-formacao-continuada-de-profissionais-para-fortalecer-educacao-inclusiva",
+      "publishedAt": "2026-12-15T11:58:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T12:21:25.429Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1d9a4a4670dc06f464140089",
       "title": "São Paulo confirma primeira morte por mpox em 2026",
       "summary": "O estado de São Paulo registrou a primeira morte por mpox em 2026. A vítima, um homem de 30 anos com histórico de viagem ao exterior, foi internada no Instituto de Infectologia Emílio Ribas em 24 de novembro e faleceu em 11 de dezembro, após confirmação laboratorial do vírus.",
@@ -6089,95 +6175,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "775f7d7dc940bf1e0ba54f97",
-      "title": "Mato Grosso cria área protegida para conservação da onça-pintada",
-      "summary": "Mato Grosso criou uma unidade de conservação que completa um corredor protegido internacional de 3,5 milhões de hectares para a onça-pintada, o maior felino das Américas.",
-      "repertoryTip": "Cite como iniciativa de conservação de biomas e criação de corredores ecológicos, conectando proteção ambiental e políticas públicas estaduais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Onça-pintada",
-        "Unidade de Conservação",
-        "Corredor Ecológico",
-        "Mato Grosso"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/noticias/mato-grosso-cria-area-protegida-para-conservacao-da-onca-pintada/",
-      "publishedAt": "2026-12-11T20:32:37.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "97e637b1df0d25857e232dd1",
-      "title": "Pão-de-índio preservado por quase 800 anos na Amazônia desafia mitos coloniais",
-      "summary": "Análise de vestígios arqueológicos mostra que povos amazônicos dominavam técnicas de fermentação e estocagem sob o solo no século 13. O achado ilumina debates atuais sobre soberania alimentar e desmatamento.",
-      "repertoryTip": "Use para contestar narrativas coloniais sobre povos indígenas e destacar conhecimento tradicional e soberania alimentar amazônica.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Arqueologia",
-        "Amazônia",
-        "Soberania Alimentar"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/ciencias/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos-coloniais/",
-      "publishedAt": "2026-12-11T20:31:08.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:21:36.202Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "fc28cd28f74713389bdcaff9",
-      "title": "Literacia algorítmica coletiva: o efeito colateral do Exército do Lula",
-      "summary": "Artigo da professora da ECA-USP discute literacia algorítmica e seus impactos na sociedade e na comunicação.",
-      "repertoryTip": "Use para discutir o impacto dos algoritmos na formação de opinião, fake news e a necessidade de educação midiática crítica.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao",
-        "social"
-      ],
-      "topics": [
-        "Literacia Algorítmica",
-        "Educação Midiática",
-        "Tecnologia e Sociedade",
-        "Comunicação"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/artigos/literacia-algoritmica-coletiva-o-efeito-colateral-do-exercito-do-lula/",
-      "publishedAt": "2026-12-11T20:30:11.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T10:21:31.882Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 119,
+      "checkedAt": "2026-12-15T12:21:07.721Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 118,
       "checkedAt": "2026-12-15T11:51:20.901Z",
@@ -6348,16 +6357,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 99,
-      "checkedAt": "2026-12-15T02:21:07.216Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T11:51:20.901Z"
+  "updatedAt": "2026-12-15T12:21:07.721Z"
 }
