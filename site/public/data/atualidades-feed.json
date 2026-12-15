@@ -1544,6 +1544,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "cbc61ca2794d3ca7dc3e1f7f",
+      "title": "Comissão pode votar relatório sobre violência sexual contra crianças e adolescentes",
+      "summary": "A comissão está marcada para votar relatório sobre violência sexual contra crianças e adolescentes, tema que trata de proteção integral e direitos humanos de grupos vulneráveis.",
+      "repertoryTip": "Aplique em redações sobre violação de direitos humanos, proteção à infância e adolescência, e necessidade de políticas públicas de prevenção e acolhimento a vítimas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência Sexual",
+        "Crianças e Adolescentes",
+        "Direitos Humanos",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329196-comissao-pode-votar-relatorio-sobre-violencia-sexual-contra-criancas-e-adolescentes",
+      "publishedAt": "2026-12-14T17:55:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T07:21:33.133Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "14e561d31de24b01cf66a8e3",
       "title": "Senado destaca excelência e inclusão nos 50 anos da Unesp",
       "summary": "A Universidade Estadual Paulista (Unesp) foi homenageada pelos seus 50 anos em sessão especial do Senado. Parlamentares destacaram o impacto da universidade na sociedade, sua presença em diversas regiões de São Paulo, a excelência acadêmica e a inclusão.",
@@ -6148,37 +6176,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T03:51:34.625Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "54e388dafedfe4b5f9d83a7b",
-      "title": "Senado analisa indicações para chefiar seis embaixadas brasileiras",
-      "summary": "Comissão de Relações Exteriores examina indicação de seis diplomatas para embaixadas, incluindo Costa do Marfim e Egito.",
-      "repertoryTip": "Use para discutir diplomacia brasileira, relações internacionais e a atuação do Itamaraty na geopolítica global.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Relações Internacionais",
-        "Diplomacia",
-        "Itamaraty",
-        "Embaixadas"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/comissao-de-relacoes-exteriores-aprecia-indicacoes-para-chefiar-seis-embaixadas",
-      "publishedAt": "2026-12-11T19:13:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T10:21:31.882Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 109,
+      "checkedAt": "2026-12-15T07:21:03.994Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 108,
       "checkedAt": "2026-12-15T06:51:05.255Z",
@@ -6349,16 +6358,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 89,
-      "checkedAt": "2026-12-14T21:21:08.556Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T06:51:05.255Z"
+  "updatedAt": "2026-12-15T07:21:03.994Z"
 }
