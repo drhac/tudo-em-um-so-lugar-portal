@@ -1402,6 +1402,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "537fa27de63d6a24e1c77ea8",
+      "title": "Comissão aprova regras para viagens de táxi entre municípios e estados",
+      "summary": "A comissão da Câmara dos Deputados aprovou projeto que regulamenta viagens de táxi entre municípios e estados; a proposta segue em análise na Casa.",
+      "repertoryTip": "Cite em redações sobre mobilidade urbana, regulamentação do trabalho e direitos dos trabalhadores de aplicativos e táxis.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mobilidade Urbana",
+        "Trabalho",
+        "Legislação",
+        "Transporte"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329099-comissao-aprova-regras-para-viagens-de-taxi-entre-municipios-e-estados",
+      "publishedAt": "2026-12-14T18:21:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T06:51:25.082Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e954bc9b7191d1d7ec5293cb",
       "title": "Cacique Raoni sensibilizou o mundo sobre a Amazônia",
       "summary": "O cacique do povo Kayapó se tornou uma das principais lideranças indígenas do mundo e símbolo da luta pela preservação da Amazônia e pelos direitos dos povos originários.",
@@ -6148,38 +6176,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T10:21:31.882Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "359b0ccaee41a07881f5b65d",
-      "title": "Mineração urbana: a riqueza do lixo que o Brasil deixa escapar",
-      "summary": "O Brasil recupera apenas 3% dos resíduos de eletroeletrônicos. A falta de fiscalização, infraestrutura e tecnologia limita o aproveitamento de metais valiosos.",
-      "repertoryTip": "Use como exemplo de economia circular, gestão de resíduos sólidos e a necessidade de políticas públicas para reciclagem e mineração urbana.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "educacao"
-      ],
-      "topics": [
-        "Resíduos Sólidos",
-        "Reciclagem",
-        "Economia Circular",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/minera%C3%A7%C3%A3o-urbana-a-riqueza-do-lixo-que-o-brasil-deixa-escapar/a-80197575?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-11T19:10:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-14T05:51:24.915Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 108,
+      "checkedAt": "2026-12-15T06:51:05.255Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 107,
       "checkedAt": "2026-12-15T06:21:13.161Z",
@@ -6350,16 +6358,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 88,
-      "checkedAt": "2026-12-14T20:51:06.179Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T06:21:13.161Z"
+  "updatedAt": "2026-12-15T06:51:05.255Z"
 }
