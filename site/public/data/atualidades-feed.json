@@ -622,6 +622,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "bd6df416625c9ef3c697aa00",
+      "title": "Lei cria mobilização de 21 Dias de Ativismo contra violência e racismo",
+      "summary": "A Lei 15.580/2026 institui a mobilização de 20 de novembro a 10 de dezembro, com ações de prevenção, enfrentamento e reparação de violências contra mulheres, considerando fatores sociais e raciais.",
+      "repertoryTip": "Repertório forte para redação sobre interseccionalidade, racismo, violência de gênero e políticas públicas de proteção às mulheres no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência contra a mulher",
+        "Racismo",
+        "Políticas públicas",
+        "Direitos humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-cria-mobilizacao-de-combate-a-violencia-e-racismo-contra-mulheres",
+      "publishedAt": "2026-12-14T21:19:27.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T05:51:24.834Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0ee8f4223d60ba7986e8b4bb",
       "title": "Debatedores apontam riscos de restrições à liberdade de expressão",
       "summary": "Participantes de audiência pública na Comissão de Direitos Humanos do Senado manifestaram preocupação com possíveis restrições à liberdade de expressão no Brasil, citando riscos para a democracia, o jornalismo e decisões consideradas de censura.",
@@ -6149,38 +6177,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T05:51:30.435Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "9e3072f344b9240134be77a6",
-      "title": "Fiocruz recebe presidente eleito da IANPHI",
-      "summary": "A Fiocruz recebeu o presidente eleito da Associação Internacional de Institutos Nacionais de Saúde Pública (IANPHI), Eduardo Samo Gudo, diretor-geral do Instituto Nacional de Saúde de Moçambique. Ele assume o mandato em janeiro de 2027 e conheceu o Castelo Mourisco da Fiocruz no Rio de Janeiro.",
-      "repertoryTip": "Use para ilustrar cooperação internacional em saúde pública e o papel de instituições nacionais de pesquisa no enfrentamento de desafios epidemiológicos globais.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "geografico",
-        "educacao"
-      ],
-      "topics": [
-        "Fiocruz",
-        "Saúde Pública",
-        "IANPHI",
-        "Cooperação Internacional"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-recebe-presidente-eleito-da-ianphi",
-      "publishedAt": "2026-12-11T18:57:37.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:51:30.070Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 106,
+      "checkedAt": "2026-12-15T05:51:10.329Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 105,
       "checkedAt": "2026-12-15T05:21:06.534Z",
@@ -6351,16 +6359,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 86,
-      "checkedAt": "2026-12-14T19:51:08.068Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T05:21:06.534Z"
+  "updatedAt": "2026-12-15T05:51:10.329Z"
 }
