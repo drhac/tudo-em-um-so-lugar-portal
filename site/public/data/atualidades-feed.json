@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "f1c4a3b5d8a723fcaba9f4a7",
+      "title": "Medidas de apoio à indústria nacional seguem para sanção",
+      "summary": "O PL 4.133/2023 prevê preferência a produtos nacionais em compras públicas, restrição de licitações a empresas de capital nacional e instrumentos tributários para proteger o mercado interno.",
+      "repertoryTip": "Aplique em redações sobre soberania econômica, protecionismo e desenvolvimento industrial nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Indústria Nacional",
+        "Compras Públicas",
+        "Desenvolvimento Econômico",
+        "PL 4.133/2023"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-apoio-a-industria-nacional-seguem-para-sancao",
+      "publishedAt": "2026-12-15T23:27:32.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T23:51:32.331Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ca56fc30bd526d5ef4df5fca",
       "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
       "summary": "O Brasil não aparece entre os signatários da “Declaração de Doral”, texto divulgado pela Casa Branca após a Cúpula do G20 em Miami e assinado por todos os outros países participantes, além da União Europeia e da União Africana. O Itamaraty divulgou comunicado afirmando que não reconhece o documento.",
@@ -55,6 +83,34 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T23:21:31.360Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "ab4bd7929fbfbef93b32eb8a",
+      "title": "Debatedores alertam para impacto da IA em quase 14 milhões de empregos",
+      "summary": "Especialistas e representantes do governo defendem requalificação urgente de jovens e mulheres e a aprovação de marco legal para proteger trabalhadores da gestão algorítmica.",
+      "repertoryTip": "Use para argumentar sobre transformação do trabalho, regulação da inteligência artificial e inclusão social no mercado de trabalho.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Emprego",
+        "Regulação",
+        "Trabalho"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329984-debatedores-alertam-para-impacto-da-inteligencia-artificial-em-quase-14-milhoes-de-empregos-e-cobram-regulacao",
+      "publishedAt": "2026-12-15T22:52:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T23:51:32.331Z",
+      "relevanceScore": 5
     },
     {
       "id": "4628e7e407073e623c6b34aa",
@@ -6146,63 +6202,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T10:51:18.947Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "91308d4ce33b0bef0e7ba381",
-      "title": "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas”",
-      "summary": "Gregory Alexandre Ferreira, engenheiro físico de 32 anos criado na favela de Heliópolis, ficou conhecido como Dr. Cria. Ele busca se tornar professor para ajudar outras pessoas de comunidades periféricas.",
-      "repertoryTip": "Cite como exemplo de mobilidade social pela educação pública e superação de desigualdades territoriais na Redação ENEM e vestibulares.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Educação Pública",
-        "Mobilidade Social",
-        "Periferias"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas",
-      "publishedAt": "2026-12-14T09:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T09:21:23.857Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "71959540b992f299bdb5b347",
-      "title": "Ibaneis, o discreto: as digitais do ex-governador na venda do Master ao BRB",
-      "summary": "Reportagem investiga a atuação do ex-governador Ibaneis Rocha na venda do banco Master ao BRB, incluindo contatos com deputados e defesa do negócio.",
-      "repertoryTip": "Cite em redações sobre corrupção, transparência na gestão pública e controle social sobre recursos estatais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Corrupção",
-        "Gestão Pública",
-        "Bancos",
-        "Distrito Federal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/ibaneis-o-discreto-as-digitais-do-ex-governador-na-venda-do-master-ao-brb/",
-      "publishedAt": "2026-12-14T09:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T03:51:32.275Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 142,
+      "checkedAt": "2026-12-15T23:51:16.998Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 141,
       "checkedAt": "2026-12-15T23:21:08.982Z",
@@ -6373,16 +6384,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 122,
-      "checkedAt": "2026-12-15T13:51:16.293Z",
-      "sourcesChecked": 31,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T23:21:08.982Z"
+  "updatedAt": "2026-12-15T23:51:16.998Z"
 }
