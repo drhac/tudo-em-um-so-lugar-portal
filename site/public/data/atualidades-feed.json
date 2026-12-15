@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "3c7e4eae29e4a17ba5db4e92",
+      "title": "CCJ aprova inclusão de inteligência artificial na formação de educadores",
+      "summary": "A Comissão de Constituição e Justiça da Câmara aprovou projeto que inclui conteúdo sobre inteligência artificial na formação de professores. A proposta segue para o Senado, salvo recurso para votação no Plenário.",
+      "repertoryTip": "Cite como avanço na educação tecnológica e preparação docente para a era digital, discutindo a necessidade de atualização curricular nas escolas brasileiras.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Formação de Professores",
+        "Educação Tecnológica",
+        "Legislação Educacional"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores",
+      "publishedAt": "2026-12-15T21:46:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T21:51:25.943Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "911f582bd091ec27d201fa69",
+      "title": "Farmácia Popular oferta medicamentos manipulados pediátricos gratuitos",
+      "summary": "O Ministério da Saúde lançou a ação Aqui Tem Dose Certa, do Programa Farmácia Popular do Brasil, para oferecer gratuitamente medicamentos manipulados para crianças. A iniciativa cobre tratamentos de tuberculose, hanseníase, toxoplasmose congênita, leishmaniose, malária, influenza e tungíase.",
+      "repertoryTip": "Cite como exemplo de política pública de saúde voltada à infância e ao acesso universal a medicamentos no SUS, reforçando o direito à saúde e a equidade no atendimento pediátrico.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Farmácia Popular",
+        "Medicamentos Pediátricos",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/farmacia-popular-vai-ofertar-medicamentos-manipulados-pediatricos",
+      "publishedAt": "2026-12-15T21:45:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T21:51:25.943Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a30b618fd017bc1cbef7824d",
+      "title": "Abrolhos: proteger o oceano é proteger a vida",
+      "summary": "Videocast mostra como a conservação do arquipélago de Abrolhos está conectada à proteção da biodiversidade marinha, ao equilíbrio climático e à vida de comunidades que dependem da saúde dos oceanos.",
+      "repertoryTip": "Use como exemplo de conservação de biomas marinhos, importância dos oceanos para o clima e relação entre meio ambiente e comunidades tradicionais costeiras.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Biodiversidade Marinha",
+        "Abrolhos",
+        "Conservação dos Oceanos",
+        "Comunidades Costeiras"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/videos/abrolhos-proteger-o-oceano-e-proteger-a-vida/",
+      "publishedAt": "2026-12-15T21:18:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T21:51:25.943Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9b5351f0ce51d79546b8cb0a",
       "title": "Comissão aprova recomendações para prevenir enchentes na Zona da Mata mineira",
       "summary": "Após enchentes que causaram 74 mortes e mais de 8 mil desabrigados em fevereiro, e novos alagamentos em novembro, a comissão aprovou medidas para prevenir desastres na região. O foco está na prevenção e gestão de riscos climáticos.",
@@ -625,6 +709,34 @@
       "publishedAt": "2026-12-15T17:46:00.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T17:51:20.604Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d0459936fe7b7296abeeb6ce",
+      "title": "PF faz busca e apreensão e apreende passaporte de Ibaneis Rocha",
+      "summary": "O governador do Distrito Federal, Ibaneis Rocha, é alvo de operação da Polícia Federal relacionada a investigações sobre o Banco de Brasília (BRB) e teve seu passaporte apreendido.",
+      "repertoryTip": "Aborde como exemplo de combate à corrupção, transparência na gestão pública e papel das instituições de controle na democracia brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Corrupção",
+        "Polícia Federal",
+        "Gestão Pública",
+        "Instituições Democráticas"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/nota/agora-na-mira-da-pf-ibaneis-rocha-e-alvo-de-busca-e-apreensao-e-tem-passaporte-apreendido/",
+      "publishedAt": "2026-12-15T17:41:56.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T21:51:25.943Z",
       "relevanceScore": 4
     },
     {
@@ -6080,118 +6192,18 @@
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-14T00:51:29.665Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "110bb4ea717e1d58b9d51a31",
-      "title": "Desafio com xícara de chá transformou estatística e abriu caminho para ciência de dados",
-      "summary": "Um desafio entre colegas deu origem a regras estatísticas que sustentam experimentos científicos modernos, contribuindo para o desenvolvimento da ciência de dados.",
-      "repertoryTip": "Cite como exemplo da importância do método científico, estatística e inovação tecnológica para o avanço da ciência e da sociedade contemporânea.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Ciência de Dados",
-        "Estatística",
-        "Tecnologia"
-      ],
-      "subjects": [
-        "Matemática",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo",
-      "publishedAt": "2026-12-14T00:11:23.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-14T00:21:22.873Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ea3f3f5be49662a71f086729",
-      "title": "Do ecoturismo ao 'egoturismo': a 'tempestade perfeita' que levou paraíso mexicano de Tulum ao colapso",
-      "summary": "Tulum, destino turístico do Caribe mexicano, enfrenta uma forte crise com múltiplas causas, levando moradores a questionar o que deu errado e o que precisa ser corrigido na região.",
-      "repertoryTip": "Use como exemplo de turismo de massa, degradação ambiental e os riscos do desenvolvimento turístico desordenado em ecossistemas frágeis.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental"
-      ],
-      "topics": [
-        "Turismo de Massa",
-        "Sustentabilidade",
-        "Degradação Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmwy807639zlo",
-      "publishedAt": "2026-12-13T22:57:36.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T23:21:19.939Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "bf424139d540989fed89517b",
-      "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
-      "summary": "Após perder o controle do Congresso nas últimas eleições, Trump recebe líderes das principais economias mundiais em Miami. O encontro deve resultar em poucos acordos comerciais.",
-      "repertoryTip": "Use como exemplo de geopolítica dos Estados Unidos, papel do G20 e instabilidade política interna afetando a liderança internacional.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Geopolítica",
-        "G20",
-        "Estados Unidos",
-        "Relações Internacionais"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/enfraquecido-trump-abre-c%C3%BApula-do-g20-em-busca-de-holofotes/a-80214163?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-13T22:26:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T23:51:25.194Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1c9ea7716056d01ebddd8067",
-      "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
-      "summary": "Recém-formados chineses enfrentam dificuldades para inserção no mercado de trabalho enquanto a economia chinesa passa por desaceleração e transição, desafiando a expectativa de que diplomas garantam emprego.",
-      "repertoryTip": "Use para abordar crises econômicas globais, transição produtiva, desemprego juvenil e os desafios da inserção de jovens no mercado de trabalho em diferentes contextos geopolíticos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Desemprego Juvenil",
-        "Economia da China",
-        "Mercado de Trabalho",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6z74zv2e7e8o",
-      "publishedAt": "2026-12-13T22:22:04.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T22:51:21.085Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 138,
+      "checkedAt": "2026-12-15T21:51:06.245Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 137,
       "checkedAt": "2026-12-15T21:21:13.729Z",
@@ -6362,16 +6374,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 118,
-      "checkedAt": "2026-12-15T11:51:20.901Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T21:21:13.729Z"
+  "updatedAt": "2026-12-15T21:51:06.245Z"
 }
