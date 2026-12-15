@@ -593,6 +593,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "dfb649a337d5ff55abbfd9c6",
+      "title": "Criação do Dia Nacional da Limpeza, em 20 de setembro, vai à Câmara",
+      "summary": "Projeto de lei aprovado pela Comissão de Meio Ambiente do Senado prevê conscientização sobre preservação ambiental, descarte correto de resíduos e valorização de profissionais de limpeza urbana.",
+      "repertoryTip": "Apoia argumentos sobre políticas ambientais, gestão de resíduos sólidos e valorização de trabalhadores essenciais nas cidades.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Legislação Ambiental",
+        "Resíduos Sólidos",
+        "Trabalho",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/criacao-do-dia-nacional-da-limpeza-em-20-de-setembro-vai-a-camara",
+      "publishedAt": "2026-12-14T21:22:07.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T05:21:25.429Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0ee8f4223d60ba7986e8b4bb",
       "title": "Debatedores apontam riscos de restrições à liberdade de expressão",
       "summary": "Participantes de audiência pública na Comissão de Direitos Humanos do Senado manifestaram preocupação com possíveis restrições à liberdade de expressão no Brasil, citando riscos para a democracia, o jornalismo e decisões consideradas de censura.",
@@ -6149,37 +6178,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:51:30.070Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "c62ec9eb26a433066c4cd2bc",
-      "title": "Fiocruz recebe Medalha Zeferino Vaz da Unicamp por contribuição na área de CT&I",
-      "summary": "A Fiocruz foi contemplada com a Medalha Zeferino Vaz, concedida pela primeira vez pela Universidade Estadual de Campinas (Unicamp). A premiação reconhece a colaboração de personalidades e instituições para o enriquecimento institucional e acadêmico da universidade, com destaque na área de Ciência, Tecnologia e Inovação (CT&I). A cerimônia destaca a parceria entre duas importantes instituições de pesquisa brasileiras.",
-      "repertoryTip": "Use este exemplo para argumentar sobre o papel das instituições públicas de ciência e tecnologia no desenvolvimento nacional e na soberania sanitária do Brasil.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Ciência e Tecnologia",
-        "Pesquisa Científica",
-        "Fiocruz"
-      ],
-      "subjects": [
-        "Biologia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-recebe-medalha-zeferino-vaz-da-unicamp-por-contribuicao-na-area-de-cti",
-      "publishedAt": "2026-12-11T18:54:05.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:51:34.625Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 105,
+      "checkedAt": "2026-12-15T05:21:06.534Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 104,
       "checkedAt": "2026-12-15T04:51:12.635Z",
@@ -6350,16 +6360,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 85,
-      "checkedAt": "2026-12-14T19:21:05.007Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T04:51:12.635Z"
+  "updatedAt": "2026-12-15T05:21:06.534Z"
 }
