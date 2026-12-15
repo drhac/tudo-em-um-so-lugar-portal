@@ -115,6 +115,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "9ca99cee2024339b4ec51cdf",
+      "title": "Câmara aprova acordo entre Brasil e Mauritânia sobre troca e proteção mútua de informações",
+      "summary": "A Câmara dos Deputados aprovou acordo entre Brasil e Mauritânia sobre troca e proteção mútua de informações, que segue para votação no Senado.",
+      "repertoryTip": "Use para ilustrar cooperação internacional e relações diplomáticas do Brasil com países africanos, tema de geopolítica e relações internacionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Brasil",
+        "Mauritânia",
+        "Acordo Internacional",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329436-camara-aprova-acordo-entre-brasil-e-mauritania-sobre-troca-e-protecao-mutua-de-informacoes",
+      "publishedAt": "2026-12-15T00:09:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T01:51:26.547Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "cb7a3ca2606b990c6c171008",
       "title": "Assassinatos de crianças superam média global na América Latina",
       "summary": "A taxa de homicídios de crianças e adolescentes na América Latina e no Caribe é três vezes maior que a média global, com cerca de sete homicídios a cada 100 mil habitantes na região, contra aproximadamente dois a cada 100 mil no mundo, segundo relatório Infância em Perigo do Unicef.",
@@ -6150,36 +6178,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T13:51:24.213Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "eaff21e06c9bbbf40d03c6ff",
-      "title": "Brasil quase triplica programas de pós-graduação em 23 anos",
-      "summary": "Censo da Capes mostra que o país saltou de 1.683 programas stricto sensu em 2002 para 4.892 em 2025. Os dados são da primeira edição do levantamento divulgado nesta sexta-feira (11).",
-      "repertoryTip": "Use para demonstrar expansão da ciência e da pesquisa no Brasil, associando ao desenvolvimento tecnológico e à formação de capital humano qualificado.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Pós-Graduação",
-        "Ciência e Tecnologia",
-        "MEC/Capes"
-      ],
-      "subjects": [
-        "Educação",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas",
-      "publishedAt": "2026-12-11T17:44:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:09:34.244Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 98,
+      "checkedAt": "2026-12-15T01:51:08.671Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 97,
       "checkedAt": "2026-12-15T01:21:08.714Z",
@@ -6350,16 +6360,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 78,
-      "checkedAt": "2026-12-14T15:51:04.312Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T01:21:08.714Z"
+  "updatedAt": "2026-12-15T01:51:08.671Z"
 }
