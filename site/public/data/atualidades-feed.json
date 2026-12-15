@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "c8c77e9314e7ebb587f7e12b",
+      "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+      "summary": "Garimpo ilegal usa cianeto na Terra Indígena Raposa Serra do Sol, em Roraima, deixando piscinas de água contaminada que ameaçam indígenas e animais.",
+      "repertoryTip": "Use como exemplo de crime ambiental, impactos do garimpo ilegal e violação de direitos de povos originários.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Garimpo Ilegal",
+        "Cianeto",
+        "Amazônia",
+        "Povos Indígenas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
+      "publishedAt": "2026-12-15T19:51:12.728Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T19:51:33.954Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "dba93adf5ab58e4b038532bf",
+      "title": "Cacique Raoni Metuktire morre aos 94 anos e aldeias do Xingu se despedem do líder",
+      "summary": "O cacique Raoni Metuktire, líder Mẽbêngôkre (Kayapó), morreu aos 94 anos. Seu corpo passará por aldeias da Bacia do Rio Xingu antes do sepultamento na Terra Indígena Capoto/Jarinã, em Mato Grosso.",
+      "repertoryTip": "Cite como exemplo de liderança indígena e resistência socioambiental na defesa dos povos originários e da Amazônia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Direitos Humanos",
+        "Liderança Indígena"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aldeias-do-xingu-preparam-cerimonias-para-se-despedir-do-cacique-raoni",
+      "publishedAt": "2026-12-15T19:43:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T19:51:33.954Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5587cf78f60c5064dd1c3e9b",
+      "title": "STF forma maioria para manter início da escala 5×2 a partir de 16 de dezembro",
+      "summary": "O ministro Flávio Dino, relator, não viu impedimento constitucional para mudar a jornada de trabalho a partir desta quarta-feira, mantendo a escala 5×2.",
+      "repertoryTip": "Aborde como exemplo de debate sobre jornada de trabalho, direitos trabalhistas e decisões do STF.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Escala 5×2",
+        "Direitos Trabalhistas",
+        "STF",
+        "Jornada de Trabalho"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Direito"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/nota/stf-forma-maioria-para-manter-inicio-da-escala-5x2-para-16-de-dezembro/",
+      "publishedAt": "2026-12-15T19:34:41.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T19:51:33.954Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1a6eb5aec575530fab449119",
       "title": "Como o El Niño pode afetar sua região? Plataforma oferece projeções climáticas",
       "summary": "O atual episódio do El Niño está entre os mais intensos já registrados e pode provocar mudanças importantes nos padrões de chuva e temperatura em diferentes partes do mundo, com 81% de probabilidade de se manter com intensidade muito forte.",
@@ -26,6 +112,62 @@
       "publishedAt": "2026-12-15T19:21:18.148Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T19:21:32.424Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "df48d37824ddf958005871ae",
+      "title": "Chipre segue dividida por arames farpados e torres de vigilância",
+      "summary": "Décadas depois da queda do Muro de Berlim, a capital cipriota permanece dividida em duas partes, separada por zona-tampão da ONU, torres e arame farpado.",
+      "repertoryTip": "Use como exemplo de geopolítica, conflitos congelados e divisão territorial no mundo contemporâneo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Chipre",
+        "Geopolítica",
+        "Conflito Territorial",
+        "ONU"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq7823rny4jlo",
+      "publishedAt": "2026-12-15T19:18:38.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T19:51:33.954Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "fa0aa81f89d8d19adec52a7b",
+      "title": "Comissão aprova criação de programa para reduzir desigualdades urbanas",
+      "summary": "A comissão da Câmara dos Deputados aprovou proposta que cria programa voltado à redução de desigualdades em áreas urbanas. A matéria segue em análise.",
+      "repertoryTip": "Use como exemplo de política pública e desigualdade urbana na redação e em questões de sociologia e geografia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Desigualdade Urbana",
+        "Política Pública",
+        "Câmara dos Deputados",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329080-comissao-aprova-criacao-de-programa-para-reduzir-desigualdades-em-areas-urbanas",
+      "publishedAt": "2026-12-15T19:18:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T19:51:33.954Z",
       "relevanceScore": 4
     },
     {
@@ -1071,6 +1213,34 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T14:21:28.559Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "3fc77dd9ce232721c3683bc8",
+      "title": "Fungo de Chernobyl cresce sob radiação e intriga cientistas",
+      "summary": "Microrganismo encontrado nas ruínas da usina nuclear parece se beneficiar da exposição à radioatividade, com possíveis aplicações na exploração espacial.",
+      "repertoryTip": "Cite como exemplo de adaptação biológica extrema, resiliência e ciência frente a desastres ambientais nucleares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Radiação",
+        "Chernobyl",
+        "Fungo",
+        "Ciência"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/fungo-de-chernobyl-intriga-cientistas-por-crescer-sob-radia%C3%A7%C3%A3o/a-80227591?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-15T13:58:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T19:51:33.954Z",
+      "relevanceScore": 3
     },
     {
       "id": "c86508ae44ef8c3da5291cec",
@@ -6020,178 +6190,18 @@
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-13T18:51:22.790Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "ab575d35196d342fda12b297",
-      "title": "Ataques com drones agravam onda de violência na Colômbia",
-      "summary": "Seis militares morreram e outros ficaram feridos em ofensivas com explosivos na Colômbia. Ataques também atingiram civis, enquanto o governo promete resposta contundente contra guerrilhas e organizações criminosas.",
-      "repertoryTip": "Cite como exemplo de conflito armado contemporâneo e instabilidade política na América Latina, abordando a violência urbana e a atuação de grupos armados em redações de Geografia e Redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Violência na Colômbia",
-        "Conflito Armado",
-        "Segurança Pública"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/ataques-com-drones-agravam-onda-de-viol%C3%AAncia-na-col%C3%B4mbia/a-80213457?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-13T17:10:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T17:21:24.667Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3688d369331aa0970a948d8c",
-      "title": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
-      "summary": "Em tributo à cantora Alaíde Costa, que completou 91 anos, o programa Recordar TV apresenta o encontro da artista com Maurício Tapajós e Hermínio Bello de Carvalho. O especial Água Viva mescla entrevista e performance com imagens raras gravadas pela extinta TVE do Rio em 1981.",
-      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e valorização da música popular brasileira, conectando memória histórica e identidade nacional.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Música Popular Brasileira",
-        "Patrimônio Cultural",
-        "Memória Histórica"
-      ],
-      "subjects": [
-        "História",
-        "Arte",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
-      "publishedAt": "2026-12-13T17:05:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T17:51:17.359Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "f4018151e49e40058b1b8673",
-      "title": "Torcida grita 'Mussolini' em jogo do Campeonato Italiano",
-      "summary": "Coro em estádio de Roma veio após jogador bisneto do ditador fascista italiano marcar um gol em partida do Lazio contra o AS Roma. Nos gramados, ele usa apenas o primeiro nome, Romano.",
-      "repertoryTip": "Use para discutir o neonazismo, o fascismo contemporâneo e a banalização de símbolos autoritários no esporte e na sociedade europeia.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Fascismo",
-        "Neonazismo",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/torcida-grita-mussolini-em-jogo-do-campeonato-italiano/a-80213460?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-13T17:01:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T17:21:24.667Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f73186d777b5ab3b79d33a27",
-      "title": "Corrida espacial expõe falhas nas leis que regulam o espaço",
-      "summary": "A expansão de países e empresas no espaço, como a SpaceX que pretende colocar um milhão de satélites em órbita, expõe problemas regulatórios. Há alertas sobre satélites que refletem a luz solar e interferem em observações astronômicas.",
-      "repertoryTip": "Use para discutir a falta de regulação internacional sobre o uso do espaço ultraterrestre e os impactos da tecnologia na ciência e no meio ambiente.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao",
-        "ambiental"
-      ],
-      "topics": [
-        "Exploração Espacial",
-        "Regulação Internacional",
-        "Tecnologia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/corrida-espacial-expoe-falhas-nas-leis-que-regulam-o-espaco.ghtml",
-      "publishedAt": "2026-12-13T16:39:04.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T17:21:24.667Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "6a6ba370cb79767adb4f8ea5",
-      "title": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
-      "summary": "O Rio de Janeiro recebeu dois prêmios internacionais do World Travel Awards, conhecido como o \"Oscar do Turismo\". A cidade venceu na categoria de principal destino de praia da América do Sul, reconhecida por sua orla icônica, como Copacabana.",
-      "repertoryTip": "Utilize para discutir turismo como vetor de desenvolvimento econômico, sustentabilidade urbana e projeção internacional do Brasil.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "ambiental"
-      ],
-      "topics": [
-        "Turismo",
-        "Rio de Janeiro",
-        "Economia",
-        "Patrimônio Cultural"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
-      "publishedAt": "2026-12-13T16:28:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T17:51:17.359Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ec3b7d59b5928c16e792ba88",
-      "title": "Corrida espacial expõe falhas nas leis que regulam o espaço",
-      "summary": "O aumento de satélites em órbita eleva os riscos de colisões e o acúmulo de lixo espacial. Tratados internacionais possuem poucas regras obrigatórias e quase não preveem sanções, enquanto a União Europeia busca impor limites.",
-      "repertoryTip": "Cite como exemplo de desafio de governança global e necessidade de regulação internacional para bens comuns, útil em redações sobre tecnologia, meio ambiente e relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Lixo Espacial",
-        "Regulação Internacional",
-        "Corrida Espacial",
-        "Satélites"
-      ],
-      "subjects": [
-        "Geografia",
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/corrida-espacial-exp%C3%B5e-falhas-nas-leis-que-regulam-o-espa%C3%A7o/a-80212837?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-13T16:14:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T16:51:24.388Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 134,
+      "checkedAt": "2026-12-15T19:51:08.201Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 133,
       "checkedAt": "2026-12-15T19:21:14.901Z",
@@ -6362,16 +6372,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 114,
-      "checkedAt": "2026-12-15T09:51:13.131Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T19:21:14.901Z"
+  "updatedAt": "2026-12-15T19:51:08.201Z"
 }
