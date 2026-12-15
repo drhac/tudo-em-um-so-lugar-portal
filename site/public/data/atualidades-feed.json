@@ -172,6 +172,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "ca7feaff046a9590cee70889",
+      "title": "Câmara aprova acordo entre Brasil e Finlândia sobre troca e proteção mútua de informações",
+      "summary": "A Câmara dos Deputados aprovado acordo entre Brasil e Finlândia sobre troca e proteção mútua de informações; o texto segue para o Senado.",
+      "repertoryTip": "Use como exemplo de cooperação internacional e de acordos bilaterais para proteção de dados e troca de informações entre nações.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Acordo Internacional",
+        "Brasil e Finlândia",
+        "Proteção de Informações",
+        "Relações Diplomáticas"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329439-camara-aprova-acordo-entre-brasil-e-finlandia-sobre-troca-e-protecao-mutua-de-informacoes",
+      "publishedAt": "2026-12-14T23:48:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T02:21:29.832Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "997a08ef4bd145352e425fbd",
       "title": "Data center no Cerrado mineiro acende alerta de risco à biodiversidade",
       "summary": "Projeto de data center em Paracatu, Minas Gerais, está em área de escassez hídrica e envolve derrubada de árvores no Cerrado.",
@@ -6151,36 +6180,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T16:21:18.392Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "917235f4108b3216c80ff130",
-      "title": "Comissão aprova projeto que exige aviso em propagandas sobre limites regionais de promoções",
-      "summary": "A comissão da Câmara dos Deputados aprovou projeto que obriga avisos em propagandas sobre limites regionais de promoções. O texto segue em análise na Casa.",
-      "repertoryTip": "Use para discutir proteção do consumidor, regulação de publicidade e direitos econômicos na redação de ENEM e vestibulares.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direito do Consumidor",
-        "Publicidade",
-        "Legislação"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328683-comissao-aprova-projeto-que-exige-aviso-em-propagandas-sobre-limites-regionais-de-promocoes",
-      "publishedAt": "2026-12-11T17:55:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T13:51:24.213Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 99,
+      "checkedAt": "2026-12-15T02:21:07.216Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 98,
       "checkedAt": "2026-12-15T01:51:08.671Z",
@@ -6351,16 +6362,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 79,
-      "checkedAt": "2026-12-14T16:21:05.625Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T01:51:08.671Z"
+  "updatedAt": "2026-12-15T02:21:07.216Z"
 }
