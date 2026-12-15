@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "baa2693eae65c6f1fe915338",
+      "title": "Comissão especial da Câmara pode votar relatório sobre prevenção a calamidades naturais",
+      "summary": "A comissão especial da Câmara dos Deputados sobre prevenção e auxílio a calamidades naturais se reúne para discutir e votar o parecer do deputado Gilson Daniel. Entre os pontos, está a sugestão de regulamentação do Fundo Nacional para prevenção e resposta a desastres.",
+      "repertoryTip": "Cite em redações sobre gestão de riscos, mudanças climáticas e políticas públicas, destacando o papel do Legislativo na criação de mecanismos de prevenção a desastres ambientais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Calamidades Naturais",
+        "Políticas Públicas",
+        "Mudanças Climáticas",
+        "Legislação"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329496-comissao-especial-pode-votar-hoje-relatorio-sobre-prevencao-a-calamidades-naturais",
+      "publishedAt": "2026-12-15T12:49:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T13:21:30.199Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "72ab4cd1d68ae902b8e80a69",
       "title": "Câmara pode votar propostas de combate à violência contra a mulher",
       "summary": "Estão em pauta na Câmara projetos sobre combate à violência contra a mulher, além de educação inclusiva e o Estatuto do Aprendiz, com sessão marcada para as 11 horas.",
@@ -172,6 +201,35 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T12:51:27.419Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "bb1876f37b63d450944c6033",
+      "title": "Safra nacional de grãos para 2027 deve somar 348,9 milhões de toneladas, com queda de 2%",
+      "summary": "O IBGE divulgou novo prognóstico indicando que a safra nacional de grãos (cereais, leguminosas e oleaginosas) para 2027 deve totalizar 348,9 milhões de toneladas. O número representa um declínio de 2% em relação à estimativa anterior, embora haja avanço de 0,6% ante o primeiro prognóstico.",
+      "repertoryTip": "Use este dado em redações sobre segurança alimentar, agronegócio e economia brasileira, citando o IBGE como fonte oficial de dados sobre produção agrícola e projeções de safra.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Agronegócio",
+        "Segurança Alimentar",
+        "IBGE",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49062-segundo-prognostico-indica-queda-de-2-na-safra-de-2027-totalizando-348-9-milhoes-de-toneladas.html",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T13:21:30.199Z",
+      "relevanceScore": 4
     },
     {
       "id": "6ccab48706de2b3f19d87cac",
@@ -1906,6 +1964,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "c8ada6a48edbcccee1465350",
+      "title": "Exposição 'Sopro Humano' em Manaus defende floresta e povos indígenas",
+      "summary": "Manaus recebe a exposição 'Sopro Humano', que aborda a defesa da floresta amazônica e dos povos indígenas. A mostra traz obras e narrativas que destacam a importância da preservação ambiental e dos direitos das comunidades tradicionais da região.",
+      "repertoryTip": "Use como repertório sobre direitos indígenas, meio ambiente e cultura amazônica em redações de ENEM e vestibulares, conectando arte, ativismo e preservação da biodiversidade.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Povos Indígenas",
+        "Direitos Humanos",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/sopro-humano-manaus-recebe-exposicao-sobre-defesa-da-floresta-e-de-povos-indigenas",
+      "publishedAt": "2026-12-14T18:55:25.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T13:21:30.199Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e3ce6a03d4bf72a561ad3385",
       "title": "Comissão debate violência vicária e proteção a mulheres e crianças",
       "summary": "Audiência pública será realizada no Senado Federal para debater a violência vicária e formas de proteger mulheres e crianças, com participação de representantes da sociedade.",
@@ -2329,6 +2416,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T07:21:33.133Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "9f93b53a9bc6f8ce17191202",
+      "title": "Professores e alunos na Argentina protestam contra cortes universitários de Milei",
+      "summary": "Na Argentina, professores e alunos reivindicam mais recursos para as universidades, afetadas pelos cortes do governo de Javier Milei. As instituições argentinas estão entre as mais prestigiadas da América Latina e enfrentam redução de orçamento e investimentos.",
+      "repertoryTip": "Cite em redações sobre educação pública, cortes orçamentários e crises na América Latina, comparando a situação argentina com debates sobre financiamento universitário no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Educação Pública",
+        "Argentina",
+        "Corte de Orçamento",
+        "Universidades"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ckedq47n3998o",
+      "publishedAt": "2026-12-14T17:47:26.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T13:21:30.199Z",
+      "relevanceScore": 4
     },
     {
       "id": "14e561d31de24b01cf66a8e3",
@@ -6066,122 +6182,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-12T17:30:15.459Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "7cc702f322671d9bdd070c7b",
-      "title": "Pessoas pretas e pardas são 35% da pós-graduação; brancos são maioria",
-      "summary": "Primeiro Censo da Pós-Graduação da Capes mostra que pretos e pardos somam 35% entre alunos e professores de mestrado e doutorado. Seis em cada dez alunos e sete em cada dez professores são brancos.",
-      "repertoryTip": "Cite como exemplo de desigualdade racial no acesso ao ensino superior e à carreira acadêmica brasileira, vinculando à política de cotas e à permanência de barreiras estruturais.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Desigualdade Racial",
-        "Pós-Graduação",
-        "Ensino Superior"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Educação",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
-      "publishedAt": "2026-12-11T22:04:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:09:34.244Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "d39391b4acb184f6aa916394",
-      "title": "PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
-      "summary": "O texto aprovado da PEC do ajuste fiscal inclui a permissão para doação de empresas a campanhas eleitorais, gerando debate entre parlamentares sobre financiamento de campanhas e democracia.",
-      "repertoryTip": "Explore na redação como repertório sobre financiamento de campanhas, influência do capital privado na política e desafios à democracia brasileira.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Financiamento de Campanhas",
-        "Democracia",
-        "PEC",
-        "Política"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
-      "publishedAt": "2026-12-11T22:02:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "bb7a56016ec9648636a82312",
-      "title": "Entrada da China na OMC remodela comércio global após 25 anos",
-      "summary": "A adesão da China à Organização Mundial do Comércio ainda impacta a economia global, mesmo 25 anos depois. A notícia debate se a medida foi um erro do Ocidente ou se os benefícios superaram os custos.",
-      "repertoryTip": "Use como exemplo de globalização e integração de economias emergentes no mercado mundial, discutindo interdependência econômica e relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "OMC",
-        "China",
-        "Comércio Global",
-        "Globalização"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "História"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/como-a-entrada-da-china-na-omc-mudou-o-com%C3%A9rcio-global/a-80206044?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-11T21:57:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T18:21:34.298Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "cae8b127ad77b212cfafe6ab",
-      "title": "USP concede doutorado honoris causa a Gilberto Gil",
-      "summary": "A Universidade de São Paulo concedeu o título de doutor honoris causa ao cantor Gilberto Gil. A homenagem ultrapassa a pessoa do artista e simboliza reparação racial e valorização da cultura popular brasileira.",
-      "repertoryTip": "Repertório cultural para redações sobre reparação racial, valorização da cultura popular e reconhecimento acadêmico de saberes tradicionais e populares.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Reparação Racial",
-        "Cultura Popular",
-        "USP",
-        "Doutorado Honoris Causa"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/noticias/gilberto-gil-concede-a-usp-a-honra-de-ser-um-de-seus-doutores/",
-      "publishedAt": "2026-12-11T21:29:53.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T08:21:33.172Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 121,
+      "checkedAt": "2026-12-15T13:21:08.630Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 120,
       "checkedAt": "2026-12-15T12:51:07.676Z",
@@ -6352,16 +6364,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 101,
-      "checkedAt": "2026-12-15T03:21:06.978Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T12:51:07.676Z"
+  "updatedAt": "2026-12-15T13:21:08.630Z"
 }
