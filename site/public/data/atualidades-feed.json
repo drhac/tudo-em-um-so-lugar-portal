@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "b0c5d26157163b2e889359cd",
+      "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo",
+      "summary": "Raoni Metuktire defendeu os territórios Kayapó ao longo da vida e se tornou símbolo mundial da preservação da Amazônia. Nasceu na década de 1930 em território hoje no Mato Grosso.",
+      "repertoryTip": "Use como repertório de liderança indígena, ativismo ambiental e defesa da Amazônia, conectando história, geografia e direitos humanos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Povos Indígenas",
+        "Preservação Ambiental",
+        "Liderança Indígena"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
+      "publishedAt": "2026-12-15T15:51:10.755Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T15:51:34.176Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a99976ded99010a293a56b0a",
+      "title": "CSP aprova aumento de penas para crime de resistência",
+      "summary": "A Comissão de Segurança Pública do Senado aprovou projeto que aumenta penas para quem resistir à execução de atos legais por agentes públicos, incluindo fuga, uso de veículos ou substâncias que alterem a capacidade psicomotora.",
+      "repertoryTip": "Use para debater segurança pública, direitos humanos, estado democrático de direito e limites da atuação policial em redações de Direito e Sociologia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Direitos Humanos",
+        "Legislação",
+        "Estado Democrático"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/csp-aprova-aumento-de-penas-para-crime-de-resistencia",
+      "publishedAt": "2026-12-15T15:35:40.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T15:51:34.176Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "064aaae0e3cffb96f8be5686",
+      "title": "Trump e Xi têm protagonismo no G20; trégua comercial está perto do fim",
+      "summary": "Donald Trump receberá Xi Jinping para negociações comerciais em jantar privado durante a cúpula do G20 na Flórida. O encontro é tratado como ponto alto da reunião global, embora assessores tenham minimizado expectativas de grandes avanços.",
+      "repertoryTip": "Cite como exemplo de geopolítica contemporânea e disputa comercial entre EUA e China, abordando protecionismo, multilateralismo e impactos na economia global na Redação ENEM ou vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Guerra Comercial",
+        "Relações Internacionais",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-e-xi-tem-protagonismo-no-g20-tregua-comercial-proxima-do-fim",
+      "publishedAt": "2026-12-15T15:28:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T15:51:34.176Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7d476ec765584bf9cde2f113",
       "title": "Onças-pintadas do Pantanal são mais sociáveis do que se imaginava, revela estudo",
       "summary": "Estudo no Pantanal norte constatou que onças-pintadas (Panthera onca), consideradas solitárias, costumam formar duplas e são mais sociáveis do que se imaginava. O Pantanal abriga a maior densidade da espécie.",
@@ -1122,6 +1208,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T15:21:53.443Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "e487ea45503adf7bfb72dbec",
+      "title": "Seminário sobre impactos de agrotóxicos em territórios indígenas fortalece vigilância",
+      "summary": "Seminário debateu os impactos de agrotóxicos em territórios indígenas e buscou fortalecer a vigilância sanitária e ambiental nessas regiões.",
+      "repertoryTip": "Cite para discutir direitos dos povos indígenas, justiça ambiental e conflitos entre agronegócio e preservação de terras tradicionais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Agrotóxicos",
+        "Direitos Humanos",
+        "Justiça Ambiental"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/seminario-sobre-impactos-de-agrotoxicos-em-territorios-indigenas-fortalece-vigilancia",
+      "publishedAt": "2026-12-15T02:38:53.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T15:51:34.176Z",
+      "relevanceScore": 4
     },
     {
       "id": "578979a73779802b6e8fd0f8",
@@ -6068,118 +6183,18 @@
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-13T02:21:36.202Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "cd39942d6cd768a15360b98d",
-      "title": "Roubo da Mona Lisa em 1911 tornou a obra a mais famosa do mundo",
-      "summary": "Em agosto de 1911, a Mona Lisa foi roubada do Museu do Louvre, em Paris, e ficou desaparecida por dois anos; o crime transformou o retrato de Leonardo da Vinci na obra-prima mais famosa da história.",
-      "repertoryTip": "Cite como marco histórico do patrimônio cultural e da relação entre crime, mídia e valorização da arte, relevante para Redação ENEM e provas de História e Arte.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Patrimônio Cultural",
-        "História da Arte",
-        "Roubo da Mona Lisa"
-      ],
-      "subjects": [
-        "História",
-        "Arte",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmd91p74nllyo",
-      "publishedAt": "2026-12-13T00:38:39.000Z",
-      "publishedDate": "2026-12-12",
-      "curatedAt": "2026-12-13T04:51:41.021Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "8f7e93c87ebdf06dfdd86599",
-      "title": "Palácio do Alvorada inaugura árvore e programação especial de Natal",
-      "summary": "A área de visitação do Palácio da Alvorada, em Brasília, recebeu pela primeira vez uma programação especial de Natal, gratuita e aberta ao público, com apresentações da Banda Pé do Cerrado e da Orquestra Ouro Preto.",
-      "repertoryTip": "Use como exemplo de patrimônio cultural brasileiro e abertura de espaços institucionais à população, conectando à discussão sobre cultura e cidadania na Redação ENEM.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Patrimônio Cultural",
-        "Cultura Brasileira",
-        "Palácio do Alvorada"
-      ],
-      "subjects": [
-        "História",
-        "Arte",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal",
-      "publishedAt": "2026-12-13T00:32:00.000Z",
-      "publishedDate": "2026-12-12",
-      "curatedAt": "2026-12-13T04:51:41.021Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "5b1326dcf86ae6174888520d",
-      "title": "Bélgica: premiê de ultradireita renuncia após impasse orçamentário",
-      "summary": "Bart De Wever renunciou ao cargo de primeiro-ministro da Bélgica após racha na coalizão sobre cortes de 10 bilhões de euros até 2029. Discussões sobre plano de austeridade desencadearam protestos e greves nacionais.",
-      "repertoryTip": "Use para ilustrar crises políticas na Europa, tensões entre ultradireita e democracia, e impactos de políticas de austeridade.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Europa",
-        "Ultradireita",
-        "Crise Política",
-        "Austeridade"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/b%C3%A9lgica-premi%C3%AA-de-ultradireita-renuncia-ap%C3%B3s-impasse-no-or%C3%A7amento/a-80210729?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-12T23:06:00.000Z",
-      "publishedDate": "2026-12-12",
-      "curatedAt": "2026-12-13T02:21:36.202Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "f34616c4dc5a4118951170a8",
-      "title": "Naná Silva vence Venus Williams em jogo de exibição",
-      "summary": "A tenista brasileira Naná Silva, de 16 anos, venceu Venus Williams por 2 sets a 0 (6/3 e 6/4) em jogo de exibição no Nubank Parque, em São Paulo.",
-      "repertoryTip": "Cite como exemplo de ascensão do esporte brasileiro e superação geracional em redações sobre incentivo ao esporte e oportunidades para jovens.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Tênis",
-        "Esporte",
-        "Juventude"
-      ],
-      "subjects": [
-        "Educação Física",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao",
-      "publishedAt": "2026-12-12T22:59:00.000Z",
-      "publishedDate": "2026-12-12",
-      "curatedAt": "2026-12-13T06:51:23.408Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 126,
+      "checkedAt": "2026-12-15T15:51:07.512Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 125,
       "checkedAt": "2026-12-15T15:21:07.865Z",
@@ -6350,16 +6365,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 106,
-      "checkedAt": "2026-12-15T05:51:10.329Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T15:21:07.865Z"
+  "updatedAt": "2026-12-15T15:51:07.512Z"
 }
