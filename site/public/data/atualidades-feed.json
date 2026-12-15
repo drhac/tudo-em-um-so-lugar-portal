@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "id": "4628e7e407073e623c6b34aa",
+      "title": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
+      "summary": "O Senado aprovou projeto que amplia a Lei da Reciprocidade Econômica, permitindo que o governo responda a tarifas com restrições a capitais, contratos públicos e concessões. O texto cria marco legal da política industrial, tecnológica, de inovação e comércio exterior e segue para sanção.",
+      "repertoryTip": "Use para debater geopolítica comercial, soberania nacional, protecionismo e relações internacionais, conectando economia global à política externa brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Comércio Exterior",
+        "Geopolítica",
+        "Reciprocidade Econômica",
+        "Política Industrial"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Economia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
+      "publishedAt": "2026-12-15T22:47:21.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T22:51:38.055Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "014bfacb6c3880166288a85e",
+      "title": "Senado aprova divulgação de imagens de crimes no comércio; texto volta à Câmara",
+      "summary": "O Senado aprovou projeto que permite a divulgação de imagens e áudios de flagrantes de crimes em estabelecimentos comerciais, alterando a Lei Geral de Proteção de Dados Pessoais (LGPD). O texto retorna à Câmara dos Deputados para nova análise.",
+      "repertoryTip": "Use para debater privacidade, proteção de dados e segurança pública, discutindo limites entre transparência e direitos individuais na era digital.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "LGPD",
+        "Privacidade",
+        "Segurança Pública",
+        "Legislação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara",
+      "publishedAt": "2026-12-15T22:37:17.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T22:51:38.055Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "dca73f551954a05b4eb980be",
+      "title": "A chuva não dá trégua: o medo que antecede o verão no Rio",
+      "summary": "Com o verão se aproximando e o solo encharcado, moradores do Rio de Janeiro vivem apreensão diante do risco de novos desastres ambientais, após episódios anteriores de perdas materiais.",
+      "repertoryTip": "Cite para abordar mudanças climáticas, eventos extremos, gestão de riscos urbanos e vulnerabilidade social em áreas de risco.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Chuvas",
+        "Desastres Ambientais",
+        "Mudanças Climáticas",
+        "Risco Urbano"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/a-chuva-nao-da-tregua-o-medo-que-antecede-o-verao-no-rio/",
+      "publishedAt": "2026-12-15T22:35:17.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T22:51:38.055Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1c30d5bb11abbafebb8d6b02",
+      "title": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
+      "summary": "Pesquisa do Insper revela que as favelas do Rio de Janeiro empobreceram durante o período considerado mais bem-sucedido das Unidades de Polícia Pacificadora (UPPs). A conclusão foi antecipada pelo historiador Ricardo Balestreri, coordenador do Núcleo de Urbanismo Social e Segurança Pública da instituição.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de segurança com efeitos sociais contraditórios, discutindo a relação entre ocupação policial e desenvolvimento territorial nas periferias urbanas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Favelas",
+        "Desigualdade Social",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps",
+      "publishedAt": "2026-12-15T22:33:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T22:51:38.055Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "56eae9eff6d90bab2a8e68d0",
       "title": "Comissão debate a regulamentação da reforma tributária",
       "summary": "A Comissão de Finanças e Tributação da Câmara realiza audiência pública para discutir a regulamentação da reforma tributária sobre o consumo. O secretário da Receita Federal foi convidado para debater o assunto.",
@@ -168,6 +284,35 @@
       "publishedAt": "2026-12-15T20:56:00.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T21:21:43.706Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8edb37b27db5c15e6fccdd3e",
+      "title": "UFPR lamenta a morte do cacique Raoni Metuktire, referência na defesa dos povos indígenas",
+      "summary": "A UFPR lamenta a morte do cacique Raoni Metuktire, uma das mais importantes lideranças indígenas e símbolo na defesa dos povos indígenas e do meio ambiente.",
+      "repertoryTip": "Cite como marco na luta indígena brasileira, conectando defesa ambiental, direitos dos povos originários e patrimônio cultural na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Direitos Humanos",
+        "Meio Ambiente",
+        "Liderança Indígena"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/ufpr-lamenta-a-morte-do-cacique-raoni-metuktire-referencia-na-defesa-dos-povos-indigenas/",
+      "publishedAt": "2026-12-15T20:43:53.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T22:51:38.055Z",
       "relevanceScore": 5
     },
     {
@@ -6054,148 +6199,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T05:21:24.124Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "0ed99b6338d975af3447e41c",
-      "title": "Trump sugere Ivanka como próxima embaixadora na ONU; filha recusa",
-      "summary": "O presidente dos EUA, Donald Trump, sugeriu que sua filha Ivanka Trump fosse a próxima embaixadora dos Estados Unidos nas Nações Unidas; ela recusou o convite.",
-      "repertoryTip": "Use para discutir nepotismo em cargos públicos, relações diplomáticas e o papel dos EUA na governança global.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Geopolítica",
-        "Organização das Nações Unidas",
-        "Relações Internacionais"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/trump-sugere-ivanka-como-proxima-embaixadora-na-onu.ghtml",
-      "publishedAt": "2026-12-14T04:06:53.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T04:21:24.263Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "fba41a27afb1c38c7da3a250",
-      "title": "Irã ataca centro de comunicações de drones dos EUA no Kuwait",
-      "summary": "A Guarda Revolucionária Islâmica do Irã atacou um centro de comunicações usado para guiar drones americanos na base aérea de Ali Al Salem, no Kuwait, segundo a agência estatal IRNA.",
-      "repertoryTip": "Utilize em redações sobre geopolítica do Oriente Médio, tensões internacionais e o uso de tecnologia militar em conflitos contemporâneos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Geopolítica",
-        "Conflito Irã-EUA",
-        "Tecnologia Militar"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/guarda-revolucionaria-islamica-do-ira-afirma-ter-atacado-o-centro-de-comunicacoes-de-drones-dos-eua-no-kuwait.ghtml",
-      "publishedAt": "2026-12-14T03:44:01.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T03:51:24.642Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "732602ce3c89f747049610aa",
-      "title": "Trump barra participação da África do Sul no G20 deste ano",
-      "summary": "Os Estados Unidos impediram a participação do presidente Cyril Ramaphosa e do governo sul-africano na cúpula do G20 em Miami, acusando o país de 'genocídio branco'.",
-      "repertoryTip": "Utilize para discutir geopolítica global, racismo institucional, relações internacionais e o papel dos blocos econômicos como o G20.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Geopolítica",
-        "Racismo",
-        "Relações Internacionais",
-        "G20"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml",
-      "publishedAt": "2026-12-14T03:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T03:21:15.621Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "c03c686d2bf196e892c562f2",
-      "title": "G20 começa com Brasil podendo liderar resistência à agenda de Trump",
-      "summary": "Líderes das principais economias se reúnem em Miami para cúpula do G20, em resort de Donald Trump. O encontro ocorre em meio a divisões globais e uma agenda imposta pelos Estados Unidos, com o Brasil podendo liderar resistência.",
-      "repertoryTip": "Cite como exemplo de geopolítica contemporânea, multilateralismo e disputa de influência entre blocos econômicos em Redação e Geografia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Geopolítica",
-        "Relações Internacionais",
-        "Estados Unidos"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml",
-      "publishedAt": "2026-12-14T03:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T04:51:23.826Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "2a17418643240a4ba98bfa0d",
-      "title": "Terremoto de magnitude 5,6 deixa 14 mortos na província de Gansu, na China",
-      "summary": "Tremor atingiu o condado de Huining, na cidade de Baiyin, noroeste da China, deixando pelo menos 14 mortos segundo a agência estatal Xinhua. Redes sismológicas registraram magnitudes entre 5,6 e 5,8.",
-      "repertoryTip": "Use como exemplo de desastre natural, vulnerabilidade socioambiental e gestão de riscos em provas de Geografia e Redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Terremoto",
-        "Desastre Natural",
-        "China",
-        "Gestão de Riscos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
-      "publishedAt": "2026-12-14T01:00:59.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-14T01:51:29.726Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 140,
+      "checkedAt": "2026-12-15T22:51:09.487Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 139,
       "checkedAt": "2026-12-15T22:21:05.506Z",
@@ -6366,16 +6381,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 120,
-      "checkedAt": "2026-12-15T12:51:07.676Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T22:21:05.506Z"
+  "updatedAt": "2026-12-15T22:51:09.487Z"
 }
