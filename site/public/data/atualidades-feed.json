@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "1d9a4a4670dc06f464140089",
+      "title": "São Paulo confirma primeira morte por mpox em 2026",
+      "summary": "O estado de São Paulo registrou a primeira morte por mpox em 2026. A vítima, um homem de 30 anos com histórico de viagem ao exterior, foi internada no Instituto de Infectologia Emílio Ribas em 24 de novembro e faleceu em 11 de dezembro, após confirmação laboratorial do vírus.",
+      "repertoryTip": "Cite como exemplo de vigilância epidemiológica e desafios da saúde pública frente a doenças emergentes e reemergentes no Brasil.",
+      "axis": "saude",
+      "secondaryAxes": [],
+      "topics": [
+        "Mpox",
+        "Saúde Pública",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
+      "publishedAt": "2026-12-15T11:40:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T11:51:48.245Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5b18cf6f36a764d6dd27c9ca",
+      "title": "Explosão deixa mais de 50 feridos em festa na Colômbia",
+      "summary": "Uma explosão tratada como atentado deixou mais de 50 feridos na praça principal de Inzá, província de Cauca, Colômbia, próximo à delegacia de polícia.",
+      "repertoryTip": "Cite para ilustrar instabilidade política, violência urbana e crises de segurança na América Latina.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Colômbia",
+        "Violência",
+        "América Latina",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/15/explosao-feridos-festa-povoado-colombia.ghtml",
+      "publishedAt": "2026-12-15T11:28:40.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T11:51:48.245Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "be6e83464df5e1de2ffa1566",
       "title": "Índia e EUA fecham acordo comercial com meta de US$ 500 bilhões até 2030",
       "summary": "Índia e Estados Unidos finalizaram acordo comercial provisório após tensões tarifárias, estabelecendo meta de dobrar o comércio bilateral anual para US$ 500 bilhões até 2030. O acordo foi anunciado durante cúpula do G20 na Flórida, com previsão de tarifa-base de 17% sobre produtos.",
@@ -563,6 +614,35 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T23:21:46.651Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "00a82581640ef45390eb0051",
+      "title": "Após morte de Raoni, imprensa mundial destaca impacto de sua luta",
+      "summary": "Veículos estrangeiros exaltam a trajetória do cacique Kayapó Raoni e seu combate de décadas em defesa dos povos indígenas e pela Amazônia.",
+      "repertoryTip": "Use como marco histórico e símbolo da luta ambiental e indígena, conectando ativismo local à repercussão internacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Direitos Humanos",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ap%C3%B3s-morte-de-raoni-imprensa-mundial-destaca-impacto-de-sua-luta/a-80225149?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T23:18:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T11:51:48.245Z",
+      "relevanceScore": 5
     },
     {
       "id": "0cb80cf9e05b9c766525950e",
@@ -6095,91 +6175,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T10:21:31.882Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "1b43e9c0fc5599518a539d18",
-      "title": "Debatedores na CDH: consumo de pornografia é problema de saúde pública",
-      "summary": "Pesquisas apontam que o consumo de pornografia começa cada vez mais precocemente, facilitado por plataformas digitais, com impactos individuais e sociais discutidos em audiência pública do Senado.",
-      "repertoryTip": "Use como exemplo de debate sobre saúde mental, infância e regulação de plataformas digitais em redações sobre tecnologia e sociedade.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Plataformas Digitais",
-        "Infância",
-        "Senado"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/debatedores-na-cdh-consumo-de-pornografia-e-problema-de-saude-publica",
-      "publishedAt": "2026-12-11T20:28:45.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T08:51:27.896Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "9e849ac0f8ab64edee981a46",
-      "title": "42 cursos de graduação da USP foram considerados excelentes no Enade",
-      "summary": "O Exame Nacional de Desempenho dos Estudantes avalia o rendimento dos estudantes concluintes dos cursos de graduação. Em sua primeira participação no Enade, a USP teve 42 dos 48 cursos avaliados em 2025 considerados excelentes.",
-      "repertoryTip": "Utilize como dado sobre qualidade do ensino superior brasileiro e avaliação institucional em redações sobre educação e meritocracia.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Enade",
-        "Avaliação",
-        "USP"
-      ],
-      "subjects": [
-        "Educação",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/institucional/42-dos-cursos-de-graduacao-da-usp-foram-considerados-excelentes-no-enade/",
-      "publishedAt": "2026-12-11T20:25:07.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T10:51:18.017Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "c9ce29416aa873ced768b2e6",
-      "title": "Boas práticas editoriais e os desafios da comunicação científica",
-      "summary": "Artigo de doutorando da FFLCH-USP aborda boas práticas editoriais e os desafios da comunicação e divulgação científica no contexto acadêmico brasileiro.",
-      "repertoryTip": "Use para defender a importância da divulgação científica acessível, combate à desinformação e o papel da universidade na formação crítica da sociedade.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Comunicação Científica",
-        "Desinformação",
-        "Educação Científica"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/artigos/boas-praticas-editoriais-e-os-desafios-da-comunicacao-e-divulgacao-cientifica/",
-      "publishedAt": "2026-12-11T20:23:01.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T15:51:51.811Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 118,
+      "checkedAt": "2026-12-15T11:51:20.901Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 117,
       "checkedAt": "2026-12-15T11:21:16.169Z",
@@ -6350,16 +6357,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 98,
-      "checkedAt": "2026-12-15T01:51:08.671Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T11:21:16.169Z"
+  "updatedAt": "2026-12-15T11:51:20.901Z"
 }
