@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "996bcfa84362fdf63b771dfa",
+      "title": "Brasil ganha plataforma para orientar restauração com espécies nativas",
+      "summary": "Foi lançada a plataforma gratuita 'O que plantar', que facilita a escolha de espécies nativas para projetos de restauração ecológica no Brasil. A iniciativa é da Associação Brasileira dos Produtores de Sementes e Mudas Nativas.",
+      "repertoryTip": "Use como exemplo de tecnologia e ciência aplicadas à recuperação de biomas e combate ao desmatamento, relevante para redações sobre meio ambiente e sustentabilidade.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Restauração Ecológica",
+        "Espécies Nativas",
+        "Biomas",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/brasil-ganha-plataforma-para-orientar-restauracao-com-especies-nativas/",
+      "publishedAt": "2026-12-15T18:51:11.464Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T18:51:26.922Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "903ee4c4b7894966461d2567",
+      "title": "Governo quer industrializar obras do Minha Casa, Minha Vida",
+      "summary": "O governo federal prepara nova etapa do Minha Casa, Minha Vida com foco em tecnologias e processos industrializados para construir mais moradias, reduzir custos e melhorar a qualidade das habitações. A proposta inclui novos materiais e métodos de construção que permitam produzir casas em maior escala.",
+      "repertoryTip": "Cite como exemplo de política pública de habitação e inovação tecnológica na construção civil para discutir direito à moradia e desenvolvimento socioeconômico na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Minha Casa Minha Vida",
+        "Habitação",
+        "Construção Industrializada",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-quer-industrializar-obras-do-minha-casa-minha-vida",
+      "publishedAt": "2026-12-15T18:32:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T18:51:26.922Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "dc25b356053f41255d9282b9",
+      "title": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
+      "summary": "A comissão externa da Câmara votou relatório que recomenda ampliar o financiamento, facilitar o diagnóstico e reduzir a interrupção do tratamento da tuberculose no Brasil.",
+      "repertoryTip": "Use como repertório sobre políticas de saúde pública, financiamento do SUS e doenças infecciosas, especialmente para discutir acesso à saúde e desigualdades regionais.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Tuberculose",
+        "SUS",
+        "Política de Saúde",
+        "Financiamento"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
+      "publishedAt": "2026-12-15T18:22:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T18:51:26.922Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7d5f372b983f25a4dcc53994",
       "title": "Fibra óptica avança por rios da Amazônia com desafios estruturais",
       "summary": "O Programa Norte Conectado já entregou seis infovias e instalou redes de banda larga em 40 municípios da Região Norte, com cabos de fibra óptica nos rios amazônicos.",
@@ -139,6 +226,36 @@
       "publishedAt": "2026-12-15T17:32:48.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T17:51:20.604Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "093e70337ed45ffef0160059",
+      "title": "AfD anuncia escritório para 'remigração' na Saxônia-Anhalt",
+      "summary": "O partido alemão AfD anunciou escritório para 'remigração', termo usado como eufemismo para deportação em massa de estrangeiros e descendentes. O alvo será 'imigração ilegal e descontrolada', segundo novo governador da ultradireita.",
+      "repertoryTip": "Cite como exemplo de ascensão de movimentos de extrema-direita e políticas anti-imigração na Europa, útil para redações sobre xenofobia, direitos humanos e geopolítica global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migração",
+        "Extrema-direita",
+        "Alemanha",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/afd-anuncia-escrit%C3%B3rio-para-remigra%C3%A7%C3%A3o-na-sax%C3%B4nia-anhalt/a-80232345?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-15T17:25:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T18:51:26.922Z",
       "relevanceScore": 4
     },
     {
@@ -6070,122 +6187,18 @@
       "publishedDate": "2026-12-13",
       "curatedAt": "2026-12-13T16:21:18.392Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "d9bdececb3f7257079efb17f",
-      "title": "Sérvia investiga possível sabotagem em explosões que devastaram cidade",
-      "summary": "Autoridades sérvias investigam causas de explosões em fábrica de explosivos perto de Belgrado que feriram mais de 1,7 mil pessoas. O número de mortos subiu para 13 e o governo decretou três dias de luto.",
-      "repertoryTip": "Cite em discussões sobre segurança industrial, desastres tecnológicos e gestão de riscos em áreas urbanas e industriais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Desastre Industrial",
-        "Segurança Pública",
-        "Sérvia",
-        "Investigação"
-      ],
-      "subjects": [
-        "Geografia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/s%C3%A9rvia-investiga-poss%C3%ADvel-sabotagem-em-explos%C3%B5es-que-devastaram-cidade/a-80212287?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-13T13:03:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T13:21:19.555Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "208a2983075507d425423d7f",
-      "title": "Inmetro alerta para escolha de brinquedos seguros no Natal",
-      "summary": "Brinquedos sem certificação ou inadequados à idade podem causar acidentes como intoxicação e engasgo. No Brasil, produtos para crianças de até 14 anos precisam ser registrados pelo Inmetro.",
-      "repertoryTip": "Cite como exemplo de proteção ao consumidor, regulação estatal e direitos da criança em redações sobre saúde pública e políticas de proteção social.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude"
-      ],
-      "topics": [
-        "segurança do consumidor",
-        "Inmetro",
-        "direitos da criança",
-        "brinquedos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-      "publishedAt": "2026-12-13T12:40:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T12:51:23.607Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "703cea761ddf66df144c4078",
-      "title": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
-      "summary": "De 2023 a 2026, o Fundo para o Desenvolvimento Tecnológico das Telecomunicações destinou R$ 1,43 bilhão a mais de 160 operações de financiamento em áreas como 5G, inteligência artificial, telemedicina e data centers.",
-      "repertoryTip": "Use como repertório de investimento público em ciência, tecnologia e inovação, conectando digitalização e desenvolvimento nacional.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Funttel",
-        "5G",
-        "inovação tecnológica",
-        "telecomunicações"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
-      "publishedAt": "2026-12-13T12:30:00.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T12:51:23.607Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "c3261990f80472f1b18f39e2",
-      "title": "Lula embarca para o G20 nos EUA e terá reuniões com Xi Jinping e sindicatos americanos",
-      "summary": "O presidente Luiz Inácio Lula da Silva embarca para Miami, nos Estados Unidos, para participar da cúpula do G20, marcada para segunda (14) e terça-feira (15). A previsão é que o presidente inicie a viagem às 10h30. Lula afirmou que terá reuniões com o presidente da China, Xi Jinping, e com representantes de sindicatos americanos durante a visita.",
-      "repertoryTip": "Cite como exemplo de diplomacia multilateral e inserção do Brasil em fóruns globais de governança econômica, abordando relações internacionais e geopolítica na redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "G20",
-        "Relações Internacionais",
-        "Geopolítica",
-        "Brasil e EUA"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml",
-      "publishedAt": "2026-12-13T12:10:16.000Z",
-      "publishedDate": "2026-12-13",
-      "curatedAt": "2026-12-13T12:21:28.293Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 132,
+      "checkedAt": "2026-12-15T18:51:07.591Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 131,
       "checkedAt": "2026-12-15T18:21:04.236Z",
@@ -6356,16 +6369,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 112,
-      "checkedAt": "2026-12-15T08:51:04.211Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T18:21:04.236Z"
+  "updatedAt": "2026-12-15T18:51:07.591Z"
 }
