@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "2de167804b6c6c12a794195a",
+      "title": "Inep divulga resultado final da Prova Nacional Docente de 2026",
+      "summary": "O Inep divulga o resultado final da PND 2026 para candidatos e secretarias de educação, exame que auxilia estados e municípios a selecionar professores para redes de ensino.",
+      "repertoryTip": "Cite em redações sobre valorização do magistério, qualidade da educação e políticas públicas para formação de professores no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação",
+        "Prova Nacional Docente",
+        "Formação de Professores",
+        "Inep"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
+      "publishedAt": "2026-12-15T14:04:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T14:21:28.559Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "32b6acc511cc981daf8c955b",
+      "title": "Governo apresenta ao Congresso pautas prioritárias: IA e misoginia como racismo",
+      "summary": "O Executivo destacou ao Congresso a regulamentação da inteligência artificial e a equiparação da misoginia ao crime de racismo como pautas prioritárias antes do recesso parlamentar.",
+      "repertoryTip": "Útil para redações sobre tecnologia, direitos humanos e igualdade de gênero, conectando legislação e combate à discriminação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Misoginia",
+        "Racismo",
+        "Legislação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329538-governo-apresenta-ao-congresso-pautas-prioritarias-para-serem-votadas-antes-do-recesso-parlamentar",
+      "publishedAt": "2026-12-15T14:02:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T14:21:28.559Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "c86508ae44ef8c3da5291cec",
+      "title": "Lei denomina trecho da BR-116 de Rodovia Raul Anselmo Randon",
+      "summary": "Lei 15.585/2026 denomina trecho da BR-116 entre Caxias do Sul (RS) e divisa com Santa Catarina como Rodovia Raul Anselmo Randon, homenageando o empresário.",
+      "repertoryTip": "Exemplo limitado de homenagem legislativa; pode ser citado em redações sobre patrimônio cultural e infraestrutura, com menor relevância.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Legislação",
+        "Infraestrutura",
+        "Homenagem",
+        "BR-116"
+      ],
+      "subjects": [
+        "História",
+        "Geografia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-da-nome-de-raul-randon-a-trecho-da-br-116",
+      "publishedAt": "2026-12-15T13:43:26.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T14:21:28.559Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "daef0b17e3a7e75f843c456e",
       "title": "Estudo analisa impactos do El Niño em sistemas elétricos da América Latina",
       "summary": "Pesquisa da Wärtsilä Energy examina os efeitos dos fenômenos El Niño e La Niña sobre os sistemas elétricos da região e propõe caminhos para fortalecer a resiliência diante de condições climáticas adversas.",
@@ -286,6 +369,35 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T13:21:30.199Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "71f7faae0938e5731956fabc",
+      "title": "IBGE prevê safra de 348,9 milhões de toneladas para 2027, queda de 2,0% frente a 2026",
+      "summary": "O segundo prognóstico do IBGE para a produção nacional de grãos em 2027 indica safra de 348,9 milhões de toneladas, declínio de 2,0% em relação a 2026, ou 7,0 milhões de toneladas a menos.",
+      "repertoryTip": "Use como dado concreto de geografia e economia para discutir agronegócio, segurança alimentar e variabilidade climática na produção brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Agronegócio",
+        "Segurança Alimentar",
+        "IBGE",
+        "Produção de Grãos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T14:21:28.559Z",
+      "relevanceScore": 5
     },
     {
       "id": "6ccab48706de2b3f19d87cac",
@@ -6069,123 +6181,18 @@
       "publishedDate": "2026-12-12",
       "curatedAt": "2026-12-13T14:51:33.684Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "7d476ec765584bf9cde2f113",
-      "title": "Onças-pintadas do Pantanal são mais sociáveis do que se imaginava",
-      "summary": "Estudo no Pantanal norte constatou que onças-pintadas (Panthera onca), tradicionalmente consideradas solitárias, costumam formar duplas e são mais sociáveis do que se imaginava, ampliando o conhecimento sobre a espécie.",
-      "repertoryTip": "Use como exemplo de pesquisa científica sobre biodiversidade brasileira e conservação de biomas, especialmente o Pantanal, maior área úmida do mundo.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Onça-pintada",
-        "Pantanal",
-        "Biodiversidade",
-        "Conservação"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/oncas-pintadas-do-pantanal-sao-mais-sociaveis-do-que-se-imaginava-revela-estudo/",
-      "publishedAt": "2026-12-12T17:29:51.625Z",
-      "publishedDate": "2026-12-12",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3438b19dc58d6d8ccc160adf",
-      "title": "Saúde inaugura base em Recife para agilizar resposta a emergências",
-      "summary": "O Ministério da Saúde inaugurou uma base da Força Nacional do SUS no Recife para reforçar a resposta da rede pública às consequências do aumento de eventos climáticos extremos no Nordeste. A unidade integra um conjunto de nove bases no país, com investimento de R$ 31,5 milhões, e aumenta em 20 vezes a capacidade de resposta imediata.",
-      "repertoryTip": "Cite como exemplo de política pública de adaptação climática e fortalecimento do SUS diante de desastres ambientais, conectando saúde pública e gestão de riscos.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "SUS",
-        "Eventos Climáticos Extremos",
-        "Nordeste",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias",
-      "publishedAt": "2026-12-12T17:09:00.000Z",
-      "publishedDate": "2026-12-12",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "a0949f2c37c3e4c16822cc32",
-      "title": "Milhares protestam na Alemanha após vitória da extrema direita",
-      "summary": "Milhares de pessoas protestaram em toda a Alemanha após a eleição do primeiro governador de um partido de extrema-direita desde a era nazista. Ulrich Siegmund, da AfD, venceu o segundo turno na Saxônia-Anhalt.",
-      "repertoryTip": "Use como exemplo de ascensão de movimentos de extrema direita na Europa, conectando geopolítica, democracia e memória histórica do nazismo.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Extrema Direita",
-        "Alemanha",
-        "Democracia",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/12/milhares-protestam-na-alemanha-apos-vitoria-da-extrema-direita-em-eleicao-estadual.ghtml",
-      "publishedAt": "2026-12-12T17:00:31.000Z",
-      "publishedDate": "2026-12-12",
-      "curatedAt": "2026-12-12T17:30:15.459Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "287837d5361358e999110f45",
-      "title": "Morreu de quê?: morte desperta curiosidade nas redes e incomoda familiares",
-      "summary": "A DW Brasil analisa a curiosidade gerada por publicações sobre falecimentos nas redes sociais, que pode incomodar parentes, e traz orientações de especialistas sobre como lidar com posts sobre morte.",
-      "repertoryTip": "Use para debater luto digital, ética nas redes sociais, privacidade e o impacto das tecnologias nas relações humanas e no processo de enfrentamento da morte.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Redes Sociais",
-        "Luto Digital",
-        "Ética",
-        "Tecnologia"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/morreu-de-qu%C3%AA-por-que-a-morte-desperta-curiosidade-nas-redes/a-80159910?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-12T13:23:00.000Z",
-      "publishedDate": "2026-12-12",
-      "curatedAt": "2026-12-14T05:21:24.124Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 123,
+      "checkedAt": "2026-12-15T14:21:08.626Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 122,
       "checkedAt": "2026-12-15T13:51:16.293Z",
@@ -6356,16 +6363,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 103,
-      "checkedAt": "2026-12-15T04:21:05.135Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T13:51:16.293Z"
+  "updatedAt": "2026-12-15T14:21:08.626Z"
 }
