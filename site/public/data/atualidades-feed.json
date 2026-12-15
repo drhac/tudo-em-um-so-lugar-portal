@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "0970db83fa37055e24b8d36a",
+      "title": "Sargento trans conquista na Justiça direito de voltar à Marinha após 14 anos",
+      "summary": "Bruna Benevides foi afastada das funções por ser considerada incapaz para o serviço ativo devido à sua identidade de gênero. Após batalha judicial, obteve o direito de retornar, abrindo caminho para outros militares trans.",
+      "repertoryTip": "Use como exemplo de luta por direitos LGBTQIA+, igualdade no serviço público e combate à discriminação por identidade de gênero.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos LGBTQIA+",
+        "Identidade de Gênero",
+        "Forças Armadas",
+        "Justiça"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "História"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwdr174g53gro",
+      "publishedAt": "2026-12-15T10:30:13.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T10:51:45.663Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b5e7a64dd1bdcc36409d3ae9",
+      "title": "Líderes do G20 alertam para catástrofe iminente relacionada à IA",
+      "summary": "Premiês e presidentes do G20 alertam que o mundo pode estar a semanas de um incidente perigoso com inteligência artificial. Lula classifica a desregulamentação como receita para a catástrofe e Merz compara o cenário de risco ao ataque a Pearl Harbor.",
+      "repertoryTip": "Use como repertório sobre regulação tecnológica, riscos da IA e governança global em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "G20",
+        "Regulação Tecnológica",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Geografia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/l%C3%ADderes-do-g20-alertam-para-cat%C3%A1strofe-iminente-relacionada-%C3%A0-ia/a-80227758?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-15T10:24:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T10:51:45.663Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5f0dfb161792058f18e2b58e",
       "title": "Exportações de diesel russo disparam com ajuda do Brasil",
       "summary": "O Brasil está entre os principais compradores de diesel russo; as importações brasileiras somaram R$ 1,9 bilhão em novembro, apesar dos ataques ucranianos a refinarias.",
@@ -111,6 +168,62 @@
       "publishedAt": "2026-12-15T08:34:17.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T08:51:22.568Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a964d0022b37d376eceaa121",
+      "title": "Cursos de saúde e tecnologia disparam e engenharias e licenciaturas recuam em 10 anos",
+      "summary": "Levantamento mostra que, entre 2015 e 2025, cursos de saúde e tecnologia ganharam matrículas enquanto Engenharia Civil caiu de 358.625 para 163.245 estudantes, saindo do TOP 10. Enfermagem, Sistemas de Informação, Psicologia e Medicina ultrapassaram a engenharia no período.",
+      "repertoryTip": "Cite como exemplo de transformação do ensino superior brasileiro e das novas demandas do mercado de trabalho, conectando com temas de tecnologia, saúde e escolha profissional na redação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Mercado de Trabalho",
+        "Tecnologia",
+        "Saúde"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/15/danca-das-cadeiras-nas-faculdades-em-10-anos-cursos-de-saude-e-de-tecnologia-disparam-e-massacram-engenharias-e-licenciaturas.ghtml",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T10:51:45.663Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "97e9f966b7f98fe1a0546c13",
+      "title": "Gestão de Nunes fechou mais de R$ 34 milhões com investigados por desvios na Cultura de SP",
+      "summary": "Contratos para shows na cidade de São Paulo teriam valores inflados, segundo apuração do Ministério Público, que investiga desvio de dinheiro público na área da Cultura.",
+      "repertoryTip": "Cite como exemplo de corrupção na gestão pública e desvio de recursos culturais, útil para redações sobre ética, transparência e controle social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Corrupção",
+        "Gestão Pública",
+        "Cultura",
+        "Desvio de Recursos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "História"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/gestao-de-ricardo-nunes-fechou-mais-de-r-34-milhoes-com-investigados-por-desvios-na-cultura-de-sp/",
+      "publishedAt": "2026-12-15T07:00:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T10:51:45.663Z",
       "relevanceScore": 4
     },
     {
@@ -6066,121 +6179,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:21:36.202Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "9b0f90d9b4cbb265b34dca7a",
-      "title": "Senado aprova 14 concessões para emissoras de rádio comunitárias",
-      "summary": "A Comissão de Ciência e Tecnologia do Senado aprovou 14 projetos de decreto legislativo que tratam de concessão, permissão e autorização para o funcionamento de emissoras de rádio em seis estados. Dos 14 projetos, 11 são de rádios comunitárias.",
-      "repertoryTip": "Use como exemplo de comunicação popular, democratização da informação e papel das rádios comunitárias na inclusão social e cultural.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Rádios Comunitárias",
-        "Comunicação",
-        "Concessões Públicas",
-        "Cultura"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/cct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio",
-      "publishedAt": "2026-12-11T20:18:43.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T09:21:31.567Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "3f68af23045c3cf019a98f42",
-      "title": "Senado aprova regulamentação de serviços de streaming com taxa de 3% e cota nacional",
-      "summary": "O Senado aprovou a regulamentação dos serviços de streaming no Brasil. As empresas deverão pagar 3% do faturamento anual para financiar a indústria cinematográfica nacional e reservar 10% do catálogo para produções nacionais, sendo metade para produtoras independentes.",
-      "repertoryTip": "Cite como exemplo de política pública de fomento à cultura nacional e proteção da indústria audiovisual frente às plataformas globais, útil para redações sobre cultura, soberania cultural e economia criativa.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Regulação de Streaming",
-        "Cultura Nacional",
-        "Indústria Cinematográfica"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-regras-para-servicos-de-streaming",
-      "publishedAt": "2026-12-11T20:15:27.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T09:51:23.245Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f0c01f1f35b33fa07cd691aa",
-      "title": "UEM forma técnicos em irrigação para fortalecer produção agrícola",
-      "summary": "Formação aborda diferentes sistemas de irrigação e prepara estudantes para ampliar a produtividade no campo. O curso técnico visa fortalecer a produção agrícola na região.",
-      "repertoryTip": "Cite como exemplo de educação técnica profissionalizante e tecnologia aplicada à agricultura no contexto do Paraná.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Educação Técnica",
-        "Irrigação",
-        "Agricultura",
-        "UEM"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "UEM Notícias",
-      "sourceDomain": "noticias.uem.br",
-      "sourceUrl": "https://noticias.uem.br/uem-forma-tecnicos-em-irrigacao-para-fortalecer-producao-agricola",
-      "publishedAt": "2026-12-11T20:10:31.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:21:36.202Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "3c76a62064cbd49cb14ff8eb",
-      "title": "TV Brasil vence prêmio FEAC com reportagem sobre violência de gênero",
-      "summary": "Programa Caminhos da Reportagem venceu o 26º Prêmio FEAC de Jornalismo na categoria Honorário Nacional, destacando matérias sobre violência de gênero em todo o país.",
-      "repertoryTip": "Aplique em redações sobre direitos das mulheres, violência de gênero e papel da mídia pública na denúncia e conscientização social.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Violência de Gênero",
-        "Direitos Humanos",
-        "Jornalismo"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo",
-      "publishedAt": "2026-12-11T20:08:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-12T17:09:34.244Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 116,
+      "checkedAt": "2026-12-15T10:51:16.853Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 115,
       "checkedAt": "2026-12-15T10:21:19.329Z",
@@ -6351,16 +6361,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 96,
-      "checkedAt": "2026-12-15T00:51:09.353Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T10:21:19.329Z"
+  "updatedAt": "2026-12-15T10:51:16.853Z"
 }
