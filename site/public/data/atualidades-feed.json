@@ -845,6 +845,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "f091ed2ce4fb569389da15e7",
+      "title": "Jornada de trabalho passa de 44 para 42 horas semanais com EC 141",
+      "summary": "A jornada máxima de trabalho no país passa de 44 para 42 horas semanais a partir de 16 de dezembro de 2026, com dois dias de descanso remunerado e sem redução salarial. A mudança é a primeira etapa da escala 5x2 prevista na Emenda Constitucional 141, que reduzirá o limite para 40 horas em dezembro de 2027.",
+      "repertoryTip": "Cite como exemplo de avanço na legislação trabalhista e valorização do descanso na Redação ENEM, UFPR, UEL ou UEM, conectando ao debate sobre qualidade de vida e direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Emenda Constitucional 141",
+        "Jornada de Trabalho"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira",
+      "publishedAt": "2026-12-14T20:51:13.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T09:21:37.821Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0c6ba3933cae30b00217af88",
       "title": "Organizações e lideranças indígenas lamentam morte do cacique Raoni",
       "summary": "Organizações e lideranças indígenas lamentaram a morte do cacique Raoni Metyktire nesta segunda-feira (14). Ele é reverenciado como exemplo para quem luta pelos direitos dos povos tradicionais. Muitos usaram o termo \"ancestralizar\" no lugar de \"morte\", indicando que o legado e a memória continuam.",
@@ -6149,35 +6176,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:51:30.070Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "07e9c64a87bb57828bed7db5",
-      "title": "UFPR recebe 287 novas vagas para docentes e técnicos administrativos",
-      "summary": "A UFPR recebeu 287 novas vagas, sendo 42 para docentes e 245 para técnicos administrativos em educação. As vagas serão distribuídas conforme as necessidades da instituição.",
-      "repertoryTip": "Use para discutir a expansão do ensino superior público, a valorização do servidor e o papel das universidades estaduais na formação de profissionais.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Ensino Superior Público",
-        "Concurso Público",
-        "Valorização do Servidor"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/ufpr-recebe-287-novas-vagas-para-docentes-e-tecnicos-administrativos-em-educacao/",
-      "publishedAt": "2026-12-11T19:47:46.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T15:51:51.811Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 113,
+      "checkedAt": "2026-12-15T09:21:15.291Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 112,
       "checkedAt": "2026-12-15T08:51:04.211Z",
@@ -6348,16 +6358,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 93,
-      "checkedAt": "2026-12-14T23:21:10.041Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T08:51:04.211Z"
+  "updatedAt": "2026-12-15T09:21:15.291Z"
 }
