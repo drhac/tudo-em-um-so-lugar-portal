@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "be6e83464df5e1de2ffa1566",
+      "title": "Índia e EUA fecham acordo comercial com meta de US$ 500 bilhões até 2030",
+      "summary": "Índia e Estados Unidos finalizaram acordo comercial provisório após tensões tarifárias, estabelecendo meta de dobrar o comércio bilateral anual para US$ 500 bilhões até 2030. O acordo foi anunciado durante cúpula do G20 na Flórida, com previsão de tarifa-base de 17% sobre produtos.",
+      "repertoryTip": "Cite como exemplo de geopolítica econômica contemporânea e relações internacionais entre potências emergentes e desenvolvidas, útil para argumentar sobre globalização e comércio exterior.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Comércio Internacional",
+        "Geopolítica",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml",
+      "publishedAt": "2026-12-15T11:11:18.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-15T11:21:45.715Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0970db83fa37055e24b8d36a",
       "title": "Sargento trans conquista na Justiça direito de voltar à Marinha após 14 anos",
       "summary": "Bruna Benevides foi afastada das funções por ser considerada incapaz para o serviço ativo devido à sua identidade de gênero. Após batalha judicial, obteve o direito de retornar, abrindo caminho para outros militares trans.",
@@ -6150,38 +6177,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T15:51:51.811Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "0de5581b81b3eff41e2ed7ad",
-      "title": "Grilagem de terras avança com devastação do Cerrado no Matopiba",
-      "summary": "Pesquisa identificou quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região Matopiba. O avanço da grilagem está associado à devastação do Cerrado.",
-      "repertoryTip": "Use para discutir conflitos fundiários, proteção de biomas e impactos socioambientais do agronegócio no Brasil.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Cerrado",
-        "Desmatamento",
-        "Grilagem de Terras",
-        "Matopiba"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/noticias/grilagem-de-terras-avanca-junto-com-a-devastacao-do-cerrado-no-matopiba/",
-      "publishedAt": "2026-12-11T20:19:21.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:21:36.202Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 117,
+      "checkedAt": "2026-12-15T11:21:16.169Z",
+      "sourcesChecked": 29,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 116,
       "checkedAt": "2026-12-15T10:51:16.853Z",
@@ -6352,16 +6359,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 97,
-      "checkedAt": "2026-12-15T01:21:08.714Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T10:51:16.853Z"
+  "updatedAt": "2026-12-15T11:21:16.169Z"
 }
