@@ -593,6 +593,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "b84fccdefcfaca3e809a8f09",
+      "title": "Macron lamenta morte do cacique Raoni; Lula decreta luto de três dias",
+      "summary": "O presidente francês lamentou a morte do líder Kayapó Raoni e prometeu continuar a luta pelos povos indígenas e pelo planeta. Lula decretou luto oficial.",
+      "repertoryTip": "Exemplo de liderança indígena internacional, defesa ambiental e relações diplomáticas Brasil-França sobre pauta socioambiental.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Meio Ambiente",
+        "Relações Internacionais",
+        "Liderança Indígena"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-tr%C3%AAs-dias/a-80224855?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T21:25:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T06:21:37.913Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "dfb649a337d5ff55abbfd9c6",
       "title": "Criação do Dia Nacional da Limpeza, em 20 de setembro, vai à Câmara",
       "summary": "Projeto de lei aprovado pela Comissão de Meio Ambiente do Senado prevê conscientização sobre preservação ambiental, descarte correto de resíduos e valorização de profissionais de limpeza urbana.",
@@ -6148,38 +6177,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-14T05:51:24.915Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "cd4007add6c184e2f87bb0f8",
-      "title": "Pesca artesanal na Baía de Guanabara ganha reforço com formatura de aprendizes em carpintaria naval",
-      "summary": "26 participantes de sete municípios da Bacia Hidrográfica da Baía de Guanabara se formam em carpintaria naval no Hangar Náutico da UFRJ, na Ilha do Fundão. A iniciativa fortalece a pesca artesanal local.",
-      "repertoryTip": "Use para falar sobre economia solidária, preservação de modos de vida tradicionais e recuperação ambiental de biomas costeiros como a Baía de Guanabara.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Pesca Artesanal",
-        "Baía de Guanabara",
-        "Economia Solidária",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/pesca-artesanal-na-baia-de-guanabara-ganha-reforco-com-formatura-de-aprendizes-em-carpintaria-naval/",
-      "publishedAt": "2026-12-11T18:59:36.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T05:51:30.435Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 107,
+      "checkedAt": "2026-12-15T06:21:13.161Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 106,
       "checkedAt": "2026-12-15T05:51:10.329Z",
@@ -6350,16 +6359,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 87,
-      "checkedAt": "2026-12-14T20:21:12.759Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T05:51:10.329Z"
+  "updatedAt": "2026-12-15T06:21:13.161Z"
 }
