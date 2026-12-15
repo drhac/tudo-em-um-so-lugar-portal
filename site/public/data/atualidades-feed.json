@@ -510,6 +510,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "030ea15abeb81d9ca0de33bf",
+      "title": "Coleções particulares usam sagrado para justificar guarda de animais silvestres",
+      "summary": "Reportagem investiga como coleções particulares encontram no sagrado justificativa para práticas de guarda e exploração de imagens de animais silvestres.",
+      "repertoryTip": "Use em redações sobre meio ambiente, proteção da fauna, crenças e tráfico de animais silvestres.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Fauna Silvestre",
+        "Meio Ambiente",
+        "Tráfico de Animais",
+        "Crenças"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/dura-lex-sed-lex-pero-no-mucho/",
+      "publishedAt": "2026-12-14T21:31:17.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T04:21:38.235Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f6295b9fc2509b6f529d009f",
       "title": "Senado celebra os 50 anos da Universidade Estadual Paulista",
       "summary": "O Senado realizou sessão especial para comemorar os 50 anos da Unesp, instituição com mais de 130 cursos de graduação e 140 programas de pós-graduação, reconhecida em rankings internacionais de ensino superior.",
@@ -1963,6 +1991,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "edce7ce08fbccba87bedbdf5",
+      "title": "Livro da Fiocruz discute trabalho em saúde, pandemia e (re)existências",
+      "summary": "Obra da Editora Fiocruz analisa tensões do trabalho na saúde expostas pela Covid-19: precarização, desigualdades e sofrimento, além de experiências de cuidado e solidariedade.",
+      "repertoryTip": "Útil para discutir condições de trabalho, SUS, saúde mental e impactos da pandemia em redações de ENEM e vestibulares.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Trabalho em Saúde",
+        "Pandemia de Covid-19",
+        "Precarização",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Saúde",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/novo-livro-da-editora-fiocruz-discute-trabalho-em-saude-pandemia-e-reexistencias",
+      "publishedAt": "2026-12-14T13:58:06.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T04:21:38.235Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "598b7be007a3d508b6cbbc38",
       "title": "Qual era a real aparência de Jesus, segundo historiadores",
       "summary": "Historiadores explicam que a dificuldade para determinar a aparência física de Jesus decorre da ausência de descrições físicas na Bíblia. A matéria aborda a base histórica e cultural das representações cristãs ao longo do tempo.",
@@ -2832,6 +2889,34 @@
       "publishedAt": "2026-12-14T08:04:40.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T08:21:20.394Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ebef0d04e0fb8b165944d4ae",
+      "title": "Na véspera do fim da escala 6×1, ministros julgam como transição vai acontecer",
+      "summary": "Ministros discutem a transição para o fim da escala de trabalho 6×1, enquanto Congresso vota Orçamento de 2027 e Senado ouve envolvidos no caso Banco Master.",
+      "repertoryTip": "Use em redações sobre direitos trabalhistas, jornada de trabalho, escala 6×1 e relações de trabalho no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Escala 6×1",
+        "Direitos Trabalhistas",
+        "Jornada de Trabalho",
+        "Congresso Nacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/nota/agenda-na-vespera-do-fim-da-escala-6x1-ministros-julgam-como-transicao-vai-acontecer/",
+      "publishedAt": "2026-12-14T07:00:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T04:21:38.235Z",
       "relevanceScore": 5
     },
     {
@@ -6092,95 +6177,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T03:51:34.625Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "a7d46a3493fb45c896aafa87",
-      "title": "Comissão debate produção de ingredientes derivados de algas marinhas e oportunidades para a indústria",
-      "summary": "A Comissão de Desenvolvimento Econômico da Câmara dos Deputados realiza audiência pública para discutir a inovação na produção de ingredientes derivados de algas marinhas e as oportunidades para a indústria brasileira. O debate busca explorar o potencial econômico e sustentável desse setor emergente. A iniciativa visa estimular a bioeconomia e a geração de empregos através de recursos marinhos.",
-      "repertoryTip": "Apresente como repertório sobre bioeconomia, inovação tecnológica e desenvolvimento sustentável, ligando meio ambiente e geração de renda no contexto da indústria nacional.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Bioeconomia",
-        "Indústria",
-        "Sustentabilidade",
-        "Recursos Marinhos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Economia"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328225-comissao-debate-producao-de-ingredientes-derivados-de-algas-marinhas-e-oportunidades-para-a-industria",
-      "publishedAt": "2026-12-11T18:53:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:51:34.625Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d2e43c5824de0e18e36c90a9",
-      "title": "Mineração divide lideranças indígenas e setor produtivo em audiência",
-      "summary": "O Grupo de Trabalho sobre a Regulamentação da Mineração em Terras Indígenas debateu critérios e desafios para a consulta prévia às comunidades indígenas antes de eventual autorização de empreendimentos minerários. Representantes do setor produtivo defenderam regras e prazos claros para garantir segurança jurídica a investimentos.",
-      "repertoryTip": "Use para discutir o conflito entre desenvolvimento econômico e direitos dos povos originários, garantidos pela Constituição Federal, em redações sobre meio ambiente e direitos humanos.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "ambiental"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Mineração",
-        "Direitos Humanos",
-        "Consulta Prévia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Geografia"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mineracao-divide-liderancas-indigenas-e-setor-produtivo-em-audiencia",
-      "publishedAt": "2026-12-11T18:52:39.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T10:51:18.017Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "29cbcd2f56a3845f88c869d5",
-      "title": "Comissão aprova projeto que garante atendimento direto e gratuito ao consumidor",
-      "summary": "A Comissão de Defesa do Consumidor da Câmara aprovou projeto que garante atendimento direto e gratuito ao consumidor. A proposta continua em análise na Câmara dos Deputados.",
-      "repertoryTip": "Cite em redações sobre direitos do consumidor, proteção ao cidadão, relações de consumo e cidadania no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos do Consumidor",
-        "Cidadania",
-        "Proteção ao Consumidor",
-        "Câmara dos Deputados"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328742-comissao-aprova-projeto-que-garante-atendimento-direto-e-gratuito-ao-consumidor",
-      "publishedAt": "2026-12-11T18:51:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:21:46.513Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 103,
+      "checkedAt": "2026-12-15T04:21:05.135Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 102,
       "checkedAt": "2026-12-15T03:51:17.241Z",
@@ -6351,16 +6359,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 83,
-      "checkedAt": "2026-12-14T18:21:17.282Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T03:51:17.241Z"
+  "updatedAt": "2026-12-15T04:21:05.135Z"
 }
