@@ -706,6 +706,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "6932842663d1499685230882",
+      "title": "Congresso pode votar leis orçamentárias na quinta-feira",
+      "summary": "O Congresso Nacional pode votar o Projeto de Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA) de 2026 na quinta-feira (17).",
+      "repertoryTip": "Cite em redações sobre gestão fiscal pública, orçamento do Estado e prioridades de investimento em áreas sociais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "LDO",
+        "LOA",
+        "Congresso Nacional"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-pode-votar-leis-orcamentarias-na-quinta-feira",
+      "publishedAt": "2026-12-14T21:13:40.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T08:21:29.454Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "e35488d95dbfa8733f6c0cfc",
       "title": "Trabalhador fica com apenas 15% do valor da indústria de superchips de IA",
       "summary": "De cada R$ 100 gerados pela cadeia de produção dos superchips de inteligência artificial, pouco menos de R$ 15 ficam com os trabalhadores, enquanto R$ 68 viram lucro da principal fabricante dos aceleradores de IA. Impostos consomem 12,4% do valor gerado e 5,4% vão para fornecedores de suprimentos, memórias, armazenamento, montagem e testes.",
@@ -6147,38 +6175,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T12:21:28.293Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "81b92c558f86eb26ed4b0152",
-      "title": "PEC do ajuste fiscal cria regras mais rígidas para acesso ao BPC",
-      "summary": "A Câmara dos Deputados aprovou proposta que estabelece regras mais rígidas para acesso ao Benefício de Prestação Continuada por idosos e pessoas com deficiência. A PEC será promulgada.",
-      "repertoryTip": "Cite em redações sobre desigualdade social, proteção a grupos vulneráveis e papel do Estado na garantia de renda mínima.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "BPC",
-        "Direitos Humanos",
-        "Ajuste Fiscal",
-        "Pessoas com Deficiência"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Filosofia"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia",
-      "publishedAt": "2026-12-11T19:45:00.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T02:21:36.202Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 111,
+      "checkedAt": "2026-12-15T08:21:10.723Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 110,
       "checkedAt": "2026-12-15T07:49:38.801Z",
@@ -6349,16 +6357,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 91,
-      "checkedAt": "2026-12-14T22:21:06.519Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T07:49:38.801Z"
+  "updatedAt": "2026-12-15T08:21:10.723Z"
 }
