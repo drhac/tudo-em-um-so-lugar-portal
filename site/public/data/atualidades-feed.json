@@ -1544,6 +1544,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "b14f3cbfe2738c6acdeb96af",
+      "title": "Nigéria é 2º país com mais mortes em conflitos no mundo",
+      "summary": "A Nigéria registra média de 40 mortes por dia em conflitos, perdendo apenas para a Ucrânia. A violência envolve grupos jihadistas, criminosos armados e confrontos comunitários.",
+      "repertoryTip": "Útil para abordar geopolítica africana, conflitos armados e crises humanitárias em redações de relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflitos Armados",
+        "África",
+        "Terrorismo",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/nig%C3%A9ria-em-2%C2%BA-lugar-na-lista-de-pa%C3%ADses-com-mais-mortes-em-conflitos/a-80222510?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-14T17:58:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-15T07:49:53.934Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cbc61ca2794d3ca7dc3e1f7f",
       "title": "Comissão pode votar relatório sobre violência sexual contra crianças e adolescentes",
       "summary": "A comissão está marcada para votar relatório sobre violência sexual contra crianças e adolescentes, tema que trata de proteção integral e direitos humanos de grupos vulneráveis.",
@@ -6148,37 +6176,18 @@
       "publishedDate": "2026-12-11",
       "curatedAt": "2026-12-13T02:21:36.202Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "a1e34f5b351b651c0dea3a23",
-      "title": "Sociedade civil e ONGs pedem regulamentação da profissão de brigadista florestal",
-      "summary": "Greenpeace defende aprovação do PL que reconhece a atividade de brigadistas florestais e garante direitos e condições dignas de trabalho na prevenção e no combate aos incêndios florestais. A proposta busca valorizar profissionais que atuam na proteção de biomas e florestas. A regulamentação é vista como essencial para o combate eficaz a queimadas.",
-      "repertoryTip": "Cite para discutir proteção ambiental, direitos trabalhistas e prevenção a incêndios florestais, especialmente no contexto da Amazônia e biomas brasileiros.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Incêndios Florestais",
-        "Brigadistas",
-        "Direitos Trabalhistas",
-        "Proteção Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/sociedade-civil-e-ongs-pedem-regulamentacao-da-profissao-de-brigadista-florestal/",
-      "publishedAt": "2026-12-11T19:34:22.000Z",
-      "publishedDate": "2026-12-11",
-      "curatedAt": "2026-12-13T03:51:34.625Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 110,
+      "checkedAt": "2026-12-15T07:49:38.801Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 109,
       "checkedAt": "2026-12-15T07:21:03.994Z",
@@ -6349,16 +6358,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 90,
-      "checkedAt": "2026-12-14T21:51:08.691Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T07:21:03.994Z"
+  "updatedAt": "2026-12-15T07:49:38.801Z"
 }
