@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "c5384d1cd41b16300e896501",
+      "title": "Cacau se expande na Amazônia sem derrubar floresta, aponta Embrapa",
+      "summary": "Estudo da Embrapa mostra que o cultivo de cacau no Pará avançou sobre terras já desmatadas, ao contrário da África Ocidental, onde preços recordes levam à derrubada de florestas nativas.",
+      "repertoryTip": "Use como exemplo positivo de agrofloresta e recuperação de áreas degradadas na Amazônia, contrapondo ao desmatamento convencional em redações ambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Agrofloresta",
+        "Amazônia",
+        "Desmatamento",
+        "Agricultura Sustentável"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/como-o-cacau-vem-se-expandindo-na-amazonia-sem-derrubar-a-floresta/",
+      "publishedAt": "2026-12-16T00:51:08.222Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T00:51:57.733Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "25178847d9a3b707b7c2d59b",
+      "title": "Associações pedem vagas para doulas dentro da estrutura do SUS",
+      "summary": "Segundo a federação da categoria, 75% das doulas atuam no SUS e 84% recebem pagamento diretamente das famílias atendidas, revelando precarização e falta de integração formal ao sistema público.",
+      "repertoryTip": "Use para discutir humanização do parto, saúde da mulher e desafios de integração de práticas de cuidado no SUS em redações sobre direitos reprodutivos e saúde pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Doulas",
+        "SUS",
+        "Saúde da Mulher",
+        "Trabalho Informal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Biologia"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329903-associacoes-pedem-vagas-para-doulas-dentro-da-estrutura-do-sus",
+      "publishedAt": "2026-12-16T00:34:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T00:51:57.733Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "94bcea59f1fdbc3beb0e88d2",
       "title": "Política industrial com inovação e comércio exterior vai à sanção",
       "summary": "O Senado aprovou o PL 4.133/2023, que dá prioridade a produtos e serviços nacionais em compras públicas e concessões, e apoia empresas que exportam bens de maior valor agregado. O texto segue para sanção presidencial.",
@@ -2117,6 +2173,34 @@
       "publishedAt": "2026-12-15T13:00:00.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T13:51:41.874Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "737a29812cae2cbef6cc7f7c",
+      "title": "Casa do Povo expõe privilégios parlamentares no Congresso",
+      "summary": "Reportagem da Agência Pública investiga serviços exclusivos, regras de traje e restrições de acesso no Congresso, questionando até que ponto o Legislativo é realmente acessível à população.",
+      "repertoryTip": "Cite em redações sobre reforma política, transparência pública e desigualdade entre representantes e representados no sistema democrático brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Privilégios Parlamentares",
+        "Transparência Pública",
+        "Democracia",
+        "Congresso Nacional"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/casa-do-povo-os-privilegios-parlamentares-diarios-que-passam-despercebidos-no-congresso/",
+      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T00:51:57.733Z",
       "relevanceScore": 4
     },
     {
@@ -6117,94 +6201,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T10:20:44.253Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "b46b03f627a09ab3f9eaa05f",
-      "title": "Lula e Trump: arestas entre presidentes que se encontrarão no G20",
-      "summary": "Presidentes do Brasil e dos Estados Unidos chegam à Flórida em momentos distintos e com impasses persistentes; diplomatas e especialistas veem espaço para normalização da relação bilateral.",
-      "repertoryTip": "Cite para discutir geopolítica, relações internacionais e o papel do Brasil em fóruns globais como o G20.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Relações Internacionais",
-        "G20",
-        "Brasil",
-        "Estados Unidos"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cr894jw1j95eo",
-      "publishedAt": "2026-12-14T09:35:27.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T09:51:25.390Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "7e30ea1aa0be35d6756d93f3",
-      "title": "Reino Unido acusa Rússia de ataque cibernético contra infraestrutura energética",
-      "summary": "O primeiro-ministro britânico Andy Burnham acusou a Rússia de ter realizado um ataque contra a infraestrutura energética do Reino Unido em junho, com quase certeza de autoria do FSB, e anunciou novas sanções.",
-      "repertoryTip": "Use como exemplo de guerra híbrida, segurança cibernética e tensões geopolíticas entre potências globais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Cibersegurança",
-        "Rússia",
-        "Reino Unido",
-        "Infraestrutura Energética"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/reino-unido-acusa-russia-ataque-cibernetico-infraestrutura-energetica.ghtml",
-      "publishedAt": "2026-12-14T09:32:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T09:51:25.390Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "48c45e241a93c3eaaaf5b849",
-      "title": "Premiê de Israel promete destruir Hamas em 1 ano e meio e aprova investigação sobre 7 de outubro",
-      "summary": "O primeiro-ministro de Israel assumiu compromisso de destruir ou desarmar o Hamas no prazo de um ano e meio. O governo também aprovou investigação sobre os ataques de 7 de outubro.",
-      "repertoryTip": "Cite para trabalhar geopolítica do Oriente Médio, conflito israelense-palestino e relações internacionais em redações e provas de história/geografia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Conflito Israel-Palestina",
-        "Geopolítica",
-        "Oriente Médio",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Sociologia"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/primeiro-ministro-de-israel-promete-destruir-ou-desarmar-o-hamas-em-um-ano-e-meio.ghtml",
-      "publishedAt": "2026-12-14T09:29:07.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T10:51:18.947Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 144,
+      "checkedAt": "2026-12-16T00:51:04.454Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 143,
       "checkedAt": "2026-12-16T00:21:08.445Z",
@@ -6375,16 +6383,7 @@
       "itemsAdded": 14,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 124,
-      "checkedAt": "2026-12-15T14:51:04.298Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T00:21:08.445Z"
+  "updatedAt": "2026-12-16T00:51:04.454Z"
 }
