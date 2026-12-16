@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "3efa2cd010c894e2be1e6316",
+      "title": "IBGE lança plataforma interativa com dados de ruas, iluminação e arborização",
+      "summary": "O IBGE disponibilizou a Plataforma Geográfica Interativa (PGI), que permite consultar detalhes urbanísticos de trechos de ruas, bairros e cidades do Brasil. A ferramenta usa dados da Pesquisa Urbanística do Entorno dos Domicílios, divulgada em 2025, com base no Censo 2022.",
+      "repertoryTip": "Cite como exemplo de uso de dados do Censo e ferramentas de geotecnologia para planejamento urbano e políticas públicas de infraestrutura nas cidades.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Censo 2022",
+        "Planejamento Urbano",
+        "Arborização",
+        "IBGE"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ibge-mostra-como-estao-ruas-iluminacao-e-arborizacao-no-seu-bairro",
+      "publishedAt": "2026-12-16T16:09:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T16:21:38.873Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "65993c0c1bb0d424fbcf8eeb",
+      "title": "Senado aprova cota para pessoas com deficiência em publicidade do governo",
+      "summary": "A Comissão de Ciência e Tecnologia do Senado aprovou emenda que exige contratação de pelo menos 5% de pessoas com deficiência para campanhas publicitárias de órgãos da administração pública direta e indireta.",
+      "repertoryTip": "Cite como exemplo de política de inclusão e acessibilidade, vinculando ao debate sobre direitos das pessoas com deficiência e representatividade nas campanhas governamentais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Pessoas com Deficiência",
+        "Inclusão",
+        "Políticas Públicas",
+        "Senado Federal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/cct-aprova-cota-para-pessoas-com-deficiencia-em-publicidade-do-governo",
+      "publishedAt": "2026-12-16T16:03:49.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T16:21:38.873Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e0e7e2bfb194680ab8d330f6",
       "title": "STF suspende diplomação de Deltan Dallagnol como senador pelo PR",
       "summary": "O ministro Flávio Dino, do STF, ordenou a suspensão da diplomação do ex-procurador Deltan Dallagnol como senador eleito pelo Paraná, prevista para 17 de dezembro. A decisão atinge também os dois suplentes e deve valer até que o TSE julgue um recurso.",
@@ -383,6 +438,33 @@
       "publishedAt": "2026-12-16T13:03:39.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T14:21:32.006Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0ee9a9164e610119b806d394",
+      "title": "Enxaqueca é 68% mais prevalente entre mulheres e pode ser agravada por hábitos diários",
+      "summary": "Pesquisa indica que oscilações hormonais, alterações no sono e uso excessivo de analgésicos estão entre os fatores que podem desencadear crises de enxaqueca e contribuir para a evolução da doença.",
+      "repertoryTip": "Use para discutir saúde da mulher, diferenças de gênero na medicina e a importância do cuidado com hábitos de vida na prevenção de doenças crônicas.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Enxaqueca",
+        "Saúde da Mulher",
+        "Hábitos de Vida",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/noticias/enxaqueca-e-68-mais-prevalente-entre-mulheres-e-pode-ser-agravada-por-habitos-diarios/",
+      "publishedAt": "2026-12-16T13:00:59.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T16:21:38.873Z",
       "relevanceScore": 4
     },
     {
@@ -6098,95 +6180,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T20:21:34.977Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "c8ada6a48edbcccee1465350",
-      "title": "Exposição 'Sopro Humano' em Manaus defende floresta e povos indígenas",
-      "summary": "Manaus recebe a exposição 'Sopro Humano', que aborda a defesa da floresta amazônica e dos povos indígenas. A mostra traz obras e narrativas que destacam a importância da preservação ambiental e dos direitos das comunidades tradicionais da região.",
-      "repertoryTip": "Use como repertório sobre direitos indígenas, meio ambiente e cultura amazônica em redações de ENEM e vestibulares, conectando arte, ativismo e preservação da biodiversidade.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Amazônia",
-        "Povos Indígenas",
-        "Direitos Humanos",
-        "Meio Ambiente"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/sopro-humano-manaus-recebe-exposicao-sobre-defesa-da-floresta-e-de-povos-indigenas",
-      "publishedAt": "2026-12-14T18:55:25.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T13:21:30.199Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "e3ce6a03d4bf72a561ad3385",
-      "title": "Comissão debate violência vicária e proteção a mulheres e crianças",
-      "summary": "Audiência pública será realizada no Senado Federal para debater a violência vicária e formas de proteger mulheres e crianças, com participação de representantes da sociedade.",
-      "repertoryTip": "Use como exemplo de violação de direitos de gênero e infância em redações sobre violência doméstica, feminicídio e políticas de proteção social.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência contra a Mulher",
-        "Direitos da Criança",
-        "Segurança Pública",
-        "Políticas Públicas"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328579-comissao-debate-violencia-vicaria-e-formas-de-proteger-mulheres-e-criancas",
-      "publishedAt": "2026-12-14T18:55:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T19:21:22.766Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "94ed10a9e16b5e763d7811d6",
-      "title": "Fiocruz lamenta morte do cacique Raoni, liderança indígena dos Kayapó",
-      "summary": "A Fiocruz lamenta profundamente o falecimento, aos 94 anos, do cacique Raoni Metuktire, da etnia kayapó, em Peixoto de Azevedo (MT). Uma das principais lideranças indígenas do país, Raoni atuou por décadas na defesa dos povos indígenas, dos territórios e da floresta.",
-      "repertoryTip": "Cite como símbolo da luta indígena, ambiental e dos direitos dos povos originários em redações sobre socioambientalismo e cidadania.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Direitos Humanos",
-        "Meio Ambiente",
-        "Liderança Indígena"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-lamenta-profundamente-morte-do-cacique-raoni",
-      "publishedAt": "2026-12-14T18:51:33.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T19:21:22.766Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 175,
+      "checkedAt": "2026-12-16T16:21:12.391Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 174,
       "checkedAt": "2026-12-16T15:51:05.618Z",
@@ -6357,16 +6362,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 155,
-      "checkedAt": "2026-12-16T06:21:07.445Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T15:51:05.618Z"
+  "updatedAt": "2026-12-16T16:21:12.391Z"
 }
