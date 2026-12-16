@@ -30,6 +30,64 @@
       "relevanceScore": 4
     },
     {
+      "id": "914a45a3d753f4242e6524e5",
+      "title": "Pesquisa da UFPR analisa acesso de gestantes ao pré-natal odontológico",
+      "summary": "Estudo da UFPR avaliou dados de 29 municípios da Região Metropolitana sobre o acesso de gestantes ao atendimento odontológico pré-natal.",
+      "repertoryTip": "Apresente como exemplo de pesquisa universitária aplicada à saúde da mulher e à redução de desigualdades no SUS.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Pré-natal Odontológico",
+        "Saúde da Gestante",
+        "Pesquisa Universitária",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Saúde",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/ciencia-ufpr-pesquisa-analisa-acesso-de-gestantes-ao-pre-natal-odontologico/",
+      "publishedAt": "2026-12-16T10:42:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T10:51:29.749Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "cf7511451372a987d13d7376",
+      "title": "Comissão da Câmara discute regras para publicidade eleitoral em plataformas digitais",
+      "summary": "A Comissão de Comunicação da Câmara realiza audiência pública para debater regras de impulsionamento de conteúdos políticos nas redes sociais.",
+      "repertoryTip": "Cite para discutir regulação da internet, desinformação e transparência nas eleições brasileiras.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Publicidade Eleitoral",
+        "Plataformas Digitais",
+        "Democracia",
+        "Regulação da Internet"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329104-comissao-discute-regras-para-publicidade-eleitoral-em-plataformas-digitais",
+      "publishedAt": "2026-12-16T10:40:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T10:51:29.749Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0f0c7d1edb41f18bef89041b",
       "title": "Chineses organizam paralisação nas obras da BYD na Bahia",
       "summary": "Trabalhadores chineses paralisaram obras da BYD na Bahia exigindo cesta básica, melhores condições, horas extras, férias e 13º salário.",
@@ -6143,65 +6201,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T03:21:22.682Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "ab4cfc13bea61c947d5d3dd9",
-      "title": "Comissão externa pode votar relatório sobre medidas para recuperação de cidades atingidas por enchentes em Minas Gerais",
-      "summary": "A comissão externa da Câmara dos Deputados que acompanha os impactos das chuvas intensas na Zona da Mata de Minas Gerais reúne-se para discutir e votar o parecer da relatora sobre medidas de recuperação.",
-      "repertoryTip": "Cite em redações sobre desastres ambientais, gestão de riscos, políticas públicas de reconstrução e desigualdade territorial.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Enchentes",
-        "Mudanças Climáticas",
-        "Políticas Públicas",
-        "Desastres Ambientais"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329019-comissao-externa-pode-votar-relatorio-sobre-medidas-para-recuperacao-de-cidades-atingidas-por-enchentes-em-minas-gerais",
-      "publishedAt": "2026-12-14T14:34:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T14:51:27.379Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "e17f63bc849d4c7a6b7824bc",
-      "title": "Cientistas discutem primeiros resultados de pesquisa com comunidades da África",
-      "summary": "Cientistas da Fiocruz discutem os primeiros resultados de uma pesquisa desenvolvida com comunidades africanas.",
-      "repertoryTip": "Apresente como exemplo de cooperação científica internacional e pesquisa em saúde pública voltada a populações específicas.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Pesquisa Científica",
-        "África",
-        "Cooperação Internacional"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/cientistas-discutem-primeiros-resultados-de-pesquisa-com-comunidades-da-africa",
-      "publishedAt": "2026-12-14T14:32:30.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T23:51:25.018Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 164,
+      "checkedAt": "2026-12-16T10:51:06.275Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 163,
       "checkedAt": "2026-12-16T10:21:15.996Z",
@@ -6372,16 +6383,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 144,
-      "checkedAt": "2026-12-16T00:51:04.454Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T10:21:15.996Z"
+  "updatedAt": "2026-12-16T10:51:06.275Z"
 }
