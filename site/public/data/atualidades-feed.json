@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "b746c34950188681ee2c05c7",
+      "title": "Juazeiro do Norte (CE) como capital nacional das romarias vai à Câmara",
+      "summary": "O Senado aprovou projeto de lei que reconhece Juazeiro do Norte (CE) como capital nacional das romarias, destino de milhões de fiéis anualmente, proposta agora encaminhada à Câmara.",
+      "repertoryTip": "Use como exemplo de patrimônio cultural imaterial, religiosidade popular e expressões culturais regionais em redações sobre identidade brasileira e patrimônio histórico.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Romarias",
+        "Cultura Popular"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/juazeiro-do-norte-ce-como-capital-nacional-das-romarias-vai-a-camara",
+      "publishedAt": "2026-12-16T18:13:24.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T18:21:20.731Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "56ac4e8c6af9ad6f0aed287f",
+      "title": "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE",
+      "summary": "O Brasil registrou saldo positivo de 5,665 milhões de empregos com carteira assinada entre janeiro de 2023 e outubro de 2026, segundo balanço do Ministério do Trabalho e Emprego (MTE) divulgado pelo Novo Caged.",
+      "repertoryTip": "Cite como dado concreto de política pública e recuperação do mercado de trabalho formal em redações sobre desenvolvimento econômico, desigualdade social e futuro do trabalho.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Emprego Formal",
+        "Mercado de Trabalho",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
+      "publishedAt": "2026-12-16T18:01:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T18:21:20.731Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c83ba0a7733380c78d5cda57",
       "title": "Novo governo em Israel rearranja diplomacia com países árabes",
       "summary": "O recém-empossado Gadi Eisenkot promete restaurar a posição israelense internacional, enquanto países do Oriente Médio adotam postura pública cautelosa.",
@@ -6121,64 +6175,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T20:51:25.508Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "5357aabd1d6bf5cd8d72a771",
-      "title": "Início da redução da carga de trabalho semanal está previsto para quarta-feira",
-      "summary": "A Emenda Constitucional nº 141 prevê redução da jornada semanal de 44 para 42 horas, com duas folgas e sem redução de salários, iniciando nesta quarta-feira (16).",
-      "repertoryTip": "Use como exemplo de avanço na legislação trabalhista, valorização do trabalhador e equilíbrio entre vida profissional e pessoal no contexto brasileiro.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos Trabalhistas",
-        "Emenda Constitucional",
-        "Jornada de Trabalho"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/inicio-da-reducao-da-carga-de-trabalho-semanal-esta-previsto-para-quarta-feira",
-      "publishedAt": "2026-12-14T19:46:23.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T19:51:26.709Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "aa85cec6f4c59817354884be",
-      "title": "Motta lamenta morte do cacique Raoni e destaca legado na defesa da Amazônia",
-      "summary": "O presidente da Câmara lamentou a morte do cacique Raoni e destacou sua voz que atravessou fronteiras na defesa da Amazônia e dos povos indígenas.",
-      "repertoryTip": "Cite como símbolo da luta indígena, proteção ambiental e importância dos conhecimentos tradicionais na preservação da biodiversidade amazônica.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329359-motta-lamenta-morte-do-cacique-raoni-e-destaca-legado-na-defesa-da-amazonia",
-      "publishedAt": "2026-12-14T19:46:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T19:51:26.709Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 179,
+      "checkedAt": "2026-12-16T18:21:03.763Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 178,
       "checkedAt": "2026-12-16T17:51:18.142Z",
@@ -6349,16 +6357,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 159,
-      "checkedAt": "2026-12-16T08:21:15.997Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T17:51:18.142Z"
+  "updatedAt": "2026-12-16T18:21:03.763Z"
 }
