@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "40b8275b81805aa74c02ab3a",
+      "title": "Câmara aprova incentivos para compra de recicláveis e setores como cultura, saúde e transporte aéreo",
+      "summary": "A Câmara dos Deputados aprovou projeto que cria incentivos para a compra de materiais recicláveis e beneficia setores como cultura, saúde e transporte aéreo. A proposta segue agora para análise do Senado.",
+      "repertoryTip": "Use para falar sobre economia circular, reciclagem, políticas públicas de sustentabilidade e incentivos setoriais, conectando meio ambiente e desenvolvimento econômico.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Reciclagem",
+        "Economia Circular",
+        "Políticas Públicas",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329982-camara-aprova-incentivos-para-compra-de-reciclaveis-e-para-setores-como-cultura-saude-e-transporte-aereo",
+      "publishedAt": "2026-12-16T01:10:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T01:21:43.451Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b7da3cfec246b55b8d8dd41a",
+      "title": "Lula diz que nenhum país deve buscar supremacia sobre outros após G20",
+      "summary": "O presidente Lula afirmou que nenhum país deve buscar supremacia sobre os outros e que o Brasil precisa ser respeitado da mesma forma que respeita países ricos como Estados Unidos e China. As declarações foram dadas em Miami, após a Cúpula do G20, encontro que reúne as maiores economias do mundo.",
+      "repertoryTip": "Cite para discutir soberania nacional, multipolaridade e o papel do Brasil nas relações internacionais, especialmente em redações sobre geopolítica e autonomia do país frente a potências globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "G20",
+        "Soeiranidade Nacional",
+        "Multipolaridade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
+      "publishedAt": "2026-12-16T01:08:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T01:21:43.451Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c5384d1cd41b16300e896501",
       "title": "Cacau se expande na Amazônia sem derrubar floresta, aponta Embrapa",
       "summary": "Estudo da Embrapa mostra que o cultivo de cacau no Pará avançou sobre terras já desmatadas, ao contrário da África Ocidental, onde preços recordes levam à derrubada de florestas nativas.",
@@ -166,6 +223,35 @@
       "publishedAt": "2026-12-15T23:02:00.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T23:21:31.360Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "eb1112dffcc658998c6a4623",
+      "title": "Lula critica G20 e Brasil não assina declaração final da cúpula",
+      "summary": "O governo brasileiro contestou o texto divulgado pelos EUA, alegando falta de consenso entre os países do grupo. Lula denunciou a exclusão das mudanças climáticas da pauta e cobrou o fim da guerra no Irã.",
+      "repertoryTip": "Use para discutir divergências geopolíticas, mudanças climáticas em fóruns internacionais e o posicionamento do Brasil frente a potências globais em redações sobre meio ambiente e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Mudanças Climáticas",
+        "Relações Internacionais",
+        "Brasil"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/lula-critica-g20-e-brasil-n%C3%A3o-assina-declara%C3%A7%C3%A3o-final-da-c%C3%BApula/a-80235150?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-15T22:56:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T01:21:43.451Z",
       "relevanceScore": 5
     },
     {
@@ -1557,6 +1643,35 @@
       "publishedAt": "2026-12-15T16:18:29.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T16:21:32.830Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a8cdc2b6d5ccfc0a58b8a656",
+      "title": "Brasil ainda depende da força política de Marina Silva para política ambiental",
+      "summary": "O artigo aponta que a política ambiental brasileira depende mais da força política de quem comanda o Ministério do Meio Ambiente do que da força de suas instituições, sujeitando o país a retrocessos.",
+      "repertoryTip": "Cite para discutir institucionalização de políticas ambientais, governança climática e a necessidade de políticas de Estado além de governos, em redações sobre meio ambiente e democracia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Política Ambiental",
+        "Instituições",
+        "Mudanças Climáticas",
+        "Governança"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/analises/o-problema-e-que-o-brasil-ainda-precisa-de-marina-silva/",
+      "publishedAt": "2026-12-15T15:57:23.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T01:21:43.451Z",
       "relevanceScore": 4
     },
     {
@@ -6090,120 +6205,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T11:21:30.742Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "411a6dced60dee3d5df3f61d",
-      "title": "Por que a Rússia pode estar por trás de ciberataque ao Reino Unido, segundo o governo britânico",
-      "summary": "O governo britânico afirma que a Rússia pode estar por trás de um ciberataque ao Reino Unido. O impacto do ataque de junho foi considerado limitado e não envolveu instalação nuclear.",
-      "repertoryTip": "Cite como exemplo de tensões geopolíticas contemporâneas e cibersegurança, abordando relações internacionais e conflitos não convencionais na redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Cibersegurança",
-        "Rússia",
-        "Reino Unido",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cv702dl14rjwo",
-      "publishedAt": "2026-12-14T11:03:17.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T11:21:30.742Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1e1a8c10a506b0100e5511d4",
-      "title": "Europeus em situação de rua enfrentam pressão para deixar a Alemanha",
-      "summary": "O número de pessoas em situação de rua continua a aumentar nas maiores cidades da Alemanha. Muitos são oriundos de outros países da União Europeia, e setores políticos pressionam por deportações enquanto ONGs criticam os planos.",
-      "repertoryTip": "Use como exemplo de crise migratória intra-europeia, exclusão social e políticas de imigração, conectando a direitos humanos e urbanização na redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Migração",
-        "População em Situação de Rua",
-        "Alemanha",
-        "União Europeia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/europeus-em-situa%C3%A7%C3%A3o-de-rua-enfrentam-press%C3%A3o-para-deixar-a-alemanha/a-80216941?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T10:45:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T11:21:30.742Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d9446edec6bea5e07fe797ba",
-      "title": "Violência política mundial aumenta 16% em 2026 e afeta 1,4 bi de pessoas",
-      "summary": "A violência política cresceu 16% em 2026, com uma em cada seis pessoas no mundo expostas a conflitos, segundo o Acled. Myanmar substituiu a Palestina como o território com o conflito mais extremo, com mais de 50 grupos armados.",
-      "repertoryTip": "Cite como exemplo de crise de segurança global e fragilidade de Estados na Redação ENEM, vinculando à discussão sobre direitos humanos e ordem internacional.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Violência Política",
-        "Conflitos Armados",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/violencia-politica-mundial-aumenta-em-2026-e-afeta-14-bi-de-pessoas",
-      "publishedAt": "2026-12-14T10:02:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T10:20:44.253Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "8ffab1b446af56f66a474930",
-      "title": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
-      "summary": "Os presidentes dos EUA, Donald Trump, e do Brasil, Luiz Inácio Lula da Silva, devem se encontrar no G20, com tensões diplomáticas após a reeleição brasileira.",
-      "repertoryTip": "Aplique em redações sobre relações internacionais, geopolítica e o papel do Brasil no cenário global.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Relações Internacionais",
-        "G20",
-        "Diplomacia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
-      "publishedAt": "2026-12-14T09:57:01.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T10:20:44.253Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 145,
+      "checkedAt": "2026-12-16T01:21:11.821Z",
+      "sourcesChecked": 31,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 144,
       "checkedAt": "2026-12-16T00:51:04.454Z",
@@ -6374,16 +6387,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 125,
-      "checkedAt": "2026-12-15T15:21:07.865Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 14,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T00:51:04.454Z"
+  "updatedAt": "2026-12-16T01:21:11.821Z"
 }
