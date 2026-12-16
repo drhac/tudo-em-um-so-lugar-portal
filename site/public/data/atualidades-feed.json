@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "ad93f06f3be6d61d8f781f5a",
+      "title": "Senado aprova regras contra discriminação bancária de pessoas politicamente expostas",
+      "summary": "O Plenário do Senado aprovou projeto que proíbe bancos de recusar abertura de conta ou crédito com base apenas na condição de pessoa politicamente exposta. A proposta retorna à Câmara.",
+      "repertoryTip": "Use para discutir cidadania, igualdade perante a lei e regulação do setor financeiro na Redação de ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Legislação",
+        "Sistema Financeiro",
+        "Democracia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-regras-contra-discriminacao-bancaria-de-pessoas-politicamente-expostas",
+      "publishedAt": "2026-12-16T12:10:09.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T12:21:24.955Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "8610e83667e5c7fab1c7ae3a",
       "title": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
       "summary": "O Conselho de Segurança da ONU analisa sanções contra financiadores de gangues no Haiti, após ofensiva que deixou 297 mortos e 16 mil deslocados; embargo de armas é reforçado.",
@@ -27,6 +56,34 @@
       "publishedAt": "2026-12-16T12:00:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T08:21:30.107Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "77007943eaa85bddd3a6073e",
+      "title": "G20: Lula adota tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
+      "summary": "Durante a cúpula do G20, o presidente Lula evitou cumprimentar Trump e foi o único líder a não aceitar convite para jantar em Mar-a-Lago, segundo a agência.",
+      "repertoryTip": "Utilize para ilustrar geopolítica contemporânea, relações Brasil-Estados Unidos e postura de liderança em fóruns multilaterais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Relações Internacionais",
+        "Brasil e EUA",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6j9mkd021l2o",
+      "publishedAt": "2026-12-16T11:56:27.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T12:21:24.955Z",
       "relevanceScore": 4
     },
     {
@@ -6145,64 +6202,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T16:51:25.878Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "8422410a05c32a342cce87f6",
-      "title": "Mulher vítima de violência poderá acessar conta conjunta com agressor",
-      "summary": "CDH aprovou projeto de lei que permite a mulheres em situação de violência doméstica usar recursos de contas bancárias conjuntas com o agressor para custear mudança para local seguro. O PL 1.608/2024 inclui a proposta entre medidas protetivas da Lei Maria da Penha.",
-      "repertoryTip": "Cite como avanço na proteção de mulheres e autonomia financeira, conectando à discussão sobre violência de gênero e direitos humanos na redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência Doméstica",
-        "Lei Maria da Penha",
-        "Direitos das Mulheres"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/mulher-vitima-de-violencia-podera-ter-acesso-a-conta-conjunta-com-agressor",
-      "publishedAt": "2026-12-14T15:58:45.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T17:51:26.038Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "8c84c537795d526e249157fb",
-      "title": "Sarna humana se dissemina no Brasil e especialistas alertam para diagnóstico tardio",
-      "summary": "Casos de escabiose se multiplicam em Minas Gerais, Mato Grosso do Sul e São Paulo. Especialistas apontam confusão com alergias e diagnóstico tardio como fatores que ajudam a doença a circular.",
-      "repertoryTip": "Cite em redações sobre saúde pública, SUS e condições socioambientais que favorecem doenças negligenciadas.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Escabiose",
-        "Saúde Pública",
-        "SUS",
-        "Doenças Negligenciadas"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/sarna-humana-o-que-explica-a-dissemina%C3%A7%C3%A3o-da-doen%C3%A7a-no-brasil/a-80221651?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T15:58:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T16:21:29.562Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 167,
+      "checkedAt": "2026-12-16T12:21:05.059Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 166,
       "checkedAt": "2026-12-16T11:51:12.196Z",
@@ -6373,16 +6384,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 147,
-      "checkedAt": "2026-12-16T02:21:18.633Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T11:51:12.196Z"
+  "updatedAt": "2026-12-16T12:21:05.059Z"
 }
