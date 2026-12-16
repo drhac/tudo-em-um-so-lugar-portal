@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "c83ba0a7733380c78d5cda57",
+      "title": "Novo governo em Israel rearranja diplomacia com países árabes",
+      "summary": "O recém-empossado Gadi Eisenkot promete restaurar a posição israelense internacional, enquanto países do Oriente Médio adotam postura pública cautelosa.",
+      "repertoryTip": "Use em redações sobre geopolítica do Oriente Médio, relações internacionais e conflitos regionais contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Oriente Médio",
+        "Diplomacia Internacional",
+        "Conflito Árabe-Israelense"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/novo-governo-em-israel-rearranja-diplomacia-com-pa%C3%ADses-%C3%A1rabes/a-80244022?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-16T17:40:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T17:51:49.029Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9e0c37951fe6f85743e757a2",
+      "title": "Secretário-geral da ONU cita Tancredo Neves em despedida do cargo",
+      "summary": "António Guterres citou o político brasileiro Tancredo Neves (1910-1985) em seu último encontro com jornalistas na ONU, em 14 de dezembro de 2026.",
+      "repertoryTip": "Referência histórica sobre redemocratização do Brasil e liderança internacional, útil para redações sobre democracia e memória política.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Tancredo Neves",
+        "Diretas Já",
+        "ONU"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/16/secretario-geral-da-onu-cita-tancredo-neves-em-ultimo-encontro-com-jornalistas-paciencia-paciencia-paciencia.ghtml",
+      "publishedAt": "2026-12-16T17:23:38.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T17:51:49.029Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c81dddf5ea74c5113017360f",
       "title": "Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026",
       "summary": "Recém-formados em medicina que ingressaram por ações afirmativas ou receberam bolsas do ProUni superaram a média nacional no Enamed 2026. O balanço foi divulgado pelo MEC e Inep nesta quarta-feira (16).",
@@ -26,6 +80,34 @@
       "publishedAt": "2026-12-16T17:03:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T17:21:36.552Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "87da958936a32d92c44156ef",
+      "title": "Cacique Raoni alerta sobre desmatamento e futuro do planeta",
+      "summary": "Líder indígena enfatiza que o fim das florestas levaria ao desaparecimento dos seres humanos, defendendo a proteção da casa comum, o planeta.",
+      "repertoryTip": "Repertório poderoso para redações ambientais sobre povos originários, crise climática e responsabilidade coletiva com a natureza.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Desmatamento",
+        "Crise Climática"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/cacique-raoni-aquele-que-viu-o-futuro-antes-de-todos-299248",
+      "publishedAt": "2026-12-16T17:02:21.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T17:51:49.029Z",
       "relevanceScore": 5
     },
     {
@@ -361,6 +443,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "c0e3a059886173be9fded50e",
+      "title": "Inep divulga resultado do Enamed 2026 com notas de cursos de Medicina",
+      "summary": "O Exame Nacional de Avaliação da Formação Médica atribui conceitos de 1 a 5 a cada curso de medicina do país com base na proficiência dos concluintes.",
+      "repertoryTip": "Útil para redações sobre qualidade do ensino superior, avaliação da formação médica e desigualdades na educação brasileira.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Avaliação da Educação",
+        "Curso de Medicina"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/16/enamed-2026-ferramenta-do-g1-mostra-notas-das-melhores-e-piores-faculdades-de-medicina-busque-seu-curso.ghtml",
+      "publishedAt": "2026-12-16T13:30:04.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T17:51:49.029Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "24e93b01551df77a035e1fe2",
       "title": "STF mantém escala 5x2 de trabalho com flexibilização de regras",
       "summary": "O plenário do STF decidiu, por 8 votos a 2, manter a entrada em vigor da nova escala 5x2, com cinco dias de trabalho, dois de folga e jornada semanal de 40h. Prevaleceu o voto do relator, ministro Flávio Dino, com flexibilização de regras no período de transição de um ano.",
@@ -522,6 +631,33 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T14:21:32.006Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "133ee6fb663eec8e51f67c80",
+      "title": "Mulheres pretas lideram trabalho doméstico não remunerado no Brasil",
+      "summary": "Em 2025, 79,5% das pessoas de 14 anos ou mais realizaram trabalho doméstico não remunerado. A taxa foi maior entre mulheres (87,8%) do que homens (70,6%), com destaque para pessoas pretas (81,1%).",
+      "repertoryTip": "Use como repertório sobre desigualdade de gênero e racial na Redação ENEM, vinculando à divisão sexual do trabalho e ao racismo estrutural.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Desigualdade de Gênero",
+        "Racismo Estrutural",
+        "Trabalho Doméstico"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mulher-preta-e-a-que-mais-faz-trabalho-domestico-nao-remunerado",
+      "publishedAt": "2026-12-16T13:01:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T17:51:49.029Z",
+      "relevanceScore": 5
     },
     {
       "id": "0ee9a9164e610119b806d394",
@@ -1639,6 +1775,33 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-16T01:21:43.451Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "f7654cd50e50245bebc9ddfe",
+      "title": "EBC implanta escala 5x2 após promulgação da Emenda Constitucional 141",
+      "summary": "A Emenda Constitucional nº 141 determina fim da escala 6x1 e dois dias de descanso semanal dentro de 60 dias após promulgação em 16 de outubro de 2026.",
+      "repertoryTip": "Cite em redações sobre direitos trabalhistas, escala 6x1 e valorização do descanso semanal como questão de cidadania e saúde.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Escala 6x1",
+        "Emenda Constitucional 141"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+      "publishedAt": "2026-12-16T00:55:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T17:51:49.029Z",
+      "relevanceScore": 4
     },
     {
       "id": "c5384d1cd41b16300e896501",
@@ -6013,175 +6176,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T19:51:26.709Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "70e098ed48fae045f5c79f24",
-      "title": "Como células de outros seres humanos vivem dentro de você — e moldam a sua saúde",
-      "summary": "Células quiméricas, de outros seres humanos, podem oferecer pistas sobre herança genética e funcionamento do corpo humano.",
-      "repertoryTip": "Apresente como exemplo de avanço científico em genética e biologia celular, útil para redações sobre ciência, saúde e corpo humano.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Células Quiméricas",
-        "Genética",
-        "Saúde Humana"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6742kwl7gwpo",
-      "publishedAt": "2026-12-14T19:45:12.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T23:51:25.018Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "9a54255b2522a8b0eb7775db",
-      "title": "Músico relata infecção por HIV em hospital infantil aos 7 anos",
-      "summary": "O ativista Andy Gunn conta que foi infectado com HIV por sangue contaminado em um hospital infantil quando tinha sete anos de idade.",
-      "repertoryTip": "Use para abordar erros médicos, direitos do paciente e a importância da segurança transfusional nos sistemas de saúde.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "HIV",
-        "Segurança do Paciente",
-        "Direitos Humanos",
-        "Saúde Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq8j4dnwgwgro",
-      "publishedAt": "2026-12-14T19:38:43.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T02:51:31.152Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1ac5e30bc5df6f584bc114d8",
-      "title": "STF forma maioria contra delegados em gabinetes de ministros",
-      "summary": "O STF formou maioria para validar proposta que proíbe policiais, delegados da Polícia Federal e militares de atuarem como assessores em gabinetes de ministros da Corte, exceto para segurança do gabinete.",
-      "repertoryTip": "Cite como exemplo de separação dos poderes e controle da influência de forças de segurança sobre o Judiciário, reforçando a independência institucional e a democracia.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "STF",
-        "Segurança Pública",
-        "Instituições Democráticas"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-contra-delegados-em-gabinetes-de-ministros",
-      "publishedAt": "2026-12-14T19:26:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T19:51:26.709Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "d8b823dbe969fa759f9225f9",
-      "title": "Comissão Mista de Orçamento aprova revisão da receita prevista no Orçamento de 2027",
-      "summary": "A Comissão Mista de Orçamento aprovou ajuste fiscal que elevou a receita prevista para 2027 em R$ 15,1 bilhões.",
-      "repertoryTip": "Cite para discutir política fiscal, orçamento público e o papel do Congresso na alocação de recursos do Estado.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Ajuste Fiscal",
-        "Economia Brasileira"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329327-comissao-mista-de-orcamento-aprova-revisao-da-receita-prevista-no-orcamento-de-2027",
-      "publishedAt": "2026-12-14T19:23:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T21:51:26.438Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "4ae0a49e94b8c44a0dc174c2",
-      "title": "Aluno da USP desenvolve ferramenta que transforma dados do SUS em informações para a saúde pública",
-      "summary": "Plataforma integra registros de diferentes bases de dados do SUS e pode contribuir para pesquisas científicas, políticas públicas e atendimentos mais individualizados.",
-      "repertoryTip": "Use para discutir digitalização da saúde pública, uso de dados para políticas baseadas em evidências e o papel da universidade pública na inovação social.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao",
-        "geografico"
-      ],
-      "topics": [
-        "SUS",
-        "Big Data",
-        "Saúde Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Matemática",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/radio-usp/aluno-da-usp-desenvolve-ferramenta-que-transforma-dados-do-sus-em-informacoes-para-a-saude-publica/",
-      "publishedAt": "2026-12-14T19:22:01.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T19:51:26.709Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "650e69b879a4bb782e86a86c",
-      "title": "A ilha onde jovens são forçadas a ter filhos para serem escravizados",
-      "summary": "Na ilha de Sumba, na Indonésia, pessoas sofrem abusos devido a um antigo sistema de crenças que trata alguns indivíduos como objetos de posse dos ricos, incluindo trabalho forçado e exploração.",
-      "repertoryTip": "Cite como exemplo internacional de violações de direitos humanos, trabalho escravo contemporâneo e exploração de grupos vulneráveis.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Direitos humanos",
-        "Trabalho escravo",
-        "Indonésia",
-        "Exploração"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/ck62p4nl5897o",
-      "publishedAt": "2026-12-14T19:08:06.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T12:51:27.419Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 178,
+      "checkedAt": "2026-12-16T17:51:18.142Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 11,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 177,
       "checkedAt": "2026-12-16T17:21:09.606Z",
@@ -6352,16 +6358,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 158,
-      "checkedAt": "2026-12-16T07:51:11.436Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T17:21:09.606Z"
+  "updatedAt": "2026-12-16T17:51:18.142Z"
 }
