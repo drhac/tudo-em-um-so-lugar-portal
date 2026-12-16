@@ -30,6 +30,89 @@
       "relevanceScore": 4
     },
     {
+      "id": "ca469c36b547494e22b1a64f",
+      "title": "Rússia alega motivos contra brasileiros presos em disputa diplomática por suposto espião",
+      "summary": "Quatro brasileiros, incluindo a jogadora Letícia Villar, foram condenados na Rússia por crimes ligados a drogas, com penas de até 12 anos.",
+      "repertoryTip": "Cite como exemplo de relações internacionais, proteção consular e direitos humanos no exterior em redações de geografia e história.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Direitos Humanos",
+        "Rússia",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko",
+      "publishedAt": "2026-12-16T11:18:01.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T11:21:29.038Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ed71e0379837582cb16cf3ec",
+      "title": "UEL e SEFA desenvolvem plataforma para aprimorar gestão pública",
+      "summary": "Projeto Prisma, coordenado pelo NIGEP, une tecnologia e pesquisa para modernizar processos orçamentários e apoiar decisões do governo.",
+      "repertoryTip": "Cite como exemplo de inovação tecnológica aplicada à gestão pública e transparência orçamentária em redações.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Gestão Pública",
+        "Tecnologia",
+        "Orçamento Público",
+        "UEL"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/16/1/",
+      "publishedAt": "2026-12-16T10:57:57.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T11:21:29.038Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "5dd4fb755fe353fa9106d6f0",
+      "title": "Comissão debate inclusão de auxiliares de creche na carreira do magistério no Rio de Janeiro",
+      "summary": "Audiência discute impactos financeiros e alternativas para implementar a inclusão de auxiliares de creche na carreira do magistério municipal.",
+      "repertoryTip": "Use como exemplo de valorização da educação infantil e direitos trabalhistas em redações sobre educação e trabalho.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Infantil",
+        "Carreira do Magistério",
+        "Direitos Trabalhistas",
+        "Municípios"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329064-comissao-debate-inclusao-de-auxiliares-de-creche-na-carreira-do-magisterio-no-rio-de-janeiro",
+      "publishedAt": "2026-12-16T10:50:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T11:21:29.038Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "914a45a3d753f4242e6524e5",
       "title": "Pesquisa da UFPR analisa acesso de gestantes ao pré-natal odontológico",
       "summary": "Estudo da UFPR avaliou dados de 29 municípios da Região Metropolitana sobre o acesso de gestantes ao atendimento odontológico pré-natal.",
@@ -86,6 +169,35 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T10:51:29.749Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "2067ce9dadedd8dfcf0ed734",
+      "title": "Estudo aponta que maioria dos 58 massacres no campo ficou impune em quatro décadas",
+      "summary": "Pesquisa diagnostica massacres no campo entre 1985 e 2022, com a Amazônia liderando 84,5% dos casos, impulsionados pela grilagem de terras.",
+      "repertoryTip": "Use como repertório sobre conflitos fundiários, impunidade e violência no campo em redações de direito, sociologia e geografia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Massacres no Campo",
+        "Impunidade",
+        "Amazônia",
+        "Grilagem de Terras"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "História"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/noticias/em-quatro-decadas-a-maioria-dos-58-massacres-no-campo-ficou-impune-no-brasil-aponta-estudo/",
+      "publishedAt": "2026-12-16T10:35:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T11:21:29.038Z",
+      "relevanceScore": 5
     },
     {
       "id": "0f0c7d1edb41f18bef89041b",
@@ -6090,120 +6202,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T17:21:24.273Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "8aec3e237aea5898705ae9d4",
-      "title": "Como 'Trumpolândia' que recebe o G20 virou saia-justa para delegações",
-      "summary": "A cúpula do G20 será realizada em hotel da família Trump, reacendendo questionamentos sobre conflito de interesses. Brasil e França optaram por se hospedar em outros locais.",
-      "repertoryTip": "Use como exemplo de geopolítica, conflitos de interesse em fóruns internacionais e relações diplomáticas em redações sobre política global.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Geopolítica",
-        "Relações internacionais"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/ck1wrx2ngyqno",
-      "publishedAt": "2026-12-14T15:17:47.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T15:21:27.826Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "fdbbc390edec8ec95b3b04c2",
-      "title": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
-      "summary": "A previsão do mercado financeiro para o IPCA passou de 5,18% para 5,2% este ano, segundo o Boletim Focus do Banco Central. As tensões com o câmbio e a guerra no Oriente Médio influenciam a estimativa.",
-      "repertoryTip": "Cite como exemplo de indicador macroeconômico e impacto da inflação no poder de compra e no orçamento familiar em redações sobre economia e desigualdade.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Inflação",
-        "Economia",
-        "IPCA"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
-      "publishedAt": "2026-12-14T15:05:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T15:21:27.826Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "af4ba3efb80a1d843429d9e1",
-      "title": "Senado vota sanção a bancos que recusarem contas de políticos",
-      "summary": "O Plenário do Senado analisa projeto que busca impedir a discriminação bancária contra pessoas expostas politicamente, além de novas regras para sistemas de pagamentos e transferências financeiras.",
-      "repertoryTip": "Aplique em redações sobre democracia, transparência, combate à corrupção e regulação do setor financeiro no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Democracia",
-        "Legislação",
-        "Sistema Financeiro",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/plenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos",
-      "publishedAt": "2026-12-14T14:44:39.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T14:51:27.379Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "67c1e09bf03453e26bd6581b",
-      "title": "IBGE fecha agenda anual com eventos no Rio e em Vitória após conferência em Natal",
-      "summary": "Após a CONFEST/CONFEGE no Rio Grande do Norte, o IBGE encerra a agenda anual de eventos com atividades no Rio de Janeiro e em Vitória.",
-      "repertoryTip": "Cite como exemplo da atuação do IBGE na produção de dados estatísticos e demográficos para políticas públicas.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "IBGE",
-        "Dados Demográficos",
-        "Políticas Públicas",
-        "Estatística"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49050-apos-conferencia-em-natal-ibge-fecha-agenda-anual-com-eventos-no-rio-brasilia-sao-paulo-e-vitoria.html",
-      "publishedAt": "2026-12-14T14:35:26.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T03:21:22.682Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 165,
+      "checkedAt": "2026-12-16T11:21:07.909Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 164,
       "checkedAt": "2026-12-16T10:51:06.275Z",
@@ -6374,16 +6384,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 145,
-      "checkedAt": "2026-12-16T01:21:11.821Z",
-      "sourcesChecked": 31,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T10:51:06.275Z"
+  "updatedAt": "2026-12-16T11:21:07.909Z"
 }
