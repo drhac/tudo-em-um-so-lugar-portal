@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "349feb0892cce65dc3946ad4",
+      "title": "Senado aprova proteção a investidores em ativos virtuais",
+      "summary": "O PL 4.932/2023 determina que dinheiro e ativos virtuais de investidores fiquem separados do patrimônio das empresas, mesmo em caso de falência. A proposta segue para sanção.",
+      "repertoryTip": "Cite a regulação de criptoativos e proteção ao consumidor como exemplo de legislação financeira e cidadania digital.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Criptomoedas",
+        "Legislação",
+        "Proteção ao Consumidor",
+        "Senado Federal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-protecao-a-investidores-em-ativos-virtuais-seguem-para-sancao",
+      "publishedAt": "2026-12-16T02:15:55.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T02:21:36.060Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f67521a51c1d864cb3e9ddf0",
+      "title": "Câmara aprova campanha Setembro Dourado contra câncer infantojuvenil",
+      "summary": "Projeto institui a campanha Setembro Dourado de conscientização sobre o câncer infantojuvenil e será enviado ao Senado.",
+      "repertoryTip": "Use para abordar políticas públicas de saúde, prevenção e direitos de crianças e adolescentes na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Câncer Infantojuvenil",
+        "Saúde Pública",
+        "Políticas Públicas",
+        "Conscientização"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330104-camara-aprova-projeto-que-institui-a-campanha-setembro-dourado-de-conscientizacao-sobre-o-cancer-infantojuvenil",
+      "publishedAt": "2026-12-16T02:08:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T02:21:36.060Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "41258fe86a819321c7fd31e9",
       "title": "Projeto que moderniza Sistema de Pagamentos Brasileiro vai à sanção",
       "summary": "O Senado aprovou o PL 2.926/2023, que estabelece novas regras de segurança, fiscalização e gerenciamento de riscos para instituições que processam pagamentos e transferências financeiras. O projeto segue para sanção presidencial.",
@@ -6148,66 +6204,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T11:51:34.490Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "4aae9c756b8116a8918315a4",
-      "title": "Rio Grande do Sul tem aviso de grande perigo de tempestades",
-      "summary": "Aviso de grande perigo para tempestades permanece ativo no Rio Grande do Sul, abrangendo faixa do extremo oeste ao extremo sul do estado. Pancadas fortes de chuva, trovoadas, rajadas de vento, eventual queda de granizo e episódios de tempo severo são esperados na Região Sul nos próximos dias, segundo o Instituto Nacional de Meteorologia.",
-      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e vulnerabilidade socioambiental em redações sobre mudanças climáticas, desastres naturais e políticas de prevenção e adaptação.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Mudanças Climáticas",
-        "Eventos Climáticos Extremos",
-        "Rio Grande do Sul",
-        "Meteorologia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciências da Natureza",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-grande-do-sul-tem-aviso-de-grande-perigo-de-tempestades",
-      "publishedAt": "2026-12-14T11:35:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T12:21:25.310Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "516c5634289ad3214efb88a6",
-      "title": "Congresso promulga emenda constitucional do ajuste fiscal (EC 143)",
-      "summary": "O Congresso Nacional promulgou a emenda à Constituição do ajuste fiscal (EC 143). A Câmara retirou do texto três pontos aprovados pelo Senado, incluindo limite a doações de empresas a campanhas e restrições a repasses da União.",
-      "repertoryTip": "Use como exemplo de política fiscal, federalismo e relação entre Executivo e Legislativo em redações de Economia, História e Redação.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Ajuste Fiscal",
-        "Emenda Constitucional",
-        "Federalismo",
-        "Política Pública"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/promulgada-emenda-a-constituicao-do-ajuste-fiscal",
-      "publishedAt": "2026-12-14T11:26:19.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T12:51:18.318Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 147,
+      "checkedAt": "2026-12-16T02:21:18.633Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 146,
       "checkedAt": "2026-12-16T01:51:03.444Z",
@@ -6378,16 +6386,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 127,
-      "checkedAt": "2026-12-15T16:21:05.984Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T01:51:03.444Z"
+  "updatedAt": "2026-12-16T02:21:18.633Z"
 }
