@@ -30,6 +30,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "f33994010e1d84f2d71ed5ef",
+      "title": "Plataforma Lattes passa por reformulação e ganha novas ferramentas",
+      "summary": "O CNPq atualiza a plataforma Lattes com mudanças na busca, no visual e no compartilhamento de currículos acadêmicos e científicos.",
+      "repertoryTip": "Use para discutir ciência, tecnologia e inovação no Brasil, a importância do registro de pesquisadores e o fomento à produção científica.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Plataforma Lattes",
+        "CNPq",
+        "Ciência e Tecnologia",
+        "Currículo Acadêmico"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/plataforma-lattes-passa-por-reformulacao-e-ganha-novas-ferramentas",
+      "publishedAt": "2026-12-16T11:36:58.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T11:51:51.190Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "ca469c36b547494e22b1a64f",
       "title": "Rússia alega motivos contra brasileiros presos em disputa diplomática por suposto espião",
       "summary": "Quatro brasileiros, incluindo a jogadora Letícia Villar, foram condenados na Rússia por crimes ligados a drogas, com penas de até 12 anos.",
@@ -6173,38 +6200,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T16:21:29.562Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "a4a335442377ba96473f7143",
-      "title": "Especialistas debatem mídia, representação e saúde mental de grupos minoritários",
-      "summary": "Especialistas abordam a relação entre mídia, representação e saúde mental de pessoas negras, indígenas e trans. O debate destaca o impacto da mídia na construção de identidades e no bem-estar psicológico.",
-      "repertoryTip": "Aplique em redações sobre racismo, LGBTfobia, representatividade e saúde mental, conectando mídia, direitos humanos e políticas de inclusão.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "historico"
-      ],
-      "topics": [
-        "Saúde Mental",
-        "Representatividade",
-        "Minorias",
-        "Mídia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Filosofia"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/especialistas-abordam-relacao-entre-midia-representacao-e-saude-mental-de-pessoas-negras-indigenas",
-      "publishedAt": "2026-12-14T15:39:54.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T17:21:24.273Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 166,
+      "checkedAt": "2026-12-16T11:51:12.196Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 165,
       "checkedAt": "2026-12-16T11:21:07.909Z",
@@ -6375,16 +6382,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 146,
-      "checkedAt": "2026-12-16T01:51:03.444Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T11:21:07.909Z"
+  "updatedAt": "2026-12-16T11:51:12.196Z"
 }
