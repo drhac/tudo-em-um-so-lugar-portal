@@ -30,6 +30,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "1c478a94100cda6ec5f974f0",
+      "title": "Fim da escala 6x1: o que muda com a maior transformação da jornada de trabalho dos últimos 40 anos",
+      "summary": "Primeiras mudanças da redução da jornada de trabalho entram em vigor após o Supremo negar pedido de mais tempo feito por setores de bens e serviços.",
+      "repertoryTip": "Cite em redações sobre direitos trabalhistas, escala 6x1 e transformação das relações de trabalho no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Jornada de Trabalho",
+        "Direitos Trabalhistas",
+        "Escala 6x1",
+        "STF"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo",
+      "publishedAt": "2026-12-16T08:43:09.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T08:51:28.168Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "6be6640a895886f6ce9a591c",
       "title": "Estanho da Amazônia sob suspeita abastece gigante alemã Thyssenkrupp",
       "summary": "Investigação da DW e Repórter Brasil mostra que a siderúrgica alemã Thyssenkrupp continuou importando minério de estanho da Amazônia mesmo após denúncias de contaminação de rios em território indígena.",
@@ -6174,36 +6201,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T04:21:38.235Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "598b7be007a3d508b6cbbc38",
-      "title": "Qual era a real aparência de Jesus, segundo historiadores",
-      "summary": "Historiadores explicam que a dificuldade para determinar a aparência física de Jesus decorre da ausência de descrições físicas na Bíblia. A matéria aborda a base histórica e cultural das representações cristãs ao longo do tempo.",
-      "repertoryTip": "Use como repertório de patrimônio cultural, história das religiões e construção de narrativas históricas em redações sobre cultura e identidade.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "História das Religiões",
-        "Patrimônio Cultural",
-        "Narrativas Históricas"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cv2jxgkyykro",
-      "publishedAt": "2026-12-14T13:55:07.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T15:51:29.717Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 160,
+      "checkedAt": "2026-12-16T08:51:12.767Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 159,
       "checkedAt": "2026-12-16T08:21:15.997Z",
@@ -6374,16 +6383,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 140,
-      "checkedAt": "2026-12-15T22:51:09.487Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T08:21:15.997Z"
+  "updatedAt": "2026-12-16T08:51:12.767Z"
 }
