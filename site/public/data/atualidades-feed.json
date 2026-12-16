@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "41258fe86a819321c7fd31e9",
+      "title": "Projeto que moderniza Sistema de Pagamentos Brasileiro vai à sanção",
+      "summary": "O Senado aprovou o PL 2.926/2023, que estabelece novas regras de segurança, fiscalização e gerenciamento de riscos para instituições que processam pagamentos e transferências financeiras. O projeto segue para sanção presidencial.",
+      "repertoryTip": "Utilize em discussões sobre regulação do setor financeiro, estabilidade econômica e papel do Estado na supervisão de mercados, relevante para redações de economia e direito.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Sistema Financeiro",
+        "Legislação",
+        "Segurança",
+        "Economia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/projeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao",
+      "publishedAt": "2026-12-16T01:44:07.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T01:51:22.660Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a86396c501829d23203875f4",
+      "title": "Câmara aprova medida provisória do Desenrola Brasil 3.0 com inclusão de MEIs",
+      "summary": "A Câmara dos Deputados aprovou MP que amplia o programa Desenrola Brasil, incluindo microempreendedores individuais. A medida segue agora para análise no Senado Federal.",
+      "repertoryTip": "Aplique em redações sobre inclusão financeira, endividamento, apoio a pequenos negócios e políticas de recuperação econômica pós-pandemia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Desenrola Brasil",
+        "MEI",
+        "Inclusão Financeira",
+        "Crédito"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330061-camara-aprova-medida-provisoria-do-desenrola-brasil-3-0-com-inclusao-de-meis",
+      "publishedAt": "2026-12-16T01:42:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T01:51:22.660Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "40b8275b81805aa74c02ab3a",
       "title": "Câmara aprova incentivos para compra de recicláveis e setores como cultura, saúde e transporte aéreo",
       "summary": "A Câmara dos Deputados aprovou projeto que cria incentivos para a compra de materiais recicláveis e beneficia setores como cultura, saúde e transporte aéreo. A proposta segue agora para análise do Senado.",
@@ -6149,65 +6205,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T12:51:18.318Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "2f116e45f1c0bc4dd6bdafc0",
-      "title": "Trump reúne líderes mundiais no sul da Flórida para cúpula do G20",
-      "summary": "O presidente dos Estados Unidos, Donald Trump, receberá líderes do Grupo dos 20 em seu clube de golfe no sul da Flórida para dois dias de negociações focadas em comércio e fortalecimento de relações. O encontro ocorre após derrotas nas eleições de meio de mandato.",
-      "repertoryTip": "Cite como exemplo de geopolítica contemporânea e papel dos EUA na governança global, abordando comércio internacional e relações diplomáticas na redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Geopolítica",
-        "Comércio Internacional",
-        "EUA"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-reune-lideres-mundiais-no-sul-da-florida-para-cupula-do-g20",
-      "publishedAt": "2026-12-14T11:16:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T11:21:30.742Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "a89a259ccedfcd1cf06977cb",
-      "title": "Projeto assegura condições equivalentes na formação de mulheres e homens no esporte",
-      "summary": "Foi apresentado no Senado projeto que assegura às atletas mulheres condições equivalentes de formação, preparação e desenvolvimento esportivo no futebol. O texto prevê igualdade em instalações, uniformes, calçados, equipamentos, alimentação e transporte.",
-      "repertoryTip": "Use como marco de igualdade de gênero e combate à discriminação no esporte, conectando a direitos sociais e cidadania na redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Igualdade de Gênero",
-        "Esporte",
-        "Direitos Humanos",
-        "Senado"
-      ],
-      "subjects": [
-        "Educação Física",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-assegura-condicoes-equivalentes-na-formacao-de-mulheres-e-homens-no-esporte",
-      "publishedAt": "2026-12-14T11:07:09.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T11:21:30.742Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 146,
+      "checkedAt": "2026-12-16T01:51:03.444Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 145,
       "checkedAt": "2026-12-16T01:21:11.821Z",
@@ -6378,16 +6387,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 126,
-      "checkedAt": "2026-12-15T15:51:07.512Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T01:21:11.821Z"
+  "updatedAt": "2026-12-16T01:51:03.444Z"
 }
