@@ -3112,6 +3112,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "1f5b74723c08acd4e08e3f62",
+      "title": "Fórum de Governança da Internet aborda rápido avanço da IA em Nairobi",
+      "summary": "Encontro reuniu mais de 11 mil participantes; secretário-geral da ONU afirmou que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
+      "repertoryTip": "Use para discutir regulação da inteligência artificial, governança da internet e soberania digital em redações de tecnologia e sociedade.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Governança da Internet",
+        "ONU",
+        "Regulação Digital"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T04:51:21.111Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "6ccab48706de2b3f19d87cac",
       "title": "Comissão aprova projeto que estabelece formação continuada de profissionais para fortalecer educação inclusiva",
       "summary": "A comissão da Câmara dos Deputados aprovou projeto que prevê formação continuada de profissionais para fortalecer a educação inclusiva. O texto segue em análise na Casa.",
@@ -6172,36 +6201,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T13:21:29.681Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "00ede6cba9f40dee19b6cd90",
-      "title": "Terremoto de magnitude 5,8 mata pelo menos 61 pessoas no noroeste da China",
-      "summary": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China. O abalo atingiu uma área rural e montanhosa da província de Gansu, perto da fronteira com Ningxia, a uma profundidade de 10 km.",
-      "repertoryTip": "Cite como exemplo de desastre natural e vulnerabilidade de regiões montanhosas e rurais, abordando gestão de riscos, infraestrutura e resposta humanitária em redações de Geografia e Redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Terremoto",
-        "Desastre Natural",
-        "China",
-        "Gestão de Riscos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
-      "publishedAt": "2026-12-14T12:39:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T12:51:18.318Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 152,
+      "checkedAt": "2026-12-16T04:51:02.624Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 151,
       "checkedAt": "2026-12-16T04:21:01.695Z",
@@ -6372,16 +6383,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 132,
-      "checkedAt": "2026-12-15T18:51:07.591Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T04:21:01.695Z"
+  "updatedAt": "2026-12-16T04:51:02.624Z"
 }
