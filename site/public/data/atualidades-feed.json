@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "9416b52d1b6bd105345a7c19",
+      "title": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
+      "summary": "Três empresas possuem autorização da ANM para pesquisar fosfato em 234 mil hectares da Cadeia Vitória-Trindade. A região é descrita como um 'oásis de biodiversidade', mas ficou fora das unidades de conservação, expondo-a à mineração submarina.",
+      "repertoryTip": "Utilize para debater a tensão entre desenvolvimento econômico, mineração e preservação da biodiversidade marinha, destacando a necessidade de unidades de conservação e licenciamento ambiental.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mineração",
+        "Biodiversidade Marinha",
+        "Meio Ambiente",
+        "Espírito Santo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
+      "publishedAt": "2026-12-16T21:18:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T21:36:32.743Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8a46f625ac947a560ab16b4d",
+      "title": "Cacique Raoni é enterrado em aldeia após cerimônias de despedida",
+      "summary": "O corpo do cacique Raoni Metuktire foi enterrado na aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no Mato Grosso. O líder Mẽbêngôkre morreu aos 94 anos devido a complicações de um câncer no aparelho digestório. Autoridades, incluindo o ministro dos Povos Indígenas, prestaram homenagens durante as cerimônias.",
+      "repertoryTip": "Cite como exemplo de liderança indígena e luta pela preservação de terras e culturas originárias no Brasil, conectando ao debate sobre direitos dos povos indígenas e demarcação de terras.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Indígenas",
+        "Povos Originários",
+        "Cultura Indígena"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias",
+      "publishedAt": "2026-12-16T21:17:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T21:36:32.743Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c4c759aa04f29b279cdeee5b",
       "title": "Avança regulamentação do Conselho de Gestão Fiscal no Senado",
       "summary": "A CTFC aprovou projeto de lei que regulamenta a composição e o funcionamento do Conselho de Gestão Fiscal, órgão previsto na Lei de Responsabilidade Fiscal.",
@@ -26,6 +81,34 @@
       "publishedAt": "2026-12-16T20:53:19.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T21:06:33.949Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "dc351f90a1fcea7dd20ceaae",
+      "title": "Argentina de Milei entra em recessão técnica no terceiro trimestre de 2026",
+      "summary": "A economia argentina contraiu 1,6% no terceiro trimestre de 2026, segundo o Indec, entrando em recessão técnica. O país passa de um cenário de 'crescimento sem emprego' para uma recessão sem emprego, durante o mandato de Javier Milei.",
+      "repertoryTip": "Aplique em redações sobre economia global, políticas neoliberais, crises econômicas na América Latina e os impactos de ajustes fiscais sobre o emprego e a população.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Argentina",
+        "Recessão",
+        "Economia",
+        "Javier Milei"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
+      "publishedAt": "2026-12-16T20:50:19.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T21:36:32.743Z",
       "relevanceScore": 4
     },
     {
@@ -198,6 +281,34 @@
       "publishedAt": "2026-12-16T19:56:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T20:06:38.233Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2b666411fe2e0e3486ade976",
+      "title": "Israel mata dois soldados de força de paz da ONU em ataque na Síria",
+      "summary": "Um bombardeio atingiu um posto das Nações Unidas em área ocupada por tropas israelenses na Síria, deixando dois mortos e 12 feridos. Israel afirmou que o ataque foi acidental e anunciou a abertura de uma investigação.",
+      "repertoryTip": "Cite em discussões sobre geopolítica do Oriente Médio, papel da ONU em missões de paz e conflitos internacionais, abordando o direito internacional humanitário.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Síria-Israel",
+        "ONU",
+        "Forças de Paz",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/israel-mata-dois-soldados-de-for%C3%A7a-de-paz-da-onu-em-ataque-na-s%C3%ADria/a-80245086?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-16T19:50:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T21:36:32.743Z",
       "relevanceScore": 4
     },
     {
@@ -612,6 +723,35 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T18:21:20.731Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "8cadb4ae38207aed9ec4991a",
+      "title": "Enamed: 89% dos bolsistas do Prouni atingem proficiência em Medicina",
+      "summary": "Dados do MEC mostram que 89% dos estudantes de Medicina beneficiados pelo Prouni atingiram o nível de proficiência exigido no Enamed de 2026. O percentual é 16 pontos acima da média nacional, de 73%, indicando bom desempenho dos bolsistas do programa.",
+      "repertoryTip": "Use para discutir políticas de inclusão educacional, o papel do Prouni no acesso ao ensino superior e a qualidade da formação médica no Brasil, conectando educação e saúde pública.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Prouni",
+        "Enamed",
+        "Educação Superior",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/16/enamed-89percent-dos-bolsistas-do-prouni-atingem-proficiencia-em-medicina-contra-73percent-na-media-nacional.ghtml",
+      "publishedAt": "2026-12-16T17:54:50.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T21:36:32.743Z",
+      "relevanceScore": 4
     },
     {
       "id": "c83ba0a7733380c78d5cda57",
@@ -6034,149 +6174,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T23:21:46.651Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "00a82581640ef45390eb0051",
-      "title": "Após morte de Raoni, imprensa mundial destaca impacto de sua luta",
-      "summary": "Veículos estrangeiros exaltam a trajetória do cacique Kayapó Raoni e seu combate de décadas em defesa dos povos indígenas e pela Amazônia.",
-      "repertoryTip": "Use como marco histórico e símbolo da luta ambiental e indígena, conectando ativismo local à repercussão internacional.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Direitos Humanos",
-        "Meio Ambiente"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/ap%C3%B3s-morte-de-raoni-imprensa-mundial-destaca-impacto-de-sua-luta/a-80225149?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T23:18:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T11:51:48.245Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "60f76359e3577d37db5a02d5",
-      "title": "Após morte de Raoni, imprensa mundial destaca legado de sua luta",
-      "summary": "Veículos estrangeiros exaltam a trajetória do cacique Kayapó Raoni Metuktire e seu combate de décadas em defesa dos povos indígenas e pela Amazônia. A repercussão internacional evidencia a relevância global de sua liderança ambiental.",
-      "repertoryTip": "Trabalhe a figura de Raoni como símbolo da defesa ambiental e indígena, conectando luta socioambiental brasileira à agenda global de mudanças climáticas.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Meio Ambiente",
-        "Liderança Indígena"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/ap%C3%B3s-morte-de-raoni-imprensa-mundial-destaca-legado-de-sua-luta/a-80225149?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T23:18:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T21:21:43.706Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "0cb80cf9e05b9c766525950e",
-      "title": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
-      "summary": "A morte do cacique Raoni Metuktire, em Mato Grosso, repercutiu em veículos de comunicação de diferentes países. Jornais como The New York Times, The Guardian, Le Monde e El País destacaram a trajetória da liderança indígena brasileira na defesa dos territórios tradicionais e na luta contra a destruição da Amazônia.",
-      "repertoryTip": "Cite como exemplo de liderança indígena e mobilização socioambiental global na defesa dos povos originários e do bioma amazônico.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Direitos Humanos",
-        "Legado Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia",
-      "publishedAt": "2026-12-14T23:11:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T23:21:46.651Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "863e329980bc1ed9e8f13b15",
-      "title": "Câmara aprova três acordos internacionais e encerra votações",
-      "summary": "Deputados aprovaram acordos entre Brasil e França sobre informações classificadas e entre Brasil e Finlândia sobre proteção e troca de dados.",
-      "repertoryTip": "Use como exemplo de cooperação internacional, diplomacia e troca de informações entre Estados na esfera geopolítica.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Acordos Internacionais",
-        "Diplomacia",
-        "Brasil e França",
-        "Brasil e Finlândia"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329422-deputados-aprovam-tres-acordos-internacionais-e-encerram-votacoes-de-hoje",
-      "publishedAt": "2026-12-14T23:03:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T02:51:31.152Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "e80cc90861d966875841ed38",
-      "title": "Dólar fecha em alta a R$ 5,77 e Ibovespa renova mínima desde janeiro",
-      "summary": "O dólar subiu 0,40% e fechou a R$ 5,77, acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve pregão de perdas, pressionada principalmente pelas ações de mineradoras, com o Ibovespa recuando quase 1% para a faixa dos 163 mil pontos.",
-      "repertoryTip": "Use este dado para ilustrar a volatilidade da economia brasileira frente a pressões externas e o impacto sobre o mercado financeiro em redações sobre economia global ou desenvolvimento nacional.",
-      "axis": "geografico",
-      "secondaryAxes": [],
-      "topics": [
-        "Economia Global",
-        "Mercado Financeiro",
-        "Dólar"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-      "publishedAt": "2026-12-14T22:44:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T22:51:16.642Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 185,
+      "checkedAt": "2026-12-16T21:36:09.226Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 184,
       "checkedAt": "2026-12-16T21:06:05.982Z",
@@ -6347,16 +6356,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 165,
-      "checkedAt": "2026-12-16T11:21:07.909Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T21:06:05.982Z"
+  "updatedAt": "2026-12-16T21:36:09.226Z"
 }
