@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "94bcea59f1fdbc3beb0e88d2",
+      "title": "Política industrial com inovação e comércio exterior vai à sanção",
+      "summary": "O Senado aprovou o PL 4.133/2023, que dá prioridade a produtos e serviços nacionais em compras públicas e concessões, e apoia empresas que exportam bens de maior valor agregado. O texto segue para sanção presidencial.",
+      "repertoryTip": "Útil para discutir desenvolvimento nacional, soberania tecnológica, política industrial e papel do Estado na economia em Redação e questões de História/Geografia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Política Industrial",
+        "Inovação",
+        "Comércio Exterior",
+        "Desenvolvimento Nacional"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/politica-industrial-integrando-inovacao-e-comercio-exterior-vai-a-sancao",
+      "publishedAt": "2026-12-16T00:09:42.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T00:21:27.446Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "720c64fee0bb13ea641dac66",
+      "title": "Rio de Janeiro entra em protocolo de calor nível 3 com 39ºC",
+      "summary": "A cidade do Rio de Janeiro registrou temperatura máxima de 39 graus Celsius às 14h no Aeroporto de Jacarepaguá, segundo a Redemet. A mínima de 22,6ºC foi anotada na estação Alto da Boa Vista pelo Sistema Alerta Rio. Áreas de instabilidade seguem influenciando o tempo na cidade.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e ondas de calor urbanas para discutir mudanças climáticas, vulnerabilidade social e políticas de adaptação em Redação do ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Rio de Janeiro"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Biologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3",
+      "publishedAt": "2026-12-15T23:44:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T00:21:27.446Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f1c4a3b5d8a723fcaba9f4a7",
       "title": "Medidas de apoio à indústria nacional seguem para sanção",
       "summary": "O PL 4.133/2023 prevê preferência a produtos nacionais em compras públicas, restrição de licitações a empresas de capital nacional e instrumentos tributários para proteger o mercado interno.",
@@ -6146,65 +6202,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T10:51:18.947Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "c5384d1cd41b16300e896501",
-      "title": "Como o cacau vem se expandindo na Amazônia sem derrubar a floresta",
-      "summary": "Estudo da Embrapa mostra que o cacau na Amazônia brasileira avança sobre terras já desmatadas, ao contrário da África Ocidental, onde leva à derrubada de florestas nativas. A área cultivada no Pará cresceu um terço.",
-      "repertoryTip": "Cite como exemplo de agricultura sustentável, recuperação de áreas degradadas e desenvolvimento econômico sem desmatamento na Amazônia.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Amazônia",
-        "Agrofloresta",
-        "Desmatamento Zero"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/como-o-cacau-vem-se-expandindo-na-amazonia-sem-derrubar-a-floresta/",
-      "publishedAt": "2026-12-14T09:21:13.985Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T09:21:23.857Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "ed3acbe3a937952eb4a33329",
-      "title": "Consumo de cocaína explode no Reino Unido e mortes superam heroína",
-      "summary": "Mortes por cocaína agora superam as relacionadas à heroína no Reino Unido. Organizações de apoio alertam que as pessoas estão subestimando os riscos da droga.",
-      "repertoryTip": "Use para abordar políticas de saúde pública, consumo de drogas, redução de danos e comparação internacional de epidemias silenciosas.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Drogas",
-        "Reino Unido",
-        "Redução de Danos"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmly5qzx1yedo",
-      "publishedAt": "2026-12-14T09:10:03.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T10:51:18.947Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 143,
+      "checkedAt": "2026-12-16T00:21:08.445Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 142,
       "checkedAt": "2026-12-15T23:51:16.998Z",
@@ -6375,16 +6384,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 123,
-      "checkedAt": "2026-12-15T14:21:08.626Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-15T23:51:16.998Z"
+  "updatedAt": "2026-12-16T00:21:08.445Z"
 }
