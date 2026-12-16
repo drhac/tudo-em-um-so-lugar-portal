@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "c77f710e976e3a924e044164",
+      "title": "Estatuto do Aprendiz define regras sobre jornada dos contratos",
+      "summary": "Projeto aprovado pela Câmara dos Deputados define regras sobre a jornada dos contratos de aprendizagem para preservar o caráter educativo. A proposta seguirá para votação no Senado.",
+      "repertoryTip": "Cite em redações sobre trabalho decente, educação profissional e inclusão social de jovens, destacando a proteção contra a precarização do trabalho estudantil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Trabalho Decente",
+        "Estatuto do Aprendiz",
+        "Jovens",
+        "Legislação Trabalhista"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330574-estatuto-do-aprendiz-define-regras-sobre-jornada-dos-contratos-para-preservar-carater-de-aprendizagem",
+      "publishedAt": "2026-12-16T21:57:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T22:06:25.771Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8c78091b737c7807cd0db8da",
+      "title": "Hugo Motta recebe apoio de 15 partidos para presidência da Câmara",
+      "summary": "A reeleição do presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), ganhou o apoio de 15 partidos. A articulação envolve a criação de um bloco que reunirá 366 deputados, com apoio de PT, PSD, Republicanos, Solidariedade, Avante e Podemos.",
+      "repertoryTip": "Cite como exemplo de articulação política e governabilidade no Brasil, mostrando como alianças partidárias sustentam o comando do Legislativo e influenciam a pauta nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Câmara dos Deputados",
+        "Articulação Política",
+        "Legislativo",
+        "Governabilidade"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-recebe-apoio-de-15-partidos-para-manter-presidencia-da-camara",
+      "publishedAt": "2026-12-16T21:52:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T22:06:25.771Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "cd6254936bb28f069ff4d013",
+      "title": "Alckmin veta benefício ao agronegócio em lei contra tráfico de animais silvestres",
+      "summary": "Texto sancionado elimina dispositivo que previa tratamento diferenciado para atividades agropecuárias na Lei de Crimes Ambientais, vetando benefício ao agronegócio no combate ao tráfico de animais silvestres.",
+      "repertoryTip": "Use em redações sobre crimes ambientais, proteção da biodiversidade e tensão entre desenvolvimento agropecuário e legislação ambiental no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Crimes Ambientais",
+        "Biodiversidade",
+        "Agronegócio",
+        "Tráfico de Animais"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/alckmin-veta-beneficio-ao-agronegocio-em-lei-contra-trafico-de-animais-silvestres/",
+      "publishedAt": "2026-12-16T21:46:09.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T22:06:25.771Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9416b52d1b6bd105345a7c19",
       "title": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
       "summary": "Três empresas possuem autorização da ANM para pesquisar fosfato em 234 mil hectares da Cadeia Vitória-Trindade. A região é descrita como um 'oásis de biodiversidade', mas ficou fora das unidades de conservação, expondo-a à mineração submarina.",
@@ -109,6 +193,33 @@
       "publishedAt": "2026-12-16T20:50:19.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T21:36:32.743Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3c980a96f35137f0807a34f7",
+      "title": "Curso de Medicina da UEM mantém nota máxima no Enamed",
+      "summary": "O curso de Medicina da Universidade Estadual de Maringá (UEM) mantém a nota máxima no Exame Nacional de Desempenho dos Estudantes de Medicina (Enamed), criado em 2025 para avaliar a formação médica no Brasil.",
+      "repertoryTip": "Use como exemplo de qualidade no ensino superior público e avaliação externa de cursos, reforçando o papel das universidades estaduais na formação de profissionais de saúde.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Medicina",
+        "Avaliação Educacional",
+        "UEM"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/curso-de-medicina-da-uem-mantem-nota-maxima-no-enamed",
+      "publishedAt": "2026-12-16T20:39:17.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T22:06:25.771Z",
       "relevanceScore": 4
     },
     {
@@ -6063,120 +6174,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T02:21:29.832Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "997a08ef4bd145352e425fbd",
-      "title": "Data center no Cerrado mineiro acende alerta de risco à biodiversidade",
-      "summary": "Projeto de data center em Paracatu, Minas Gerais, está em área de escassez hídrica e envolve derrubada de árvores no Cerrado.",
-      "repertoryTip": "Use para discutir tensão entre desenvolvimento tecnológico, consumo de recursos hídricos e preservação da biodiversidade no bioma Cerrado.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Cerrado",
-        "Escassez Hídrica",
-        "Data Centers",
-        "Biodiversidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/reportagens/data-center-no-cerrado-mineiro-acende-alerta-de-risco-a-biodiversidade/",
-      "publishedAt": "2026-12-14T23:39:56.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T23:51:25.018Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d40e43777b768c93352a8a87",
-      "title": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
-      "summary": "O Estado brasileiro pediu desculpas pela Chacina da Candelária, ocorrida em 1993, e por atentados contra sobreviventes. Autoridades federais e estaduais pactuaram medidas de reparação, incluindo pagamento de indenizações e formalização de políticas públicas.",
-      "repertoryTip": "Cite como exemplo de reparação histórica e responsabilidade do Estado por violações de direitos humanos, abordando justiça de transição e memória social na redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Reparação Histórica",
-        "Chacina da Candelária"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
-      "publishedAt": "2026-12-14T23:37:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T23:51:25.018Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "853c06dc96f4390f63a99e10",
-      "title": "Câmara aprova acordo entre Brasil e França sobre segurança na troca de informações protegidas",
-      "summary": "A Câmara dos Deputados aprovou acordo entre Brasil e França sobre segurança na troca de informações protegidas; o texto segue para análise do Senado.",
-      "repertoryTip": "Cite como exemplo de cooperação internacional, soberania e proteção de dados em acordos bilaterais entre nações.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Relações Internacionais",
-        "Brasil e França",
-        "Segurança da Informação"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329428-camara-aprova-acordo-entre-brasil-e-franca-sobre-seguranca-na-troca-de-informacoes-protegidas",
-      "publishedAt": "2026-12-14T23:36:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T23:51:25.018Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "c6f6f21111d400c908491ae7",
-      "title": "Morte de Raoni é destaque na imprensa internacional",
-      "summary": "Veículos estrangeiros exaltam trajetória do cacique Kayapó e sua luta de décadas em defesa dos povos indígenas e pela Amazônia.",
-      "repertoryTip": "Use como reforço ao item C1 para mostrar repercussão internacional da luta ambiental e indígena brasileira.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "ambiental"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Imprensa Internacional",
-        "Luta Ambiental"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/morte-de-raoni-%C3%A9-destaque-na-imprensa-internacional/a-80225149?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T23:18:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T23:21:46.651Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 186,
+      "checkedAt": "2026-12-16T22:06:04.322Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 185,
       "checkedAt": "2026-12-16T21:36:09.226Z",
@@ -6347,16 +6356,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 166,
-      "checkedAt": "2026-12-16T11:51:12.196Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T21:36:09.226Z"
+  "updatedAt": "2026-12-16T22:06:04.322Z"
 }
