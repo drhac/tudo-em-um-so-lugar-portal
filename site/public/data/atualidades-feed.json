@@ -845,6 +845,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "cdc425a16fab05a1f90afaa7",
+      "title": "'A singularidade começou': tecnologia já é mais inteligente que humanos, diz fundador da Anthropic?",
+      "summary": "Cofundador da Anthropic afirma que o progresso da IA já supera a compreensão humana, embora outros especialistas tenham refutado a declaração.",
+      "repertoryTip": "Use para debater inteligência artificial, ética tecnológica e os limites da autonomia das máquinas na sociedade.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Tecnologia",
+        "Ética",
+        "Inovação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq33gxrp67k3o",
+      "publishedAt": "2026-12-15T22:02:42.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T05:21:25.832Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3c7e4eae29e4a17ba5db4e92",
       "title": "CCJ aprova inclusão de inteligência artificial na formação de educadores",
       "summary": "A Comissão de Constituição e Justiça da Câmara aprovou projeto que inclui conteúdo sobre inteligência artificial na formação de professores. A proposta segue para o Senado, salvo recurso para votação no Plenário.",
@@ -6172,38 +6201,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T13:51:25.440Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "8ec8ce17019b4c513d54f64e",
-      "title": "Lei destina R$ 300 milhões a ações de defesa civil e desastres",
-      "summary": "Foi publicada lei que abre crédito extraordinário de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional, destinado a socorro a vítimas de desastres, abrigo, alimentos, reconstrução e limpeza de áreas atingidas.",
-      "repertoryTip": "Use como exemplo de política pública de gestão de riscos e resposta a desastres ambientais, conectando à responsabilidade do Estado com a população vulnerável e à adaptação climática.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Defesa Civil",
-        "Desastres Ambientais",
-        "Política Pública",
-        "Gestão de Riscos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/promulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil",
-      "publishedAt": "2026-12-14T12:51:51.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T13:21:29.681Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 153,
+      "checkedAt": "2026-12-16T05:21:02.858Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 152,
       "checkedAt": "2026-12-16T04:51:02.624Z",
@@ -6374,16 +6383,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 133,
-      "checkedAt": "2026-12-15T19:21:14.901Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T04:51:02.624Z"
+  "updatedAt": "2026-12-16T05:21:02.858Z"
 }
