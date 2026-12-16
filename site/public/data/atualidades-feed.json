@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "a88da0e86817b6f3e5bf64a0",
+      "title": "Sancionada lei que aumenta penas para tráfico de animais silvestres",
+      "summary": "Foi sancionada, com veto parcial, a Lei 15.587/2026, que cria crime específico para tráfico de animais silvestres e aumenta penas para caça ilegal, maus-tratos e exportação irregular de peles e couros.",
+      "repertoryTip": "Cite como marco legal recente de proteção ambiental e combate a crimes contra a fauna em redações sobre meio ambiente e direitos dos animais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Legislação Ambiental",
+        "Fauna Silvestre",
+        "Crimes Ambientais"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-lei-que-aumenta-penas-para-trafico-de-animais-silvestres",
+      "publishedAt": "2026-12-16T13:47:45.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:51:38.319Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c6e773ab94d1416e251bb56b",
+      "title": "Um em cada 6 cursos de medicina tem conceito insatisfatório no Enamed",
+      "summary": "O Ministério da Educação informou que 58 cursos de medicina tiveram conceitos insatisfatórios no Exame Nacional de Avaliação da Formação Médica (Enamed). Seis cursos receberam nota 1 e 52 receberam nota 2, números menores que os do ano anterior, quando 107 cursos foram avaliados negativamente.",
+      "repertoryTip": "Cite como exemplo de desafios na qualidade do ensino superior brasileiro e da necessidade de avaliação e regulação dos cursos de medicina na Redação do ENEM e vestibulares.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Avaliação Educacional",
+        "Medicina"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio",
+      "publishedAt": "2026-12-16T13:32:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:51:38.319Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e14b9b3ec6c0d705ed506832",
+      "title": "Liderança indígena saúda título de Doutora Honoris Causa a Claudia Andujar",
+      "summary": "O cacique yanomami Davi Kopenawa participou da cerimônia na USP em que a fotógrafa e ativista Claudia Andujar recebeu título de Doutora Honoris Causa por sua obra e defesa dos povos indígenas.",
+      "repertoryTip": "Use como exemplo de reconhecimento acadêmico à luta indígena e à arte como instrumento de defesa dos direitos humanos e ambientais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Direitos Humanos",
+        "USP"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/comunicados/ya-pihi-topraru-lideranca-indigena-sauda-titulo-de-doutora-honoris-causa-a-claudia-andujar/",
+      "publishedAt": "2026-12-16T13:26:25.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:51:38.319Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f6744e53ee7ac30bda01690a",
       "title": "Chamada pública de bioeconomia contempla três projetos da UEL",
       "summary": "Propostas da UEL envolvem pesquisas em nanotecnologia, biodiversidade e desenvolvimento de bioinsumos contempladas por chamada pública de bioeconomia.",
@@ -107,6 +189,33 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T13:21:40.691Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "553d450bc256c15d623df990",
+      "title": "IBGE divulga dados de calçadas, iluminação e arborização por trecho de rua",
+      "summary": "O IBGE passa a divulgar dados detalhados sobre infraestrutura urbana, incluindo calçadas, iluminação pública, arborização e pavimentação, por trecho de rua, com base no Censo 2022.",
+      "repertoryTip": "Use como dado de geografia urbana para discutir planejamento de cidades, acessibilidade e qualidade de vida em redações e questões de Geografia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Urbanização",
+        "Infraestrutura Urbana",
+        "Censo 2022"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49089-ibge-passa-a-divulgar-dados-de-calcadas-iluminacao-e-arborizacao-por-trecho-de-rua.html",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:51:38.319Z",
+      "relevanceScore": 4
     },
     {
       "id": "62959446973a3eb5658c2a4e",
@@ -6080,122 +6189,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T18:21:36.982Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "878f00627e6319dd70ebde24",
-      "title": "Comissão aprova projeto que proíbe substituir professores por inteligência artificial",
-      "summary": "A proposta aprovada na Câmara dos Deputados veda a substituição de professores por inteligência artificial e segue em análise legislativa.",
-      "repertoryTip": "Use como exemplo do debate sobre IA na educação, valorização do magistério e limites da tecnologia no ensino, relevante para redações sobre tecnologia e futuro do trabalho.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Inteligência artificial",
-        "Educação",
-        "Professores",
-        "Tecnologia educacional"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329038-comissao-aprova-projeto-que-proibe-substituir-professores-por-inteligencia-artificial",
-      "publishedAt": "2026-12-14T18:02:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T18:21:36.982Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "b219f9ef52e6862cf0b4099d",
-      "title": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
-      "summary": "O Instituto Nacional de Inteligência Artificial (Inia) iniciará atividades no Recife na primeira semana de janeiro. O investimento inicial é de R$ 120 milhões, com recursos do FNDCT e apoio da Finep, conforme divulgado pelo MCTI.",
-      "repertoryTip": "Cite como exemplo de política pública de ciência, tecnologia e inovação para discutir soberania tecnológica, desenvolvimento regional e o papel do Estado na promoção da IA no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "educacao",
-        "geografico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Ciência e Tecnologia",
-        "Desenvolvimento Regional"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife",
-      "publishedAt": "2026-12-14T18:01:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T20:21:34.977Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "b14f3cbfe2738c6acdeb96af",
-      "title": "Nigéria é 2º país com mais mortes em conflitos no mundo",
-      "summary": "A Nigéria registra média de 40 mortes por dia em conflitos, perdendo apenas para a Ucrânia. A violência envolve grupos jihadistas, criminosos armados e confrontos comunitários.",
-      "repertoryTip": "Útil para abordar geopolítica africana, conflitos armados e crises humanitárias em redações de relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Conflitos Armados",
-        "África",
-        "Terrorismo",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/nig%C3%A9ria-em-2%C2%BA-lugar-na-lista-de-pa%C3%ADses-com-mais-mortes-em-conflitos/a-80222510?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T17:58:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T07:49:53.934Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "cbc61ca2794d3ca7dc3e1f7f",
-      "title": "Comissão pode votar relatório sobre violência sexual contra crianças e adolescentes",
-      "summary": "A comissão está marcada para votar relatório sobre violência sexual contra crianças e adolescentes, tema que trata de proteção integral e direitos humanos de grupos vulneráveis.",
-      "repertoryTip": "Aplique em redações sobre violação de direitos humanos, proteção à infância e adolescência, e necessidade de políticas públicas de prevenção e acolhimento a vítimas.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência Sexual",
-        "Crianças e Adolescentes",
-        "Direitos Humanos",
-        "Políticas Públicas"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329196-comissao-pode-votar-relatorio-sobre-violencia-sexual-contra-criancas-e-adolescentes",
-      "publishedAt": "2026-12-14T17:55:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T07:21:33.133Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 170,
+      "checkedAt": "2026-12-16T13:51:06.887Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 169,
       "checkedAt": "2026-12-16T13:21:05.637Z",
@@ -6366,16 +6371,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 150,
-      "checkedAt": "2026-12-16T03:51:06.560Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T13:21:05.637Z"
+  "updatedAt": "2026-12-16T13:51:06.887Z"
 }
