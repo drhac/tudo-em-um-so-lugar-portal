@@ -30,6 +30,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "fe2692e41da84b682479aa43",
+      "title": "Especialistas alertam que Meta deve frear 'garimpo ostentação' nas redes sociais",
+      "summary": "Procurador da República na Amazônia Ocidental afirma que a Meta não trata o garimpo ilegal como grave e que suas ações para coibir a promoção da atividade em suas plataformas são insuficientes.",
+      "repertoryTip": "Use para discutir a responsabilidade socioambiental de big techs, a fiscalização de crimes ambientais e a proteção da Amazônia em redações e provas de Geografia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Garimpo Ilegal",
+        "Amazônia",
+        "Redes Sociais",
+        "Crime Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/meta-deve-frear-garimpo-ostentacao-nas-redes-sociais-alertam-especialistas/",
+      "publishedAt": "2026-12-16T09:21:07.478Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T09:21:25.386Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1c478a94100cda6ec5f974f0",
       "title": "Fim da escala 6x1: o que muda com a maior transformação da jornada de trabalho dos últimos 40 anos",
       "summary": "Primeiras mudanças da redução da jornada de trabalho entram em vigor após o Supremo negar pedido de mais tempo feito por setores de bens e serviços.",
@@ -6172,38 +6201,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T14:21:39.070Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "edce7ce08fbccba87bedbdf5",
-      "title": "Livro da Fiocruz discute trabalho em saúde, pandemia e (re)existências",
-      "summary": "Obra da Editora Fiocruz analisa tensões do trabalho na saúde expostas pela Covid-19: precarização, desigualdades e sofrimento, além de experiências de cuidado e solidariedade.",
-      "repertoryTip": "Útil para discutir condições de trabalho, SUS, saúde mental e impactos da pandemia em redações de ENEM e vestibulares.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Trabalho em Saúde",
-        "Pandemia de Covid-19",
-        "Precarização",
-        "Fiocruz"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Saúde",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/novo-livro-da-editora-fiocruz-discute-trabalho-em-saude-pandemia-e-reexistencias",
-      "publishedAt": "2026-12-14T13:58:06.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T04:21:38.235Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 161,
+      "checkedAt": "2026-12-16T09:21:04.974Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 160,
       "checkedAt": "2026-12-16T08:51:12.767Z",
@@ -6374,16 +6383,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 141,
-      "checkedAt": "2026-12-15T23:21:08.982Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T08:51:12.767Z"
+  "updatedAt": "2026-12-16T09:21:04.974Z"
 }
