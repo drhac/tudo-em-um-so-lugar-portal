@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "cd14f434356fcce247cef68e",
+      "title": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+      "summary": "O STF concluiu o julgamento da legislação que estabelece novas regras de dosimetria de penas, podendo beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro.",
+      "repertoryTip": "Use para debater separação dos Poderes, Estado Democrático de Direito e julgamento dos atos antidemocráticos de 8 de janeiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "STF",
+        "8 de Janeiro",
+        "Democracia",
+        "Direito Penal"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo",
+      "publishedAt": "2026-12-16T02:43:14.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T02:51:31.826Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7de64387cb1d8f893698c387",
+      "title": "Senado aprova punição para discriminação bancária a pessoas politicamente expostas",
+      "summary": "O Senado aprovou projeto que pune bancos que negarem abertura ou manutenção de contas por exposição política do cliente, com multa diária de R$ 10 mil.",
+      "repertoryTip": "Aplique em redações sobre cidadania, direito ao acesso a serviços financeiros e combate à exclusão financeira no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Legislação",
+        "Inclusão Financeira",
+        "Democracia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-punicao-para-discriminacao-bancaria-a-pessoas-politicamente-expostas",
+      "publishedAt": "2026-12-16T02:41:27.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T02:51:31.826Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a6131c9ae7c77aa3d0680e9b",
+      "title": "Câmara aprova inclusão de escolas comunitárias no PNAE",
+      "summary": "Proposta aprovada pela Câmara inclui escolas comunitárias entre as beneficiárias do Programa Nacional de Alimentação Escolar e segue para o Senado.",
+      "repertoryTip": "Repertório sobre direito à alimentação escolar, segurança alimentar e políticas públicas de educação no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "PNAE",
+        "Alimentação Escolar",
+        "Política Pública",
+        "Educação"
+      ],
+      "subjects": [
+        "Educação",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330121-camara-aprova-inclusao-de-escolas-comunitarias-entre-beneficiarias-do-programa-nacional-de-alimentacao-escolar",
+      "publishedAt": "2026-12-16T02:35:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T02:51:31.826Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "349feb0892cce65dc3946ad4",
       "title": "Senado aprova proteção a investidores em ativos virtuais",
       "summary": "O PL 4.932/2023 determina que dinheiro e ativos virtuais de investidores fiquem separados do patrimônio das empresas, mesmo em caso de falência. A proposta segue para sanção.",
@@ -6118,95 +6202,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T13:21:29.681Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "b09a415db2c1feb0c7c127fb",
-      "title": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
-      "summary": "Reclassificação brasileira reacende o debate sobre os parâmetros da hipertensão arterial e os novos critérios para diagnóstico da doença.",
-      "repertoryTip": "Útil para redações sobre saúde pública, SUS, prevenção de doenças crônicas e acesso à informação médica confiável.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao",
-        "social"
-      ],
-      "topics": [
-        "Hipertensão",
-        "Saúde Pública",
-        "SUS",
-        "Medicina Preventiva"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Pesquisa FAPESP",
-      "sourceDomain": "revistapesquisa.fapesp.br",
-      "sourceUrl": "https://revistapesquisa.fapesp.br/pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes/",
-      "publishedAt": "2026-12-14T11:57:53.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T13:51:25.440Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "7c1e1d52aaca72ec8240bfc6",
-      "title": "Derrotado nas urnas, Netanyahu incita protestos contra novo governo",
-      "summary": "Protestos violentos marcam fim de semana em Israel, com prisões e slogans contra árabes; ex-premiê Netanyahu, agora na oposição, diz que 'está só começando'.",
-      "repertoryTip": "Repertório de geopolítica do Oriente Médio, democracia, conflitos étnico-religiosos e transição de poder para redações de Relações Internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Conflito Israel-Palestina",
-        "Geopolítica",
-        "Democracia",
-        "Oriente Médio"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/derrotado-nas-urnas-netanyahu-incita-protestos-contra-novo-governo/a-80218287?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T11:45:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T13:51:25.440Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "4bc9d862740bd360d275f4fb",
-      "title": "Consulta a indígenas sobre mineração divide opiniões no Senado",
-      "summary": "O Grupo de Trabalho sobre Regulamentação da Mineração em Terras Indígenas debateu a consulta às comunidades. A Articulação dos Povos Indígenas do Brasil é contra a atividade, enquanto a União Nacional dos Produtores e Agricultores Indígenas defende o interesse de algumas comunidades.",
-      "repertoryTip": "Use para discutir conflitos entre desenvolvimento econômico, direitos dos povos indígenas e soberania sobre territórios tradicionais.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "ambiental"
-      ],
-      "topics": [
-        "Mineração",
-        "Povos Indígenas",
-        "Terras Indígenas",
-        "Consulta Prévia"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Sociologia"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/consulta-a-indigenas-sobre-mineracao-divide-opinioes-no-senado",
-      "publishedAt": "2026-12-14T11:42:52.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T11:51:34.490Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 148,
+      "checkedAt": "2026-12-16T02:51:10.781Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 147,
       "checkedAt": "2026-12-16T02:21:18.633Z",
@@ -6377,16 +6384,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 128,
-      "checkedAt": "2026-12-15T16:51:09.978Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T02:21:18.633Z"
+  "updatedAt": "2026-12-16T02:51:10.781Z"
 }
