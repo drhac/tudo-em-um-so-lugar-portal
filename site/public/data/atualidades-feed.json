@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "id": "fd5a92c1db9e8791c0889db7",
+      "title": "Câmara inaugura nova maquete do Congresso quebrada no 8 de janeiro",
+      "summary": "A Câmara dos Deputados inaugura nova maquete do Congresso Nacional para substituir a danificada durante os atos de 8 de janeiro, junto com exposição sobre Brasília.",
+      "repertoryTip": "Cite como símbolo da reconstrução democrática e patrimônio institucional em redações sobre democracia e 8 de janeiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "8 de Janeiro",
+        "Democracia",
+        "Congresso Nacional",
+        "Patrimônio"
+      ],
+      "subjects": [
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330430-camara-inaugura-nova-maquete-do-congresso-para-substituir-a-que-foi-quebrada-no-8-de-janeiro",
+      "publishedAt": "2026-12-16T18:45:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T18:51:34.644Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8a8cb001d8b1e3f93372065e",
+      "title": "Adolescentes da Fundação CASA conquistam medalhas em Olimpíada de Biologia Sintética",
+      "summary": "Jovens em cumprimento de medida socioeducativa pela Fundação CASA participaram de competição de biologia sintética preparada pela USP e conquistaram medalhas.",
+      "repertoryTip": "Use como exemplo de inclusão educacional e ressocialização por meio da ciência em redações sobre educação e direitos humanos.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Fundação CASA",
+        "Biologia Sintética",
+        "USP",
+        "Inclusão Educacional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/diversidade/adolescentes-da-fundacao-casa-conquistam-medalhas-em-olimpiada-de-biologia-sintetica/",
+      "publishedAt": "2026-12-16T18:31:06.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T18:51:34.644Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6526e92d8721fe929af22cef",
+      "title": "Coleção Entomológica da Fiocruz celebra 125 anos",
+      "summary": "A Coleção Entomológica da Fiocruz completa 125 anos e mobiliza a criação de uma rede de acervos científicos no estado do Rio de Janeiro.",
+      "repertoryTip": "Apresente como exemplo de pesquisa científica brasileira e preservação de acervos biológicos para redações sobre ciência e saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Entomologia",
+        "Pesquisa Científica",
+        "Acervos Biológicos"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/colecao-entomologica-da-fiocruz-celebra-125-anos-e-mobiliza-criacao-de-rede-de-acervos-no-rj",
+      "publishedAt": "2026-12-16T18:20:43.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T18:51:34.644Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "67c9ee89680294bbfa5d990b",
+      "title": "Currais de pesca são alternativa de baixo custo contra erosão na Amazônia",
+      "summary": "Pesquisadores da UFPA testam em Salinópolis currais de pesca como alternativa até 99% mais barata que orlas de concreto para conter erosão na Amazônia.",
+      "repertoryTip": "Apresente como solução sustentável e de baixo custo para erosão costeira em redações sobre meio ambiente e Amazônia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Erosão Costeira",
+        "UFPA",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/videos/currais-de-pesca-contra-a-erosao-alternativa-de-r-10-mil-testada-na-amazonia-para-proteger-o-litoral/",
+      "publishedAt": "2026-12-16T18:15:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T18:51:34.644Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b746c34950188681ee2c05c7",
       "title": "Juazeiro do Norte (CE) como capital nacional das romarias vai à Câmara",
       "summary": "O Senado aprovou projeto de lei que reconhece Juazeiro do Norte (CE) como capital nacional das romarias, destino de milhões de fiéis anualmente, proposta agora encaminhada à Câmara.",
@@ -792,6 +902,33 @@
       "publishedAt": "2026-12-16T13:00:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T13:51:38.319Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c1f6f8ec9a02700258eb4ebd",
+      "title": "IBGE publica nova versão da Base Cartográfica Contínua do Rio de Janeiro",
+      "summary": "O IBGE divulga a versão 2026 da Base Cartográfica Vetorial Contínua do Estado do Rio de Janeiro, atualizando dados territoriais da região entre o Rio de Janeiro e Niterói.",
+      "repertoryTip": "Cite como exemplo de produção de dados geográficos oficiais e planejamento urbano em redações sobre território, mapeamento e políticas públicas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "IBGE",
+        "Cartografia",
+        "Rio de Janeiro",
+        "Planejamento Urbano"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49069-ibge-publica-nova-versao-da-base-cartografica-continua-do-estado-do-rio-de-janeiro.html",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T18:51:34.644Z",
       "relevanceScore": 4
     },
     {
@@ -6037,147 +6174,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T10:21:41.153Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "49bce10ab20df91b430d665a",
-      "title": "Comissão aprova projeto que cria monitoramento de estudantes com deficiência nas universidades",
-      "summary": "A comissão da Câmara dos Deputados aprovou proposta que cria monitoramento de estudantes com deficiência nas universidades; o projeto segue em análise na Casa.",
-      "repertoryTip": "Aplique em discussões sobre inclusão educacional, acessibilidade no ensino superior e políticas públicas de garantia de direitos.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Educação Inclusiva",
-        "Deficiência",
-        "Ensino Superior"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Educação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329022-comissao-aprova-projeto-que-cria-monitoramento-de-estudantes-com-deficiencia-nas-universidades",
-      "publishedAt": "2026-12-14T20:29:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T21:21:26.958Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "df47e5318baad1a5ccf2a675",
-      "title": "UE sanciona iranianos por ciberataques a supermercados franceses",
-      "summary": "Hackers elevaram temperatura de geladeiras e freezers, causando prejuízos ao varejo. O bloco responsabiliza unidade da Guarda Revolucionária do Irã e sanciona três de seus integrantes.",
-      "repertoryTip": "Cite as sanções da UE a iranianos por ciberataques para abordar geopolítica digital, segurança cibernética e conflitos internacionais contemporâneos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Cibersegurança",
-        "Relações Internacionais",
-        "União Europeia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/ue-sanciona-iranianos-por-ciberataques-a-supermercados-franceses/a-80223306?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T20:22:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T20:51:25.508Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "e64ce44bb293c7d18de3efaa",
-      "title": "Lula decreta luto oficial de 3 dias por morte do cacique Raoni",
-      "summary": "O presidente Lula decretou luto oficial pela morte do cacique Raoni, líder Kayapó e voz global da Amazônia. Reações de líderes como Macron e Sônia Guajajara destacam sua importância internacional.",
-      "repertoryTip": "Use como marco da luta indígena e ambiental, citando a defesa da Amazônia e a articulação internacional dos povos originários.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmglr7j4xx4ko",
-      "publishedAt": "2026-12-14T20:19:18.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T20:21:34.977Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "f712d5aafaaa76c59fde38bf",
-      "title": "Governo da Argentina diz que vai classificar PCC e Comando Vermelho como grupos terroristas",
-      "summary": "O governo da Argentina anunciou que classificará o Primeiro Comando da Capital (PCC) e o Comando Vermelho (CV) como organizações terroristas.",
-      "repertoryTip": "Cite para debater crime organizado transnacional, cooperação internacional em segurança e os desafios do combate ao tráfico de drogas na América do Sul.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Crime Organizado",
-        "Relações Internacionais",
-        "Segurança Pública"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/14/governo-da-argentina-diz-que-vai-classificar-pcc-e-comando-vermelho-como-grupos-terroristas.ghtml",
-      "publishedAt": "2026-12-14T20:14:12.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T20:21:34.977Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "870dd24c2978bb6bb46a0325",
-      "title": "Projeto avalia impactos de incêndios e chuvas sobre qualidade da água no Baixo Tapajós",
-      "summary": "Projeto avalia impactos de incêndios e das primeiras chuvas sobre a qualidade da água no Baixo Tapajós. A pesquisa busca entender como esses fenômenos afetam os recursos hídricos da região.",
-      "repertoryTip": "Apresente o estudo do Baixo Tapajós como exemplo de pesquisa científica sobre impactos ambientais em ecossistemas amazônicos e qualidade da água.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "saude",
-        "geografico"
-      ],
-      "topics": [
-        "Qualidade da Água",
-        "Incêndios Florestais",
-        "Amazônia"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Química"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/projeto-avalia-impactos-de-incendios-e-das-primeiras-chuvas-sobre-qualidade-da-agua-no-baixo",
-      "publishedAt": "2026-12-14T20:12:56.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T20:51:25.508Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 180,
+      "checkedAt": "2026-12-16T18:51:10.578Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 179,
       "checkedAt": "2026-12-16T18:21:03.763Z",
@@ -6348,16 +6356,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 160,
-      "checkedAt": "2026-12-16T08:51:12.767Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T18:21:03.763Z"
+  "updatedAt": "2026-12-16T18:51:10.578Z"
 }
