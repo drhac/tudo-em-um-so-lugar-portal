@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "id": "72ebdc3d243e08a87ce75add",
+      "title": "Novo Congresso ameaça ampliação de áreas protegidas no Pantanal",
+      "summary": "Propostas que sustentam a ampliação de unidades de conservação no Pantanal, uma delas em regime de urgência, devem ser lideradas pela deputada Coronel Fernanda (PL-MT) em 2027.",
+      "repertoryTip": "Use para debater conservação de biomas, pressão do agronegócio e política ambiental brasileira na Redação ENEM.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Pantanal",
+        "Unidades de Conservação",
+        "Política Ambiental",
+        "Biomas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/novo-congresso-ameaca-ampliacao-de-areas-protegidas-no-pantanal/",
+      "publishedAt": "2026-12-16T20:23:56.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:36:26.792Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a667d35fc78520b30deb0747",
+      "title": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+      "summary": "A Fundação Biblioteca Nacional, a ABIN e o LNCC firmaram protocolo de intenções para criar uma inteligência artificial brasileira. O projeto utilizará mais de 3 milhões de documentos de livre acesso, incluindo mais de 8 mil títulos de periódicos.",
+      "repertoryTip": "Cite como exemplo de soberania tecnológica e uso do patrimônio cultural para inovação nacional na Redação ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Biblioteca Nacional",
+        "Soberania Tecnológica",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "Redação",
+        "Tecnologia",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+      "publishedAt": "2026-12-16T20:16:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:36:26.792Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "859d9241231aa20808a16226",
+      "title": "Política de economia circular, que prioriza reúso e conserto, vai à sanção",
+      "summary": "O Senado aprovou o PL 1.874/2022, que institui a Política Nacional de Economia Circular, priorizando reaproveitamento, reparo, reúso e remanufatura de materiais e produtos. O projeto segue para sanção presidencial.",
+      "repertoryTip": "Excelente repertório para Redação sobre sustentabilidade, consumo consciente e políticas públicas ambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Economia Circular",
+        "Sustentabilidade",
+        "Política Nacional",
+        "Reciclagem"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/politica-de-economia-circular-que-prioriza-reuso-e-conserto-vai-a-sancao",
+      "publishedAt": "2026-12-16T20:14:24.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:36:26.792Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3861a1aa7c441d1113bf6e55",
+      "title": "Governo pede mudanças no Orçamento de 2027 após aprovação de medidas de ajuste fiscal",
+      "summary": "Uma das propostas destina R$ 1,8 bilhão à gestão e à fiscalização de benefícios previdenciários e assistenciais, após aprovação de medidas de ajuste fiscal.",
+      "repertoryTip": "Útil para discutir gasto público, previdência e desigualdade social na Redação e em questões de Economia e Sociologia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Ajuste Fiscal",
+        "Previdência Social",
+        "Desigualdade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330486-governo-pede-mudancas-no-orcamento-de-2027-apos-aprovacao-de-medidas-de-ajuste-fiscal",
+      "publishedAt": "2026-12-16T20:13:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:36:26.792Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9addfb41985fb3650fbef73c",
       "title": "Comissão aprova inclusão do princípio da insignificância no Código Penal",
       "summary": "Uma comissão aprovou projeto de lei que inclui o princípio da insignificância no Código Penal brasileiro; a proposta segue agora para análise do Senado Federal.",
@@ -6059,122 +6175,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T22:21:21.488Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "70acdf9bda179b33bebb0936",
-      "title": "Raoni Metuktire: uma vida em defesa da floresta",
-      "summary": "Reportagem da BBC News Brasil destaca a trajetória do líder indígena Raoni Metuktire em defesa da floresta e das causas indígena e ambiental em nível mundial.",
-      "repertoryTip": "Cite como símbolo da luta indígena e ambientalista brasileira, conectando ativismo, preservação da Amazônia e direitos dos povos originários em redações.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Ativismo Ambiental",
-        "Direitos Indígenas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/watch/c804w6095rn5o",
-      "publishedAt": "2026-12-14T21:53:38.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T22:21:21.488Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "c8e898ff05216f4a399cd081",
-      "title": "Comissão aprova projeto que considera custo de produção na definição do preço mínimo do leite",
-      "summary": "A comissão da Câmara dos Deputados aprovou proposta que prevê a inclusão do custo de produção na definição do preço mínimo do leite. O projeto segue em análise na Casa.",
-      "repertoryTip": "Use para discutir política agrícola, segurança alimentar, renda do campo e desigualdade regional em redações de ENEM e vestibulares.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Preço Mínimo",
-        "Agricultura Familiar",
-        "Segurança Alimentar",
-        "Câmara dos Deputados"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329187-comissao-aprova-projeto-que-considera-custo-de-producao-na-definicao-do-preco-minimo-do-leite",
-      "publishedAt": "2026-12-14T21:51:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T22:21:21.488Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "030ea15abeb81d9ca0de33bf",
-      "title": "Coleções particulares usam sagrado para justificar guarda de animais silvestres",
-      "summary": "Reportagem investiga como coleções particulares encontram no sagrado justificativa para práticas de guarda e exploração de imagens de animais silvestres.",
-      "repertoryTip": "Use em redações sobre meio ambiente, proteção da fauna, crenças e tráfico de animais silvestres.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Fauna Silvestre",
-        "Meio Ambiente",
-        "Tráfico de Animais",
-        "Crenças"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/colunas/dura-lex-sed-lex-pero-no-mucho/",
-      "publishedAt": "2026-12-14T21:31:17.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T04:21:38.235Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f6295b9fc2509b6f529d009f",
-      "title": "Senado celebra os 50 anos da Universidade Estadual Paulista",
-      "summary": "O Senado realizou sessão especial para comemorar os 50 anos da Unesp, instituição com mais de 130 cursos de graduação e 140 programas de pós-graduação, reconhecida em rankings internacionais de ensino superior.",
-      "repertoryTip": "Use este marco para discutir a expansão do ensino superior público, a democratização do acesso à universidade e o papel das universidades estaduais no desenvolvimento científico do Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Unesp",
-        "Democratização da Educação",
-        "Pesquisa Universitária"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-celebra-os-50-anos-da-universidade-estadual-paulista",
-      "publishedAt": "2026-12-14T21:27:54.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T00:21:18.381Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 183,
+      "checkedAt": "2026-12-16T20:36:06.418Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 182,
       "checkedAt": "2026-12-16T20:06:08.993Z",
@@ -6345,16 +6357,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 163,
-      "checkedAt": "2026-12-16T10:21:15.996Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T20:06:08.993Z"
+  "updatedAt": "2026-12-16T20:36:06.418Z"
 }
