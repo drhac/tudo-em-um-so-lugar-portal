@@ -197,6 +197,61 @@
       "relevanceScore": 5
     },
     {
+      "id": "d3b773574b5cffc2185e71f3",
+      "title": "PEC do fim da reeleição pode ser votada pelo Plenário do Senado",
+      "summary": "A PEC 12/2022, que propõe o fim da reeleição para cargos do Executivo, está pronta para votação em Plenário após aprovação na CCJ. A votação, prevista para terça-feira (15), foi adiada por falta de acordo entre os senadores.",
+      "repertoryTip": "Cite como exemplo de debate sobre reforma política e alternância de poder, discutindo os impactos da reeleição na democracia brasileira e na estabilidade institucional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Reforma Política",
+        "Democracia",
+        "Legislação"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/pec-do-fim-da-reeleicao-pode-ser-votada-ainda-nesta-semana-pelo-plenario",
+      "publishedAt": "2026-12-16T02:31:24.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T04:21:15.864Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a859c3e84e6ba438c2df7174",
+      "title": "Câmara aprova prevenção de depressão e suicídio em pessoas com TEA",
+      "summary": "Projeto aprovado pela Câmara prevê medidas de prevenção da depressão e do suicídio voltadas a pessoas com Transtorno do Espectro Autista. O texto segue para o Senado e dará origem à Lei Fernanda Fialho.",
+      "repertoryTip": "Use para abordar inclusão, saúde mental e direitos das pessoas com deficiência, destacando a necessidade de políticas públicas acessíveis e humanizadas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Saúde Mental",
+        "Inclusão",
+        "TEA",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330109-camara-aprova-projeto-que-preve-medidas-de-prevencao-da-depressao-e-do-suicidio-de-pessoas-com-tea",
+      "publishedAt": "2026-12-16T02:23:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T04:21:15.864Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "349feb0892cce65dc3946ad4",
       "title": "Senado aprova proteção a investidores em ativos virtuais",
       "summary": "O PL 4.932/2023 determina que dinheiro e ativos virtuais de investidores fiquem separados do patrimônio das empresas, mesmo em caso de falência. A proposta segue para sanção.",
@@ -6144,67 +6199,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T12:51:18.318Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "84f460b182a21f6de20ad1b4",
-      "title": "Reino Unido acusa Rússia de ataque cibernético contra setor energético",
-      "summary": "Reino Unido impôs sanções a unidade russa considerada responsável por ataque cibernético contra o setor energético, ocorrido em junho. Comitê especializado acredita que guerra híbrida se intensificará em 2027.",
-      "repertoryTip": "Cite em redações sobre geopolítica, guerra híbrida, segurança energética e conflitos internacionais contemporâneos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Geopolítica",
-        "Guerra Cibernética",
-        "Reino Unido",
-        "Rússia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/reino-unido-acusa-r%C3%BAssia-de-ataque-cibern%C3%A9tico-contra-setor-energ%C3%A9tico/a-80218905?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T12:07:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T12:21:25.310Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b7c64b0e109f42eec8f282f8",
-      "title": "Debate aponta preocupação com avanço da IA e vulnerabilidade cibernética",
-      "summary": "Avanço acelerado da inteligência artificial elevou frequência e complexidade de ataques cibernéticos, com perdas que podem chegar a R$ 45 bilhões por ano no Brasil. Audiência pública da CCT do Senado discutiu soberania digital e disputa geopolítica entre China e Estados Unidos.",
-      "repertoryTip": "Use como repertório sobre tecnologia, segurança nacional, soberania digital e regulação da inteligência artificial em redações sobre ciência, tecnologia e inovação.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Segurança Cibernética",
-        "Soeiranidade Digital",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/debate-aponta-preocupacao-com-avanco-da-ia-e-vulnerabilidade-cibernetica",
-      "publishedAt": "2026-12-14T12:02:44.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T12:21:25.310Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 151,
+      "checkedAt": "2026-12-16T04:21:01.695Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 150,
       "checkedAt": "2026-12-16T03:51:06.560Z",
@@ -6375,16 +6381,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 131,
-      "checkedAt": "2026-12-15T18:21:04.236Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T03:51:06.560Z"
+  "updatedAt": "2026-12-16T04:21:01.695Z"
 }
