@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "01b5f0ac53c37772aa7cbe2f",
+      "title": "Câmara aprova punição para indução ao suicídio em violência doméstica",
+      "summary": "A Câmara dos Deputados aprovou proposta que pune quem induzir ao suicídio mulher em situação de violência doméstica. O projeto segue agora para análise do Senado.",
+      "repertoryTip": "Cite em redações sobre feminicídio, violência de gênero e proteção legal às mulheres no contexto do direito brasileiro.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência Doméstica",
+        "Direitos da Mulher",
+        "Legislação",
+        "Suicídio"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330136-camara-aprova-punicao-para-quem-induzir-ao-suicidio-mulher-em-situacao-de-violencia-domestica",
+      "publishedAt": "2026-12-16T03:13:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T03:21:23.498Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cd14f434356fcce247cef68e",
       "title": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
       "summary": "O STF concluiu o julgamento da legislação que estabelece novas regras de dosimetria de penas, podendo beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro.",
@@ -54,6 +82,34 @@
       "publishedAt": "2026-12-16T02:41:27.000Z",
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-16T02:51:31.826Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0d274097b4ebb8901e583593",
+      "title": "Senado aprova benefícios tributários para Copa Feminina de 2027",
+      "summary": "O Senado aprovou projeto de lei que concede incentivos fiscais para a realização da Copa do Mundo Feminina de Futebol no Brasil em 2027. A proposta segue para sanção presidencial.",
+      "repertoryTip": "Use como exemplo de políticas públicas de incentivo ao esporte feminino e igualdade de gênero em redações de sociologia e direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Copa do Mundo Feminina",
+        "Incentivo Fiscal",
+        "Esporte Feminino",
+        "Legislação"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovados-beneficios-tributarios-para-copa-feminina-de-futebol",
+      "publishedAt": "2026-12-16T02:35:25.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T03:21:23.498Z",
       "relevanceScore": 4
     },
     {
@@ -420,6 +476,33 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T23:21:31.360Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "b10e17c1333d527fe9ef7bce",
+      "title": "Brasil registra novas mortes por mpox e casos dobram no ano",
+      "summary": "O Ministério da Saúde confirmou quatro óbitos por mpox no país; o número de casos dobrou em 2026, embora ainda esteja abaixo do surto de 2022.",
+      "repertoryTip": "Cite em redações sobre vigilância epidemiológica, vacinação e resposta do SUS a surtos de doenças infecciosas.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mpox",
+        "Surto",
+        "Ministério da Saúde",
+        "Vacinação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo",
+      "publishedAt": "2026-12-15T22:59:23.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T03:21:23.498Z",
+      "relevanceScore": 4
     },
     {
       "id": "eb1112dffcc658998c6a4623",
@@ -6117,94 +6200,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T15:21:27.826Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "a619287df0d33157419ace1d",
-      "title": "Turismo internacional cresce 1,3% nos primeiros nove meses de 2026",
-      "summary": "Dados do Barômetro Mundial do Turismo da ONU mostram alta de 1,3% nas chegadas internacionais nos primeiros nove meses de 2026, com exceção do Oriente Médio. El Salvador, Butão e Palau registraram os maiores aumentos.",
-      "repertoryTip": "Cite para discutir geografia do turismo, desigualdades regionais na economia global e impactos de tensões geopolíticas em setores econômicos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Turismo Internacional",
-        "Economia Global",
-        "ONU",
-        "Geografia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855155",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T16:51:25.878Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "06df4e06660db56e496a11a0",
-      "title": "El Niño forte coloca mais de 2 milhões de crianças em risco no Burundi",
-      "summary": "O evento climático extremo El Niño está causando risco de inundações e deslizamentos de terra no Burundi. A situação compromete o acesso das crianças a água potável, serviços de saúde, nutrição, educação e proteção.",
-      "repertoryTip": "Cite como exemplo de como fenômenos climáticos extremos agravam vulnerabilidades sociais e afetam direitos básicos de populações em países em desenvolvimento.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "El Niño",
-        "Mudanças Climáticas",
-        "Direitos da Criança"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855165",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T22:51:16.642Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "8a0ab913b1a1f54dba4d84e7",
-      "title": "Incêndio atinge prédios próximos à Rua 25 de Março em São Paulo",
-      "summary": "Três ruas foram interditadas pelo Corpo de Bombeiros no entorno da Rua 25 de Março, no centro de São Paulo, devido a um incêndio que atingiu pelo menos sete imóveis. Um prédio de cerca de dez andares continua em chamas com risco de desabamento.",
-      "repertoryTip": "Cite como exemplo de risco urbano, precariedade de edificações antigas e desafios da gestão de centros históricos, conectando à ocupação do solo e à segurança pública nas cidades.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Risco Urbano",
-        "Centro Histórico",
-        "Segurança Pública",
-        "São Paulo"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
-      "publishedAt": "2026-12-14T11:58:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T13:21:29.681Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 149,
+      "checkedAt": "2026-12-16T03:21:02.898Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 148,
       "checkedAt": "2026-12-16T02:51:10.781Z",
@@ -6375,16 +6382,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 129,
-      "checkedAt": "2026-12-15T17:21:03.256Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T02:51:10.781Z"
+  "updatedAt": "2026-12-16T03:21:02.898Z"
 }
