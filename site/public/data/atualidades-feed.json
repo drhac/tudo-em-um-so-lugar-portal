@@ -55,6 +55,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "e257a9166ad5048c6c6da5cc",
+      "title": "Enamed: 49 cursos de medicina atingem nota máxima no Brasil",
+      "summary": "O MEC informou que 49 cursos de medicina no país tiveram nota máxima (5) no Exame Nacional de Avaliação da Formação Médica (Enamed). Ao todo, estudantes de 352 cursos fizeram a prova, que é obrigatória para o exercício da profissão no Brasil. Entre os cursos com nota máxima, 36 são de faculdades públicas (19 federais e 17 estaduais).",
+      "repertoryTip": "Cite como exemplo de qualidade do ensino público superior e da avaliação da formação médica no Brasil, útil para redações sobre educação, saúde pública e valorização do SUS.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Ensino Médico",
+        "Enamed",
+        "Educação Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame",
+      "publishedAt": "2026-12-16T13:31:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T14:21:32.006Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e14b9b3ec6c0d705ed506832",
       "title": "Liderança indígena saúda título de Doutora Honoris Causa a Claudia Andujar",
       "summary": "O cacique yanomami Davi Kopenawa participou da cerimônia na USP em que a fotógrafa e ativista Claudia Andujar recebeu título de Doutora Honoris Causa por sua obra e defesa dos povos indígenas.",
@@ -164,6 +191,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "614709843c8cac08d6d447de",
+      "title": "Estudo da USP mostra perda de gene reduz virulência de bactéria",
+      "summary": "Pesquisa da USP mostra que alterar o gene phoU em Pseudomonas aeruginosa, bactéria associada a infecções hospitalares, enfraquece o microrganismo e eleva sua sensibilidade a antibióticos. O estudo abre pistas para saúde e limpeza de efluentes.",
+      "repertoryTip": "Cite como exemplo de pesquisa científica brasileira aplicada ao combate de infecções hospitalares e resistência a antibióticos, relevante para redações sobre ciência e saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Resistência a Antibióticos",
+        "Pesquisa Científica",
+        "Infecções Hospitalares"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/ciencias/perda-de-gene-em-bacteria-reduz-virulencia-e-eleva-sensibilidade-a-antibioticos/",
+      "publishedAt": "2026-12-16T13:03:39.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T14:21:32.006Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f6be7eb6a4bfb3a667c520d2",
       "title": "Mulheres gastam 12 horas semanais a mais que homens com trabalho doméstico",
       "summary": "Em 2025, cerca de oito em cada dez pessoas de 14 anos ou mais realizaram trabalho doméstico ou de cuidado não remunerado. Mulheres pretas apresentaram a maior taxa de realização desse trabalho.",
@@ -243,6 +297,34 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T13:21:40.691Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "85e4b6ad6c5f20b843511b10",
+      "title": "Trump quer impor tarifas aos jatos da Embraer",
+      "summary": "Notícia do The Conversation Brasil analisa a possível imposição de tarifas aos jatos da Embraer pelos EUA. Cerca de 800 aeronaves E175, com capacidade para 76 a 88 passageiros, já operam nos EUA, majoritariamente em rotas de curta distância.",
+      "repertoryTip": "Cite como exemplo de relações comerciais internacionais, protecionismo e indústria brasileira de aviação, útil para redações sobre economia global e geopolítica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Embraer",
+        "Tarifas",
+        "Comércio Internacional",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/trump-quer-impor-tarifas-aos-jatos-da-embraer-impactos-sem-ajudar-nas-vendas-de-avioes-americanos-299316",
+      "publishedAt": "2026-12-16T12:47:05.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T14:21:32.006Z",
+      "relevanceScore": 4
     },
     {
       "id": "ad93f06f3be6d61d8f781f5a",
@@ -6104,94 +6186,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T22:21:21.488Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "537fa27de63d6a24e1c77ea8",
-      "title": "Comissão aprova regras para viagens de táxi entre municípios e estados",
-      "summary": "A comissão da Câmara dos Deputados aprovou projeto que regulamenta viagens de táxi entre municípios e estados; a proposta segue em análise na Casa.",
-      "repertoryTip": "Cite em redações sobre mobilidade urbana, regulamentação do trabalho e direitos dos trabalhadores de aplicativos e táxis.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Mobilidade Urbana",
-        "Trabalho",
-        "Legislação",
-        "Transporte"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329099-comissao-aprova-regras-para-viagens-de-taxi-entre-municipios-e-estados",
-      "publishedAt": "2026-12-14T18:21:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T06:51:25.082Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "e954bc9b7191d1d7ec5293cb",
-      "title": "Cacique Raoni sensibilizou o mundo sobre a Amazônia",
-      "summary": "O cacique do povo Kayapó se tornou uma das principais lideranças indígenas do mundo e símbolo da luta pela preservação da Amazônia e pelos direitos dos povos originários.",
-      "repertoryTip": "Cite como símbolo da defesa ambiental e dos direitos indígenas, conectando luta histórica dos povos originários à preservação da Amazônia e à geopolítica ambiental global.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Povos indígenas",
-        "Amazônia",
-        "Direitos humanos",
-        "Liderança indígena"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6pw0zxxkn7o",
-      "publishedAt": "2026-12-14T18:17:57.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T18:21:36.982Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "22b517ba4f5565221a3edc13",
-      "title": "Bolsas de mestrado e doutorado crescem quatro vezes desde 2002 no Brasil",
-      "summary": "O total de bolsas de pós-graduação no Brasil cresceu 4,4 vezes em 23 anos, passando de 23,2 mil em 2002 para 101,7 mil no ano passado. Desde 2020, o doutorado tem mais bolsas que o mestrado, com 53,3 mil contra 48,5 mil em 2025.",
-      "repertoryTip": "Cite como exemplo de expansão da educação superior e pós-graduação no Brasil, indicando investimento em ciência e formação de capital humano qualificado para o desenvolvimento nacional.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Pós-graduação",
-        "Bolsas de estudo",
-        "Educação superior",
-        "Ciência e tecnologia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsas-de-mestrado-e-doutorado-cresceram-quatro-vezes-desde-2002",
-      "publishedAt": "2026-12-14T18:10:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T18:21:36.982Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 171,
+      "checkedAt": "2026-12-16T14:21:04.159Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 170,
       "checkedAt": "2026-12-16T13:51:06.887Z",
@@ -6362,16 +6368,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 151,
-      "checkedAt": "2026-12-16T04:21:01.695Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T13:51:06.887Z"
+  "updatedAt": "2026-12-16T14:21:04.159Z"
 }
