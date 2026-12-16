@@ -1,6 +1,141 @@
 {
   "items": [
     {
+      "id": "f6744e53ee7ac30bda01690a",
+      "title": "Chamada pública de bioeconomia contempla três projetos da UEL",
+      "summary": "Propostas da UEL envolvem pesquisas em nanotecnologia, biodiversidade e desenvolvimento de bioinsumos contempladas por chamada pública de bioeconomia.",
+      "repertoryTip": "Use como exemplo de pesquisa aplicada à bioeconomia, biodiversidade e inovação tecnológica em redações sobre desenvolvimento sustentável e ciência.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Bioeconomia",
+        "Biodiversidade",
+        "UEL"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/16/chamada-publica-fundacao-araucaria-voltada-bioeconomia-contempla-tres-projetos-da-uel/",
+      "publishedAt": "2026-12-16T13:13:53.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:21:40.691Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ff19f58e0beba44a49008062",
+      "title": "Governo sanciona lei que cria imposto para big techs",
+      "summary": "O governo federal sancionou, sem vetos, a Lei nº 15.588, que institui a Cide-Digital, tributação sobre grandes plataformas digitais. A legislação amplia a contribuição do setor financeiro e estabelece novas regras para tributação de aplicações financeiras.",
+      "repertoryTip": "Cite como exemplo de regulação estatal da economia digital e tributação de grandes corporações tecnológicas em redações sobre tecnologia, mercado e papel do Estado.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Tributação",
+        "Big Techs",
+        "Economia Digital"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+      "publishedAt": "2026-12-16T13:09:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:21:40.691Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4376747edc14a7d0545bfcaf",
+      "title": "MP do Desenrola estabelece multas por aumento abusivo de combustíveis",
+      "summary": "A medida provisória prevê multas de até R$ 500 milhões por aumento abusivo de preços de combustíveis e recusa injustificada de fornecimento.",
+      "repertoryTip": "Use como exemplo de intervenção estatal na regulação de preços e proteção do consumidor em redações sobre economia e política pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Combustíveis",
+        "Desenrola",
+        "Defesa do Consumidor"
+      ],
+      "subjects": [
+        "Economia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330158-mp-do-desenrola-estabelece-multas-de-ate-r-500-milhoes-por-aumento-abusivo-de-precos-de-combustiveis",
+      "publishedAt": "2026-12-16T13:05:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:21:40.691Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f6be7eb6a4bfb3a667c520d2",
+      "title": "Mulheres gastam 12 horas semanais a mais que homens com trabalho doméstico",
+      "summary": "Em 2025, cerca de oito em cada dez pessoas de 14 anos ou mais realizaram trabalho doméstico ou de cuidado não remunerado. Mulheres pretas apresentaram a maior taxa de realização desse trabalho.",
+      "repertoryTip": "Use como dado sobre divisão sexual do trabalho, desigualdade de gênero e trabalho de cuidado não remunerado em redações sobre direitos sociais e equidade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Desigualdade de Gênero",
+        "Trabalho Doméstico",
+        "IBGE"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49093-mulheres-gastaram-12-horas-semanais-a-mais-que-os-homens-com-trabalho-domestico-e-de-cuidado-em-2025.html",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:21:40.691Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "62959446973a3eb5658c2a4e",
+      "title": "Projeto Saúde nas Ilhas realiza atendimentos em Guaraqueçaba",
+      "summary": "O projeto de extensão da UFPR realiza atendimentos de saúde em comunidades de Guaraqueçaba, no litoral paranaense.",
+      "repertoryTip": "Cite como exemplo de extensão universitária e atenção básica em comunidades de difícil acesso no litoral paranaense.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Extensão Universitária",
+        "Saúde Pública",
+        "UFPR"
+      ],
+      "subjects": [
+        "Educação",
+        "Saúde",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/projeto-saude-nas-ilhas-realiza-atendimentos-de-saude-em-comunidades-de-guaraquecaba/",
+      "publishedAt": "2026-12-16T12:53:07.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:21:40.691Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "ad93f06f3be6d61d8f781f5a",
       "title": "Senado aprova regras contra discriminação bancária de pessoas politicamente expostas",
       "summary": "O Plenário do Senado aprovou projeto que proíbe bancos de recusar abertura de conta ou crédito com base apenas na condição de pessoa politicamente exposta. A proposta retorna à Câmara.",
@@ -56,6 +191,34 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T12:51:34.904Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "064f1eb8781edb6330926f87",
+      "title": "A diplomacia do cacique Raoni, do Xingu para o mundo",
+      "summary": "A luta do líder indígena pelo reconhecimento territorial de seu povo contribuiu para a construção de uma agenda internacional de defesa dos direitos dos povos indígenas.",
+      "repertoryTip": "Cite como exemplo de liderança indígena, demarcação de terras e mobilização internacional em defesa dos direitos dos povos originários.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "ambiental"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Direitos Humanos",
+        "Cacique Raoni"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/a-diplomacia-do-cacique-raoni-do-xingu-para-o-mundo-299219",
+      "publishedAt": "2026-12-16T12:00:19.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T13:21:40.691Z",
+      "relevanceScore": 5
     },
     {
       "id": "8610e83667e5c7fab1c7ae3a",
@@ -6030,179 +6193,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T07:21:33.133Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "9f93b53a9bc6f8ce17191202",
-      "title": "Professores e alunos na Argentina protestam contra cortes universitários de Milei",
-      "summary": "Na Argentina, professores e alunos reivindicam mais recursos para as universidades, afetadas pelos cortes do governo de Javier Milei. As instituições argentinas estão entre as mais prestigiadas da América Latina e enfrentam redução de orçamento e investimentos.",
-      "repertoryTip": "Cite em redações sobre educação pública, cortes orçamentários e crises na América Latina, comparando a situação argentina com debates sobre financiamento universitário no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Educação Pública",
-        "Argentina",
-        "Corte de Orçamento",
-        "Universidades"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/ckedq47n3998o",
-      "publishedAt": "2026-12-14T17:47:26.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T13:21:30.199Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "14e561d31de24b01cf66a8e3",
-      "title": "Senado destaca excelência e inclusão nos 50 anos da Unesp",
-      "summary": "A Universidade Estadual Paulista (Unesp) foi homenageada pelos seus 50 anos em sessão especial do Senado. Parlamentares destacaram o impacto da universidade na sociedade, sua presença em diversas regiões de São Paulo, a excelência acadêmica e a inclusão.",
-      "repertoryTip": "Cite como marco da expansão do ensino superior público brasileiro, vinculando à democratização do acesso à educação e ao papel histórico das universidades estaduais.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "educacao",
-        "social"
-      ],
-      "topics": [
-        "Ensino Superior Público",
-        "Unesp",
-        "Inclusão",
-        "História da Educação"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "História"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/sessao-especial-do-senado-homenageia-unesp-pelos-seus-50-anos",
-      "publishedAt": "2026-12-14T16:56:08.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T17:21:24.273Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "bcbe61643b5294743201605e",
-      "title": "Comissão debate enquadrar auxiliares de enfermagem como técnicos",
-      "summary": "Comissão de Saúde da Câmara realiza audiência pública sobre proposta que permite enquadrar servidores públicos federais ocupantes de cargos de auxiliar de enfermagem na carreira de técnico, desde que tenham diploma de formação técnica.",
-      "repertoryTip": "Use para discutir valorização do trabalho na saúde, condições de trabalho no SUS e políticas de qualificação profissional no setor público.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "educacao"
-      ],
-      "topics": [
-        "Trabalho",
-        "Saúde",
-        "SUS",
-        "Formação Técnica"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328207-comissao-debate-proposta-que-permite-enquadrar-auxiliares-de-enfermagem-como-tecnicos",
-      "publishedAt": "2026-12-14T16:53:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T17:21:24.273Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ca91964f0225d55e76ddf546",
-      "title": "Peru e Equador declaram emergência por efeitos do El Niño",
-      "summary": "Fenômeno climático provoca chuvas intensas e inundações no Equador, onde 63 pessoas morreram. No Peru, aumento dos casos de dengue leva governo a decretar emergência sanitária.",
-      "repertoryTip": "Cite para ilustrar impactos socioambientais do El Niño na América do Sul, conectando clima, desastres naturais e saúde pública.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "saude"
-      ],
-      "topics": [
-        "El Niño",
-        "Desastres Naturais",
-        "América do Sul"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/peru-e-equador-declaram-emerg%C3%AAncia-por-efeitos-do-el-ni%C3%B1o/a-80221555?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T16:36:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T17:51:26.038Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "26dd09e83b25dff0c0b54846",
-      "title": "Senado aprova criação do Observatório do Desenvolvimento Nacional",
-      "summary": "A CCJ do Senado aprovou projeto de resolução que cria o Observatório do Desenvolvimento Nacional. O colegiado acompanhará objetivos estratégicos, indicadores-chave e metas do planejamento de longo prazo do país.",
-      "repertoryTip": "Use como exemplo de institucionalização do planejamento estatal e monitoramento de políticas públicas em redações sobre desenvolvimento e cidadania.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Planejamento Público",
-        "Desenvolvimento Nacional",
-        "Senado Federal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-podera-ter-observatorio-do-desenvolvimento-nacional",
-      "publishedAt": "2026-12-14T16:16:25.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T16:21:29.562Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "516907bb222823057f1a0ec0",
-      "title": "Livro investiga falhas e mistérios da tragédia da Chapecoense 10 anos depois",
-      "summary": "Jornalista argentino passou dez anos investigando a queda do avião da Chapecoense e as circunstâncias que permitiram a sobrevivência de seis pessoas, dez anos após a tragédia.",
-      "repertoryTip": "Cite como exemplo de tragédia aérea, segurança no transporte, luto coletivo e impacto social de eventos catastróficos na memória histórica brasileira.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Tragédia da Chapecoense",
-        "Segurança Aérea",
-        "Memória Histórica",
-        "Impacto Social"
-      ],
-      "subjects": [
-        "História",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo",
-      "publishedAt": "2026-12-14T16:16:12.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T18:51:27.435Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 169,
+      "checkedAt": "2026-12-16T13:21:05.637Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 11,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 168,
       "checkedAt": "2026-12-16T12:51:11.511Z",
@@ -6373,16 +6375,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 149,
-      "checkedAt": "2026-12-16T03:21:02.898Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T12:51:11.511Z"
+  "updatedAt": "2026-12-16T13:21:05.637Z"
 }
