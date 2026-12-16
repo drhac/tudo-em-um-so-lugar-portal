@@ -1,6 +1,140 @@
 {
   "items": [
     {
+      "id": "9addfb41985fb3650fbef73c",
+      "title": "Comissão aprova inclusão do princípio da insignificância no Código Penal",
+      "summary": "Uma comissão aprovou projeto de lei que inclui o princípio da insignificância no Código Penal brasileiro; a proposta segue agora para análise do Senado Federal.",
+      "repertoryTip": "Cite em redações sobre Direito, Justiça e segurança pública para discutir a aplicação da lei e a proporcionalidade das penas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Código Penal",
+        "Direito",
+        "Legislação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330417-comissao-aprova-inclusao-do-principio-da-insignificancia-no-codigo-penal",
+      "publishedAt": "2026-12-16T19:56:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:06:38.233Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d35dfcab9ecfc4addf7d0c4e",
+      "title": "Trabalhadores chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
+      "summary": "Trabalhadores chineses protestaram contra salários atrasados e jornadas exaustivas na fábrica da BYD na Bahia; o grupo foi localizado em Sergipe e as autoridades apuram o caso.",
+      "repertoryTip": "Use como exemplo de condições de trabalho, relações de capital estrangeiro no Brasil e conflitos trabalhistas em zonas industriais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Investimento Estrangeiro",
+        "Conflito Trabalhista"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o",
+      "publishedAt": "2026-12-16T19:44:40.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:06:38.233Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5d58ceac2b79627fb7eff667",
+      "title": "Senadora pede mais poder aos municípios citando exemplo de Santa Catarina",
+      "summary": "A senadora Ivete da Silveira defendeu a descentralização da administração pública para ampliar a participação dos municípios nas decisões governamentais e estimular o desenvolvimento regional.",
+      "repertoryTip": "Utilize como repertório sobre federalismo, autonomia municipal e gestão de políticas públicas no contexto histórico-político brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Federalismo",
+        "Descentralização",
+        "Política Pública"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ivete-cita-exemplo-de-santa-catarina-para-pedir-mais-poder-aos-municipios",
+      "publishedAt": "2026-12-16T19:31:36.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:06:38.233Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "819f997cdcb906d522f3c564",
+      "title": "UEL fortalece parcerias com universidades espanholas e mobilidade acadêmica",
+      "summary": "Comitiva da UEL realizou cinco visitas em três cidades da Espanha, com agendas voltadas à cooperação científica, formação de pesquisadores e mobilidade de estudantes de graduação e pós-graduação.",
+      "repertoryTip": "Use como exemplo de internacionalização do ensino superior e cooperação acadêmica entre Brasil e Europa.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Mobilidade Acadêmica",
+        "Cooperação Internacional"
+      ],
+      "subjects": [
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/16/missao-fortalece-parcerias-com-universidades-espanholas-e-abre-oportunidades-de-pesquisa-e-mobilidade-academica/",
+      "publishedAt": "2026-12-16T19:29:05.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:06:38.233Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "9f3f0636bda3e267cc6f430e",
+      "title": "São Paulo confirma segunda morte por mpox em 2026",
+      "summary": "A Secretaria estadual da Saúde de São Paulo confirmou a segunda morte por mpox em 2026. A vítima era um homem de 41 anos, morador de Mogi Guaçu, com doença autoimune preexistente e sem histórico de viagem ao exterior.",
+      "repertoryTip": "Cite como exemplo de desafios da vigilância epidemiológica e do SUS no controle de doenças emergentes e reemergentes no Brasil.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mpox",
+        "Saúde Pública",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
+      "publishedAt": "2026-12-16T19:22:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:06:38.233Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2bc3d219ba8f6a4975188634",
       "title": "Câmara aprova regulamentação de negociação trabalhista e representação sindical no setor público",
       "summary": "A Câmara aprovou texto que garante representação sindical e prevê licença remunerada para mandato em entidades sindicais no setor público. A medida regulamenta a negociação trabalhista para servidores públicos.",
@@ -112,6 +246,34 @@
       "publishedAt": "2026-12-16T19:07:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T19:26:34.173Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "1fbcef42c679bc6820518d1b",
+      "title": "Mortes, prisões e incursões militares na Palestina seguem mesmo com novo governo em Israel",
+      "summary": "Relatos da Cisjordânia indicam que violência, prisões e incursões militares continuam na Palestina mesmo após a mudança de governo em Israel.",
+      "repertoryTip": "Cite em discussões sobre geopolítica do Oriente Médio, direitos humanos e conflitos internacionais contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Direitos Humanos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/mortes-prisoes-e-incursoes-militares-na-palestina-seguem-mesmo-com-novo-governo-em-israel/",
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:06:38.233Z",
       "relevanceScore": 5
     },
     {
@@ -525,6 +687,34 @@
       "publishedAt": "2026-12-16T14:51:20.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T15:21:36.376Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "74e2c283d6f5ee48cdc92a71",
+      "title": "A mineração do futuro e o futuro da mineração",
+      "summary": "A Indústria 4.0 chega às minas impulsionada pela transição energética, enquanto o país enfrenta queda no número de engenheiros formados.",
+      "repertoryTip": "Aplique em textos sobre desenvolvimento tecnológico, sustentabilidade e desafios da formação profissional no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Mineração",
+        "Transição Energética",
+        "Indústria 4.0"
+      ],
+      "subjects": [
+        "Química",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/a-mineracao-do-futuro-e-o-futuro-da-mineracao/",
+      "publishedAt": "2026-12-16T14:43:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:06:38.233Z",
       "relevanceScore": 4
     },
     {
@@ -1659,6 +1849,34 @@
       "publishedAt": "2026-12-16T08:00:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T08:21:30.107Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5cfddca7655f283e5aa3dd3a",
+      "title": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios",
+      "summary": "O IBGE concluiu a etapa de entrevistas da Pesquisa Nacional de Saúde (PNS 2026), realizada em parceria com o Ministério da Saúde, visitando mais de 140 mil domicílios em todo o país.",
+      "repertoryTip": "Use como fonte de dados socioeconômicos e de saúde para fundamentar argumentos sobre desigualdades regionais e acesso a serviços no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "IBGE",
+        "Pesquisa Nacional de Saúde",
+        "Dados Demográficos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49113-ibge-encerra-coleta-da-pesquisa-nacional-de-saude-2026-com-mais-de-140-mil-domicilios-visitados-no-pais.html",
+      "publishedAt": "2026-12-16T07:33:14.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T20:06:38.233Z",
       "relevanceScore": 5
     },
     {
@@ -5954,233 +6172,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-15T00:21:18.381Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "128a2df58fa8746aa44f6a3c",
-      "title": "CMO eleva previsão de receita para 2027 em R$ 15,1 bilhões",
-      "summary": "A Comissão Mista de Orçamento aprovou aumento na previsão de receitas primárias da União para 2027, impulsionado pela contribuição sobre plataformas digitais.",
-      "repertoryTip": "Cite para debater reforma tributária, arrecadação pública e o papel do Estado na economia digital brasileira.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Plataformas Digitais",
-        "Receita Federal",
-        "Economia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/cmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027",
-      "publishedAt": "2026-12-14T21:26:17.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T02:51:31.152Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b84fccdefcfaca3e809a8f09",
-      "title": "Macron lamenta morte do cacique Raoni; Lula decreta luto de três dias",
-      "summary": "O presidente francês lamentou a morte do líder Kayapó Raoni e prometeu continuar a luta pelos povos indígenas e pelo planeta. Lula decretou luto oficial.",
-      "repertoryTip": "Exemplo de liderança indígena internacional, defesa ambiental e relações diplomáticas Brasil-França sobre pauta socioambiental.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Meio Ambiente",
-        "Relações Internacionais",
-        "Liderança Indígena"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-tr%C3%AAs-dias/a-80224855?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-14T21:25:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T06:21:37.913Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "dfb649a337d5ff55abbfd9c6",
-      "title": "Criação do Dia Nacional da Limpeza, em 20 de setembro, vai à Câmara",
-      "summary": "Projeto de lei aprovado pela Comissão de Meio Ambiente do Senado prevê conscientização sobre preservação ambiental, descarte correto de resíduos e valorização de profissionais de limpeza urbana.",
-      "repertoryTip": "Apoia argumentos sobre políticas ambientais, gestão de resíduos sólidos e valorização de trabalhadores essenciais nas cidades.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Legislação Ambiental",
-        "Resíduos Sólidos",
-        "Trabalho",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/criacao-do-dia-nacional-da-limpeza-em-20-de-setembro-vai-a-camara",
-      "publishedAt": "2026-12-14T21:22:07.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T05:21:25.429Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "bd6df416625c9ef3c697aa00",
-      "title": "Lei cria mobilização de 21 Dias de Ativismo contra violência e racismo",
-      "summary": "A Lei 15.580/2026 institui a mobilização de 20 de novembro a 10 de dezembro, com ações de prevenção, enfrentamento e reparação de violências contra mulheres, considerando fatores sociais e raciais.",
-      "repertoryTip": "Repertório forte para redação sobre interseccionalidade, racismo, violência de gênero e políticas públicas de proteção às mulheres no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência contra a mulher",
-        "Racismo",
-        "Políticas públicas",
-        "Direitos humanos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-cria-mobilizacao-de-combate-a-violencia-e-racismo-contra-mulheres",
-      "publishedAt": "2026-12-14T21:19:27.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T05:51:24.834Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "0ee8f4223d60ba7986e8b4bb",
-      "title": "Debatedores apontam riscos de restrições à liberdade de expressão",
-      "summary": "Participantes de audiência pública na Comissão de Direitos Humanos do Senado manifestaram preocupação com possíveis restrições à liberdade de expressão no Brasil, citando riscos para a democracia, o jornalismo e decisões consideradas de censura.",
-      "repertoryTip": "Utilize como repertório sobre direitos fundamentais, Estado Democrático de Direito e o papel da imprensa na sociedade.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Liberdade de Expressão",
-        "Democracia",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-apontam-riscos-de-restricoes-a-liberdade-de-expressao",
-      "publishedAt": "2026-12-14T21:14:11.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T21:21:26.958Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "6932842663d1499685230882",
-      "title": "Congresso pode votar leis orçamentárias na quinta-feira",
-      "summary": "O Congresso Nacional pode votar o Projeto de Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA) de 2026 na quinta-feira (17).",
-      "repertoryTip": "Cite em redações sobre gestão fiscal pública, orçamento do Estado e prioridades de investimento em áreas sociais.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "LDO",
-        "LOA",
-        "Congresso Nacional"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-pode-votar-leis-orcamentarias-na-quinta-feira",
-      "publishedAt": "2026-12-14T21:13:40.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T08:21:29.454Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "e35488d95dbfa8733f6c0cfc",
-      "title": "Trabalhador fica com apenas 15% do valor da indústria de superchips de IA",
-      "summary": "De cada R$ 100 gerados pela cadeia de produção dos superchips de inteligência artificial, pouco menos de R$ 15 ficam com os trabalhadores, enquanto R$ 68 viram lucro da principal fabricante dos aceleradores de IA. Impostos consomem 12,4% do valor gerado e 5,4% vão para fornecedores de suprimentos, memórias, armazenamento, montagem e testes.",
-      "repertoryTip": "Use como exemplo de desigualdade na distribuição de renda e concentração de lucros na economia digital, abordando a relação entre tecnologia, trabalho e capital na redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Desigualdade Social",
-        "Economia Digital"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalhador-fica-so-com-15-do-valor-da-industria-de-superchip-de-ia",
-      "publishedAt": "2026-12-14T21:05:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T21:21:26.958Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "a73690dfc2f52ac6c63182ea",
-      "title": "Fazendeiros são multados em R$ 108,8 milhões por queimadas no Pará",
-      "summary": "Órgão ambiental multou fazendeiros em R$ 108,8 milhões por queimadas e solicitou abertura de inquérito à Polícia Federal para um produtor que teria impedido a regeneração natural de cerca de 2.500 hectares de vegetação em Prainha.",
-      "repertoryTip": "Use para discutir crimes ambientais, desmatamento na Amazônia e a atuação do Ministério Público e órgãos de fiscalização.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Queimadas",
-        "Amazônia",
-        "Crime Ambiental",
-        "Fiscalização"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/fazendeiros-sao-multados-em-r1088-milhoes-por-queimadas-e-entram-na-mira-do-mpf-no-para/",
-      "publishedAt": "2026-12-14T21:01:25.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T21:21:26.958Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 182,
+      "checkedAt": "2026-12-16T20:06:08.993Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 11,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 181,
       "checkedAt": "2026-12-16T19:26:09.169Z",
@@ -6351,16 +6354,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 162,
-      "checkedAt": "2026-12-16T09:51:05.376Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T19:26:09.169Z"
+  "updatedAt": "2026-12-16T20:06:08.993Z"
 }
