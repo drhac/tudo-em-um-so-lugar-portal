@@ -29,6 +29,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "e8f95ecd4b24059ceedb5bbe",
+      "title": "Câmara aprova urgência para programa de leitura na primeira infância",
+      "summary": "Deputados aprovaram regime de urgência para projeto que cria programa de incentivo à leitura voltado à primeira infância.",
+      "repertoryTip": "Cite como política pública de educação básica, desenvolvimento infantil e combate à desigualdade educacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Leitura",
+        "Primeira Infância",
+        "Educação Básica",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Educação",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330124-deputados-aprovam-regime-de-urgencia-para-criacao-de-programa-de-incentivo-a-leitura-na-primeira-infancia",
+      "publishedAt": "2026-12-16T02:50:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T03:51:22.905Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "cd14f434356fcce247cef68e",
       "title": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
       "summary": "O STF concluiu o julgamento da legislação que estabelece novas regras de dosimetria de penas, podendo beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro.",
@@ -139,6 +167,34 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-16T02:51:31.826Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "e976f1507796f303a4f0d09a",
+      "title": "PEC que acaba com reeleição pode ser votada no Senado",
+      "summary": "O presidente do Senado anunciou possível votação da PEC 12/2022, que acaba com a reeleição no Brasil, relatada pelo senador Marcelo Castro.",
+      "repertoryTip": "Apresente como debate sobre reforma política, alternância de poder e fortalecimento de instituições democráticas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Reforma Política",
+        "Democracia",
+        "Legislação",
+        "Sistema Político"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
+      "publishedAt": "2026-12-16T02:34:45.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-16T03:51:22.905Z",
+      "relevanceScore": 5
     },
     {
       "id": "349feb0892cce65dc3946ad4",
@@ -6146,63 +6202,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T12:21:25.310Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "9be3f24d073c507155c2e165",
-      "title": "IBGE divulga agenda semanal de programações para 14 a 18 de dezembro",
-      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) disponibilizou a agenda semanal com os principais compromissos da instituição para a semana de 14 a 18 de dezembro de 2026.",
-      "repertoryTip": "Pode ser citado como exemplo de transparência institucional e planejamento de políticas públicas baseadas em dados oficiais do IBGE.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "IBGE",
-        "Dados Públicos",
-        "Planejamento Institucional"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49037-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-14-a-18-de-dezembro.html",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T13:51:25.440Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "96fbee90919ccf1ad62e4bf4",
-      "title": "Brasil mostra como prevenir a violência contra mulheres e meninas",
-      "summary": "O Banco Mundial destaca o exemplo de São Paulo, onde o metrô criou um canal padronizado para denunciar assédio sexual. A violência de gênero pode custar até 3,7% do PIB por ano.",
-      "repertoryTip": "Use como repertório sobre políticas públicas de combate à violência de gênero e a importância de serviços integrados de saúde, educação e transporte.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "educacao"
-      ],
-      "topics": [
-        "Violência contra a mulher",
-        "Direitos humanos",
-        "Políticas públicas"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Filosofia"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855160",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T15:21:27.826Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 150,
+      "checkedAt": "2026-12-16T03:51:06.560Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 149,
       "checkedAt": "2026-12-16T03:21:02.898Z",
@@ -6373,16 +6384,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 130,
-      "checkedAt": "2026-12-15T17:51:04.613Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T03:21:02.898Z"
+  "updatedAt": "2026-12-16T03:51:06.560Z"
 }
