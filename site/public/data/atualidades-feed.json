@@ -30,6 +30,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "95e811739458e6c21e140169",
+      "title": "Ciência no G20: cientistas negociam como diplomatas no Science 20",
+      "summary": "O Science 20 (S20) reúne academias nacionais de ciências dos países-membros do G20 para orientar políticas globais, formalizado em 2017.",
+      "repertoryTip": "Cite para discutir ciência como ferramenta de diplomacia global e governança internacional em temas planetários.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "G20",
+        "Ciência",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/quando-cientistas-negociam-como-diplomatas-o-papel-da-ciencia-no-g20-de-trump-299240",
+      "publishedAt": "2026-12-16T12:00:25.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T12:51:34.904Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8610e83667e5c7fab1c7ae3a",
       "title": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
       "summary": "O Conselho de Segurança da ONU analisa sanções contra financiadores de gangues no Haiti, após ofensiva que deixou 297 mortos e 16 mil deslocados; embargo de armas é reforçado.",
@@ -111,6 +139,32 @@
       "publishedAt": "2026-12-16T11:36:58.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T11:51:51.190Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "e2eb13563f025ed74dd8f948",
+      "title": "Regulamentação da profissão de salva-vidas pode avançar no Senado",
+      "summary": "Projeto de lei no Senado regulamenta a profissão de salva-vidas, exigindo ensino médio completo, proficiência física e curso específico com atualização bienal.",
+      "repertoryTip": "Cite para discutir regulamentação de profissões, direitos trabalhistas e segurança pública em áreas costeiras.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Salva-vidas",
+        "Regulamentação Profissional",
+        "Senado"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-salva-vidas-pode-avancar-no-senado",
+      "publishedAt": "2026-12-16T11:24:06.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T12:51:34.904Z",
       "relevanceScore": 3
     },
     {
@@ -6146,65 +6200,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T18:51:27.435Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "a92b72733630a002df9d0f96",
-      "title": "Comissão aprova atendimento telefônico prioritário para idosos em bancos",
-      "summary": "A comissão da Câmara dos Deputados aprovou proposta que garante atendimento telefônico prioritário para idosos em instituições bancárias. O texto segue em análise na Casa.",
-      "repertoryTip": "Cite em redações sobre envelhecimento populacional, direitos do idoso e acessibilidade nos serviços essenciais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos do Idoso",
-        "Acessibilidade",
-        "Serviços Bancários"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329044-comissao-aprova-proposta-sobre-atendimento-telefonico-prioritario-para-idosos-em-bancos",
-      "publishedAt": "2026-12-14T16:08:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T16:21:29.562Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "111419e81c58dc9225e0fb45",
-      "title": "Senado analisa drones, fronteira e acesso de refugiados ao SUS",
-      "summary": "Comissões do Senado analisam nesta semana matérias sobre drones, divisão da faixa de fronteira e acesso de refugiados ao Sistema Único de Saúde (SUS).",
-      "repertoryTip": "Use para abordar soberania nacional, políticas de imigração, direitos humanos e acesso universal à saúde em redações de direito e ciências humanas.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Refugiados",
-        "SUS",
-        "Fronteira",
-        "Legislação"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/comissoes-do-senado-veja-as-principais-materias-em-analise-nesta-semana",
-      "publishedAt": "2026-12-14T16:07:10.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T16:51:25.878Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 168,
+      "checkedAt": "2026-12-16T12:51:11.511Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 167,
       "checkedAt": "2026-12-16T12:21:05.059Z",
@@ -6375,16 +6382,7 @@
       "itemsAdded": 10,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 148,
-      "checkedAt": "2026-12-16T02:51:10.781Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T12:21:05.059Z"
+  "updatedAt": "2026-12-16T12:51:11.511Z"
 }
