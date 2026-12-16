@@ -1,6 +1,120 @@
 {
   "items": [
     {
+      "id": "2bc3d219ba8f6a4975188634",
+      "title": "Câmara aprova regulamentação de negociação trabalhista e representação sindical no setor público",
+      "summary": "A Câmara aprovou texto que garante representação sindical e prevê licença remunerada para mandato em entidades sindicais no setor público. A medida regulamenta a negociação trabalhista para servidores públicos.",
+      "repertoryTip": "Cite como exemplo de relações de trabalho e organização sindical no setor público, relevante para redações sobre direitos trabalhistas e Estado Democrático de Direito.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Sindicalismo",
+        "Setor Público",
+        "Direitos Trabalhistas",
+        "Negociação Coletiva"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico",
+      "publishedAt": "2026-12-16T19:15:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T19:26:34.173Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f594b597d4085eaa1a5755ee",
+      "title": "Senado aprova projeto que restringe participação de menores em conteúdos remunerados na internet",
+      "summary": "A Comissão de Educação e Cultura do Senado aprovou projeto que exige autorização judicial para participação profissional de crianças e adolescentes em conteúdos digitais remunerados. O PL 4.594/2025 segue para análise na CCJ do Senado.",
+      "repertoryTip": "Use como exemplo de proteção à infância e adolescência no ambiente digital, vinculando ao Estatuto da Criança e do Adolescente e debates sobre trabalho infantil e exploração digital.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Direitos da Criança e do Adolescente",
+        "Trabalho Infantil",
+        "Conteúdo Digital",
+        "Proteção Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-restringe-participacao-de-menores-em-conteudos-remunerados-na-internet",
+      "publishedAt": "2026-12-16T19:13:18.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T19:26:34.173Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "c3812acd53325ee53b096b29",
+      "title": "Argentina de Milei entra em recessão técnica sem emprego",
+      "summary": "A Argentina entrou oficialmente em recessão técnica no segundo trimestre de 2026, conforme dados oficiais. A notícia analisa a transição de 'crescimento sem emprego' para 'recessão sem emprego' na economia do país.",
+      "repertoryTip": "Use como exemplo de crise econômica e políticas neoliberais na América Latina, conectando ao debate sobre desenvolvimento, emprego e desigualdade na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Recessão Econômica",
+        "Argentina",
+        "Desemprego",
+        "Política Econômica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo",
+      "publishedAt": "2026-12-16T19:10:41.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T19:26:34.173Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7e14d023908bbe02db4d7b5a",
+      "title": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+      "summary": "A Câmara dos Deputados aprovou o PL 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica regras sobre aprendizagem profissional para adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O projeto segue agora para sanção presidencial.",
+      "repertoryTip": "Cite como exemplo de política pública de inclusão social e proteção ao trabalho juvenil, vinculando ao debate sobre direitos trabalhistas e combate ao trabalho infantil na Redação ENEM.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Estatuto do Aprendiz",
+        "Trabalho Infantil",
+        "Direitos Trabalhistas",
+        "Inclusão Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+      "publishedAt": "2026-12-16T19:07:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T19:26:34.173Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "fd5a92c1db9e8791c0889db7",
       "title": "Câmara inaugura nova maquete do Congresso quebrada no 8 de janeiro",
       "summary": "A Câmara dos Deputados inaugura nova maquete do Congresso Nacional para substituir a danificada durante os atos de 8 de janeiro, junto com exposição sobre Brasília.",
@@ -1546,6 +1660,35 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T08:21:30.107Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "67d85b3eb04c0b7b86a633d6",
+      "title": "Portal do IBGE e do MPO reúne dados de 2,6 mil municípios das Rotas de Integração Sul-Americana",
+      "summary": "O IBGE e o Ministério do Planejamento e Orçamento lançam portal com dados de 2,6 mil municípios das cinco Rotas de Integração Sul-Americana. A iniciativa consolida informações geográficas e socioeconômicas da região.",
+      "repertoryTip": "Use como repertório de geografia e economia sobre integração regional, desenvolvimento territorial e uso de dados oficiais para planejamento público.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Integração Sul-Americana",
+        "IBGE",
+        "Desenvolvimento Regional",
+        "Dados Geográficos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49092-portal-do-ibge-e-do-mpo-reune-dados-de-2-6-mil-municipios-das-rotas-de-integracao-sul-americana.html",
+      "publishedAt": "2026-12-16T06:00:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T19:26:34.173Z",
+      "relevanceScore": 4
     },
     {
       "id": "01b5f0ac53c37772aa7cbe2f",
@@ -6035,148 +6178,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T21:21:26.958Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "ee6a78d6cd74cb447ef7ef4a",
-      "title": "Senador pede votação de MP que proíbe bets antes de perder validade",
-      "summary": "A MP 1.394/2026 proíbe exploração, oferta, intermediação e publicidade de apostas online e perde validade em março de 2027 se não for votada.",
-      "repertoryTip": "Use para discutir regulação de apostas online, proteção do consumidor e impacto social das bets.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Apostas Online",
-        "Medida Provisória",
-        "Regulação",
-        "Jogo Responsável"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/girao-pede-votacao-da-mp-que-proibe-as-bets-antes-que-ela-perca-a-validade",
-      "publishedAt": "2026-12-14T20:56:39.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T08:51:22.568Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f091ed2ce4fb569389da15e7",
-      "title": "Jornada de trabalho passa de 44 para 42 horas semanais com EC 141",
-      "summary": "A jornada máxima de trabalho no país passa de 44 para 42 horas semanais a partir de 16 de dezembro de 2026, com dois dias de descanso remunerado e sem redução salarial. A mudança é a primeira etapa da escala 5x2 prevista na Emenda Constitucional 141, que reduzirá o limite para 40 horas em dezembro de 2027.",
-      "repertoryTip": "Cite como exemplo de avanço na legislação trabalhista e valorização do descanso na Redação ENEM, UFPR, UEL ou UEM, conectando ao debate sobre qualidade de vida e direitos humanos.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Direitos Trabalhistas",
-        "Emenda Constitucional 141",
-        "Jornada de Trabalho"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira",
-      "publishedAt": "2026-12-14T20:51:13.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T09:21:37.821Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "08cf030ef22b5266885f8956",
-      "title": "Senadora apresenta projetos para ampliar cooperação científica internacional",
-      "summary": "PL 6.156/2026 simplifica reconhecimento de diplomas de mestrado e doutorado obtidos no exterior; PL 6.201/2026 prevê recursos para pesquisas em parceria com universidades estrangeiras.",
-      "repertoryTip": "Use para discutir internacionalização do ensino superior, reconhecimento de diplomas e cooperação científica no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Diplomas Estrangeiros",
-        "Cooperação Científica",
-        "Legislação"
-      ],
-      "subjects": [
-        "Educação",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/leany-apresenta-projetos-para-ampliar-a-cooperacao-cientifica-internacional",
-      "publishedAt": "2026-12-14T20:49:42.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T09:51:35.417Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0c6ba3933cae30b00217af88",
-      "title": "Organizações e lideranças indígenas lamentam morte do cacique Raoni",
-      "summary": "Organizações e lideranças indígenas lamentaram a morte do cacique Raoni Metyktire nesta segunda-feira (14). Ele é reverenciado como exemplo para quem luta pelos direitos dos povos tradicionais. Muitos usaram o termo \"ancestralizar\" no lugar de \"morte\", indicando que o legado e a memória continuam.",
-      "repertoryTip": "Cite a morte do cacique Raoni como símbolo da luta pelos direitos dos povos indígenas e pela preservação da Amazônia, abordando ancestralidade e resistência cultural na redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Direitos Indígenas",
-        "Amazônia",
-        "Ancestralidade"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/organizacoes-e-liderancas-indigenas-lamentam-morte-do-cacique-raoni",
-      "publishedAt": "2026-12-14T20:35:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T20:51:25.508Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "04b4e16ad17d8bfb74c27187",
-      "title": "Senado lamenta morte do cacique Raoni Metuktire aos 94 anos",
-      "summary": "O presidente do Senado, Davi Alcolumbre, lamentou a morte do líder indígena Raoni, referência na defesa dos direitos dos povos indígenas e da preservação da Amazônia.",
-      "repertoryTip": "Use como repertório sobre luta indígena, demarcação de terras e proteção ambiental em redações de direitos humanos e meio ambiente.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Direitos Humanos",
-        "Meio Ambiente"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/14/em-nota-davi-destaca-legado-de-coragem-do-cacique-raoni",
-      "publishedAt": "2026-12-14T20:32:49.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T10:21:41.153Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 181,
+      "checkedAt": "2026-12-16T19:26:09.169Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 180,
       "checkedAt": "2026-12-16T18:51:10.578Z",
@@ -6347,16 +6360,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 161,
-      "checkedAt": "2026-12-16T09:21:04.974Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T18:51:10.578Z"
+  "updatedAt": "2026-12-16T19:26:09.169Z"
 }
