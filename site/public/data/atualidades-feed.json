@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "81eaa8491d01c8e6c0dfd385",
+      "title": "Câmara aprova PL que proíbe bancos de recusar abertura de conta a políticos",
+      "summary": "A Câmara dos Deputados aprovou o PL 2730/2023, que estabelece punição a bancos e instituições financeiras que discriminem pessoas politicamente expostas. A medida proíbe a recusa de abertura de contas e liberação de crédito a políticos, integrantes do Judiciário, Ministério Público e dirigentes políticos, prevendo multa para quem negar a abertura.",
+      "repertoryTip": "Cite como exemplo de regulação do setor financeiro e controle de conflitos de interesse entre poder econômico e poder político, útil em redações sobre democracia, transparência e combate à corrupção no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Legislação",
+        "Sistema Financeiro",
+        "Pessoas Politicamente Expostas",
+        "Combate à Corrupção"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos",
+      "publishedAt": "2026-12-16T23:27:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T23:36:29.655Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d3864620ea33846e81b573f5",
+      "title": "CDH do Senado aprova relatórios sobre ianomâmis, crianças desaparecidas e anticiganismo",
+      "summary": "A Comissão de Direitos Humanos do Senado aprovou cinco relatórios, incluindo dois sobre os povos ianomâmi, um sobre o desaparecimento de crianças (caso Edson Davi), um sobre proteção aos ciganos e outro sobre acesso a medicamentos, cobrando apuração e políticas públicas.",
+      "repertoryTip": "Cite em redações sobre direitos humanos, proteção de povos originários e minorias étnicas, demonstrando conhecimento sobre omissão estatal e violações de direitos fundamentais no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "ambiental"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Povos Indígenas",
+        "Minorias Étnicas",
+        "Violência contra Crianças"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/relatorios-da-cdh-cobram-apuracao-de-sumico-e-explicacao-sobre-doenca-rara",
+      "publishedAt": "2026-12-16T23:14:40.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T23:36:29.655Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5772e264e8bb9b49458b962f",
       "title": "Corte Interamericana condena Brasil por mortes de bebês em UTI neonatal",
       "summary": "A Corte Interamericana de Direitos Humanos responsabilizou o Estado brasileiro por violações de direitos humanos no caso das mortes de recém-nascidos por infecção hospitalar na UTI Neonatal da Clínica Pediátrica da Região dos Lagos, em Cabo Frio, entre 1996 e 1997. No período, 96 bebês morreram no local.",
@@ -395,6 +453,35 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T20:36:26.792Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "e5f00b1ac203826f016b6537",
+      "title": "COP31, energia limpa e clima extremo: desafios do setor eletroenergético brasileiro",
+      "summary": "Artigo de pesquisadores da USP e ITA analisa os desafios do setor eletroenergético brasileiro para o próximo mandato presidencial, abordando COP31, transição para energia limpa e enfrentamento de eventos climáticos extremos.",
+      "repertoryTip": "Cite como repertório sobre transição energética, compromissos climáticos internacionais e infraestrutura elétrica, útil para redações sobre desenvolvimento sustentável e política ambiental.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Energia Limpa",
+        "COP31",
+        "Clima Extremo",
+        "Setor Eletroenergético"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/artigos/cop31-energia-limpa-e-clima-extremo-os-desafios-do-setor-eletroenergetico-brasileiro-para-o-proximo-mandato-presidencial/",
+      "publishedAt": "2026-12-16T20:22:53.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T23:36:29.655Z",
+      "relevanceScore": 4
     },
     {
       "id": "a667d35fc78520b30deb0747",
@@ -924,6 +1011,35 @@
       "publishedAt": "2026-12-16T18:20:43.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T18:51:34.644Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4c2fcc36d0a733338c6da602",
+      "title": "Alianças, traições e 'medo' do extremismo: quem vai ficar com o trono do Senado?",
+      "summary": "Reportagem da Agência Pública analisa a disputa pela presidência do Senado com 40 novos parlamentares e maioria do PL, examinando como a escolha pode afetar o governo Lula 4 e o STF, entre alianças e receios de extremismo.",
+      "repertoryTip": "Use como exemplo de articulação política, poder legislativo e relações entre Executivo, Legislativo e Judiciário, relevante para redações sobre democracia, instituições e polarização política.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Presidência do Senado",
+        "Poder Legislativo",
+        "Democracia",
+        "Polarização Política"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/aliancas-traicoes-e-medo-do-extremismo-quem-vai-ficar-com-o-trono-do-senado/",
+      "publishedAt": "2026-12-16T18:19:22.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T23:36:29.655Z",
       "relevanceScore": 4
     },
     {
@@ -6063,122 +6179,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T08:51:22.568Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "a964d0022b37d376eceaa121",
-      "title": "Cursos de saúde e tecnologia disparam e engenharias e licenciaturas recuam em 10 anos",
-      "summary": "Levantamento mostra que, entre 2015 e 2025, cursos de saúde e tecnologia ganharam matrículas enquanto Engenharia Civil caiu de 358.625 para 163.245 estudantes, saindo do TOP 10. Enfermagem, Sistemas de Informação, Psicologia e Medicina ultrapassaram a engenharia no período.",
-      "repertoryTip": "Cite como exemplo de transformação do ensino superior brasileiro e das novas demandas do mercado de trabalho, conectando com temas de tecnologia, saúde e escolha profissional na redação.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Mercado de Trabalho",
-        "Tecnologia",
-        "Saúde"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/15/danca-das-cadeiras-nas-faculdades-em-10-anos-cursos-de-saude-e-de-tecnologia-disparam-e-massacram-engenharias-e-licenciaturas.ghtml",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T10:51:45.663Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "97e9f966b7f98fe1a0546c13",
-      "title": "Gestão de Nunes fechou mais de R$ 34 milhões com investigados por desvios na Cultura de SP",
-      "summary": "Contratos para shows na cidade de São Paulo teriam valores inflados, segundo apuração do Ministério Público, que investiga desvio de dinheiro público na área da Cultura.",
-      "repertoryTip": "Cite como exemplo de corrupção na gestão pública e desvio de recursos culturais, útil para redações sobre ética, transparência e controle social.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Corrupção",
-        "Gestão Pública",
-        "Cultura",
-        "Desvio de Recursos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "História"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/gestao-de-ricardo-nunes-fechou-mais-de-r-34-milhoes-com-investigados-por-desvios-na-cultura-de-sp/",
-      "publishedAt": "2026-12-15T07:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T10:51:45.663Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ee31ffdc249a4e90e77a2c98",
-      "title": "Seminário debate juventude e a Política Nacional de Cuidados",
-      "summary": "Seminário promovido pela Fiocruz debateu a juventude e a Política Nacional de Cuidados, abordando cuidados, direitos e inclusão social de jovens.",
-      "repertoryTip": "Cite em redações sobre juventude, cuidados, igualdade de gênero e políticas públicas de proteção social.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude"
-      ],
-      "topics": [
-        "Juventude",
-        "Política Nacional de Cuidados",
-        "Fiocruz",
-        "Inclusão"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/seminario-debate-juventude-e-politica-nacional-de-cuidados",
-      "publishedAt": "2026-12-15T02:54:50.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "e487ea45503adf7bfb72dbec",
-      "title": "Seminário sobre impactos de agrotóxicos em territórios indígenas fortalece vigilância",
-      "summary": "Seminário debateu os impactos de agrotóxicos em territórios indígenas e buscou fortalecer a vigilância sanitária e ambiental nessas regiões.",
-      "repertoryTip": "Cite para discutir direitos dos povos indígenas, justiça ambiental e conflitos entre agronegócio e preservação de terras tradicionais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Agrotóxicos",
-        "Direitos Humanos",
-        "Justiça Ambiental"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/seminario-sobre-impactos-de-agrotoxicos-em-territorios-indigenas-fortalece-vigilancia",
-      "publishedAt": "2026-12-15T02:38:53.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-15T15:51:34.176Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 189,
+      "checkedAt": "2026-12-16T23:36:05.655Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 188,
       "checkedAt": "2026-12-16T23:06:14.463Z",
@@ -6349,16 +6361,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 169,
-      "checkedAt": "2026-12-16T13:21:05.637Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 11,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T23:06:14.463Z"
+  "updatedAt": "2026-12-16T23:36:05.655Z"
 }
