@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "8610e83667e5c7fab1c7ae3a",
+      "title": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
+      "summary": "O Conselho de Segurança da ONU analisa sanções contra financiadores de gangues no Haiti, após ofensiva que deixou 297 mortos e 16 mil deslocados; embargo de armas é reforçado.",
+      "repertoryTip": "Cite como exemplo de crise humanitária e intervenção internacional, abordando a instabilidade política e a violência em países do Caribe.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Haiti",
+        "ONU",
+        "Segurança Pública",
+        "Migrações"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T08:21:30.107Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6be6640a895886f6ce9a591c",
+      "title": "Estanho da Amazônia sob suspeita abastece gigante alemã Thyssenkrupp",
+      "summary": "Investigação da DW e Repórter Brasil mostra que a siderúrgica alemã Thyssenkrupp continuou importando minério de estanho da Amazônia mesmo após denúncias de contaminação de rios em território indígena.",
+      "repertoryTip": "Cite como exemplo de exploração de recursos naturais e impactos socioambientais em territórios indígenas, abordando a tensão entre desenvolvimento econômico e direitos dos povos originários.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Amazônia",
+        "Mineração",
+        "Direitos Indígenas",
+        "Comércio Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/estanho-da-amaz%C3%B4nia-sob-suspeita-abastece-gigante-alem%C3%A3-thyssenkrupp/a-80231253?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T08:21:30.107Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "01b5f0ac53c37772aa7cbe2f",
       "title": "Câmara aprova punição para indução ao suicídio em violência doméstica",
       "summary": "A Câmara dos Deputados aprovou proposta que pune quem induzir ao suicídio mulher em situação de violência doméstica. O projeto segue agora para análise do Senado.",
@@ -6143,67 +6201,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T15:51:29.717Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "e73661067681023bc7702c9c",
-      "title": "Relatório da Receita prevê acréscimo de R$ 52,2 bilhões no Orçamento de 2027",
-      "summary": "Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões e deve ser analisado pela Comissão Mista de Orçamento.",
-      "repertoryTip": "Citar em redações sobre gestão fiscal, orçamento público, política econômica e papel do Estado na alocação de recursos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Economia Brasileira",
-        "Receita Federal",
-        "Política Fiscal"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329027-novo-relatorio-da-receita-do-orcamento-de-2027-preve-acrescimo-total-de-r-522-bilhoes",
-      "publishedAt": "2026-12-14T13:35:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T13:51:25.440Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3b03ee66cdba43b2d1a14079",
-      "title": "Patente verde transforma retalhos de poliamida em resina de engenharia",
-      "summary": "Pesquisa cria processo sem rejeitos que substitui polímero fóssil por resina reciclada, ampliando o reaproveitamento de resíduos têxteis e redes de pesca.",
-      "repertoryTip": "Exemplo de inovação tecnológica sustentável e economia circular para redações sobre meio ambiente, indústria e desenvolvimento tecnológico.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao",
-        "geografico"
-      ],
-      "topics": [
-        "Economia Circular",
-        "Reciclagem",
-        "Poluição Plástica",
-        "Pesquisa Universitária"
-      ],
-      "subjects": [
-        "Química",
-        "Biologia",
-        "Geografia"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/inovacao/2026/12/14/patente-verde-transforma-retalhos-de-poliamida-descartados-pela-industria-textil-em-resina-de-engenharia/",
-      "publishedAt": "2026-12-14T13:32:35.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T13:51:25.440Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 159,
+      "checkedAt": "2026-12-16T08:21:15.997Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 158,
       "checkedAt": "2026-12-16T07:51:11.436Z",
@@ -6374,16 +6383,7 @@
       "itemsAdded": 10,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 139,
-      "checkedAt": "2026-12-15T22:21:05.506Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T07:51:11.436Z"
+  "updatedAt": "2026-12-16T08:21:15.997Z"
 }
