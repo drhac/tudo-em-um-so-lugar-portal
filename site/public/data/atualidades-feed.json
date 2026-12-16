@@ -141,6 +141,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "dc17c38ac699034a22760743",
+      "title": "STF nega liminar e mantém início da cobrança da CBS em 1º de janeiro",
+      "summary": "O ministro Dias Toffoli, do STF, negou liminar para adiar a implementação da reforma tributária, mantendo o início da cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de janeiro. O ministro pediu que o presidente do STF marque sessão extraordinária do plenário para julgar o mérito da ação.",
+      "repertoryTip": "Cite como exemplo de tensão entre Poderes e desafios da implementação de reformas estruturais no Brasil, abordando federalismo fiscal e estabilidade tributária na Redação ENEM ou UFPR.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "STF",
+        "CBS",
+        "Federalismo Fiscal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
+      "publishedAt": "2026-12-16T14:18:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-16T15:51:28.616Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a88da0e86817b6f3e5bf64a0",
       "title": "Sancionada lei que aumenta penas para tráfico de animais silvestres",
       "summary": "Foi sancionada, com veto parcial, a Lei 15.587/2026, que cria crime específico para tráfico de animais silvestres e aumenta penas para caça ilegal, maus-tratos e exportação irregular de peles e couros.",
@@ -6156,37 +6184,18 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-14T19:21:22.766Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "acb2d6eabb65245f65a40620",
-      "title": "Comissão aprova projeto que barra condenados por violência contra mulheres a estádios",
-      "summary": "A comissão da Câmara dos Deputados aprovou proposta que impede condenados por violência contra mulheres de acessar estádios. O projeto segue em análise na Casa.",
-      "repertoryTip": "Use como exemplo de política pública de enfrentamento à violência de gênero, proteção da mulher e papel do Legislativo na garantia de direitos e espaços seguros.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência contra a Mulher",
-        "Câmara dos Deputados",
-        "Direitos Humanos",
-        "Esporte e Sociedade"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "História"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329180-comissao-aprova-projeto-que-permite-barrar-condenados-por-violencia-contra-mulheres-a-estadios",
-      "publishedAt": "2026-12-14T18:45:00.000Z",
-      "publishedDate": "2026-12-14",
-      "curatedAt": "2026-12-14T18:51:27.435Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 174,
+      "checkedAt": "2026-12-16T15:51:05.618Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 173,
       "checkedAt": "2026-12-16T15:21:06.334Z",
@@ -6357,16 +6366,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 154,
-      "checkedAt": "2026-12-16T05:51:05.090Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T15:21:06.334Z"
+  "updatedAt": "2026-12-16T15:51:05.618Z"
 }
