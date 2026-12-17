@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "93209508d13d30026f6b3be2",
+      "title": "Senado aprova adiamento de cobrança de IBS e CBS sobre produtos in natura",
+      "summary": "O Senado aprovou PLP 342/2026, que adia o momento da quitação da CBS e do IBS em operações com produtos agrícolas in natura não sujeitos à industrialização. O novo responsável pelo recolhimento será quem compra esses produtos.",
+      "repertoryTip": "Use para discutir reforma tributária, impacto no agronegócio e custo de vida, conectando economia e justiça fiscal na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Reforma tributária",
+        "IBS",
+        "CBS",
+        "Produtos in natura"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/mudanca-na-cobranca-de-ibs-e-cbs-sobre-produtos-in-natura-vai-a-camara",
+      "publishedAt": "2026-12-17T21:58:51.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T22:06:27.806Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4f7c080324209c5873106179",
+      "title": "TSE suspende diplomação de Deltan Dallagnol",
+      "summary": "O ministro Floriano de Azevedo Marques, do TSE, tornou sem efeito a diplomação do ex-procurador e senador eleito Deltan Dallagnol e dos suplentes Wilson Picler e Markenson Marques dos Santos. A decisão atendeu a pedido das coligações Paraná Para Todos e Federação Brasil da Esperança.",
+      "repertoryTip": "Cite como exemplo de tensão entre Justiça Eleitoral e elegibilidade, abordando democracia, estado democrático de direito e regras de inelegibilidade na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "TSE",
+        "Diplomação",
+        "Elegibilidade",
+        "Democracia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol",
+      "publishedAt": "2026-12-17T21:54:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T22:06:27.806Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fe2692e41da84b682479aa43",
       "title": "Especialistas alertam que Meta deve frear 'garimpo ostentação' nas redes sociais",
       "summary": "Procurador da República na Amazônia Ocidental alerta que a Meta não vê o garimpo ilegal como algo grave e que ações da big tech para coibir a promoção dessa atividade em Facebook, Instagram e WhatsApp têm sido insuficientes.",
@@ -482,6 +540,35 @@
       "publishedAt": "2026-12-17T19:29:00.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1ff4316e43c12c48432919f3",
+      "title": "Comissão aprova acesso gratuito de entregadores de aplicativos a água potável e sanitários",
+      "summary": "A comissão aprovou projeto de lei que garante acesso gratuito de entregadores de aplicativos a água potável e sanitários. O projeto poderá seguir para o Senado Federal.",
+      "repertoryTip": "Cite como exemplo de luta por direitos trabalhistas e condições dignas no trabalho por aplicativo, tema recorrente em redações de vestibular.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Trabalho por aplicativo",
+        "Direitos trabalhistas",
+        "Saneamento",
+        "Entregadores"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331051-comissao-aprova-acesso-gratuito-de-entregadores-de-aplicativos-a-agua-potavel-e-sanitarios",
+      "publishedAt": "2026-12-17T19:25:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T22:06:27.806Z",
       "relevanceScore": 4
     },
     {
@@ -5269,6 +5356,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "3e67e487eba3a9470df117a2",
+      "title": "Fiocruz lança projeto Mulheres e Juventudes nos Territórios no Rio de Janeiro",
+      "summary": "O projeto visa formar mulheres e jovens do Complexo de Manguinhos, Chatuba de Mesquita e Complexo do Borel como lideranças comunitárias. É organizado pelo Governo Federal, Fiocruz, OMA e Arteira.",
+      "repertoryTip": "Aborde inclusão social, protagonismo juvenil e políticas de redução de desigualdades em territórios vulneráveis como repertório sociocultural.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "educacao"
+      ],
+      "topics": [
+        "Mulheres",
+        "Juventudes",
+        "Lideranças comunitárias",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/projeto-mulheres-e-juventudes-nos-territorios-e-lancado-na-fiocruz-com-presenca-de-benedita-da",
+      "publishedAt": "2026-12-16T15:30:14.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T22:06:27.806Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "351d328c0c5a1a7535d4472b",
       "title": "Tabaco ilegal causa prejuízo bilionário e alimenta crime organizado no Brasil",
       "summary": "Dados apontam mais de R$ 90 bilhões em perdas na última década devido ao tabaco ilegal, fator que alimenta o crescimento do crime organizado.",
@@ -6094,122 +6210,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T13:21:40.691Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "8610e83667e5c7fab1c7ae3a",
-      "title": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
-      "summary": "O Conselho de Segurança da ONU analisa sanções contra financiadores de gangues no Haiti, após ofensiva que deixou 297 mortos e 16 mil deslocados; embargo de armas é reforçado.",
-      "repertoryTip": "Cite como exemplo de crise humanitária e intervenção internacional, abordando a instabilidade política e a violência em países do Caribe.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Haiti",
-        "ONU",
-        "Segurança Pública",
-        "Migrações"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T08:21:30.107Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ec3a5b6e63257296b0924ddd",
-      "title": "Guterres alerta para 'década de extremos' e poder das corporações e máquinas",
-      "summary": "O secretário-geral da ONU, António Guterres, antecipou um cenário multipolar no qual o poder sai das mãos de governos e pessoas para corporações e máquinas, citando uma 'década de extremos' em sua última entrevista a jornalistas.",
-      "repertoryTip": "Use como repertório geopolítico sobre multipolaridade, regulação de inteligência artificial e influência das big techs nas relações internacionais e na democracia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "ONU",
-        "Geopolítica",
-        "Inteligência Artificial",
-        "Multipolaridade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T11:06:38.994Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "77007943eaa85bddd3a6073e",
-      "title": "G20: Lula adota tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-      "summary": "Durante a cúpula do G20, o presidente Lula evitou cumprimentar Trump e foi o único líder a não aceitar convite para jantar em Mar-a-Lago, segundo a agência.",
-      "repertoryTip": "Utilize para ilustrar geopolítica contemporânea, relações Brasil-Estados Unidos e postura de liderança em fóruns multilaterais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Relações Internacionais",
-        "Brasil e EUA",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6j9mkd021l2o",
-      "publishedAt": "2026-12-16T11:56:27.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T12:21:24.955Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f33994010e1d84f2d71ed5ef",
-      "title": "Plataforma Lattes passa por reformulação e ganha novas ferramentas",
-      "summary": "O CNPq atualiza a plataforma Lattes com mudanças na busca, no visual e no compartilhamento de currículos acadêmicos e científicos.",
-      "repertoryTip": "Use para discutir ciência, tecnologia e inovação no Brasil, a importância do registro de pesquisadores e o fomento à produção científica.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Plataforma Lattes",
-        "CNPq",
-        "Ciência e Tecnologia",
-        "Currículo Acadêmico"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "UEM Notícias",
-      "sourceDomain": "noticias.uem.br",
-      "sourceUrl": "https://noticias.uem.br/plataforma-lattes-passa-por-reformulacao-e-ganha-novas-ferramentas",
-      "publishedAt": "2026-12-16T11:36:58.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T11:51:51.190Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 234,
+      "checkedAt": "2026-12-17T22:06:03.406Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 233,
       "checkedAt": "2026-12-17T21:36:06.927Z",
@@ -6380,16 +6392,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 215,
-      "checkedAt": "2026-12-17T12:36:07.460Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T21:36:06.927Z"
+  "updatedAt": "2026-12-17T22:06:03.406Z"
 }
