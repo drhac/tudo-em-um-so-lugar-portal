@@ -345,6 +345,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "13d38da1ba32a04e4537c904",
+      "title": "Senado aprova incentivos para compra de reciclados de cooperativas de catadores",
+      "summary": "O Senado aprovou o PLP 321/2026, que prevê benefícios para quem comprar material reciclado de cooperativas de catadores. O texto segue para sanção presidencial e inclui incentivos à cultura, esporte e aviação regional no Nordeste.",
+      "repertoryTip": "Cite como política de inclusão socioambiental e economia circular, conectando catadores, reciclagem e desenvolvimento regional em redações sobre meio ambiente e direitos sociais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Reciclagem",
+        "Catadores",
+        "Economia Circular",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-incentivos-para-compra-de-reciclados-de-cooperativas-de-catadores",
+      "publishedAt": "2026-12-17T03:31:14.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T09:06:31.307Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2388086200ff023fc84f6953",
       "title": "Câmara aprova regras para colaboração de provedores de internet com investigações criminais",
       "summary": "A Câmara dos Deputados aprovou que provedores de internet forneçam emergencialmente dados sobre conteúdos relacionados a crimes contra a vida, sexuais e maus-tratos contra animais.",
@@ -6154,38 +6183,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T14:51:24.365Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "442503cebf3a07de00621bbb",
-      "title": "Casa Civil estuda auxílio para agricultura familiar após emergências climáticas",
-      "summary": "A ministra do Desenvolvimento Agrário informou que a Casa Civil estuda criar auxílio para agricultores familiares que perderam plantações em emergências climáticas, como incêndios florestais na Região Norte agravados pela estiagem do El Niño.",
-      "repertoryTip": "Cite para debater políticas públicas de apoio ao campo, adaptação às mudanças climáticas e segurança alimentar, conectando agricultura familiar a desafios ambientais e sociais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Agricultura Familiar",
-        "Mudanças Climáticas",
-        "Políticas Públicas",
-        "El Niño"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
-      "publishedAt": "2026-12-15T14:25:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T16:21:32.830Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 208,
+      "checkedAt": "2026-12-17T09:06:10.278Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 207,
       "checkedAt": "2026-12-17T08:36:07.946Z",
@@ -6356,16 +6365,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 188,
-      "checkedAt": "2026-12-16T23:06:14.463Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T08:36:07.946Z"
+  "updatedAt": "2026-12-17T09:06:10.278Z"
 }
