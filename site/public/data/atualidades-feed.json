@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "9404ddb48e76c48e7cf30580",
+      "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+      "summary": "O Gecex-Camex decidiu manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto e minerais betuminosos. A medida, anunciada pelo MDIC, terá validade de até 60 dias.",
+      "repertoryTip": "Cite como exemplo de política econômica e proteção de recursos naturais na redação sobre desenvolvimento sustentável ou soberania nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Petróleo",
+        "Comércio Exterior",
+        "Tributação"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
+      "publishedAt": "2026-12-16T23:47:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T00:06:22.432Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "155b097b9407bdff3a8f9512",
+      "title": "Senado aprova sustentação oral em julgamento de habeas corpus",
+      "summary": "O Plenário do Senado aprovou projeto que permite a realização de sustentação oral no julgamento de habeas corpus. A matéria segue agora para sanção presidencial.",
+      "repertoryTip": "Cite como avanço na garantia do direito de defesa e ampliação do acesso à justiça no sistema jurídico brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Judiciário",
+        "Habeas Corpus"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sustentacao-oral-em-julgamento-de-habeas-corpus-segue-para-sancao",
+      "publishedAt": "2026-12-16T23:41:05.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T00:06:22.432Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "81eaa8491d01c8e6c0dfd385",
       "title": "Câmara aprova PL que proíbe bancos de recusar abertura de conta a políticos",
       "summary": "A Câmara dos Deputados aprovou o PL 2730/2023, que estabelece punição a bancos e instituições financeiras que discriminem pessoas politicamente expostas. A medida proíbe a recusa de abertura de contas e liberação de crédito a políticos, integrantes do Judiciário, Ministério Público e dirigentes políticos, prevendo multa para quem negar a abertura.",
@@ -27,6 +81,33 @@
       "publishedAt": "2026-12-16T23:27:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T23:36:29.655Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "577356a8c40ef7e1a9b51737",
+      "title": "Comissão aprova regras para patrocínio de eventos com recursos públicos",
+      "summary": "Projeto ainda será analisado pelo Plenário e cria regras para patrocínio de eventos com recursos públicos.",
+      "repertoryTip": "Use para discutir transparência, uso do dinheiro público e combate à corrupção na gestão pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Gestão Pública",
+        "Corrupção",
+        "Transparência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330390-comissao-aprova-projeto-que-cria-regras-para-patrocinio-de-eventos-com-recursos-publicos",
+      "publishedAt": "2026-12-16T23:24:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T00:06:22.432Z",
       "relevanceScore": 4
     },
     {
@@ -482,6 +563,32 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T23:36:29.655Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "720e0238ebc9f196a1c8b673",
+      "title": "Queda da vacinação e movimento antivacina elevam risco de sarampo",
+      "summary": "Alerta da OPAS aponta risco muito alto de disseminação do sarampo na América do Sul devido à queda da vacinação e avanço do movimento antivacina.",
+      "repertoryTip": "Cite como exemplo de risco à saúde coletiva e importância da ciência e vacinação em campanhas de imunização.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Sarampo",
+        "Vacinação",
+        "Movimento Antivacina"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/radio-usp/queda-da-vacinacao-e-avanco-do-movimento-antivacina-elevam-risco-de-propagacao-do-sarampo/",
+      "publishedAt": "2026-12-16T20:17:32.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T00:06:22.432Z",
+      "relevanceScore": 5
     },
     {
       "id": "a667d35fc78520b30deb0747",
@@ -6066,122 +6173,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T10:51:45.663Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "5f0dfb161792058f18e2b58e",
-      "title": "Exportações de diesel russo disparam com ajuda do Brasil",
-      "summary": "O Brasil está entre os principais compradores de diesel russo; as importações brasileiras somaram R$ 1,9 bilhão em novembro, apesar dos ataques ucranianos a refinarias.",
-      "repertoryTip": "Cite em redações sobre geopolítica energética, guerra na Ucrânia e inserção do Brasil no comércio internacional de combustíveis.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Geopolítica",
-        "Energia",
-        "Comércio Internacional",
-        "Rússia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/exporta%C3%A7%C3%B5es-de-diesel-russo-disparam-com-ajuda-do-brasil/a-80218933?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T10:05:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T10:21:41.153Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "5f0a51220a468fbfc3f04f32",
-      "title": "Fazendeiros em recuperação judicial mantêm padrão de luxo",
-      "summary": "O agronegócio registra escalada de pedidos de recuperação judicial, com suspeitas de produtores que deixam de pagar dívidas para proteger patrimônio.",
-      "repertoryTip": "Use para debater crise no agronegócio, endividamento rural e desigualdade no campo brasileiro.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Agronegócio",
-        "Recuperação Judicial",
-        "Dívida Rural",
-        "Campo Brasileiro"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6n0l97949ljo",
-      "publishedAt": "2026-12-15T09:25:36.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T09:51:35.417Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "194048aeda2be9a5c79e1c94",
-      "title": "Empresa de IA falida põe à venda chats privados de milhões de usuários",
-      "summary": "Após falência, a Character.AI transforma conversas privadas de usuários em produto a ser vendido, sob críticas de procuradores nos EUA. O Brasil está entre os maiores mercados da plataforma.",
-      "repertoryTip": "Cite para discutir privacidade de dados, ética em inteligência artificial e proteção de menores de idade na internet.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Privacidade de Dados",
-        "Ética Digital",
-        "Menores de Idade"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/empresa-de-ia-falida-p%C3%B5e-%C3%A0-venda-chats-privados-de-milh%C3%B5es-de-usu%C3%A1rios/a-80223287?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T09:19:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T09:51:35.417Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0f9073e66e9e3038050a217a",
-      "title": "Lula negocia com vizinhos de Trump para driblar efeitos do tarifaço dos EUA",
-      "summary": "Líderes do Brasil, Canadá e México se encontram no G20 para discutir estratégias diante das tarifas impostas pelos Estados Unidos.",
-      "repertoryTip": "Use como exemplo de geopolítica comercial, blocos regionais e negociação internacional diante de protecionismo.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Tarifas dos EUA",
-        "Comércio Internacional",
-        "Brasil, Canadá, México"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro",
-      "publishedAt": "2026-12-15T08:34:17.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T08:51:22.568Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 190,
+      "checkedAt": "2026-12-17T00:06:05.034Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 189,
       "checkedAt": "2026-12-16T23:36:05.655Z",
@@ -6352,16 +6355,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 170,
-      "checkedAt": "2026-12-16T13:51:06.887Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-16T23:36:05.655Z"
+  "updatedAt": "2026-12-17T00:06:05.034Z"
 }
