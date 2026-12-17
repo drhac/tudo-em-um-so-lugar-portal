@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "32f776f17e00dc8906adec33",
+      "title": "Câmara aprova texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
+      "summary": "Deputados aprovaram o texto-base do PL 3024/26, que cria regras para a representação digital de direitos ligados a imóveis, alterando a Lei de Registros Públicos (Lei 6.015/73). O projeto é de autoria do deputado Leur Lomanto Júnior.",
+      "repertoryTip": "Cite em Redação ou Sociologia para tratar de digitalização de serviços públicos, segurança jurídica, acesso à moradia e modernização do registro imobiliário no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Registro Imobiliário",
+        "Digitalização",
+        "Direito à Moradia",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
+      "publishedAt": "2026-12-17T05:33:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T06:36:28.017Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "4fdb44366c4b50b53755ec2e",
       "title": "Câmara aprova projeto que cria a Política Nacional de Tecnologia Social",
       "summary": "A Câmara dos Deputados aprovou proposta que cria a Política Nacional de Tecnologia Social. O texto será enviado ao Senado.",
@@ -84,6 +113,35 @@
       "publishedAt": "2026-12-17T04:11:42.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T04:36:29.321Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "f70be7445be1214ae4748272",
+      "title": "Senado aprova reajuste para funções de confiança do TCU",
+      "summary": "O Senado aprovou projeto que reajusta em até 40% os valores pagos pelo exercício de funções de confiança no Tribunal de Contas da União, com efeitos financeiros a partir de 1º de janeiro de 2027. O texto segue para sanção presidencial.",
+      "repertoryTip": "Use em Redação ou História para discutir gestão pública, controle de gastos, privilégios no serviço público e a função dos tribunais de contas na democracia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Gestão Pública",
+        "TCU",
+        "Serviço Público",
+        "Legislação"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-funcoes-de-confianca-do-tcu",
+      "publishedAt": "2026-12-17T04:04:37.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T06:36:28.017Z",
       "relevanceScore": 3
     },
     {
@@ -1664,6 +1722,34 @@
       "publishedAt": "2026-12-16T19:08:47.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T05:06:26.593Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "e028bac72f938155e20122df",
+      "title": "Fiocruz publica Retrospectiva 2026",
+      "summary": "A Agência Fiocruz divulga a Retrospectiva 2026, reunindo os principais destaques de pesquisa científica e produção institucional da fundação ao longo do ano.",
+      "repertoryTip": "Utilize como exemplo de produção científica nacional e papel da Fiocruz na saúde pública brasileira, especialmente em epidemias e vacinas.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Ciência Brasileira",
+        "Saúde Pública",
+        "Pesquisa"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-home",
+      "publishedAt": "2026-12-16T19:07:01.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T06:36:28.017Z",
       "relevanceScore": 3
     },
     {
@@ -6092,94 +6178,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T14:21:28.559Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "daef0b17e3a7e75f843c456e",
-      "title": "Estudo analisa impactos do El Niño em sistemas elétricos da América Latina",
-      "summary": "Pesquisa da Wärtsilä Energy examina os efeitos dos fenômenos El Niño e La Niña sobre os sistemas elétricos da região e propõe caminhos para fortalecer a resiliência diante de condições climáticas adversas.",
-      "repertoryTip": "Cite como exemplo de vulnerabilidade da infraestrutura energética às mudanças climáticas e da necessidade de planejamento de adaptação em países em desenvolvimento.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "El Niño",
-        "Sistemas Elétricos",
-        "Resiliência Climática",
-        "América Latina"
-      ],
-      "subjects": [
-        "Geografia",
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina",
-      "publishedAt": "2026-12-15T13:32:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T13:51:41.874Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "e44e5d1028a6969c46f381ac",
-      "title": "Egressa da UEL conquista prêmio “Para Mulheres na Ciência 2026”",
-      "summary": "Uma egressa da Universidade Estadual de Londrina conquistou o prêmio “Para Mulheres na Ciência 2026”, que promove e encoraja jovens mulheres na ciência, identificando e premiando cientistas talentosas.",
-      "repertoryTip": "Use em redações sobre mulheres na ciência, equidade de gênero no ensino superior e incentivo à pesquisa científica.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Mulheres na ciência",
-        "UEL",
-        "Equidade de gênero",
-        "Pesquisa científica"
-      ],
-      "subjects": [
-        "Biologia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/ciencia/2026/12/15/egressa-da-uel-premio-para-mulheres-ciencia-2026/",
-      "publishedAt": "2026-12-15T13:23:35.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "88285f8707ac87d57dbf5c11",
-      "title": "Lei facilita acesso de idosos a tecnologias de saúde mental",
-      "summary": "A Lei 15.582, de 2026, altera o Estatuto da Pessoa Idosa para incluir o acesso e a capacitação no uso de tecnologias de informação e comunicação entre as ações de preservação da saúde mental e cognitiva dos idosos.",
-      "repertoryTip": "Cite como marco legal de inclusão digital e envelhecimento saudável, conectando direitos humanos, tecnologia e política pública para a população idosa.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Idosos",
-        "Tecnologia",
-        "Saúde Mental",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-facilita-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental-e-cognitiva",
-      "publishedAt": "2026-12-15T13:18:21.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T14:51:24.365Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 203,
+      "checkedAt": "2026-12-17T06:36:07.404Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 202,
       "checkedAt": "2026-12-17T06:06:10.858Z",
@@ -6350,16 +6360,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 183,
-      "checkedAt": "2026-12-16T20:36:06.418Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T06:06:10.858Z"
+  "updatedAt": "2026-12-17T06:36:07.404Z"
 }
