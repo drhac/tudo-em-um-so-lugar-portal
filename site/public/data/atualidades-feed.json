@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "6f28cc7324865099cc373a18",
+      "title": "Romênia acusa Rússia de tentar recrutar sabotadores para ataque híbrido contra base aérea da Otan",
+      "summary": "As autoridades romenas impediram uma tentativa de sabotagem russa contra uma das principais bases aéreas da Otan no leste europeu, além de outras ameaças híbridas registradas desde o fim de novembro, segundo o Ministério da Defesa da Romênia.",
+      "repertoryTip": "Cite em redações sobre geopolítica contemporânea, guerra híbrida e tensões entre Rússia e Otan no contexto do conflito na Ucrânia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Otan",
+        "Rússia",
+        "Romênia",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/17/romenia-acusa-russia-recrutar-sabotadores-ataque-hibrido-base-aerea-otan.ghtml",
+      "publishedAt": "2026-12-17T16:45:05.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T17:07:14.081Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a5ee919b1669e307e568dbb6",
       "title": "Busca por terras raras avança em Minas Gerais sob riscos de contaminação",
       "summary": "Projetos de mineração de terras raras avançam em Minas Gerais, impulsionados pela transição energética global, trazendo riscos ambientais. Um dos projetos, Caldeira, da mineradora australiana Meteoric Resources, fica próximo a uma mina de urânio desativada em Caldas.",
@@ -86,6 +114,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T16:06:30.457Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "8cd101147897b2906c99a8bd",
+      "title": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
+      "summary": "O ministro da Fazenda estimou que a ampliação do limite de faturamento do Simples Nacional, discutida pelo Congresso, pode gerar impacto de até R$ 100 bilhões anuais nas contas públicas, considerando perdas de arrecadação da União, estados e municípios.",
+      "repertoryTip": "Use como exemplo de tensão entre incentivo ao empreendedorismo e equilíbrio fiscal nas contas públicas do Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Simples Nacional",
+        "Política Fiscal",
+        "Arrecadação",
+        "Pequenas Empresas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
+      "publishedAt": "2026-12-17T16:00:30.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T17:07:14.081Z",
+      "relevanceScore": 4
     },
     {
       "id": "59907cddd8fd43c3237bb80d",
@@ -1215,6 +1271,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T10:06:25.162Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "8795ecdd8ffc128d74a381c9",
+      "title": "MEC reduz vagas e suspende contratos do Fies e Prouni em cursos de Medicina com nota baixa no Enamed",
+      "summary": "O Ministério da Educação instaurou processos de supervisão contra cursos de graduação em Medicina que obtiveram conceito 1 no Enamed 2026. Entre as medidas estão a redução de vagas e a suspensão de novos contratos do Fies e do Prouni para esses cursos.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de regulação do ensino superior e controle de qualidade na formação de profissionais de saúde no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Educação Superior",
+        "Enamed",
+        "Fies",
+        "Prouni"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Biologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/17/mec-reduz-vagas-e-suspende-novos-contratos-do-fies-e-do-prouni-em-cursos-de-medicina-com-nota-baixa-no-enamed.ghtml",
+      "publishedAt": "2026-12-17T10:00:03.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T17:07:14.081Z",
+      "relevanceScore": 5
     },
     {
       "id": "9136d0562b42113563856ddb",
@@ -6104,94 +6188,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T22:51:38.055Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "56eae9eff6d90bab2a8e68d0",
-      "title": "Comissão debate a regulamentação da reforma tributária",
-      "summary": "A Comissão de Finanças e Tributação da Câmara realiza audiência pública para discutir a regulamentação da reforma tributária sobre o consumo. O secretário da Receita Federal foi convidado para debater o assunto.",
-      "repertoryTip": "Use como repertório sobre reforma tributária, simplificação do sistema tributário brasileiro e impacto na arrecadação e consumo em redações de economia e cidadania.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Reforma Tributária",
-        "Receita Federal",
-        "Consumo",
-        "Legislação"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria",
-      "publishedAt": "2026-12-15T22:10:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T22:21:24.987Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "cdc425a16fab05a1f90afaa7",
-      "title": "'A singularidade começou': tecnologia já é mais inteligente que humanos, diz fundador da Anthropic?",
-      "summary": "Cofundador da Anthropic afirma que o progresso da IA já supera a compreensão humana, embora outros especialistas tenham refutado a declaração.",
-      "repertoryTip": "Use para debater inteligência artificial, ética tecnológica e os limites da autonomia das máquinas na sociedade.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao",
-        "social"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Tecnologia",
-        "Ética",
-        "Inovação"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq33gxrp67k3o",
-      "publishedAt": "2026-12-15T22:02:42.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T05:21:25.832Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3c7e4eae29e4a17ba5db4e92",
-      "title": "CCJ aprova inclusão de inteligência artificial na formação de educadores",
-      "summary": "A Comissão de Constituição e Justiça da Câmara aprovou projeto que inclui conteúdo sobre inteligência artificial na formação de professores. A proposta segue para o Senado, salvo recurso para votação no Plenário.",
-      "repertoryTip": "Cite como avanço na educação tecnológica e preparação docente para a era digital, discutindo a necessidade de atualização curricular nas escolas brasileiras.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Formação de Professores",
-        "Educação Tecnológica",
-        "Legislação Educacional"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores",
-      "publishedAt": "2026-12-15T21:46:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T21:51:25.943Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 224,
+      "checkedAt": "2026-12-17T17:06:31.320Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 223,
       "checkedAt": "2026-12-17T16:36:09.364Z",
@@ -6362,16 +6370,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 204,
-      "checkedAt": "2026-12-17T07:06:06.590Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T16:36:09.364Z"
+  "updatedAt": "2026-12-17T17:06:31.320Z"
 }
