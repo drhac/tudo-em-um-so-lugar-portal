@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "501c8284719499da52ccae6b",
+      "title": "Bombas movidas a energia solar levam água limpa ao interior de Moçambique",
+      "summary": "Sistema de bombeamento à base de energia solar substitui o uso de água turva e imprópria de poços em Hindane, distrito de Matutuíne, província de Maputo, Moçambique. A tecnologia leva água canalizada para consumo doméstico em comunidade rural.",
+      "repertoryTip": "Use o exemplo de bombas solares em Moçambique para falar de tecnologia social, acesso à água, energia renovável e cooperação internacional para o desenvolvimento.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Energia solar",
+        "Água potável",
+        "Moçambique",
+        "Tecnologia social"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/bombas-movidas-a-energia-solar-levam-agua-limpa-ao-interior-de-mocambique/",
+      "publishedAt": "2026-12-17T12:36:11.976Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T12:36:32.372Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0606f85ceb4ccde8c6808bbe",
+      "title": "Proposta aprovada obriga provedores a comunicar imediatamente às autoridades indícios de emergência",
+      "summary": "Proposta aprovada pela Câmara estabelece mecanismos de controle do fornecimento de dados por provedores de internet e amplia medidas de combate a crimes no ambiente digital. A medida visa agilizar a comunicação de indícios de emergência às autoridades.",
+      "repertoryTip": "Use a regulação de provedores e combate a crimes digitais para discutir privacidade, segurança cibernética e o papel do Estado na regulação da internet.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Internet",
+        "Segurança digital",
+        "Câmara dos Deputados",
+        "Privacidade"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330885-proposta-aprovada-obriga-provedores-a-comunicar-imediatamente-as-autoridades-indicios-de-emergencia",
+      "publishedAt": "2026-12-17T12:18:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T12:36:32.372Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "839af58d3a1f4db683596ad6",
+      "title": "Pampa: agricultura avança sobre campos nativos usados como pastos",
+      "summary": "As áreas de vegetação natural do Pampa transformadas em plantio agrícola alcançaram 30% do bioma em 2025, equivalente a 5,8 milhões de hectares. Os campos nativos usados como pasto natural passaram a representar apenas 28,7% do território do bioma, somando 5,6 milhões de hectares. Os dados são da Coleção 11 de mapas anuais de cobertura e uso da terra do Mapbiomas.",
+      "repertoryTip": "Cite o avanço da agricultura sobre o Pampa como exemplo de pressão antrópica sobre biomas menos conhecidos que a Amazônia, associando à perda de biodiversidade e à necessidade de políticas de uso sustentável do solo na redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Bioma Pampa",
+        "Uso da terra",
+        "Mapbiomas",
+        "Agricultura"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos",
+      "publishedAt": "2026-12-17T12:15:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T12:36:32.372Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9de4c2ce56458479cadc70e2",
       "title": "Testes genéticos de risco de doenças são atraentes, mas prematuros, alerta estudo",
       "summary": "Índices de risco poligênico somam mutações espalhadas pelo genoma para indicar risco de desenvolver determinada doença, mas ainda não está claro em que áreas da medicina devem ser utilizados.",
@@ -24,6 +109,34 @@
       "publishedAt": "2026-12-17T11:58:56.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T12:06:27.402Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7b3e50f68cd6b1ef393d483b",
+      "title": "Historiador analisa tratados entre Portugal e Espanha na formação do Brasil",
+      "summary": "Em projeto financiado pela FAPESP, o historiador José Manuel Santos busca em arquivos espanhóis as marcas da Espanha na formação brasileira. Ele afirma que o Brasil é um gigante não 'pela própria natureza', mas por dois tratados entre Portugal e Espanha.",
+      "repertoryTip": "Cite a pesquisa sobre tratados ibéricos para discutir a formação territorial do Brasil, diplomacia histórica e a construção da identidade nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Tratado de Tordesilhas",
+        "Formação do Brasil",
+        "FAPESP",
+        "História"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/jose-manuel-santos-o-brasil-e-um-gigante-nao-pela-propria-natureza-mas-por-dois-tratados-com-a-espanha/",
+      "publishedAt": "2026-12-17T11:57:43.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T12:36:32.372Z",
       "relevanceScore": 4
     },
     {
@@ -6083,121 +6196,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T18:51:26.922Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "29fde3fe7be388b86627e42c",
-      "title": "Fotos e IA documentam regresso de baleias-jubarte ao Rio de Janeiro",
-      "summary": "Pesquisadoras utilizam fotografia e inteligência artificial para registrar o retorno de baleias-jubarte à costa do Rio de Janeiro, monitorando a presença da espécie no Oceano Atlântico.",
-      "repertoryTip": "Cite para abordar conservação marinha, uso de tecnologia na ciência e recuperação de espécies ameaçadas em redações sobre meio ambiente.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Baleias-Jubarte",
-        "Conservação Marinha",
-        "Inteligência Artificial",
-        "Biodiversidade"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/fotos-e-ia-documentam-regresso-de-baleias-jubarte-ao-rio-de-janeiro/",
-      "publishedAt": "2026-12-15T17:21:06.985Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T17:21:23.904Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "49e661dcd6863a3245a46f1d",
-      "title": "Senado aprova projeto que autoriza abate de drones por forças de segurança",
-      "summary": "A Comissão de Segurança Pública do Senado concluiu votação do PL 5.646/2025, que estabelece regras para interceptação, neutralização e abate de drones quando houver ameaça à segurança pública, à vida humana ou à ordem nacional.",
-      "repertoryTip": "Use para debater segurança pública, uso de tecnologia por forças de segurança e limites entre ordem nacional e direitos civis em redações de direito e sociologia.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Segurança Pública",
-        "Drones",
-        "Legislação",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-projeto-autoriza-abate-de-drones-por-forcas-de-seguranca",
-      "publishedAt": "2026-12-15T17:15:09.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T17:21:23.904Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "23908346874699c12f5012e2",
-      "title": "Novo centro da USP vai estudar a história da indústria e as políticas industriais no Brasil",
-      "summary": "Sediado na FEA-USP, o centro desenvolverá estudos sobre automação, inteligência artificial e transição energética, promovendo jornada anual com pesquisadores brasileiros e estrangeiros.",
-      "repertoryTip": "Cite para debater reindustrialização, inovação tecnológica e o papel da universidade pública na formulação de políticas públicas.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Política Industrial",
-        "Inteligência Artificial",
-        "Transição Energética",
-        "USP"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Sociologia"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/universidade/novo-centro-da-usp-vai-estudar-a-historia-da-industria-e-as-politicas-industriais-no-brasil/",
-      "publishedAt": "2026-12-15T17:13:37.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T19:21:32.424Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "caea6a9fe431919f35bb5199",
-      "title": "Comissão aprova projeto que facilita retomada de telecomunicações em emergências",
-      "summary": "A Câmara dos Deputados analisa proposta que facilita a retomada dos serviços de telecomunicações em situações de emergência e após desastres, visando garantir comunicação em momentos críticos.",
-      "repertoryTip": "Cite para discutir infraestrutura de comunicação, gestão de desastres e direito à informação em situações de crise ambiental ou humanitária.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental"
-      ],
-      "topics": [
-        "Telecomunicações",
-        "Desastres Naturais",
-        "Emergências",
-        "Direito à Informação"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329529-comissao-aprova-projeto-que-facilita-a-retomada-das-telecomunicacoes-em-emergencias-e-apos-desastres",
-      "publishedAt": "2026-12-15T17:12:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T17:21:23.904Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 215,
+      "checkedAt": "2026-12-17T12:36:07.460Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 214,
       "checkedAt": "2026-12-17T12:06:05.050Z",
@@ -6368,16 +6378,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 195,
-      "checkedAt": "2026-12-17T02:36:05.365Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T12:06:05.050Z"
+  "updatedAt": "2026-12-17T12:36:07.460Z"
 }
