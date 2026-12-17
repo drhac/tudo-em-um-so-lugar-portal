@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "eefad013908e685ab7cc16d0",
+      "title": "Espécies invasoras ameaçam 30% dos hotspots de vertebrados",
+      "summary": "Um novo estudo revela que espécies invasoras estão entre as maiores ameaças à biodiversidade de vertebrados, especialmente anfíbios e répteis, e não foram contempladas no mapa de hotspots de biodiversidade proposto por Myers em 2000.",
+      "repertoryTip": "Use como repertório ambiental para discutir conservação da biodiversidade, espécies exóticas invasoras e a necessidade de revisão de estratégias globais de proteção de ecossistemas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Espécies Invasoras",
+        "Conservação",
+        "Biomas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/ignoradas-por-estudo-anterior-especies-invasoras-ameacam-30-dos-hotspots-de-vertebrados/",
+      "publishedAt": "2026-12-17T10:06:07.813Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T10:06:25.162Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9136d0562b42113563856ddb",
       "title": "Declínio da pesca ornamental expõe disputa pelos igarapés do rio Negro",
       "summary": "Reportagem de Barcelos, no Amazonas, mostra como o declínio da pesca ornamental revela conflitos pelo uso dos igarapés do rio Negro. A matéria aborda a tensão entre atividades econômicas tradicionais e pressões ambientais na região.",
@@ -85,6 +113,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T09:36:23.257Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "09e327f1b9b8e2317f46f9b5",
+      "title": "Perfil dos produtores rurais que escaparam do ajuste fiscal no Brasil",
+      "summary": "Levantamento mostra que cerca de 50 mil pessoas concentram boa parte da renda rural no país, sendo a maioria homens de São Paulo, revelando desigualdades na distribuição de benefícios fiscais no agronegócio.",
+      "repertoryTip": "Cite para trabalhar desigualdade social, concentração de renda no campo e justiça fiscal, conectando ao debate sobre reforma tributária e desenvolvimento rural no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Desigualdade",
+        "Agronegócio",
+        "Reforma Tributária",
+        "Concentração de Renda"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/agro-quem-sao-os-produtores-rurais-que-ganham-mais-de-r-600-mil/",
+      "publishedAt": "2026-12-17T07:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T10:06:25.162Z",
+      "relevanceScore": 4
     },
     {
       "id": "32f776f17e00dc8906adec33",
@@ -487,6 +544,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T09:36:23.257Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "a3dcd388d45e316f5213e71c",
+      "title": "Senado aprova criação do Dia Nacional de Conscientização sobre Doenças do Sangue",
+      "summary": "O Senado aprovou projeto de lei que institui o Dia Nacional de Conscientização sobre as Doenças do Sangue, a ser celebrado anualmente em 21 de março. O PL 5.981/2025 segue para sanção presidencial e prevê campanhas de conscientização sobre diagnósticos e desafios dos pacientes.",
+      "repertoryTip": "Use como exemplo de política pública de saúde e direitos dos pacientes, vinculando à cidadania, à visibilidade de doenças raras e ao papel do Estado na promoção da saúde.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Política Pública",
+        "Direitos Humanos",
+        "Saúde",
+        "Legislação"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Biologia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/aprovada-criacao-do-dia-nacional-de-conscientizacao-sobre-doencas-do-sangue",
+      "publishedAt": "2026-12-17T03:25:28.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T10:06:25.162Z",
+      "relevanceScore": 3
     },
     {
       "id": "2388086200ff023fc84f6953",
@@ -6103,93 +6189,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T15:21:53.443Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "7ebe2d586fb2d02255aef438",
-      "title": "Hugo Motta destaca avanços na alfabetização e importância dos municípios na educação",
-      "summary": "Na entrega da Medalha Prefeitos pela Alfabetização das Crianças, o presidente da Câmara defendeu melhorar a compreensão da língua escrita e destacou o papel dos municípios na educação.",
-      "repertoryTip": "Cite em redações sobre alfabetização, ensino fundamental, Pacto Nacional pela Alfabetização e federalismo educacional.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Alfabetização",
-        "Municípios",
-        "Educação básica",
-        "Câmara dos Deputados"
-      ],
-      "subjects": [
-        "Português",
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329607-hugo-motta-destaca-avancos-na-alfabetizacao-e-importancia-dos-municipios-na-educacao",
-      "publishedAt": "2026-12-15T15:04:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "2786992d2a8b6e217f49726a",
-      "title": "A merenda escolar no ajuste fiscal",
-      "summary": "Proposta de mudança nos fundos de Educação mostrou que o equilíbrio das contas públicas pode afetar programas fundamentais, como a merenda escolar.",
-      "repertoryTip": "Use em redações sobre educação, merenda escolar, ajuste fiscal e direito à alimentação escolar como política pública.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Merenda escolar",
-        "Ajuste fiscal",
-        "Fundos de Educação",
-        "Política pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/a-merenda-escolar-no-ajuste-fiscal/",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "47b821a0fbf696b6cd770656",
-      "title": "Lei cria Semana de Conscientização sobre Resíduos Eletroeletrônicos",
-      "summary": "Lei publicada no Diário Oficial institui a Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos, realizada todo junho após a Semana do Meio Ambiente. Prevê campanhas, debates e atividades educativas sobre descarte adequado e coleta seletiva.",
-      "repertoryTip": "Use em redações sobre resíduos sólidos, logística reversa, consumo consciente e educação ambiental.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Resíduos eletroeletrônicos",
-        "Logística reversa",
-        "Educação ambiental",
-        "Meio ambiente"
-      ],
-      "subjects": [
-        "Química",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-cria-semana-de-conscientizacao-sobre-residuos-eletroeletronicos",
-      "publishedAt": "2026-12-15T14:57:39.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 210,
+      "checkedAt": "2026-12-17T10:06:04.884Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 209,
       "checkedAt": "2026-12-17T09:36:03.192Z",
@@ -6360,16 +6371,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 190,
-      "checkedAt": "2026-12-17T00:06:05.034Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T09:36:03.192Z"
+  "updatedAt": "2026-12-17T10:06:04.884Z"
 }
