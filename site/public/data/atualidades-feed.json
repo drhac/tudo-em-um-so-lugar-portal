@@ -769,6 +769,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "1d0aa5d973352a97fadcbd3c",
+      "title": "Fumar maconha é provavelmente cancerígeno, alerta OMS",
+      "summary": "Estudo da OMS identifica indícios de associação entre o consumo de cannabis fumada e o câncer de testículo, embora as evidências científicas em humanos ainda sejam limitadas.",
+      "repertoryTip": "Use em redações sobre políticas de drogas, saúde pública e precaução científica, equilibrando debates sobre descriminalização e riscos à saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Cannabis",
+        "Câncer",
+        "OMS",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/fumar-maconha-%C3%A9-provavelmente-cancer%C3%ADgeno-alerta-oms/a-80246108?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-16T22:22:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T05:36:27.528Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "05801613ab25453191248d0a",
       "title": "Senador questiona atuação da Organização Mundial do Comércio em audiência pública",
       "summary": "A Comissão de Relações Exteriores e Defesa Nacional do Senado promoveu audiência pública sobre os desafios da indústria brasileira no cenário internacional. O senador Esperidião Amin questionou a atuação efetiva da OMC na resolução de conflitos entre países.",
@@ -6148,37 +6177,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T14:51:24.365Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "eb2134bbb55cec14e9843860",
-      "title": "AfD trava guerra contra mídia pública criada para reforçar democracia pós-1945",
-      "summary": "Partido de ultradireita AfD, ao assumir o governo estadual na Saxônia Anhalt, propõe cancelar contrato de emissora pública regional, integrando ofensiva contra o sistema de mídia alemão do pós-guerra.",
-      "repertoryTip": "Use para discutir o papel da imprensa na democracia, riscos de autoritarismo e a importância de instituições independentes na pós-guerra.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Extrema Direita",
-        "Democracia",
-        "Mídia Pública",
-        "Alemanha"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Filosofia"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/afd-trava-guerra-contra-m%C3%ADdia-criada-para-refor%C3%A7ar-democracia-p%C3%B3s-1945/a-80228055?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T13:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T13:51:41.874Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 201,
+      "checkedAt": "2026-12-17T05:36:06.636Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 200,
       "checkedAt": "2026-12-17T05:06:04.393Z",
@@ -6349,16 +6359,7 @@
       "itemsAdded": 11,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 181,
-      "checkedAt": "2026-12-16T19:26:09.169Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T05:06:04.393Z"
+  "updatedAt": "2026-12-17T05:36:06.636Z"
 }
