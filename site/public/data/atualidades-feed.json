@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "9547cc46a324d3db4c5d0586",
+      "title": "Desenrola 3.0 é aprovado com inclusão de MEIs na renegociação de dívidas",
+      "summary": "O Senado aprovou a inclusão de microempreendedores individuais no programa Desenrola Brasil 3.0, inicialmente voltado a pessoas físicas. A medida provisória retorna à Câmara após exclusão de dispositivos sobre combustíveis.",
+      "repertoryTip": "Use como repertório sobre políticas de inclusão produtiva, formalização do trabalho e enfrentamento do endividamento de pequenos negócios.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Desenrola Brasil",
+        "MEI",
+        "Política Pública",
+        "Economia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas",
+      "publishedAt": "2026-12-17T01:04:50.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T01:06:26.026Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "53d091311216560986e321be",
       "title": "Câmara aprova projeto que anula tempo diminuído de pena em caso de falta grave do preso",
       "summary": "A Câmara dos Deputados aprovou projeto que retira a redução de pena de presos que cometem falta grave. O texto será enviado ao Senado.",
@@ -6148,36 +6177,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T11:51:48.245Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "5b18cf6f36a764d6dd27c9ca",
-      "title": "Explosão deixa mais de 50 feridos em festa na Colômbia",
-      "summary": "Uma explosão tratada como atentado deixou mais de 50 feridos na praça principal de Inzá, província de Cauca, Colômbia, próximo à delegacia de polícia.",
-      "repertoryTip": "Cite para ilustrar instabilidade política, violência urbana e crises de segurança na América Latina.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Colômbia",
-        "Violência",
-        "América Latina",
-        "Segurança Pública"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/15/explosao-feridos-festa-povoado-colombia.ghtml",
-      "publishedAt": "2026-12-15T11:28:40.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T11:51:48.245Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 192,
+      "checkedAt": "2026-12-17T01:06:08.337Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 191,
       "checkedAt": "2026-12-17T00:36:09.273Z",
@@ -6348,16 +6359,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 172,
-      "checkedAt": "2026-12-16T14:51:08.440Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T00:36:09.273Z"
+  "updatedAt": "2026-12-17T01:06:08.337Z"
 }
