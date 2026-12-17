@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "a5ee919b1669e307e568dbb6",
+      "title": "Busca por terras raras avança em Minas Gerais sob riscos de contaminação",
+      "summary": "Projetos de mineração de terras raras avançam em Minas Gerais, impulsionados pela transição energética global, trazendo riscos ambientais. Um dos projetos, Caldeira, da mineradora australiana Meteoric Resources, fica próximo a uma mina de urânio desativada em Caldas.",
+      "repertoryTip": "Use em redações sobre mineração, transição energética, licenciamento ambiental e conflitos entre desenvolvimento econômico e preservação, citando Minas Gerais e os riscos de contaminação do solo e da água.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mineração",
+        "Terras Raras",
+        "Transição Energética",
+        "Contaminação Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/busca-por-terras-raras-avanca-em-minas-gerais-sob-riscos-de-contaminacao/",
+      "publishedAt": "2026-12-17T16:36:13.354Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T16:36:37.817Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a06482ada6c3c99e01288fd5",
+      "title": "Presença insatisfatória de agrotóxico em vegetais atinge menor nível desde 2013",
+      "summary": "O índice de alimentos de origem vegetal com níveis insatisfatórios de resíduos de agrotóxicos chegou a 18,6% em 2025, o menor percentual já detectado desde 2013, segundo estudo da Anvisa. O Programa de Análise de Resíduos de Agrotóxicos em Alimentos analisou 3.213 amostras de 13 alimentos de origem vegetal.",
+      "repertoryTip": "Cite como exemplo de avanço na vigilância sanitária e segurança alimentar no Brasil, vinculando ao debate sobre saúde pública, regulação de agrotóxicos e direito à alimentação adequada na redação.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Agrotóxicos",
+        "Segurança Alimentar",
+        "Anvisa",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/presenca-insatisfatoria-de-agrotoxico-em-vegetais-e-menor-desde-2013",
+      "publishedAt": "2026-12-17T16:16:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T16:36:37.817Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c8c77e9314e7ebb587f7e12b",
       "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
       "summary": "Mineração ilegal de ouro na Terra Indígena Raposa Serra do Sol, em Roraima, deixa piscinas de água contaminada por cianeto, substância altamente letal para humanos e animais.",
@@ -82,6 +140,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T16:06:30.457Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "adfb2b9178236f0aa92b4bd8",
+      "title": "Senador cobra votação de MP que proíbe bets no Brasil",
+      "summary": "O senador Izalci Lucas cobrou a votação da Medida Provisória 1.394/2026, que proíbe o funcionamento de plataformas regulamentadas de apostas eletrônicas no Brasil, alertando para o risco de perda de validade sem aprovação do Congresso. Citou pesquisas indicando que 97% dos apostadores enfrentam problemas relacionados às bets.",
+      "repertoryTip": "Cite no debate sobre regulação do mercado de apostas, proteção do consumidor, saúde mental e impactos sociais do jogo online, conectando à responsabilidade do Estado e à regulação econômica.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Apostas Eletrônicas",
+        "Regulação",
+        "Saúde Mental",
+        "Congresso Nacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/izalci-cobra-votacao-de-medida-provisoria-que-proibe-bets",
+      "publishedAt": "2026-12-17T15:45:41.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T16:36:37.817Z",
+      "relevanceScore": 4
     },
     {
       "id": "1a6eb5aec575530fab449119",
@@ -3344,6 +3431,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "596b26a48a2df778e91e4e79",
+      "title": "Retrospectiva 2026 da Fiocruz reúne 50 destaques da pesquisa científica",
+      "summary": "A Agência Fiocruz publica retrospectiva anual com mais de 50 destaques da pesquisa científica ao longo de 2026, abrangendo diferentes áreas da saúde pública e biomédicas no Brasil.",
+      "repertoryTip": "Use como repertório sobre o papel da ciência brasileira e instituições de pesquisa no enfrentamento de desafios sanitários, citando a Fiocruz como referência nacional em saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Pesquisa Científica",
+        "Saúde Pública",
+        "Retrospectiva 2026"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/retrospectiva-2026-confira-mais-50-destaques-pelos-meses-do-ano",
+      "publishedAt": "2026-12-16T19:04:51.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T16:36:37.817Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1fbcef42c679bc6820518d1b",
       "title": "Mortes, prisões e incursões militares na Palestina seguem mesmo com novo governo em Israel",
       "summary": "Relatos da Cisjordânia indicam que violência, prisões e incursões militares continuam na Palestina mesmo após a mudança de governo em Israel.",
@@ -6074,123 +6189,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T21:51:25.943Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "911f582bd091ec27d201fa69",
-      "title": "Farmácia Popular oferta medicamentos manipulados pediátricos gratuitos",
-      "summary": "O Ministério da Saúde lançou a ação Aqui Tem Dose Certa, do Programa Farmácia Popular do Brasil, para oferecer gratuitamente medicamentos manipulados para crianças. A iniciativa cobre tratamentos de tuberculose, hanseníase, toxoplasmose congênita, leishmaniose, malária, influenza e tungíase.",
-      "repertoryTip": "Cite como exemplo de política pública de saúde voltada à infância e ao acesso universal a medicamentos no SUS, reforçando o direito à saúde e a equidade no atendimento pediátrico.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Farmácia Popular",
-        "Medicamentos Pediátricos",
-        "SUS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/farmacia-popular-vai-ofertar-medicamentos-manipulados-pediatricos",
-      "publishedAt": "2026-12-15T21:45:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T21:51:25.943Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a30b618fd017bc1cbef7824d",
-      "title": "Abrolhos: proteger o oceano é proteger a vida",
-      "summary": "Videocast mostra como a conservação do arquipélago de Abrolhos está conectada à proteção da biodiversidade marinha, ao equilíbrio climático e à vida de comunidades que dependem da saúde dos oceanos.",
-      "repertoryTip": "Use como exemplo de conservação de biomas marinhos, importância dos oceanos para o clima e relação entre meio ambiente e comunidades tradicionais costeiras.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Biodiversidade Marinha",
-        "Abrolhos",
-        "Conservação dos Oceanos",
-        "Comunidades Costeiras"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/videos/abrolhos-proteger-o-oceano-e-proteger-a-vida/",
-      "publishedAt": "2026-12-15T21:18:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T21:51:25.943Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "9b5351f0ce51d79546b8cb0a",
-      "title": "Comissão aprova recomendações para prevenir enchentes na Zona da Mata mineira",
-      "summary": "Após enchentes que causaram 74 mortes e mais de 8 mil desabrigados em fevereiro, e novos alagamentos em novembro, a comissão aprovou medidas para prevenir desastres na região. O foco está na prevenção e gestão de riscos climáticos.",
-      "repertoryTip": "Cite como exemplo de vulnerabilidade socioambiental e necessidade de políticas públicas de adaptação climática e proteção civil em áreas de risco.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Enchentes",
-        "Desastres Naturais",
-        "Política Pública",
-        "Zona da Mata"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329883-comissao-aprova-recomendacoes-para-prevenir-enchentes-na-zona-da-mata-mineira",
-      "publishedAt": "2026-12-15T21:11:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T21:21:43.706Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "88c35274e80494a1ab231a07",
-      "title": "Saúde de atingidos por crime da Samarco será monitorada por 15 anos",
-      "summary": "Pessoas afetadas pelo rompimento da barragem da Samarco em Mariana, em 2015, terão sua saúde avaliada pelos próximos 15 anos pela Rede de Pesquisa em Saúde do Rio Doce. O monitoramento busca acompanhar adoecimentos físicos e mentais decorrentes do desastre ambiental.",
-      "repertoryTip": "Cite como exemplo de desastre socioambiental e seus impactos de longo prazo na saúde coletiva, abordando responsabilidade corporativa e direito à saúde na redação.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "Desastre Ambiental",
-        "Saúde Pública",
-        "Mineração",
-        "Rio Doce"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos",
-      "publishedAt": "2026-12-15T20:56:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T21:21:43.706Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 223,
+      "checkedAt": "2026-12-17T16:36:09.364Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 222,
       "checkedAt": "2026-12-17T16:06:10.157Z",
@@ -6361,16 +6371,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 203,
-      "checkedAt": "2026-12-17T06:36:07.404Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T16:06:10.157Z"
+  "updatedAt": "2026-12-17T16:36:09.364Z"
 }
