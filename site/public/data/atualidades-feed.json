@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "192b7dd91bba9ac007039ed5",
+      "title": "Projeto prevê atendimento presencial a idosos em serviços essenciais",
+      "summary": "A Comissão de Direitos Humanos do Senado aprovou projeto que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial no acesso a serviços essenciais, como saúde, bancos, previdência social, água e energia elétrica.",
+      "repertoryTip": "Utilize este projeto como exemplo de proteção aos direitos humanos e à população idosa, discutindo inclusão social e cidadania na Redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Direitos da pessoa idosa",
+        "Estatuto da Pessoa Idosa",
+        "Inclusão social",
+        "Serviços essenciais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-preve-atendimento-presencial-a-idosos-em-servicos-essenciais",
+      "publishedAt": "2026-12-17T22:18:10.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T22:36:49.190Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "93209508d13d30026f6b3be2",
       "title": "Senado aprova adiamento de cobrança de IBS e CBS sobre produtos in natura",
       "summary": "O Senado aprovou PLP 342/2026, que adia o momento da quitação da CBS e do IBS em operações com produtos agrícolas in natura não sujeitos à industrialização. O novo responsável pelo recolhimento será quem compra esses produtos.",
@@ -27,6 +56,36 @@
       "publishedAt": "2026-12-17T21:58:51.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T22:06:27.806Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c5d80084948d5e614020d118",
+      "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
+      "summary": "Dados do Departamento do Censo dos Estados Unidos mostram que a população dos EUA cresce no ritmo mais lento da história, com saldo migratório negativo, período em que o presidente Donald Trump conduziu campanha contra a migração.",
+      "repertoryTip": "Use este dado para discutir geopolítica migratória, políticas de imigraçãorestritivas e tendências demográficas globais em Redações de Geografia e Sociologia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Migração internacional",
+        "Estados Unidos",
+        "Demografia",
+        "Política imigratória"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno",
+      "publishedAt": "2026-12-17T21:57:20.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T22:36:49.190Z",
       "relevanceScore": 4
     },
     {
@@ -6154,65 +6213,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T12:21:24.955Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "95e811739458e6c21e140169",
-      "title": "Ciência no G20: cientistas negociam como diplomatas no Science 20",
-      "summary": "O Science 20 (S20) reúne academias nacionais de ciências dos países-membros do G20 para orientar políticas globais, formalizado em 2017.",
-      "repertoryTip": "Cite para discutir ciência como ferramenta de diplomacia global e governança internacional em temas planetários.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "G20",
-        "Ciência",
-        "Diplomacia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/quando-cientistas-negociam-como-diplomatas-o-papel-da-ciencia-no-g20-de-trump-299240",
-      "publishedAt": "2026-12-16T12:00:25.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T12:51:34.904Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "064f1eb8781edb6330926f87",
-      "title": "A diplomacia do cacique Raoni, do Xingu para o mundo",
-      "summary": "A luta do líder indígena pelo reconhecimento territorial de seu povo contribuiu para a construção de uma agenda internacional de defesa dos direitos dos povos indígenas.",
-      "repertoryTip": "Cite como exemplo de liderança indígena, demarcação de terras e mobilização internacional em defesa dos direitos dos povos originários.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "ambiental"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Direitos Humanos",
-        "Cacique Raoni"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/a-diplomacia-do-cacique-raoni-do-xingu-para-o-mundo-299219",
-      "publishedAt": "2026-12-16T12:00:19.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T13:21:40.691Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 235,
+      "checkedAt": "2026-12-17T22:36:08.653Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 234,
       "checkedAt": "2026-12-17T22:06:03.406Z",
@@ -6383,16 +6395,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 216,
-      "checkedAt": "2026-12-17T13:06:11.273Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T22:06:03.406Z"
+  "updatedAt": "2026-12-17T22:36:08.653Z"
 }
