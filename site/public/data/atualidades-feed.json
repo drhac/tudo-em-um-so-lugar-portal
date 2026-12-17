@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "83b1f6e5f34c75a546a00f80",
+      "title": "Senado aprova redução da área mínima para parcelamento de imóveis rurais para meio hectare",
+      "summary": "O Senado aprovou o PL 6.088/2023, que reduz a área mínima para parcelamento de imóveis rurais para 5 mil metros quadrados (meio hectare) em todo o país. O texto retorna à Câmara dos Deputados devido a emenda da Comissão de Agricultura.",
+      "repertoryTip": "Use como repertório sobre reforma agrária, uso da terra e conflitos fundiários no Brasil, conectando a políticas públicas de desenvolvimento rural e meio ambiente.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Reforma Agrária",
+        "Uso da Terra",
+        "Legislação",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-reducao-da-area-minima-para-parcelamento-de-imoveis-rurais",
+      "publishedAt": "2026-12-17T02:01:52.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T02:06:31.573Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d7f77122f96ca07c5480d40e",
       "title": "TRT do RS ganhará 16 juízes e 165 funções comissionadas, aprova Senado",
       "summary": "O Senado aprovou projeto que cria 16 novos cargos de juiz do trabalho substituto e reforça a estrutura do TRT-4 no Rio Grande do Sul.",
@@ -28,6 +57,35 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T01:36:22.518Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "07e6c7b54e291d01f9ed38d8",
+      "title": "Coreia do Sul aponta Kim Ju-ae como possível sucessora de Kim Jong-un",
+      "summary": "Agência de espionagem da Coreia do Sul indica que Kim Ju-ae foi escolhida pelo pai para ser a próxima líder da Coreia do Norte, segundo a BBC News Brasil.",
+      "repertoryTip": "Cite em redações sobre geopolítica, sucessão em regimes autoritários e relações internacionais na Ásia Oriental, conectando a temas de poder e democracia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Coreia do Norte",
+        "Geopolítica",
+        "Regimes Autoritários",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o",
+      "publishedAt": "2026-12-17T01:24:04.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T02:06:31.573Z",
+      "relevanceScore": 4
     },
     {
       "id": "9547cc46a324d3db4c5d0586",
@@ -85,6 +143,35 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T01:36:22.518Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "0e3193b97413d149858cf3b2",
+      "title": "Chuva e ventos fortes provocam transtornos em municípios do Rio de Janeiro",
+      "summary": "Defesa Civil do Rio e Cemaden-RJ acompanham temporais com ventania e quedas de árvores em municípios fluminenses; 37 alertas de nível severo foram enviados a 34 cidades pelo sistema Defesa Civil Alerta.",
+      "repertoryTip": "Use como exemplo de eventos climáticos extremos, vulnerabilidade urbana e importância de sistemas de alerta e defesa civil nas redações sobre meio ambiente e cidades.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Eventos Climáticos Extremos",
+        "Defesa Civil",
+        "Chuvas",
+        "Urbanização"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
+      "publishedAt": "2026-12-17T00:22:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T02:06:31.573Z",
+      "relevanceScore": 3
     },
     {
       "id": "53d091311216560986e321be",
@@ -6095,95 +6182,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T20:51:30.837Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "1f5b74723c08acd4e08e3f62",
-      "title": "Fórum de Governança da Internet aborda rápido avanço da IA em Nairobi",
-      "summary": "Encontro reuniu mais de 11 mil participantes; secretário-geral da ONU afirmou que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
-      "repertoryTip": "Use para discutir regulação da inteligência artificial, governança da internet e soberania digital em redações de tecnologia e sociedade.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Governança da Internet",
-        "ONU",
-        "Regulação Digital"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T04:51:21.111Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "6ccab48706de2b3f19d87cac",
-      "title": "Comissão aprova projeto que estabelece formação continuada de profissionais para fortalecer educação inclusiva",
-      "summary": "A comissão da Câmara dos Deputados aprovou projeto que prevê formação continuada de profissionais para fortalecer a educação inclusiva. O texto segue em análise na Casa.",
-      "repertoryTip": "Repertório forte para Redação sobre direito à educação, inclusão de pessoas com deficiência e responsabilidade do Estado na formação de professores e acessibilidade escolar.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Educação Inclusiva",
-        "Formação de Professores",
-        "Direitos Humanos",
-        "Câmara dos Deputados"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329172-comissao-aprova-projeto-que-estabelece-formacao-continuada-de-profissionais-para-fortalecer-educacao-inclusiva",
-      "publishedAt": "2026-12-15T11:58:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T12:21:25.429Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "3ee003645636d85caec5654a",
-      "title": "Comissão debate violência vicária e formas de proteger mulheres e crianças",
-      "summary": "Audiência pública no Senado Federal discute a violência vicária e mecanismos de proteção para mulheres e crianças, abordando um tipo específico de violência de gênero.",
-      "repertoryTip": "Aplique em redações sobre violência contra a mulher, direitos humanos e a necessidade de políticas públicas de proteção e acolhimento.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência de Gênero",
-        "Direitos Humanos",
-        "Políticas Públicas",
-        "Senado Federal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1328579-comissao-debate-violencia-vicaria-e-formas-de-proteger-mulheres-e-criancas-participe",
-      "publishedAt": "2026-12-15T11:55:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T13:51:41.874Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 194,
+      "checkedAt": "2026-12-17T02:06:10.708Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 193,
       "checkedAt": "2026-12-17T01:36:02.995Z",
@@ -6354,16 +6364,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 174,
-      "checkedAt": "2026-12-16T15:51:05.618Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T01:36:02.995Z"
+  "updatedAt": "2026-12-17T02:06:10.708Z"
 }
