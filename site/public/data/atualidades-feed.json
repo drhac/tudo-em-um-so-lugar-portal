@@ -6220,6 +6220,15 @@
       "storageMode": "static_fallback"
     },
     {
+      "id": 230,
+      "checkedAt": "2026-12-17T20:06:08.820Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 229,
       "checkedAt": "2026-12-17T19:36:08.960Z",
       "sourcesChecked": 33,
@@ -6380,16 +6389,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 211,
-      "checkedAt": "2026-12-17T10:36:07.999Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T20:06:19.975Z"
+  "updatedAt": "2026-12-17T20:06:08.820Z"
 }
