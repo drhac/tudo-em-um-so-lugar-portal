@@ -202,6 +202,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "797c83a8e9fa6cf2b33de869",
+      "title": "Projeto dá prioridade no Minha Casa a famílias com crianças com câncer e vai à sanção",
+      "summary": "O Senado enviou à sanção presidencial o PL 5.621/2023, que concede prioridade no Minha Casa, Minha Vida a famílias com crianças ou adolescentes diagnosticados com câncer, citando moradia inadequada como agravante da saúde.",
+      "repertoryTip": "Útil em Redação para discutir direito à moradia, políticas públicas de inclusão social e a interseção entre habitação e saúde pública no SUS.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Minha Casa Minha Vida",
+        "Direito à Moradia",
+        "Saúde Pública",
+        "Políticas Sociais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/prioridade-no-minha-casa-a-familias-que-tenham-criancas-com-cancer-vai-a-sancao",
+      "publishedAt": "2026-12-17T03:51:48.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T07:36:21.275Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "84fed1526187a16c747bd2fc",
       "title": "Câmara aprova projeto que autoriza jovens de 16 e 17 anos a dirigir com acompanhante",
       "summary": "A Câmara aprovou proposta que reformula o Código de Trânsito, autorizando jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas. O projeto segue para o Senado para nova votação.",
@@ -6152,37 +6181,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T14:21:28.559Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "3fc77dd9ce232721c3683bc8",
-      "title": "Fungo de Chernobyl cresce sob radiação e intriga cientistas",
-      "summary": "Microrganismo encontrado nas ruínas da usina nuclear parece se beneficiar da exposição à radioatividade, com possíveis aplicações na exploração espacial.",
-      "repertoryTip": "Cite como exemplo de adaptação biológica extrema, resiliência e ciência frente a desastres ambientais nucleares.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Radiação",
-        "Chernobyl",
-        "Fungo",
-        "Ciência"
-      ],
-      "subjects": [
-        "Biologia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/fungo-de-chernobyl-intriga-cientistas-por-crescer-sob-radia%C3%A7%C3%A3o/a-80227591?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T13:58:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T19:51:33.954Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 205,
+      "checkedAt": "2026-12-17T07:36:03.577Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 204,
       "checkedAt": "2026-12-17T07:06:06.590Z",
@@ -6353,16 +6363,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 185,
-      "checkedAt": "2026-12-16T21:36:09.226Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T07:06:06.590Z"
+  "updatedAt": "2026-12-17T07:36:03.577Z"
 }
