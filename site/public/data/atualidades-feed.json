@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "f167d738b75db7365ab6aef0",
+      "title": "Congresso derruba vetos e aumenta investimentos em transporte público",
+      "summary": "O Congresso Nacional derrubou vetos presidenciais ao marco legal do transporte público, permitindo isenção de pedágio para empresas e vinculação de tributos sobre combustíveis a investimentos em áreas urbanas.",
+      "repertoryTip": "Use como exemplo de política pública de mobilidade urbana, discutindo sustentabilidade, direito à cidade e gestão de recursos públicos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Transporte Público",
+        "Mobilidade Urbana",
+        "Política Pública",
+        "Investimentos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vetos-derrubados-permitem-aumento-de-investimentos-em-transporte-publico",
+      "publishedAt": "2026-12-17T23:02:24.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T23:06:54.863Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6783d7f30dbacfcfb0816d0e",
+      "title": "STF pede explicações ao TRE-PR sobre diplomação de Dallagnol",
+      "summary": "O ministro Flávio Dino, do Supremo Tribunal Federal, deu prazo de 24 horas para o TRE do Paraná explicar a diplomação do senador eleito Deltan Dallagnol, mesmo após decisão da Primeira Turma do STF que suspendeu seu registro de candidatura.",
+      "repertoryTip": "Cite como exemplo de tensão entre Judiciário e processo eleitoral, abordando democracia, elegibilidade e Estado de Direito na redação de ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Direito Eleitoral",
+        "STF",
+        "Democracia",
+        "Elegibilidade"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Direito"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
+      "publishedAt": "2026-12-17T22:59:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T23:06:54.863Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "192b7dd91bba9ac007039ed5",
       "title": "Projeto prevê atendimento presencial a idosos em serviços essenciais",
       "summary": "A Comissão de Direitos Humanos do Senado aprovou projeto que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial no acesso a serviços essenciais, como saúde, bancos, previdência social, água e energia elétrica.",
@@ -229,6 +287,35 @@
       "publishedAt": "2026-12-17T20:58:53.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T21:06:29.689Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bdf28edb171da9a648a14609",
+      "title": "Peruanos processam empresa alemã por mudanças climáticas",
+      "summary": "Moradores de cidade nos Andes processam gigante da energia alemã, uma das maiores emissoras de gases de efeito estufa da Europa, pedindo proteção para lago glacial contra risco de inundação.",
+      "repertoryTip": "Cite como exemplo de litígio climático internacional e responsabilidade corporativa por emissões, conectando geopolítica, meio ambiente e justiça climática.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Litígio Climático",
+        "Gases de Efeito Estufa",
+        "Responsabilidade Corporativa"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/peruanos-processam-gigante-da-energia-alem%C3%A3-por-mudan%C3%A7as-clim%C3%A1ticas/a-80259952?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-17T20:51:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T23:06:54.863Z",
       "relevanceScore": 4
     },
     {
@@ -687,6 +774,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "b6ec860bf1ec5a18ed317396",
+      "title": "IA na matemática é eleito maior avanço científico de 2026",
+      "summary": "A revista Science elegeu a inteligência artificial aplicada à matemática como o maior avanço científico de 2026, citando centenas de trabalhos e soluções para problemas complexos.",
+      "repertoryTip": "Use para discutir o impacto da IA na educação, ciência e sociedade, explorando oportunidades e desafios tecnológicos na redação de ENEM e vestibulares.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Matemática",
+        "Ciência e Tecnologia",
+        "Inovação"
+      ],
+      "subjects": [
+        "Matemática",
+        "Redação",
+        "Ciência"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T23:06:54.863Z",
+      "relevanceScore": 5
     },
     {
       "id": "3b65778dfa36787a06845dbf",
@@ -6102,120 +6218,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T13:51:38.319Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "c1f6f8ec9a02700258eb4ebd",
-      "title": "IBGE publica nova versão da Base Cartográfica Contínua do Rio de Janeiro",
-      "summary": "O IBGE divulga a versão 2026 da Base Cartográfica Vetorial Contínua do Estado do Rio de Janeiro, atualizando dados territoriais da região entre o Rio de Janeiro e Niterói.",
-      "repertoryTip": "Cite como exemplo de produção de dados geográficos oficiais e planejamento urbano em redações sobre território, mapeamento e políticas públicas.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "IBGE",
-        "Cartografia",
-        "Rio de Janeiro",
-        "Planejamento Urbano"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49069-ibge-publica-nova-versao-da-base-cartografica-continua-do-estado-do-rio-de-janeiro.html",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T18:51:34.644Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "62959446973a3eb5658c2a4e",
-      "title": "Projeto Saúde nas Ilhas realiza atendimentos em Guaraqueçaba",
-      "summary": "O projeto de extensão da UFPR realiza atendimentos de saúde em comunidades de Guaraqueçaba, no litoral paranaense.",
-      "repertoryTip": "Cite como exemplo de extensão universitária e atenção básica em comunidades de difícil acesso no litoral paranaense.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "saude"
-      ],
-      "topics": [
-        "Extensão Universitária",
-        "Saúde Pública",
-        "UFPR"
-      ],
-      "subjects": [
-        "Educação",
-        "Saúde",
-        "Redação"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/projeto-saude-nas-ilhas-realiza-atendimentos-de-saude-em-comunidades-de-guaraquecaba/",
-      "publishedAt": "2026-12-16T12:53:07.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T13:21:40.691Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "85e4b6ad6c5f20b843511b10",
-      "title": "Trump quer impor tarifas aos jatos da Embraer",
-      "summary": "Notícia do The Conversation Brasil analisa a possível imposição de tarifas aos jatos da Embraer pelos EUA. Cerca de 800 aeronaves E175, com capacidade para 76 a 88 passageiros, já operam nos EUA, majoritariamente em rotas de curta distância.",
-      "repertoryTip": "Cite como exemplo de relações comerciais internacionais, protecionismo e indústria brasileira de aviação, útil para redações sobre economia global e geopolítica.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Embraer",
-        "Tarifas",
-        "Comércio Internacional",
-        "EUA"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/trump-quer-impor-tarifas-aos-jatos-da-embraer-impactos-sem-ajudar-nas-vendas-de-avioes-americanos-299316",
-      "publishedAt": "2026-12-16T12:47:05.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T14:21:32.006Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ad93f06f3be6d61d8f781f5a",
-      "title": "Senado aprova regras contra discriminação bancária de pessoas politicamente expostas",
-      "summary": "O Plenário do Senado aprovou projeto que proíbe bancos de recusar abertura de conta ou crédito com base apenas na condição de pessoa politicamente exposta. A proposta retorna à Câmara.",
-      "repertoryTip": "Use para discutir cidadania, igualdade perante a lei e regulação do setor financeiro na Redação de ENEM e vestibulares.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Legislação",
-        "Sistema Financeiro",
-        "Democracia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-regras-contra-discriminacao-bancaria-de-pessoas-politicamente-expostas",
-      "publishedAt": "2026-12-16T12:10:09.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T12:21:24.955Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 236,
+      "checkedAt": "2026-12-17T23:06:24.860Z",
+      "sourcesChecked": 31,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 235,
       "checkedAt": "2026-12-17T22:36:08.653Z",
@@ -6386,16 +6400,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 217,
-      "checkedAt": "2026-12-17T13:36:13.597Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T22:36:08.653Z"
+  "updatedAt": "2026-12-17T23:06:24.860Z"
 }
