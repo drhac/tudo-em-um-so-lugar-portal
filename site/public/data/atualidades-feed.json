@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "fa09cc4b673ae4122780fb52",
+      "title": "Câmara aprova MP do Desenrola Brasil 3.0; texto segue para sanção presidencial",
+      "summary": "Deputados aprovaram a Medida Provisória do Desenrola Brasil 3.0, rejeitando alterações feitas pelos senadores; o texto agora segue para sanção presidencial.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de endividamento, inclusão financeira e atuação do Estado na economia, relevante para redações sobre desigualdade social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Desenrola Brasil",
+        "Endividamento",
+        "Política Pública",
+        "Economia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330842-camara-aprova-mp-do-desenrola-brasil-3-0-texto-segue-para-sancao-presidencial",
+      "publishedAt": "2026-12-17T04:32:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T04:36:29.321Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9a02e9d4972be2109844bb9e",
+      "title": "Senado define integrantes da Comissão Representativa do Congresso",
+      "summary": "O Senado elegeu os senadores da Comissão Representativa do Congresso Nacional para o período de 23 de dezembro de 2026 a 1º de fevereiro de 2027, colegiado temporário que responde pelo Legislativo durante o recesso parlamentar.",
+      "repertoryTip": "Cite como exemplo do funcionamento do Poder Legislativo e da democracia representativa brasileira, útil para temas sobre instituições, Estado e cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Congresso Nacional",
+        "Democracia",
+        "Instituições Políticas",
+        "Legislativo"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-define-integrantes-da-comissao-representativa-do-congresso",
+      "publishedAt": "2026-12-17T04:11:42.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T04:36:29.321Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "c11a63315bdb97e31f32eec0",
       "title": "Senado aprova regulamentação de corretoras de ativos virtuais",
       "summary": "O Senado aprovou o PL 4.932/2023, que regulamenta corretoras de ativos financeiros virtuais, como criptomoedas, com objetivo de coibir fraudes e lavagem de dinheiro. A proposta surgiu na CPI das Pirâmides Financeiras após denúncias sobre investimentos com retornos improváveis.",
@@ -593,6 +650,35 @@
       "publishedAt": "2026-12-16T23:06:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T04:06:29.133Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "399ddfa12db89ed6c729eb88",
+      "title": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+      "summary": "A Anvisa suspendeu por 270 dias a importação de insumos farmacêuticos ativos usados por farmácias de manipulação para fabricar medicamentos que imitam o hormônio GLP-1, como semaglutida e tirzepatida, presentes nas canetas emagrecedoras.",
+      "repertoryTip": "Cite como exemplo de regulação estatal e vigilância sanitária no debate sobre saúde pública, consumo e responsabilidade do Estado na proteção da população contra riscos de medicamentos.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Vigilância Sanitária",
+        "Medicamentos",
+        "Saúde Pública",
+        "Anvisa"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras",
+      "publishedAt": "2026-12-16T23:04:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T04:36:29.321Z",
       "relevanceScore": 5
     },
     {
@@ -6091,96 +6177,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T13:21:30.199Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "72ab4cd1d68ae902b8e80a69",
-      "title": "Câmara pode votar propostas de combate à violência contra a mulher",
-      "summary": "Estão em pauta na Câmara projetos sobre combate à violência contra a mulher, além de educação inclusiva e o Estatuto do Aprendiz, com sessão marcada para as 11 horas.",
-      "repertoryTip": "Use para argumentar sobre direitos das mulheres, políticas de enfrentamento à violência de gênero e papel do Legislativo na proteção de grupos vulneráveis.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Violência contra a mulher",
-        "Direitos humanos",
-        "Câmara dos Deputados",
-        "Política pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher",
-      "publishedAt": "2026-12-15T12:39:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T12:51:27.419Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "92131982a696f0e49a4ea1c6",
-      "title": "Pesquisadores apresentam projetos no Encontro Amazônia + 10, em Belém",
-      "summary": "Pesquisadores apresentaram projetos desenvolvidos em cooperação com instituições de ensino e pesquisa de diferentes Estados durante o Encontro Amazônia + 10, em Belém.",
-      "repertoryTip": "Cite como exemplo de pesquisa científica aplicada à Amazônia e cooperação interinstitucional para desenvolvimento sustentável da região.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao",
-        "geografico"
-      ],
-      "topics": [
-        "Amazônia",
-        "Pesquisa científica",
-        "Sustentabilidade",
-        "UEL"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/ciencia/2026/12/15/pesquisadores-uel-resultados-projetos-encontro-amazonia-10-realizado-em-belem-no-para/",
-      "publishedAt": "2026-12-15T12:26:55.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T12:51:27.419Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "fdc32bc98c7c02edaa02a43b",
-      "title": "Lei institui Plano Nacional de Cultura com duração de dez anos",
-      "summary": "Foi sancionada e publicada no Diário Oficial da União a lei que institui o Plano Nacional de Cultura (PNC) com duração de dez anos, estabelecendo diretrizes para a política cultural do país e integração das ações do poder público.",
-      "repertoryTip": "Cite como marco institucional recente para discutir cultura como direito, diversidade cultural e políticas públicas de cultura no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Política cultural",
-        "Plano Nacional de Cultura",
-        "Direitos culturais",
-        "Legislação"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-institui-plano-nacional-de-cultura-com-duracao-de-dez-anos",
-      "publishedAt": "2026-12-15T12:24:03.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T12:51:27.419Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 199,
+      "checkedAt": "2026-12-17T04:36:07.244Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 198,
       "checkedAt": "2026-12-17T04:06:07.170Z",
@@ -6351,16 +6359,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 179,
-      "checkedAt": "2026-12-16T18:21:03.763Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T04:06:07.170Z"
+  "updatedAt": "2026-12-17T04:36:07.244Z"
 }
