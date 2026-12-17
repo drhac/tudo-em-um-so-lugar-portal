@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "53d091311216560986e321be",
+      "title": "Câmara aprova projeto que anula tempo diminuído de pena em caso de falta grave do preso",
+      "summary": "A Câmara dos Deputados aprovou projeto que retira a redução de pena de presos que cometem falta grave. O texto será enviado ao Senado.",
+      "repertoryTip": "Cite em redações sobre sistema prisional, direitos humanos, ressocialização e segurança pública no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Sistema Prisional",
+        "Direitos Humanos",
+        "Legislação",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330700-camara-aprova-projeto-que-anula-o-tempo-diminuido-de-pena-em-caso-de-falta-grave-do-preso",
+      "publishedAt": "2026-12-17T00:17:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T00:36:25.503Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9404ddb48e76c48e7cf30580",
       "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
       "summary": "O Gecex-Camex decidiu manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto e minerais betuminosos. A medida, anunciada pelo MDIC, terá validade de até 60 dias.",
@@ -138,6 +166,35 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T23:36:29.655Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "08d70ebcab0638ee9185694a",
+      "title": "Setor privado apresenta propostas para programa nacional de drones",
+      "summary": "O número de drones registrados no Brasil cresceu 44,6% entre dezembro de 2025 e novembro de 2026, somando 197,9 mil registros, dos quais 119,8 mil de uso não recreativo. O Senado debate a viabilidade de um programa nacional de drones.",
+      "repertoryTip": "Use como repertório sobre regulação tecnológica, soberania nacional e uso civil e militar de drones no contexto de inovação e segurança.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Drones",
+        "Tecnologia",
+        "Regulação",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/setor-privado-apresenta-propostas-para-programa-nacional-de-drones",
+      "publishedAt": "2026-12-16T22:59:49.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T00:36:25.503Z",
+      "relevanceScore": 4
     },
     {
       "id": "5772e264e8bb9b49458b962f",
@@ -676,6 +733,35 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T20:36:26.792Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "3f04afb887f819599957311d",
+      "title": "São Paulo está entre as melhores cidades do mundo, mas é marcada pela desigualdade socioespacial",
+      "summary": "Pesquisa aponta São Paulo entre as melhores cidades do mundo, mas destaca desigualdade socioespacial, com dificuldades de mobilidade, acesso a serviços públicos e vulnerabilidade ambiental na Zona Sul.",
+      "repertoryTip": "Use como exemplo de desigualdade urbana, segregação espacial e desafios de políticas públicas em metrópoles brasileiras.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Desigualdade Urbana",
+        "Metrópoles",
+        "Mobilidade",
+        "Direito à Cidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/radio-usp/sao-paulo-esta-entre-as-melhores-cidades-do-mundo-mas-e-marcada-pela-desigualdade-socioespacial/",
+      "publishedAt": "2026-12-16T20:05:42.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T00:36:25.503Z",
+      "relevanceScore": 5
     },
     {
       "id": "572735d8a373f3c931138cd4",
@@ -6089,93 +6175,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T11:51:48.245Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "be6e83464df5e1de2ffa1566",
-      "title": "Índia e EUA fecham acordo comercial com meta de US$ 500 bilhões até 2030",
-      "summary": "Índia e Estados Unidos finalizaram acordo comercial provisório após tensões tarifárias, estabelecendo meta de dobrar o comércio bilateral anual para US$ 500 bilhões até 2030. O acordo foi anunciado durante cúpula do G20 na Flórida, com previsão de tarifa-base de 17% sobre produtos.",
-      "repertoryTip": "Cite como exemplo de geopolítica econômica contemporânea e relações internacionais entre potências emergentes e desenvolvidas, útil para argumentar sobre globalização e comércio exterior.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Comércio Internacional",
-        "Geopolítica",
-        "Economia Global"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml",
-      "publishedAt": "2026-12-15T11:11:18.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T11:21:45.715Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "0970db83fa37055e24b8d36a",
-      "title": "Sargento trans conquista na Justiça direito de voltar à Marinha após 14 anos",
-      "summary": "Bruna Benevides foi afastada das funções por ser considerada incapaz para o serviço ativo devido à sua identidade de gênero. Após batalha judicial, obteve o direito de retornar, abrindo caminho para outros militares trans.",
-      "repertoryTip": "Use como exemplo de luta por direitos LGBTQIA+, igualdade no serviço público e combate à discriminação por identidade de gênero.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos LGBTQIA+",
-        "Identidade de Gênero",
-        "Forças Armadas",
-        "Justiça"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "História"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwdr174g53gro",
-      "publishedAt": "2026-12-15T10:30:13.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T10:51:45.663Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b5e7a64dd1bdcc36409d3ae9",
-      "title": "Líderes do G20 alertam para catástrofe iminente relacionada à IA",
-      "summary": "Premiês e presidentes do G20 alertam que o mundo pode estar a semanas de um incidente perigoso com inteligência artificial. Lula classifica a desregulamentação como receita para a catástrofe e Merz compara o cenário de risco ao ataque a Pearl Harbor.",
-      "repertoryTip": "Use como repertório sobre regulação tecnológica, riscos da IA e governança global em redações de ENEM e vestibulares.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "G20",
-        "Regulação Tecnológica",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Geografia"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/l%C3%ADderes-do-g20-alertam-para-cat%C3%A1strofe-iminente-relacionada-%C3%A0-ia/a-80227758?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T10:24:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T10:51:45.663Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 191,
+      "checkedAt": "2026-12-17T00:36:09.273Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 190,
       "checkedAt": "2026-12-17T00:06:05.034Z",
@@ -6346,16 +6357,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 171,
-      "checkedAt": "2026-12-16T14:21:04.159Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T00:06:05.034Z"
+  "updatedAt": "2026-12-17T00:36:09.273Z"
 }
