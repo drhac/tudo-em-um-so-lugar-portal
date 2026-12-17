@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "9136d0562b42113563856ddb",
+      "title": "Declínio da pesca ornamental expõe disputa pelos igarapés do rio Negro",
+      "summary": "Reportagem de Barcelos, no Amazonas, mostra como o declínio da pesca ornamental revela conflitos pelo uso dos igarapés do rio Negro. A matéria aborda a tensão entre atividades econômicas tradicionais e pressões ambientais na região.",
+      "repertoryTip": "Excelente repertório ambiental para discutir extrativismo sustentável, biodiversidade amazônica e conflitos socioambientais em unidades de conservação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Biodiversidade",
+        "Pesca Ornamental",
+        "Conflito Socioambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/declinio-da-pesca-ornamental-expoe-disputa-pelos-igarapes-do-rio-negro/",
+      "publishedAt": "2026-12-17T09:36:05.910Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T09:36:23.257Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a259d00e05dd42e4bf21581a",
+      "title": "A luta do cacique Raoni por todos nós",
+      "summary": "Último episódio da temporada presta homenagem ao cacique Raoni, liderança indígena internacionalmente conhecida por sua luta em defesa dos povos indígenas e da Amazônia. A reportagem destaca sua trajetória e ativismo ambiental.",
+      "repertoryTip": "Repertório histórico e social sobre direitos dos povos indígenas, demarcação de terras e lideranças ambientais no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Cacique Raoni",
+        "Direitos Humanos",
+        "Amazônia"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/podcast/2026/12/bom-dia-fim-do-mundo/a-luta-do-cacique-raoni-por-todos-nos/",
+      "publishedAt": "2026-12-17T09:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T09:36:23.257Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4b994ad6dddc1754924cdc23",
+      "title": "Meninas no Paraná pararam de andar por doença rara e melhoraram com vitaminas",
+      "summary": "Irmãs no Paraná receberam diagnósticos iniciais que não identificaram a doença genética. A mais nova se recuperou completamente após tratamento com vitaminas, enquanto a mais velha convive com sequelas neurológicas. A reportagem explica a condição genética e o papel das vitaminas.",
+      "repertoryTip": "Use em Biologia ou Redação para abordar doenças genéticas, diagnóstico precoce, acesso à saúde e importância da nutrição e vitaminas no tratamento médico.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Doença Genética",
+        "Saúde Pública",
+        "Vitaminas",
+        "Paraná"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo",
+      "publishedAt": "2026-12-17T08:50:33.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T09:36:23.257Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "32f776f17e00dc8906adec33",
       "title": "Câmara aprova texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
       "summary": "Deputados aprovaram o texto-base do PL 3024/26, que cria regras para a representação digital de direitos ligados a imóveis, alterando a Lei de Registros Públicos (Lei 6.015/73). O projeto é de autoria do deputado Leur Lomanto Júnior.",
@@ -371,6 +457,35 @@
       "publishedAt": "2026-12-17T03:31:14.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T09:06:31.307Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e4352daa1ec32720b87b997b",
+      "title": "Política Nacional de Diagnóstico Laboratorial no SUS vai à sanção",
+      "summary": "O Senado aprovou projeto que institui a Política Nacional de Diagnóstico Laboratorial para integrar laboratórios de análises clínicas ao SUS, garantindo acesso universal, seguro e de qualidade. A política prevê reorganizar e expandir a rede de laboratórios clínicos e estimular a produção nacional de insumos, reagentes e equipamentos.",
+      "repertoryTip": "Repertório forte para Redação sobre direito à saúde, universalização do SUS e soberania nacional na produção de insumos de saúde.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "SUS",
+        "Política Pública de Saúde",
+        "Legislação",
+        "Diagnóstico Laboratorial"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Biologia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/politica-nacional-de-diagnostico-laboratorial-no-sus-vai-a-sancao",
+      "publishedAt": "2026-12-17T03:26:42.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T09:36:23.257Z",
       "relevanceScore": 4
     },
     {
@@ -6072,120 +6187,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T15:21:53.443Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "4dbbc65bab18382f2971c5af",
-      "title": "PIB do Brasil deve crescer apenas 0,5% em 2027, projeta CNI",
-      "summary": "A Confederação Nacional da Indústria projeta crescimento de apenas 0,5% do PIB brasileiro em 2027, pressionado por juros altos e provável queda na safra. A estimativa aponta desaceleração em todos os setores, com estagnação da indústria e retração da agropecuária.",
-      "repertoryTip": "Cite como exemplo de conjuntura econômica brasileira em redações sobre desenvolvimento, juros e setor produtivo, conectando macroeconomia à vida da população.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "PIB",
-        "CNI",
-        "Juros",
-        "Agropecuária"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
-      "publishedAt": "2026-12-15T14:53:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "eefad013908e685ab7cc16d0",
-      "title": "Espécies invasoras ameaçam 30% dos hotspots de vertebrados",
-      "summary": "Espécies invasoras estão entre as maiores ameaças à biodiversidade de vertebrados, especialmente anfíbios e répteis, não contempladas no mapa de hotspots de biodiversidade proposto por Myers em 2000, revela novo estudo liderado por Harith Farooq.",
-      "repertoryTip": "Cite como exemplo de ameaça à biodiversidade e importância da conservação de espécies, conectando biologia, geografia e políticas ambientais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Espécies Invasoras",
-        "Biodiversidade",
-        "Vertebrados",
-        "Conservação"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/ignoradas-por-estudo-anterior-especies-invasoras-ameacam-30-dos-hotspots-de-vertebrados/",
-      "publishedAt": "2026-12-15T14:51:08.263Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T14:51:24.365Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3f5a3bb55f16ece374d0ec4f",
-      "title": "G20: como a disputa nas cúpulas globais afeta o seu dia a dia",
-      "summary": "Regras sobre energia, comércio e tecnologia acertadas em cúpulas do G20 chegam ao bolso e ao celular dos brasileiros, afetando preços e acesso a tecnologia.",
-      "repertoryTip": "Cite em redações sobre geopolítica, globalização, G20 e impacto das decisões internacionais na economia nacional.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Geopolítica",
-        "Comércio internacional",
-        "Tecnologia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/g20-como-a-disputa-nas-cupulas-globais-afeta-o-seu-dia-a-dia-299209",
-      "publishedAt": "2026-12-15T14:46:20.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a7df3a92952a2c357e0ad55f",
-      "title": "Fachin defende responsabilidade fiscal em debate sobre supersalários",
-      "summary": "O presidente do STF, ministro Edson Fachin, defendeu o diálogo entre os Três Poderes sobre responsabilidade fiscal, em meio à discussão de propostas para limitar os chamados supersalários na administração pública. O pagamento de salários acima do teto constitucional para servidores entrou como alvo das medidas de ajuste fiscal do governo.",
-      "repertoryTip": "Cite como exemplo de tensão entre equidade salarial e responsabilidade fiscal na gestão pública, útil para argumentar sobre controle de gastos e igualdade no serviço público.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Supersalários",
-        "Responsabilidade Fiscal",
-        "Servidores Públicos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/em-meio-debate-sobre-salario-fachin-defende-responsabilidade-fiscal",
-      "publishedAt": "2026-12-15T14:34:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T14:51:24.365Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 209,
+      "checkedAt": "2026-12-17T09:36:03.192Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 208,
       "checkedAt": "2026-12-17T09:06:10.278Z",
@@ -6356,16 +6369,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 189,
-      "checkedAt": "2026-12-16T23:36:05.655Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T09:06:10.278Z"
+  "updatedAt": "2026-12-17T09:36:03.192Z"
 }
