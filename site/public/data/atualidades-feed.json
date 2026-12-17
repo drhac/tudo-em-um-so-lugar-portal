@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "3dd5059e0cfdaa177f73458e",
+      "title": "Prêmio internacional reconhece papel da TV Senado na democracia",
+      "summary": "A série documental 'Senado, a História que Transformou o Brasil' venceu dois prêmios no TAL 2026, nas categorias Melhor Série Documental e +Democracia, destacando produções públicas e educativas da América Latina.",
+      "repertoryTip": "Cite em redações sobre democracia, comunicação pública e memória histórica, mostrando o papel da mídia educativa na formação cidadã.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Democracia",
+        "Memória Histórica",
+        "Comunicação Pública",
+        "Legislativo"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/premio-internacional-reconhece-papel-da-tv-senado-na-democracia",
+      "publishedAt": "2026-12-17T20:58:53.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:06:29.689Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f2785fdb333f2ffa43fff8ae",
+      "title": "Comissão aprova projeto de lei que estabelece controle na venda de ácidos no país",
+      "summary": "A comissão aprovou proposta que estabelece controle na venda de ácidos no Brasil. O projeto poderá seguir para o Senado, a menos que haja recurso para votação no Plenário da Câmara.",
+      "repertoryTip": "Utilize em redações sobre violência, direitos humanos e políticas de segurança pública, citando a regulação como medida de proteção à cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Segurança Pública",
+        "Legislação",
+        "Violência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331034-comissao-aprova-projeto-de-lei-que-estabelece-controle-na-venda-de-acidos-no-pais",
+      "publishedAt": "2026-12-17T20:44:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:06:29.689Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "23b32381df4fdd331cdc9c77",
+      "title": "Congresso dos EUA derruba veto de Trump sobre documentos de Epstein",
+      "summary": "A Câmara dos Representantes dos EUA derrubou o veto de Trump ao projeto que amplia o acesso de vítimas e estados aos arquivos de Epstein, por 415 votos a 5. No Senado, o placar foi 98 a 1.",
+      "repertoryTip": "Use como exemplo de equilíbrio de poderes e transparência institucional em redações sobre democracia e geopolítica internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Estados Unidos",
+        "Democracia",
+        "Transparência"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo",
+      "publishedAt": "2026-12-17T20:43:26.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:06:29.689Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "184a54b4d7030b796cc093f6",
       "title": "Rádio Senado vence prêmio por reportagem sobre enfermeiras na 2ª Guerra",
       "summary": "A Rádio Senado conquistou o 1º Prêmio Cofen de Jornalismo com a reportagem 'Além do Front: as enfermeiras brasileiras na Segunda Guerra Mundial'. A premiação valoriza o reconhecimento da enfermagem, da saúde e do SUS na sociedade.",
@@ -84,6 +168,34 @@
       "publishedAt": "2026-12-17T20:04:20.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:06:45.251Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2a2a4a816749b8d3bb27596b",
+      "title": "Degradação florestal na Amazônia aumenta 24 vezes em novembro",
+      "summary": "A degradação florestal na Amazônia cresceu 24 vezes em novembro, impulsionada principalmente por queimadas no Pará, que responderam por 84% da área degradada no bioma. O desmatamento também subiu no período.",
+      "repertoryTip": "Use como evidência de crise ambiental e desafios à sustentabilidade na Redação ENEM, vinculando à responsabilidade estatal e à proteção de biomas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Desmatamento",
+        "Queimadas",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/degradacao-florestal-na-amazonia-aumenta-24-vezes-em-novembro/",
+      "publishedAt": "2026-12-17T20:01:35.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:06:29.689Z",
       "relevanceScore": 5
     },
     {
@@ -1506,6 +1618,34 @@
       "publishedAt": "2026-12-17T13:00:00.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:36:44.024Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "aa2af81fe4d7119ee33bc393",
+      "title": "IBGE lança novas funcionalidades da Rede Maregráfica Permanente para Geodésia",
+      "summary": "O IBGE lançou novas funcionalidades na página da Rede Maregráfica Permanente para Geodésia, que completa 30 anos, ampliando o acesso a dados geodésicos do país.",
+      "repertoryTip": "Use em redações sobre ciência, tecnologia e desenvolvimento nacional, citando o IBGE como produtor de dados estratégicos para o planejamento territorial.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "IBGE",
+        "Geodésia",
+        "Dados Territoriais",
+        "Ciência e Tecnologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Matemática",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49094-novo-portal-rmpg.html",
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:06:29.689Z",
       "relevanceScore": 4
     },
     {
@@ -4514,6 +4654,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "01e11d4e203c86ec763833d8",
+      "title": "Aos 70, artista Lygia Eluf celebra trajetória em diálogo com ex-alunos",
+      "summary": "Exposição reúne obras inéditas da professora Lygia Eluf, que marcou a história do Instituto de Artes da Unicamp, em diálogo com desenhos-respostas criados por egressos.",
+      "repertoryTip": "Use como exemplo de educação artística e transmissão de conhecimento entre gerações em redações sobre cultura e formação escolar.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Educação Artística",
+        "Unicamp",
+        "Patrimônio Cultural",
+        "Arte"
+      ],
+      "subjects": [
+        "Arte",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/16/aos-70-artista-lygia-eluf-celebra-trajetoria-em-dialogo-com-ex-alunos/",
+      "publishedAt": "2026-12-16T19:02:16.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T21:06:29.689Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "1fbcef42c679bc6820518d1b",
       "title": "Mortes, prisões e incursões militares na Palestina seguem mesmo com novo governo em Israel",
       "summary": "Relatos da Cisjordânia indicam que violência, prisões e incursões militares continuam na Palestina mesmo após a mudança de governo em Israel.",
@@ -6034,178 +6202,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T10:51:29.749Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "2067ce9dadedd8dfcf0ed734",
-      "title": "Estudo aponta que maioria dos 58 massacres no campo ficou impune em quatro décadas",
-      "summary": "Pesquisa diagnostica massacres no campo entre 1985 e 2022, com a Amazônia liderando 84,5% dos casos, impulsionados pela grilagem de terras.",
-      "repertoryTip": "Use como repertório sobre conflitos fundiários, impunidade e violência no campo em redações de direito, sociologia e geografia.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Massacres no Campo",
-        "Impunidade",
-        "Amazônia",
-        "Grilagem de Terras"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "História"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/noticias/em-quatro-decadas-a-maioria-dos-58-massacres-no-campo-ficou-impune-no-brasil-aponta-estudo/",
-      "publishedAt": "2026-12-16T10:35:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T11:21:29.038Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "0f0c7d1edb41f18bef89041b",
-      "title": "Chineses organizam paralisação nas obras da BYD na Bahia",
-      "summary": "Trabalhadores chineses paralisaram obras da BYD na Bahia exigindo cesta básica, melhores condições, horas extras, férias e 13º salário.",
-      "repertoryTip": "Cite para discutir relações de trabalho, investimentos estrangeiros e direitos trabalhistas no contexto da geopolítica econômica.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Direitos Trabalhistas",
-        "Investimento Estrangeiro",
-        "BYD",
-        "Bahia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cjvg2xq5gnr5o",
-      "publishedAt": "2026-12-16T10:15:15.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T10:21:29.183Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b1f24342d6de3650533bc262",
-      "title": "Nova escala 5x2 reduz jornada semanal de 44 para 42 horas no Brasil",
-      "summary": "A escala 5x2 entra em vigor garantindo dois dias de descanso remunerado por semana e reduzindo a jornada máxima de 44 para 42 horas, sem redução salarial. A mudança está prevista na Emenda Constitucional 141/2026, com nova redução para 40 horas prevista para dezembro de 2027.",
-      "repertoryTip": "Cite como exemplo de avanço na legislação trabalhista e valorização do descanso e da qualidade de vida na Redação ENEM ou vestibulares sobre mundo do trabalho.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Direitos Trabalhistas",
-        "Jornada de Trabalho",
-        "Emenda Constitucional"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
-      "publishedAt": "2026-12-16T09:35:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T09:51:24.320Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "44b5c780a997c488ac434ec7",
-      "title": "Declaração do G20 não menciona guerra da Ucrânia pela primeira vez",
-      "summary": "Pela primeira vez, a declaração do G20 não menciona a guerra da Ucrânia, mesmo tendo dominado o encontro de líderes em Miami. O Brasil protestou contra a exclusão de referências à crise climática.",
-      "repertoryTip": "Cite como exemplo de omissão geopolítica e tensão entre agenda de guerra e crise climática em redações sobre ordem mundial.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Guerra da Ucrânia",
-        "Crise Climática"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/pela-primeira-vez-declara%C3%A7%C3%A3o-do-g20-n%C3%A3o-menciona-guerra-da-ucr%C3%A2nia/a-80236912?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-16T09:32:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T09:51:24.320Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "202a354cd1fec9164f7c10c1",
-      "title": "Brasil foi o único país a não assinar declaração final do G20",
-      "summary": "O Brasil não assinou a declaração final da cúpula do G20, marcada por críticas de Lula às políticas americanas e distanciamento entre os dois líderes.",
-      "repertoryTip": "Use como exemplo de geopolítica contemporânea, soberania nacional e divergências entre Brasil e Estados Unidos em redações sobre relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Relações Internacionais",
-        "Brasil e EUA"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmde18pj724jo",
-      "publishedAt": "2026-12-16T09:25:54.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T09:51:24.320Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "fe2692e41da84b682479aa43",
-      "title": "Especialistas alertam que Meta deve frear 'garimpo ostentação' nas redes sociais",
-      "summary": "Procurador da República na Amazônia Ocidental afirma que a Meta não trata o garimpo ilegal como grave e que suas ações para coibir a promoção da atividade em suas plataformas são insuficientes.",
-      "repertoryTip": "Use para discutir a responsabilidade socioambiental de big techs, a fiscalização de crimes ambientais e a proteção da Amazônia em redações e provas de Geografia.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Garimpo Ilegal",
-        "Amazônia",
-        "Redes Sociais",
-        "Crime Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/meta-deve-frear-garimpo-ostentacao-nas-redes-sociais-alertam-especialistas/",
-      "publishedAt": "2026-12-16T09:21:07.478Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T09:21:25.386Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 232,
+      "checkedAt": "2026-12-17T21:06:07.730Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 231,
       "checkedAt": "2026-12-17T20:36:14.797Z",
@@ -6376,16 +6384,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 213,
-      "checkedAt": "2026-12-17T11:36:08.713Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T20:36:14.797Z"
+  "updatedAt": "2026-12-17T21:06:07.730Z"
 }
