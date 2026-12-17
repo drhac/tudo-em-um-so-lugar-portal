@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "7d5f372b983f25a4dcc53994",
+      "title": "Fibra óptica avança por rios da Amazônia em meio a desafios estruturais",
+      "summary": "A instalação de cabos de fibra óptica nos rios da Amazônia expande a infraestrutura de telecomunicações na região. O Programa Norte Conectado já entregou seis infovias e instalou redes em 40 municípios da Região Norte, enfrentando desafios estruturais.",
+      "repertoryTip": "Use para discutir inclusão digital, desenvolvimento regional e os desafios de levar conectividade à Amazônia, conectando tecnologia e políticas públicas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Amazônia",
+        "Inclusão Digital",
+        "Telecomunicações",
+        "Desenvolvimento Regional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/fibra-optica-avanca-por-rios-da-amazonia-em-meio-a-desafios-estruturais/",
+      "publishedAt": "2026-12-17T14:36:20.027Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T14:36:36.373Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ef9c4224bdda18ba9ddeb710",
+      "title": "TSE aprova registro de federação partidária formada por PSB e PDT",
+      "summary": "O plenário do Tribunal Superior Eleitoral (TSE) autorizou, por unanimidade, o registro da sexta federação partidária do país, unindo PSB e PDT, que passam a atuar como se fossem um único partido. Os partidos anunciaram a nova federação em novembro, após aprovação do estatuto que estabelece regras de funcionamento, programa político e composição da direção.",
+      "repertoryTip": "Cite como exemplo de estratégia política e fortalecimento de legendas no sistema partidário brasileiro, útil para discutir democracia, representatividade e regras eleitorais na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Sistema Partidário",
+        "TSE",
+        "Federação Partidária",
+        "Democracia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt",
+      "publishedAt": "2026-12-17T14:27:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T14:36:36.373Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "88a72c4b5714616c37948f92",
       "title": "Série da Mongabay sobre microplásticos na Amazônia leva prata de correspondentes da ONU",
       "summary": "Reportagem da Mongabay Brasil sobre microplásticos na Amazônia recebeu medalha de prata do prêmio de correspondentes da Organização das Nações Unidas. A série investiga a contaminação por microplásticos na região amazônica.",
@@ -84,6 +141,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T14:06:37.459Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "c832d228ea4102509de68649",
+      "title": "InfoGripe: SRAG por Covid-19 mantém crescimento no cenário nacional",
+      "summary": "O boletim InfoGripe da Fiocruz aponta que os casos de Síndrome Respiratória Aguda Grave (SRAG) por Covid-19 mantêm crescimento no cenário nacional. O monitoramento epidemiológico segue acompanhando a evolução das doenças respiratórias no país.",
+      "repertoryTip": "Apresente como dado atualizado de vigilância epidemiológica para discutir o papel do SUS, a prevenção em saúde e a importância da ciência no enfrentamento de doenças.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Covid-19",
+        "SRAG",
+        "Fiocruz",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/infogripe-srag-por-covid-19-mantem-crescimento-no-cenario-nacional",
+      "publishedAt": "2026-12-17T13:26:40.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T14:36:36.373Z",
+      "relevanceScore": 4
     },
     {
       "id": "29fde3fe7be388b86627e42c",
@@ -391,6 +476,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T12:36:32.372Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "535fa6d0d5217688d459e2d5",
+      "title": "O encolhimento do G20 e o significado da “Declaração de Doral” sem o endosso do Brasil",
+      "summary": "A agenda do G20 sob comando de Trump foi enxuta e deixou de fora questões fundamentais para o planeta, como mudanças climáticas, transição energética justa e inclusiva e a Aliança Global contra a Fome. A ausência de endosso do Brasil à declaração sinaliza divergências na governança global.",
+      "repertoryTip": "Utilize para analisar geopolítica global, o papel do Brasil nas relações internacionais e os desafios da cooperação multilateral frente a crises climáticas e sociais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "G20",
+        "Geopolítica",
+        "Mudanças Climáticas",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-encolhimento-do-g20-e-o-significado-da-declaracao-de-doral-sem-o-endosso-do-brasil-299340",
+      "publishedAt": "2026-12-17T11:57:39.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T14:36:36.373Z",
+      "relevanceScore": 5
     },
     {
       "id": "b0c5d26157163b2e889359cd",
@@ -6077,121 +6191,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T19:21:32.424Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "df48d37824ddf958005871ae",
-      "title": "Chipre segue dividida por arames farpados e torres de vigilância",
-      "summary": "Décadas depois da queda do Muro de Berlim, a capital cipriota permanece dividida em duas partes, separada por zona-tampão da ONU, torres e arame farpado.",
-      "repertoryTip": "Use como exemplo de geopolítica, conflitos congelados e divisão territorial no mundo contemporâneo.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Chipre",
-        "Geopolítica",
-        "Conflito Territorial",
-        "ONU"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq7823rny4jlo",
-      "publishedAt": "2026-12-15T19:18:38.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T19:51:33.954Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "fa0aa81f89d8d19adec52a7b",
-      "title": "Comissão aprova criação de programa para reduzir desigualdades urbanas",
-      "summary": "A comissão da Câmara dos Deputados aprovou proposta que cria programa voltado à redução de desigualdades em áreas urbanas. A matéria segue em análise.",
-      "repertoryTip": "Use como exemplo de política pública e desigualdade urbana na redação e em questões de sociologia e geografia.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Desigualdade Urbana",
-        "Política Pública",
-        "Câmara dos Deputados",
-        "Inclusão"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329080-comissao-aprova-criacao-de-programa-para-reduzir-desigualdades-em-areas-urbanas",
-      "publishedAt": "2026-12-15T19:18:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T19:51:33.954Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "269c7f3649e24886ecb35423",
-      "title": "Brasil, México e Canadá anunciam parceria estratégica no G20",
-      "summary": "Os países vão cooperar em comércio, minerais críticos, segurança alimentar, clima e combate ao crime organizado. O projeto desafia planos de Trump para assegurar hegemonia dos EUA nas Américas.",
-      "repertoryTip": "Cite como exemplo de geopolítica regional, integração sul-norte e disputa por influência nas Américas.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "G20",
-        "Geopolítica",
-        "Américas",
-        "Comércio Internacional"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Sociologia"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/brasil-m%C3%A9xico-e-canad%C3%A1-anunciam-parceria-estrat%C3%A9gica-no-g20/a-80234115?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T19:13:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T19:21:32.424Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "7f8ce03d8858003bd997812d",
-      "title": "Comissão debate implementação de recomendações da ONU sobre direitos humanos",
-      "summary": "A Comissão de Direitos Humanos da Câmara realiza audiência pública para discutir a implementação das recomendações recebidas no 4º Ciclo da Revisão Periódica Universal (RPU) do Conselho de Direitos Humanos da ONU.",
-      "repertoryTip": "Use como exemplo de compromisso do Brasil com tratados internacionais de direitos humanos e fiscalização do Estado.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "ONU",
-        "RPU",
-        "Cidadania"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "História"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329655-comissao-debate-implementacao-de-recomendacoes-da-onu-sobre-direitos-humanos",
-      "publishedAt": "2026-12-15T19:10:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T19:21:32.424Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 219,
+      "checkedAt": "2026-12-17T14:36:17.018Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 218,
       "checkedAt": "2026-12-17T14:06:08.706Z",
@@ -6362,16 +6373,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 199,
-      "checkedAt": "2026-12-17T04:36:07.244Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T14:06:08.706Z"
+  "updatedAt": "2026-12-17T14:36:17.018Z"
 }
