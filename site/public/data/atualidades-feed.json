@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "d7f77122f96ca07c5480d40e",
+      "title": "TRT do RS ganhará 16 juízes e 165 funções comissionadas, aprova Senado",
+      "summary": "O Senado aprovou projeto que cria 16 novos cargos de juiz do trabalho substituto e reforça a estrutura do TRT-4 no Rio Grande do Sul.",
+      "repertoryTip": "Apresente como exemplo de estruturação do Poder Judiciário e resposta à demanda por ações trabalhistas no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Judiciário",
+        "Direito do Trabalho",
+        "Rio Grande do Sul",
+        "Senado Federal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/trt-do-rs-ganhara-16-juizes-e-165-funcoes-comissionadas-aprova-senado",
+      "publishedAt": "2026-12-17T01:28:17.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T01:36:22.518Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "9547cc46a324d3db4c5d0586",
       "title": "Desenrola 3.0 é aprovado com inclusão de MEIs na renegociação de dívidas",
       "summary": "O Senado aprovou a inclusão de microempreendedores individuais no programa Desenrola Brasil 3.0, inicialmente voltado a pessoas físicas. A medida provisória retorna à Câmara após exclusão de dispositivos sobre combustíveis.",
@@ -28,6 +57,34 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T01:06:26.026Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "37d1b6800ea5baa3f26deae7",
+      "title": "Professor André Aires, espancado no Rio, recebe alta hospitalar",
+      "summary": "O professor e escritor André Aires recebeu alta após 32 dias internado por espancamento ao tentar defender uma mulher e acionar a polícia no Rio de Janeiro.",
+      "repertoryTip": "Use para discutir violência urbana, papel do educador e falhas na segurança pública como repertório sociocultural.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Violência Urbana",
+        "Segurança Pública",
+        "Educação",
+        "Rio de Janeiro"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
+      "publishedAt": "2026-12-17T00:30:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T01:36:22.518Z",
+      "relevanceScore": 4
     },
     {
       "id": "53d091311216560986e321be",
@@ -6124,62 +6181,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T13:51:41.874Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "0ff78fc891b3aeb4ae1f4e58",
-      "title": "Colômbia corta laços com Cuba e Nicarágua em aceno aos EUA de Trump",
-      "summary": "O presidente colombiano rompeu relações diplomáticas citando violações de direitos humanos em regimes autoritários, redesenhando alianças de Bogotá com apoio dos EUA.",
-      "repertoryTip": "Cite em redações sobre geopolítica latino-americana, direitos humanos e relações internacionais sob nova administração dos EUA.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Colômbia",
-        "Relações Internacionais",
-        "América Latina",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/col%C3%B4mbia-corta-la%C3%A7os-com-cuba-e-nicar%C3%A1gua-em-aceno-aos-eua-de-trump/a-80229053?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T11:55:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T20:51:30.837Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1d9a4a4670dc06f464140089",
-      "title": "São Paulo confirma primeira morte por mpox em 2026",
-      "summary": "O estado de São Paulo registrou a primeira morte por mpox em 2026. A vítima, um homem de 30 anos com histórico de viagem ao exterior, foi internada no Instituto de Infectologia Emílio Ribas em 24 de novembro e faleceu em 11 de dezembro, após confirmação laboratorial do vírus.",
-      "repertoryTip": "Cite como exemplo de vigilância epidemiológica e desafios da saúde pública frente a doenças emergentes e reemergentes no Brasil.",
-      "axis": "saude",
-      "secondaryAxes": [],
-      "topics": [
-        "Mpox",
-        "Saúde Pública",
-        "Epidemiologia"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
-      "publishedAt": "2026-12-15T11:40:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T11:51:48.245Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 193,
+      "checkedAt": "2026-12-17T01:36:02.995Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 192,
       "checkedAt": "2026-12-17T01:06:08.337Z",
@@ -6350,16 +6363,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 173,
-      "checkedAt": "2026-12-16T15:21:06.334Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T01:06:08.337Z"
+  "updatedAt": "2026-12-17T01:36:02.995Z"
 }
