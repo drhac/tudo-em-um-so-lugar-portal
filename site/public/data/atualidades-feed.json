@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "4fdb44366c4b50b53755ec2e",
+      "title": "Câmara aprova projeto que cria a Política Nacional de Tecnologia Social",
+      "summary": "A Câmara dos Deputados aprovou proposta que cria a Política Nacional de Tecnologia Social. O texto será enviado ao Senado.",
+      "repertoryTip": "Aplique em redações sobre inclusão digital, inovação social e redução de desigualdades, citando o papel do Estado no fomento a tecnologias voltadas à população vulnerável.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Tecnologia Social",
+        "Inclusão Digital",
+        "Política Pública",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330863-camara-aprova-projeto-que-cria-a-politica-nacional-de-tecnologia-social",
+      "publishedAt": "2026-12-17T04:52:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T05:06:26.593Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fa09cc4b673ae4122780fb52",
       "title": "Câmara aprova MP do Desenrola Brasil 3.0; texto segue para sanção presidencial",
       "summary": "Deputados aprovaram a Medida Provisória do Desenrola Brasil 3.0, rejeitando alterações feitas pelos senadores; o texto agora segue para sanção presidencial.",
@@ -1580,6 +1609,33 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T19:26:34.173Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "dc1587153de45003bfdf717e",
+      "title": "Fiocruz publica Retrospectiva 2026",
+      "summary": "A Agência Fiocruz divulga retrospectiva anual de 2026 com destaques da produção científica e institucional ao longo do ano.",
+      "repertoryTip": "Utilize como referência de produção científica nacional e papel da Fiocruz na vigilância em saúde em redações sobre ciência, tecnologia e SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Ciência Brasileira",
+        "Saúde Pública",
+        "Retrospectiva 2026"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-50",
+      "publishedAt": "2026-12-16T19:08:47.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T05:06:26.593Z",
+      "relevanceScore": 3
     },
     {
       "id": "7e14d023908bbe02db4d7b5a",
@@ -6120,66 +6176,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T13:51:41.874Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "737a29812cae2cbef6cc7f7c",
-      "title": "Casa do Povo expõe privilégios parlamentares no Congresso",
-      "summary": "Reportagem da Agência Pública investiga serviços exclusivos, regras de traje e restrições de acesso no Congresso, questionando até que ponto o Legislativo é realmente acessível à população.",
-      "repertoryTip": "Cite em redações sobre reforma política, transparência pública e desigualdade entre representantes e representados no sistema democrático brasileiro.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Privilégios Parlamentares",
-        "Transparência Pública",
-        "Democracia",
-        "Congresso Nacional"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/casa-do-povo-os-privilegios-parlamentares-diarios-que-passam-despercebidos-no-congresso/",
-      "publishedAt": "2026-12-15T13:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T00:51:57.733Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "baa2693eae65c6f1fe915338",
-      "title": "Comissão especial da Câmara pode votar relatório sobre prevenção a calamidades naturais",
-      "summary": "A comissão especial da Câmara dos Deputados sobre prevenção e auxílio a calamidades naturais se reúne para discutir e votar o parecer do deputado Gilson Daniel. Entre os pontos, está a sugestão de regulamentação do Fundo Nacional para prevenção e resposta a desastres.",
-      "repertoryTip": "Cite em redações sobre gestão de riscos, mudanças climáticas e políticas públicas, destacando o papel do Legislativo na criação de mecanismos de prevenção a desastres ambientais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Calamidades Naturais",
-        "Políticas Públicas",
-        "Mudanças Climáticas",
-        "Legislação"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329496-comissao-especial-pode-votar-hoje-relatorio-sobre-prevencao-a-calamidades-naturais",
-      "publishedAt": "2026-12-15T12:49:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T13:21:30.199Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 200,
+      "checkedAt": "2026-12-17T05:06:04.393Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 199,
       "checkedAt": "2026-12-17T04:36:07.244Z",
@@ -6350,16 +6358,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 180,
-      "checkedAt": "2026-12-16T18:51:10.578Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T04:36:07.244Z"
+  "updatedAt": "2026-12-17T05:06:04.393Z"
 }
