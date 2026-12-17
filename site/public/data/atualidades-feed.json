@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "9de4c2ce56458479cadc70e2",
+      "title": "Testes genéticos de risco de doenças são atraentes, mas prematuros, alerta estudo",
+      "summary": "Índices de risco poligênico somam mutações espalhadas pelo genoma para indicar risco de desenvolver determinada doença, mas ainda não está claro em que áreas da medicina devem ser utilizados.",
+      "repertoryTip": "Cite como exemplo dos limites da genômica preditiva e da necessidade de evidências científicas antes da aplicação clínica em larga escala.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Genômica",
+        "Medicina de Precisão",
+        "Risco Poligênico"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/testes-geneticos-que-avaliam-o-risco-de-doencas-sao-atraentes-mas-prematuros-o-desafio-estatistico-dos-indices-de-risco-poligenicos-298570",
+      "publishedAt": "2026-12-17T11:58:56.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T12:06:27.402Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b0c5d26157163b2e889359cd",
       "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo",
       "summary": "Raoni Metuktire defendeu os territórios Kayapó ao longo da vida e tornou-se símbolo mundial da preservação da Amazônia. Nasceu na década de 1930 em território Kayapó, hoje no Mato Grosso.",
@@ -57,6 +83,33 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T11:36:28.102Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "82266a8e2de49352c6f3aa3b",
+      "title": "Ocupação Luiz Gonzaga é aberta ao público em SP",
+      "summary": "A Ocupação Luiz Gonzaga está aberta à visitação no Itaú Cultural, na capital paulista, com fotografias, documentos, discos de 78 rotações, LPs, indumentárias e conteúdos audiovisuais do artista. A mostra tem entrada gratuita e fica em cartaz até abril de 2027.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e valorização da cultura popular nordestina no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Luiz Gonzaga",
+        "Cultura Popular"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
+      "publishedAt": "2026-12-17T11:28:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T12:06:27.402Z",
+      "relevanceScore": 3
     },
     {
       "id": "7d476ec765584bf9cde2f113",
@@ -6142,66 +6195,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T17:21:23.904Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "635037f6ccc3191857dfd238",
-      "title": "Cúpula do G20: Trump transforma Miami em centro da política mundial",
-      "summary": "Desde o retorno de Trump à Casa Branca, o sul da Flórida tornou-se um centro de poder político e diplomático dos Estados Unidos e reduto conservador.",
-      "repertoryTip": "Use para analisar geopolítica dos EUA, mudanças na ordem internacional e influência de líderes na política global em provas de História e Geografia.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "G20",
-        "Geopolítica",
-        "Estados Unidos",
-        "Relações Internacionais"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8wy5zz553wdo",
-      "publishedAt": "2026-12-15T16:57:34.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T18:21:21.206Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "501c8284719499da52ccae6b",
-      "title": "Bombas solares levam água limpa ao interior de Moçambique",
-      "summary": "Sistema de bombeamento movido a energia solar substitui o uso de água turva e imprópria de poços em Hindane, distrito de Matutuíne, província de Maputo. A tecnologia fornece água canalizada para consumo doméstico na comunidade local.",
-      "repertoryTip": "Use como exemplo de tecnologia social sustentável e acesso à água potável em regiões vulneráveis, ligando energia renovável a direitos humanos e desenvolvimento.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Energia Limpa",
-        "Água Potável",
-        "Energia Solar",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciências",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/bombas-movidas-a-energia-solar-levam-agua-limpa-ao-interior-de-mocambique/",
-      "publishedAt": "2026-12-15T16:51:14.706Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T16:51:33.062Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 214,
+      "checkedAt": "2026-12-17T12:06:05.050Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 213,
       "checkedAt": "2026-12-17T11:36:08.713Z",
@@ -6372,16 +6377,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 194,
-      "checkedAt": "2026-12-17T02:06:10.708Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T11:36:08.713Z"
+  "updatedAt": "2026-12-17T12:06:05.050Z"
 }
