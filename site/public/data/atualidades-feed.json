@@ -222,6 +222,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "1c23b029954ae9f5ee624402",
+      "title": "Terras raras: por trás da corrida por investimentos, a estratégia geopolítica dos EUA",
+      "summary": "O caso do projeto da empresa canadense Aclara Resources em Goiás expõe a disputa entre desenvolvimento industrial e incentivos corporativos na política mineral brasileira, revelando a estratégia geopolítica dos EUA.",
+      "repertoryTip": "Aplique em redações sobre soberania nacional, exploração de recursos naturais e geopolítica global, conectando interesses externos e desenvolvimento interno.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Terras Raras",
+        "Geopolítica",
+        "Mineração",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/terras-raras-por-tras-da-corrida-por-investimentos-a-estrategia-geopolitica-dos-eua-297445",
+      "publishedAt": "2026-12-17T11:58:27.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T13:36:31.150Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7b3e50f68cd6b1ef393d483b",
       "title": "Historiador analisa tratados entre Portugal e Espanha na formação do Brasil",
       "summary": "Em projeto financiado pela FAPESP, o historiador José Manuel Santos busca em arquivos espanhóis as marcas da Espanha na formação brasileira. Ele afirma que o Brasil é um gigante não 'pela própria natureza', mas por dois tratados entre Portugal e Espanha.",
@@ -419,6 +448,61 @@
       "publishedAt": "2026-12-17T10:54:00.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T11:36:28.102Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9462aa07ec3d5c8d7daf0a88",
+      "title": "São Paulo e o desmonte da inteligência do Estado",
+      "summary": "O artigo alerta que São Paulo corre o risco de promover um dos mais profundos retrocessos da administração ambiental brasileira, deixando de estar na vanguarda da transformação ecológica.",
+      "repertoryTip": "Utilize para argumentar sobre gestão ambiental pública, políticas ecológicas estaduais e riscos de desmonte institucional na área ambiental.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Meio Ambiente",
+        "Gestão Pública",
+        "São Paulo",
+        "Política Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/sao-paulo-e-o-desmonte-da-inteligencia-do-estado/",
+      "publishedAt": "2026-12-17T10:35:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T13:36:31.150Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0a00bae6c8a5b8bed133aa18",
+      "title": "Livro dos Heróis e Heroínas do Rio de Janeiro ganha versão física",
+      "summary": "O Livro dos Heróis e Heroínas do Estado do Rio de Janeiro ganhou sua primeira versão física, que ficará em exposição permanente no Palácio Tiradentes, no centro do Rio de Janeiro, a partir de 18 de dezembro. A publicação reúne nomes de homens e mulheres que se destacaram por atos heroicos na construção da sociedade.",
+      "repertoryTip": "Cite como exemplo de reconhecimento de figuras históricas e construção da memória social, útil para discutir patrimônio cultural e identidade nacional na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Memória Histórica",
+        "Patrimônio Cultural",
+        "Rio de Janeiro"
+      ],
+      "subjects": [
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livro-dos-herois-e-heroinas-do-rio-de-janeiro-ganha-versao-fisica",
+      "publishedAt": "2026-12-17T10:32:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T13:36:31.150Z",
       "relevanceScore": 4
     },
     {
@@ -6107,94 +6191,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T18:51:26.922Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "7d5f372b983f25a4dcc53994",
-      "title": "Fibra óptica avança por rios da Amazônia com desafios estruturais",
-      "summary": "O Programa Norte Conectado já entregou seis infovias e instalou redes de banda larga em 40 municípios da Região Norte, com cabos de fibra óptica nos rios amazônicos.",
-      "repertoryTip": "Cite para discutir inclusão digital, desenvolvimento regional e desafios de infraestrutura na Amazônia em Geografia e Redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "educacao"
-      ],
-      "topics": [
-        "Amazônia",
-        "Inclusão Digital",
-        "Infraestrutura",
-        "Telecomunicações"
-      ],
-      "subjects": [
-        "Geografia",
-        "Tecnologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/fibra-optica-avanca-por-rios-da-amazonia-em-meio-a-desafios-estruturais/",
-      "publishedAt": "2026-12-15T18:21:08.362Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T18:21:21.206Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0591a7847ca0d4f8f9fac0ee",
-      "title": "Lei cria Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos",
-      "summary": "Norma publicada em 15 de dezembro prevê campanhas anuais em junho sobre descarte adequado, coleta seletiva e reciclagem de resíduos eletroeletrônicos.",
-      "repertoryTip": "Apresente como política pública de educação ambiental e economia circular para argumentar sobre sustentabilidade e descarte responsável.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Resíduos Eletroeletrônicos",
-        "Reciclagem",
-        "Política Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciência",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329649-lei-cria-semana-nacional-de-conscientizacao-sobre-residuos-eletroeletronicos",
-      "publishedAt": "2026-12-15T18:01:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T18:21:21.206Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "88a72c4b5714616c37948f92",
-      "title": "Série da Mongabay sobre microplásticos na Amazônia leva prata da ONU",
-      "summary": "Reportagem da Mongabay Brasil sobre microplásticos na Amazônia recebeu medalha de prata do prêmio de correspondentes da Organização das Nações Unidas.",
-      "repertoryTip": "Use como exemplo de poluição plástica na Amazônia e importância da jornalismo ambiental na Redação de ENEM e vestibulares.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Microplásticos",
-        "Amazônia",
-        "Poluição",
-        "Meio Ambiente"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/serie-da-mongabay-sobre-microplasticos-na-amazonia-leva-prata-de-correspondentes-da-onu/",
-      "publishedAt": "2026-12-15T17:51:07.929Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T17:51:20.604Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 217,
+      "checkedAt": "2026-12-17T13:36:13.597Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 216,
       "checkedAt": "2026-12-17T13:06:11.273Z",
@@ -6365,16 +6373,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 197,
-      "checkedAt": "2026-12-17T03:36:02.913Z",
-      "sourcesChecked": 15,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T13:06:11.273Z"
+  "updatedAt": "2026-12-17T13:36:13.597Z"
 }
