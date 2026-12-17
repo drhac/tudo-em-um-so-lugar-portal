@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "ca2d28ea3e4434729044362f",
+      "title": "Congresso termina legislatura com saldo negativo na agenda ambiental, aponta levantamento",
+      "summary": "Levantamento analisa 54 medidas e aponta prejuízos provocados por leis sobre licenciamento ambiental, agrotóxicos e terras indígenas ao final da legislatura.",
+      "repertoryTip": "Use para criticar o retrocesso na legislação ambiental brasileira e discutir o equilíbrio entre desenvolvimento econômico e proteção dos biomas e povos tradicionais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Licenciamento Ambiental",
+        "Agrotóxicos",
+        "Terras Indígenas",
+        "Legislação Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/congresso-termina-legislatura-com-saldo-negativo-na-agenda-ambiental-aponta-levantamento/",
+      "publishedAt": "2026-12-17T20:04:20.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:06:45.251Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a507e818c8c6042f4fbb7563",
+      "title": "Senado aprova novo limite para emissão de títulos no exterior",
+      "summary": "O Senado aprovou projeto que altera o limite de operações para captação de recursos no exterior por meio de títulos públicos, passando de um limite cumulativo de US$ 100 bilhões para um limite anual de US$ 35 bilhões.",
+      "repertoryTip": "Cite para discutir gestão fiscal, dívida pública e soberania econômica, mostrando como o Estado se financia no mercado internacional e controla seus gastos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Economia Global",
+        "Dívida Pública",
+        "Senado Federal",
+        "Finanças Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovado-novo-limite-para-emissao-de-titulos-no-exterior",
+      "publishedAt": "2026-12-17T20:00:23.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:06:45.251Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7106b7e31bce582d20d1f8ee",
+      "title": "Congresso inicia sessão para votar vetos e leis orçamentárias",
+      "summary": "O Congresso Nacional iniciou sessão conjunta para votar vetos presidenciais, leis de abertura de créditos orçamentários, a LDO e a lei orçamentária anual.",
+      "repertoryTip": "Use como exemplo do processo legislativo brasileiro e da importância do orçamento público para a implementação de políticas sociais e educacionais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Legislação",
+        "Congresso Nacional",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331001-congresso-inicia-sessao-para-votar-vetos-e-leis-orcamentarias-acompanhe",
+      "publishedAt": "2026-12-17T19:47:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:06:45.251Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c5384d1cd41b16300e896501",
       "title": "Cacau se expande na Amazônia sem derrubar floresta, aponta Embrapa",
       "summary": "Estudo da Embrapa mostra que o cultivo de cacau no Pará avançou sobre terras já desmatadas, crescendo um terço na área cultivada, diferentemente da África Ocidental, onde há desmatamento nativo.",
@@ -260,6 +346,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "f31231d15af445587337276a",
+      "title": "Expedição identifica espécies potencialmente novas na Amazônia",
+      "summary": "Pesquisa reuniu 16 cientistas durante 19 dias na Serra do Aracá para investigar a biodiversidade de uma região ainda pouco explorada da Amazônia.",
+      "repertoryTip": "Cite para defender a preservação da biodiversidade amazônica e a importância da pesquisa científica para o conhecimento e uso sustentável dos recursos naturais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Amazônia",
+        "Biodiversidade",
+        "Pesquisa Científica",
+        "Conservação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/radio-usp/expedicao-identifica-especies-potencialmente-novas-na-amazonia/",
+      "publishedAt": "2026-12-17T18:17:49.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:06:45.251Z",
+      "relevanceScore": 5
     },
     {
       "id": "691b05237a00b1cf46dffa0f",
@@ -1255,6 +1369,33 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T13:06:31.201Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "79862b87e85944d628762c23",
+      "title": "IBGE lança novas funcionalidades na página da Rede Brasileira de Monitoramento Contínuo",
+      "summary": "O IBGE disponibiliza novas funcionalidades na página da Rede Brasileira de Monitoramento Contínuo, incluindo gráficos interativos com o número diário de observações GNSS.",
+      "repertoryTip": "Cite como exemplo de modernização da infraestrutura de dados georreferenciados no Brasil, útil para discutir planejamento territorial e políticas públicas baseadas em evidências.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "IBGE",
+        "Tecnologia",
+        "Monitoramento Geográfico",
+        "Dados Abertos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49110-ibge-lanca-novas-funcionalidades-na-pagina-da-rede-brasileira-de-monitoramento-continuo.html",
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:06:45.251Z",
+      "relevanceScore": 4
     },
     {
       "id": "ed5d2be1793eef6f478228ff",
@@ -6066,149 +6207,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T03:21:23.498Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "e8f95ecd4b24059ceedb5bbe",
-      "title": "Câmara aprova urgência para programa de leitura na primeira infância",
-      "summary": "Deputados aprovaram regime de urgência para projeto que cria programa de incentivo à leitura voltado à primeira infância.",
-      "repertoryTip": "Cite como política pública de educação básica, desenvolvimento infantil e combate à desigualdade educacional.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Leitura",
-        "Primeira Infância",
-        "Educação Básica",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Educação",
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330124-deputados-aprovam-regime-de-urgencia-para-criacao-de-programa-de-incentivo-a-leitura-na-primeira-infancia",
-      "publishedAt": "2026-12-16T02:50:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T03:51:22.905Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "cd14f434356fcce247cef68e",
-      "title": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-      "summary": "O STF concluiu o julgamento da legislação que estabelece novas regras de dosimetria de penas, podendo beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro.",
-      "repertoryTip": "Use para debater separação dos Poderes, Estado Democrático de Direito e julgamento dos atos antidemocráticos de 8 de janeiro.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "STF",
-        "8 de Janeiro",
-        "Democracia",
-        "Direito Penal"
-      ],
-      "subjects": [
-        "História",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo",
-      "publishedAt": "2026-12-16T02:43:14.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T02:51:31.826Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "7de64387cb1d8f893698c387",
-      "title": "Senado aprova punição para discriminação bancária a pessoas politicamente expostas",
-      "summary": "O Senado aprovou projeto que pune bancos que negarem abertura ou manutenção de contas por exposição política do cliente, com multa diária de R$ 10 mil.",
-      "repertoryTip": "Aplique em redações sobre cidadania, direito ao acesso a serviços financeiros e combate à exclusão financeira no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Legislação",
-        "Inclusão Financeira",
-        "Democracia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-punicao-para-discriminacao-bancaria-a-pessoas-politicamente-expostas",
-      "publishedAt": "2026-12-16T02:41:27.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T02:51:31.826Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0d274097b4ebb8901e583593",
-      "title": "Senado aprova benefícios tributários para Copa Feminina de 2027",
-      "summary": "O Senado aprovou projeto de lei que concede incentivos fiscais para a realização da Copa do Mundo Feminina de Futebol no Brasil em 2027. A proposta segue para sanção presidencial.",
-      "repertoryTip": "Use como exemplo de políticas públicas de incentivo ao esporte feminino e igualdade de gênero em redações de sociologia e direitos humanos.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Copa do Mundo Feminina",
-        "Incentivo Fiscal",
-        "Esporte Feminino",
-        "Legislação"
-      ],
-      "subjects": [
-        "Educação Física",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovados-beneficios-tributarios-para-copa-feminina-de-futebol",
-      "publishedAt": "2026-12-16T02:35:25.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T03:21:23.498Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a6131c9ae7c77aa3d0680e9b",
-      "title": "Câmara aprova inclusão de escolas comunitárias no PNAE",
-      "summary": "Proposta aprovada pela Câmara inclui escolas comunitárias entre as beneficiárias do Programa Nacional de Alimentação Escolar e segue para o Senado.",
-      "repertoryTip": "Repertório sobre direito à alimentação escolar, segurança alimentar e políticas públicas de educação no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "PNAE",
-        "Alimentação Escolar",
-        "Política Pública",
-        "Educação"
-      ],
-      "subjects": [
-        "Educação",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330121-camara-aprova-inclusao-de-escolas-comunitarias-entre-beneficiarias-do-programa-nacional-de-alimentacao-escolar",
-      "publishedAt": "2026-12-16T02:35:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T02:51:31.826Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 230,
+      "checkedAt": "2026-12-17T20:06:19.975Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 229,
       "checkedAt": "2026-12-17T19:36:08.960Z",
@@ -6379,16 +6389,7 @@
       "itemsAdded": 10,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 210,
-      "checkedAt": "2026-12-17T10:06:04.884Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T19:36:08.960Z"
+  "updatedAt": "2026-12-17T20:06:19.975Z"
 }
