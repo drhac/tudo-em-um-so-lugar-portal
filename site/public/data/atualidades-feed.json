@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "996bcfa84362fdf63b771dfa",
+      "title": "Brasil ganha plataforma para orientar restauração com espécies nativas",
+      "summary": "Plataforma gratuita 'O que plantar' facilita a escolha de espécies nativas para projetos de restauração ecológica no Brasil, evitando erros de adequação ambiental.",
+      "repertoryTip": "Use como exemplo de tecnologia a serviço da recuperação de biomas e políticas ambientais sustentáveis na redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Restauração Ecológica",
+        "Espécies Nativas",
+        "Sustentabilidade",
+        "Biomas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/brasil-ganha-plataforma-para-orientar-restauracao-com-especies-nativas/",
+      "publishedAt": "2026-12-17T15:06:15.006Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T15:06:32.928Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7d5f372b983f25a4dcc53994",
       "title": "Fibra óptica avança por rios da Amazônia em meio a desafios estruturais",
       "summary": "A instalação de cabos de fibra óptica nos rios da Amazônia expande a infraestrutura de telecomunicações na região. O Programa Norte Conectado já entregou seis infovias e instalou redes em 40 municípios da Região Norte, enfrentando desafios estruturais.",
@@ -83,6 +111,34 @@
       "publishedAt": "2026-12-17T14:06:13.089Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T14:06:37.459Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d87ba2089c6df029aceb3835",
+      "title": "Filha de Duterte sofre impeachment nas Filipinas",
+      "summary": "Sara Duterte perde o cargo de vice-presidente e fica inabilitada a concorrer em futuras eleições. Seu pai enfrenta julgamento em Haia por acusações de crimes contra a humanidade.",
+      "repertoryTip": "Cite como exemplo de crise institucional e responsabilização de autoridades em sistemas presidenciais, útil para discutir democracia e Estado de Direito.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Filipinas",
+        "Impeachment",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/filha-de-duterte-sofre-impeachment-na-filipinas/a-80254708?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-17T14:03:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T15:06:32.928Z",
       "relevanceScore": 4
     },
     {
@@ -6135,65 +6191,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T19:51:33.954Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "5587cf78f60c5064dd1c3e9b",
-      "title": "STF forma maioria para manter início da escala 5×2 a partir de 16 de dezembro",
-      "summary": "O ministro Flávio Dino, relator, não viu impedimento constitucional para mudar a jornada de trabalho a partir desta quarta-feira, mantendo a escala 5×2.",
-      "repertoryTip": "Aborde como exemplo de debate sobre jornada de trabalho, direitos trabalhistas e decisões do STF.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Escala 5×2",
-        "Direitos Trabalhistas",
-        "STF",
-        "Jornada de Trabalho"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Direito"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/nota/stf-forma-maioria-para-manter-inicio-da-escala-5x2-para-16-de-dezembro/",
-      "publishedAt": "2026-12-15T19:34:41.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T19:51:33.954Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1a6eb5aec575530fab449119",
-      "title": "Como o El Niño pode afetar sua região? Plataforma oferece projeções climáticas",
-      "summary": "O atual episódio do El Niño está entre os mais intensos já registrados e pode provocar mudanças importantes nos padrões de chuva e temperatura em diferentes partes do mundo, com 81% de probabilidade de se manter com intensidade muito forte.",
-      "repertoryTip": "Use para discutir eventos climáticos extremos, vulnerabilidade regional e adaptação às mudanças climáticas.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "El Niño",
-        "Mudanças Climáticas",
-        "Projeções Climáticas",
-        "NOAA"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciências",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/como-o-el-nino-pode-afetar-sua-regiao-plataforma-oferece-projecoes-climaticas/",
-      "publishedAt": "2026-12-15T19:21:18.148Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T19:21:32.424Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 220,
+      "checkedAt": "2026-12-17T15:06:09.797Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 219,
       "checkedAt": "2026-12-17T14:36:17.018Z",
@@ -6364,16 +6373,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 200,
-      "checkedAt": "2026-12-17T05:06:04.393Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T14:36:17.018Z"
+  "updatedAt": "2026-12-17T15:06:09.797Z"
 }
