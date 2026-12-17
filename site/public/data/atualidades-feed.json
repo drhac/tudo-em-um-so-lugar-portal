@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "4661223df708a4c3e32fb440",
+      "title": "Catálogo reúne informações de quase 190 mil espécies da biodiversidade brasileira",
+      "summary": "O Catálogo da Vida do Brasil, lançado no Jardim Botânico do Rio de Janeiro, reúne 189.898 espécies em uma plataforma integrada. A iniciativa articula quatro catálogos especializados: Flora e Funga, Fauna, Fósseis e Bactéria e Archaea.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de ciência e tecnologia voltadas à preservação da biodiversidade e ao acesso democrático à informação científica.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Ciência e Tecnologia",
+        "Catálogo da Vida do Brasil"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/catalogo-reune-informacoes-de-quase-190-mil-especies-da-biodiversidade",
+      "publishedAt": "2026-12-17T17:59:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T18:06:29.646Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "0651cd2e08e99fd9a1bc7ed2",
+      "title": "Corrida por vacina de mpox em meio a surto de casos e novas mortes",
+      "summary": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral, sendo o público-alvo prioritário restrito a pessoas vivendo com HIV e com imunodepressão grave.",
+      "repertoryTip": "Use em redações sobre saúde pública, SUS e priorização de grupos de risco em campanhas de vacinação durante surtos epidemiológicos.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Mpox",
+        "Vacinação",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo",
+      "publishedAt": "2026-12-17T17:52:40.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T18:06:29.646Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9ee919895f1bd38ed2a1925e",
       "title": "Governo pode devolver outorgas para facilitar fim das bets",
       "summary": "O ministro da Fazenda, Dario Durigan, afirmou que o governo está aberto a negociar a devolução das outorgas pagas pelas empresas de apostas esportivas. O ressarcimento poderia fazer parte de acordo com o Congresso para aprovar a MP nº 1.394/2026, que proíbe a atividade no Brasil.",
@@ -172,6 +229,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T16:36:37.817Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "e36dfaade777c60fa428a1ef",
+      "title": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
+      "summary": "Comissão de Direitos Humanos do Senado aprovou projeto que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial e suporte humano em serviços essenciais, como bancos, saúde e previdência, mesmo em canais digitais.",
+      "repertoryTip": "Cite em redações sobre envelhecimento populacional, inclusão digital e direitos da pessoa idosa, destacando o papel do Estado na garantia da cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Direitos da Pessoa Idosa",
+        "Estatuto do Idoso",
+        "Inclusão Digital",
+        "Senado Federal"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
+      "publishedAt": "2026-12-17T16:35:15.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T18:06:29.646Z",
+      "relevanceScore": 4
     },
     {
       "id": "a06482ada6c3c99e01288fd5",
@@ -905,6 +991,35 @@
       "publishedAt": "2026-12-17T12:02:00.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T13:06:31.201Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "0a2242d884a470aa68673026",
+      "title": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora da ONU",
+      "summary": "Relatora da ONU encerrou visita de nove dias ao país e apontou que mais de 52 milhões de brasileiros são pobres, enquanto 9,8 milhões vivem em extrema pobreza. Violência, discriminação e acesso desigual a serviços agravam a situação.",
+      "repertoryTip": "Use como repertório sobre desigualdade social e direitos humanos, vinculando à necessidade de políticas públicas estruturantes para erradicação da pobreza.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Pobreza",
+        "Desigualdade Social",
+        "Direitos Humanos",
+        "ONU"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T18:06:29.646Z",
       "relevanceScore": 5
     },
     {
@@ -6076,121 +6191,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T23:21:31.360Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "b10e17c1333d527fe9ef7bce",
-      "title": "Brasil registra novas mortes por mpox e casos dobram no ano",
-      "summary": "O Ministério da Saúde confirmou quatro óbitos por mpox no país; o número de casos dobrou em 2026, embora ainda esteja abaixo do surto de 2022.",
-      "repertoryTip": "Cite em redações sobre vigilância epidemiológica, vacinação e resposta do SUS a surtos de doenças infecciosas.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Mpox",
-        "Surto",
-        "Ministério da Saúde",
-        "Vacinação"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo",
-      "publishedAt": "2026-12-15T22:59:23.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T03:21:23.498Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "eb1112dffcc658998c6a4623",
-      "title": "Lula critica G20 e Brasil não assina declaração final da cúpula",
-      "summary": "O governo brasileiro contestou o texto divulgado pelos EUA, alegando falta de consenso entre os países do grupo. Lula denunciou a exclusão das mudanças climáticas da pauta e cobrou o fim da guerra no Irã.",
-      "repertoryTip": "Use para discutir divergências geopolíticas, mudanças climáticas em fóruns internacionais e o posicionamento do Brasil frente a potências globais em redações sobre meio ambiente e relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Mudanças Climáticas",
-        "Relações Internacionais",
-        "Brasil"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/lula-critica-g20-e-brasil-n%C3%A3o-assina-declara%C3%A7%C3%A3o-final-da-c%C3%BApula/a-80235150?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T22:56:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T01:21:43.451Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "bc7baf83bb5ca458a92deacf",
-      "title": "Comissão aprova projeto que garante informações claras sobre atendimento a pessoas com autismo no SUS",
-      "summary": "A comissão da Câmara aprovou proposta que assegura informações claras sobre o atendimento a pessoas com autismo no Sistema Único de Saúde.",
-      "repertoryTip": "Cite para trabalhar inclusão, direitos das pessoas com deficiência e acesso universal à saúde na redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude"
-      ],
-      "topics": [
-        "Autismo",
-        "SUS",
-        "Inclusão",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329214-comissao-aprova-projeto-que-garante-informacoes-claras-sobre-atendimento-a-pessoas-com-autismo-no-sus",
-      "publishedAt": "2026-12-15T22:53:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T23:21:31.360Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ab4bd7929fbfbef93b32eb8a",
-      "title": "Debatedores alertam para impacto da IA em quase 14 milhões de empregos",
-      "summary": "Especialistas e representantes do governo defendem requalificação urgente de jovens e mulheres e a aprovação de marco legal para proteger trabalhadores da gestão algorítmica.",
-      "repertoryTip": "Use para argumentar sobre transformação do trabalho, regulação da inteligência artificial e inclusão social no mercado de trabalho.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Emprego",
-        "Regulação",
-        "Trabalho"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329984-debatedores-alertam-para-impacto-da-inteligencia-artificial-em-quase-14-milhoes-de-empregos-e-cobram-regulacao",
-      "publishedAt": "2026-12-15T22:52:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T23:51:32.331Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 226,
+      "checkedAt": "2026-12-17T18:06:09.018Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 225,
       "checkedAt": "2026-12-17T17:36:06.354Z",
@@ -6361,16 +6373,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 206,
-      "checkedAt": "2026-12-17T08:06:04.116Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T17:36:06.354Z"
+  "updatedAt": "2026-12-17T18:06:09.018Z"
 }
