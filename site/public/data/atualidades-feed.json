@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "c11a63315bdb97e31f32eec0",
+      "title": "Senado aprova regulamentação de corretoras de ativos virtuais",
+      "summary": "O Senado aprovou o PL 4.932/2023, que regulamenta corretoras de ativos financeiros virtuais, como criptomoedas, com objetivo de coibir fraudes e lavagem de dinheiro. A proposta surgiu na CPI das Pirâmides Financeiras após denúncias sobre investimentos com retornos improváveis.",
+      "repertoryTip": "Use como exemplo de regulação de mercados financeiros emergenciais e combate a crimes cibernéticos, discutindo proteção do consumidor e inovação financeira no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Criptomoedas",
+        "Lavagem de Dinheiro",
+        "Regulação Financeira",
+        "CPI das Pirâmides"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-regulamentacao-de-corretoras-de-ativos-virtuais",
+      "publishedAt": "2026-12-17T03:58:55.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T04:06:29.133Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "84fed1526187a16c747bd2fc",
+      "title": "Câmara aprova projeto que autoriza jovens de 16 e 17 anos a dirigir com acompanhante",
+      "summary": "A Câmara aprovou proposta que reformula o Código de Trânsito, autorizando jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas. O projeto segue para o Senado para nova votação.",
+      "repertoryTip": "Cite em debates sobre autonomia juvenil, responsabilidade civil e políticas públicas de trânsito, discutindo direitos e deveres de adolescentes no contexto urbano.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Juventude",
+        "Código de Trânsito",
+        "Direitos do Adolescente",
+        "Mobilidade Urbana"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330794-camara-aprova-projeto-que-autoriza-jovens-de-16-e-17-anos-a-dirigir-automovel-com-acompanhante-em-vias-urbanas",
+      "publishedAt": "2026-12-17T03:33:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T04:06:29.133Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2388086200ff023fc84f6953",
       "title": "Câmara aprova regras para colaboração de provedores de internet com investigações criminais",
       "summary": "A Câmara dos Deputados aprovou que provedores de internet forneçam emergencialmente dados sobre conteúdos relacionados a crimes contra a vida, sexuais e maus-tratos contra animais.",
@@ -509,6 +565,34 @@
       "publishedAt": "2026-12-16T23:14:40.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T23:36:29.655Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e0a2c446f6056192d6f30548",
+      "title": "Senado aprova PL dos Mercados Digitais e amplia fiscalização do Cade sobre big techs",
+      "summary": "O Senado aprovou o PL 4.675/2025, conhecido como PL dos Mercados Digitais, com 39 votos favoráveis e 34 contrários. O texto regulamenta a concorrência nos mercados digitais e amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade) para fiscalizar as big techs. A proposta segue para sanção presidencial.",
+      "repertoryTip": "Cite como exemplo de regulação estatal e defesa do consumidor na economia digital, abordando o papel do Estado na mediação entre inovação tecnológica e poder de mercado nas big techs.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Regulação Econômica",
+        "Big Techs",
+        "Cade",
+        "Concorrência Digital"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
+      "publishedAt": "2026-12-16T23:06:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T04:06:29.133Z",
       "relevanceScore": 5
     },
     {
@@ -6094,94 +6178,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T12:51:27.419Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "922ff42a991ab395303e5c9a",
-      "title": "\"Quantos soldados Moscou ainda quer sacrificar?\", questiona Merz",
-      "summary": "Na cúpula do G20 em Miami, o chanceler federal alemão critica a guerra \"sem sentido\" na Ucrânia, confronta o ministro russo Sergei Lavrov, cobra fim dos combates e rejeita justificativas de Moscou para a invasão.",
-      "repertoryTip": "Apresente como exemplo de tensões geopolíticas atuais e o papel de organizações internacionais como o G20 na mediação de conflitos, útil para redações sobre relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Guerra na Ucrânia",
-        "G20",
-        "Relações Internacionais",
-        "Alemanha"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/quantos-soldados-moscou-ainda-quer-sacrificar-questiona-merz/a-80228811?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T12:21:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T20:21:30.032Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "85f1f04b7470e82158c448f6",
-      "title": "Doação privada para a ciência ganha terreno no Brasil",
-      "summary": "A falta de incentivo fiscal e a desconfiança da academia ainda limitam a filantropia científica no Brasil, segundo reportagem sobre doação privada para a ciência.",
-      "repertoryTip": "Use para discutir financiamento da ciência, papel do Estado versus iniciativa privada e a importância do investimento em pesquisa e desenvolvimento.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Ciência",
-        "Financiamento",
-        "Pesquisa",
-        "Filantropia"
-      ],
-      "subjects": [
-        "Química",
-        "Biologia",
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "Pesquisa FAPESP",
-      "sourceDomain": "revistapesquisa.fapesp.br",
-      "sourceUrl": "https://revistapesquisa.fapesp.br/doacao-privada-para-a-ciencia-ganha-terreno-no-brasil/",
-      "publishedAt": "2026-12-15T12:03:56.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T14:51:24.365Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0e805d900c7171451164dd69",
-      "title": "Reação de Trump ao discurso de Putin no G20 e críticas de líderes europeus",
-      "summary": "O presidente dos Estados Unidos rebateu críticas de líderes europeus ao presidente russo Vladimir Putin durante a cúpula do G20 em Miami.",
-      "repertoryTip": "Útil para Geopolítica e Redação sobre relações internacionais, guerra na Ucrânia, papel do G20 e tensões entre blocos econômicos e políticos globais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Relações Internacionais",
-        "EUA",
-        "Rússia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Sociologia"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/crgj392y16zpo",
-      "publishedAt": "2026-12-15T12:03:35.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T12:21:25.429Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 198,
+      "checkedAt": "2026-12-17T04:06:07.170Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 197,
       "checkedAt": "2026-12-17T03:36:02.913Z",
@@ -6352,16 +6360,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 178,
-      "checkedAt": "2026-12-16T17:51:18.142Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 11,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T03:36:02.913Z"
+  "updatedAt": "2026-12-17T04:06:07.170Z"
 }
