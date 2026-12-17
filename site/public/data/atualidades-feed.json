@@ -173,6 +173,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "b6339a53aea1e4b0a6944bdc",
+      "title": "Senado aprova regulamentação da Rede Nacional de Dados em Saúde",
+      "summary": "O Plenário do Senado aprovou projeto que institui em lei a Rede Nacional de Dados em Saúde (RNDS), permitindo intercâmbio de informações entre serviços públicos e privados de saúde e dando suporte às plataformas do SUS Digital.",
+      "repertoryTip": "Use como exemplo de digitalização do SUS e governança de dados em saúde em redações sobre direito à saúde, tecnologia e políticas públicas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "SUS Digital",
+        "Proteção de Dados",
+        "Política de Saúde",
+        "Digitalização"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-regulamentacao-da-rede-nacional-de-dados-em-saude",
+      "publishedAt": "2026-12-17T03:54:54.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T07:06:25.905Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "84fed1526187a16c747bd2fc",
       "title": "Câmara aprova projeto que autoriza jovens de 16 e 17 anos a dirigir com acompanhante",
       "summary": "A Câmara aprovou proposta que reformula o Código de Trânsito, autorizando jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas. O projeto segue para o Senado para nova votação.",
@@ -6151,36 +6180,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T19:51:33.954Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "c86508ae44ef8c3da5291cec",
-      "title": "Lei denomina trecho da BR-116 de Rodovia Raul Anselmo Randon",
-      "summary": "Lei 15.585/2026 denomina trecho da BR-116 entre Caxias do Sul (RS) e divisa com Santa Catarina como Rodovia Raul Anselmo Randon, homenageando o empresário.",
-      "repertoryTip": "Exemplo limitado de homenagem legislativa; pode ser citado em redações sobre patrimônio cultural e infraestrutura, com menor relevância.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Legislação",
-        "Infraestrutura",
-        "Homenagem",
-        "BR-116"
-      ],
-      "subjects": [
-        "História",
-        "Geografia"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-da-nome-de-raul-randon-a-trecho-da-br-116",
-      "publishedAt": "2026-12-15T13:43:26.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T14:21:28.559Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 204,
+      "checkedAt": "2026-12-17T07:06:06.590Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 203,
       "checkedAt": "2026-12-17T06:36:07.404Z",
@@ -6351,16 +6362,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 184,
-      "checkedAt": "2026-12-16T21:06:05.982Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T06:36:07.404Z"
+  "updatedAt": "2026-12-17T07:06:06.590Z"
 }
