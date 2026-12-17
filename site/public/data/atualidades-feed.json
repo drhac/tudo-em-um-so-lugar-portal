@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "29fde3fe7be388b86627e42c",
+      "title": "Fotos e IA documentam regresso de baleias-jubarte ao Rio de Janeiro",
+      "summary": "Pesquisadoras usam fotos e inteligência artificial para documentar o retorno de baleias-jubarte à costa do Rio de Janeiro. O monitoramento registra a presença dos animais no Oceano Atlântico próximo à cidade.",
+      "repertoryTip": "Use como exemplo de conservação marinha, uso de tecnologia na ciência ambiental e recuperação de espécies ameaçadas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Baleias-jubarte",
+        "Conservação Marinha",
+        "Inteligência Artificial"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/fotos-e-ia-documentam-regresso-de-baleias-jubarte-ao-rio-de-janeiro/",
+      "publishedAt": "2026-12-17T13:06:14.715Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T13:06:31.201Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ed5d2be1793eef6f478228ff",
+      "title": "Mineração pode receber selo de sustentabilidade apesar de impactos, alerta Inesc",
+      "summary": "Nota técnica aponta contradições na segunda edição da Taxonomia Sustentável Brasileira, que amplia de 10 para 32 as atividades minerárias passíveis de reconhecimento como sustentáveis. O Inesc alerta para impactos ambientais.",
+      "repertoryTip": "Cite em debates sobre greenwashing, política ambiental brasileira e conflitos entre desenvolvimento econômico e preservação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mineração",
+        "Sustentabilidade",
+        "Taxonomia Sustentável"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciência",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/noticias/mineracao-pode-receber-selo-de-sustentabilidade-apesar-de-impactos-ambientais-alerta-inesc/",
+      "publishedAt": "2026-12-17T12:43:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T13:06:31.201Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "501c8284719499da52ccae6b",
       "title": "Bombas movidas a energia solar levam água limpa ao interior de Moçambique",
       "summary": "Sistema de bombeamento à base de energia solar substitui o uso de água turva e imprópria de poços em Hindane, distrito de Matutuíne, província de Maputo, Moçambique. A tecnologia leva água canalizada para consumo doméstico em comunidade rural.",
@@ -86,6 +141,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "c514b89fc0c0966f85a15297",
+      "title": "Mulheres vencem nas três categorias do Prêmio Jovem Cientista com pesquisas de IA",
+      "summary": "Pesquisadoras Amanda Ambriola, Manuela Antonelli e Eloá da Silva venceram as categorias doutorado, ensino superior e ensino médio da 32ª edição do Prêmio Jovem Cientista. As pesquisas tiveram como tema principal o uso da inteligência artificial para o bem comum. O reconhecimento foi entregue em Brasília.",
+      "repertoryTip": "Cite como exemplo de incentivo à participação feminina na ciência e tecnologia, conectando educação, inovação e equidade de gênero na redação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Mulheres na Ciência",
+        "Educação"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Ciência"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias",
+      "publishedAt": "2026-12-17T12:02:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T13:06:31.201Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9de4c2ce56458479cadc70e2",
       "title": "Testes genéticos de risco de doenças são atraentes, mas prematuros, alerta estudo",
       "summary": "Índices de risco poligênico somam mutações espalhadas pelo genoma para indicar risco de desenvolver determinada doença, mas ainda não está claro em que áreas da medicina devem ser utilizados.",
@@ -110,6 +193,33 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T12:06:27.402Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "e8b2fefca5c4b5cb82efb611",
+      "title": "Lula veta o “PL da Bíblia” defendendo Estado laico",
+      "summary": "O Executivo vetou a vedação ampla de alterações e edições dos textos bíblicos, argumentando que isso promoveria indevida interferência estatal em questões religiosas. A decisão busca proteger a liberdade e a diversidade religiosa.",
+      "repertoryTip": "Cite em redações sobre Estado laico, liberdade religiosa e separação entre Igreja e Estado no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Estado Laico",
+        "Liberdade Religiosa",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/lula-veta-o-pl-da-biblia-estado-laico-nao-e-guardiao-de-texto-sagrado-298564",
+      "publishedAt": "2026-12-17T11:58:32.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T13:06:31.201Z",
+      "relevanceScore": 5
     },
     {
       "id": "7b3e50f68cd6b1ef393d483b",
@@ -6082,123 +6192,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T17:51:20.604Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "1035f44e2c7c46b556865ad6",
-      "title": "Comissão aprova incentivo à agricultura urbana e comunitária",
-      "summary": "A comissão da Câmara aprovou projeto de lei que incentiva a agricultura urbana e comunitária. A proposta segue agora para análise nas comissões seguintes.",
-      "repertoryTip": "Use como exemplo de política pública de segurança alimentar e sustentabilidade urbana na Redação de vestibulares.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "educacao"
-      ],
-      "topics": [
-        "Agricultura Urbana",
-        "Segurança Alimentar",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329065-comissao-aprova-incentivo-a-agricultura-urbana-e-comunitaria",
-      "publishedAt": "2026-12-15T17:46:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T17:51:20.604Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d0459936fe7b7296abeeb6ce",
-      "title": "PF faz busca e apreensão e apreende passaporte de Ibaneis Rocha",
-      "summary": "O governador do Distrito Federal, Ibaneis Rocha, é alvo de operação da Polícia Federal relacionada a investigações sobre o Banco de Brasília (BRB) e teve seu passaporte apreendido.",
-      "repertoryTip": "Aborde como exemplo de combate à corrupção, transparência na gestão pública e papel das instituições de controle na democracia brasileira.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Corrupção",
-        "Polícia Federal",
-        "Gestão Pública",
-        "Instituições Democráticas"
-      ],
-      "subjects": [
-        "História",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/nota/agora-na-mira-da-pf-ibaneis-rocha-e-alvo-de-busca-e-apreensao-e-tem-passaporte-apreendido/",
-      "publishedAt": "2026-12-15T17:41:56.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T21:51:25.943Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "7a235ed80925cef8ebd76a3c",
-      "title": "Alerta de Trump sobre Cuba pode indicar invasão americana, diz BBC",
-      "summary": "Especialistas ouvidos pela BBC afirmam que declarações de Donald Trump sobre colapso do regime cubano indicam um momento particularmente perigoso para Havana.",
-      "repertoryTip": "Cite como exemplo de tensão geopolítica e intervenção externa nas relações internacionais na Redação de UFPR e Unicamp.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Cuba",
-        "Geopolítica",
-        "Estados Unidos",
-        "Relações Internacionais"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cw0k60xk6dnmo",
-      "publishedAt": "2026-12-15T17:32:48.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T17:51:20.604Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "093e70337ed45ffef0160059",
-      "title": "AfD anuncia escritório para 'remigração' na Saxônia-Anhalt",
-      "summary": "O partido alemão AfD anunciou escritório para 'remigração', termo usado como eufemismo para deportação em massa de estrangeiros e descendentes. O alvo será 'imigração ilegal e descontrolada', segundo novo governador da ultradireita.",
-      "repertoryTip": "Cite como exemplo de ascensão de movimentos de extrema-direita e políticas anti-imigração na Europa, útil para redações sobre xenofobia, direitos humanos e geopolítica global.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Migração",
-        "Extrema-direita",
-        "Alemanha",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/afd-anuncia-escrit%C3%B3rio-para-remigra%C3%A7%C3%A3o-na-sax%C3%B4nia-anhalt/a-80232345?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T17:25:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T18:51:26.922Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 216,
+      "checkedAt": "2026-12-17T13:06:11.273Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 215,
       "checkedAt": "2026-12-17T12:36:07.460Z",
@@ -6369,16 +6374,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 196,
-      "checkedAt": "2026-12-17T03:06:06.593Z",
-      "sourcesChecked": 29,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T12:36:07.460Z"
+  "updatedAt": "2026-12-17T13:06:11.273Z"
 }
