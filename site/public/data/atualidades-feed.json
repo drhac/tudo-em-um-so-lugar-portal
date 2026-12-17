@@ -59,6 +59,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "2c3b6bec0a6f4338f9c74fe8",
+      "title": "Câmara aprova aumento de pena para roubo usando capacete ou máscara",
+      "summary": "A Câmara dos Deputados aprovou proposta que aumenta a pena para quem praticar roubo usando capacete ou máscara. O projeto será enviado ao Senado.",
+      "repertoryTip": "Útil para Redação sobre segurança pública, direitos humanos, criminalização e o papel do Estado na garantia da cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança pública",
+        "Direitos humanos",
+        "Legislação penal",
+        "Cidadania"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330857-camara-aprova-aumento-de-pena-para-quem-praticar-roubo-usando-capacete-ou-mascara",
+      "publishedAt": "2026-12-17T04:44:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T08:06:25.820Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "fa09cc4b673ae4122780fb52",
       "title": "Câmara aprova MP do Desenrola Brasil 3.0; texto segue para sanção presidencial",
       "summary": "Deputados aprovaram a Medida Provisória do Desenrola Brasil 3.0, rejeitando alterações feitas pelos senadores; o texto agora segue para sanção presidencial.",
@@ -228,6 +256,35 @@
       "publishedAt": "2026-12-17T03:51:48.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T07:36:21.275Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4cf4aa0a2f447aa07243ea61",
+      "title": "Senado aprova redução da fração mínima de parcelamento de imóveis rurais para 5 mil metros quadrados",
+      "summary": "O Senado aprovou projeto que reduz a fração mínima de parcelamento de imóveis rurais para 5 mil metros quadrados. O PL 6.088/2023 retornará à Câmara dos Deputados para nova análise.",
+      "repertoryTip": "Repertório para Redação sobre reforma agrária, uso da terra, concentração fundiária e políticas públicas de desenvolvimento rural no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Reforma agrária",
+        "Uso da terra",
+        "Legislação",
+        "Imóveis rurais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-a-camara-projeto-de-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
+      "publishedAt": "2026-12-17T03:44:29.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T08:06:25.820Z",
       "relevanceScore": 4
     },
     {
@@ -6125,65 +6182,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T23:21:31.360Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "2de167804b6c6c12a794195a",
-      "title": "Inep divulga resultado final da Prova Nacional Docente de 2026",
-      "summary": "O Inep divulga o resultado final da PND 2026 para candidatos e secretarias de educação, exame que auxilia estados e municípios a selecionar professores para redes de ensino.",
-      "repertoryTip": "Cite em redações sobre valorização do magistério, qualidade da educação e políticas públicas para formação de professores no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Educação",
-        "Prova Nacional Docente",
-        "Formação de Professores",
-        "Inep"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
-      "publishedAt": "2026-12-15T14:04:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T14:21:28.559Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "32b6acc511cc981daf8c955b",
-      "title": "Governo apresenta ao Congresso pautas prioritárias: IA e misoginia como racismo",
-      "summary": "O Executivo destacou ao Congresso a regulamentação da inteligência artificial e a equiparação da misoginia ao crime de racismo como pautas prioritárias antes do recesso parlamentar.",
-      "repertoryTip": "Útil para redações sobre tecnologia, direitos humanos e igualdade de gênero, conectando legislação e combate à discriminação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Misoginia",
-        "Racismo",
-        "Legislação"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329538-governo-apresenta-ao-congresso-pautas-prioritarias-para-serem-votadas-antes-do-recesso-parlamentar",
-      "publishedAt": "2026-12-15T14:02:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T14:21:28.559Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 206,
+      "checkedAt": "2026-12-17T08:06:04.116Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 205,
       "checkedAt": "2026-12-17T07:36:03.577Z",
@@ -6354,16 +6364,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 186,
-      "checkedAt": "2026-12-16T22:06:04.322Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T07:36:03.577Z"
+  "updatedAt": "2026-12-17T08:06:04.116Z"
 }
