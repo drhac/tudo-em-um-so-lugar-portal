@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "84df3451e49c6009031388cb",
+      "title": "Câmara aprova Política Nacional de Educação Especial Inclusiva em lei",
+      "summary": "A Câmara aprovou projeto que institui em lei a Política Nacional de Educação Especial Inclusiva, atualmente regulamentada por decreto. O texto segue para o Senado.",
+      "repertoryTip": "Use como argumento sobre direito à educação inclusiva e inclusão social na Redação do ENEM, UEL e UEM.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Educação Inclusiva",
+        "Direitos Humanos",
+        "Política Pública",
+        "Ensino Médio"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330762-camara-aprova-projeto-que-institui-em-lei-a-politica-nacional-de-educacao-especial-inclusiva",
+      "publishedAt": "2026-12-17T02:23:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T02:36:33.187Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "25710420b88136acb076cd25",
+      "title": "Senado aprova Política Nacional de Bioeconomia e envia para sanção",
+      "summary": "O Plenário do Senado aprovou por 53 votos favoráveis o projeto que institui a Política Nacional de Bioeconomia, visando desenvolvimento econômico a partir do uso sustentável da biodiversidade e conhecimentos tradicionais.",
+      "repertoryTip": "Cite como exemplo de articulação entre meio ambiente, economia e ciência, relevante para Redação e Geografia sobre desenvolvimento sustentável.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Bioeconomia",
+        "Biodiversidade",
+        "Desenvolvimento Sustentável",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/politica-nacional-de-bioeconomia-vai-a-sancao",
+      "publishedAt": "2026-12-17T02:19:32.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T02:36:33.187Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "83b1f6e5f34c75a546a00f80",
       "title": "Senado aprova redução da área mínima para parcelamento de imóveis rurais para meio hectare",
       "summary": "O Senado aprovou o PL 6.088/2023, que reduz a área mínima para parcelamento de imóveis rurais para 5 mil metros quadrados (meio hectare) em todo o país. O texto retorna à Câmara dos Deputados devido a emenda da Comissão de Agricultura.",
@@ -199,6 +257,35 @@
       "publishedAt": "2026-12-17T00:17:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T00:36:25.503Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "58816676ed787b76576f8ea5",
+      "title": "SUS permitirá receitas médicas com desenhos e vídeos para pacientes com baixo letramento",
+      "summary": "A partir de janeiro, profissionais do SUS poderão usar desenhos e vídeos nas receitas para orientar pacientes com baixo letramento ou deficiência visual. A medida foi anunciada pelo Ministério da Saúde em acordo com a plataforma Cuidado para Todos, de Petrolina (PE).",
+      "repertoryTip": "Cite como exemplo de políticas de acessibilidade e inclusão no SUS, vinculando saúde ao direito à informação e à igualdade na Redação do ENEM ou UFPR.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "SUS",
+        "Acessibilidade",
+        "Saúde Pública",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
+      "publishedAt": "2026-12-17T00:04:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T02:36:33.187Z",
       "relevanceScore": 4
     },
     {
@@ -6096,95 +6183,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T14:21:28.559Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "92f8e8078fe9fd4bb83387d1",
-      "title": "América Latina tem três vezes média global de homicídios de crianças e jovens",
-      "summary": "Somente no Brasil foram 2.079 assassinatos nessa faixa etária em 2025, segundo a ONU/Unicef. O organismo enfatiza que nenhuma criança deve crescer sob a sombra do medo em meio à violência armada que ameaça escolas.",
-      "repertoryTip": "Cite em redações sobre violência urbana, infância, segurança pública e direitos humanos, com dados da ONU e Unicef.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência",
-        "Crianças e adolescentes",
-        "Unicef",
-        "Segurança pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855167",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "2bd3a883f3cea7b63c94939f",
-      "title": "Timor-Leste na linha de frente contra o El Niño no Sudeste Asiático",
-      "summary": "O fenômeno El Niño ameaça colheitas de 2027, com rios secando e safras de milho e arroz em risco. Famílias precisam caminhar até 3 km por água potável, e a FAO adverte que é preciso agir antes do agravamento da crise para salvar vidas e lavouras.",
-      "repertoryTip": "Cite como exemplo de vulnerabilidade climática e insegurança alimentar em países em desenvolvimento, conectando fenômenos climáticos globais a impactos locais na população.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "El Niño",
-        "Insegurança Alimentar",
-        "Sudeste Asiático",
-        "Mudanças Climáticas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855170",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T16:21:32.830Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "552f6e93cf6b0b681475f622",
-      "title": "Comissão da ONU diz que regime russo em escolas da Ucrânia foi crime contra humanidade",
-      "summary": "Especialistas apontam perseguição ao impor sistema pedagógico e educação patriótico-militar em áreas ucranianas ocupadas. A prática foi classificada como crime contra humanidade.",
-      "repertoryTip": "Cite em redações sobre direitos humanos, educação como instrumento de controle e conflitos geopolíticos contemporâneos.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Ucrânia",
-        "Educação",
-        "Conflito Rússia-Ucrânia"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855173",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T20:51:30.837Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 195,
+      "checkedAt": "2026-12-17T02:36:05.365Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 194,
       "checkedAt": "2026-12-17T02:06:10.708Z",
@@ -6355,16 +6365,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 175,
-      "checkedAt": "2026-12-16T16:21:12.391Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T02:06:10.708Z"
+  "updatedAt": "2026-12-17T02:36:05.365Z"
 }
