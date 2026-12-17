@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "fb29d4f7458233942ba0d800",
+      "title": "Congresso derruba 17 vetos presidenciais e restabelece medidas",
+      "summary": "O Congresso Nacional manteve 23 vetos e derrubou 17 vetos presidenciais, sendo seis integrais. Os textos restabelecidos seguem para promulgação e o Orçamento de 2027 também está em pauta.",
+      "repertoryTip": "Cite como exemplo do processo legislativo brasileiro, do papel de controle do Congresso sobre o Executivo e da separação dos Poderes na redação sobre democracia e cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Legislação",
+        "Orçamento Federal",
+        "Poder Legislativo"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-17-vetos-presidenciais-e-restabelece-medidas",
+      "publishedAt": "2026-12-17T23:31:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T23:36:39.065Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f167d738b75db7365ab6aef0",
       "title": "Congresso derruba vetos e aumenta investimentos em transporte público",
       "summary": "O Congresso Nacional derrubou vetos presidenciais ao marco legal do transporte público, permitindo isenção de pedágio para empresas e vinculação de tributos sobre combustíveis a investimentos em áreas urbanas.",
@@ -57,6 +84,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T23:06:54.863Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "de568fb0161c3ff75df52406",
+      "title": "'O que a gente faz? E o medo?': precisamos falar sobre a mpox",
+      "summary": "Reportagem aborda o surto de mpox, estigma, feridas e pressão por vacinas, especialmente na comunidade LGBTQIA+, destacando desafios de saúde pública e enfrentamento social.",
+      "repertoryTip": "Cite em redações sobre estigma em saúde pública, direito à vacinação e combate à discriminação contra grupos vulneráveis no SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mpox",
+        "Estigma Social",
+        "Vacinação",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/o-que-a-gente-faz-e-o-medo-precisamos-falar-sobre-a-mpox/",
+      "publishedAt": "2026-12-17T22:54:03.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T23:36:39.065Z",
+      "relevanceScore": 4
     },
     {
       "id": "192b7dd91bba9ac007039ed5",
@@ -373,6 +428,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T21:06:29.689Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "20bb64dba0b23f2cac1372f6",
+      "title": "Refugiados sul-africanos nos EUA vivem entre esperança e decepção",
+      "summary": "Participantes de programa de acolhimento de sul-africanos brancos nos EUA relatam sentimentos conflitantes, com alguns retornando ao país de origem e outros enfrentando arrependimento.",
+      "repertoryTip": "Use como exemplo de fluxos migratórios contemporâneos, políticas de asilo e desafios da integração de refugiados em redações de geografia e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "Refugiados",
+        "Política de Asilo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/refugiados-sul-africanos-nos-eua-vivem-entre-esperan%C3%A7a-e-decep%C3%A7%C3%A3o/a-80255052?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-17T20:41:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T23:36:39.065Z",
+      "relevanceScore": 3
     },
     {
       "id": "184a54b4d7030b796cc093f6",
@@ -5588,6 +5671,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "33b213c7642138f80df74489",
+      "title": "Seminário busca aperfeiçoar estratégia da saúde fluvial na Amazônia",
+      "summary": "Seminário discutiu estratégias para melhorar a atenção à saúde em comunidades ribeirinhas da Amazônia, abordando desafios de acesso e atendimento em regiões de difícil locomoção.",
+      "repertoryTip": "Aplique em redações sobre desigualdade regional, acesso ao SUS e desafios da saúde pública em territórios amazônicos e populações tradicionais.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Saúde Fluvial",
+        "Amazônia",
+        "Acesso à Saúde"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/seminario-busca-aperfeicoar-estrategia-da-saude-fluvial-na-amazonia",
+      "publishedAt": "2026-12-16T15:14:16.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T23:36:39.065Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e0e7e2bfb194680ab8d330f6",
       "title": "STF suspende diplomação de Deltan Dallagnol como senador pelo PR",
       "summary": "O ministro Flávio Dino, do STF, ordenou a suspensão da diplomação do ex-procurador Deltan Dallagnol como senador eleito pelo Paraná, prevista para 17 de dezembro. A decisão atinge também os dois suplentes e deve valer até que o TSE julgue um recurso.",
@@ -6110,117 +6221,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T14:21:32.006Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "133ee6fb663eec8e51f67c80",
-      "title": "Mulheres pretas lideram trabalho doméstico não remunerado no Brasil",
-      "summary": "Em 2025, 79,5% das pessoas de 14 anos ou mais realizaram trabalho doméstico não remunerado. A taxa foi maior entre mulheres (87,8%) do que homens (70,6%), com destaque para pessoas pretas (81,1%).",
-      "repertoryTip": "Use como repertório sobre desigualdade de gênero e racial na Redação ENEM, vinculando à divisão sexual do trabalho e ao racismo estrutural.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Desigualdade de Gênero",
-        "Racismo Estrutural",
-        "Trabalho Doméstico"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "História"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mulher-preta-e-a-que-mais-faz-trabalho-domestico-nao-remunerado",
-      "publishedAt": "2026-12-16T13:01:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T17:51:49.029Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "0ee9a9164e610119b806d394",
-      "title": "Enxaqueca é 68% mais prevalente entre mulheres e pode ser agravada por hábitos diários",
-      "summary": "Pesquisa indica que oscilações hormonais, alterações no sono e uso excessivo de analgésicos estão entre os fatores que podem desencadear crises de enxaqueca e contribuir para a evolução da doença.",
-      "repertoryTip": "Use para discutir saúde da mulher, diferenças de gênero na medicina e a importância do cuidado com hábitos de vida na prevenção de doenças crônicas.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Enxaqueca",
-        "Saúde da Mulher",
-        "Hábitos de Vida",
-        "Pesquisa Científica"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/noticias/enxaqueca-e-68-mais-prevalente-entre-mulheres-e-pode-ser-agravada-por-habitos-diarios/",
-      "publishedAt": "2026-12-16T13:00:59.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T16:21:38.873Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f6be7eb6a4bfb3a667c520d2",
-      "title": "Mulheres gastam 12 horas semanais a mais que homens com trabalho doméstico",
-      "summary": "Em 2025, cerca de oito em cada dez pessoas de 14 anos ou mais realizaram trabalho doméstico ou de cuidado não remunerado. Mulheres pretas apresentaram a maior taxa de realização desse trabalho.",
-      "repertoryTip": "Use como dado sobre divisão sexual do trabalho, desigualdade de gênero e trabalho de cuidado não remunerado em redações sobre direitos sociais e equidade.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Desigualdade de Gênero",
-        "Trabalho Doméstico",
-        "IBGE"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49093-mulheres-gastaram-12-horas-semanais-a-mais-que-os-homens-com-trabalho-domestico-e-de-cuidado-em-2025.html",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T13:21:40.691Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "553d450bc256c15d623df990",
-      "title": "IBGE divulga dados de calçadas, iluminação e arborização por trecho de rua",
-      "summary": "O IBGE passa a divulgar dados detalhados sobre infraestrutura urbana, incluindo calçadas, iluminação pública, arborização e pavimentação, por trecho de rua, com base no Censo 2022.",
-      "repertoryTip": "Use como dado de geografia urbana para discutir planejamento de cidades, acessibilidade e qualidade de vida em redações e questões de Geografia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "ambiental"
-      ],
-      "topics": [
-        "Urbanização",
-        "Infraestrutura Urbana",
-        "Censo 2022"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49089-ibge-passa-a-divulgar-dados-de-calcadas-iluminacao-e-arborizacao-por-trecho-de-rua.html",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T13:51:38.319Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 237,
+      "checkedAt": "2026-12-17T23:36:14.384Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 236,
       "checkedAt": "2026-12-17T23:06:24.860Z",
@@ -6391,16 +6403,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 218,
-      "checkedAt": "2026-12-17T14:06:08.706Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T23:06:24.860Z"
+  "updatedAt": "2026-12-17T23:36:14.384Z"
 }
