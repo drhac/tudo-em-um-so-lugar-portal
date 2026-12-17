@@ -288,6 +288,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "57c49335deea7856d9d53f4f",
+      "title": "Senado aprova projeto que dá ao Cade poderes para fiscalizar plataformas digitais e big techs",
+      "summary": "O Senado aprovou o PL 4.675/2025, que concede ao Conselho Administrativo de Defesa Econômica (Cade) competência para regular a concorrência nos mercados digitais, especialmente nas big techs. O projeto segue para sanção presidencial.",
+      "repertoryTip": "Aplique em redações sobre regulação da economia digital, poder das plataformas tecnológicas e defesa do consumidor no ambiente virtual.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Regulação Digital",
+        "Big Techs",
+        "Concorrência",
+        "Cade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Economia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/projeto-da-poderes-ao-cade-para-fiscalizar-plataformas-digitais",
+      "publishedAt": "2026-12-17T03:35:57.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T08:36:29.695Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "84fed1526187a16c747bd2fc",
       "title": "Câmara aprova projeto que autoriza jovens de 16 e 17 anos a dirigir com acompanhante",
       "summary": "A Câmara aprovou proposta que reformula o Código de Trânsito, autorizando jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas. O projeto segue para o Senado para nova votação.",
@@ -6154,37 +6183,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T16:21:32.830Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "39a5855f1a2296645865e7bd",
-      "title": "Corretores das redações do Encceja ainda não foram pagos pela Cesgranrio",
-      "summary": "Quase quatro meses após o Encceja 2026, professores que corrigiram redações ainda não foram remunerados pela Cesgranrio, contratada por R$ 59,2 milhões pelo INEP.",
-      "repertoryTip": "Cite para discutir gestão de recursos públicos, valorização da educação e problemas na aplicação de exames nacionais.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Encceja",
-        "Educação de Jovens e Adultos",
-        "Gestão Pública",
-        "Valorização Docente"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Filosofia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/15/corretores-das-redacoes-do-encceja-sem-pagamento.ghtml",
-      "publishedAt": "2026-12-15T14:18:05.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T23:21:31.360Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 207,
+      "checkedAt": "2026-12-17T08:36:07.946Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 206,
       "checkedAt": "2026-12-17T08:06:04.116Z",
@@ -6355,16 +6365,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 187,
-      "checkedAt": "2026-12-16T22:36:05.732Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T08:06:04.116Z"
+  "updatedAt": "2026-12-17T08:36:07.946Z"
 }
