@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "2388086200ff023fc84f6953",
+      "title": "Câmara aprova regras para colaboração de provedores de internet com investigações criminais",
+      "summary": "A Câmara dos Deputados aprovou que provedores de internet forneçam emergencialmente dados sobre conteúdos relacionados a crimes contra a vida, sexuais e maus-tratos contra animais.",
+      "repertoryTip": "Aplique em discussões sobre privacidade digital, segurança pública e combate a crimes cibernéticos, equilibrando direitos individuais e proteção social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Privacidade Digital",
+        "Segurança Pública",
+        "Legislação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330766-camara-aprova-regras-para-colaboracao-de-provedores-de-internet-com-investigacoes-criminais",
+      "publishedAt": "2026-12-17T03:02:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T03:06:34.271Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6351dabcf0cc81a7f4cc7e45",
+      "title": "Consumidores pagarão R$47,8 bilhões em subsídios na conta de energia elétrica em 2027",
+      "summary": "O orçamento da Conta de Desenvolvimento Energético (CDE) para 2027 prevê que consumidores paguem R$ 47,8 bilhões em subsídios ao setor elétrico, com impactos tarifários regionais diferenciados.",
+      "repertoryTip": "Use como dado concreto sobre política energética, encargos na conta de luz e desigualdade tarifária entre regiões do Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Energia Elétrica",
+        "Subsídios",
+        "Tarifas Regionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml",
+      "publishedAt": "2026-12-17T03:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T03:06:34.271Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "84df3451e49c6009031388cb",
       "title": "Câmara aprova Política Nacional de Educação Especial Inclusiva em lei",
       "summary": "A Câmara aprovou projeto que institui em lei a Política Nacional de Educação Especial Inclusiva, atualmente regulamentada por decreto. O texto segue para o Senado.",
@@ -313,6 +369,34 @@
       "publishedAt": "2026-12-16T23:47:00.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T00:06:22.432Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4248b39f507c8ad2088ee7a9",
+      "title": "Tarifas de preservativos femininos e simuladores médicos são zeradas",
+      "summary": "O Comitê-Executivo de Gestão (Camex) aprovou a zeragem do Imposto de Importação sobre preservativos femininos e simuladores médicos de alta fidelidade até o fim de 2027. A tarifa dos preservativos femininos, antes de 9%, foi eliminada pela Câmara de Comércio Exterior (Gecex), vinculada ao MDIC.",
+      "repertoryTip": "Cite como exemplo de política pública de saúde e acesso a métodos contraceptivos, vinculando ao direito à saúde e planejamento familiar na Redação ENEM ou vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Planejamento Familiar",
+        "Política Comercial"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Biologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
+      "publishedAt": "2026-12-16T23:45:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T03:06:34.271Z",
       "relevanceScore": 4
     },
     {
@@ -2131,6 +2215,34 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T23:06:38.570Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "a55d00d0b3ab757f175f8f1b",
+      "title": "Enamed: nova lei muda regras para punir cursos de Medicina; entenda o que vale para 2025 e 2026",
+      "summary": "O Ministério da Educação arquivou processos de supervisão de cursos de Medicina com base nos resultados de 2025 do Enamed, após disputas judiciais e mudanças nas regras de punição ao longo de 2026.",
+      "repertoryTip": "Aplique em redações sobre qualidade do ensino superior, regulação estatal da educação e formação de profissionais de saúde no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Ensino Médico",
+        "Enamed",
+        "Regulação Educacional"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/16/enamed-o-que-vale-para-2025-e-2026.ghtml",
+      "publishedAt": "2026-12-16T13:30:01.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T03:06:34.271Z",
+      "relevanceScore": 4
     },
     {
       "id": "24e93b01551df77a035e1fe2",
@@ -6067,125 +6179,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T12:21:25.429Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "359ec5e73eeffabf5b2e4e6e",
-      "title": "Brasil registra queda no abate de bovinos e recorde no de suínos e frangos no 3º trimestre",
-      "summary": "No 3º trimestre de 2026, foram abatidas 9,82 milhões de cabeças de bovinos, queda de 13,4% em relação ao mesmo período de 2025 e de 9,1% frente ao 2º trimestre de 2026. O total ficou abaixo de 10 milhões de cabeças, enquanto houve recorde no abate de suínos e frangos.",
-      "repertoryTip": "Use como dado de Geografia e Economia para discutir mudanças na matriz produtiva agropecuária brasileira, substituição de proteínas e impactos ambientais da pecuária versus avicultura e suinocultura.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Agronegócio",
-        "Pecuária",
-        "Produção de Alimentos",
-        "IBGE"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Biologia"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T12:21:25.429Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "e86793cc6c890a29018a4472",
-      "title": "Abate de bovinos recua no 3º trimestre, enquanto suínos e frangos atingem recorde da série histórica",
-      "summary": "No terceiro trimestre de 2026, 9,82 milhões de cabeças de bovinos foram abatidas, queda de 13,4% na comparação anual. Suínos e frangos atingiram recorde da série histórica no mesmo período, segundo o IBGE.",
-      "repertoryTip": "Use como dado concreto de geografia e economia para discutir mudanças nos padrões de produção agropecuária, segurança alimentar e transição de matriz proteica no Brasil.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Agropecuária",
-        "Pecuária",
-        "IBGE",
-        "Produção de alimentos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Biologia"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49059-abate-de-bovinos-recua-no-3-trimestre-enquanto-suinos-e-frangos-atingem-recorde-da-serie-historica.html",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T12:51:27.419Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "bb1876f37b63d450944c6033",
-      "title": "Safra nacional de grãos para 2027 deve somar 348,9 milhões de toneladas, com queda de 2%",
-      "summary": "O IBGE divulgou novo prognóstico indicando que a safra nacional de grãos (cereais, leguminosas e oleaginosas) para 2027 deve totalizar 348,9 milhões de toneladas. O número representa um declínio de 2% em relação à estimativa anterior, embora haja avanço de 0,6% ante o primeiro prognóstico.",
-      "repertoryTip": "Use este dado em redações sobre segurança alimentar, agronegócio e economia brasileira, citando o IBGE como fonte oficial de dados sobre produção agrícola e projeções de safra.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Agronegócio",
-        "Segurança Alimentar",
-        "IBGE",
-        "Economia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49062-segundo-prognostico-indica-queda-de-2-na-safra-de-2027-totalizando-348-9-milhoes-de-toneladas.html",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T13:21:30.199Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "71f7faae0938e5731956fabc",
-      "title": "IBGE prevê safra de 348,9 milhões de toneladas para 2027, queda de 2,0% frente a 2026",
-      "summary": "O segundo prognóstico do IBGE para a produção nacional de grãos em 2027 indica safra de 348,9 milhões de toneladas, declínio de 2,0% em relação a 2026, ou 7,0 milhões de toneladas a menos.",
-      "repertoryTip": "Use como dado concreto de geografia e economia para discutir agronegócio, segurança alimentar e variabilidade climática na produção brasileira.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Agronegócio",
-        "Segurança Alimentar",
-        "IBGE",
-        "Produção de Grãos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T14:21:28.559Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 196,
+      "checkedAt": "2026-12-17T03:06:06.593Z",
+      "sourcesChecked": 29,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 195,
       "checkedAt": "2026-12-17T02:36:05.365Z",
@@ -6356,16 +6361,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 176,
-      "checkedAt": "2026-12-16T16:51:05.064Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T02:36:05.365Z"
+  "updatedAt": "2026-12-17T03:06:06.593Z"
 }
