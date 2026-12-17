@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "fe2692e41da84b682479aa43",
+      "title": "Especialistas alertam que Meta deve frear 'garimpo ostentação' nas redes sociais",
+      "summary": "Procurador da República na Amazônia Ocidental alerta que a Meta não vê o garimpo ilegal como algo grave e que ações da big tech para coibir a promoção dessa atividade em Facebook, Instagram e WhatsApp têm sido insuficientes.",
+      "repertoryTip": "Cite como exemplo de responsabilidade socioambiental de grandes plataformas digitais, conectando garimpo ilegal, desmatamento da Amazônia e regulação de redes sociais na proteção do meio ambiente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Garimpo Ilegal",
+        "Amazônia",
+        "Redes Sociais",
+        "Crime Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/meta-deve-frear-garimpo-ostentacao-nas-redes-sociais-alertam-especialistas/",
+      "publishedAt": "2026-12-17T21:36:11.157Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:36:35.783Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "db77c282e0dcc25a8ca5fd07",
+      "title": "Orçamento de 2027 é aprovado na CMO e segue para o Plenário do Congresso",
+      "summary": "O projeto do Orçamento de 2027, com receita prevista de R$ 7,5 trilhões, foi aprovado pela Comissão Mista de Orçamento. Destaca-se a destinação de R$ 2,186 trilhões ao refinanciamento da dívida pública e R$ 209,7 bilhões para investimentos de estatais federais.",
+      "repertoryTip": "Use como dado de política orçamentária e gestão fiscal para discutir prioridades do Estado, dívida pública versus investimentos sociais e o papel do Congresso na alocação de recursos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Dívida Pública",
+        "Gestão Fiscal",
+        "Congresso Nacional"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovado-na-cmo-orcamento-de-2027-segue-para-o-plenario-do-congresso",
+      "publishedAt": "2026-12-17T21:25:58.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:36:35.783Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a485940243c7ea244444d385",
+      "title": "Uerj apura comentários racistas em grupo de WhatsApp de calouros de Direito",
+      "summary": "A Universidade do Estado do Rio de Janeiro (Uerj) abriu processo de apuração sobre comentários racistas publicados em grupo de WhatsApp criado para acolher calouros da Faculdade de Direito. As mensagens foram enviadas há cerca de seis meses e vieram a público recentemente após denúncia de estudantes.",
+      "repertoryTip": "Cite como exemplo de racismo estrutural no ambiente acadêmico brasileiro e da necessidade de políticas antirracistas nas universidades públicas, conectando ao debate sobre cotas e permanência estudantil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Racismo",
+        "Educação Superior",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
+      "publishedAt": "2026-12-17T21:19:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:36:35.783Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "3dd5059e0cfdaa177f73458e",
       "title": "Prêmio internacional reconhece papel da TV Senado na democracia",
       "summary": "A série documental 'Senado, a História que Transformou o Brasil' venceu dois prêmios no TAL 2026, nas categorias Melhor Série Documental e +Democracia, destacando produções públicas e educativas da América Latina.",
@@ -280,6 +366,35 @@
       "publishedAt": "2026-12-17T19:46:00.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:36:44.024Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a5d497cec1d75073af1cd1d7",
+      "title": "Comissão aprova projeto que cria Marco da Economia Digital no Brasil",
+      "summary": "A comissão da Câmara dos Deputados aprovou proposta que cria o Marco da Economia Digital no Brasil. O projeto segue em análise na Casa para regulamentar atividades econômicas digitais no país.",
+      "repertoryTip": "Aborde como exemplo de regulação da economia digital, conectando inovação tecnológica, inclusão digital, proteção de dados e o papel do Estado na transformação digital da sociedade.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Economia Digital",
+        "Marco Legal da Internet",
+        "Inovação Tecnológica",
+        "Inclusão Digital"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330924-comissao-aprova-projeto-que-cria-marco-da-economia-digital-no-brasil",
+      "publishedAt": "2026-12-17T19:39:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:36:35.783Z",
       "relevanceScore": 4
     },
     {
@@ -2499,6 +2614,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T18:37:01.654Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "8ca13c8cced65ba2776e489c",
+      "title": "IBGE divulga mapa da Mata Atlântica com detalhamento 20 vezes maior",
+      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulga, em parceria com o Ministério do Meio Ambiente, um novo mapa da Lei da Mata Atlântica com detalhamento 20 vezes maior, incluindo ecossistemas associados como mangues.",
+      "repertoryTip": "Use como dado concreto de política ambiental e monitoramento de biomas, reforçando argumentos sobre conservação, desenvolvimento sustentável e uso de tecnologia geoespacial na gestão pública.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mata Atlântica",
+        "Conservação Ambiental",
+        "IBGE",
+        "Mapeamento"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49115-lei-da-mata-atlantica-ganha-mapa-com-detalhamento-20-vezes-maior.html",
+      "publishedAt": "2026-12-17T07:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T21:36:35.783Z",
+      "relevanceScore": 5
     },
     {
       "id": "32f776f17e00dc8906adec33",
@@ -5097,6 +5240,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "e30a1450d4b71fb2a797cb7d",
+      "title": "Fiocruz participa de debates sobre direitos nas favelas e periferias na Alerj",
+      "summary": "A Coordenação de Cooperação Social da Presidência da Fiocruz participou ao longo de 2026 das atividades da Comissão Especial de Favelas e Periferias da Assembleia Legislativa do Rio de Janeiro, reunindo instituições públicas, movimentos sociais e organizações populares para debater demandas dos territórios.",
+      "repertoryTip": "Cite para discutir desigualdade socioespacial, direito à cidade e políticas públicas para periferias, conectando saúde pública, justiça social e participação popular na formulação de políticas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Favelas e Periferias",
+        "Direitos Humanos",
+        "Políticas Públicas",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-integra-debates-sobre-direitos-nas-favelas-e-periferias-na-alerj",
+      "publishedAt": "2026-12-16T15:33:27.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T21:36:35.783Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "351d328c0c5a1a7535d4472b",
       "title": "Tabaco ilegal causa prejuízo bilionário e alimenta crime organizado no Brasil",
       "summary": "Dados apontam mais de R$ 90 bilhões em perdas na última década devido ao tabaco ilegal, fator que alimenta o crescimento do crime organizado.",
@@ -6035,176 +6207,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T11:51:51.190Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "e2eb13563f025ed74dd8f948",
-      "title": "Regulamentação da profissão de salva-vidas pode avançar no Senado",
-      "summary": "Projeto de lei no Senado regulamenta a profissão de salva-vidas, exigindo ensino médio completo, proficiência física e curso específico com atualização bienal.",
-      "repertoryTip": "Cite para discutir regulamentação de profissões, direitos trabalhistas e segurança pública em áreas costeiras.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Salva-vidas",
-        "Regulamentação Profissional",
-        "Senado"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-salva-vidas-pode-avancar-no-senado",
-      "publishedAt": "2026-12-16T11:24:06.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T12:51:34.904Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "ca469c36b547494e22b1a64f",
-      "title": "Rússia alega motivos contra brasileiros presos em disputa diplomática por suposto espião",
-      "summary": "Quatro brasileiros, incluindo a jogadora Letícia Villar, foram condenados na Rússia por crimes ligados a drogas, com penas de até 12 anos.",
-      "repertoryTip": "Cite como exemplo de relações internacionais, proteção consular e direitos humanos no exterior em redações de geografia e história.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Relações Internacionais",
-        "Direitos Humanos",
-        "Rússia",
-        "Diplomacia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko",
-      "publishedAt": "2026-12-16T11:18:01.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T11:21:29.038Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ed71e0379837582cb16cf3ec",
-      "title": "UEL e SEFA desenvolvem plataforma para aprimorar gestão pública",
-      "summary": "Projeto Prisma, coordenado pelo NIGEP, une tecnologia e pesquisa para modernizar processos orçamentários e apoiar decisões do governo.",
-      "repertoryTip": "Cite como exemplo de inovação tecnológica aplicada à gestão pública e transparência orçamentária em redações.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Gestão Pública",
-        "Tecnologia",
-        "Orçamento Público",
-        "UEL"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/16/1/",
-      "publishedAt": "2026-12-16T10:57:57.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T11:21:29.038Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "5dd4fb755fe353fa9106d6f0",
-      "title": "Comissão debate inclusão de auxiliares de creche na carreira do magistério no Rio de Janeiro",
-      "summary": "Audiência discute impactos financeiros e alternativas para implementar a inclusão de auxiliares de creche na carreira do magistério municipal.",
-      "repertoryTip": "Use como exemplo de valorização da educação infantil e direitos trabalhistas em redações sobre educação e trabalho.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Educação Infantil",
-        "Carreira do Magistério",
-        "Direitos Trabalhistas",
-        "Municípios"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329064-comissao-debate-inclusao-de-auxiliares-de-creche-na-carreira-do-magisterio-no-rio-de-janeiro",
-      "publishedAt": "2026-12-16T10:50:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T11:21:29.038Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "914a45a3d753f4242e6524e5",
-      "title": "Pesquisa da UFPR analisa acesso de gestantes ao pré-natal odontológico",
-      "summary": "Estudo da UFPR avaliou dados de 29 municípios da Região Metropolitana sobre o acesso de gestantes ao atendimento odontológico pré-natal.",
-      "repertoryTip": "Apresente como exemplo de pesquisa universitária aplicada à saúde da mulher e à redução de desigualdades no SUS.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "Pré-natal Odontológico",
-        "Saúde da Gestante",
-        "Pesquisa Universitária",
-        "SUS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Saúde",
-        "Redação"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/ciencia-ufpr-pesquisa-analisa-acesso-de-gestantes-ao-pre-natal-odontologico/",
-      "publishedAt": "2026-12-16T10:42:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T10:51:29.749Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "cf7511451372a987d13d7376",
-      "title": "Comissão da Câmara discute regras para publicidade eleitoral em plataformas digitais",
-      "summary": "A Comissão de Comunicação da Câmara realiza audiência pública para debater regras de impulsionamento de conteúdos políticos nas redes sociais.",
-      "repertoryTip": "Cite para discutir regulação da internet, desinformação e transparência nas eleições brasileiras.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Publicidade Eleitoral",
-        "Plataformas Digitais",
-        "Democracia",
-        "Regulação da Internet"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329104-comissao-discute-regras-para-publicidade-eleitoral-em-plataformas-digitais",
-      "publishedAt": "2026-12-16T10:40:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T10:51:29.749Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 233,
+      "checkedAt": "2026-12-17T21:36:06.927Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 232,
       "checkedAt": "2026-12-17T21:06:07.730Z",
@@ -6375,16 +6389,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 214,
-      "checkedAt": "2026-12-17T12:06:05.050Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T21:06:07.730Z"
+  "updatedAt": "2026-12-17T21:36:06.927Z"
 }
