@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "7d476ec765584bf9cde2f113",
+      "title": "Estudo revela que onças-pintadas do Pantanal são mais sociáveis do que se imaginava",
+      "summary": "Um novo estudo no Pantanal norte constatou que onças-pintadas (Panthera onca), consideradas solitárias, costumam formar duplas e são mais sociáveis do que se imaginava, ampliando o conhecimento sobre o maior felino das Américas.",
+      "repertoryTip": "Use em redações sobre meio ambiente e biodiversidade, citando o Pantanal como bioma estratégico e a importância da pesquisa científica para a conservação de espécies.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Pantanal",
+        "Biodiversidade",
+        "Onça-pintada",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/oncas-pintadas-do-pantanal-sao-mais-sociaveis-do-que-se-imaginava-revela-estudo/",
+      "publishedAt": "2026-12-17T11:06:10.822Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T11:06:38.994Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "76b0a45af403eb7546d4131c",
+      "title": "Presidente do IBGE defende big tech pública para garantir soberania digital do Brasil",
+      "summary": "O presidente do IBGE, Marcio Pochmann, alerta que 78% dos dados nacionais são processados e armazenados por empresas estrangeiras, colocando em risco a soberania digital do Estado e da sociedade brasileira. Ele defende a criação de uma big tech pública brasileira para reverter esse cenário.",
+      "repertoryTip": "Cite como exemplo de disputa tecnológica e soberania nacional em redações sobre tecnologia, Estado e desenvolvimento, conectando à necessidade de políticas públicas de ciência e tecnologia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Soberania Digital",
+        "Big Tech Pública",
+        "IBGE",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
+      "publishedAt": "2026-12-17T11:02:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T11:06:38.994Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "8613f8cdc822845e71026687",
       "title": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
       "summary": "A Defesa Civil de São Paulo informou que cerca de 2,1 mil pessoas estão desalojadas devido às chuvas no estado, estando nas residências de amigos e parentes. Mais de 80 pessoas estão desabrigadas em abrigos públicos, com ocorrências registradas em vários municípios paulistas.",
@@ -689,6 +747,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T10:36:34.757Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "1dbef6db2b0d9ef1c3715d6e",
+      "title": "Senado aprova crédito rural para cooperativas instalarem usinas solares",
+      "summary": "O Plenário do Senado aprovou o PL 1.707/2024, que permite a cooperativas de agricultores familiares atendidos pelo Pronaf usar crédito rural para financiar pequenas usinas de energia solar (microgeração ou minigeração). O projeto volta para votação na Câmara dos Deputados.",
+      "repertoryTip": "Use como exemplo de política pública de incentivo à energia renovável e agricultura familiar, conectando sustentabilidade, desenvolvimento rural e transição energética.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Energia Solar",
+        "Agricultura Familiar",
+        "Pronaf",
+        "Crédito Rural"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cooperativas-poderao-usar-credito-rural-para-pequenas-usinas-de-energia-solar",
+      "publishedAt": "2026-12-17T03:11:38.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T11:06:38.994Z",
+      "relevanceScore": 5
     },
     {
       "id": "2388086200ff023fc84f6953",
@@ -3543,6 +3630,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "ec3a5b6e63257296b0924ddd",
+      "title": "Guterres alerta para 'década de extremos' e poder das corporações e máquinas",
+      "summary": "O secretário-geral da ONU, António Guterres, antecipou um cenário multipolar no qual o poder sai das mãos de governos e pessoas para corporações e máquinas, citando uma 'década de extremos' em sua última entrevista a jornalistas.",
+      "repertoryTip": "Use como repertório geopolítico sobre multipolaridade, regulação de inteligência artificial e influência das big techs nas relações internacionais e na democracia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Geopolítica",
+        "Inteligência Artificial",
+        "Multipolaridade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T11:06:38.994Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "77007943eaa85bddd3a6073e",
       "title": "G20: Lula adota tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
       "summary": "Durante a cúpula do G20, o presidente Lula evitou cumprimentar Trump e foi o único líder a não aceitar convite para jantar em Mar-a-Lago, segundo a agência.",
@@ -6080,124 +6196,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T17:21:23.904Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "33ead6f35a009319b33e7376",
-      "title": "Acolhimento de migrantes e refugiados sem exigência de CPF avança",
-      "summary": "Projeto de lei aprovado pela Comissão de Relações Exteriores do Senado permite que migrantes, refugiados e apátridas acessem serviços de acolhimento da assistência social sem CPF, comprovante de residência ou prova de regularidade migratória. O PL 5.235/2026 é de autoria do senador Paulo Paim.",
-      "repertoryTip": "Cite como avanço na garantia de direitos humanos e acesso à assistência social para populações vulneráveis, independentemente de status migratório ou documentação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Migrações",
-        "Direitos Humanos",
-        "Assistência Social",
-        "Refugiados"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/acolhimento-de-migrantes-e-refugiados-sem-exigencia-de-cpf-avanca",
-      "publishedAt": "2026-12-15T16:38:15.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T16:51:33.062Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "68a180430b903dba5d17f3a9",
-      "title": "Lula participa de reuniões bilaterais na cúpula do G20",
-      "summary": "O presidente Lula realizou reunião trilateral com líderes do México e Canadá e terá bilateral com o presidente chinês Xi Jinping. Os encontros ocorrem às margens da cúpula do G20, abordando cooperação internacional e temas econômicos.",
-      "repertoryTip": "Use para discutir inserção do Brasil no cenário internacional, blocos econômicos e diplomacia multilateral, conectando a atuação do país a temas globais de governança.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Diplomacia",
-        "Brasil",
-        "Relações Internacionais"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-      "publishedAt": "2026-12-15T16:18:29.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T16:21:32.830Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a8cdc2b6d5ccfc0a58b8a656",
-      "title": "Brasil ainda depende da força política de Marina Silva para política ambiental",
-      "summary": "O artigo aponta que a política ambiental brasileira depende mais da força política de quem comanda o Ministério do Meio Ambiente do que da força de suas instituições, sujeitando o país a retrocessos.",
-      "repertoryTip": "Cite para discutir institucionalização de políticas ambientais, governança climática e a necessidade de políticas de Estado além de governos, em redações sobre meio ambiente e democracia.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Política Ambiental",
-        "Instituições",
-        "Mudanças Climáticas",
-        "Governança"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/analises/o-problema-e-que-o-brasil-ainda-precisa-de-marina-silva/",
-      "publishedAt": "2026-12-15T15:57:23.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-16T01:21:43.451Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b0c5d26157163b2e889359cd",
-      "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo",
-      "summary": "Raoni Metuktire defendeu os territórios Kayapó ao longo da vida e se tornou símbolo mundial da preservação da Amazônia. Nasceu na década de 1930 em território hoje no Mato Grosso.",
-      "repertoryTip": "Use como repertório de liderança indígena, ativismo ambiental e defesa da Amazônia, conectando história, geografia e direitos humanos.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Amazônia",
-        "Povos Indígenas",
-        "Preservação Ambiental",
-        "Liderança Indígena"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
-      "publishedAt": "2026-12-15T15:51:10.755Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:51:34.176Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 212,
+      "checkedAt": "2026-12-17T11:06:07.141Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 211,
       "checkedAt": "2026-12-17T10:36:07.999Z",
@@ -6368,16 +6378,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 192,
-      "checkedAt": "2026-12-17T01:06:08.337Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T10:36:07.999Z"
+  "updatedAt": "2026-12-17T11:06:07.141Z"
 }
