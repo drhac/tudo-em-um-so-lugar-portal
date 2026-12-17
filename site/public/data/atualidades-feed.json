@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "c8c77e9314e7ebb587f7e12b",
+      "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+      "summary": "Mineração ilegal de ouro na Terra Indígena Raposa Serra do Sol, em Roraima, deixa piscinas de água contaminada por cianeto, substância altamente letal para humanos e animais.",
+      "repertoryTip": "Cite em redações sobre meio ambiente, direitos dos povos indígenas e mineração ilegal, associando degradação ambiental a violações de direitos fundamentais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mineração Ilegal",
+        "Povos Indígenas",
+        "Contaminação Ambiental",
+        "Amazônia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
+      "publishedAt": "2026-12-17T16:06:13.807Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T16:06:30.457Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "59907cddd8fd43c3237bb80d",
+      "title": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
+      "summary": "O ministro da Fazenda anunciou que cerca de R$ 24 bilhões em obrigações do Banco de Brasília serão segregados do balanço da instituição e transferidos para uma estrutura independente sob responsabilidade do Governo do Distrito Federal.",
+      "repertoryTip": "Cite como exemplo de gestão fiscal e responsabilidade entre entes federados em redações sobre economia pública, federalismo ou crise financeira de instituições estatais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia Pública",
+        "Federalismo",
+        "Dívida Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
+      "publishedAt": "2026-12-17T15:51:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T16:06:30.457Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3ac3fcfa8c80f50b915c26f9",
+      "title": "CDH aprova protocolo para atendimento a mulheres vítimas de violência",
+      "summary": "A Comissão de Direitos Humanos do Senado aprovou projeto que cria protocolo nacional de atendimento a mulheres vítimas de violência doméstica, relatado pela senadora Damares Alves.",
+      "repertoryTip": "Aplique em redações sobre direitos humanos, violência de gênero e políticas públicas de proteção à mulher, citando o papel do Legislativo.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência Doméstica",
+        "Direitos Humanos",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-aprova-protocolo-para-atendimento-a-mulheres-vitimas-de-violencia",
+      "publishedAt": "2026-12-17T15:51:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T16:06:30.457Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1a6eb5aec575530fab449119",
       "title": "Como o El Niño pode afetar sua região? Plataforma oferece projeções climáticas",
       "summary": "O atual episódio do El Niño está entre os mais intensos já registrados e pode provocar mudanças importantes nos padrões de chuva e temperatura em diferentes partes do mundo. A última atualização da NOAA indicava 81% de probabilidade de o fenômeno se manter com intensidade muito forte.",
@@ -28,6 +111,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T15:36:29.951Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "ccea6eba687380857722e1d9",
+      "title": "Como o populismo de Trump e da AfD ameaça a ciência",
+      "summary": "Ataques do governo dos EUA às universidades são citados como exemplo de como o populismo de ultradireita pode prejudicar a ciência, com repercussão no partido alemão AfD.",
+      "repertoryTip": "Aplique em redações sobre negacionismo científico, liberdade de ensino e relação entre política e produção de conhecimento em escala global.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Populismo",
+        "Ciência",
+        "Relações Internacionais",
+        "Universidades"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-o-populismo-de-trump-e-da-afd-amea%C3%A7a-a-ci%C3%AAncia/a-80224240?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-17T15:29:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T16:06:30.457Z",
+      "relevanceScore": 4
     },
     {
       "id": "850d10ee96357091e101849b",
@@ -85,6 +197,32 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T15:06:32.928Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "a94208fa401c5052ec980231",
+      "title": "UFPR terá 1.389 vagas pelo SiSU em 2027, incluindo cinco novos cursos",
+      "summary": "A Universidade Federal do Paraná ofertará 1.389 vagas para 2027 pelo Sistema de Seleção Unificada, com destaque para a criação de cinco novos cursos de graduação.",
+      "repertoryTip": "Cite em textos sobre acesso ao ensino superior, expansão da universidade pública e interiorização ou democratização da educação no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "SiSU",
+        "Universidade Pública"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/ufpr-tera-1-389-vagas-pelo-sisu-em-2027-incluindo-cinco-novos-cursos/",
+      "publishedAt": "2026-12-17T15:05:08.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T16:06:30.457Z",
+      "relevanceScore": 4
     },
     {
       "id": "2a8e1f3ff797a520ac1ce730",
@@ -6050,151 +6188,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T21:21:43.706Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "8edb37b27db5c15e6fccdd3e",
-      "title": "UFPR lamenta a morte do cacique Raoni Metuktire, referência na defesa dos povos indígenas",
-      "summary": "A UFPR lamenta a morte do cacique Raoni Metuktire, uma das mais importantes lideranças indígenas e símbolo na defesa dos povos indígenas e do meio ambiente.",
-      "repertoryTip": "Cite como marco na luta indígena brasileira, conectando defesa ambiental, direitos dos povos originários e patrimônio cultural na redação.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Direitos Humanos",
-        "Meio Ambiente",
-        "Liderança Indígena"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/ufpr-lamenta-a-morte-do-cacique-raoni-metuktire-referencia-na-defesa-dos-povos-indigenas/",
-      "publishedAt": "2026-12-15T20:43:53.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T22:51:38.055Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "85c379c98bad14bfaecc0e13",
-      "title": "Brasil adere à Convenção de Hong Kong sobre reciclagem segura de navios",
-      "summary": "O Senado aprovou a adesão do Brasil à convenção que define regras para desmontagem de navios e plataformas de petróleo em locais autorizados, com lista de materiais perigosos.",
-      "repertoryTip": "Cite em redações sobre meio ambiente, regulação internacional e sustentabilidade da indústria naval.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Meio Ambiente",
-        "Reciclagem de Navios",
-        "Direito Internacional",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/confirmada-adesao-do-brasil-a-convencao-sobre-reciclagem-segura-de-navios",
-      "publishedAt": "2026-12-15T20:36:23.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T20:51:30.837Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b5fe3cd773208c60548ab022",
-      "title": "ICMBio nomeia mais 110 analistas ambientais para atuar no país",
-      "summary": "Novos servidores serão distribuídos pelas cinco regiões do país, com prioridade para unidades de conservação que precisam de reforço. A nomeação visa fortalecer a fiscalização ambiental.",
-      "repertoryTip": "Use como exemplo de política pública de proteção ambiental e fortalecimento de unidades de conservação em redações sobre meio ambiente e desenvolvimento sustentável.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "ICMBio",
-        "Unidades de Conservação",
-        "Fiscalização Ambiental",
-        "Servidores Públicos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/icmbio-nomeia-mais-110-analistas-ambientais-para-atuar-no-pais/",
-      "publishedAt": "2026-12-15T20:33:29.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T22:21:24.987Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f8112938d70e8d1c8b864e4c",
-      "title": "Comissão externa propõe medidas para combater violência sexual contra crianças",
-      "summary": "Relatório aprovado sugere criação de comissão permanente da Câmara para defesa dos direitos de crianças e adolescentes.",
-      "repertoryTip": "Use como repertório sobre proteção à infância, direitos humanos e políticas públicas de combate à violência.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos da Criança",
-        "Violência Sexual",
-        "Políticas Públicas",
-        "Adolescentes"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1329868-comissao-externa-propoe-novas-medidas-para-combater-violencia-sexual-contra-criancas",
-      "publishedAt": "2026-12-15T20:24:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T20:51:30.837Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "3c8093273234858ed033e5a4",
-      "title": "Conama abre consulta pública para ampliar transparência do licenciamento ambiental",
-      "summary": "Proposta prevê padronização e integração de dados dos órgãos ambientais ao Portal Nacional de Licenciamento Ambiental (PNLA); contribuições podem ser enviadas até 15 de janeiro de 2027.",
-      "repertoryTip": "Use para discutir governança ambiental, transparência pública e licenciamento de empreendimentos no Brasil.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Licenciamento Ambiental",
-        "Transparência Pública",
-        "Conama",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação",
-        "Filosofia"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/conama-abre-consulta-publica-para-ampliar-transparencia-do-licenciamento-ambiental/",
-      "publishedAt": "2026-12-15T20:23:42.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T23:21:31.360Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 222,
+      "checkedAt": "2026-12-17T16:06:10.157Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 221,
       "checkedAt": "2026-12-17T15:36:12.192Z",
@@ -6365,16 +6370,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 202,
-      "checkedAt": "2026-12-17T06:06:10.858Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T15:36:12.192Z"
+  "updatedAt": "2026-12-17T16:06:10.157Z"
 }
