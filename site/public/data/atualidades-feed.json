@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "184a54b4d7030b796cc093f6",
+      "title": "Rádio Senado vence prêmio por reportagem sobre enfermeiras na 2ª Guerra",
+      "summary": "A Rádio Senado conquistou o 1º Prêmio Cofen de Jornalismo com a reportagem 'Além do Front: as enfermeiras brasileiras na Segunda Guerra Mundial'. A premiação valoriza o reconhecimento da enfermagem, da saúde e do SUS na sociedade.",
+      "repertoryTip": "Use como marco histórico e cultural sobre a participação brasileira na Segunda Guerra e o papel das mulheres na saúde, relevante para redações de história e direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Segunda Guerra Mundial",
+        "Enfermagem",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/radio-senado-ganha-premio-por-reportagem-sobre-enfermeiras-na-2a-guerra",
+      "publishedAt": "2026-12-17T20:13:55.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:36:44.024Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b7916b5cd5c4b71b3ecd4a5e",
+      "title": "Pesquisa aponta que drones e PPPs não resolvem segurança da BR-319",
+      "summary": "Pesquisa com participação do Ministério da Defesa evidencia que a recuperação da BR-319 favorece a expansão do crime organizado na Amazônia. O estudo recomenda suspensão das obras e implementação de rede permanente de postos de fiscalização.",
+      "repertoryTip": "Use como repertório sobre desenvolvimento na Amazônia, crime organizado e políticas públicas ambientais em redações de ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Amazônia",
+        "BR-319",
+        "Crime Organizado"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/analises/drones-e-ppps-nao-resolvem-os-problemas-de-seguranca-da-br-319/",
+      "publishedAt": "2026-12-17T20:10:08.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:36:44.024Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ca2d28ea3e4434729044362f",
       "title": "Congresso termina legislatura com saldo negativo na agenda ambiental, aponta levantamento",
       "summary": "Levantamento analisa 54 medidas e aponta prejuízos provocados por leis sobre licenciamento ambiental, agrotóxicos e terras indígenas ao final da legislatura.",
@@ -84,6 +140,34 @@
       "publishedAt": "2026-12-17T19:47:00.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:06:45.251Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "561c8cf7bad1b02660ba4f46",
+      "title": "Comissão externa aprova relatório de combate à pirataria e crime organizado",
+      "summary": "Documento do relator Julio Lopes sugere criação de agência antimáfia e pacote com sete projetos para asfixiar financeiramente o crime organizado. A proposta visa fortalecer o combate à pirataria e ao crime organizado no Brasil.",
+      "repertoryTip": "Cite como exemplo de proposta legislativa para discutir segurança pública, crime organizado e papel do Estado na garantia de direitos em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Crime Organizado",
+        "Segurança Pública",
+        "Política Criminal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331151-comissao-externa-aprova-relatorio-com-propostas-de-combate-a-pirataria-e-ao-crime-organizado",
+      "publishedAt": "2026-12-17T19:46:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:36:44.024Z",
       "relevanceScore": 4
     },
     {
@@ -1395,6 +1479,33 @@
       "publishedAt": "2026-12-17T13:00:00.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:06:45.251Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d76a9cda621bb2a5ea73c15b",
+      "title": "IBGE celebra 30 anos da Rede Maregráfica e divulga dados sobre nível do mar",
+      "summary": "O IBGE divulgou nova publicação sobre a variação do nível médio do mar nas estações da Rede Maregráfica Permanente para Geodésia. O lançamento marca os 30 anos da rede, que monitora dados geodésicos essenciais para o país.",
+      "repertoryTip": "Cite como exemplo de monitoramento científico estatal para discutir mudanças climáticas, erosão costeira e planejamento urbano em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Nível do Mar",
+        "Geodésia",
+        "Monitoramento Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências da Natureza",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49111-ibge-celebra-30-anos-da-rede-maregrafica-permanente-para-geodesia-e-divulga-resultados-sobre-a-variacao-do-nivel-do-mar.html",
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T20:36:44.024Z",
       "relevanceScore": 4
     },
     {
@@ -4377,6 +4488,32 @@
       "relevanceScore": 4
     },
     {
+      "id": "6010f95e4fcc351987e7d71c",
+      "title": "Fiocruz divulga Retrospectiva 2026 de pesquisas e ações",
+      "summary": "A Agência Fiocruz publicou a Retrospectiva 2026, reunindo os principais destaques de pesquisas científicas e ações de saúde pública ao longo do ano. O material sintetiza avanços institucionais em ciência e tecnologia em saúde.",
+      "repertoryTip": "Cite como fonte de dados sobre pesquisa científica brasileira e o papel da Fiocruz no SUS, útil para redações sobre ciência, tecnologia e saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Pesquisa Científica",
+        "Saúde Pública",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/especial/retrospectiva-2026",
+      "publishedAt": "2026-12-16T19:02:50.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-17T20:36:44.024Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1fbcef42c679bc6820518d1b",
       "title": "Mortes, prisões e incursões militares na Palestina seguem mesmo com novo governo em Israel",
       "summary": "Relatos da Cisjordânia indicam que violência, prisões e incursões militares continuam na Palestina mesmo após a mudança de governo em Israel.",
@@ -6066,150 +6203,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T09:21:25.386Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "1c478a94100cda6ec5f974f0",
-      "title": "Fim da escala 6x1: o que muda com a maior transformação da jornada de trabalho dos últimos 40 anos",
-      "summary": "Primeiras mudanças da redução da jornada de trabalho entram em vigor após o Supremo negar pedido de mais tempo feito por setores de bens e serviços.",
-      "repertoryTip": "Cite em redações sobre direitos trabalhistas, escala 6x1 e transformação das relações de trabalho no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Jornada de Trabalho",
-        "Direitos Trabalhistas",
-        "Escala 6x1",
-        "STF"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo",
-      "publishedAt": "2026-12-16T08:43:09.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T08:51:28.168Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "6be6640a895886f6ce9a591c",
-      "title": "Estanho da Amazônia sob suspeita abastece gigante alemã Thyssenkrupp",
-      "summary": "Investigação da DW e Repórter Brasil mostra que a siderúrgica alemã Thyssenkrupp continuou importando minério de estanho da Amazônia mesmo após denúncias de contaminação de rios em território indígena.",
-      "repertoryTip": "Cite como exemplo de exploração de recursos naturais e impactos socioambientais em territórios indígenas, abordando a tensão entre desenvolvimento econômico e direitos dos povos originários.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Amazônia",
-        "Mineração",
-        "Direitos Indígenas",
-        "Comércio Internacional"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/estanho-da-amaz%C3%B4nia-sob-suspeita-abastece-gigante-alem%C3%A3-thyssenkrupp/a-80231253?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T08:21:30.107Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "5cfddca7655f283e5aa3dd3a",
-      "title": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios",
-      "summary": "O IBGE concluiu a etapa de entrevistas da Pesquisa Nacional de Saúde (PNS 2026), realizada em parceria com o Ministério da Saúde, visitando mais de 140 mil domicílios em todo o país.",
-      "repertoryTip": "Use como fonte de dados socioeconômicos e de saúde para fundamentar argumentos sobre desigualdades regionais e acesso a serviços no Brasil.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "IBGE",
-        "Pesquisa Nacional de Saúde",
-        "Dados Demográficos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49113-ibge-encerra-coleta-da-pesquisa-nacional-de-saude-2026-com-mais-de-140-mil-domicilios-visitados-no-pais.html",
-      "publishedAt": "2026-12-16T07:33:14.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:06:38.233Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "67d85b3eb04c0b7b86a633d6",
-      "title": "Portal do IBGE e do MPO reúne dados de 2,6 mil municípios das Rotas de Integração Sul-Americana",
-      "summary": "O IBGE e o Ministério do Planejamento e Orçamento lançam portal com dados de 2,6 mil municípios das cinco Rotas de Integração Sul-Americana. A iniciativa consolida informações geográficas e socioeconômicas da região.",
-      "repertoryTip": "Use como repertório de geografia e economia sobre integração regional, desenvolvimento territorial e uso de dados oficiais para planejamento público.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao",
-        "social"
-      ],
-      "topics": [
-        "Integração Sul-Americana",
-        "IBGE",
-        "Desenvolvimento Regional",
-        "Dados Geográficos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49092-portal-do-ibge-e-do-mpo-reune-dados-de-2-6-mil-municipios-das-rotas-de-integracao-sul-americana.html",
-      "publishedAt": "2026-12-16T06:00:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T19:26:34.173Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "01b5f0ac53c37772aa7cbe2f",
-      "title": "Câmara aprova punição para indução ao suicídio em violência doméstica",
-      "summary": "A Câmara dos Deputados aprovou proposta que pune quem induzir ao suicídio mulher em situação de violência doméstica. O projeto segue agora para análise do Senado.",
-      "repertoryTip": "Cite em redações sobre feminicídio, violência de gênero e proteção legal às mulheres no contexto do direito brasileiro.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência Doméstica",
-        "Direitos da Mulher",
-        "Legislação",
-        "Suicídio"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330136-camara-aprova-punicao-para-quem-induzir-ao-suicidio-mulher-em-situacao-de-violencia-domestica",
-      "publishedAt": "2026-12-16T03:13:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T03:21:23.498Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 231,
+      "checkedAt": "2026-12-17T20:36:14.797Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 230,
       "checkedAt": "2026-12-17T20:06:19.975Z",
@@ -6380,16 +6385,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 212,
-      "checkedAt": "2026-12-17T11:06:07.141Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T20:06:08.820Z"
+  "updatedAt": "2026-12-17T20:36:14.797Z"
 }
