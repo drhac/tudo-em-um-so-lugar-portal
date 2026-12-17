@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "8613f8cdc822845e71026687",
+      "title": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+      "summary": "A Defesa Civil de São Paulo informou que cerca de 2,1 mil pessoas estão desalojadas devido às chuvas no estado, estando nas residências de amigos e parentes. Mais de 80 pessoas estão desabrigadas em abrigos públicos, com ocorrências registradas em vários municípios paulistas.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade socioambiental urbana e impactos das mudanças climáticas em cidades, conectando à discussão sobre gestão de riscos e desigualdade na Redação ENEM.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Chuvas",
+        "Desalojados",
+        "Defesa Civil",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas",
+      "publishedAt": "2026-12-17T10:30:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T10:36:34.757Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f56f1f2f104e6a6a0aa2fe8e",
+      "title": "Por que Londres limpou o Tâmisa e São Paulo ainda não despoluiu o Tietê",
+      "summary": "Londres levou mais de um século para recuperar o Tâmisa. São Paulo tenta despoluir o Tietê há mais de 30 anos, com bilhões investidos, mas o rio segue impróprio em vários trechos.",
+      "repertoryTip": "Cite como comparação internacional de políticas ambientais e saneamento, discutindo gestão de recursos hídricos e desafios da despoluição urbana na redação ENEM.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Despoluição",
+        "Rio Tietê",
+        "Saneamento",
+        "Política Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o",
+      "publishedAt": "2026-12-17T10:15:27.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T10:36:34.757Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "eefad013908e685ab7cc16d0",
       "title": "Espécies invasoras ameaçam 30% dos hotspots de vertebrados",
       "summary": "Um novo estudo revela que espécies invasoras estão entre as maiores ameaças à biodiversidade de vertebrados, especialmente anfíbios e répteis, e não foram contempladas no mapa de hotspots de biodiversidade proposto por Myers em 2000.",
@@ -257,6 +315,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T04:36:29.321Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "34fd59dd3b538744ce931ea9",
+      "title": "Câmara aprova circulação de tratores em acostamento; texto segue para sanção",
+      "summary": "Deputados aprovaram projeto que permite a circulação de tratores no acostamento de vias, rejeitando emendas do Senado. O texto agora segue para sanção presidencial.",
+      "repertoryTip": "Use como exemplo de legislação de trânsito e segurança viária, discutindo mobilidade rural, infraestrutura e direitos dos trabalhadores do campo em redações sociais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Trânsito",
+        "Legislação",
+        "Trabalho Rural",
+        "Segurança Viária"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1330807-camara-aprova-projeto-que-permite-circulacao-de-tratores-em-acostamento-texto-segue-para-sancao",
+      "publishedAt": "2026-12-17T04:25:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T10:36:34.757Z",
+      "relevanceScore": 3
     },
     {
       "id": "9a02e9d4972be2109844bb9e",
@@ -573,6 +660,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T10:06:25.162Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "e6556011ea55467f56e2354c",
+      "title": "Senado aprova adiamento de IBS e CBS para produtor rural na venda de produtos in natura",
+      "summary": "O Plenário do Senado aprovou, por 48 votos a 8, projeto que permite ao produtor rural adiar o pagamento do IBS e da CBS sobre vendas de produtos in natura para outras empresas. O PLP 342/2026 foi relatado pelo senador Wellington Fagundes.",
+      "repertoryTip": "Cite em discussões sobre reforma tributária, agricultura familiar e política pública para o campo, conectando à tributação sobre o consumo e desenvolvimento rural.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Agricultura Familiar",
+        "IBS",
+        "CBS"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+      "publishedAt": "2026-12-17T03:15:25.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-17T10:36:34.757Z",
+      "relevanceScore": 4
     },
     {
       "id": "2388086200ff023fc84f6953",
@@ -6079,119 +6195,18 @@
       "publishedDate": "2026-12-15",
       "curatedAt": "2026-12-15T15:51:34.176Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "a99976ded99010a293a56b0a",
-      "title": "CSP aprova aumento de penas para crime de resistência",
-      "summary": "A Comissão de Segurança Pública do Senado aprovou projeto que aumenta penas para quem resistir à execução de atos legais por agentes públicos, incluindo fuga, uso de veículos ou substâncias que alterem a capacidade psicomotora.",
-      "repertoryTip": "Use para debater segurança pública, direitos humanos, estado democrático de direito e limites da atuação policial em redações de Direito e Sociologia.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Segurança Pública",
-        "Direitos Humanos",
-        "Legislação",
-        "Estado Democrático"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/15/csp-aprova-aumento-de-penas-para-crime-de-resistencia",
-      "publishedAt": "2026-12-15T15:35:40.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:51:34.176Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "26bb60a6658cd96af9c32ccb",
-      "title": "A Índia pode desafiar domínio da China na indústria de terras raras?",
-      "summary": "A Índia possui amplas reservas de elementos estratégicos, mas carece de capacidade de processamento. O governo indiano busca parceiros alternativos na região para competir com a China na cadeia de terras raras.",
-      "repertoryTip": "Cite para abordar geopolítica dos recursos naturais, disputa tecnológica entre potências e a importância estratégica de minerais críticos na economia global.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Terras Raras",
-        "Geopolítica",
-        "China",
-        "Índia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/a-%C3%ADndia-pode-desafiar-dom%C3%ADnio-da-china-na-ind%C3%BAstria-de-terras-raras/a-80221186?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-15T15:30:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T16:21:32.830Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "064aaae0e3cffb96f8be5686",
-      "title": "Trump e Xi têm protagonismo no G20; trégua comercial está perto do fim",
-      "summary": "Donald Trump receberá Xi Jinping para negociações comerciais em jantar privado durante a cúpula do G20 na Flórida. O encontro é tratado como ponto alto da reunião global, embora assessores tenham minimizado expectativas de grandes avanços.",
-      "repertoryTip": "Cite como exemplo de geopolítica contemporânea e disputa comercial entre EUA e China, abordando protecionismo, multilateralismo e impactos na economia global na Redação ENEM ou vestibulares.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "G20",
-        "Guerra Comercial",
-        "Relações Internacionais",
-        "Economia Global"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-e-xi-tem-protagonismo-no-g20-tregua-comercial-proxima-do-fim",
-      "publishedAt": "2026-12-15T15:28:00.000Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:51:34.176Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "7d476ec765584bf9cde2f113",
-      "title": "Onças-pintadas do Pantanal são mais sociáveis do que se imaginava, revela estudo",
-      "summary": "Estudo no Pantanal norte constatou que onças-pintadas (Panthera onca), consideradas solitárias, costumam formar duplas e são mais sociáveis do que se imaginava. O Pantanal abriga a maior densidade da espécie.",
-      "repertoryTip": "Use em redações sobre biodiversidade, Pantanal, conservação de espécies e biomas brasileiros.",
-      "axis": "ambiental",
-      "secondaryAxes": [],
-      "topics": [
-        "Onça-pintada",
-        "Pantanal",
-        "Biodiversidade",
-        "Conservação"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/oncas-pintadas-do-pantanal-sao-mais-sociaveis-do-que-se-imaginava-revela-estudo/",
-      "publishedAt": "2026-12-15T15:21:11.208Z",
-      "publishedDate": "2026-12-15",
-      "curatedAt": "2026-12-15T15:21:53.443Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 211,
+      "checkedAt": "2026-12-17T10:36:07.999Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 210,
       "checkedAt": "2026-12-17T10:06:04.884Z",
@@ -6362,16 +6377,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 191,
-      "checkedAt": "2026-12-17T00:36:09.273Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T10:06:04.884Z"
+  "updatedAt": "2026-12-17T10:36:07.999Z"
 }
