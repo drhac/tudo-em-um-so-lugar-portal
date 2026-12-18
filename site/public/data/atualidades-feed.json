@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "fd213aa681f434eacd76d280",
+      "title": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
+      "summary": "Entre janeiro e novembro de 2026, o Brasil registrou 25.936 homicídios dolosos, número 10,3% menor que o mesmo período do ano anterior, com 2.971 vítimas a menos. Segundo o Ministério da Justiça e Segurança Pública, é o menor acumulado da série histórica iniciada em 2015.",
+      "repertoryTip": "Cite como exemplo de políticas de segurança pública e redução de violência letal em redações sobre violência urbana, direitos humanos e cidadania, conectando com dados oficiais do governo federal.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Homicídio",
+        "Feminicídio",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+      "publishedAt": "2026-12-18T22:12:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:21:52.054Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d0aa7c955dd67e043aa42681",
       "title": "Luigi Mangione é condenado a 35 anos por morte de CEO de plano de saúde nos EUA",
       "summary": "Luigi Mangione se declarou culpado pelo assassinato de Brian Thompson, CEO da UnitedHealthcare, em dezembro de 2024, e foi condenado a 35 anos de prisão nos Estados Unidos.",
@@ -57,6 +85,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T21:51:32.153Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "520e028f0211d81e7a02d923",
+      "title": "Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade",
+      "summary": "A comissão aprovou proposta que inclui diretrizes da Visão Zero no Código de Trânsito Brasileiro, com redução de limites de velocidade. O projeto segue para análise do Senado, salvo recurso para votação no Plenário da Câmara.",
+      "repertoryTip": "Cite como exemplo de política pública de segurança no trânsito e proteção à vida em redações sobre mobilidade urbana, direito à cidade e responsabilidade estatal.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Segurança no Trânsito",
+        "Visão Zero",
+        "Código de Trânsito",
+        "Mobilidade Urbana"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade",
+      "publishedAt": "2026-12-18T21:43:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:21:52.054Z",
+      "relevanceScore": 4
     },
     {
       "id": "a0322066d738a4f688840593",
@@ -258,6 +314,90 @@
       "publishedAt": "2026-12-18T20:20:10.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T20:51:48.405Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ad36db37c4f591e3d64c1ce5",
+      "title": "Definidos integrantes da Comissão Representativa do Congresso Nacional",
+      "summary": "O Senado escolheu 7 senadores e 16 deputados para a Comissão Representativa do Congresso Nacional, que lidará com questões urgentes durante o recesso legislativo, de 23 de dezembro a 1º de fevereiro.",
+      "repertoryTip": "Use como exemplo do funcionamento do Legislativo brasileiro e da comissão representativa em redações sobre democracia, instituições políticas e separação dos Poderes.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Congresso Nacional",
+        "Democracia",
+        "Legislativo",
+        "Instituições Políticas"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/definidos-integrantes-da-comissao-representativa-do-congresso-nacional",
+      "publishedAt": "2026-12-18T20:07:07.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:21:52.054Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "8abfb330b212c32d9d95daec",
+      "title": "UFPR conquista reconhecimentos e fortalece a produção científica em 2026",
+      "summary": "Retrospectiva 2026 da UFPR destaca premiações, destaque internacional de pesquisadores, parcerias tecnológicas e iniciativas de divulgação científica que marcaram o ano na instituição.",
+      "repertoryTip": "Use como exemplo de produção científica universitária e internacionalização da pesquisa brasileira em redações sobre educação superior, ciência e tecnologia.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "UFPR",
+        "Pesquisa Científica",
+        "Educação Superior",
+        "Divulgação Científica"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia",
+        "Filosofia"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/ufpr-conquista-reconhecimentos-e-fortalece-a-producao-cientifica-em-2026/",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:21:52.054Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "bd6c2a2400e31ae56561a466",
+      "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+      "summary": "A dívida pública mexicana atingiu seu nível máximo em 35 anos, despertando alertas sobre o futuro do endividamento no país. A reportagem compara a situação do México com Brasil e outras nações latino-americanas.",
+      "repertoryTip": "Use como exemplo de economia global, dívida pública e comparação entre países da América Latina em redações sobre desenvolvimento econômico e geopolítica regional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Dívida Pública",
+        "América Latina",
+        "Economia",
+        "México"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqjd7m24kvx4o",
+      "publishedAt": "2026-12-18T19:56:16.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:21:52.054Z",
       "relevanceScore": 4
     },
     {
@@ -675,6 +815,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T18:06:42.748Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "6e67e6021ed032af02c600b6",
+      "title": "Pesquisadores da Fiocruz recebem Medalha do Mérito Oswaldo Cruz",
+      "summary": "Pesquisadores da Fiocruz foram agraciados com a Medalha do Mérito Oswaldo Cruz, reconhecimento institucional a contribuições relevantes para a ciência e a saúde pública no Brasil.",
+      "repertoryTip": "Cite como exemplo de reconhecimento à pesquisa científica brasileira e à atuação da Fiocruz em saúde pública, conectando com temas de ciência, tecnologia e inovação.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Pesquisa Científica",
+        "Saúde Pública",
+        "Medalha do Mérito Oswaldo Cruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/pesquisadores-da-fiocruz-recebem-medalha-do-merito-oswaldo-cruz",
+      "publishedAt": "2026-12-18T17:48:47.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:21:52.054Z",
+      "relevanceScore": 3
     },
     {
       "id": "73b7a1a8c0855b7e926c3895",
@@ -1850,6 +2018,34 @@
       "publishedAt": "2026-12-18T12:00:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "19acb837009de415da2e6380",
+      "title": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
+      "summary": "Relatora especial da ONU recomenda dados confiáveis, autonomia, independência e emprego em áreas como inteligência artificial para pessoas com deficiência, com foco em mulheres e meninas. O relatório defende o reforço dos direitos desse grupo na Índia.",
+      "repertoryTip": "Cite em redações sobre inclusão, direitos humanos e acessibilidade, conectando com debates globais sobre deficiência e tecnologia assistiva.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Pessoas com Deficiência",
+        "ONU",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:21:52.054Z",
       "relevanceScore": 4
     },
     {
@@ -6029,210 +6225,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T04:06:29.133Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "b6339a53aea1e4b0a6944bdc",
-      "title": "Senado aprova regulamentação da Rede Nacional de Dados em Saúde",
-      "summary": "O Plenário do Senado aprovou projeto que institui em lei a Rede Nacional de Dados em Saúde (RNDS), permitindo intercâmbio de informações entre serviços públicos e privados de saúde e dando suporte às plataformas do SUS Digital.",
-      "repertoryTip": "Use como exemplo de digitalização do SUS e governança de dados em saúde em redações sobre direito à saúde, tecnologia e políticas públicas.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "SUS Digital",
-        "Proteção de Dados",
-        "Política de Saúde",
-        "Digitalização"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Filosofia"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-regulamentacao-da-rede-nacional-de-dados-em-saude",
-      "publishedAt": "2026-12-17T03:54:54.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T07:06:25.905Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "797c83a8e9fa6cf2b33de869",
-      "title": "Projeto dá prioridade no Minha Casa a famílias com crianças com câncer e vai à sanção",
-      "summary": "O Senado enviou à sanção presidencial o PL 5.621/2023, que concede prioridade no Minha Casa, Minha Vida a famílias com crianças ou adolescentes diagnosticados com câncer, citando moradia inadequada como agravante da saúde.",
-      "repertoryTip": "Útil em Redação para discutir direito à moradia, políticas públicas de inclusão social e a interseção entre habitação e saúde pública no SUS.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "saude"
-      ],
-      "topics": [
-        "Minha Casa Minha Vida",
-        "Direito à Moradia",
-        "Saúde Pública",
-        "Políticas Sociais"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "História"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/prioridade-no-minha-casa-a-familias-que-tenham-criancas-com-cancer-vai-a-sancao",
-      "publishedAt": "2026-12-17T03:51:48.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T07:36:21.275Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "4cf4aa0a2f447aa07243ea61",
-      "title": "Senado aprova redução da fração mínima de parcelamento de imóveis rurais para 5 mil metros quadrados",
-      "summary": "O Senado aprovou projeto que reduz a fração mínima de parcelamento de imóveis rurais para 5 mil metros quadrados. O PL 6.088/2023 retornará à Câmara dos Deputados para nova análise.",
-      "repertoryTip": "Repertório para Redação sobre reforma agrária, uso da terra, concentração fundiária e políticas públicas de desenvolvimento rural no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Reforma agrária",
-        "Uso da terra",
-        "Legislação",
-        "Imóveis rurais"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-a-camara-projeto-de-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
-      "publishedAt": "2026-12-17T03:44:29.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T08:06:25.820Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "57c49335deea7856d9d53f4f",
-      "title": "Senado aprova projeto que dá ao Cade poderes para fiscalizar plataformas digitais e big techs",
-      "summary": "O Senado aprovou o PL 4.675/2025, que concede ao Conselho Administrativo de Defesa Econômica (Cade) competência para regular a concorrência nos mercados digitais, especialmente nas big techs. O projeto segue para sanção presidencial.",
-      "repertoryTip": "Aplique em redações sobre regulação da economia digital, poder das plataformas tecnológicas e defesa do consumidor no ambiente virtual.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Regulação Digital",
-        "Big Techs",
-        "Concorrência",
-        "Cade"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Economia"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/projeto-da-poderes-ao-cade-para-fiscalizar-plataformas-digitais",
-      "publishedAt": "2026-12-17T03:35:57.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T08:36:29.695Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "84fed1526187a16c747bd2fc",
-      "title": "Câmara aprova projeto que autoriza jovens de 16 e 17 anos a dirigir com acompanhante",
-      "summary": "A Câmara aprovou proposta que reformula o Código de Trânsito, autorizando jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas. O projeto segue para o Senado para nova votação.",
-      "repertoryTip": "Cite em debates sobre autonomia juvenil, responsabilidade civil e políticas públicas de trânsito, discutindo direitos e deveres de adolescentes no contexto urbano.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Juventude",
-        "Código de Trânsito",
-        "Direitos do Adolescente",
-        "Mobilidade Urbana"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330794-camara-aprova-projeto-que-autoriza-jovens-de-16-e-17-anos-a-dirigir-automovel-com-acompanhante-em-vias-urbanas",
-      "publishedAt": "2026-12-17T03:33:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T04:06:29.133Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "13d38da1ba32a04e4537c904",
-      "title": "Senado aprova incentivos para compra de reciclados de cooperativas de catadores",
-      "summary": "O Senado aprovou o PLP 321/2026, que prevê benefícios para quem comprar material reciclado de cooperativas de catadores. O texto segue para sanção presidencial e inclui incentivos à cultura, esporte e aviação regional no Nordeste.",
-      "repertoryTip": "Cite como política de inclusão socioambiental e economia circular, conectando catadores, reciclagem e desenvolvimento regional em redações sobre meio ambiente e direitos sociais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Reciclagem",
-        "Catadores",
-        "Economia Circular",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-incentivos-para-compra-de-reciclados-de-cooperativas-de-catadores",
-      "publishedAt": "2026-12-17T03:31:14.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T09:06:31.307Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "8d819d4e4044b3ce0ac8736a",
-      "title": "O sobe e desce da escolha de cursos universitários e o futuro das carreiras",
-      "summary": "Levantamento do G1 com base no Censo da Educação Superior mostra queda na busca por engenharias e licenciaturas entre 2015 e 2025, com crescimento em saúde e tecnologia.",
-      "repertoryTip": "Cite em redações sobre educação, mercado de trabalho e valorização do magistrado e da engenharia no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Educação Superior",
-        "Mercado de Trabalho",
-        "Censo da Educação"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/17/o-sobe-e-desce-da-escolha-de-cursos-universitarios-e-o-futuro-das-carreiras-o-assunto-1868.ghtml",
-      "publishedAt": "2026-12-17T03:30:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T02:06:37.358Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 282,
+      "checkedAt": "2026-12-18T22:21:16.285Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 12,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 281,
       "checkedAt": "2026-12-18T21:51:09.495Z",
@@ -6403,16 +6407,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 262,
-      "checkedAt": "2026-12-18T12:06:02.051Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T21:51:09.495Z"
+  "updatedAt": "2026-12-18T22:21:16.285Z"
 }
