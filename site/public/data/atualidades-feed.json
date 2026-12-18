@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "99bbceebfc47febb744b84f1",
+      "title": "Tabata Amaral questiona salários de desembargadores e indicação ao STF",
+      "summary": "Deputada Tabata Amaral critica salários de R$ 500 mil de desembargadores e discute indicação de mulheres ao STF, além de sua possível candidatura à prefeitura de São Paulo em 2028.",
+      "repertoryTip": "Cite como exemplo de debate sobre desigualdade salarial no Judiciário, representatividade feminina e política institucional brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Judiciário",
+        "Desigualdade Salarial",
+        "STF",
+        "Política Brasileira"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o",
+      "publishedAt": "2026-12-18T08:26:39.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T08:37:08.751Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "152987d1e04495a5fae87fb3",
       "title": "Reino Unido debate fim da Câmara dos Lordes e criação de Senado eleito",
       "summary": "O primeiro-ministro britânico anunciou plano para extinguir a Câmara dos Lordes, uma das instituições políticas mais antigas do Reino Unido, substituindo-a por Senado eleito pelo voto popular.",
@@ -1304,6 +1333,34 @@
       "publishedAt": "2026-12-17T19:25:00.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T22:06:27.806Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2f229189bafafc67ceafb7f4",
+      "title": "Congresso dos EUA derruba veto de Trump à abertura de arquivos Epstein",
+      "summary": "O Congresso dos Estados Unidos derrubou o veto do presidente Trump à abertura de arquivos relacionados a Epstein. O resultado é lido como sinal da influência reduzida do republicano em Washington.",
+      "repertoryTip": "Use como exemplo de equilíbrio de poderes, transparência institucional e influência política em sistemas presidenciais, para redações sobre democracia e geopolítica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Estados Unidos",
+        "Democracia",
+        "Transparência",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-%C3%A0-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-17T19:23:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T08:37:08.751Z",
       "relevanceScore": 4
     },
     {
@@ -6176,65 +6233,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T16:21:38.873Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "65993c0c1bb0d424fbcf8eeb",
-      "title": "Senado aprova cota para pessoas com deficiência em publicidade do governo",
-      "summary": "A Comissão de Ciência e Tecnologia do Senado aprovou emenda que exige contratação de pelo menos 5% de pessoas com deficiência para campanhas publicitárias de órgãos da administração pública direta e indireta.",
-      "repertoryTip": "Cite como exemplo de política de inclusão e acessibilidade, vinculando ao debate sobre direitos das pessoas com deficiência e representatividade nas campanhas governamentais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Pessoas com Deficiência",
-        "Inclusão",
-        "Políticas Públicas",
-        "Senado Federal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/cct-aprova-cota-para-pessoas-com-deficiencia-em-publicidade-do-governo",
-      "publishedAt": "2026-12-16T16:03:49.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T16:21:38.873Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "e30a1450d4b71fb2a797cb7d",
-      "title": "Fiocruz participa de debates sobre direitos nas favelas e periferias na Alerj",
-      "summary": "A Coordenação de Cooperação Social da Presidência da Fiocruz participou ao longo de 2026 das atividades da Comissão Especial de Favelas e Periferias da Assembleia Legislativa do Rio de Janeiro, reunindo instituições públicas, movimentos sociais e organizações populares para debater demandas dos territórios.",
-      "repertoryTip": "Cite para discutir desigualdade socioespacial, direito à cidade e políticas públicas para periferias, conectando saúde pública, justiça social e participação popular na formulação de políticas.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "geografico"
-      ],
-      "topics": [
-        "Favelas e Periferias",
-        "Direitos Humanos",
-        "Políticas Públicas",
-        "Fiocruz"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-integra-debates-sobre-direitos-nas-favelas-e-periferias-na-alerj",
-      "publishedAt": "2026-12-16T15:33:27.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T21:36:35.783Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 255,
+      "checkedAt": "2026-12-18T08:36:32.047Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 254,
       "checkedAt": "2026-12-18T08:06:49.864Z",
@@ -6405,16 +6415,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 235,
-      "checkedAt": "2026-12-17T22:36:08.653Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T08:06:49.864Z"
+  "updatedAt": "2026-12-18T08:36:32.047Z"
 }
