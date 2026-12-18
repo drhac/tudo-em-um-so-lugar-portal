@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "id": "dfc852a39c262f424d443083",
+      "title": "Mais Médicos abre 800 vagas em 588 cidades com bolsa de R$ 14,1 mil",
+      "summary": "O programa Mais Médicos abriu seleção para quase 800 vagas em 588 municípios de 26 estados, visando atender áreas remotas e desassistidas. A bolsa formação é de R$ 14,1 mil bruta e a inscrição segue até 26 de dezembro.",
+      "repertoryTip": "Cite como exemplo de política pública de saúde para garantir o acesso universal ao SUS em regiões vulneráveis, abordando a escassez de médicos no interior.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mais Médicos",
+        "SUS",
+        "Saúde Pública",
+        "Desigualdade Regional"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Geografia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
+      "publishedAt": "2026-12-18T13:58:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8b000509692630fda844b1e6",
+      "title": "Lei cria Força Nacional do SUS para atuação em emergências",
+      "summary": "A Força Nacional do Sistema Único de Saúde (FN-SUS) ganhou respaldo legal para atuar em epidemias, desastres e acidentes com múltiplas vítimas. A lei busca apoiar estados e municípios quando as capacidades locais de resposta forem insuficientes.",
+      "repertoryTip": "Cite como marco legal para o fortalecimento do SUS e a coordenação federativa em crises de saúde pública no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "FN-SUS",
+        "Legislação Sanitária",
+        "Emergências em Saúde",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/18/lei-cria-forca-nacional-do-sus-e-estabelece-regras-para-atuacao-em-emergencias",
+      "publishedAt": "2026-12-18T13:49:12.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e107ba9ca163bea0c04544e5",
+      "title": "Pesquisa da UEL desenvolve estratégias para prevenir violência física infantil",
+      "summary": "Iniciativa contemplada com Bolsa de Produtividade CNPq visa desenvolver estratégias de prevenção à violência física infantil até 2030. A pesquisa é conduzida pela Universidade Estadual de Londrina.",
+      "repertoryTip": "Apresente como exemplo de extensão universitária e pesquisa aplicada para a proteção de direitos de crianças e adolescentes.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Violência Infantil",
+        "Pesquisa Universitária",
+        "CNPq",
+        "Direitos da Criança"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Biologia"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/18/projeto-validar-materiais-identificacao-e-a-prevencao-de-agressoes-fisicas-contra-criancas/",
+      "publishedAt": "2026-12-18T13:47:58.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c25eb346816ee1a394585da1",
+      "title": "Cooperativa de Rondônia gera renda com restauração de áreas degradadas",
+      "summary": "A Coopprojirau mantém ações de restauração ambiental e diversifica fontes de renda mesmo diante da paralisação de parte da agroindústria. A iniciativa une recuperação de áreas destruídas e desenvolvimento econômico local.",
+      "repertoryTip": "Apresente como caso de bioeconomia e restauração ecológica, mostrando viabilidade econômica aliada à recuperação ambiental na Amazônia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Restauração Ecológica",
+        "Cooperativismo",
+        "Amazônia",
+        "Bioeconomia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/como-uma-cooperativa-de-rondonia-gera-renda-com-restauracao-de-areas-destruidas-pelo-homem/",
+      "publishedAt": "2026-12-18T13:38:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c4efca7f72fcc98cef7b4c24",
       "title": "Contas externas do Brasil registram déficit de US$ 4,4 bilhões em novembro",
       "summary": "As contas externas brasileiras tiveram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões do mesmo mês de 2025, segundo o Banco Central. Exportações cresceram 24,3% e importações 21,7%, gerando superávit comercial de US$ 6,9 bilhões.",
@@ -141,6 +257,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "cd5b7aa42097b6aa747f5afc",
+      "title": "IBGE: mais da metade de mulheres e homens viviam em união conjugal em 2023",
+      "summary": "Em 2023, 53,7% das mulheres de 15 a 49 anos e 56,2% dos homens de 15 a 59 anos viviam em união conjugal no Brasil. Os dados são parte dos primeiros resultados de pesquisa nacional divulgados pelo IBGE.",
+      "repertoryTip": "Use esses dados demográficos para discutir mudanças na estrutura familiar e nas relações de gênero na sociedade brasileira contemporânea.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "IBGE",
+        "União Conjugal",
+        "Demografia",
+        "Estrutura Familiar"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49141-em-2023-53-7-das-mulheres-e-56-2-dos-homens-de-15-a-49-anos-viviam-em-uniao-conjugal-no-pais.html",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3bde927608ba842a9740cffd",
       "title": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
       "summary": "Duas manchas de óleo foram avistadas por satélites do Ibama no mar próximo ao litoral sul da Paraíba, indicando possível derramamento por embarcação. Banhistas já haviam notado indícios de poluição em diferentes praias do estado. O Ministério do Meio Ambiente e Mudança do Clima divulgou a nota.",
@@ -253,6 +398,35 @@
       "publishedAt": "2026-12-18T12:19:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T13:36:35.960Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3af9c508290be6aca699ffe9",
+      "title": "RD Congo: ataques em hospitais dificultam controle do ebola",
+      "summary": "A atuação de grupos armados gera medo e impede o acesso a unidades de saúde, fazendo com que pacientes e suspeitos de infecção fugam e espalhem a doença. A violência dificulta as ações de controle e rastreamento do ebola na região.",
+      "repertoryTip": "Apresente como exemplo de como conflitos armados e a falta de infraestrutura de saúde agravam crises sanitárias e humanitárias globalmente.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Ebola",
+        "Conflito Armado",
+        "Saúde Pública Global",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:07:11.169Z",
       "relevanceScore": 4
     },
     {
@@ -2534,6 +2708,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T16:06:30.457Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "99433f6379c207d8c71fb3be",
+      "title": "Câmara aprova inclusão de novos dados no Relatório Socioeconômico da Mulher",
+      "summary": "A comissão aprovou a inclusão de novos dados no Relatório Anual Socioeconômico da Mulher, que segue em análise na Câmara dos Deputados. A medida visa aprimorar o monitoramento das condições de vida das mulheres no país.",
+      "repertoryTip": "Use para discutir políticas de gênero, desigualdade salarial e a importância de dados estatísticos para a formulação de políticas públicas femininas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Direitos da Mulher",
+        "Desigualdade de Gênero",
+        "Política Pública",
+        "Dados Socioeconômicos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331035-comissao-aprova-inclusao-de-novos-dados-no-relatorio-anual-socioeconomico-da-mulher",
+      "publishedAt": "2026-12-17T16:06:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 4
     },
     {
       "id": "8cd101147897b2906c99a8bd",
@@ -6051,201 +6254,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T20:06:38.233Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "819f997cdcb906d522f3c564",
-      "title": "UEL fortalece parcerias com universidades espanholas e mobilidade acadêmica",
-      "summary": "Comitiva da UEL realizou cinco visitas em três cidades da Espanha, com agendas voltadas à cooperação científica, formação de pesquisadores e mobilidade de estudantes de graduação e pós-graduação.",
-      "repertoryTip": "Use como exemplo de internacionalização do ensino superior e cooperação acadêmica entre Brasil e Europa.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Mobilidade Acadêmica",
-        "Cooperação Internacional"
-      ],
-      "subjects": [
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/16/missao-fortalece-parcerias-com-universidades-espanholas-e-abre-oportunidades-de-pesquisa-e-mobilidade-academica/",
-      "publishedAt": "2026-12-16T19:29:05.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:06:38.233Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "9f3f0636bda3e267cc6f430e",
-      "title": "São Paulo confirma segunda morte por mpox em 2026",
-      "summary": "A Secretaria estadual da Saúde de São Paulo confirmou a segunda morte por mpox em 2026. A vítima era um homem de 41 anos, morador de Mogi Guaçu, com doença autoimune preexistente e sem histórico de viagem ao exterior.",
-      "repertoryTip": "Cite como exemplo de desafios da vigilância epidemiológica e do SUS no controle de doenças emergentes e reemergentes no Brasil.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Mpox",
-        "Saúde Pública",
-        "Epidemiologia"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
-      "publishedAt": "2026-12-16T19:22:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:06:38.233Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "2bc3d219ba8f6a4975188634",
-      "title": "Câmara aprova regulamentação de negociação trabalhista e representação sindical no setor público",
-      "summary": "A Câmara aprovou texto que garante representação sindical e prevê licença remunerada para mandato em entidades sindicais no setor público. A medida regulamenta a negociação trabalhista para servidores públicos.",
-      "repertoryTip": "Cite como exemplo de relações de trabalho e organização sindical no setor público, relevante para redações sobre direitos trabalhistas e Estado Democrático de Direito.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Sindicalismo",
-        "Setor Público",
-        "Direitos Trabalhistas",
-        "Negociação Coletiva"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico",
-      "publishedAt": "2026-12-16T19:15:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T19:26:34.173Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f594b597d4085eaa1a5755ee",
-      "title": "Senado aprova projeto que restringe participação de menores em conteúdos remunerados na internet",
-      "summary": "A Comissão de Educação e Cultura do Senado aprovou projeto que exige autorização judicial para participação profissional de crianças e adolescentes em conteúdos digitais remunerados. O PL 4.594/2025 segue para análise na CCJ do Senado.",
-      "repertoryTip": "Use como exemplo de proteção à infância e adolescência no ambiente digital, vinculando ao Estatuto da Criança e do Adolescente e debates sobre trabalho infantil e exploração digital.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Direitos da Criança e do Adolescente",
-        "Trabalho Infantil",
-        "Conteúdo Digital",
-        "Proteção Social"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-restringe-participacao-de-menores-em-conteudos-remunerados-na-internet",
-      "publishedAt": "2026-12-16T19:13:18.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T19:26:34.173Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "c3812acd53325ee53b096b29",
-      "title": "Argentina de Milei entra em recessão técnica sem emprego",
-      "summary": "A Argentina entrou oficialmente em recessão técnica no segundo trimestre de 2026, conforme dados oficiais. A notícia analisa a transição de 'crescimento sem emprego' para 'recessão sem emprego' na economia do país.",
-      "repertoryTip": "Use como exemplo de crise econômica e políticas neoliberais na América Latina, conectando ao debate sobre desenvolvimento, emprego e desigualdade na redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Recessão Econômica",
-        "Argentina",
-        "Desemprego",
-        "Política Econômica"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo",
-      "publishedAt": "2026-12-16T19:10:41.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T19:26:34.173Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "dc1587153de45003bfdf717e",
-      "title": "Fiocruz publica Retrospectiva 2026",
-      "summary": "A Agência Fiocruz divulga retrospectiva anual de 2026 com destaques da produção científica e institucional ao longo do ano.",
-      "repertoryTip": "Utilize como referência de produção científica nacional e papel da Fiocruz na vigilância em saúde em redações sobre ciência, tecnologia e SUS.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Fiocruz",
-        "Ciência Brasileira",
-        "Saúde Pública",
-        "Retrospectiva 2026"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-50",
-      "publishedAt": "2026-12-16T19:08:47.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T05:06:26.593Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "e028bac72f938155e20122df",
-      "title": "Fiocruz publica Retrospectiva 2026",
-      "summary": "A Agência Fiocruz divulga a Retrospectiva 2026, reunindo os principais destaques de pesquisa científica e produção institucional da fundação ao longo do ano.",
-      "repertoryTip": "Utilize como exemplo de produção científica nacional e papel da Fiocruz na saúde pública brasileira, especialmente em epidemias e vacinas.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Fiocruz",
-        "Ciência Brasileira",
-        "Saúde Pública",
-        "Pesquisa"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-home",
-      "publishedAt": "2026-12-16T19:07:01.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T06:36:28.017Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 266,
+      "checkedAt": "2026-12-18T14:06:11.078Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 265,
       "checkedAt": "2026-12-18T13:36:07.924Z",
@@ -6416,16 +6436,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 246,
-      "checkedAt": "2026-12-18T04:06:18.954Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T13:36:07.924Z"
+  "updatedAt": "2026-12-18T14:06:11.078Z"
 }
