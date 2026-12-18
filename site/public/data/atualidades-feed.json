@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "ec670a0f1574df2347a43d86",
+      "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+      "summary": "O Ministério da Saúde entregou três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Cada frasco permite até cinco aplicações por via intradérmica, totalizando parte de um lote de 25 mil doses disponibilizadas ao Brasil.",
+      "repertoryTip": "Use como exemplo de políticas públicas de saúde, vigilância epidemiológica e enfrentamento de doenças emergentes no SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Vacinação",
+        "Mpox",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+      "publishedAt": "2026-12-18T23:42:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T23:51:31.361Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e4eacb4716be5f5ddde75e54",
       "title": "AGU processa Meta e TikTok por lucros com anúncios de bets",
       "summary": "A Advocacia-Geral da União (AGU) moveu ação civil pública contra Meta e TikTok por veiculação de anúncios pagos de sites de bets após proibição da atividade. A ação argumenta que as empresas lucraram com propaganda de setor banido por lei, configurando enriquecimento sem causa à custa da coletividade.",
@@ -196,6 +223,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T22:21:52.054Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "90eb7afc2b232eaca4bd7d0e",
+      "title": "MMA e Jardim Botânico lançam catálogo digital com quase 190 mil espécies brasileiras",
+      "summary": "O Ministério do Meio Ambiente e o Jardim Botânico lançaram um catálogo digital com quase 190 mil espécies brasileiras, incluindo diagnóstico de espécies ameaçadas na Caatinga, Pampa e Pantanal, além de plataforma para conservação da flora.",
+      "repertoryTip": "Cite em redações sobre biodiversidade, biomas brasileiros, conservação ambiental e políticas públicas para o meio ambiente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Biomas",
+        "Conservação",
+        "Flora Brasileira"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/mma-e-jardim-botanico-lancam-catalogo-digital-com-quase-190-mil-especies-brasileiras/",
+      "publishedAt": "2026-12-18T21:32:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T23:51:31.361Z",
+      "relevanceScore": 5
     },
     {
       "id": "a0322066d738a4f688840593",
@@ -2074,6 +2129,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "0cd28030e9468f86fe6ebc3d",
+      "title": "Cecília Meireles: a poeta que não aceitou ser chamada de poetisa",
+      "summary": "Uma das maiores escritoras brasileiras, Cecília Meireles rejeitava o termo 'poetisa', que considerava depreciativo. O texto explica sua trajetória e o motivo da rejeição ao termo.",
+      "repertoryTip": "Use como referência cultural e histórica sobre literatura brasileira, feminismo e linguagem de gênero em redações de Humanas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Literatura Brasileira",
+        "Feminismo",
+        "Linguagem de Gênero",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "Literatura",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ckx2qzw4eg7zo",
+      "publishedAt": "2026-12-18T12:19:52.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T23:51:31.361Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "9f3722ece710a3a2eba037c0",
       "title": "Alemanha obriga serviços de streaming a investir em produções locais",
       "summary": "Plataformas como Netflix, Disney+ e Amazon Prime Video serão obrigadas a investir 8% de suas receitas anuais na Alemanha em produções cinematográficas e televisivas locais.",
@@ -2215,6 +2298,35 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T23:22:03.886Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "a5b3f753602284bd48e15c7b",
+      "title": "ONU diz que migração bem gerida é força para o bem no Dia Internacional do Migrante",
+      "summary": "São 168 milhões de trabalhadores vivendo fora de seus países de origem, movimento que impulsiona o desenvolvimento. Para o secretário-geral, a migração traz prosperidade e faz parte de um mundo interconectado; as remessas impactam 1 bilhão de pessoas.",
+      "repertoryTip": "Cite em redações sobre migrações internacionais, geopolítica, direitos humanos e desenvolvimento econômico global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "ONU",
+        "Remessas",
+        "Desenvolvimento"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T23:51:31.361Z",
+      "relevanceScore": 4
     },
     {
       "id": "4f36bbaedf601110b8b370b1",
@@ -6107,124 +6219,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T10:06:25.162Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "6af36affcbc33d6790ee2f69",
-      "title": "Faculdades de medicina adotam medidas emergenciais após Enamed 2026",
-      "summary": "Após um terço dos cursos de medicina ter desempenho insatisfatório no Enamed 2025, faculdades recorreram a preparatórios pagos e simulados para melhorar notas. Dos 104 cursos na 'zona de punição', 62 conseguiram subir de conceito.",
-      "repertoryTip": "Use para debater a qualidade do ensino superior no Brasil, a avaliação de cursos profissionalizantes e a responsabilidade das instituições de formação médica.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Enamed",
-        "Avaliação da Educação",
-        "Curso de Medicina"
-      ],
-      "subjects": [
-        "Redação",
-        "Biologia",
-        "Sociologia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/17/estragegias-cursos-de-medicina-tentaram-sair-do-buraco-no-enamed.ghtml",
-      "publishedAt": "2026-12-17T07:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T18:37:01.654Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "8ca13c8cced65ba2776e489c",
-      "title": "IBGE divulga mapa da Mata Atlântica com detalhamento 20 vezes maior",
-      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulga, em parceria com o Ministério do Meio Ambiente, um novo mapa da Lei da Mata Atlântica com detalhamento 20 vezes maior, incluindo ecossistemas associados como mangues.",
-      "repertoryTip": "Use como dado concreto de política ambiental e monitoramento de biomas, reforçando argumentos sobre conservação, desenvolvimento sustentável e uso de tecnologia geoespacial na gestão pública.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Mata Atlântica",
-        "Conservação Ambiental",
-        "IBGE",
-        "Mapeamento"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49115-lei-da-mata-atlantica-ganha-mapa-com-detalhamento-20-vezes-maior.html",
-      "publishedAt": "2026-12-17T07:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T21:36:35.783Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "32f776f17e00dc8906adec33",
-      "title": "Câmara aprova texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
-      "summary": "Deputados aprovaram o texto-base do PL 3024/26, que cria regras para a representação digital de direitos ligados a imóveis, alterando a Lei de Registros Públicos (Lei 6.015/73). O projeto é de autoria do deputado Leur Lomanto Júnior.",
-      "repertoryTip": "Cite em Redação ou Sociologia para tratar de digitalização de serviços públicos, segurança jurídica, acesso à moradia e modernização do registro imobiliário no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Registro Imobiliário",
-        "Digitalização",
-        "Direito à Moradia",
-        "Legislação"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
-      "publishedAt": "2026-12-17T05:33:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T06:36:28.017Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "4fdb44366c4b50b53755ec2e",
-      "title": "Câmara aprova projeto que cria a Política Nacional de Tecnologia Social",
-      "summary": "A Câmara dos Deputados aprovou proposta que cria a Política Nacional de Tecnologia Social. O texto será enviado ao Senado.",
-      "repertoryTip": "Aplique em redações sobre inclusão digital, inovação social e redução de desigualdades, citando o papel do Estado no fomento a tecnologias voltadas à população vulnerável.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Tecnologia Social",
-        "Inclusão Digital",
-        "Política Pública",
-        "Câmara dos Deputados"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330863-camara-aprova-projeto-que-cria-a-politica-nacional-de-tecnologia-social",
-      "publishedAt": "2026-12-17T04:52:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T05:06:26.593Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 285,
+      "checkedAt": "2026-12-18T23:51:08.847Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 284,
       "checkedAt": "2026-12-18T23:21:31.977Z",
@@ -6395,16 +6401,7 @@
       "itemsAdded": 10,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 265,
-      "checkedAt": "2026-12-18T13:36:07.924Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T23:21:31.977Z"
+  "updatedAt": "2026-12-18T23:51:08.847Z"
 }
