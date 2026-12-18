@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "766a753f8271d09cc934f5ff",
+      "title": "Cinco estados avançam na implementação do Código Florestal, afirma estudo",
+      "summary": "Estudo da CPI/PUC-Rio indica que processos de automação impulsionaram progressos na implementação do Código Florestal em cinco estados. Desafios incluem ampliar a regularização de passivos ambientais de propriedades cadastradas no CAR.",
+      "repertoryTip": "Aplique em textos sobre política ambiental brasileira, regularização fundiária, Código Florestal e desafios da gestão de passivos ambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Código Florestal",
+        "Regularização Ambiental",
+        "CAR",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/cinco-estados-avancam-na-implementacao-do-codigo-florestal-afirma-estudo/",
+      "publishedAt": "2026-12-18T10:11:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T10:36:28.852Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "52d73627cd4fbf0ede7a1156",
+      "title": "Retrocesso dos EUA no controle do sarampo e desafios para o Brasil",
+      "summary": "Artigo do The Conversation Brasil alerta para a necessidade de vigilância epidemiológica atenta e sensível no Brasil para detectar precocemente casos suspeitos de sarampo. Destaca a importância da mobilização social para manter elevada a cobertura vacinal.",
+      "repertoryTip": "Cite em redações sobre saúde pública, SUS, vacinação, epidemiologia e ameaças de retorno de doenças imunopreveníveis.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Sarampo",
+        "Vacinação",
+        "Vigilância Epidemiológica",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-retrocesso-dos-estados-unidos-no-controle-do-sarampo-e-os-desafios-para-o-brasil-298532",
+      "publishedAt": "2026-12-18T10:06:22.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T10:36:28.852Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "99bbceebfc47febb744b84f1",
       "title": "Tabata Amaral questiona salários de desembargadores e indicação ao STF",
       "summary": "Deputada Tabata Amaral critica salários de R$ 500 mil de desembargadores e discute indicação de mulheres ao STF, além de sua possível candidatura à prefeitura de São Paulo em 2028.",
@@ -6178,64 +6233,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T17:51:49.029Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "9e0c37951fe6f85743e757a2",
-      "title": "Secretário-geral da ONU cita Tancredo Neves em despedida do cargo",
-      "summary": "António Guterres citou o político brasileiro Tancredo Neves (1910-1985) em seu último encontro com jornalistas na ONU, em 14 de dezembro de 2026.",
-      "repertoryTip": "Referência histórica sobre redemocratização do Brasil e liderança internacional, útil para redações sobre democracia e memória política.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Tancredo Neves",
-        "Diretas Já",
-        "ONU"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/16/secretario-geral-da-onu-cita-tancredo-neves-em-ultimo-encontro-com-jornalistas-paciencia-paciencia-paciencia.ghtml",
-      "publishedAt": "2026-12-16T17:23:38.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T17:51:49.029Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "c81dddf5ea74c5113017360f",
-      "title": "Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026",
-      "summary": "Recém-formados em medicina que ingressaram por ações afirmativas ou receberam bolsas do ProUni superaram a média nacional no Enamed 2026. O balanço foi divulgado pelo MEC e Inep nesta quarta-feira (16).",
-      "repertoryTip": "Cite como exemplo de efetividade das políticas de ações afirmativas e inclusão no ensino superior brasileiro, reforçando argumentos sobre democratização do acesso à educação e meritocracia substantiva.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "ProUni",
-        "Ações Afirmativas",
-        "Enamed",
-        "Ensino Médico"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Educação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsistas-do-prouni-e-cotistas-lideram-desempenho-no-enamed-2026",
-      "publishedAt": "2026-12-16T17:03:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T17:21:36.552Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 259,
+      "checkedAt": "2026-12-18T10:36:13.619Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 258,
       "checkedAt": "2026-12-18T10:06:15.231Z",
@@ -6406,16 +6415,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 239,
-      "checkedAt": "2026-12-18T00:36:13.609Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T10:06:15.231Z"
+  "updatedAt": "2026-12-18T10:36:13.619Z"
 }
