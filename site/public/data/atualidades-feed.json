@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "6183288d4348c12886398b5a",
+      "title": "Senado e Câmara convocam sessões conjuntas para segunda-feira",
+      "summary": "O presidente do Senado, Davi Alcolumbre, anunciou sessão do Senado para segunda-feira (21) e acordo com a Câmara dos Deputados para sessão no mesmo dia. A pauta inclui votações pendentes, como o marco legal da inteligência artificial.",
+      "repertoryTip": "Cite para ilustrar o funcionamento do Poder Legislativo brasileiro e o processo de tramitação de leis em redações sobre tecnologia, democracia e Estado.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Poder Legislativo",
+        "Democracia",
+        "Inteligência Artificial",
+        "Legislação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/davi-anuncia-sessoes-no-senado-e-na-camara-para-segunda-feira",
+      "publishedAt": "2026-12-18T00:34:05.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T00:36:38.091Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "df190cc2ca85c4f920d5bf90",
+      "title": "Mortes de bebês por vírus sincicial caem 38% entre 2025 e 2026",
+      "summary": "O Ministério da Saúde registrou queda de 38,6% nas mortes de bebês menores de seis meses pelo vírus sincicial respiratório (VSR) entre 2025 e 2026, passando de 184 para 113 óbitos no SUS. Os casos graves também diminuíram 44,2%, de 21.068 para 11.766 no mesmo período.",
+      "repertoryTip": "Cite como exemplo de política pública de saúde eficaz e impacto da vacinação/prevenção no SUS para discutir direito à vida e redução da mortalidade infantil na Redação ENEM.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Mortalidade Infantil",
+        "SUS",
+        "Vírus Sincicial Respiratório"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+      "publishedAt": "2026-12-18T00:15:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T00:36:38.091Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2ce5c1586b65f7364f79584c",
+      "title": "Câmara pode votar projeto que regulamenta inteligência artificial na segunda-feira",
+      "summary": "O Projeto de Lei 2338/23, que estabelece o marco legal da inteligência artificial no Brasil, deve ser votado na Câmara dos Deputados na próxima segunda-feira (21). A votação foi adiada pela Mesa do Congresso Nacional.",
+      "repertoryTip": "Use como exemplo de regulação tecnológica e desafios éticos da IA para discutir autonomia humana, privacidade e papel do Estado na Redação ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Marco Legal",
+        "Regulação",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial",
+      "publishedAt": "2026-12-18T00:15:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T00:36:38.091Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "fb29d4f7458233942ba0d800",
       "title": "Congresso derruba 17 vetos presidenciais e restabelece medidas",
       "summary": "O Congresso Nacional manteve 23 vetos e derrubou 17 vetos presidenciais, sendo seis integrais. Os textos restabelecidos seguem para promulgação e o Orçamento de 2027 também está em pauta.",
@@ -6141,90 +6226,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T13:51:38.319Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "f6744e53ee7ac30bda01690a",
-      "title": "Chamada pública de bioeconomia contempla três projetos da UEL",
-      "summary": "Propostas da UEL envolvem pesquisas em nanotecnologia, biodiversidade e desenvolvimento de bioinsumos contempladas por chamada pública de bioeconomia.",
-      "repertoryTip": "Use como exemplo de pesquisa aplicada à bioeconomia, biodiversidade e inovação tecnológica em redações sobre desenvolvimento sustentável e ciência.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "ambiental"
-      ],
-      "topics": [
-        "Bioeconomia",
-        "Biodiversidade",
-        "UEL"
-      ],
-      "subjects": [
-        "Biologia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/16/chamada-publica-fundacao-araucaria-voltada-bioeconomia-contempla-tres-projetos-da-uel/",
-      "publishedAt": "2026-12-16T13:13:53.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T13:21:40.691Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ff19f58e0beba44a49008062",
-      "title": "Governo sanciona lei que cria imposto para big techs",
-      "summary": "O governo federal sancionou, sem vetos, a Lei nº 15.588, que institui a Cide-Digital, tributação sobre grandes plataformas digitais. A legislação amplia a contribuição do setor financeiro e estabelece novas regras para tributação de aplicações financeiras.",
-      "repertoryTip": "Cite como exemplo de regulação estatal da economia digital e tributação de grandes corporações tecnológicas em redações sobre tecnologia, mercado e papel do Estado.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Tributação",
-        "Big Techs",
-        "Economia Digital"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
-      "publishedAt": "2026-12-16T13:09:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T13:21:40.691Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "4376747edc14a7d0545bfcaf",
-      "title": "MP do Desenrola estabelece multas por aumento abusivo de combustíveis",
-      "summary": "A medida provisória prevê multas de até R$ 500 milhões por aumento abusivo de preços de combustíveis e recusa injustificada de fornecimento.",
-      "repertoryTip": "Use como exemplo de intervenção estatal na regulação de preços e proteção do consumidor em redações sobre economia e política pública.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Combustíveis",
-        "Desenrola",
-        "Defesa do Consumidor"
-      ],
-      "subjects": [
-        "Economia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330158-mp-do-desenrola-estabelece-multas-de-ate-r-500-milhoes-por-aumento-abusivo-de-precos-de-combustiveis",
-      "publishedAt": "2026-12-16T13:05:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T13:21:40.691Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 239,
+      "checkedAt": "2026-12-18T00:36:13.609Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 238,
       "checkedAt": "2026-12-18T00:06:28.748Z",
@@ -6395,16 +6408,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 220,
-      "checkedAt": "2026-12-17T15:06:09.797Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T00:06:28.748Z"
+  "updatedAt": "2026-12-18T00:36:13.609Z"
 }
