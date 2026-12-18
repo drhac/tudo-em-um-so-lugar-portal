@@ -143,6 +143,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "aa8bc6f7d1eb9aa649b0b8d4",
+      "title": "Congresso cria comissão permanente sobre dados, IA e segurança cibernética",
+      "summary": "O Congresso Nacional aprovou a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). A comissão elaborará e analisará propostas, fiscalizará políticas públicas e acompanhará avanços tecnológicos nessas áreas.",
+      "repertoryTip": "Use como exemplo de regulação estatal e governança tecnológica em redações sobre inteligência artificial, privacidade e soberania digital.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Proteção de Dados",
+        "Segurança Cibernética"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial",
+      "publishedAt": "2026-12-18T02:05:10.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T05:36:33.772Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9fbe268af1031a5578847c4a",
       "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
       "summary": "O Congresso Nacional aprovou o Projeto de Lei Orçamentária Anual (PLOA) de 2027 em sessão conjunta. A proposta prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo em R$ 1.743.",
@@ -6205,37 +6232,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T16:51:22.293Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "33b213c7642138f80df74489",
-      "title": "Seminário busca aperfeiçoar estratégia da saúde fluvial na Amazônia",
-      "summary": "Seminário discutiu estratégias para melhorar a atenção à saúde em comunidades ribeirinhas da Amazônia, abordando desafios de acesso e atendimento em regiões de difícil locomoção.",
-      "repertoryTip": "Aplique em redações sobre desigualdade regional, acesso ao SUS e desafios da saúde pública em territórios amazônicos e populações tradicionais.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "ambiental"
-      ],
-      "topics": [
-        "Saúde Fluvial",
-        "Amazônia",
-        "Acesso à Saúde"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Sociologia"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/seminario-busca-aperfeicoar-estrategia-da-saude-fluvial-na-amazonia",
-      "publishedAt": "2026-12-16T15:14:16.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T23:36:39.065Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 249,
+      "checkedAt": "2026-12-18T05:36:12.425Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 248,
       "checkedAt": "2026-12-18T05:06:11.755Z",
@@ -6406,16 +6414,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 230,
-      "checkedAt": "2026-12-17T20:06:08.820Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T05:06:11.755Z"
+  "updatedAt": "2026-12-18T05:36:12.425Z"
 }
