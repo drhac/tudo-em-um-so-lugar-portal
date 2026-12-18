@@ -28,6 +28,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "03c834d7484b0a86c2d0d68b",
+      "title": "Congresso derruba 17 vetos e restabelece reajustes de servidores",
+      "summary": "O Congresso Nacional manteve 23 e derrubou 17 vetos presidenciais, dos quais seis foram integrais. Os textos restabelecidos seguem para promulgação, e os parlamentares devem votar o Orçamento de 2027.",
+      "repertoryTip": "Cite como exemplo do processo legislativo, separação de poderes e orçamento público em redações sobre gestão pública e política brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Congresso Nacional",
+        "Veto Presidencial",
+        "Orçamento Público",
+        "Servidores Públicos"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-17-vetos-e-restabelece-reajustes-de-servidores",
+      "publishedAt": "2026-12-17T23:31:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T00:06:48.278Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f167d738b75db7365ab6aef0",
       "title": "Congresso derruba vetos e aumenta investimentos em transporte público",
       "summary": "O Congresso Nacional derrubou vetos presidenciais ao marco legal do transporte público, permitindo isenção de pedágio para empresas e vinculação de tributos sobre combustíveis a investimentos em áreas urbanas.",
@@ -6194,36 +6222,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T13:21:40.691Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "614709843c8cac08d6d447de",
-      "title": "Estudo da USP mostra perda de gene reduz virulência de bactéria",
-      "summary": "Pesquisa da USP mostra que alterar o gene phoU em Pseudomonas aeruginosa, bactéria associada a infecções hospitalares, enfraquece o microrganismo e eleva sua sensibilidade a antibióticos. O estudo abre pistas para saúde e limpeza de efluentes.",
-      "repertoryTip": "Cite como exemplo de pesquisa científica brasileira aplicada ao combate de infecções hospitalares e resistência a antibióticos, relevante para redações sobre ciência e saúde.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Resistência a Antibióticos",
-        "Pesquisa Científica",
-        "Infecções Hospitalares"
-      ],
-      "subjects": [
-        "Biologia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/ciencias/perda-de-gene-em-bacteria-reduz-virulencia-e-eleva-sensibilidade-a-antibioticos/",
-      "publishedAt": "2026-12-16T13:03:39.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T14:21:32.006Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 238,
+      "checkedAt": "2026-12-18T00:06:28.748Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 237,
       "checkedAt": "2026-12-17T23:36:14.384Z",
@@ -6394,16 +6404,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 219,
-      "checkedAt": "2026-12-17T14:36:17.018Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-17T23:36:14.384Z"
+  "updatedAt": "2026-12-18T00:06:28.748Z"
 }
