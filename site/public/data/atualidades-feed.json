@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "c4efca7f72fcc98cef7b4c24",
+      "title": "Contas externas do Brasil registram déficit de US$ 4,4 bilhões em novembro",
+      "summary": "As contas externas brasileiras tiveram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões do mesmo mês de 2025, segundo o Banco Central. Exportações cresceram 24,3% e importações 21,7%, gerando superávit comercial de US$ 6,9 bilhões.",
+      "repertoryTip": "Cite como exemplo de conjuntura econômica e balanço de pagamentos em redações sobre desenvolvimento nacional, inserção do Brasil na economia global e desafios fiscais.",
+      "axis": "geografico",
+      "secondaryAxes": [],
+      "topics": [
+        "Economia",
+        "Comércio Exterior",
+        "Balanço de Pagamentos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+      "publishedAt": "2026-12-18T13:27:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T13:36:35.960Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d1204ec7cda36b08c71ffdad",
+      "title": "Incubadas da UEL têm êxito em saúde mental e biotecnologia",
+      "summary": "Empresas incubadas na Aintec/UEL se destacam nas áreas de saúde mental e biotecnologia, com foco em resultados e inovação. A incubação universitária apoia o desenvolvimento de startups com impacto social e tecnológico.",
+      "repertoryTip": "Aplique em redações sobre empreendedorismo universitário, ciência aplicada e o papel das universidades públicas no desenvolvimento tecnológico e social.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Universidade Pública",
+        "Biotecnologia",
+        "Saúde Mental",
+        "Inovação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/18/com-trajetorias-incubadas-exito-areas-saude-mental-biotecnologia/",
+      "publishedAt": "2026-12-18T13:11:21.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T13:36:35.960Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8ca1c4281e6e67c492a0e7d5",
       "title": "Pelo menos quatro milhões de mulheres sofreram a primeira violência sexual até os 9 anos de idade",
       "summary": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual antes de completarem 14 anos de idade no Brasil. Os dados do IBGE revelam que parte significativa dessas vítimas teve o primeiro abuso ainda na infância, até os 9 anos.",
@@ -56,6 +109,35 @@
       "publishedAt": "2026-12-18T13:00:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T13:06:46.804Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b7eacf0d312da57f87b0ae94",
+      "title": "Jovens e pessoas sem religião ganham espaço, aponta PNDS do IBGE",
+      "summary": "A Pesquisa Nacional de Demografia e Saúde mostra que o catolicismo, embora ainda majoritário, representa menos da metade da população em faixas etárias específicas. Jovens e pessoas sem religião aumentam sua presença na composição religiosa do país.",
+      "repertoryTip": "Use para discutir laicidade do Estado, pluralismo religioso e transformações demográficas e culturais da sociedade brasileira contemporânea.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Religião",
+        "Demografia",
+        "Juventude",
+        "Laicidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49129-jovens-e-pessoas-sem-religiao-ganham-espaco-aponta-pesquisa-nacional-de-demografia-e-saude.html",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T13:36:35.960Z",
       "relevanceScore": 4
     },
     {
@@ -144,6 +226,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T12:36:48.042Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "b7b51a133cdde589edc1bdf7",
+      "title": "Projeto prevê teleperícia médica permanente do INSS em todo o País",
+      "summary": "Proposta na Câmara quer instituir a teleperícia médica permanente do INSS para reduzir o tempo de espera e os custos de deslocamento da população. O atendimento remoto busca agilizar perícias previdenciárias.",
+      "repertoryTip": "Use para debater digitalização de serviços públicos, acesso à previdência social e desigualdades regionais no atendimento do SUS e INSS.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "INSS",
+        "Telemedicina",
+        "Direitos Previdenciários",
+        "Acesso à Saúde"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1309872-projeto-preve-telepericia-medica-permanente-do-inss-em-todo-o-pais",
+      "publishedAt": "2026-12-18T12:19:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T13:36:35.960Z",
+      "relevanceScore": 4
     },
     {
       "id": "4f36bbaedf601110b8b370b1",
@@ -6133,120 +6243,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T06:36:28.017Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "7e14d023908bbe02db4d7b5a",
-      "title": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
-      "summary": "A Câmara dos Deputados aprovou o PL 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica regras sobre aprendizagem profissional para adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O projeto segue agora para sanção presidencial.",
-      "repertoryTip": "Cite como exemplo de política pública de inclusão social e proteção ao trabalho juvenil, vinculando ao debate sobre direitos trabalhistas e combate ao trabalho infantil na Redação ENEM.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Estatuto do Aprendiz",
-        "Trabalho Infantil",
-        "Direitos Trabalhistas",
-        "Inclusão Social"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
-      "publishedAt": "2026-12-16T19:07:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T19:26:34.173Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "596b26a48a2df778e91e4e79",
-      "title": "Retrospectiva 2026 da Fiocruz reúne 50 destaques da pesquisa científica",
-      "summary": "A Agência Fiocruz publica retrospectiva anual com mais de 50 destaques da pesquisa científica ao longo de 2026, abrangendo diferentes áreas da saúde pública e biomédicas no Brasil.",
-      "repertoryTip": "Use como repertório sobre o papel da ciência brasileira e instituições de pesquisa no enfrentamento de desafios sanitários, citando a Fiocruz como referência nacional em saúde pública.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Fiocruz",
-        "Pesquisa Científica",
-        "Saúde Pública",
-        "Retrospectiva 2026"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/retrospectiva-2026-confira-mais-50-destaques-pelos-meses-do-ano",
-      "publishedAt": "2026-12-16T19:04:51.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T16:36:37.817Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "6010f95e4fcc351987e7d71c",
-      "title": "Fiocruz divulga Retrospectiva 2026 de pesquisas e ações",
-      "summary": "A Agência Fiocruz publicou a Retrospectiva 2026, reunindo os principais destaques de pesquisas científicas e ações de saúde pública ao longo do ano. O material sintetiza avanços institucionais em ciência e tecnologia em saúde.",
-      "repertoryTip": "Cite como fonte de dados sobre pesquisa científica brasileira e o papel da Fiocruz no SUS, útil para redações sobre ciência, tecnologia e saúde pública.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Pesquisa Científica",
-        "Saúde Pública",
-        "Fiocruz"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/especial/retrospectiva-2026",
-      "publishedAt": "2026-12-16T19:02:50.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T20:36:44.024Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "01e11d4e203c86ec763833d8",
-      "title": "Aos 70, artista Lygia Eluf celebra trajetória em diálogo com ex-alunos",
-      "summary": "Exposição reúne obras inéditas da professora Lygia Eluf, que marcou a história do Instituto de Artes da Unicamp, em diálogo com desenhos-respostas criados por egressos.",
-      "repertoryTip": "Use como exemplo de educação artística e transmissão de conhecimento entre gerações em redações sobre cultura e formação escolar.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Educação Artística",
-        "Unicamp",
-        "Patrimônio Cultural",
-        "Arte"
-      ],
-      "subjects": [
-        "Arte",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da Unicamp",
-      "sourceDomain": "jornal.unicamp.br",
-      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/16/aos-70-artista-lygia-eluf-celebra-trajetoria-em-dialogo-com-ex-alunos/",
-      "publishedAt": "2026-12-16T19:02:16.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T21:06:29.689Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 265,
+      "checkedAt": "2026-12-18T13:36:07.924Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 264,
       "checkedAt": "2026-12-18T13:06:15.917Z",
@@ -6417,16 +6425,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 245,
-      "checkedAt": "2026-12-18T03:36:12.415Z",
-      "sourcesChecked": 29,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T13:06:15.917Z"
+  "updatedAt": "2026-12-18T13:36:07.924Z"
 }
