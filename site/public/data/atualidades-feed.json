@@ -115,6 +115,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "eefedb4aaac75ea59fda2d99",
+      "title": "Congresso torna permanente comissão de combate à violência contra a mulher",
+      "summary": "O Congresso Nacional aprovou a continuidade dos trabalhos da Comissão Permanente Mista de Combate à Violência contra a Mulher (CMCVM), que encerraria atividades em janeiro de 2027. O projeto de resolução segue para promulgação.",
+      "repertoryTip": "Cite em redações sobre violência de gênero, institucionalização de políticas de proteção à mulher e avanços legislativos em direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Violência contra a Mulher",
+        "Direitos Humanos",
+        "Legislação",
+        "Congresso Nacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-torna-permanente-comissao-de-combate-a-violencia-contra-a-mulher",
+      "publishedAt": "2026-12-18T02:08:21.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T05:06:33.794Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9fbe268af1031a5578847c4a",
       "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
       "summary": "O Congresso Nacional aprovou o Projeto de Lei Orçamentária Anual (PLOA) de 2027 em sessão conjunta. A proposta prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo em R$ 1.743.",
@@ -6205,36 +6233,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T23:36:39.065Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "f022002649ede9e7e4d0b168",
-      "title": "Rede Fio-Câncer aponta desafios para aproximar pesquisa da assistência em oncologia",
-      "summary": "A Rede Fio-Câncer, da Fiocruz, identificou desafios para integrar a pesquisa científica à assistência em oncologia no Brasil. O estudo busca melhorar o fluxo entre produção de conhecimento e atendimento aos pacientes.",
-      "repertoryTip": "Use como exemplo de desafios da saúde pública brasileira e da importância da integração entre pesquisa e SUS na Redação de UFPR, UEL ou UEM.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Oncologia",
-        "Pesquisa Científica",
-        "SUS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/rede-fio-cancer-aponta-desafios-para-aproximar-pesquisa-da-assistencia-em-oncologia",
-      "publishedAt": "2026-12-16T14:56:05.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-18T04:06:44.980Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 248,
+      "checkedAt": "2026-12-18T05:06:11.755Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 247,
       "checkedAt": "2026-12-18T04:36:13.576Z",
@@ -6405,16 +6415,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 229,
-      "checkedAt": "2026-12-17T19:36:08.960Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 11,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T04:36:13.576Z"
+  "updatedAt": "2026-12-18T05:06:11.755Z"
 }
