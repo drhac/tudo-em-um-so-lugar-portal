@@ -30,6 +30,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "00e995124af7d85e69f2bd2e",
+      "title": "Explosão de mina na Índia chega a 42 mortos",
+      "summary": "Número de mortos em explosão em mina subterrânea de carvão no leste da Índia subiu para 42. Equipes de resgate enfrentam gases tóxicos e possibilidade de incêndio após seis dias.",
+      "repertoryTip": "Cite para discutir condições de trabalho, mineração, segurança do trabalhador e impactos socioambientais da extração de carvão na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mineração",
+        "Acidentes de Trabalho",
+        "Índia",
+        "Carvão"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/18/mortos-em-explosao-de-mina-na-india-familias-de-desaparecidos-perdem-esperanca.ghtml",
+      "publishedAt": "2026-12-18T06:39:10.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T09:06:29.907Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "152987d1e04495a5fae87fb3",
       "title": "Reino Unido debate fim da Câmara dos Lordes e criação de Senado eleito",
       "summary": "O primeiro-ministro britânico anunciou plano para extinguir a Câmara dos Lordes, uma das instituições políticas mais antigas do Reino Unido, substituindo-a por Senado eleito pelo voto popular.",
@@ -1391,6 +1419,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "07ec541f0a366077d878a84e",
+      "title": "ONU enfrenta impasse inédito na escolha do novo secretário-geral",
+      "summary": "A poucos dias do fim do mandato de António Guterres, a ONU enfrenta impasse na escolha de seu próximo líder. Disputa entre potências com direito a veto ameaça deixar organização sem comando.",
+      "repertoryTip": "Cite para discutir geopolítica global, multipolaridade e o papel das organizações internacionais na redação de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "ONU",
+        "Geopolítica",
+        "Relações Internacionais",
+        "Multipolaridade"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/quem-ser%C3%A1-o-novo-secret%C3%A1rio-geral-da-onu/a-80259263?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-17T19:01:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T09:06:29.907Z",
+      "relevanceScore": 5
     },
     {
       "id": "ddea90074fea463038829e34",
@@ -6177,65 +6233,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T17:21:36.552Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "87da958936a32d92c44156ef",
-      "title": "Cacique Raoni alerta sobre desmatamento e futuro do planeta",
-      "summary": "Líder indígena enfatiza que o fim das florestas levaria ao desaparecimento dos seres humanos, defendendo a proteção da casa comum, o planeta.",
-      "repertoryTip": "Repertório poderoso para redações ambientais sobre povos originários, crise climática e responsabilidade coletiva com a natureza.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Desmatamento",
-        "Crise Climática"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/cacique-raoni-aquele-que-viu-o-futuro-antes-de-todos-299248",
-      "publishedAt": "2026-12-16T17:02:21.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T17:51:49.029Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "3efa2cd010c894e2be1e6316",
-      "title": "IBGE lança plataforma interativa com dados de ruas, iluminação e arborização",
-      "summary": "O IBGE disponibilizou a Plataforma Geográfica Interativa (PGI), que permite consultar detalhes urbanísticos de trechos de ruas, bairros e cidades do Brasil. A ferramenta usa dados da Pesquisa Urbanística do Entorno dos Domicílios, divulgada em 2025, com base no Censo 2022.",
-      "repertoryTip": "Cite como exemplo de uso de dados do Censo e ferramentas de geotecnologia para planejamento urbano e políticas públicas de infraestrutura nas cidades.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Censo 2022",
-        "Planejamento Urbano",
-        "Arborização",
-        "IBGE"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ibge-mostra-como-estao-ruas-iluminacao-e-arborizacao-no-seu-bairro",
-      "publishedAt": "2026-12-16T16:09:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T16:21:38.873Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 256,
+      "checkedAt": "2026-12-18T09:06:05.895Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 255,
       "checkedAt": "2026-12-18T08:36:32.047Z",
@@ -6406,16 +6415,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 236,
-      "checkedAt": "2026-12-17T23:06:24.860Z",
-      "sourcesChecked": 31,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T08:36:32.047Z"
+  "updatedAt": "2026-12-18T09:06:05.895Z"
 }
