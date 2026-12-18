@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "0b0db5f5721a7783fd5a1d76",
+      "title": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+      "summary": "Proposta aprovada na Câmara reconhece direitos previdenciários a mulheres da pesca artesanal e segue para análise no Senado. A medida amplia a proteção social a trabalhadoras do setor pesqueiro.",
+      "repertoryTip": "Aplique em redações sobre inclusão social, direitos trabalhistas e valorização de categorias informais ou tradicionalmente invisibilizadas no mercado de trabalho.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Previdenciários",
+        "Pesca Artesanal",
+        "Mulheres Trabalhadoras",
+        "Inclusão Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
+      "publishedAt": "2026-12-18T18:30:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:36:38.609Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7637a5dc529f9a2f6a855df4",
+      "title": "Fiocruz e Censipam discutem parceria para dados de clima e ambiente na Amazônia",
+      "summary": "Fiocruz e Censipam Regional Manaus iniciaram tratativas para formalizar parceria de compartilhamento de dados sobre clima e ambiente na Amazônia. O objetivo é criar um painel integrado com informações de saúde e dados ambientais da região.",
+      "repertoryTip": "Use como exemplo de articulação entre ciência, saúde pública e proteção ambiental na Amazônia, relevante para redações sobre desenvolvimento sustentável e políticas públicas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Mudanças Climáticas",
+        "Saúde Pública",
+        "Dados Ambientais"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-e-censipam-regional-manaus-discutem-parceria-no-fornecimento-de-dados-sobre-clima-e",
+      "publishedAt": "2026-12-18T18:22:30.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:36:38.609Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "07d4141fe009173c9a7ca3c3",
+      "title": "Câmara aprova projeto que regulamenta profissão de brigadista florestal",
+      "summary": "Projeto aprovado na Câmara garante equipamentos de proteção individual e direitos trabalhistas a brigadistas florestais. O texto segue para análise no Senado Federal e busca profissionalizar a atuação na prevenção e combate a incêndios.",
+      "repertoryTip": "Use em redações sobre políticas ambientais, prevenção a queimadas e valorização de trabalhadores essenciais à preservação de biomas brasileiros.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Brigadistas Florestais",
+        "Prevenção a Incêndios",
+        "Direitos Trabalhistas",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/camara-aprova-projeto-que-regulamenta-profissao-de-brigadista-florestal/",
+      "publishedAt": "2026-12-18T18:14:37.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:36:38.609Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3ba40a09f65ab247ebdcead3",
       "title": "Nead abre inscrições para curso de português como língua adicional",
       "summary": "O Nead da UEM oferta 100 vagas para curso de português como língua adicional, voltado a estudantes internacionais, migrantes, refugiados e comunidade externa.",
@@ -137,6 +222,60 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T18:06:42.748Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "3f68547ca7d0763c169a9ed2",
+      "title": "Viralume fortalece comunicação pública da ciência e amplia parcerias",
+      "summary": "Laboratório da UFPR trabalha em parceria com seis instituições e desenvolve estratégias de comunicação para divulgação científica. A iniciativa amplia o alcance da ciência para a sociedade por meio de parcerias institucionais.",
+      "repertoryTip": "Use como exemplo de divulgação científica e aproximação entre universidade e sociedade em redações sobre educação e ciência no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Divulgação Científica",
+        "Comunicação Pública da Ciência",
+        "Universidade",
+        "Parcerias Institucionais"
+      ],
+      "subjects": [
+        "Física",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/viralume-fortalece-sua-atuacao-na-comunicacao-publica-da-ciencia-e-amplia-parcerias/",
+      "publishedAt": "2026-12-18T16:48:31.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:36:38.609Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "1d6cf6bedb188ab2dfa6df95",
+      "title": "Projeto reconhece Festa do Bom Jesus dos Navegantes como manifestação cultural nacional",
+      "summary": "Comissão de Educação e Cultura do Senado aprovou projeto de lei que reconhece a Romaria e Festa do Bom Jesus dos Navegantes, realizada em janeiro, como manifestação da cultura nacional. O PL 5.070/2026 segue para análise na Câmara.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e valorização de manifestações religiosas populares na formação da identidade brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Tradições Populares",
+        "Cultura Nacional",
+        "Legislação"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-reconhece-festa-do-bom-jesus-dos-navegantes-como-manifestacao-da-cultural-nacional",
+      "publishedAt": "2026-12-18T16:36:54.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:36:38.609Z",
+      "relevanceScore": 3
     },
     {
       "id": "ae5728cdef71048b64343f50",
@@ -307,6 +446,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T16:06:43.282Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "71da40c5dd54897aa10ee432",
+      "title": "Brasil após o G20 de Miami: desafios da política externa de Lula",
+      "summary": "Artigo analisa a projeção do Brasil como liderança do Sul Global na política externa de Lula 4. Discute os desafios de sustentar ambições globais sem uma base regional sólida, após a presidência brasileira do G20.",
+      "repertoryTip": "Aplique em redações sobre geopolítica, papel do Brasil no cenário internacional e relações entre países do Sul Global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Política Externa",
+        "G20",
+        "Sul Global",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/brasil-apos-o-g20-de-miami-os-desafios-da-politica-externa-de-lula-299470",
+      "publishedAt": "2026-12-18T15:17:47.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:36:38.609Z",
+      "relevanceScore": 4
     },
     {
       "id": "dc7f364ef27397118cd4263a",
@@ -6071,182 +6238,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T00:06:22.432Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "d3864620ea33846e81b573f5",
-      "title": "CDH do Senado aprova relatórios sobre ianomâmis, crianças desaparecidas e anticiganismo",
-      "summary": "A Comissão de Direitos Humanos do Senado aprovou cinco relatórios, incluindo dois sobre os povos ianomâmi, um sobre o desaparecimento de crianças (caso Edson Davi), um sobre proteção aos ciganos e outro sobre acesso a medicamentos, cobrando apuração e políticas públicas.",
-      "repertoryTip": "Cite em redações sobre direitos humanos, proteção de povos originários e minorias étnicas, demonstrando conhecimento sobre omissão estatal e violações de direitos fundamentais no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "ambiental"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Povos Indígenas",
-        "Minorias Étnicas",
-        "Violência contra Crianças"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/relatorios-da-cdh-cobram-apuracao-de-sumico-e-explicacao-sobre-doenca-rara",
-      "publishedAt": "2026-12-16T23:14:40.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T23:36:29.655Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "e0a2c446f6056192d6f30548",
-      "title": "Senado aprova PL dos Mercados Digitais e amplia fiscalização do Cade sobre big techs",
-      "summary": "O Senado aprovou o PL 4.675/2025, conhecido como PL dos Mercados Digitais, com 39 votos favoráveis e 34 contrários. O texto regulamenta a concorrência nos mercados digitais e amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade) para fiscalizar as big techs. A proposta segue para sanção presidencial.",
-      "repertoryTip": "Cite como exemplo de regulação estatal e defesa do consumidor na economia digital, abordando o papel do Estado na mediação entre inovação tecnológica e poder de mercado nas big techs.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Regulação Econômica",
-        "Big Techs",
-        "Cade",
-        "Concorrência Digital"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
-      "publishedAt": "2026-12-16T23:06:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T04:06:29.133Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "399ddfa12db89ed6c729eb88",
-      "title": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
-      "summary": "A Anvisa suspendeu por 270 dias a importação de insumos farmacêuticos ativos usados por farmácias de manipulação para fabricar medicamentos que imitam o hormônio GLP-1, como semaglutida e tirzepatida, presentes nas canetas emagrecedoras.",
-      "repertoryTip": "Cite como exemplo de regulação estatal e vigilância sanitária no debate sobre saúde pública, consumo e responsabilidade do Estado na proteção da população contra riscos de medicamentos.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Vigilância Sanitária",
-        "Medicamentos",
-        "Saúde Pública",
-        "Anvisa"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras",
-      "publishedAt": "2026-12-16T23:04:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T04:36:29.321Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "08d70ebcab0638ee9185694a",
-      "title": "Setor privado apresenta propostas para programa nacional de drones",
-      "summary": "O número de drones registrados no Brasil cresceu 44,6% entre dezembro de 2025 e novembro de 2026, somando 197,9 mil registros, dos quais 119,8 mil de uso não recreativo. O Senado debate a viabilidade de um programa nacional de drones.",
-      "repertoryTip": "Use como repertório sobre regulação tecnológica, soberania nacional e uso civil e militar de drones no contexto de inovação e segurança.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Drones",
-        "Tecnologia",
-        "Regulação",
-        "Segurança Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/setor-privado-apresenta-propostas-para-programa-nacional-de-drones",
-      "publishedAt": "2026-12-16T22:59:49.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T00:36:25.503Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "5772e264e8bb9b49458b962f",
-      "title": "Corte Interamericana condena Brasil por mortes de bebês em UTI neonatal",
-      "summary": "A Corte Interamericana de Direitos Humanos responsabilizou o Estado brasileiro por violações de direitos humanos no caso das mortes de recém-nascidos por infecção hospitalar na UTI Neonatal da Clínica Pediátrica da Região dos Lagos, em Cabo Frio, entre 1996 e 1997. No período, 96 bebês morreram no local.",
-      "repertoryTip": "Cite como exemplo de omissão do Estado no direito à saúde e responsabilização internacional por violações de direitos humanos, útil em redações sobre SUS, saúde pública e justiça.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "historico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Saúde Pública",
-        "Corte Interamericana de Direitos Hum",
-        "Mortalidade Infantil"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "História"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estado-brasileiro-e-condenado-por-falhas-em-caso-da-morte-de-bebes",
-      "publishedAt": "2026-12-16T22:39:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T23:06:38.570Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "1d0aa5d973352a97fadcbd3c",
-      "title": "Fumar maconha é provavelmente cancerígeno, alerta OMS",
-      "summary": "Estudo da OMS identifica indícios de associação entre o consumo de cannabis fumada e o câncer de testículo, embora as evidências científicas em humanos ainda sejam limitadas.",
-      "repertoryTip": "Use em redações sobre políticas de drogas, saúde pública e precaução científica, equilibrando debates sobre descriminalização e riscos à saúde.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Cannabis",
-        "Câncer",
-        "OMS",
-        "Saúde Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/fumar-maconha-%C3%A9-provavelmente-cancer%C3%ADgeno-alerta-oms/a-80246108?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-16T22:22:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T05:36:27.528Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 275,
+      "checkedAt": "2026-12-18T18:36:13.267Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 274,
       "checkedAt": "2026-12-18T18:06:17.168Z",
@@ -6417,16 +6420,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 255,
-      "checkedAt": "2026-12-18T08:36:32.047Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T18:06:17.168Z"
+  "updatedAt": "2026-12-18T18:36:13.267Z"
 }
