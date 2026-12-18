@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "260f8fd6f488967e41c59762",
+      "title": "UEM publica cinco editais de mobilidade acadêmica internacional",
+      "summary": "A Universidade Estadual de Maringá publicou cinco editais com 44 bolsas para diferentes modalidades de mobilidade acadêmica internacional. A oportunidade faz parte de programa liderado pela universidade.",
+      "repertoryTip": "Cite como exemplo de internacionalização do ensino superior e políticas de mobilidade estudantil em redações sobre educação e oportunidades acadêmicas.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Mobilidade Acadêmica",
+        "Ensino Superior",
+        "Internacionalização",
+        "Bolsas de Estudo"
+      ],
+      "subjects": [
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-publica-cinco-editais-de-mobilidade-academica-internacional",
+      "publishedAt": "2026-12-18T19:02:24.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:06:50.202Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "9e73027dc6d9c93fb4fbd1a5",
+      "title": "Krill antártico é uma das criaturas mais importantes do planeta",
+      "summary": "Boa parte da vida da Antártida depende do krill, que sustenta uma cadeia alimentar essencial e desempenha papel fundamental para o equilíbrio do planeta, segundo reportagem da BBC News Brasil.",
+      "repertoryTip": "Cite em redações sobre biodiversidade, ecossistemas marinhos e mudanças climáticas para ilustrar a importância de espécies-chave na regulação ambiental global.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Antártida",
+        "Cadeia Alimentar",
+        "Ecossistemas Marinhos"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmwy4dek540lo",
+      "publishedAt": "2026-12-18T18:39:14.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:06:50.202Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0b0db5f5721a7783fd5a1d76",
       "title": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
       "summary": "Proposta aprovada na Câmara reconhece direitos previdenciários a mulheres da pesca artesanal e segue para análise no Senado. A medida amplia a proteção social a trabalhadoras do setor pesqueiro.",
@@ -26,6 +79,35 @@
       "publishedAt": "2026-12-18T18:30:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T18:36:38.609Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "796f1ec13524dd52846a15a7",
+      "title": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
+      "summary": "A proposta aprovada na Câmara pode seguir para análise do Senado, salvo se houver recurso para votação no Plenário. A medida amplia o escopo da Lei do Planejamento Familiar para incluir prevenção de problemas reprodutivos.",
+      "repertoryTip": "Cite em redações sobre saúde reprodutiva, direitos sexuais e políticas públicas de planejamento familiar no Brasil.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Reprodutiva",
+        "Planejamento Familiar",
+        "Direitos Sexuais e Reprodutivos",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
+      "publishedAt": "2026-12-18T18:25:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:06:50.202Z",
       "relevanceScore": 4
     },
     {
@@ -303,6 +385,34 @@
       "publishedAt": "2026-12-18T16:29:05.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T16:36:32.454Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "65557ce69112e97fc0f0a485",
+      "title": "Uso de carros voadores no transporte urbano avança no Senado",
+      "summary": "A Comissão de Infraestrutura aprovou substitutivo ao PL 743/2025, que estabelece normas para aeronaves elétricas de decolagem e pouso vertical no transporte urbano. A proposta incorpora o conceito de mobilidade aérea avançada à legislação brasileira.",
+      "repertoryTip": "Use como exemplo de inovação tecnológica e regulação de novas mobilidades urbanas em redações sobre tecnologia, cidades e futuro do trabalho.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Mobilidade Urbana",
+        "Carros Voadores",
+        "Legislação de Transporte",
+        "Inovação Tecnológica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/18/uso-de-carros-voadores-no-transporte-urbano-avanca-no-senado",
+      "publishedAt": "2026-12-18T16:21:20.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:06:50.202Z",
       "relevanceScore": 4
     },
     {
@@ -6127,120 +6237,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T00:06:22.432Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "4248b39f507c8ad2088ee7a9",
-      "title": "Tarifas de preservativos femininos e simuladores médicos são zeradas",
-      "summary": "O Comitê-Executivo de Gestão (Camex) aprovou a zeragem do Imposto de Importação sobre preservativos femininos e simuladores médicos de alta fidelidade até o fim de 2027. A tarifa dos preservativos femininos, antes de 9%, foi eliminada pela Câmara de Comércio Exterior (Gecex), vinculada ao MDIC.",
-      "repertoryTip": "Cite como exemplo de política pública de saúde e acesso a métodos contraceptivos, vinculando ao direito à saúde e planejamento familiar na Redação ENEM ou vestibulares.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Planejamento Familiar",
-        "Política Comercial"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Biologia"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
-      "publishedAt": "2026-12-16T23:45:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T03:06:34.271Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "155b097b9407bdff3a8f9512",
-      "title": "Senado aprova sustentação oral em julgamento de habeas corpus",
-      "summary": "O Plenário do Senado aprovou projeto que permite a realização de sustentação oral no julgamento de habeas corpus. A matéria segue agora para sanção presidencial.",
-      "repertoryTip": "Cite como avanço na garantia do direito de defesa e ampliação do acesso à justiça no sistema jurídico brasileiro.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Judiciário",
-        "Habeas Corpus"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sustentacao-oral-em-julgamento-de-habeas-corpus-segue-para-sancao",
-      "publishedAt": "2026-12-16T23:41:05.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T00:06:22.432Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "81eaa8491d01c8e6c0dfd385",
-      "title": "Câmara aprova PL que proíbe bancos de recusar abertura de conta a políticos",
-      "summary": "A Câmara dos Deputados aprovou o PL 2730/2023, que estabelece punição a bancos e instituições financeiras que discriminem pessoas politicamente expostas. A medida proíbe a recusa de abertura de contas e liberação de crédito a políticos, integrantes do Judiciário, Ministério Público e dirigentes políticos, prevendo multa para quem negar a abertura.",
-      "repertoryTip": "Cite como exemplo de regulação do setor financeiro e controle de conflitos de interesse entre poder econômico e poder político, útil em redações sobre democracia, transparência e combate à corrupção no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Legislação",
-        "Sistema Financeiro",
-        "Pessoas Politicamente Expostas",
-        "Combate à Corrupção"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos",
-      "publishedAt": "2026-12-16T23:27:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T23:36:29.655Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "577356a8c40ef7e1a9b51737",
-      "title": "Comissão aprova regras para patrocínio de eventos com recursos públicos",
-      "summary": "Projeto ainda será analisado pelo Plenário e cria regras para patrocínio de eventos com recursos públicos.",
-      "repertoryTip": "Use para discutir transparência, uso do dinheiro público e combate à corrupção na gestão pública.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Gestão Pública",
-        "Corrupção",
-        "Transparência"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330390-comissao-aprova-projeto-que-cria-regras-para-patrocinio-de-eventos-com-recursos-publicos",
-      "publishedAt": "2026-12-16T23:24:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T00:06:22.432Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 276,
+      "checkedAt": "2026-12-18T19:06:26.498Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 275,
       "checkedAt": "2026-12-18T18:36:13.267Z",
@@ -6411,16 +6419,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 256,
-      "checkedAt": "2026-12-18T09:06:05.895Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T18:36:13.267Z"
+  "updatedAt": "2026-12-18T19:06:26.498Z"
 }
