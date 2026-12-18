@@ -86,6 +86,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "cc5008681587945ce852fef3",
+      "title": "Congresso derruba veto e cria Programa Contrato de Primeiro Emprego",
+      "summary": "O Congresso Nacional derrubou vetos presidenciais, incluindo o PL 5.228/2019, que cria o Programa Contrato de Primeiro Emprego, com redução de encargos para contratação de jovens sem experiência profissional.",
+      "repertoryTip": "Aplique em redações sobre mercado de trabalho, juventude e desigualdade social, citando iniciativas estatais para inserção de jovens no emprego formal.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Emprego Juvenil",
+        "Legislação Trabalhista",
+        "Política Pública",
+        "Jovens"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubado-veto-ao-programa-contrato-de-primeiro-emprego",
+      "publishedAt": "2026-12-18T02:12:07.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T04:36:41.517Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9fbe268af1031a5578847c4a",
       "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
       "summary": "O Congresso Nacional aprovou o Projeto de Lei Orçamentária Anual (PLOA) de 2027 em sessão conjunta. A proposta prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo em R$ 1.743.",
@@ -6203,37 +6232,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-18T04:06:44.980Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "e0e7e2bfb194680ab8d330f6",
-      "title": "STF suspende diplomação de Deltan Dallagnol como senador pelo PR",
-      "summary": "O ministro Flávio Dino, do STF, ordenou a suspensão da diplomação do ex-procurador Deltan Dallagnol como senador eleito pelo Paraná, prevista para 17 de dezembro. A decisão atinge também os dois suplentes e deve valer até que o TSE julgue um recurso.",
-      "repertoryTip": "Cite como exemplo de tensão entre Judiciário e processo eleitoral, abordando democracia, elegibilidade e Estado de Direito na redação.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "STF",
-        "Eleições",
-        "Democracia",
-        "Direito Eleitoral"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "História"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr",
-      "publishedAt": "2026-12-16T14:54:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T15:21:36.376Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 247,
+      "checkedAt": "2026-12-18T04:36:13.576Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 246,
       "checkedAt": "2026-12-18T04:06:18.954Z",
@@ -6404,16 +6414,7 @@
       "itemsAdded": 11,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 228,
-      "checkedAt": "2026-12-17T19:06:24.378Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T04:06:18.954Z"
+  "updatedAt": "2026-12-18T04:36:13.576Z"
 }
