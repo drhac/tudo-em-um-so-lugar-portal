@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "01dc88194704d08f14dcaf8e",
+      "title": "Congresso rejeita vetos a 18 projetos, que se tornam lei",
+      "summary": "O Congresso Nacional rejeitou vetos presidenciais a 18 projetos, que serão convertidos em norma legal. Entre eles, está o projeto que reduz o recolhimento do FGTS e da Previdência para contratação de jovens em primeiro emprego.",
+      "repertoryTip": "Use como exemplo do processo legislativo, papel do Congresso e políticas de incentivo ao primeiro emprego e formalização do trabalho jovem.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Legislação",
+        "Primeiro Emprego",
+        "Processo Legislativo"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
+      "publishedAt": "2026-12-18T00:54:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T01:06:18.693Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "6183288d4348c12886398b5a",
       "title": "Senado e Câmara convocam sessões conjuntas para segunda-feira",
       "summary": "O presidente do Senado, Davi Alcolumbre, anunciou sessão do Senado para segunda-feira (21) e acordo com a Câmara dos Deputados para sessão no mesmo dia. A pauta inclui votações pendentes, como o marco legal da inteligência artificial.",
@@ -26,6 +53,34 @@
       "publishedAt": "2026-12-18T00:34:05.000Z",
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T00:36:38.091Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "32a296251c89fb66d79db2d9",
+      "title": "Fux determina restabelecimento de diplomação de senador eleito do Paraná",
+      "summary": "O ministro do STF Luiz Fux determinou que o TRE do Paraná restabeleça a validade da diplomação do senador eleito Deltan Dallagnol, afirmando que decisão anterior violou o princípio do juiz natural e uma medida cautelar.",
+      "repertoryTip": "Cite em redações sobre democracia, Estado Democrático de Direito, jurisdição eleitoral e princípios constitucionais, como o juiz natural e o devido processo legal.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "STF",
+        "Direito Eleitoral",
+        "Democracia",
+        "Princípio do Juiz Natural"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
+      "publishedAt": "2026-12-18T00:34:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T01:06:18.693Z",
       "relevanceScore": 4
     },
     {
@@ -6171,64 +6226,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T03:06:34.271Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "24e93b01551df77a035e1fe2",
-      "title": "STF mantém escala 5x2 de trabalho com flexibilização de regras",
-      "summary": "O plenário do STF decidiu, por 8 votos a 2, manter a entrada em vigor da nova escala 5x2, com cinco dias de trabalho, dois de folga e jornada semanal de 40h. Prevaleceu o voto do relator, ministro Flávio Dino, com flexibilização de regras no período de transição de um ano.",
-      "repertoryTip": "Cite como exemplo de debate sobre direitos trabalhistas, jornada de trabalho e papel do STF na mediação de conflitos entre capital e trabalho na Redação ENEM.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Direitos Trabalhistas",
-        "STF",
-        "Jornada de Trabalho"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra",
-      "publishedAt": "2026-12-16T13:29:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T16:51:22.293Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "e14b9b3ec6c0d705ed506832",
-      "title": "Liderança indígena saúda título de Doutora Honoris Causa a Claudia Andujar",
-      "summary": "O cacique yanomami Davi Kopenawa participou da cerimônia na USP em que a fotógrafa e ativista Claudia Andujar recebeu título de Doutora Honoris Causa por sua obra e defesa dos povos indígenas.",
-      "repertoryTip": "Use como exemplo de reconhecimento acadêmico à luta indígena e à arte como instrumento de defesa dos direitos humanos e ambientais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Direitos Humanos",
-        "USP"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "História"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/comunicados/ya-pihi-topraru-lideranca-indigena-sauda-titulo-de-doutora-honoris-causa-a-claudia-andujar/",
-      "publishedAt": "2026-12-16T13:26:25.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T13:51:38.319Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 240,
+      "checkedAt": "2026-12-18T01:06:02.584Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 239,
       "checkedAt": "2026-12-18T00:36:13.609Z",
@@ -6399,16 +6408,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 221,
-      "checkedAt": "2026-12-17T15:36:12.192Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T00:36:13.609Z"
+  "updatedAt": "2026-12-18T01:06:02.584Z"
 }
