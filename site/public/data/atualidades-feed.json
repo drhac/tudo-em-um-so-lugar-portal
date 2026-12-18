@@ -138,6 +138,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "fa3b3a4d12f235812cb4037f",
+      "title": "Senado aprova acompanhamento infantil até cinco anos para identificar autismo",
+      "summary": "O Senado aprovou projeto que institui vigilância contínua e sistemática do desenvolvimento infantil no SUS para identificar precocemente o Transtorno do Espectro Autista (TEA) e outros transtornos do neurodesenvolvimento até os cinco anos.",
+      "repertoryTip": "Cite em redações sobre direitos da criança, inclusão, neurodiversidade e fortalecimento do SUS como política pública de saúde e educação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "saude",
+        "educacao"
+      ],
+      "topics": [
+        "Autismo",
+        "Direitos da Criança",
+        "SUS",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovado-acompanhamento-infantil-ate-cinco-anos-para-identificar-autismo",
+      "publishedAt": "2026-12-18T14:15:25.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T15:36:36.191Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0c7560453a2085187f7beebd",
       "title": "Ciência mundial cresce cinco vezes em 30 anos com Ásia no topo",
       "summary": "A produção científica mundial disparou e mudou de eixo, com a Ásia no topo. O crescimento de cinco vezes em 30 anos reflete mudanças na geopolítica do conhecimento e na distribuição da pesquisa científica global. O dado é relevante para debates sobre educação, ciência e tecnologia.",
@@ -278,6 +307,34 @@
       "publishedAt": "2026-12-18T13:47:58.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9766af213c2471fc663ad4b3",
+      "title": "Fiocruz e Instituto Aegea desenvolvem sistema de alerta precoce para surtos de doenças diarreicas",
+      "summary": "Pesquisadores da Fiocruz e do Instituto Aegea criaram um sistema de alerta precoce para detectar surtos de doenças diarreicas, aprimorando a vigilância epidemiológica.",
+      "repertoryTip": "Aplique em redações sobre SUS, vigilância epidemiológica e ciência a serviço da saúde pública, especialmente em contextos de mudanças climáticas e saneamento.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Doenças Diarreicas",
+        "Vigilância Epidemiológica",
+        "Fiocruz",
+        "Sistema de Alerta"
+      ],
+      "subjects": [
+        "Biologia",
+        "Saúde",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-e-instituto-aegea-desenvolvem-sistema-de-alerta-precoce-para-surtos-de-doencas-diarreicas",
+      "publishedAt": "2026-12-18T13:46:05.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T15:36:36.191Z",
       "relevanceScore": 4
     },
     {
@@ -758,6 +815,35 @@
       "publishedAt": "2026-12-18T11:04:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T11:36:40.039Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7e87dcb9bdd19065e34d0f6b",
+      "title": "O legado de resistência de Raoni para a luta dos povos indígenas",
+      "summary": "O líder Kayapó Raoni foi por décadas o principal articulador do movimento indígena brasileiro, reconhecido mundialmente pela luta pelos direitos dos povos originários e das florestas.",
+      "repertoryTip": "Cite como símbolo da resistência indígena e da defesa ambiental em redações sobre demarcação de terras, biomas e lideranças socioambientais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Liderança Indígena",
+        "Direitos Ambientais",
+        "Amazônia"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-legado-de-resist%C3%AAncia-de-raoni-para-a-luta-dos-povos-ind%C3%ADgenas/a-80261045?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T10:13:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T15:36:36.191Z",
       "relevanceScore": 4
     },
     {
@@ -6161,93 +6247,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T22:06:25.771Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "72ebdc3d243e08a87ce75add",
-      "title": "Novo Congresso ameaça ampliação de áreas protegidas no Pantanal",
-      "summary": "Propostas que sustentam a ampliação de unidades de conservação no Pantanal, uma delas em regime de urgência, devem ser lideradas pela deputada Coronel Fernanda (PL-MT) em 2027.",
-      "repertoryTip": "Use para debater conservação de biomas, pressão do agronegócio e política ambiental brasileira na Redação ENEM.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Pantanal",
-        "Unidades de Conservação",
-        "Política Ambiental",
-        "Biomas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/reportagens/novo-congresso-ameaca-ampliacao-de-areas-protegidas-no-pantanal/",
-      "publishedAt": "2026-12-16T20:23:56.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:36:26.792Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "e5f00b1ac203826f016b6537",
-      "title": "COP31, energia limpa e clima extremo: desafios do setor eletroenergético brasileiro",
-      "summary": "Artigo de pesquisadores da USP e ITA analisa os desafios do setor eletroenergético brasileiro para o próximo mandato presidencial, abordando COP31, transição para energia limpa e enfrentamento de eventos climáticos extremos.",
-      "repertoryTip": "Cite como repertório sobre transição energética, compromissos climáticos internacionais e infraestrutura elétrica, útil para redações sobre desenvolvimento sustentável e política ambiental.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Energia Limpa",
-        "COP31",
-        "Clima Extremo",
-        "Setor Eletroenergético"
-      ],
-      "subjects": [
-        "Geografia",
-        "Física",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/artigos/cop31-energia-limpa-e-clima-extremo-os-desafios-do-setor-eletroenergetico-brasileiro-para-o-proximo-mandato-presidencial/",
-      "publishedAt": "2026-12-16T20:22:53.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T23:36:29.655Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "720e0238ebc9f196a1c8b673",
-      "title": "Queda da vacinação e movimento antivacina elevam risco de sarampo",
-      "summary": "Alerta da OPAS aponta risco muito alto de disseminação do sarampo na América do Sul devido à queda da vacinação e avanço do movimento antivacina.",
-      "repertoryTip": "Cite como exemplo de risco à saúde coletiva e importância da ciência e vacinação em campanhas de imunização.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Sarampo",
-        "Vacinação",
-        "Movimento Antivacina"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/radio-usp/queda-da-vacinacao-e-avanco-do-movimento-antivacina-elevam-risco-de-propagacao-do-sarampo/",
-      "publishedAt": "2026-12-16T20:17:32.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T00:06:22.432Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 269,
+      "checkedAt": "2026-12-18T15:36:12.121Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 268,
       "checkedAt": "2026-12-18T15:06:24.941Z",
@@ -6418,16 +6429,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 249,
-      "checkedAt": "2026-12-18T05:36:12.425Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T15:06:24.941Z"
+  "updatedAt": "2026-12-18T15:36:12.121Z"
 }
