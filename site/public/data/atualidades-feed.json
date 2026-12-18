@@ -29,6 +29,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "fa3f2bf614742806ef4716f1",
+      "title": "Congresso aprova LDO e Orçamento de 2027",
+      "summary": "O Congresso Nacional aprovou os projetos da Lei de Diretrizes Orçamentárias e do Orçamento de 2027, que seguem para sanção presidencial.",
+      "repertoryTip": "Cite como exemplo do processo orçamentário brasileiro e da alocação de recursos públicos para políticas sociais e econômicas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "LDO",
+        "Política Fiscal",
+        "Gestão Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027",
+      "publishedAt": "2026-12-18T02:18:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T03:36:39.380Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9fbe268af1031a5578847c4a",
       "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
       "summary": "O Congresso Nacional aprovou o Projeto de Lei Orçamentária Anual (PLOA) de 2027 em sessão conjunta. A proposta prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo em R$ 1.743.",
@@ -2671,6 +2700,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T02:36:55.945Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "0a3d2b19e3a370d55ec3b722",
+      "title": "Deepfakes e IA tornam mais difícil provar a verdade, diz ONU",
+      "summary": "Especialistas debateram em evento da ONU como a inteligência artificial está se tornando cada vez mais sofisticada, dificultando a comprovação do que é real.",
+      "repertoryTip": "Cite como exemplo dos desafios éticos e epistemológicos da inteligência artificial na sociedade contemporânea, útil para redações sobre tecnologia, desinformação e pós-verdade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Deepfakes",
+        "Desinformação",
+        "Ética Tecnológica"
+      ],
+      "subjects": [
+        "Redação",
+        "Filosofia",
+        "Sociologia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T03:36:39.380Z",
+      "relevanceScore": 5
     },
     {
       "id": "9de4c2ce56458479cadc70e2",
@@ -6174,65 +6232,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T20:06:38.233Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "1bef0c452f996262535f0b22",
-      "title": "A violenta abordagem de trânsito a idosa que levou à renúncia de toda a polícia em cidade dos EUA",
-      "summary": "Um policial usou uma arma de choque contra uma mulher de 70 anos durante abordagem de trânsito, e a repercussão do caso levou à renúncia de toda a polícia da cidade e ao cancelamento de eventos. O episódio levanta debate sobre violência policial e uso excessivo da força.",
-      "repertoryTip": "Cite em redações sobre violência policial, direitos humanos, uso excessivo da força por agentes públicos e accountability de instituições policiais, com comparação internacional.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência Policial",
-        "Direitos Humanos",
-        "Idosos",
-        "Segurança Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm62pyxynkpeo",
-      "publishedAt": "2026-12-16T14:31:55.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T14:51:45.074Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "7377b8227260c55a292d8dbd",
-      "title": "Conservação em áreas privadas no Cerrado e Mata Atlântica é ampliada",
-      "summary": "O apoio à gestão da vegetação nativa em propriedades privadas nos biomas Cerrado e Amazônia garantiu, ao longo dos últimos quatro anos, a conservação de 1 milhão de hectares, segundo balanço do projeto GEF Áreas Privadas, divulgado pelo Ministério do Meio Ambiente e Mudança do Clima. A iniciativa é financiada pelo Fundo Global para o Meio Ambiente (GEF), por meio do Programa das Nações Unidas.",
-      "repertoryTip": "Cite como exemplo de políticas públicas de conservação ambiental e parcerias internacionais para proteção de biomas brasileiros, destacando o papel de áreas privadas na preservação da biodiversidade.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Conservação Ambiental",
-        "Cerrado",
-        "Amazônia",
-        "Áreas Protegidas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conservacao-em-areas-privadas-no-cerrado-e-mata-atlantica-e-ampliada",
-      "publishedAt": "2026-12-16T14:29:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T14:51:45.074Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 245,
+      "checkedAt": "2026-12-18T03:36:12.415Z",
+      "sourcesChecked": 29,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 244,
       "checkedAt": "2026-12-18T03:06:06.273Z",
@@ -6403,16 +6414,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 226,
-      "checkedAt": "2026-12-17T18:06:09.018Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T03:06:06.273Z"
+  "updatedAt": "2026-12-18T03:36:12.415Z"
 }
