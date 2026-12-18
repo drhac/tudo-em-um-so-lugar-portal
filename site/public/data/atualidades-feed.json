@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "4a60e632a3799a9bc1274d3d",
+      "title": "Banco Central limita repasses de dinheiro à noite e nos fins de semana",
+      "summary": "A partir de março, transações em dinheiro durante período noturno, fins de semana e feriados terão limite acumulado de R$ 7 mil para pessoas físicas. A medida do Banco Central visa prevenir fraudes em pagamentos.",
+      "repertoryTip": "Use como exemplo de regulação financeira e prevenção a fraudes em redações sobre economia, tecnologia e segurança pública no ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Banco Central",
+        "Fraudes Financeiras",
+        "Regulação Bancária",
+        "Pagamentos"
+      ],
+      "subjects": [
+        "Economia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+      "publishedAt": "2026-12-18T22:46:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:51:28.023Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fd213aa681f434eacd76d280",
       "title": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
       "summary": "Entre janeiro e novembro de 2026, o Brasil registrou 25.936 homicídios dolosos, número 10,3% menor que o mesmo período do ano anterior, com 2.971 vítimas a menos. Segundo o Ministério da Justiça e Segurança Pública, é o menor acumulado da série histórica iniciada em 2015.",
@@ -288,6 +316,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "d02e3b9d05ab5eabe59732a1",
+      "title": "CCJ aprova criação da Central do Jovem Trabalhador Inovador",
+      "summary": "A Comissão de Constituição e Justiça da Câmara aprovou a criação da Central do Jovem Trabalhador Inovador. O texto pode seguir para análise do Senado, salvo recurso para votação no Plenário.",
+      "repertoryTip": "Cite em redações sobre juventude, mercado de trabalho, inovação e políticas públicas de emprego para ENEM e vestibulares estaduais.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Juventude",
+        "Trabalho",
+        "Inovação",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
+      "publishedAt": "2026-12-18T20:23:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:51:28.023Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "c389d83c63c4c153f8c3d545",
       "title": "Família busca justiça após morte de moderadora de redes sociais na Espanha",
       "summary": "A família de Inés Mendoza afirma que ela morreu devido ao trauma sofrido em decorrência de seu trabalho como moderadora de redes sociais, caso que levanta debate sobre saúde mental de trabalhadores de moderação de conteúdo.",
@@ -427,6 +483,34 @@
       "publishedAt": "2026-12-18T19:45:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T20:12:57.011Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e72e34a6f7cd351c42bd5e3c",
+      "title": "Menina que defendeu igualdade de gênero na TV nos anos 70 se torna advogada condecorada",
+      "summary": "Polly Weitzman deu entrevista à BBC em 1971, aos 9 anos, defendendo oportunidades iguais para mulheres e homens. Cinquenta e cinco anos depois, o vídeo viralizou e ela se tornou advogada condecorada.",
+      "repertoryTip": "Cite como marco histórico da luta pela igualdade de gênero e evolução dos direitos das mulheres no Brasil e no mundo em redações de ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Igualdade de Gênero",
+        "Direitos das Mulheres",
+        "Memória Histórica",
+        "Feminismo"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c3wy0y4nyyvro",
+      "publishedAt": "2026-12-18T19:35:58.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T22:51:28.023Z",
       "relevanceScore": 4
     },
     {
@@ -6140,94 +6224,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T10:36:34.757Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "9a02e9d4972be2109844bb9e",
-      "title": "Senado define integrantes da Comissão Representativa do Congresso",
-      "summary": "O Senado elegeu os senadores da Comissão Representativa do Congresso Nacional para o período de 23 de dezembro de 2026 a 1º de fevereiro de 2027, colegiado temporário que responde pelo Legislativo durante o recesso parlamentar.",
-      "repertoryTip": "Cite como exemplo do funcionamento do Poder Legislativo e da democracia representativa brasileira, útil para temas sobre instituições, Estado e cidadania.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Congresso Nacional",
-        "Democracia",
-        "Instituições Políticas",
-        "Legislativo"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-define-integrantes-da-comissao-representativa-do-congresso",
-      "publishedAt": "2026-12-17T04:11:42.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T04:36:29.321Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "f70be7445be1214ae4748272",
-      "title": "Senado aprova reajuste para funções de confiança do TCU",
-      "summary": "O Senado aprovou projeto que reajusta em até 40% os valores pagos pelo exercício de funções de confiança no Tribunal de Contas da União, com efeitos financeiros a partir de 1º de janeiro de 2027. O texto segue para sanção presidencial.",
-      "repertoryTip": "Use em Redação ou História para discutir gestão pública, controle de gastos, privilégios no serviço público e a função dos tribunais de contas na democracia.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Gestão Pública",
-        "TCU",
-        "Serviço Público",
-        "Legislação"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-funcoes-de-confianca-do-tcu",
-      "publishedAt": "2026-12-17T04:04:37.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T06:36:28.017Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "c11a63315bdb97e31f32eec0",
-      "title": "Senado aprova regulamentação de corretoras de ativos virtuais",
-      "summary": "O Senado aprovou o PL 4.932/2023, que regulamenta corretoras de ativos financeiros virtuais, como criptomoedas, com objetivo de coibir fraudes e lavagem de dinheiro. A proposta surgiu na CPI das Pirâmides Financeiras após denúncias sobre investimentos com retornos improváveis.",
-      "repertoryTip": "Use como exemplo de regulação de mercados financeiros emergenciais e combate a crimes cibernéticos, discutindo proteção do consumidor e inovação financeira no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Criptomoedas",
-        "Lavagem de Dinheiro",
-        "Regulação Financeira",
-        "CPI das Pirâmides"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-regulamentacao-de-corretoras-de-ativos-virtuais",
-      "publishedAt": "2026-12-17T03:58:55.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T04:06:29.133Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 283,
+      "checkedAt": "2026-12-18T22:51:08.938Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 282,
       "checkedAt": "2026-12-18T22:21:16.285Z",
@@ -6398,16 +6406,7 @@
       "itemsAdded": 10,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 263,
-      "checkedAt": "2026-12-18T12:36:13.530Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T22:21:16.285Z"
+  "updatedAt": "2026-12-18T22:51:08.938Z"
 }
