@@ -29,6 +29,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "ccff66e5ebf90c129a3a2920",
+      "title": "Congresso Nacional aprova Orçamento 2027 com R$ 7,5 trilhões",
+      "summary": "O Congresso aprovou a LOA 2027 com despesas de R$ 7,5 trilhões e previsão de superávit primário de R$ 108,5 bilhões, acima da meta fiscal de R$ 73,2 bilhões. O texto segue para sanção presidencial.",
+      "repertoryTip": "Cite em redações sobre gestão fiscal, políticas públicas e papel do Estado, conectando orçamento público a áreas como educação, saúde e meio ambiente.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Política Fiscal",
+        "Gestão Pública",
+        "Estado"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
+      "publishedAt": "2026-12-18T02:39:02.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T04:06:44.980Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fa3f2bf614742806ef4716f1",
       "title": "Congresso aprova LDO e Orçamento de 2027",
       "summary": "O Congresso Nacional aprovou os projetos da Lei de Diretrizes Orçamentárias e do Orçamento de 2027, que seguem para sanção presidencial.",
@@ -6150,6 +6178,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "f022002649ede9e7e4d0b168",
+      "title": "Rede Fio-Câncer aponta desafios para aproximar pesquisa da assistência em oncologia",
+      "summary": "A Rede Fio-Câncer, da Fiocruz, identificou desafios para integrar a pesquisa científica à assistência em oncologia no Brasil. O estudo busca melhorar o fluxo entre produção de conhecimento e atendimento aos pacientes.",
+      "repertoryTip": "Use como exemplo de desafios da saúde pública brasileira e da importância da integração entre pesquisa e SUS na Redação de UFPR, UEL ou UEM.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Oncologia",
+        "Pesquisa Científica",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/rede-fio-cancer-aponta-desafios-para-aproximar-pesquisa-da-assistencia-em-oncologia",
+      "publishedAt": "2026-12-16T14:56:05.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-18T04:06:44.980Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e0e7e2bfb194680ab8d330f6",
       "title": "STF suspende diplomação de Deltan Dallagnol como senador pelo PR",
       "summary": "O ministro Flávio Dino, do STF, ordenou a suspensão da diplomação do ex-procurador Deltan Dallagnol como senador eleito pelo Paraná, prevista para 17 de dezembro. A decisão atinge também os dois suplentes e deve valer até que o TSE julgue um recurso.",
@@ -6176,65 +6231,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T15:21:36.376Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "95d95d98794610a4bd2fa731",
-      "title": "Fim da escala 6×1 pode gerar empregos e elevar renda",
-      "summary": "Nova jornada de trabalho, que passa a valer em 16 de dezembro, pode gerar empregos e elevar a renda dos trabalhadores, segundo análise econômica.",
-      "repertoryTip": "Use para debater jornada de trabalho, direitos trabalhistas e produtividade na redação sobre mundo do trabalho.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Jornada de Trabalho",
-        "Direitos Trabalhistas",
-        "Emprego",
-        "Renda"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/emprego-renda-e-produtividade-o-que-a-economia-ganha-com-o-fim-da-escala-6x1/",
-      "publishedAt": "2026-12-16T14:51:20.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T15:21:36.376Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "74e2c283d6f5ee48cdc92a71",
-      "title": "A mineração do futuro e o futuro da mineração",
-      "summary": "A Indústria 4.0 chega às minas impulsionada pela transição energética, enquanto o país enfrenta queda no número de engenheiros formados.",
-      "repertoryTip": "Aplique em textos sobre desenvolvimento tecnológico, sustentabilidade e desafios da formação profissional no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Mineração",
-        "Transição Energética",
-        "Indústria 4.0"
-      ],
-      "subjects": [
-        "Química",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Pesquisa FAPESP",
-      "sourceDomain": "revistapesquisa.fapesp.br",
-      "sourceUrl": "https://revistapesquisa.fapesp.br/a-mineracao-do-futuro-e-o-futuro-da-mineracao/",
-      "publishedAt": "2026-12-16T14:43:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:06:38.233Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 246,
+      "checkedAt": "2026-12-18T04:06:18.954Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 245,
       "checkedAt": "2026-12-18T03:36:12.415Z",
@@ -6405,16 +6413,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 227,
-      "checkedAt": "2026-12-17T18:36:35.328Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T03:36:12.415Z"
+  "updatedAt": "2026-12-18T04:06:18.954Z"
 }
