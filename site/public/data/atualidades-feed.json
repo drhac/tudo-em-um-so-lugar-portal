@@ -2308,6 +2308,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "1f8d08aff7efa540207b0325",
+      "title": "Em 2027, teremos saudades de pensar?",
+      "summary": "Artigo da Agência Pública questiona o impacto da inteligência artificial nas decisões humanas, afirmando que, por mais inteligentes que sejam as máquinas, as escolhas sobre o futuro do planeta serão nossas.",
+      "repertoryTip": "Explore como reflexão filosófica e tecnológica sobre autonomia humana, IA e responsabilidade coletiva, adequado para Redação ENEM sobre tecnologia e ética.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Ética Tecnológica",
+        "Autonomia Humana",
+        "Futuro do Trabalho"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/em-2027-teremos-saudades-de-pensar/",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T08:07:19.786Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7d5f372b983f25a4dcc53994",
       "title": "Fibra óptica avança por rios da Amazônia em meio a desafios estruturais",
       "summary": "A instalação de cabos de fibra óptica nos rios da Amazônia expande a infraestrutura de telecomunicações na região. O Programa Norte Conectado já entregou seis infovias e instalou redes em 40 municípios da Região Norte, enfrentando desafios estruturais.",
@@ -6203,38 +6232,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T21:36:35.783Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "3e67e487eba3a9470df117a2",
-      "title": "Fiocruz lança projeto Mulheres e Juventudes nos Territórios no Rio de Janeiro",
-      "summary": "O projeto visa formar mulheres e jovens do Complexo de Manguinhos, Chatuba de Mesquita e Complexo do Borel como lideranças comunitárias. É organizado pelo Governo Federal, Fiocruz, OMA e Arteira.",
-      "repertoryTip": "Aborde inclusão social, protagonismo juvenil e políticas de redução de desigualdades em territórios vulneráveis como repertório sociocultural.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "educacao"
-      ],
-      "topics": [
-        "Mulheres",
-        "Juventudes",
-        "Lideranças comunitárias",
-        "Fiocruz"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/projeto-mulheres-e-juventudes-nos-territorios-e-lancado-na-fiocruz-com-presenca-de-benedita-da",
-      "publishedAt": "2026-12-16T15:30:14.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T22:06:27.806Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 254,
+      "checkedAt": "2026-12-18T08:06:49.864Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 253,
       "checkedAt": "2026-12-18T07:36:21.231Z",
@@ -6405,16 +6414,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 234,
-      "checkedAt": "2026-12-17T22:06:03.406Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T07:36:21.231Z"
+  "updatedAt": "2026-12-18T08:06:49.864Z"
 }
