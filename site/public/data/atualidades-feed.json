@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "00e8aedc8f6ac1b06892d6a7",
+      "title": "CCJ aprova mudanças em regras sobre testemunhas, interdição e cobrança de dívidas",
+      "summary": "A Comissão de Constituição e Justiça da Câmara aprovou projeto de lei que altera regras sobre testemunhas, interdição e cobrança de dívidas; a matéria ainda será analisada pelo Senado.",
+      "repertoryTip": "Cite em redações sobre Direito, cidadania, acesso à justiça e reforma do Código Civil, conectando legislação e direitos individuais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Legislação",
+        "Direitos Civis",
+        "Câmara dos Deputados",
+        "Justiça"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331375-comissao-de-constituicao-e-justica-aprova-mudancas-em-regras-sobre-testemunhas-interdicao-e-cobranca-de-dividas",
+      "publishedAt": "2026-12-18T12:32:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T12:36:48.042Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9f3722ece710a3a2eba037c0",
+      "title": "Alemanha obriga serviços de streaming a investir em produções locais",
+      "summary": "Plataformas como Netflix, Disney+ e Amazon Prime Video serão obrigadas a investir 8% de suas receitas anuais na Alemanha em produções cinematográficas e televisivas locais.",
+      "repertoryTip": "Use como exemplo de regulação da economia digital, proteção cultural e soberania nacional em redações sobre tecnologia, cultura e globalização.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Economia Digital",
+        "Regulação",
+        "Cultura",
+        "Streaming"
+      ],
+      "subjects": [
+        "Geografia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/alemanha-obriga-servi%C3%A7os-de-streaming-a-investir-em-produ%C3%A7%C3%B5es-locais/a-80261680?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T12:19:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T12:36:48.042Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "4f36bbaedf601110b8b370b1",
       "title": "COP 31 ainda deve respostas às juventudes",
       "summary": "Mensagem cobra que o presente e o futuro não fiquem nas mãos de quem reduz a vida a lucro, exigindo reparação e compromissos climáticos que saiam do papel.",
@@ -6180,66 +6238,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T18:51:34.644Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "4c2fcc36d0a733338c6da602",
-      "title": "Alianças, traições e 'medo' do extremismo: quem vai ficar com o trono do Senado?",
-      "summary": "Reportagem da Agência Pública analisa a disputa pela presidência do Senado com 40 novos parlamentares e maioria do PL, examinando como a escolha pode afetar o governo Lula 4 e o STF, entre alianças e receios de extremismo.",
-      "repertoryTip": "Use como exemplo de articulação política, poder legislativo e relações entre Executivo, Legislativo e Judiciário, relevante para redações sobre democracia, instituições e polarização política.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Presidência do Senado",
-        "Poder Legislativo",
-        "Democracia",
-        "Polarização Política"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/aliancas-traicoes-e-medo-do-extremismo-quem-vai-ficar-com-o-trono-do-senado/",
-      "publishedAt": "2026-12-16T18:19:22.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T23:36:29.655Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "67c9ee89680294bbfa5d990b",
-      "title": "Currais de pesca são alternativa de baixo custo contra erosão na Amazônia",
-      "summary": "Pesquisadores da UFPA testam em Salinópolis currais de pesca como alternativa até 99% mais barata que orlas de concreto para conter erosão na Amazônia.",
-      "repertoryTip": "Apresente como solução sustentável e de baixo custo para erosão costeira em redações sobre meio ambiente e Amazônia.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Amazônia",
-        "Erosão Costeira",
-        "UFPA",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/videos/currais-de-pesca-contra-a-erosao-alternativa-de-r-10-mil-testada-na-amazonia-para-proteger-o-litoral/",
-      "publishedAt": "2026-12-16T18:15:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T18:51:34.644Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 263,
+      "checkedAt": "2026-12-18T12:36:13.530Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 262,
       "checkedAt": "2026-12-18T12:06:02.051Z",
@@ -6410,16 +6420,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 243,
-      "checkedAt": "2026-12-18T02:36:24.473Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T12:06:02.051Z"
+  "updatedAt": "2026-12-18T12:36:13.530Z"
 }
