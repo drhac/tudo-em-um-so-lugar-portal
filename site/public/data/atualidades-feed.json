@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "cb51de1084a75f0588439943",
+      "title": "Congresso aprova LDO 2027 com meta de superávit primário de R$ 73,2 bilhões",
+      "summary": "O Congresso Nacional aprovou a Lei de Diretrizes Orçamentárias para 2027, com previsão de despesas de R$ 7,5 trilhões e meta de superávit primário de R$ 73,2 bilhões, equivalente a 0,5% do PIB.",
+      "repertoryTip": "Cite em redações sobre gestão fiscal, papel do Estado e orçamento público, discutindo prioridades orçamentárias e responsabilidade fiscal nas contas do governo federal.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Superávit Primário",
+        "LDO 2027",
+        "Política Fiscal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes",
+      "publishedAt": "2026-12-18T02:55:42.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T03:06:25.531Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9fbe268af1031a5578847c4a",
       "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
       "summary": "O Congresso Nacional aprovou o Projeto de Lei Orçamentária Anual (PLOA) de 2027 em sessão conjunta. A proposta prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo em R$ 1.743.",
@@ -6202,37 +6230,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T14:51:45.074Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "7ff5211c3157cdded4869422",
-      "title": "Flávio Arns destaca produção legislativa e debates da CCT no biênio",
-      "summary": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) realizou 85 reuniões e apreciou 847 matérias ao longo dos últimos dois anos, segundo balanço apresentado pelo senador Flávio Arns. A agenda incluiu 41 audiências públicas e 35 reuniões, marcando o encerramento do biênio de sua presidência.",
-      "repertoryTip": "Cite como exemplo do funcionamento do Poder Legislativo, comissões temáticas e produção de leis relacionadas a ciência, tecnologia e inovação no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Legislação",
-        "Ciência e Tecnologia",
-        "Senado Federal",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/flavio-arns-destaca-producao-legislativa-e-debates-da-cct-no-bienio",
-      "publishedAt": "2026-12-16T14:24:14.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T14:51:45.074Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 244,
+      "checkedAt": "2026-12-18T03:06:06.273Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 243,
       "checkedAt": "2026-12-18T02:36:24.473Z",
@@ -6403,16 +6412,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 225,
-      "checkedAt": "2026-12-17T17:36:06.354Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T02:36:24.473Z"
+  "updatedAt": "2026-12-18T03:06:06.273Z"
 }
