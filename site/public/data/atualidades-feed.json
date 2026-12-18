@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "268d1e1154d79fc52af4693f",
+      "title": "Congresso decide que despesas do Fust não poderão ser bloqueadas",
+      "summary": "O Congresso Nacional derrubou veto presidencial e decidiu que os recursos do Fundo de Universalização dos Serviços de Telecomunicações (Fust) não poderão sofrer cortes nem limitação de empenho, garantindo sua execução.",
+      "repertoryTip": "Apresente como marco de política pública de inclusão digital e universalização das telecomunicações, relevante para redações sobre tecnologia, educação e cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Fust",
+        "Inclusão Digital",
+        "Política Pública",
+        "Telecomunicações"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/despesas-do-fust-nao-poderao-ser-bloqueadas-decide-congresso",
+      "publishedAt": "2026-12-18T01:02:16.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-18T01:36:26.270Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "01dc88194704d08f14dcaf8e",
       "title": "Congresso rejeita vetos a 18 projetos, que se tornam lei",
       "summary": "O Congresso Nacional rejeitou vetos presidenciais a 18 projetos, que serão convertidos em norma legal. Entre eles, está o projeto que reduz o recolhimento do FGTS e da Previdência para contratação de jovens em primeiro emprego.",
@@ -6198,37 +6227,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T23:06:38.570Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "a55d00d0b3ab757f175f8f1b",
-      "title": "Enamed: nova lei muda regras para punir cursos de Medicina; entenda o que vale para 2025 e 2026",
-      "summary": "O Ministério da Educação arquivou processos de supervisão de cursos de Medicina com base nos resultados de 2025 do Enamed, após disputas judiciais e mudanças nas regras de punição ao longo de 2026.",
-      "repertoryTip": "Aplique em redações sobre qualidade do ensino superior, regulação estatal da educação e formação de profissionais de saúde no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "saude",
-        "historico"
-      ],
-      "topics": [
-        "Ensino Médico",
-        "Enamed",
-        "Regulação Educacional"
-      ],
-      "subjects": [
-        "Redação",
-        "Biologia",
-        "Sociologia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/16/enamed-o-que-vale-para-2025-e-2026.ghtml",
-      "publishedAt": "2026-12-16T13:30:01.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T03:06:34.271Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 241,
+      "checkedAt": "2026-12-18T01:36:05.328Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 240,
       "checkedAt": "2026-12-18T01:06:02.584Z",
@@ -6399,16 +6409,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 222,
-      "checkedAt": "2026-12-17T16:06:10.157Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T01:06:02.584Z"
+  "updatedAt": "2026-12-18T01:36:05.328Z"
 }
