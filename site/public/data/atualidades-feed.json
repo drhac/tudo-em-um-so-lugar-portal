@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "3ba40a09f65ab247ebdcead3",
+      "title": "Nead abre inscrições para curso de português como língua adicional",
+      "summary": "O Nead da UEM oferta 100 vagas para curso de português como língua adicional, voltado a estudantes internacionais, migrantes, refugiados e comunidade externa.",
+      "repertoryTip": "Use como exemplo de políticas de acolhimento a migrantes e refugiados e de internacionalização do ensino superior brasileiro.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Imigração",
+        "Ensino Superior",
+        "Língua Portuguesa",
+        "UEM"
+      ],
+      "subjects": [
+        "Língua Portuguesa",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/nead-abre-inscricoes-para-curso-de-portugues-como-lingua-adicional",
+      "publishedAt": "2026-12-18T18:06:12.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:06:42.748Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "c20ea7067a29c6c53520bc2c",
+      "title": "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade",
+      "summary": "A Fiocruz criou uma rede de pesquisa voltada à saúde da bacia do Rio Doce, com envolvimento da sociedade civil, após o desastre ambiental da região.",
+      "repertoryTip": "Cite em redações sobre desastres ambientais, responsabilidade de empresas e direito à saúde de comunidades afetadas por contaminação.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Rio Doce",
+        "Saúde Ambiental",
+        "Fiocruz",
+        "Participação Social"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-lanca-rede-de-pesquisa-em-saude-do-rio-doce-com-participacao-da-sociedade",
+      "publishedAt": "2026-12-18T17:58:40.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:06:42.748Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9e3ddbd5f73e09debc56dbe0",
       "title": "Senado aprova projeto que facilita reconhecimento de diplomas de mestrado e doutorado do exterior",
       "summary": "A Comissão de Educação do Senado aprovou projeto de lei que simplifica o reconhecimento no Brasil de diplomas de mestrado e doutorado obtidos em instituições de excelência no exterior. O PL 6.156/2026 segue para análise na Câmara dos Deputados.",
@@ -52,6 +109,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T17:06:35.772Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "7a584ff75b8b2c16a2e2a854",
+      "title": "Senado aprova Desenrola para MEIs com R$ 15 bilhões para renegociação de dívidas",
+      "summary": "O Senado aprovou a terceira fase do programa Desenrola (MP 1.393/2026), que agora inclui microempreendedores individuais. O governo vai liberar cerca de R$ 15 bilhões para adquirir dívidas dos beneficiados.",
+      "repertoryTip": "Use como exemplo de política de inclusão financeira e apoio a pequenos negócios em redações sobre economia, empreendedorismo e superação do endividamento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desenrola",
+        "MEI",
+        "Endividamento",
+        "Política Econômica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-desenrola-para-meis",
+      "publishedAt": "2026-12-18T16:56:27.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T18:06:42.748Z",
+      "relevanceScore": 4
     },
     {
       "id": "ae5728cdef71048b64343f50",
@@ -6159,96 +6244,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T05:36:27.528Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "05801613ab25453191248d0a",
-      "title": "Senador questiona atuação da Organização Mundial do Comércio em audiência pública",
-      "summary": "A Comissão de Relações Exteriores e Defesa Nacional do Senado promoveu audiência pública sobre os desafios da indústria brasileira no cenário internacional. O senador Esperidião Amin questionou a atuação efetiva da OMC na resolução de conflitos entre países.",
-      "repertoryTip": "Cite em redações sobre geopolítica, comércio internacional e soberania nacional, discutindo o papel de organismos multilaterais e os desafios da indústria brasileira frente à globalização.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "OMC",
-        "Comércio Internacional",
-        "Indústria Brasileira",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/esperidiao-amin-questiona-atuacao-da-organizacao-mundial-do-comercio",
-      "publishedAt": "2026-12-16T22:21:33.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T22:36:27.675Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f8739dd3b5aed86d603d05a0",
-      "title": "Comissão aprova projeto que proíbe afretamento de embarcação estrangeira em hidrovia nacional",
-      "summary": "A comissão aprovou projeto que proíbe o afretamento de embarcação estrangeira em hidrovia nacional. O texto poderá seguir para o Senado, visando fortalecer a navegação de bandeira brasileira e a soberania sobre vias navegáveis internas.",
-      "repertoryTip": "Use como exemplo de política de soberania nacional e proteção de recursos hídricos em redações sobre infraestrutura, transporte fluvial e desenvolvimento regional.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Hidrovias",
-        "Soberania Nacional",
-        "Transporte Fluvial",
-        "Legislação"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330421-comissao-aprova-projeto-que-proibe-afretamento-de-embarcacao-estrangeira-em-hidrovia-nacional",
-      "publishedAt": "2026-12-16T22:19:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T22:36:27.675Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ff2b6ad0ce70cb1a98bc90f9",
-      "title": "Câmara aprova regras para produção e venda de suplementos alimentares",
-      "summary": "A Câmara dos Deputados aprovou o PL 5229/2025, que estabelece normas para produção, publicidade, comercialização e fiscalização de suplementos alimentares, como whey protein e creatina. O texto cria obrigações para fabricantes, importadores, distribuidores e plataformas digitais, visando proteger a saúde do consumidor e garantir transparência nas informações.",
-      "repertoryTip": "Cite como exemplo de regulação estatal e proteção do consumidor em redações sobre saúde pública, mercado de suplementos e responsabilidade de plataformas digitais, vinculando ao direito à informação e à saúde.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "Suplementos Alimentares",
-        "Legislação",
-        "Proteção do Consumidor",
-        "Saúde Pública"
-      ],
-      "subjects": [
-        "Redação",
-        "Biologia",
-        "Sociologia"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares",
-      "publishedAt": "2026-12-16T22:01:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T22:36:27.675Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 274,
+      "checkedAt": "2026-12-18T18:06:17.168Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 273,
       "checkedAt": "2026-12-18T17:36:16.090Z",
@@ -6419,16 +6426,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 254,
-      "checkedAt": "2026-12-18T08:06:49.864Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T17:36:16.090Z"
+  "updatedAt": "2026-12-18T18:06:17.168Z"
 }
