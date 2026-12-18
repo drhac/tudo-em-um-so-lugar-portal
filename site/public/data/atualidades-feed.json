@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "d0aa7c955dd67e043aa42681",
+      "title": "Luigi Mangione é condenado a 35 anos por morte de CEO de plano de saúde nos EUA",
+      "summary": "Luigi Mangione se declarou culpado pelo assassinato de Brian Thompson, CEO da UnitedHealthcare, em dezembro de 2024, e foi condenado a 35 anos de prisão nos Estados Unidos.",
+      "repertoryTip": "Cite em redações sobre sistema de saúde privado, desigualdade no acesso à saúde e violência motivada por insatisfação com serviços de planos de saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Planos de Saúde",
+        "Estados Unidos",
+        "Violência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmly5y30n137o",
+      "publishedAt": "2026-12-18T21:49:26.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T21:51:32.153Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d0f2e58c2d50a875f6f311af",
+      "title": "Novas manchas de óleo devem chegar ao litoral da Paraíba",
+      "summary": "O ministro do Meio Ambiente e Mudança do Clima alertou que novas manchas de óleo devem chegar ao litoral sul da Paraíba nas próximas horas. Medidas de monitoramento, coleta e identificação do agente causador estão sendo adotadas.",
+      "repertoryTip": "Use como exemplo de desastre ambiental e desafios da governança climática em redações sobre meio ambiente, responsabilidade estatal e proteção de biomas costeiros.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Poluição Oceânica",
+        "Meio Ambiente",
+        "Litoral",
+        "Desastre Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
+      "publishedAt": "2026-12-18T21:43:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T21:51:32.153Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a0322066d738a4f688840593",
+      "title": "Projeto Meros do Brasil premia ações de conservação do oceano em 2027",
+      "summary": "A segunda edição do prêmio foca na crise climática e em soluções da sociedade para proteger ecossistemas marinhos e costeiros, com inscrições abertas até 14 de janeiro.",
+      "repertoryTip": "Exemplo de iniciativa socioambiental e conservação marinha para redações sobre sustentabilidade, oceanos e engajamento da sociedade civil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Conservação Marinha",
+        "Mudanças Climáticas",
+        "Ecossistemas Costeiros",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/projeto-meros-do-brasil-vai-premiar-acoes-de-conservacao-do-oceano-em-2027/",
+      "publishedAt": "2026-12-18T21:21:20.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T21:51:32.153Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ccd0395b8e2525057fae8bfe",
       "title": "STF homologa acordo para manter BRB como banco público",
       "summary": "O ministro Luiz Fux homologou acordo entre o Governo do Distrito Federal e a União para reestruturar financeiramente o Banco de Brasília (BRB). A instituição, em crise após operações com o Banco Master, permanecerá pública e sob controle distrital, afastando a federalização.",
@@ -85,6 +172,35 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T21:21:39.638Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "190c81cfd000c483a67e605b",
+      "title": "Senadores defendem fortalecimento da indústria da informação no DF em sessão especial",
+      "summary": "Durante sessão especial pelos 40 anos do Sinfor/DF, senadores defenderam instrumentos legislativos para criar ambiente favorável ao avanço tecnológico e geração de oportunidades no país.",
+      "repertoryTip": "Repertório sobre tecnologia da informação, desenvolvimento econômico e papel do Estado na inovação para redações de ciências humanas e redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Tecnologia da Informação",
+        "Indústria",
+        "Legislação",
+        "Desenvolvimento Econômico"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial",
+      "publishedAt": "2026-12-18T20:27:34.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T21:51:32.153Z",
+      "relevanceScore": 3
     },
     {
       "id": "59858b687db38ea90f9c296a",
@@ -6114,125 +6230,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T02:06:37.358Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "e4352daa1ec32720b87b997b",
-      "title": "Política Nacional de Diagnóstico Laboratorial no SUS vai à sanção",
-      "summary": "O Senado aprovou projeto que institui a Política Nacional de Diagnóstico Laboratorial para integrar laboratórios de análises clínicas ao SUS, garantindo acesso universal, seguro e de qualidade. A política prevê reorganizar e expandir a rede de laboratórios clínicos e estimular a produção nacional de insumos, reagentes e equipamentos.",
-      "repertoryTip": "Repertório forte para Redação sobre direito à saúde, universalização do SUS e soberania nacional na produção de insumos de saúde.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "SUS",
-        "Política Pública de Saúde",
-        "Legislação",
-        "Diagnóstico Laboratorial"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Biologia"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/politica-nacional-de-diagnostico-laboratorial-no-sus-vai-a-sancao",
-      "publishedAt": "2026-12-17T03:26:42.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T09:36:23.257Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a3dcd388d45e316f5213e71c",
-      "title": "Senado aprova criação do Dia Nacional de Conscientização sobre Doenças do Sangue",
-      "summary": "O Senado aprovou projeto de lei que institui o Dia Nacional de Conscientização sobre as Doenças do Sangue, a ser celebrado anualmente em 21 de março. O PL 5.981/2025 segue para sanção presidencial e prevê campanhas de conscientização sobre diagnósticos e desafios dos pacientes.",
-      "repertoryTip": "Use como exemplo de política pública de saúde e direitos dos pacientes, vinculando à cidadania, à visibilidade de doenças raras e ao papel do Estado na promoção da saúde.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "Política Pública",
-        "Direitos Humanos",
-        "Saúde",
-        "Legislação"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Biologia"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/aprovada-criacao-do-dia-nacional-de-conscientizacao-sobre-doencas-do-sangue",
-      "publishedAt": "2026-12-17T03:25:28.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T10:06:25.162Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "e6556011ea55467f56e2354c",
-      "title": "Senado aprova adiamento de IBS e CBS para produtor rural na venda de produtos in natura",
-      "summary": "O Plenário do Senado aprovou, por 48 votos a 8, projeto que permite ao produtor rural adiar o pagamento do IBS e da CBS sobre vendas de produtos in natura para outras empresas. O PLP 342/2026 foi relatado pelo senador Wellington Fagundes.",
-      "repertoryTip": "Cite em discussões sobre reforma tributária, agricultura familiar e política pública para o campo, conectando à tributação sobre o consumo e desenvolvimento rural.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Reforma Tributária",
-        "Agricultura Familiar",
-        "IBS",
-        "CBS"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
-      "publishedAt": "2026-12-17T03:15:25.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T10:36:34.757Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1dbef6db2b0d9ef1c3715d6e",
-      "title": "Senado aprova crédito rural para cooperativas instalarem usinas solares",
-      "summary": "O Plenário do Senado aprovou o PL 1.707/2024, que permite a cooperativas de agricultores familiares atendidos pelo Pronaf usar crédito rural para financiar pequenas usinas de energia solar (microgeração ou minigeração). O projeto volta para votação na Câmara dos Deputados.",
-      "repertoryTip": "Use como exemplo de política pública de incentivo à energia renovável e agricultura familiar, conectando sustentabilidade, desenvolvimento rural e transição energética.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Energia Solar",
-        "Agricultura Familiar",
-        "Pronaf",
-        "Crédito Rural"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciências",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cooperativas-poderao-usar-credito-rural-para-pequenas-usinas-de-energia-solar",
-      "publishedAt": "2026-12-17T03:11:38.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T11:06:38.994Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 281,
+      "checkedAt": "2026-12-18T21:51:09.495Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 280,
       "checkedAt": "2026-12-18T21:21:14.731Z",
@@ -6403,16 +6412,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 261,
-      "checkedAt": "2026-12-18T11:36:14.026Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T21:21:14.731Z"
+  "updatedAt": "2026-12-18T21:51:09.495Z"
 }
