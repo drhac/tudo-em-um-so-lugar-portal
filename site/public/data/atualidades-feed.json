@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "dc7f364ef27397118cd4263a",
+      "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+      "summary": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo a Receita Federal. No acumulado de janeiro a novembro, a arrecadação alcançou R$ 2,899 trilhões, alta real de 6,99%.",
+      "repertoryTip": "Cite como exemplo de crescimento da arrecadação pública e sua relação com políticas fiscais e investimentos em áreas sociais em redações de economia e geografia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Arrecadação Federal",
+        "Economia",
+        "Política Fiscal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+      "publishedAt": "2026-12-18T14:52:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T15:07:02.425Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b8a2edec70f9ef8449b4b691",
+      "title": "Seminário debate políticas públicas para pessoas com deficiência",
+      "summary": "A Comissão de Defesa dos Direitos das Pessoas com Deficiência da Câmara dos Deputados promove seminário sobre políticas públicas e planejamento governamental voltados às pessoas com deficiência. O debate aborda acessibilidade e ocorre no plenário 13, às 10 horas, atendendo a pedido da deputada Erika Kokay (PT-DF).",
+      "repertoryTip": "Use como exemplo de inclusão social, acessibilidade e direitos humanos em redações sobre cidadania e políticas públicas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos das Pessoas com Deficiência",
+        "Acessibilidade",
+        "Políticas Públicas",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
+      "publishedAt": "2026-12-18T14:49:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T15:07:02.425Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "dbc7b7f8f6c266d95dac9584",
       "title": "Lei institucionaliza Força Nacional do SUS",
       "summary": "Norma detalha atribuições da Força Nacional do SUS, amplia possibilidades de composição das equipes e dá respaldo legal à estrutura de atuação emergencial no sistema de saúde público.",
@@ -28,6 +83,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "f3ffbecdbb3cdc91553403df",
+      "title": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
+      "summary": "A câmara alta do Parlamento alemão pede ao governo federal a criação de uma comissão para avaliar banimento da AfD ou exclusão do partido de ultradireita de mecanismos de financiamento público. O debate envolve limites à atuação de partidos extremistas na democracia alemã.",
+      "repertoryTip": "Cite em redações sobre democracia, extremismo de direita e limites à liberdade de organização partidária em sociedades democráticas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Democracia",
+        "Extremismo de Direita",
+        "Alemanha",
+        "Partidos Políticos"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibi%C3%A7%C3%A3o-da-afd/a-80262720?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T14:23:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T15:07:02.425Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4e87644c9d55f392a38dc585",
       "title": "CI aprova regras para reaproveitar plataformas de petróleo",
       "summary": "Comissão de Infraestrutura do Senado aprovou proposta que obriga empresas de petróleo e gás a avaliar alternativas de reaproveitamento de plataformas no planejamento de desativação, como transformá-las em subestações elétricas para parques eólicos.",
@@ -52,6 +135,34 @@
       "publishedAt": "2026-12-18T14:21:28.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T14:36:35.970Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0c7560453a2085187f7beebd",
+      "title": "Ciência mundial cresce cinco vezes em 30 anos com Ásia no topo",
+      "summary": "A produção científica mundial disparou e mudou de eixo, com a Ásia no topo. O crescimento de cinco vezes em 30 anos reflete mudanças na geopolítica do conhecimento e na distribuição da pesquisa científica global. O dado é relevante para debates sobre educação, ciência e tecnologia.",
+      "repertoryTip": "Use como exemplo de transformação da produção científica global e ascensão da Ásia em redações sobre educação, ciência e geopolítica do conhecimento.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Produção Científica",
+        "Ásia",
+        "Educação",
+        "Geopolítica do Conhecimento"
+      ],
+      "subjects": [
+        "Física",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/ciencia-mundial-cresce-cinco-vezes-em-30-anos-com-asia-no-topo/",
+      "publishedAt": "2026-12-18T14:13:20.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T15:07:02.425Z",
       "relevanceScore": 4
     },
     {
@@ -82,6 +193,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T14:07:11.169Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "9638569380d361a6901cd613",
+      "title": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina",
+      "summary": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI. A pesquisa aponta para custos elevados e riscos à saúde infantil decorrentes de infecções respiratórias graves na região.",
+      "repertoryTip": "Cite em redações sobre saúde pública, SUS e vulnerabilidade infantil, destacando a necessidade de investimento em atenção básica e pediatria.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Infantil",
+        "Infecções Respiratórias",
+        "América Latina",
+        "UTI Pediátrica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Saúde",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/ciencias/gravidade-das-infeccoes-respiratorias-infantis-eleva-custos-e-riscos-a-saude-na-america-latina/",
+      "publishedAt": "2026-12-18T13:54:33.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T15:07:02.425Z",
+      "relevanceScore": 4
     },
     {
       "id": "8b000509692630fda844b1e6",
@@ -6106,154 +6245,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T00:06:22.432Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "a667d35fc78520b30deb0747",
-      "title": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
-      "summary": "A Fundação Biblioteca Nacional, a ABIN e o LNCC firmaram protocolo de intenções para criar uma inteligência artificial brasileira. O projeto utilizará mais de 3 milhões de documentos de livre acesso, incluindo mais de 8 mil títulos de periódicos.",
-      "repertoryTip": "Cite como exemplo de soberania tecnológica e uso do patrimônio cultural para inovação nacional na Redação ENEM e vestibulares.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Biblioteca Nacional",
-        "Soberania Tecnológica",
-        "Patrimônio Cultural"
-      ],
-      "subjects": [
-        "Redação",
-        "Tecnologia",
-        "História"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
-      "publishedAt": "2026-12-16T20:16:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:36:26.792Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "859d9241231aa20808a16226",
-      "title": "Política de economia circular, que prioriza reúso e conserto, vai à sanção",
-      "summary": "O Senado aprovou o PL 1.874/2022, que institui a Política Nacional de Economia Circular, priorizando reaproveitamento, reparo, reúso e remanufatura de materiais e produtos. O projeto segue para sanção presidencial.",
-      "repertoryTip": "Excelente repertório para Redação sobre sustentabilidade, consumo consciente e políticas públicas ambientais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Economia Circular",
-        "Sustentabilidade",
-        "Política Nacional",
-        "Reciclagem"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/politica-de-economia-circular-que-prioriza-reuso-e-conserto-vai-a-sancao",
-      "publishedAt": "2026-12-16T20:14:24.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:36:26.792Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "3861a1aa7c441d1113bf6e55",
-      "title": "Governo pede mudanças no Orçamento de 2027 após aprovação de medidas de ajuste fiscal",
-      "summary": "Uma das propostas destina R$ 1,8 bilhão à gestão e à fiscalização de benefícios previdenciários e assistenciais, após aprovação de medidas de ajuste fiscal.",
-      "repertoryTip": "Útil para discutir gasto público, previdência e desigualdade social na Redação e em questões de Economia e Sociologia.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Ajuste Fiscal",
-        "Previdência Social",
-        "Desigualdade"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330486-governo-pede-mudancas-no-orcamento-de-2027-apos-aprovacao-de-medidas-de-ajuste-fiscal",
-      "publishedAt": "2026-12-16T20:13:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:36:26.792Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3f04afb887f819599957311d",
-      "title": "São Paulo está entre as melhores cidades do mundo, mas é marcada pela desigualdade socioespacial",
-      "summary": "Pesquisa aponta São Paulo entre as melhores cidades do mundo, mas destaca desigualdade socioespacial, com dificuldades de mobilidade, acesso a serviços públicos e vulnerabilidade ambiental na Zona Sul.",
-      "repertoryTip": "Use como exemplo de desigualdade urbana, segregação espacial e desafios de políticas públicas em metrópoles brasileiras.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "ambiental"
-      ],
-      "topics": [
-        "Desigualdade Urbana",
-        "Metrópoles",
-        "Mobilidade",
-        "Direito à Cidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/radio-usp/sao-paulo-esta-entre-as-melhores-cidades-do-mundo-mas-e-marcada-pela-desigualdade-socioespacial/",
-      "publishedAt": "2026-12-16T20:05:42.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T00:36:25.503Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "572735d8a373f3c931138cd4",
-      "title": "ViaMobilidade tem sete dias para se pronunciar sobre processos de intervenção em trens de SP",
-      "summary": "A Artesp deu prazo de sete dias para a ViaMobilidade apresentar alegações finais sobre processos administrativos sancionadores, após anuncio de intervenção nas linhas 8 e 9 de trens metropolitanos.",
-      "repertoryTip": "Cite para debater regulação de serviços públicos, mobilidade urbana e responsabilidade do Estado na concessão de transporte.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Mobilidade Urbana",
-        "Transporte Público",
-        "Regulação",
-        "São Paulo"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
-      "publishedAt": "2026-12-16T20:05:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T21:06:33.949Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 268,
+      "checkedAt": "2026-12-18T15:06:24.941Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 267,
       "checkedAt": "2026-12-18T14:36:08.691Z",
@@ -6424,16 +6427,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 248,
-      "checkedAt": "2026-12-18T05:06:11.755Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T14:36:08.691Z"
+  "updatedAt": "2026-12-18T15:06:24.941Z"
 }
