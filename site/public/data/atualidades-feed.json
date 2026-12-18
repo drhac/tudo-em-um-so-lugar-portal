@@ -1,6 +1,113 @@
 {
   "items": [
     {
+      "id": "c37b002610649b5c650b0817",
+      "title": "Ciência UFPR: Conheça oito pioneirismos da UFPR",
+      "summary": "A UFPR destaca pioneirismos como a criação do primeiro laboratório de Genética Humana do país e os primeiros transplantes de medula óssea da América Latina.",
+      "repertoryTip": "Use como exemplo de produção científica e inovação brasileira em redações sobre educação, ciência e desenvolvimento nacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Ciência",
+        "UFPR",
+        "Pesquisa"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/ciencia-ufpr-ela-chegou-primeiro-conheca-oito-pioneirismos-da-ufpr/",
+      "publishedAt": "2026-12-18T19:22:21.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:36:48.770Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "164622e22713a9e52005b353",
+      "title": "Inés Santos: a mulher que transformou a própria casa em refúgio contra a violência em uma das regiões mais perigosas do Equador",
+      "summary": "Líder comunitária premiada pelo ACNUR acolhe em sua casa crianças e adolescentes expostos à violência em uma das regiões mais perigosas do Equador, segundo a BBC News Brasil.",
+      "repertoryTip": "Cite como exemplo de ação comunitária, proteção de crianças e enfrentamento à violência em redações sobre direitos humanos e segurança pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Violência",
+        "Direitos Humanos",
+        "Equador"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqrmggmvd93go",
+      "publishedAt": "2026-12-18T19:17:47.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:36:48.770Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f12baec12dff792b64e1a5a6",
+      "title": "Relatora prevê herança digital e regime de bens 'sob medida' no Código Civil",
+      "summary": "O relatório da senadora Soraya Thronicke sobre direito das famílias e sucessões prevê que casais possam criar regime de bens próprio e proíba o casamento de menores de 18 anos. As mudanças constam da atualização do Código Civil em análise no Senado.",
+      "repertoryTip": "Cite em redações sobre família, direitos civis, herança digital e atualização da legislação frente a novos arranjos sociais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Código Civil",
+        "Direito das Famílias",
+        "Herança Digital"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/18/relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-no-codigo-civil",
+      "publishedAt": "2026-12-18T19:15:52.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:36:48.770Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bd8d59990bffcef7ae583ae9",
+      "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+      "summary": "A Dívida Pública Federal está acima de R$ 9,5 trilhões, em nível recorde, e deve somar entre R$ 10,9 trilhões e R$ 11,5 trilhões ao fim de 2027, segundo o Tesouro Nacional. Os dados constam do Plano Anual de Financiamento (PAF) da dívida pública para 2027.",
+      "repertoryTip": "Cite como exemplo de desafio fiscal e econômico do Brasil em redações sobre gestão pública, juros e impacto dos gastos com dívida sobre investimentos sociais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Dívida Pública",
+        "Economia",
+        "Tesouro Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
+      "publishedAt": "2026-12-18T19:05:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:36:48.770Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "260f8fd6f488967e41c59762",
       "title": "UEM publica cinco editais de mobilidade acadêmica internacional",
       "summary": "A Universidade Estadual de Maringá publicou cinco editais com 44 bolsas para diferentes modalidades de mobilidade acadêmica internacional. A oportunidade faz parte de programa liderado pela universidade.",
@@ -24,6 +131,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T19:06:50.202Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "21a592cd7fd56886d362a990",
+      "title": "Raoni: uma vida de vitórias sobre a selvageria dos brasileiros",
+      "summary": "Reportagem da Agência Pública conta a história da luta de Raoni pelos povos indígenas brasileiros, narrada pelo jornalista e doutor em antropologia Spensy Pimentel.",
+      "repertoryTip": "Use como referência de liderança indígena, defesa da Amazônia e resistência socioambiental em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Amazônia",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/raoni-uma-vida-de-vitorias-sobre-a-selvageria-dos-brasileiros/",
+      "publishedAt": "2026-12-18T19:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T19:36:48.770Z",
+      "relevanceScore": 4
     },
     {
       "id": "9e73027dc6d9c93fb4fbd1a5",
@@ -6096,150 +6231,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T01:06:26.026Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "37d1b6800ea5baa3f26deae7",
-      "title": "Professor André Aires, espancado no Rio, recebe alta hospitalar",
-      "summary": "O professor e escritor André Aires recebeu alta após 32 dias internado por espancamento ao tentar defender uma mulher e acionar a polícia no Rio de Janeiro.",
-      "repertoryTip": "Use para discutir violência urbana, papel do educador e falhas na segurança pública como repertório sociocultural.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Violência Urbana",
-        "Segurança Pública",
-        "Educação",
-        "Rio de Janeiro"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
-      "publishedAt": "2026-12-17T00:30:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T01:36:22.518Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0e3193b97413d149858cf3b2",
-      "title": "Chuva e ventos fortes provocam transtornos em municípios do Rio de Janeiro",
-      "summary": "Defesa Civil do Rio e Cemaden-RJ acompanham temporais com ventania e quedas de árvores em municípios fluminenses; 37 alertas de nível severo foram enviados a 34 cidades pelo sistema Defesa Civil Alerta.",
-      "repertoryTip": "Use como exemplo de eventos climáticos extremos, vulnerabilidade urbana e importância de sistemas de alerta e defesa civil nas redações sobre meio ambiente e cidades.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Eventos Climáticos Extremos",
-        "Defesa Civil",
-        "Chuvas",
-        "Urbanização"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciências",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
-      "publishedAt": "2026-12-17T00:22:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T02:06:31.573Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "53d091311216560986e321be",
-      "title": "Câmara aprova projeto que anula tempo diminuído de pena em caso de falta grave do preso",
-      "summary": "A Câmara dos Deputados aprovou projeto que retira a redução de pena de presos que cometem falta grave. O texto será enviado ao Senado.",
-      "repertoryTip": "Cite em redações sobre sistema prisional, direitos humanos, ressocialização e segurança pública no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Sistema Prisional",
-        "Direitos Humanos",
-        "Legislação",
-        "Segurança Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330700-camara-aprova-projeto-que-anula-o-tempo-diminuido-de-pena-em-caso-de-falta-grave-do-preso",
-      "publishedAt": "2026-12-17T00:17:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T00:36:25.503Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "58816676ed787b76576f8ea5",
-      "title": "SUS permitirá receitas médicas com desenhos e vídeos para pacientes com baixo letramento",
-      "summary": "A partir de janeiro, profissionais do SUS poderão usar desenhos e vídeos nas receitas para orientar pacientes com baixo letramento ou deficiência visual. A medida foi anunciada pelo Ministério da Saúde em acordo com a plataforma Cuidado para Todos, de Petrolina (PE).",
-      "repertoryTip": "Cite como exemplo de políticas de acessibilidade e inclusão no SUS, vinculando saúde ao direito à informação e à igualdade na Redação do ENEM ou UFPR.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "SUS",
-        "Acessibilidade",
-        "Saúde Pública",
-        "Inclusão"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
-      "publishedAt": "2026-12-17T00:04:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T02:36:33.187Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "9404ddb48e76c48e7cf30580",
-      "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-      "summary": "O Gecex-Camex decidiu manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto e minerais betuminosos. A medida, anunciada pelo MDIC, terá validade de até 60 dias.",
-      "repertoryTip": "Cite como exemplo de política econômica e proteção de recursos naturais na redação sobre desenvolvimento sustentável ou soberania nacional.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental"
-      ],
-      "topics": [
-        "Petróleo",
-        "Comércio Exterior",
-        "Tributação"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
-      "publishedAt": "2026-12-16T23:47:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T00:06:22.432Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 277,
+      "checkedAt": "2026-12-18T19:36:23.426Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 276,
       "checkedAt": "2026-12-18T19:06:26.498Z",
@@ -6410,16 +6413,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 257,
-      "checkedAt": "2026-12-18T09:36:10.187Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T19:06:26.498Z"
+  "updatedAt": "2026-12-18T19:36:23.426Z"
 }
