@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "8ca1c4281e6e67c492a0e7d5",
+      "title": "Pelo menos quatro milhões de mulheres sofreram a primeira violência sexual até os 9 anos de idade",
+      "summary": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual antes de completarem 14 anos de idade no Brasil. Os dados do IBGE revelam que parte significativa dessas vítimas teve o primeiro abuso ainda na infância, até os 9 anos.",
+      "repertoryTip": "Use como dado estatístico sobre violência de gênero e violação de direitos humanos, reforçando argumentos sobre proteção à infância e políticas públicas de enfrentamento à violência sexual.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Violência Sexual",
+        "Direitos da Mulher",
+        "IBGE",
+        "Infância"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49127-pelo-menos-quatro-milhoes-de-mulheres-sofreram-a-primeira-violencia-sexual-ate-os-9-anos-de-idade.html",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T13:06:46.804Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "7ed9657345d2849b3ab80a3a",
+      "title": "Comissão debate aplicação da Convenção de Haia em casos de violência doméstica",
+      "summary": "A comissão discutiu a aplicação da Convenção de Haia, criada para combater o sequestro internacional de crianças, em situações de violência doméstica. O debate envolve a proteção de menores e a articulação entre ordens jurídicas nacionais e internacionais.",
+      "repertoryTip": "Cite em argumentos sobre proteção da infância, direitos humanos e cooperação jurídica internacional, conectando convenções globais à realidade da violência doméstica no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Convenção de Haia",
+        "Violência Doméstica",
+        "Direitos da Criança",
+        "Direito Internacional"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331368-comissao-debate-aplicacao-da-convencao-de-haia-em-casos-de-violencia-domestica",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T13:06:46.804Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3bde927608ba842a9740cffd",
+      "title": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
+      "summary": "Duas manchas de óleo foram avistadas por satélites do Ibama no mar próximo ao litoral sul da Paraíba, indicando possível derramamento por embarcação. Banhistas já haviam notado indícios de poluição em diferentes praias do estado. O Ministério do Meio Ambiente e Mudança do Clima divulgou a nota.",
+      "repertoryTip": "Cite como exemplo de desastre ambiental e falha na fiscalização de crimes ambientais, conectando à responsabilidade estatal e aos impactos sobre comunidades costeiras e biodiversidade marinha.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Poluição Marinha",
+        "Litoral Nordeste",
+        "Fiscalização Ambiental",
+        "Ibama"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste",
+      "publishedAt": "2026-12-18T12:51:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T13:06:46.804Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "00e8aedc8f6ac1b06892d6a7",
       "title": "CCJ aprova mudanças em regras sobre testemunhas, interdição e cobrança de dívidas",
       "summary": "A Comissão de Constituição e Justiça da Câmara aprovou projeto de lei que altera regras sobre testemunhas, interdição e cobrança de dívidas; a matéria ainda será analisada pelo Senado.",
@@ -225,6 +312,35 @@
       "publishedAt": "2026-12-18T10:05:47.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T12:06:29.103Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e6205b62f9c9ea0b9677b3ce",
+      "title": "Recuperação do financiamento da Ciência no Brasil também deve assegurar a equidade regional",
+      "summary": "O artigo argumenta que o aumento de recursos para a ciência brasileira não basta por si só; o verdadeiro êxito será medido pela capacidade de transformar a geografia histórica das oportunidades no país. A equidade regional é apresentada como critério essencial da política científica.",
+      "repertoryTip": "Aplique em redações sobre ciência, tecnologia e desenvolvimento regional, defendendo que investimento em pesquisa deve reduzir desigualdades entre regiões do Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Financiamento da Ciência",
+        "Equidade Regional",
+        "Pesquisa Científica",
+        "Desenvolvimento"
+      ],
+      "subjects": [
+        "Redação",
+        "Geografia",
+        "Sociologia"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/recuperacao-do-financiamento-da-ciencia-no-brasil-tambem-deve-assegurar-a-equidade-regional-299034",
+      "publishedAt": "2026-12-18T10:05:18.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T13:06:46.804Z",
       "relevanceScore": 4
     },
     {
@@ -6128,119 +6244,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T21:06:29.689Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "1fbcef42c679bc6820518d1b",
-      "title": "Mortes, prisões e incursões militares na Palestina seguem mesmo com novo governo em Israel",
-      "summary": "Relatos da Cisjordânia indicam que violência, prisões e incursões militares continuam na Palestina mesmo após a mudança de governo em Israel.",
-      "repertoryTip": "Cite em discussões sobre geopolítica do Oriente Médio, direitos humanos e conflitos internacionais contemporâneos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Conflito Israel-Palestina",
-        "Direitos Humanos",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/mortes-prisoes-e-incursoes-militares-na-palestina-seguem-mesmo-com-novo-governo-em-israel/",
-      "publishedAt": "2026-12-16T19:00:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:06:38.233Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "fd5a92c1db9e8791c0889db7",
-      "title": "Câmara inaugura nova maquete do Congresso quebrada no 8 de janeiro",
-      "summary": "A Câmara dos Deputados inaugura nova maquete do Congresso Nacional para substituir a danificada durante os atos de 8 de janeiro, junto com exposição sobre Brasília.",
-      "repertoryTip": "Cite como símbolo da reconstrução democrática e patrimônio institucional em redações sobre democracia e 8 de janeiro.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "8 de Janeiro",
-        "Democracia",
-        "Congresso Nacional",
-        "Patrimônio"
-      ],
-      "subjects": [
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330430-camara-inaugura-nova-maquete-do-congresso-para-substituir-a-que-foi-quebrada-no-8-de-janeiro",
-      "publishedAt": "2026-12-16T18:45:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T18:51:34.644Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "8a8cb001d8b1e3f93372065e",
-      "title": "Adolescentes da Fundação CASA conquistam medalhas em Olimpíada de Biologia Sintética",
-      "summary": "Jovens em cumprimento de medida socioeducativa pela Fundação CASA participaram de competição de biologia sintética preparada pela USP e conquistaram medalhas.",
-      "repertoryTip": "Use como exemplo de inclusão educacional e ressocialização por meio da ciência em redações sobre educação e direitos humanos.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Fundação CASA",
-        "Biologia Sintética",
-        "USP",
-        "Inclusão Educacional"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/diversidade/adolescentes-da-fundacao-casa-conquistam-medalhas-em-olimpiada-de-biologia-sintetica/",
-      "publishedAt": "2026-12-16T18:31:06.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T18:51:34.644Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "6526e92d8721fe929af22cef",
-      "title": "Coleção Entomológica da Fiocruz celebra 125 anos",
-      "summary": "A Coleção Entomológica da Fiocruz completa 125 anos e mobiliza a criação de uma rede de acervos científicos no estado do Rio de Janeiro.",
-      "repertoryTip": "Apresente como exemplo de pesquisa científica brasileira e preservação de acervos biológicos para redações sobre ciência e saúde.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Fiocruz",
-        "Entomologia",
-        "Pesquisa Científica",
-        "Acervos Biológicos"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/colecao-entomologica-da-fiocruz-celebra-125-anos-e-mobiliza-criacao-de-rede-de-acervos-no-rj",
-      "publishedAt": "2026-12-16T18:20:43.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T18:51:34.644Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 264,
+      "checkedAt": "2026-12-18T13:06:15.917Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 263,
       "checkedAt": "2026-12-18T12:36:13.530Z",
@@ -6411,16 +6426,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 244,
-      "checkedAt": "2026-12-18T03:06:06.273Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T12:36:13.530Z"
+  "updatedAt": "2026-12-18T13:06:15.917Z"
 }
