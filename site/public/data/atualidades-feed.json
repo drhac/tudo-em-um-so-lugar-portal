@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "14fa005d4c6eab4ef037da6f",
+      "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+      "summary": "O Congresso dos Estados Unidos aprovou lei que proíbe carros chineses até 2042. Sindicatos e montadoras americanas celebram a medida, enquanto a China critica a \"politização\" de questões comerciais e promete defender suas empresas.",
+      "repertoryTip": "Use como exemplo de protecionismo, guerra comercial e geopolítica entre EUA e China em redações sobre economia global e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra Comercial",
+        "EUA",
+        "China",
+        "Protecionismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-at%C3%A9-2042/a-80261181?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T11:04:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T11:36:40.039Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "766a753f8271d09cc934f5ff",
       "title": "Cinco estados avançam na implementação do Código Florestal, afirma estudo",
       "summary": "Estudo da CPI/PUC-Rio indica que processos de automação impulsionaram progressos na implementação do Código Florestal em cinco estados. Desafios incluem ampliar a regularização de passivos ambientais de propriedades cadastradas no CAR.",
@@ -53,6 +82,35 @@
       "publishedAt": "2026-12-18T10:06:22.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T10:36:28.852Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c5b8e46d78a67402a4027817",
+      "title": "Queda de Santiago Peña expõe instabilidade do presidencialismo paraguaio",
+      "summary": "Intervenção do Banco Central no Ueno Bank foi o estopim de crise no Paraguai. O impeachment funciona como ferramenta de persuasão política, mantendo o Partido Colorado no poder com troca de rostos no comando.",
+      "repertoryTip": "Cite em redações sobre presidencialismo, democracia e instabilidade política na América Latina, usando o caso do Paraguai como repertório comparativo.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Presidencialismo",
+        "Paraguai",
+        "Democracia",
+        "América Latina"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Sociologia"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/a-queda-de-santiago-pena-e-a-instabilidade-latente-do-presidencialismo-paraguaio-299243",
+      "publishedAt": "2026-12-18T10:06:01.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T11:36:40.039Z",
       "relevanceScore": 4
     },
     {
@@ -6177,65 +6235,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T18:21:20.731Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "8cadb4ae38207aed9ec4991a",
-      "title": "Enamed: 89% dos bolsistas do Prouni atingem proficiência em Medicina",
-      "summary": "Dados do MEC mostram que 89% dos estudantes de Medicina beneficiados pelo Prouni atingiram o nível de proficiência exigido no Enamed de 2026. O percentual é 16 pontos acima da média nacional, de 73%, indicando bom desempenho dos bolsistas do programa.",
-      "repertoryTip": "Use para discutir políticas de inclusão educacional, o papel do Prouni no acesso ao ensino superior e a qualidade da formação médica no Brasil, conectando educação e saúde pública.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Prouni",
-        "Enamed",
-        "Educação Superior",
-        "Inclusão"
-      ],
-      "subjects": [
-        "Redação",
-        "Biologia",
-        "Sociologia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/16/enamed-89percent-dos-bolsistas-do-prouni-atingem-proficiencia-em-medicina-contra-73percent-na-media-nacional.ghtml",
-      "publishedAt": "2026-12-16T17:54:50.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T21:36:32.743Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "c83ba0a7733380c78d5cda57",
-      "title": "Novo governo em Israel rearranja diplomacia com países árabes",
-      "summary": "O recém-empossado Gadi Eisenkot promete restaurar a posição israelense internacional, enquanto países do Oriente Médio adotam postura pública cautelosa.",
-      "repertoryTip": "Use em redações sobre geopolítica do Oriente Médio, relações internacionais e conflitos regionais contemporâneos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Oriente Médio",
-        "Diplomacia Internacional",
-        "Conflito Árabe-Israelense"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/novo-governo-em-israel-rearranja-diplomacia-com-pa%C3%ADses-%C3%A1rabes/a-80244022?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-16T17:40:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T17:51:49.029Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 261,
+      "checkedAt": "2026-12-18T11:36:14.026Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 260,
       "checkedAt": "2026-12-18T11:06:22.800Z",
@@ -6406,16 +6417,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 241,
-      "checkedAt": "2026-12-18T01:36:05.328Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T11:06:22.800Z"
+  "updatedAt": "2026-12-18T11:36:14.026Z"
 }
