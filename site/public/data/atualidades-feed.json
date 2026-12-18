@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "2ac5edf3513e704112414be7",
+      "title": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
+      "summary": "Geraldo Alckmin, indicado para comandar o Ministério da Segurança Pública a partir de 2027, sinalizou atuação com firmeza contra o crime organizado, priorizando retomada territorial, asfixia financeira e combate a crimes digitais.",
+      "repertoryTip": "Use como exemplo de política pública de segurança e combate ao crime organizado em redações sobre Estado, violência urbana e direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Crime Organizado",
+        "Política Pública",
+        "Ministério da Segurança"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
+      "publishedAt": "2026-12-18T19:45:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T20:12:57.011Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c37b002610649b5c650b0817",
       "title": "Ciência UFPR: Conheça oito pioneirismos da UFPR",
       "summary": "A UFPR destaca pioneirismos como a criação do primeiro laboratório de Genética Humana do país e os primeiros transplantes de medula óssea da América Latina.",
@@ -6202,38 +6231,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T02:06:31.573Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "9547cc46a324d3db4c5d0586",
-      "title": "Desenrola 3.0 é aprovado com inclusão de MEIs na renegociação de dívidas",
-      "summary": "O Senado aprovou a inclusão de microempreendedores individuais no programa Desenrola Brasil 3.0, inicialmente voltado a pessoas físicas. A medida provisória retorna à Câmara após exclusão de dispositivos sobre combustíveis.",
-      "repertoryTip": "Use como repertório sobre políticas de inclusão produtiva, formalização do trabalho e enfrentamento do endividamento de pequenos negócios.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Desenrola Brasil",
-        "MEI",
-        "Política Pública",
-        "Economia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/desenrola-3-0-e-aprovado-com-inclusao-de-meis-na-renegociacao-de-dividas",
-      "publishedAt": "2026-12-17T01:04:50.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-17T01:06:26.026Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 278,
+      "checkedAt": "2026-12-18T20:12:30.281Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 277,
       "checkedAt": "2026-12-18T19:36:23.426Z",
@@ -6404,16 +6413,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 258,
-      "checkedAt": "2026-12-18T10:06:15.231Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T19:36:23.426Z"
+  "updatedAt": "2026-12-18T20:12:30.281Z"
 }
