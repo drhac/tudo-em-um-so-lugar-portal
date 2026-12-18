@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "152987d1e04495a5fae87fb3",
+      "title": "Reino Unido debate fim da Câmara dos Lordes e criação de Senado eleito",
+      "summary": "O primeiro-ministro britânico anunciou plano para extinguir a Câmara dos Lordes, uma das instituições políticas mais antigas do Reino Unido, substituindo-a por Senado eleito pelo voto popular.",
+      "repertoryTip": "Cite em redações sobre democracia, reforma política, bicameralismo e comparação entre sistemas políticos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Reino Unido",
+        "Democracia",
+        "Parlamento",
+        "Reforma Política"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/18/o-que-e-a-camara-dos-lordes-do-reino-unido-primeiro-ministro-quer-senadores-eleitos-no-lugar.ghtml",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T06:06:41.384Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "cb51de1084a75f0588439943",
       "title": "Congresso aprova LDO 2027 com meta de superávit primário de R$ 73,2 bilhões",
       "summary": "O Congresso Nacional aprovou a Lei de Diretrizes Orçamentárias para 2027, com previsão de despesas de R$ 7,5 trilhões e meta de superávit primário de R$ 73,2 bilhões, equivalente a 0,5% do PIB.",
@@ -6204,37 +6232,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-17T22:06:27.806Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "351d328c0c5a1a7535d4472b",
-      "title": "Tabaco ilegal causa prejuízo bilionário e alimenta crime organizado no Brasil",
-      "summary": "Dados apontam mais de R$ 90 bilhões em perdas na última década devido ao tabaco ilegal, fator que alimenta o crescimento do crime organizado.",
-      "repertoryTip": "Aplique em redações sobre segurança pública, crime organizado, economia ilegal e políticas de combate ao tabagismo.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude",
-        "historico"
-      ],
-      "topics": [
-        "Crime Organizado",
-        "Tabaco Ilegal",
-        "Segurança Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/atualidades/podcast-dossie-tabaco-3-macos-paraguaios-a-vapes-asiaticos-o-prejuizo-bilionario-do-tabaco-ilegal-no-brasil/",
-      "publishedAt": "2026-12-16T15:28:05.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T16:51:22.293Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 250,
+      "checkedAt": "2026-12-18T06:06:15.223Z",
+      "sourcesChecked": 30,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 249,
       "checkedAt": "2026-12-18T05:36:12.425Z",
@@ -6405,16 +6414,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 230,
-      "checkedAt": "2026-12-17T20:06:19.975Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T05:36:12.425Z"
+  "updatedAt": "2026-12-18T06:06:15.223Z"
 }
