@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "dbc7b7f8f6c266d95dac9584",
+      "title": "Lei institucionaliza Força Nacional do SUS",
+      "summary": "Norma detalha atribuições da Força Nacional do SUS, amplia possibilidades de composição das equipes e dá respaldo legal à estrutura de atuação emergencial no sistema de saúde público.",
+      "repertoryTip": "Use como repertório sobre fortalecimento do SUS, universalização do acesso à saúde e papel do Estado na garantia de direitos sociais.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "SUS",
+        "Saúde Pública",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
+      "publishedAt": "2026-12-18T14:25:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:36:35.970Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "4e87644c9d55f392a38dc585",
+      "title": "CI aprova regras para reaproveitar plataformas de petróleo",
+      "summary": "Comissão de Infraestrutura do Senado aprovou proposta que obriga empresas de petróleo e gás a avaliar alternativas de reaproveitamento de plataformas no planejamento de desativação, como transformá-las em subestações elétricas para parques eólicos.",
+      "repertoryTip": "Cite como exemplo de transição energética e economia circular, vinculando sustentabilidade ambiental com reaproveitamento de infraestrutura de combustíveis fósseis.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Energia Limpa",
+        "Petróleo",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/18/ci-aprova-regras-para-reaproveitar-plataformas-de-petroleo",
+      "publishedAt": "2026-12-18T14:21:28.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:36:35.970Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "dfc852a39c262f424d443083",
       "title": "Mais Médicos abre 800 vagas em 588 cidades com bolsa de R$ 14,1 mil",
       "summary": "O programa Mais Médicos abriu seleção para quase 800 vagas em 588 municípios de 26 estados, visando atender áreas remotas e desassistidas. A bolsa formação é de R$ 14,1 mil bruta e a inscrição segue até 26 de dezembro.",
@@ -88,6 +142,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "e5a2433ac058d94bd9eb296c",
+      "title": "PF prende empresário apontado como elo entre Ibaneis e Vorcaro",
+      "summary": "A Polícia Federal prendeu Leonardo Valverde em Brasília, apontado como elo entre Daniel Vorcaro, ex-dono do Banco Master, e Ibaneis Rocha, ex-governador do Distrito Federal. O mandado de prisão preventiva foi expedido pelo STF e Valverde se entregou após retornar de viagem ao exterior.",
+      "repertoryTip": "Cite como exemplo de investigação sobre corrupção e relações entre poder político e econômico no Brasil, reforçando argumentos sobre controle social e transparência na gestão pública.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Corrupção",
+        "Política",
+        "STF"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro",
+      "publishedAt": "2026-12-18T13:41:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:36:35.970Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c25eb346816ee1a394585da1",
       "title": "Cooperativa de Rondônia gera renda com restauração de áreas degradadas",
       "summary": "A Coopprojirau mantém ações de restauração ambiental e diversifica fontes de renda mesmo diante da paralisação de parte da agroindústria. A iniciativa une recuperação de áreas destruídas e desenvolvimento econômico local.",
@@ -167,6 +248,33 @@
       "publishedAt": "2026-12-18T13:11:21.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T13:36:35.960Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a11524960d8991cbb5ab6fed",
+      "title": "Ucrânia lança novo ataque contra ponte da Crimeia",
+      "summary": "Rússia informa que ataque com drones interromveu temporariamente o tráfego ferroviário na ponte que liga a península anexada da Crimeia ao território russo; no mês anterior, outro ataque destruiu via rodoviária da estrutura.",
+      "repertoryTip": "Use como exemplo de conflito geopolítico contemporâneo, disputas territoriais e impactos da guerra na Ucrânia nas relações internacionais e na economia global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra na Ucrânia",
+        "Geopolítica",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ucr%C3%A2nia-lan%C3%A7a-novo-ataque-contra-ponte-da-crimeia-diz-r%C3%BAssia/a-80261874?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T13:08:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:36:35.970Z",
       "relevanceScore": 4
     },
     {
@@ -283,6 +391,33 @@
       "publishedAt": "2026-12-18T13:00:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T14:07:11.169Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "05e9d422b5c1d14ade65fcec",
+      "title": "Homens têm percepção mais favorável de saúde física e mental",
+      "summary": "Pesquisa PNDS do IBGE mostra que homens de 15 a 59 anos apresentam percentuais mais elevados de avaliação positiva da saúde física e mental em comparação com mulheres de 15 a 49 anos entrevistadas.",
+      "repertoryTip": "Use para discutir desigualdades de gênero no acesso e percepção da saúde, conectando a pautas de direitos humanos e políticas públicas de atenção básica.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Gênero",
+        "IBGE"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49140-entre-homens-ha-percepcao-mais-favoravel-de-saude-fisica-e-mental.html",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T14:36:35.970Z",
       "relevanceScore": 4
     },
     {
@@ -6116,147 +6251,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T21:06:33.949Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "9addfb41985fb3650fbef73c",
-      "title": "Comissão aprova inclusão do princípio da insignificância no Código Penal",
-      "summary": "Uma comissão aprovou projeto de lei que inclui o princípio da insignificância no Código Penal brasileiro; a proposta segue agora para análise do Senado Federal.",
-      "repertoryTip": "Cite em redações sobre Direito, Justiça e segurança pública para discutir a aplicação da lei e a proporcionalidade das penas.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Código Penal",
-        "Direito",
-        "Legislação"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330417-comissao-aprova-inclusao-do-principio-da-insignificancia-no-codigo-penal",
-      "publishedAt": "2026-12-16T19:56:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:06:38.233Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "2b666411fe2e0e3486ade976",
-      "title": "Israel mata dois soldados de força de paz da ONU em ataque na Síria",
-      "summary": "Um bombardeio atingiu um posto das Nações Unidas em área ocupada por tropas israelenses na Síria, deixando dois mortos e 12 feridos. Israel afirmou que o ataque foi acidental e anunciou a abertura de uma investigação.",
-      "repertoryTip": "Cite em discussões sobre geopolítica do Oriente Médio, papel da ONU em missões de paz e conflitos internacionais, abordando o direito internacional humanitário.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Conflito Síria-Israel",
-        "ONU",
-        "Forças de Paz",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/israel-mata-dois-soldados-de-for%C3%A7a-de-paz-da-onu-em-ataque-na-s%C3%ADria/a-80245086?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-16T19:50:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T21:36:32.743Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "4413b4110e7ec8bc8d1904a0",
-      "title": "Ibama e ICMBio poderão nomear mais 539 aprovados em concursos",
-      "summary": "Decreto autoriza a convocação de 354 excedentes para o Ibama e 185 para o ICMBio. Com a nova medida, o número de nomeações autorizadas nos dois órgãos ambientais chega a 799.",
-      "repertoryTip": "Cite em redações sobre política ambiental, fiscalização, desmatamento e papel dos órgãos estatais na proteção de biomas e unidades de conservação.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Política Ambiental",
-        "Ibama",
-        "ICMBio",
-        "Concursos Públicos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/ibama-e-icmbio-poderao-nomear-mais-539-aprovados-em-concursos-publicos/",
-      "publishedAt": "2026-12-16T19:50:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T23:06:38.570Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d35dfcab9ecfc4addf7d0c4e",
-      "title": "Trabalhadores chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
-      "summary": "Trabalhadores chineses protestaram contra salários atrasados e jornadas exaustivas na fábrica da BYD na Bahia; o grupo foi localizado em Sergipe e as autoridades apuram o caso.",
-      "repertoryTip": "Use como exemplo de condições de trabalho, relações de capital estrangeiro no Brasil e conflitos trabalhistas em zonas industriais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Direitos Trabalhistas",
-        "Investimento Estrangeiro",
-        "Conflito Trabalhista"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o",
-      "publishedAt": "2026-12-16T19:44:40.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:06:38.233Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "5d58ceac2b79627fb7eff667",
-      "title": "Senadora pede mais poder aos municípios citando exemplo de Santa Catarina",
-      "summary": "A senadora Ivete da Silveira defendeu a descentralização da administração pública para ampliar a participação dos municípios nas decisões governamentais e estimular o desenvolvimento regional.",
-      "repertoryTip": "Utilize como repertório sobre federalismo, autonomia municipal e gestão de políticas públicas no contexto histórico-político brasileiro.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Federalismo",
-        "Descentralização",
-        "Política Pública"
-      ],
-      "subjects": [
-        "História",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ivete-cita-exemplo-de-santa-catarina-para-pedir-mais-poder-aos-municipios",
-      "publishedAt": "2026-12-16T19:31:36.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T20:06:38.233Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 267,
+      "checkedAt": "2026-12-18T14:36:08.691Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 266,
       "checkedAt": "2026-12-18T14:06:11.078Z",
@@ -6427,16 +6433,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 247,
-      "checkedAt": "2026-12-18T04:36:13.576Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T14:06:11.078Z"
+  "updatedAt": "2026-12-18T14:36:08.691Z"
 }
