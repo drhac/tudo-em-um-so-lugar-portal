@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "ae5728cdef71048b64343f50",
+      "title": "Penas para crimes envolvendo falsa doença podem ter penas aumentadas",
+      "summary": "A Comissão de Segurança Pública do Senado aprovou projeto de lei que aumenta penas para roubo, lesão corporal grave decorrente do roubo, latrocínio e estelionato praticado com simulação de deficiência ou doença grave. O PL 1426/2025 também ajusta a tipificação do crime de receptação.",
+      "repertoryTip": "Cite em discussões sobre acessibilidade, direitos da pessoa com deficiência e combate a fraudes que prejudicam políticas de inclusão e previdência social.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos da Pessoa com Deficiência",
+        "Senado",
+        "Legislação Penal",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Direito",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/penas-para-crimes-envolvendo-falsa-doenca-podem-ter-penas-aumentadas",
+      "publishedAt": "2026-12-18T16:29:05.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T16:36:32.454Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "266a149c5a5b2ee5dedd52ce",
+      "title": "CCJ aprova proibição gradual do uso de amálgama na odontologia",
+      "summary": "A Comissão de Constituição e Justiça da Câmara aprovou projeto que proíbe gradualmente o uso de amálgama na odontologia. O projeto poderá seguir para o Senado, a menos que haja recurso para votação pelo Plenário da Câmara.",
+      "repertoryTip": "Use como exemplo de regulação ambiental e de saúde pública sobre materiais tóxicos, alinhada a convenções internacionais como a de Minamata sobre mercúrio.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Meio Ambiente",
+        "Mercúrio",
+        "Odontologia"
+      ],
+      "subjects": [
+        "Química",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331453-comissao-de-constituicao-e-justica-aprova-proibicao-gradual-do-uso-de-amalgama-na-odontologia",
+      "publishedAt": "2026-12-18T16:17:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T16:36:32.454Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ee6e8eddf3f34d55b5d53cce",
+      "title": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
+      "summary": "O ministro Alexandre de Moraes, do STF, revisou as penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. A análise priorizou condenados presos e aqueles com as menores penas.",
+      "repertoryTip": "Cite como exemplo de atuação do Judiciário e do Estado Democrático de Direito na análise dos atos antidemocráticos de 8 de janeiro, abordando Justiça, transição de poder e responsabilização penal.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "8 de Janeiro",
+        "STF",
+        "Democracia",
+        "Direito Penal"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81",
+      "publishedAt": "2026-12-18T16:05:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T16:36:32.454Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5d7d77b095421a1b8b64e5c6",
       "title": "Fachin envia proposta de novo código de conduta a ministros do STF",
       "summary": "O presidente do STF, ministro Edson Fachin, enviou aos pares uma proposta para o primeiro código de conduta para ministros da Corte, preparada pela ministra Cármen Lúcia após crises institucionais.",
@@ -27,6 +111,35 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T16:06:43.282Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "e0f8c328e81ba5494c92deb5",
+      "title": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas",
+      "summary": "Pesquisa de campo da Fiocruz avalia a qualidade da água no Baixo Tapajós após temporada de queimadas, investigando impactos ambientais e na saúde das populações locais da região amazônica.",
+      "repertoryTip": "Apresente como evidência dos impactos das queimadas na Amazônia sobre recursos hídricos e saúde pública, conectando meio ambiente, povos tradicionais e políticas de proteção ambiental.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Amazônia",
+        "Queimadas",
+        "Qualidade da Água",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/pesquisa-de-campo-avalia-qualidade-de-agua-no-baixo-tapajos-apos-temporada-de-queimadas",
+      "publishedAt": "2026-12-18T15:53:07.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-18T16:36:32.454Z",
+      "relevanceScore": 5
     },
     {
       "id": "f1f128f2d57e1fe210b65834",
@@ -6136,121 +6249,18 @@
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-16T22:06:25.771Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "a95d5daa6b13dd2868c6cfca",
-      "title": "Teoria do clone de Lula é compartilhada por perfis com milhões de seguidores",
-      "summary": "Narrativa de desinformação surgida após a eleição de 2022 afirma que o presidente foi substituído por um sósia ou clone. Pesquisa aponta que 1 a cada 8 pessoas dizem acreditar na teoria, disseminada por perfis com grande alcance nas redes.",
-      "repertoryTip": "Cite para discutir fake news, pós-verdade, democracia, alfabetização midiática e impacto da desinformação no debate público, temas frequentes em ENEM e vestibulares.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Desinformação",
-        "Democracia",
-        "Redes Sociais",
-        "Pós-Verdade"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/watch/c32l551nkg40o",
-      "publishedAt": "2026-12-16T21:49:46.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T23:06:38.570Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "cd6254936bb28f069ff4d013",
-      "title": "Alckmin veta benefício ao agronegócio em lei contra tráfico de animais silvestres",
-      "summary": "Texto sancionado elimina dispositivo que previa tratamento diferenciado para atividades agropecuárias na Lei de Crimes Ambientais, vetando benefício ao agronegócio no combate ao tráfico de animais silvestres.",
-      "repertoryTip": "Use em redações sobre crimes ambientais, proteção da biodiversidade e tensão entre desenvolvimento agropecuário e legislação ambiental no Brasil.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Crimes Ambientais",
-        "Biodiversidade",
-        "Agronegócio",
-        "Tráfico de Animais"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/alckmin-veta-beneficio-ao-agronegocio-em-lei-contra-trafico-de-animais-silvestres/",
-      "publishedAt": "2026-12-16T21:46:09.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T22:06:25.771Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "9416b52d1b6bd105345a7c19",
-      "title": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
-      "summary": "Três empresas possuem autorização da ANM para pesquisar fosfato em 234 mil hectares da Cadeia Vitória-Trindade. A região é descrita como um 'oásis de biodiversidade', mas ficou fora das unidades de conservação, expondo-a à mineração submarina.",
-      "repertoryTip": "Utilize para debater a tensão entre desenvolvimento econômico, mineração e preservação da biodiversidade marinha, destacando a necessidade de unidades de conservação e licenciamento ambiental.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Mineração",
-        "Biodiversidade Marinha",
-        "Meio Ambiente",
-        "Espírito Santo"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/reportagens/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
-      "publishedAt": "2026-12-16T21:18:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T21:36:32.743Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "8a46f625ac947a560ab16b4d",
-      "title": "Cacique Raoni é enterrado em aldeia após cerimônias de despedida",
-      "summary": "O corpo do cacique Raoni Metuktire foi enterrado na aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no Mato Grosso. O líder Mẽbêngôkre morreu aos 94 anos devido a complicações de um câncer no aparelho digestório. Autoridades, incluindo o ministro dos Povos Indígenas, prestaram homenagens durante as cerimônias.",
-      "repertoryTip": "Cite como exemplo de liderança indígena e luta pela preservação de terras e culturas originárias no Brasil, conectando ao debate sobre direitos dos povos indígenas e demarcação de terras.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos Indígenas",
-        "Povos Originários",
-        "Cultura Indígena"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias",
-      "publishedAt": "2026-12-16T21:17:00.000Z",
-      "publishedDate": "2026-12-16",
-      "curatedAt": "2026-12-16T21:36:32.743Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 271,
+      "checkedAt": "2026-12-18T16:36:08.714Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 270,
       "checkedAt": "2026-12-18T16:06:12.394Z",
@@ -6421,16 +6431,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 251,
-      "checkedAt": "2026-12-18T06:36:04.143Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-18T16:06:12.394Z"
+  "updatedAt": "2026-12-18T16:36:08.714Z"
 }
