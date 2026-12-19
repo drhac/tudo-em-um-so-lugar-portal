@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "c8c77e9314e7ebb587f7e12b",
+      "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+      "summary": "Mineração ilegal de ouro na Terra Indígena Raposa Serra do Sol, em Roraima, utiliza cianeto e deixa piscinas de água contaminada, ameaçando indígenas. A substância é altamente letal para seres humanos e animais.",
+      "repertoryTip": "Cite em redações sobre garimpo ilegal, direitos dos povos indígenas, proteção ambiental e responsabilidade estatal na Amazônia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Garimpo Ilegal",
+        "Amazônia",
+        "Povos Indígenas",
+        "Contaminação Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
+      "publishedAt": "2026-12-19T21:49:17.432Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T21:49:38.003Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "455e2bcb6022477841bd2e79",
+      "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+      "summary": "Confederações nacionais da Indústria (CNI), do Comércio e de outros setores elogiaram o governo por aceitar o adiamento da implementação da reforma tributária. O Ministério da Fazenda concordou em postergar o cronograma de implementação em 60 dias, atendendo a reivindicações do setor produtivo.",
+      "repertoryTip": "Cite como exemplo de tensão entre simplificação tributária e pressão de setores econômicos na discussão sobre justiça fiscal e desenvolvimento nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Economia",
+        "Setor Produtivo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+      "publishedAt": "2026-12-19T21:20:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T21:49:38.003Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "35a0e49d894024bb654d1dd5",
       "title": "CNJ cria colegiado com poder de suspender pagamento de precatórios",
       "summary": "O presidente do CNJ e do STF, ministro Edson Fachin, criou a Câmara de Conformidade de Precatórios. O novo órgão resolverá controvérsias sobre esses pagamentos e poderá suspender a inclusão no orçamento ou o desembolso de precatórios, retirando-os da fila cronológica de quitação.",
@@ -6155,67 +6212,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T16:36:37.817Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "e36dfaade777c60fa428a1ef",
-      "title": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
-      "summary": "Comissão de Direitos Humanos do Senado aprovou projeto que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial e suporte humano em serviços essenciais, como bancos, saúde e previdência, mesmo em canais digitais.",
-      "repertoryTip": "Cite em redações sobre envelhecimento populacional, inclusão digital e direitos da pessoa idosa, destacando o papel do Estado na garantia da cidadania.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Direitos da Pessoa Idosa",
-        "Estatuto do Idoso",
-        "Inclusão Digital",
-        "Senado Federal"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
-      "publishedAt": "2026-12-17T16:35:15.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T18:06:29.646Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a06482ada6c3c99e01288fd5",
-      "title": "Presença insatisfatória de agrotóxico em vegetais atinge menor nível desde 2013",
-      "summary": "O índice de alimentos de origem vegetal com níveis insatisfatórios de resíduos de agrotóxicos chegou a 18,6% em 2025, o menor percentual já detectado desde 2013, segundo estudo da Anvisa. O Programa de Análise de Resíduos de Agrotóxicos em Alimentos analisou 3.213 amostras de 13 alimentos de origem vegetal.",
-      "repertoryTip": "Cite como exemplo de avanço na vigilância sanitária e segurança alimentar no Brasil, vinculando ao debate sobre saúde pública, regulação de agrotóxicos e direito à alimentação adequada na redação.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "ambiental"
-      ],
-      "topics": [
-        "Agrotóxicos",
-        "Segurança Alimentar",
-        "Anvisa",
-        "Saúde Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/presenca-insatisfatoria-de-agrotoxico-em-vegetais-e-menor-desde-2013",
-      "publishedAt": "2026-12-17T16:16:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T16:36:37.817Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 329,
+      "checkedAt": "2026-12-19T21:49:13.495Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 328,
       "checkedAt": "2026-12-19T21:21:09.452Z",
@@ -6386,16 +6394,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 309,
-      "checkedAt": "2026-12-19T11:51:20.600Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T21:21:09.452Z"
+  "updatedAt": "2026-12-19T21:49:13.495Z"
 }
