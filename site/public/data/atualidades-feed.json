@@ -421,6 +421,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "65c9f0b57fa3e27b2ef0611d",
+      "title": "USP desenvolve implante para toxoplasmose ocular e vence prêmio de inovação",
+      "summary": "Pesquisadores da USP de Ribeirão Preto, em parceria com instituições de Minas Gerais, desenvolveram um implante para tratamento da toxoplasmose ocular, vencedor do Prêmio Finep de Inovação 2026.",
+      "repertoryTip": "Use como repertório de avanço científico nacional em saúde pública e inovação tecnológica aplicada à medicina.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Inovação Tecnológica",
+        "USP",
+        "Doenças Infecciosas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/campus-ribeirao-preto/implante-para-tratamento-da-toxoplasmose-ocular-conquista-premio-nacional-de-inovacao/",
+      "publishedAt": "2026-12-18T21:38:45.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T05:51:31.949Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "348ef0377848f386492f5d65",
       "title": "Empresas do exterior contratam paquistaneses sem direitos trabalhistas",
       "summary": "Firmas internacionais dos EUA e Canadá contratam profissionais de TI no Paquistão para reduzir custos, suprimindo direitos como aviso prévio e indenização por danos morais.",
@@ -6188,35 +6216,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-19T00:21:36.184Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "9de4c2ce56458479cadc70e2",
-      "title": "Testes genéticos de risco de doenças são atraentes, mas prematuros, alerta estudo",
-      "summary": "Índices de risco poligênico somam mutações espalhadas pelo genoma para indicar risco de desenvolver determinada doença, mas ainda não está claro em que áreas da medicina devem ser utilizados.",
-      "repertoryTip": "Cite como exemplo dos limites da genômica preditiva e da necessidade de evidências científicas antes da aplicação clínica em larga escala.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Genômica",
-        "Medicina de Precisão",
-        "Risco Poligênico"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/testes-geneticos-que-avaliam-o-risco-de-doencas-sao-atraentes-mas-prematuros-o-desafio-estatistico-dos-indices-de-risco-poligenicos-298570",
-      "publishedAt": "2026-12-17T11:58:56.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T12:06:27.402Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 297,
+      "checkedAt": "2026-12-19T05:51:09.434Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 296,
       "checkedAt": "2026-12-19T05:21:10.772Z",
@@ -6387,16 +6398,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 277,
-      "checkedAt": "2026-12-18T19:36:23.426Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T05:21:10.772Z"
+  "updatedAt": "2026-12-19T05:51:09.434Z"
 }
