@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "d44588112ee9eae4ccdb8e5d",
+      "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+      "summary": "O Projeto de Integração do Rio São Francisco (PISF) funcionou como seguro durante secas intensas nas primeiras cidades beneficiadas, reforçando o abastecimento, reduzindo evasão escolar e internações infantis e evitando perdas agrícolas em momentos de piora da estiagem.",
+      "repertoryTip": "Cite como exemplo de política pública de infraestrutura hídrica que alia segurança hídrica a efeitos sociais positivos (educação e saúde) em regiões vulneráveis do semiárido brasileiro.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Transposição do São Francisco",
+        "Segurança Hídrica",
+        "Seca",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+      "publishedAt": "2026-12-19T11:09:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T11:21:42.977Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d8e4bc07b56c9ef950ba7447",
       "title": "Ataque a feira de Natal em Berlim: ameaça persiste 10 anos depois",
       "summary": "O atentado de 2016 revelou falhas de segurança na Alemanha; apesar de mudanças, a radicalização pela internet dificulta a prevenção de novos atos terroristas.",
@@ -6188,37 +6217,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T12:36:32.372Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "c514b89fc0c0966f85a15297",
-      "title": "Mulheres vencem nas três categorias do Prêmio Jovem Cientista com pesquisas de IA",
-      "summary": "Pesquisadoras Amanda Ambriola, Manuela Antonelli e Eloá da Silva venceram as categorias doutorado, ensino superior e ensino médio da 32ª edição do Prêmio Jovem Cientista. As pesquisas tiveram como tema principal o uso da inteligência artificial para o bem comum. O reconhecimento foi entregue em Brasília.",
-      "repertoryTip": "Cite como exemplo de incentivo à participação feminina na ciência e tecnologia, conectando educação, inovação e equidade de gênero na redação.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Mulheres na Ciência",
-        "Educação"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "Ciência"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias",
-      "publishedAt": "2026-12-17T12:02:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T13:06:31.201Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 308,
+      "checkedAt": "2026-12-19T11:21:12.776Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 307,
       "checkedAt": "2026-12-19T10:51:04.384Z",
@@ -6389,16 +6399,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 288,
-      "checkedAt": "2026-12-19T01:21:13.059Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T10:51:04.384Z"
+  "updatedAt": "2026-12-19T11:21:12.776Z"
 }
