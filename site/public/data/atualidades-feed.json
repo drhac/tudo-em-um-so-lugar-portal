@@ -1710,6 +1710,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "6def77f5a0639c2799a769a3",
+      "title": "Relatório aprova caminhos para viabilizar Memorial dos Lanceiros Negros",
+      "summary": "A Comissão de Direitos Humanos do Senado aprovou relatório com sugestões para a construção do Memorial dos Lanceiros Negros no Rio Grande do Sul, incluindo emenda de R$ 1 milhão para acesso ao local e ações educativas.",
+      "repertoryTip": "Utilize para discutir a preservação da memória afro-brasileira, o papel dos combatentes negros na história do país e a importância de políticas de reparação e educação patrimonial.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Lanceiros Negros",
+        "Memória Histórica",
+        "Direitos Humanos",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/relatorio-aponta-caminhos-para-viabilizar-memorial-dos-lanceiros-negros",
+      "publishedAt": "2026-12-18T16:08:59.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T02:51:31.891Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ee6e8eddf3f34d55b5d53cce",
       "title": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
       "summary": "O ministro Alexandre de Moraes, do STF, revisou as penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. A análise priorizou condenados presos e aqueles com as menores penas.",
@@ -6185,36 +6214,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T12:06:27.402Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "e8b2fefca5c4b5cb82efb611",
-      "title": "Lula veta o “PL da Bíblia” defendendo Estado laico",
-      "summary": "O Executivo vetou a vedação ampla de alterações e edições dos textos bíblicos, argumentando que isso promoveria indevida interferência estatal em questões religiosas. A decisão busca proteger a liberdade e a diversidade religiosa.",
-      "repertoryTip": "Cite em redações sobre Estado laico, liberdade religiosa e separação entre Igreja e Estado no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Estado Laico",
-        "Liberdade Religiosa",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/lula-veta-o-pl-da-biblia-estado-laico-nao-e-guardiao-de-texto-sagrado-298564",
-      "publishedAt": "2026-12-17T11:58:32.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T13:06:31.201Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 291,
+      "checkedAt": "2026-12-19T02:51:14.400Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 290,
       "checkedAt": "2026-12-19T02:21:08.302Z",
@@ -6385,16 +6396,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 271,
-      "checkedAt": "2026-12-18T16:36:08.714Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T02:21:08.302Z"
+  "updatedAt": "2026-12-19T02:51:14.400Z"
 }
