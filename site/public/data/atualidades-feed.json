@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "fe1233fbec57cb64063cacd1",
+      "title": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
+      "summary": "A TV Brasil exibe episódio inédito sobre Oiapoque, local onde Brasil e Guiana Francesa se encontram e português e francês se misturam, abordando a educação bilíngue na região de fronteira.",
+      "repertoryTip": "Cite para trabalhar diversidade cultural, educação bilíngue e integração latino-americana em redações de ENEM e vestibulares.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Educação Bilíngue",
+        "Fronteira Brasil-Guiana Francesa",
+        "Diversidade Cultural",
+        "TV Brasil"
+      ],
+      "subjects": [
+        "Língua Portuguesa",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira",
+      "publishedAt": "2026-12-19T14:06:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T14:21:49.752Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "501c8284719499da52ccae6b",
       "title": "Bombas movidas a energia solar levam água limpa ao interior de Moçambique",
       "summary": "Sistema de bombeamento à base de energia solar substitui o uso de água de poços, turva e imprópria para o consumo, em Hindane, distrito de Matutuíne, província de Maputo, Moçambique. A tecnologia leva água canalizada para o fontanário local, beneficiando famílias da região.",
@@ -199,6 +228,34 @@
       "publishedAt": "2026-12-19T09:46:00.000Z",
       "publishedDate": "2026-12-19",
       "curatedAt": "2026-12-19T10:21:30.024Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7b01c4184f68e450f9174293",
+      "title": "Retrospectiva 2026: um ano de muitas viradas",
+      "summary": "A Agência Pública completou 15 anos e trabalhou incansavelmente para cobrir um ano histórico, com muitas viradas ao longo de 2026.",
+      "repertoryTip": "Cite como exemplo de jornalismo investigativo independente e sua função social na cobertura de direitos humanos e accountability democrática.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Jornalismo Investigativo",
+        "Direitos Humanos",
+        "Democracia",
+        "Retrospectiva 2026"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/retrospectiva-2026-um-ano-de-muitas-viradas/",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T14:21:49.752Z",
       "relevanceScore": 4
     },
     {
@@ -6164,63 +6221,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T13:06:31.201Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "79862b87e85944d628762c23",
-      "title": "IBGE lança novas funcionalidades na página da Rede Brasileira de Monitoramento Contínuo",
-      "summary": "O IBGE disponibiliza novas funcionalidades na página da Rede Brasileira de Monitoramento Contínuo, incluindo gráficos interativos com o número diário de observações GNSS.",
-      "repertoryTip": "Cite como exemplo de modernização da infraestrutura de dados georreferenciados no Brasil, útil para discutir planejamento territorial e políticas públicas baseadas em evidências.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "IBGE",
-        "Tecnologia",
-        "Monitoramento Geográfico",
-        "Dados Abertos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49110-ibge-lanca-novas-funcionalidades-na-pagina-da-rede-brasileira-de-monitoramento-continuo.html",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:06:45.251Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "d76a9cda621bb2a5ea73c15b",
-      "title": "IBGE celebra 30 anos da Rede Maregráfica e divulga dados sobre nível do mar",
-      "summary": "O IBGE divulgou nova publicação sobre a variação do nível médio do mar nas estações da Rede Maregráfica Permanente para Geodésia. O lançamento marca os 30 anos da rede, que monitora dados geodésicos essenciais para o país.",
-      "repertoryTip": "Cite como exemplo de monitoramento científico estatal para discutir mudanças climáticas, erosão costeira e planejamento urbano em redações de ENEM e vestibulares.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental"
-      ],
-      "topics": [
-        "Nível do Mar",
-        "Geodésia",
-        "Monitoramento Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciências da Natureza",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49111-ibge-celebra-30-anos-da-rede-maregrafica-permanente-para-geodesia-e-divulga-resultados-sobre-a-variacao-do-nivel-do-mar.html",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:36:44.024Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 314,
+      "checkedAt": "2026-12-19T14:21:12.958Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 313,
       "checkedAt": "2026-12-19T13:51:15.959Z",
@@ -6391,16 +6403,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 294,
-      "checkedAt": "2026-12-19T04:21:10.039Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T13:51:15.959Z"
+  "updatedAt": "2026-12-19T14:21:12.958Z"
 }
