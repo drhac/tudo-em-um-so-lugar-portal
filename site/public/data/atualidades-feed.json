@@ -1910,6 +1910,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "94b873df3fed3dd4981ab82f",
+      "title": "Senador Izalci destaca aprovação da PEC da autonomia do Distrito Federal",
+      "summary": "O senador Izalci Lucas balança seu mandato e ressalta a aprovação da PEC 1/2025, que amplia a autonomia administrativa do Distrito Federal no início de dezembro.",
+      "repertoryTip": "Cite como exemplo de federalismo, descentralização administrativa e debates sobre a autonomia de entes federativos no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "PEC da Autonomia do DF",
+        "Federalismo",
+        "Legislação Brasileira",
+        "Distrito Federal"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
+      "publishedAt": "2026-12-18T15:42:08.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T06:51:28.612Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "957d7c4089023b4295f96a6a",
       "title": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde",
       "summary": "A Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde, ampliando cooperação técnica entre as instituições dos dois países.",
@@ -6187,38 +6216,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T02:36:55.945Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "0a3d2b19e3a370d55ec3b722",
-      "title": "Deepfakes e IA tornam mais difícil provar a verdade, diz ONU",
-      "summary": "Especialistas debateram em evento da ONU como a inteligência artificial está se tornando cada vez mais sofisticada, dificultando a comprovação do que é real.",
-      "repertoryTip": "Cite como exemplo dos desafios éticos e epistemológicos da inteligência artificial na sociedade contemporânea, útil para redações sobre tecnologia, desinformação e pós-verdade.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Deepfakes",
-        "Desinformação",
-        "Ética Tecnológica"
-      ],
-      "subjects": [
-        "Redação",
-        "Filosofia",
-        "Sociologia"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T03:36:39.380Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 299,
+      "checkedAt": "2026-12-19T06:51:06.090Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 298,
       "checkedAt": "2026-12-19T06:21:23.616Z",
@@ -6389,16 +6398,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 279,
-      "checkedAt": "2026-12-18T20:51:14.586Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T06:21:23.616Z"
+  "updatedAt": "2026-12-19T06:51:06.090Z"
 }
