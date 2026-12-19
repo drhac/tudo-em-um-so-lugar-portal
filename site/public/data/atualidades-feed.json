@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "1a6eb5aec575530fab449119",
+      "title": "El Niño intenso pode afetar padrões de chuva e temperatura em várias regiões",
+      "summary": "O atual episódio do El Niño está entre os mais intensos já registrados, com 81% de probabilidade de se manter com intensidade muito forte. A plataforma da NOAA oferece projeções climáticas sobre possíveis mudanças na chuva e temperatura em diferentes partes do mundo.",
+      "repertoryTip": "Use como repertório sobre fenômenos climáticos globais, seus impactos socioambientais e a importância de plataformas de monitoramento e prevenção de desastres.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "El Niño",
+        "Mudanças Climáticas",
+        "NOAA",
+        "Previsão do Tempo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências da Natureza"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/como-o-el-nino-pode-afetar-sua-regiao-plataforma-oferece-projecoes-climaticas/",
+      "publishedAt": "2026-12-19T19:21:14.928Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T19:21:37.473Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2ff89a4e7936dc37b19b4dcb",
+      "title": "Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia",
+      "summary": "Serviços de inteligência dos Estados Unidos devem apontar a agência de espionagem militar russa GRU como responsável pelas explosões que destruíram uma fábrica estatal de explosivos em Baric, nos subúrbios de Belgrado, na Sérvia, em 14 de dezembro de 2026.",
+      "repertoryTip": "Cite em redações sobre geopolítica contemporânea, conflitos indiretos entre potências e tensões na Europa Oriental no contexto da guerra na Ucrânia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Rússia",
+        "Sérvia",
+        "Geopolítica",
+        "Inteligência"
+      ],
+      "subjects": [
+        "Geografia",
+        "História"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/19/inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-em-fabrica-na-servia-diz-nyt.ghtml",
+      "publishedAt": "2026-12-19T19:00:26.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T19:21:37.473Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "996bcfa84362fdf63b771dfa",
       "title": "Brasil ganha plataforma para orientar restauração com espécies nativas",
       "summary": "Foi lançada a plataforma gratuita 'O que plantar', que facilita a escolha de espécies nativas para projetos de restauração ecológica no Brasil. A iniciativa da Associação Brasileira dos Produtores de Sementes e Mudas Nativas (Nativas Brasil) alerta que nem toda espécie nativa é adequada a qualquer local.",
@@ -6162,63 +6216,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T17:07:14.081Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "59907cddd8fd43c3237bb80d",
-      "title": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
-      "summary": "O ministro da Fazenda anunciou que cerca de R$ 24 bilhões em obrigações do Banco de Brasília serão segregados do balanço da instituição e transferidos para uma estrutura independente sob responsabilidade do Governo do Distrito Federal.",
-      "repertoryTip": "Cite como exemplo de gestão fiscal e responsabilidade entre entes federados em redações sobre economia pública, federalismo ou crise financeira de instituições estatais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Economia Pública",
-        "Federalismo",
-        "Dívida Pública"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
-      "publishedAt": "2026-12-17T15:51:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T16:06:30.457Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3ac3fcfa8c80f50b915c26f9",
-      "title": "CDH aprova protocolo para atendimento a mulheres vítimas de violência",
-      "summary": "A Comissão de Direitos Humanos do Senado aprovou projeto que cria protocolo nacional de atendimento a mulheres vítimas de violência doméstica, relatado pela senadora Damares Alves.",
-      "repertoryTip": "Aplique em redações sobre direitos humanos, violência de gênero e políticas públicas de proteção à mulher, citando o papel do Legislativo.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência Doméstica",
-        "Direitos Humanos",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-aprova-protocolo-para-atendimento-a-mulheres-vitimas-de-violencia",
-      "publishedAt": "2026-12-17T15:51:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T16:06:30.457Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 324,
+      "checkedAt": "2026-12-19T19:21:11.418Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 323,
       "checkedAt": "2026-12-19T18:51:07.644Z",
@@ -6389,16 +6398,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 304,
-      "checkedAt": "2026-12-19T09:21:06.155Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T18:51:07.644Z"
+  "updatedAt": "2026-12-19T19:21:11.418Z"
 }
