@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "88a72c4b5714616c37948f92",
+      "title": "Série da Mongabay sobre microplásticos na Amazônia leva prata de correspondentes da ONU",
+      "summary": "Uma série jornalística da Mongabay Brasil sobre microplásticos na Amazônia recebeu a medalha de prata do prêmio de correspondentes da Organização das Nações Unidas (ONU), reconhecendo a cobertura ambiental da região.",
+      "repertoryTip": "Use como exemplo de poluição plástica, bioma amazônico e jornalismo ambiental em redações sobre meio ambiente, sustentabilidade e biomas brasileiros.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Microplásticos",
+        "Amazônia",
+        "Poluição",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/serie-da-mongabay-sobre-microplasticos-na-amazonia-leva-prata-de-correspondentes-da-onu/",
+      "publishedAt": "2026-12-19T16:51:15.267Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T16:51:30.310Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9b08e9674e6038bbfef31ad9",
+      "title": "STF reduz penas de 107 condenados por atos golpistas de 8 de janeiro",
+      "summary": "O ministro Alexandre de Moraes, do STF, revisou para baixo as penas de 107 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. Somados aos despachos de quinta (37), sexta (30) e sábado (19), o total chegou a 107 revisões.",
+      "repertoryTip": "Cite como exemplo de atuação do Judiciário e do Estado Democrático de Direito em redações sobre democracia, golpismo e responsabilização criminal em ENEM, UFPR, UEL e UEM.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "STF",
+        "Atos Golpistas",
+        "Direito"
+      ],
+      "subjects": [
+        "Redação",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+      "publishedAt": "2026-12-19T16:35:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T16:51:30.310Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c67abb7438482a26485f8089",
       "title": "STF volta ao caso Brumadinho no dia em que desastre fará 8 anos",
       "summary": "O ministro Gilmar Mendes, do STF, marcou audiência sobre reparação às vítimas do rompimento de barragens da Vale em Brumadinho (MG) para 25 de janeiro, quando o crime ambiental completa oito anos. O colapso das barragens do Córrego do Feijão é considerado o maior acidente de trabalho já registrado no Brasil.",
@@ -6164,66 +6220,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T15:36:29.951Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "d98d9656bd31ddd3bd55ae6e",
-      "title": "Pesquisador da Unicamp conquista 2º lugar no Prêmio Jovem Cientista 2026",
-      "summary": "Lucas Lacerda de Souza, da Faculdade de Odontologia de Piracicaba (FOP), desenvolveu modelos de inteligência artificial para diagnóstico de linfomas, conquistando o segundo lugar no Prêmio Jovem Cientista 2026.",
-      "repertoryTip": "Use como exemplo de produção científica brasileira em inteligência artificial aplicada à saúde, destacando o papel das universidades públicas na inovação e no diagnóstico precoce de doenças.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "saude"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Pesquisa Científica",
-        "Diagnóstico Médico",
-        "Universidade Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Matemática",
-        "Redação"
-      ],
-      "sourceName": "Jornal da Unicamp",
-      "sourceDomain": "jornal.unicamp.br",
-      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/17/pesquisador-da-unicamp-conquista-2o-lugar-no-premio-jovem-cientista-2026/",
-      "publishedAt": "2026-12-17T15:00:23.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T15:36:29.951Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1f8d08aff7efa540207b0325",
-      "title": "Em 2027, teremos saudades de pensar?",
-      "summary": "Artigo da Agência Pública questiona o impacto da inteligência artificial nas decisões humanas, afirmando que, por mais inteligentes que sejam as máquinas, as escolhas sobre o futuro do planeta serão nossas.",
-      "repertoryTip": "Explore como reflexão filosófica e tecnológica sobre autonomia humana, IA e responsabilidade coletiva, adequado para Redação ENEM sobre tecnologia e ética.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Ética Tecnológica",
-        "Autonomia Humana",
-        "Futuro do Trabalho"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/em-2027-teremos-saudades-de-pensar/",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T08:07:19.786Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 319,
+      "checkedAt": "2026-12-19T16:51:11.900Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 318,
       "checkedAt": "2026-12-19T16:21:07.271Z",
@@ -6394,16 +6402,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 299,
-      "checkedAt": "2026-12-19T06:51:06.090Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T16:21:07.271Z"
+  "updatedAt": "2026-12-19T16:51:11.900Z"
 }
