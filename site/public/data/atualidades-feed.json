@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "5bb95f9b5a2096e72a69c9d5",
+      "title": "Sudão: refém de interesses internacionais em meio à guerra",
+      "summary": "A paz no país africano, que enfrenta a pior crise humanitária do mundo pelo quarto ano consecutivo, ainda parece distante. O envolvimento de países estrangeiros no conflito dificulta a prestação de ajuda humanitária.",
+      "repertoryTip": "Repertório sobre crises humanitárias, geopolítica de conflitos armados e interferência de potências externas em nações em guerra.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Sudão",
+        "Crise Humanitária",
+        "Geopolítica",
+        "Guerra Civil"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/sud%C3%A3o-ref%C3%A9m-de-interesses-internacionais-em-meio-%C3%A0-guerra/a-80267154?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-19T22:23:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T22:51:30.761Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c8c77e9314e7ebb587f7e12b",
       "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
       "summary": "Mineração ilegal de ouro na Terra Indígena Raposa Serra do Sol, em Roraima, utiliza cianeto e deixa piscinas de água contaminada, ameaçando indígenas. A substância é altamente letal para seres humanos e animais.",
@@ -6183,38 +6212,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "a5ee919b1669e307e568dbb6",
-      "title": "Busca por terras raras avança em Minas Gerais sob riscos de contaminação",
-      "summary": "Projetos de mineração de terras raras avançam em Minas Gerais, impulsionados pela transição energética global, trazendo riscos ambientais. Um dos projetos, Caldeira, da mineradora australiana Meteoric Resources, fica próximo a uma mina de urânio desativada em Caldas.",
-      "repertoryTip": "Use em redações sobre mineração, transição energética, licenciamento ambiental e conflitos entre desenvolvimento econômico e preservação, citando Minas Gerais e os riscos de contaminação do solo e da água.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Mineração",
-        "Terras Raras",
-        "Transição Energética",
-        "Contaminação Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/busca-por-terras-raras-avanca-em-minas-gerais-sob-riscos-de-contaminacao/",
-      "publishedAt": "2026-12-17T16:36:13.354Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T16:36:37.817Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 331,
+      "checkedAt": "2026-12-19T22:51:12.983Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 330,
       "checkedAt": "2026-12-19T22:21:05.142Z",
@@ -6385,16 +6394,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 311,
-      "checkedAt": "2026-12-19T12:51:10.802Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T22:21:05.142Z"
+  "updatedAt": "2026-12-19T22:51:12.983Z"
 }
