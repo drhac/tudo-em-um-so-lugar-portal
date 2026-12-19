@@ -592,6 +592,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "449dabed81fde283e6a113dd",
+      "title": "Vírus Shamonda, que afeta bovinos, infecta humanos pela primeira vez",
+      "summary": "O patógeno que afeta rebanhos europeus causou a primeira morte humana na França. Anticorpos também foram detectados em doadores de sangue na Alemanha, mas os riscos para a saúde humana ainda são desconhecidos.",
+      "repertoryTip": "Cite como exemplo de zoonoses e emergência de novos patógenos, conectando saúde pública, meio ambiente e vigilância epidemiológica global.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Zoonoses",
+        "Saúde Pública",
+        "Vigilância Epidemiológica",
+        "Europa"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/v%C3%ADrus-shamonda-que-afeta-bovinos-infecta-humanos-pela-primeira-vez/a-80256706?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T21:13:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T06:22:19.849Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ccd0395b8e2525057fae8bfe",
       "title": "STF homologa acordo para manter BRB como banco público",
       "summary": "O ministro Luiz Fux homologou acordo entre o Governo do Distrito Federal e a União para reestruturar financeiramente o Banco de Brasília (BRB). A instituição, em crise após operações com o Banco Master, permanecerá pública e sob controle distrital, afastando a federalização.",
@@ -6187,38 +6216,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T03:36:39.380Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "af44230ac66de74b30c20c99",
-      "title": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
-      "summary": "A população de Taiz está retida em zona de guerra e isolada de suprimentos essenciais. O tráfego de caminhões caiu 80% e o custo da cesta básica subiu 75%; a ONU pediu reabertura de rotas e entrada de ajuda humanitária.",
-      "repertoryTip": "Cite em redações sobre crises humanitárias, geopolítica do Oriente Médio e direitos humanos em zonas de conflito.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Iêmen",
-        "Crise Humanitária",
-        "Direitos Humanos",
-        "Conflito Armado"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-19T00:21:36.184Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 298,
+      "checkedAt": "2026-12-19T06:21:23.616Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 297,
       "checkedAt": "2026-12-19T05:51:09.434Z",
@@ -6389,16 +6398,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 278,
-      "checkedAt": "2026-12-18T20:12:30.281Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T05:51:09.434Z"
+  "updatedAt": "2026-12-19T06:21:23.616Z"
 }
