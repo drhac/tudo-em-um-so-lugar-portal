@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "eefad013908e685ab7cc16d0",
+      "title": "Espécies invasoras ameaçam 30% dos hotspots de vertebrados",
+      "summary": "Novo estudo revela que espécies invasoras são grande ameaça à biodiversidade de vertebrados, especialmente anfíbios e répteis, não contempladas no mapa de hotspots de Myers (2000).",
+      "repertoryTip": "Use em redações sobre meio ambiente, biodiversidade e conservação, citando dados científicos sobre perda de espécies e biomas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Espécies Invasoras",
+        "Hotspots",
+        "Conservação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/ignoradas-por-estudo-anterior-especies-invasoras-ameacam-30-dos-hotspots-de-vertebrados/",
+      "publishedAt": "2026-12-19T01:21:18.472Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:21:37.992Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9136d0562b42113563856ddb",
       "title": "Declínio da pesca ornamental expõe disputa pelos igarapés do rio Negro",
       "summary": "Reportagem de Barcelos, no Amazonas, mostra como o declínio da pesca ornamental revela conflitos pelo uso dos igarapés do rio Negro, ecossistema essencial da região.",
@@ -368,6 +396,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "1f5f69adfdbeda87ab3c8cf8",
+      "title": "Ultradireita avança na Europa além da AfD na Alemanha",
+      "summary": "Partidos de ultradireita estão em ascensão ou no poder em vários países europeus, além da AfD na Alemanha. A reportagem analisa o sucesso dessas forças e suas diferenças.",
+      "repertoryTip": "Cite como exemplo de reconfiguração geopolítica e desafios à democracia liberal em redações sobre extremismo, polarização e União Europeia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Ultradireita",
+        "Europa",
+        "Democracia",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/muito-al%C3%A9m-da-afd-na-alemanha-onde-a-ultradireita-avan%C3%A7a-na-europa/a-80261357?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T21:22:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:21:37.992Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a0322066d738a4f688840593",
       "title": "Projeto Meros do Brasil premia ações de conservação do oceano em 2027",
       "summary": "A segunda edição do prêmio foca na crise climática e em soluções da sociedade para proteger ecossistemas marinhos e costeiros, com inscrições abertas até 14 de janeiro.",
@@ -652,6 +709,35 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T22:21:52.054Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "eb73a14e9cfad46e6834b30c",
+      "title": "Senadores criticam suspensão de insumos para medicamentos para emagrecer",
+      "summary": "Audiência pública da Comissão de Direitos Humanos do Senado debateu a suspensão de importação de insumos para manipulação de medicamentos para emagrecimento, com risco ao tratamento da obesidade.",
+      "repertoryTip": "Cite em redações sobre direito à saúde, regulação de medicamentos e acesso a tratamentos no SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Direitos Humanos",
+        "Regulação",
+        "Obesidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras",
+      "publishedAt": "2026-12-18T19:58:33.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:21:37.992Z",
+      "relevanceScore": 4
     },
     {
       "id": "bd6c2a2400e31ae56561a466",
@@ -2413,6 +2499,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "11b67cd10d397ab5c3a17eda",
+      "title": "IBGE participa da 13ª ExpoCatadores em São Paulo",
+      "summary": "O IBGE participou da 13ª edição da ExpoCatadores 2026, no Expo Center Norte, em São Paulo, evento voltado a catadores e catadoras de materiais recicláveis.",
+      "repertoryTip": "Cite em redações sobre economia solidária, reciclagem, inclusão social e dados socioambientais do IBGE.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Catadores",
+        "Reciclagem",
+        "Economia Solidária",
+        "IBGE"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49153-ibge-participa-de-encontro-de-catadores-e-catadoras-em-sao-paulo.html",
+      "publishedAt": "2026-12-18T12:12:05.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:21:37.992Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3af9c508290be6aca699ffe9",
       "title": "RD Congo: ataques em hospitais dificultam controle do ebola",
       "summary": "A atuação de grupos armados gera medo e impede o acesso a unidades de saúde, fazendo com que pacientes e suspeitos de infecção fugam e espalhem a doença. A violência dificulta as ações de controle e rastreamento do ebola na região.",
@@ -2525,6 +2640,33 @@
       "publishedAt": "2026-12-18T12:00:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T23:51:31.361Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7726e0a6edb3f1635a66f0cd",
+      "title": "Transplante de pulmão de doador de 3 dias salva bebê na Espanha",
+      "summary": "Uma bebê espanhola recebeu transplante duplo de pulmão de um dos doadores mais jovens do mundo, com apenas 3 dias de vida, salvando sua vida.",
+      "repertoryTip": "Use como exemplo de avanço médico e ética em transplantes pediátricos em redações sobre ciência e saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Transplante",
+        "Medicina",
+        "Doação de Órgãos",
+        "Pediatria"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqj9mmk4pvggo",
+      "publishedAt": "2026-12-18T11:54:53.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:21:37.992Z",
       "relevanceScore": 4
     },
     {
@@ -6076,151 +6218,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T12:06:27.402Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "7d476ec765584bf9cde2f113",
-      "title": "Estudo revela que onças-pintadas do Pantanal são mais sociáveis do que se imaginava",
-      "summary": "Um novo estudo no Pantanal norte constatou que onças-pintadas (Panthera onca), consideradas solitárias, costumam formar duplas e são mais sociáveis do que se imaginava, ampliando o conhecimento sobre o maior felino das Américas.",
-      "repertoryTip": "Use em redações sobre meio ambiente e biodiversidade, citando o Pantanal como bioma estratégico e a importância da pesquisa científica para a conservação de espécies.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao",
-        "geografico"
-      ],
-      "topics": [
-        "Pantanal",
-        "Biodiversidade",
-        "Onça-pintada",
-        "Pesquisa Científica"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/oncas-pintadas-do-pantanal-sao-mais-sociaveis-do-que-se-imaginava-revela-estudo/",
-      "publishedAt": "2026-12-17T11:06:10.822Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T11:06:38.994Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "76b0a45af403eb7546d4131c",
-      "title": "Presidente do IBGE defende big tech pública para garantir soberania digital do Brasil",
-      "summary": "O presidente do IBGE, Marcio Pochmann, alerta que 78% dos dados nacionais são processados e armazenados por empresas estrangeiras, colocando em risco a soberania digital do Estado e da sociedade brasileira. Ele defende a criação de uma big tech pública brasileira para reverter esse cenário.",
-      "repertoryTip": "Cite como exemplo de disputa tecnológica e soberania nacional em redações sobre tecnologia, Estado e desenvolvimento, conectando à necessidade de políticas públicas de ciência e tecnologia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao",
-        "social"
-      ],
-      "topics": [
-        "Soberania Digital",
-        "Big Tech Pública",
-        "IBGE",
-        "Tecnologia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
-      "publishedAt": "2026-12-17T11:02:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T11:06:38.994Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "b13e8703cd0976ec5115f48c",
-      "title": "Congresso pode votar Orçamento de 2027 e vetos presidenciais",
-      "summary": "O Congresso Nacional reúne-se para analisar a LDO e a LOA de 2027, além de vetos presidenciais sobre transporte público coletivo, ingresso nas polícias militares e corpos de bombeiros.",
-      "repertoryTip": "Útil para discutir orçamento público, federalismo e prioridades do Estado em Redação e Sociologia.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Vetos Presidenciais",
-        "Políticas Públicas",
-        "Congresso Nacional"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
-      "publishedAt": "2026-12-17T10:54:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T11:36:28.102Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "9462aa07ec3d5c8d7daf0a88",
-      "title": "São Paulo e o desmonte da inteligência do Estado",
-      "summary": "O artigo alerta que São Paulo corre o risco de promover um dos mais profundos retrocessos da administração ambiental brasileira, deixando de estar na vanguarda da transformação ecológica.",
-      "repertoryTip": "Utilize para argumentar sobre gestão ambiental pública, políticas ecológicas estaduais e riscos de desmonte institucional na área ambiental.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Meio Ambiente",
-        "Gestão Pública",
-        "São Paulo",
-        "Política Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/colunas/sao-paulo-e-o-desmonte-da-inteligencia-do-estado/",
-      "publishedAt": "2026-12-17T10:35:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T13:36:31.150Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0a00bae6c8a5b8bed133aa18",
-      "title": "Livro dos Heróis e Heroínas do Rio de Janeiro ganha versão física",
-      "summary": "O Livro dos Heróis e Heroínas do Estado do Rio de Janeiro ganhou sua primeira versão física, que ficará em exposição permanente no Palácio Tiradentes, no centro do Rio de Janeiro, a partir de 18 de dezembro. A publicação reúne nomes de homens e mulheres que se destacaram por atos heroicos na construção da sociedade.",
-      "repertoryTip": "Cite como exemplo de reconhecimento de figuras históricas e construção da memória social, útil para discutir patrimônio cultural e identidade nacional na redação.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Memória Histórica",
-        "Patrimônio Cultural",
-        "Rio de Janeiro"
-      ],
-      "subjects": [
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livro-dos-herois-e-heroinas-do-rio-de-janeiro-ganha-versao-fisica",
-      "publishedAt": "2026-12-17T10:32:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T13:36:31.150Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 288,
+      "checkedAt": "2026-12-19T01:21:13.059Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 287,
       "checkedAt": "2026-12-19T00:51:11.931Z",
@@ -6391,16 +6400,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 268,
-      "checkedAt": "2026-12-18T15:06:24.941Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T00:51:11.931Z"
+  "updatedAt": "2026-12-19T01:21:13.059Z"
 }
