@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "9136d0562b42113563856ddb",
+      "title": "Declínio da pesca ornamental expõe disputa pelos igarapés do rio Negro",
+      "summary": "Reportagem de Barcelos, no Amazonas, mostra como o declínio da pesca ornamental revela conflitos pelo uso dos igarapés do rio Negro, ecossistema essencial da região.",
+      "repertoryTip": "Utilize como repertório sobre conflitos socioambientais na Amazônia, extrativismo sustentável e proteção de biomas e comunidades tradicionais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Pesca Ornamental",
+        "Conflito Socioambiental",
+        "Igarapés"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/declinio-da-pesca-ornamental-expoe-disputa-pelos-igarapes-do-rio-negro/",
+      "publishedAt": "2026-12-19T00:51:15.283Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T00:51:39.017Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ec670a0f1574df2347a43d86",
       "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
       "summary": "O Ministério da Saúde entregou três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Cada frasco permite até cinco aplicações por via intradérmica, totalizando parte de um lote de 25 mil doses disponibilizadas ao Brasil.",
@@ -279,6 +308,35 @@
       "publishedAt": "2026-12-18T21:43:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T22:21:52.054Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "348ef0377848f386492f5d65",
+      "title": "Empresas do exterior contratam paquistaneses sem direitos trabalhistas",
+      "summary": "Firmas internacionais dos EUA e Canadá contratam profissionais de TI no Paquistão para reduzir custos, suprimindo direitos como aviso prévio e indenização por danos morais.",
+      "repertoryTip": "Aplique em discussões sobre globalização do trabalho, precarização, trabalho escravo moderno e desigualdade entre países centrais e periféricos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Trabalho",
+        "Globalização",
+        "Direitos Humanos",
+        "Tecnologia da Informação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/empresas-do-exterior-contratam-paquistaneses-sem-direitos-trabalhistas/a-80265103?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T21:37:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T00:51:39.017Z",
       "relevanceScore": 4
     },
     {
@@ -1368,6 +1426,35 @@
       "publishedAt": "2026-12-18T16:17:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T16:36:32.454Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0a658e890b2fe14be1dea734",
+      "title": "Comissão da Câmara aprova projeto que regulamenta profissão de ecólogo",
+      "summary": "A comissão aprovou projeto de lei que regulamenta a profissão de ecólogo no Brasil; a proposta segue para análise do Senado, salvo recurso para votação no Plenário da Câmara.",
+      "repertoryTip": "Use para debater a valorização de profissões ambientais, a regulação do mercado de trabalho e a importância da ciência para a sustentabilidade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "educacao"
+      ],
+      "topics": [
+        "Regulamentação Profissional",
+        "Ecologia",
+        "Direitos Trabalhistas",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331479-comissao-aprova-projeto-que-regulamenta-a-profissao-de-ecologo",
+      "publishedAt": "2026-12-18T16:14:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T00:51:39.017Z",
       "relevanceScore": 4
     },
     {
@@ -6131,95 +6218,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T13:36:31.150Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "8613f8cdc822845e71026687",
-      "title": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
-      "summary": "A Defesa Civil de São Paulo informou que cerca de 2,1 mil pessoas estão desalojadas devido às chuvas no estado, estando nas residências de amigos e parentes. Mais de 80 pessoas estão desabrigadas em abrigos públicos, com ocorrências registradas em vários municípios paulistas.",
-      "repertoryTip": "Cite como exemplo de vulnerabilidade socioambiental urbana e impactos das mudanças climáticas em cidades, conectando à discussão sobre gestão de riscos e desigualdade na Redação ENEM.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Chuvas",
-        "Desalojados",
-        "Defesa Civil",
-        "Mudanças Climáticas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas",
-      "publishedAt": "2026-12-17T10:30:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T10:36:34.757Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f56f1f2f104e6a6a0aa2fe8e",
-      "title": "Por que Londres limpou o Tâmisa e São Paulo ainda não despoluiu o Tietê",
-      "summary": "Londres levou mais de um século para recuperar o Tâmisa. São Paulo tenta despoluir o Tietê há mais de 30 anos, com bilhões investidos, mas o rio segue impróprio em vários trechos.",
-      "repertoryTip": "Cite como comparação internacional de políticas ambientais e saneamento, discutindo gestão de recursos hídricos e desafios da despoluição urbana na redação ENEM.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Despoluição",
-        "Rio Tietê",
-        "Saneamento",
-        "Política Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o",
-      "publishedAt": "2026-12-17T10:15:27.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T10:36:34.757Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "eefad013908e685ab7cc16d0",
-      "title": "Espécies invasoras ameaçam 30% dos hotspots de vertebrados",
-      "summary": "Um novo estudo revela que espécies invasoras estão entre as maiores ameaças à biodiversidade de vertebrados, especialmente anfíbios e répteis, e não foram contempladas no mapa de hotspots de biodiversidade proposto por Myers em 2000.",
-      "repertoryTip": "Use como repertório ambiental para discutir conservação da biodiversidade, espécies exóticas invasoras e a necessidade de revisão de estratégias globais de proteção de ecossistemas.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Biodiversidade",
-        "Espécies Invasoras",
-        "Conservação",
-        "Biomas"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/ignoradas-por-estudo-anterior-especies-invasoras-ameacam-30-dos-hotspots-de-vertebrados/",
-      "publishedAt": "2026-12-17T10:06:07.813Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T10:06:25.162Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 287,
+      "checkedAt": "2026-12-19T00:51:11.931Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 286,
       "checkedAt": "2026-12-19T00:21:09.724Z",
@@ -6390,16 +6400,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 267,
-      "checkedAt": "2026-12-18T14:36:08.691Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T00:21:09.724Z"
+  "updatedAt": "2026-12-19T00:51:11.931Z"
 }
