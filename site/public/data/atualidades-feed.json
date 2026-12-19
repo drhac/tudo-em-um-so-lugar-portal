@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "996bcfa84362fdf63b771dfa",
+      "title": "Brasil ganha plataforma para orientar restauração com espécies nativas",
+      "summary": "Foi lançada a plataforma gratuita 'O que plantar', que facilita a escolha de espécies nativas para projetos de restauração ecológica no Brasil. A iniciativa da Associação Brasileira dos Produtores de Sementes e Mudas Nativas (Nativas Brasil) alerta que nem toda espécie nativa é adequada a qualquer local.",
+      "repertoryTip": "Use na Redação como exemplo de restauração ecológica e conservação da biodiversidade, defendendo políticas ambientais baseadas em ciência e espécies nativas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Restauração Ecológica",
+        "Espécies Nativas",
+        "Biodiversidade",
+        "Amazônia e Biomas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/brasil-ganha-plataforma-para-orientar-restauracao-com-especies-nativas/",
+      "publishedAt": "2026-12-19T18:51:11.578Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T18:51:35.587Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7d5f372b983f25a4dcc53994",
       "title": "Fibra óptica avança por rios da Amazônia com desafios estruturais",
       "summary": "A instalação de cabos de fibra óptica nos rios da Amazônia expande a infraestrutura de telecomunicações na região. O Programa Norte Conectado já entregou seis infovias e instalou redes em 40 municípios da Região Norte.",
@@ -30,6 +58,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "19c999adf653dfa7f0ba3668",
+      "title": "Trump ameaça Coreia do Sul com retirada de tropas americanas",
+      "summary": "O presidente dos EUA quer que a Coreia do Sul pague mais pela presença militar americana e elimine o superávit comercial. Ele anunciou encontro com o líder norte-coreano Kim Jong-un para 2027, em meio a tensões geopolíticas na região.",
+      "repertoryTip": "Use como repertório de geopolítica internacional na Redação, abordando alianças militares, disputa comercial e segurança na Ásia-Pacífico.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Coreia do Sul",
+        "Estados Unidos",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/trump-amea%C3%A7a-coreia-do-sul-com-retirada-de-tropas-americanas/a-80266970?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-19T18:14:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T18:51:35.587Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f9793100f46168bb2a05fa8c",
       "title": "STF condena ex-assessor do TSE a 11 anos de prisão por vazamento de dados sigilosos",
       "summary": "A Primeira Turma do STF condenou Eduardo Tagliaferro, ex-assessor do TSE, a 11 anos e 4 meses de prisão. Ele foi condenado por violação de sigilo funcional, coação no curso do processo, obstrução de investigações e tentativa de abolição do Estado Democrático de Direito.",
@@ -56,6 +112,34 @@
       "publishedDate": "2026-12-19",
       "curatedAt": "2026-12-19T18:21:38.278Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "21bb32c28e552aee469d0cb5",
+      "title": "Brasil adere à Carta Internacional de Dados Abertos",
+      "summary": "O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa voltada à ampliação do acesso a registros governamentais e ao fortalecimento da transparência pública. Com a adesão, o país passa a ser o 30º integrante formal de uma comunidade de nações e especialistas que trabalham para melhorar a disponibilidade, o acesso, a qualidade e o reúso de dados.",
+      "repertoryTip": "Cite como exemplo de transparência pública e controle social na Redação ENEM, vinculando ao direito à informação e à participação democrática.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Dados Abertos",
+        "Transparência Pública",
+        "Governo Digital"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+      "publishedAt": "2026-12-19T17:31:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T18:51:35.587Z",
+      "relevanceScore": 4
     },
     {
       "id": "37bd318c404e1b7751b2c5a0",
@@ -3631,6 +3715,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "25ae8968ca451a57e8a31cb0",
+      "title": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
+      "summary": "O Conselho de Segurança da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz. Relatório do secretário-geral aponta que, desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.",
+      "repertoryTip": "Use como repertório de relações internacionais e ONU na Redação, abordando a dificuldade de enforcer o direito internacional e proteger missões de paz.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Forças de Paz",
+        "Direito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T18:51:35.587Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7726e0a6edb3f1635a66f0cd",
       "title": "Transplante de pulmão de doador de 3 dias salva bebê na Espanha",
       "summary": "Uma bebê espanhola recebeu transplante duplo de pulmão de um dos doadores mais jovens do mundo, com apenas 3 dias de vida, salvando sua vida.",
@@ -6104,124 +6216,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T16:06:30.457Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "adfb2b9178236f0aa92b4bd8",
-      "title": "Senador cobra votação de MP que proíbe bets no Brasil",
-      "summary": "O senador Izalci Lucas cobrou a votação da Medida Provisória 1.394/2026, que proíbe o funcionamento de plataformas regulamentadas de apostas eletrônicas no Brasil, alertando para o risco de perda de validade sem aprovação do Congresso. Citou pesquisas indicando que 97% dos apostadores enfrentam problemas relacionados às bets.",
-      "repertoryTip": "Cite no debate sobre regulação do mercado de apostas, proteção do consumidor, saúde mental e impactos sociais do jogo online, conectando à responsabilidade do Estado e à regulação econômica.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Apostas Eletrônicas",
-        "Regulação",
-        "Saúde Mental",
-        "Congresso Nacional"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/izalci-cobra-votacao-de-medida-provisoria-que-proibe-bets",
-      "publishedAt": "2026-12-17T15:45:41.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T16:36:37.817Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "1a6eb5aec575530fab449119",
-      "title": "Como o El Niño pode afetar sua região? Plataforma oferece projeções climáticas",
-      "summary": "O atual episódio do El Niño está entre os mais intensos já registrados e pode provocar mudanças importantes nos padrões de chuva e temperatura em diferentes partes do mundo. A última atualização da NOAA indicava 81% de probabilidade de o fenômeno se manter com intensidade muito forte.",
-      "repertoryTip": "Use como repertório sobre eventos climáticos extremos e seus impactos socioambientais, conectando ciência do clima, geografia e vulnerabilidade de populações a desastres naturais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "El Niño",
-        "Mudanças Climáticas",
-        "Previsão do Tempo",
-        "Desastres Ambientais"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciências da Natureza",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/como-o-el-nino-pode-afetar-sua-regiao-plataforma-oferece-projecoes-climaticas/",
-      "publishedAt": "2026-12-17T15:36:16.827Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T15:36:29.951Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "ccea6eba687380857722e1d9",
-      "title": "Como o populismo de Trump e da AfD ameaça a ciência",
-      "summary": "Ataques do governo dos EUA às universidades são citados como exemplo de como o populismo de ultradireita pode prejudicar a ciência, com repercussão no partido alemão AfD.",
-      "repertoryTip": "Aplique em redações sobre negacionismo científico, liberdade de ensino e relação entre política e produção de conhecimento em escala global.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "educacao",
-        "geografico"
-      ],
-      "topics": [
-        "Populismo",
-        "Ciência",
-        "Relações Internacionais",
-        "Universidades"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/como-o-populismo-de-trump-e-da-afd-amea%C3%A7a-a-ci%C3%AAncia/a-80224240?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-17T15:29:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T16:06:30.457Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "5b389f187b9209f0433568ab",
-      "title": "Governo prevê déficit primário de até R$ 60 bi em 2026",
-      "summary": "O ministro da Fazenda, Dario Durigan, estima que as contas do governo federal fechem 2026 com déficit primário entre R$ 50 bilhões e R$ 60 bilhões, equivalente a aproximadamente 0,4% do PIB, pressionado por despesas com subvenções aos combustíveis.",
-      "repertoryTip": "Aplique em redações sobre política fiscal, responsabilidade com contas públicas e o impacto do déficit primário na economia brasileira.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Economia Brasileira",
-        "Déficit Primário",
-        "Política Fiscal",
-        "PIB"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Economia",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
-      "publishedAt": "2026-12-17T15:25:08.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T18:37:01.654Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 323,
+      "checkedAt": "2026-12-19T18:51:07.644Z",
+      "sourcesChecked": 31,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 322,
       "checkedAt": "2026-12-19T18:21:05.505Z",
@@ -6392,16 +6398,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 303,
-      "checkedAt": "2026-12-19T08:51:08.502Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T18:21:05.505Z"
+  "updatedAt": "2026-12-19T18:51:07.644Z"
 }
