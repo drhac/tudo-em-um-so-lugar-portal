@@ -29,6 +29,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "7cdab930044de3482fb09c67",
+      "title": "Governo francês mobiliza 70 mil policiais para proibir protestos contra custo de vida",
+      "summary": "Autoridades francesas mobilizaram 70 mil policiais para impedir manifestações contra o custo de vida e austeridade, citando temor de violência e saques em protestos anteriores.",
+      "repertoryTip": "Explore em textos sobre desigualdade social, políticas de austeridade e o direito à manifestação em democracias contemporâneas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Austeridade",
+        "Protestos Sociais",
+        "França",
+        "Direito à Manifestação"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/19/governo-frances-mobiliza-70-mil-policiais-para-proibir-protestos-contra-aumento-do-custo-de-vida.ghtml",
+      "publishedAt": "2026-12-19T15:08:25.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T15:51:48.014Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "215e4d325c8c8e2625ac9bf6",
       "title": "Turistas estrangeiros gastam recorde de R$ 55,5 bi no Brasil em 2026",
       "summary": "Gastos de turistas internacionais no Brasil somaram R$ 55,5 bilhões (US$ 10,1 bi) entre janeiro e novembro de 2026, segundo o Ministério do Turismo. O valor representa crescimento de 7,88% frente aos R$ 51,7 bi do mesmo período de 2025.",
@@ -6192,37 +6221,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T14:06:37.459Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "d87ba2089c6df029aceb3835",
-      "title": "Filha de Duterte sofre impeachment nas Filipinas",
-      "summary": "Sara Duterte perde o cargo de vice-presidente e fica inabilitada a concorrer em futuras eleições. Seu pai enfrenta julgamento em Haia por acusações de crimes contra a humanidade.",
-      "repertoryTip": "Cite como exemplo de crise institucional e responsabilização de autoridades em sistemas presidenciais, útil para discutir democracia e Estado de Direito.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Geopolítica",
-        "Filipinas",
-        "Impeachment",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/filha-de-duterte-sofre-impeachment-na-filipinas/a-80254708?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-17T14:03:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T15:06:32.928Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 317,
+      "checkedAt": "2026-12-19T15:51:27.371Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 316,
       "checkedAt": "2026-12-19T15:21:07.814Z",
@@ -6393,16 +6403,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 297,
-      "checkedAt": "2026-12-19T05:51:09.434Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T15:21:07.814Z"
+  "updatedAt": "2026-12-19T15:51:27.371Z"
 }
