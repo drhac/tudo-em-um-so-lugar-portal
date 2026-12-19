@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "47d29fbe269654e871569254",
+      "title": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
+      "summary": "O Ministério Público Federal decidiu processar um influenciador e as empresas responsáveis pelas redes sociais TikTok, Instagram, Facebook e X em razão de discursos de ódio direcionados à deputada federal eleita Ana Elisa (PT-MG).",
+      "repertoryTip": "Cite para debater discurso de ódio, responsabilidade de plataformas digitais e participação política de mulheres no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Discurso de Ódio",
+        "Redes Sociais",
+        "Participação Política Feminina",
+        "MPF"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
+      "publishedAt": "2026-12-19T14:41:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T14:51:36.888Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fe1233fbec57cb64063cacd1",
       "title": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
       "summary": "A TV Brasil exibe episódio inédito sobre Oiapoque, local onde Brasil e Guiana Francesa se encontram e português e francês se misturam, abordando a educação bilíngue na região de fronteira.",
@@ -28,6 +56,34 @@
       "publishedDate": "2026-12-19",
       "curatedAt": "2026-12-19T14:21:49.752Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "e9b65a18f31fa3d7b7954004",
+      "title": "Militar americano condenado por fraude ao apostar na captura de Maduro",
+      "summary": "Membro das Forças Especiais dos EUA teria usado informações privilegiadas sobre planos de captura do presidente venezuelano para ganhar mais de 400 mil dólares na plataforma de apostas Polymarket.",
+      "repertoryTip": "Repertório sobre geopolítica da América Latina, crise na Venezuela e uso de informações privilegiadas em mercados de apostas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Venezuela",
+        "Geopolítica",
+        "Estados Unidos",
+        "Apostas"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/militar-americano-condenado-por-fraude-ao-apostar-na-captura-de-maduro/a-80266353?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-19T13:40:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T14:51:36.888Z",
+      "relevanceScore": 4
     },
     {
       "id": "501c8284719499da52ccae6b",
@@ -6166,64 +6222,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T14:06:37.459Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "c832d228ea4102509de68649",
-      "title": "InfoGripe: SRAG por Covid-19 mantém crescimento no cenário nacional",
-      "summary": "O boletim InfoGripe da Fiocruz aponta que os casos de Síndrome Respiratória Aguda Grave (SRAG) por Covid-19 mantêm crescimento no cenário nacional. O monitoramento epidemiológico segue acompanhando a evolução das doenças respiratórias no país.",
-      "repertoryTip": "Apresente como dado atualizado de vigilância epidemiológica para discutir o papel do SUS, a prevenção em saúde e a importância da ciência no enfrentamento de doenças.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Covid-19",
-        "SRAG",
-        "Fiocruz",
-        "Epidemiologia"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/infogripe-srag-por-covid-19-mantem-crescimento-no-cenario-nacional",
-      "publishedAt": "2026-12-17T13:26:40.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T14:36:36.373Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "29fde3fe7be388b86627e42c",
-      "title": "Fotos e IA documentam regresso de baleias-jubarte ao Rio de Janeiro",
-      "summary": "Pesquisadoras usam fotos e inteligência artificial para documentar o retorno de baleias-jubarte à costa do Rio de Janeiro. O monitoramento registra a presença dos animais no Oceano Atlântico próximo à cidade.",
-      "repertoryTip": "Use como exemplo de conservação marinha, uso de tecnologia na ciência ambiental e recuperação de espécies ameaçadas.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Baleias-jubarte",
-        "Conservação Marinha",
-        "Inteligência Artificial"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/fotos-e-ia-documentam-regresso-de-baleias-jubarte-ao-rio-de-janeiro/",
-      "publishedAt": "2026-12-17T13:06:14.715Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T13:06:31.201Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 315,
+      "checkedAt": "2026-12-19T14:51:15.279Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 314,
       "checkedAt": "2026-12-19T14:21:12.958Z",
@@ -6394,16 +6404,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 295,
-      "checkedAt": "2026-12-19T04:51:15.895Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T14:21:12.958Z"
+  "updatedAt": "2026-12-19T14:51:15.279Z"
 }
