@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "37bd318c404e1b7751b2c5a0",
+      "title": "EUA encaminham venda de bilhões de dólares em armas para Israel",
+      "summary": "Washington apressa processo de venda de quase US$ 7 bilhões em armas a Israel antes do fim da atual legislatura. Democratas consideram a medida prematura e criticam falta de transparência.",
+      "repertoryTip": "Use como exemplo de geopolítica do Oriente Médio, relações internacionais e influência dos Estados Unidos em conflitos armados globais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Conflito Israel-Palestina",
+        "Comércio de Armas",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-encaminham-venda-de-bilh%C3%B5es-de-d%C3%B3lares-em-armas-para-israel/a-80266890?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-19T17:22:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T17:52:00.788Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f16442b4342980656bd8fef1",
       "title": "STF revoga prisão de ex-chefe da Polícia Civil do Rio de Janeiro",
       "summary": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, revogou a prisão preventiva do delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio, convertendo-a em liberdade provisória com medidas cautelares.",
@@ -6191,35 +6219,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T15:06:32.928Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "a94208fa401c5052ec980231",
-      "title": "UFPR terá 1.389 vagas pelo SiSU em 2027, incluindo cinco novos cursos",
-      "summary": "A Universidade Federal do Paraná ofertará 1.389 vagas para 2027 pelo Sistema de Seleção Unificada, com destaque para a criação de cinco novos cursos de graduação.",
-      "repertoryTip": "Cite em textos sobre acesso ao ensino superior, expansão da universidade pública e interiorização ou democratização da educação no Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "SiSU",
-        "Universidade Pública"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/ufpr-tera-1-389-vagas-pelo-sisu-em-2027-incluindo-cinco-novos-cursos/",
-      "publishedAt": "2026-12-17T15:05:08.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T16:06:30.457Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 321,
+      "checkedAt": "2026-12-19T17:51:12.419Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 320,
       "checkedAt": "2026-12-19T17:21:12.398Z",
@@ -6390,16 +6401,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 301,
-      "checkedAt": "2026-12-19T07:51:07.652Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T17:21:12.398Z"
+  "updatedAt": "2026-12-19T17:51:12.419Z"
 }
