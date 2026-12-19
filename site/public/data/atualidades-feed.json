@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "d8e4bc07b56c9ef950ba7447",
+      "title": "Ataque a feira de Natal em Berlim: ameaça persiste 10 anos depois",
+      "summary": "O atentado de 2016 revelou falhas de segurança na Alemanha; apesar de mudanças, a radicalização pela internet dificulta a prevenção de novos atos terroristas.",
+      "repertoryTip": "Cite para debater terrorismo, segurança pública, radicalização online e desafios da democracia frente a ameaças extremistas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Terrorismo",
+        "Alemanha",
+        "Segurança Pública",
+        "Radicalização"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ataque-a-feira-de-natal-em-berlim-amea%C3%A7a-persiste-10-anos-depois/a-80261438?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-19T09:46:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T10:21:30.024Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b0c5d26157163b2e889359cd",
       "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo",
       "summary": "Raoni Metuktire defendeu os territórios Kayapó ao longo da vida e se tornou símbolo mundial da preservação da Amazônia. Nasceu na década de 1930 em território hoje no Mato Grosso.",
@@ -475,6 +505,34 @@
       "publishedAt": "2026-12-18T21:37:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-19T00:51:39.017Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "50b5070614208d4a890ec1e4",
+      "title": "Padrões e inteligência artificial",
+      "summary": "Artigo do professor Marcelo Finger, do Instituto de Matemática, Estatística e Ciência da Computação da USP, discute padrões e inteligência artificial.",
+      "repertoryTip": "Use como referência sobre o impacto da IA na sociedade, ética tecnológica e o papel da ciência na formação crítica do estudante.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Tecnologia",
+        "USP",
+        "Ciência da Computação"
+      ],
+      "subjects": [
+        "Matemática",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/colunas-do-jornal-da-usp/a-beleza-da-matematica/padroes-e-inteligencia-artificial/",
+      "publishedAt": "2026-12-18T21:35:59.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T10:21:30.024Z",
       "relevanceScore": 4
     },
     {
@@ -1992,6 +2050,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T18:36:38.609Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "9454dacbdd0f5ae2d017756d",
+      "title": "CCJ aprova distinção entre câmbio manual e automático na CNH",
+      "summary": "A Comissão de Constituição e Justiça da Câmara aprovou projeto que diferencia a habilitação para veículos com câmbio manual e automático, podendo seguir para o Senado.",
+      "repertoryTip": "Cite para debater burocracia estatal, direitos do cidadão e modernização da legislação de trânsito no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "CNH",
+        "Legislação de Trânsito",
+        "Direitos do Cidadão",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331448-comissao-de-constituicao-e-justica-aprova-distincao-entre-cambio-manual-e-automatico-na-cnh",
+      "publishedAt": "2026-12-18T15:13:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T10:21:30.024Z",
+      "relevanceScore": 3
     },
     {
       "id": "dc7f364ef27397118cd4263a",
@@ -6130,95 +6216,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T13:06:31.201Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "0a2242d884a470aa68673026",
-      "title": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora da ONU",
-      "summary": "Relatora da ONU encerrou visita de nove dias ao país e apontou que mais de 52 milhões de brasileiros são pobres, enquanto 9,8 milhões vivem em extrema pobreza. Violência, discriminação e acesso desigual a serviços agravam a situação.",
-      "repertoryTip": "Use como repertório sobre desigualdade social e direitos humanos, vinculando à necessidade de políticas públicas estruturantes para erradicação da pobreza.",
-      "axis": "social",
-      "secondaryAxes": [
-        "geografico",
-        "historico"
-      ],
-      "topics": [
-        "Pobreza",
-        "Desigualdade Social",
-        "Direitos Humanos",
-        "ONU"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T18:06:29.646Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "0f19cd04974ab4c598c5cea7",
-      "title": "El Niño atrasa plantio de pequenos agricultores em Moçambique",
-      "summary": "Pequenos agricultores em Moçambique estão adiando o plantio devido à falta de chuvas causada pelo fenômeno El Niño. O Fundo Internacional para o Desenvolvimento Agrícola (Ifad) atua no país para fortalecer a resiliência desses agricultores aos choques climáticos.",
-      "repertoryTip": "Cite como exemplo de vulnerabilidade da agricultura familiar a eventos climáticos extremos e da necessidade de políticas de adaptação e resiliência no Sul Global.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "El Niño",
-        "Agricultura Familiar",
-        "Mudanças Climáticas",
-        "Segurança Alimentar"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T18:37:01.654Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "f922ecacb2e6219e3db49935",
-      "title": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
-      "summary": "Reunião em Genebra com mais de 40 países divulgou recomendações para reduzir emissões de veículos, equipamentos de construção, aeronaves, trens e barcos. As diretrizes substituem versão de 2016.",
-      "repertoryTip": "Use para discutir acordos internacionais, emissões de transporte e políticas de combate à poluição atmosférica.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Poluição do Ar",
-        "Transporte",
-        "Emissões",
-        "Acordos Internacionais"
-      ],
-      "subjects": [
-        "Geografia",
-        "Química",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T02:36:55.945Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 306,
+      "checkedAt": "2026-12-19T10:21:06.811Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 305,
       "checkedAt": "2026-12-19T09:51:06.298Z",
@@ -6389,16 +6398,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 286,
-      "checkedAt": "2026-12-19T00:21:09.724Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T09:51:06.298Z"
+  "updatedAt": "2026-12-19T10:21:06.811Z"
 }
