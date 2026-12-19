@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "7d476ec765584bf9cde2f113",
+      "title": "Estudo revela que onças-pintadas do Pantanal são mais sociáveis",
+      "summary": "Pesquisa no Pantanal norte constatou que onças-pintadas, tradicionalmente vistas como solitárias, costumam formar duplas e apresentam comportamento mais sociável do que se imaginava.",
+      "repertoryTip": "Use para discutir biodiversidade brasileira, preservação do Pantanal e a importância da ciência para revisar conceitos sobre a fauna silvestre.",
+      "axis": "ambiental",
+      "secondaryAxes": [],
+      "topics": [
+        "Pantanal",
+        "Onça-pintada",
+        "Biodiversidade",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/oncas-pintadas-do-pantanal-sao-mais-sociaveis-do-que-se-imaginava-revela-estudo/",
+      "publishedAt": "2026-12-19T01:51:15.106Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:51:35.093Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "eefad013908e685ab7cc16d0",
       "title": "Espécies invasoras ameaçam 30% dos hotspots de vertebrados",
       "summary": "Novo estudo revela que espécies invasoras são grande ameaça à biodiversidade de vertebrados, especialmente anfíbios e répteis, não contempladas no mapa de hotspots de Myers (2000).",
@@ -454,6 +480,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "2c70fbbeb2cdeb79a7a4458d",
+      "title": "França aprova lei que sexo não é obrigação conjugal",
+      "summary": "O Parlamento francês aprovou alteração no código civil para explicitamente determinar que o sexo não é uma obrigação conjugal, corrigindo interpretações judiciais anteriores sobre relações entre casais.",
+      "repertoryTip": "Cite como exemplo de avanço nos direitos individuais, autonomia corporal e combate à violência doméstica dentro do casamento em sociedades ocidentais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Igualdade de Gênero",
+        "Legislação Francesa",
+        "Autonomia Corporal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/fran%C3%A7a-explicita-em-lei-que-sexo-n%C3%A3o-%C3%A9-obriga%C3%A7%C3%A3o-conjugal/a-80265283?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-18T21:21:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:51:35.093Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ccd0395b8e2525057fae8bfe",
       "title": "STF homologa acordo para manter BRB como banco público",
       "summary": "O ministro Luiz Fux homologou acordo entre o Governo do Distrito Federal e a União para reestruturar financeiramente o Banco de Brasília (BRB). A instituição, em crise após operações com o Banco Master, permanecerá pública e sob controle distrital, afastando a federalização.",
@@ -794,6 +848,35 @@
       "publishedAt": "2026-12-18T19:45:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T20:12:57.011Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "154a2186d99e6f249014c116",
+      "title": "Presidente sanciona Plano Nacional de Cultura 2026-2036",
+      "summary": "A Lei 15.584 institui o Plano Nacional de Cultura para o período de 2026 a 2036, estabelecendo diretrizes, metas e indicadores para políticas culturais integradas entre União, estados e municípios.",
+      "repertoryTip": "Use como marco legal de garantia de direitos culturais e democratização do acesso à cultura no Brasil para argumentar sobre cidadania e identidade nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Política Cultural",
+        "Direitos Culturais",
+        "Legislação",
+        "Plano Nacional de Cultura"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/plano-nacional-de-cultura-2026-2036-e-sancionado",
+      "publishedAt": "2026-12-18T19:43:27.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:51:35.093Z",
       "relevanceScore": 4
     },
     {
@@ -2695,6 +2778,34 @@
       "publishedAt": "2026-12-18T11:35:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T12:06:29.103Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f2f35805f6b457462596f3ed",
+      "title": "Oposição a Trump após veto a documentos do caso Epstein é prévia de Congresso hostil",
+      "summary": "O presidente americano enfrenta resistência do Congresso após veto a documentos do caso Epstein, sinalizando dificuldades de governabilidade com um legislativo hostil nos próximos meses.",
+      "repertoryTip": "Cite como exemplo de tensão entre Executivo e Legislativo em sistemas presidenciais e os desafios da governança em cenários de polarização política.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Estados Unidos",
+        "Relações Internacionais",
+        "Democracia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o",
+      "publishedAt": "2026-12-18T11:25:23.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-19T01:51:35.093Z",
       "relevanceScore": 4
     },
     {
@@ -6104,123 +6215,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T12:36:32.372Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "535fa6d0d5217688d459e2d5",
-      "title": "O encolhimento do G20 e o significado da “Declaração de Doral” sem o endosso do Brasil",
-      "summary": "A agenda do G20 sob comando de Trump foi enxuta e deixou de fora questões fundamentais para o planeta, como mudanças climáticas, transição energética justa e inclusiva e a Aliança Global contra a Fome. A ausência de endosso do Brasil à declaração sinaliza divergências na governança global.",
-      "repertoryTip": "Utilize para analisar geopolítica global, o papel do Brasil nas relações internacionais e os desafios da cooperação multilateral frente a crises climáticas e sociais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "G20",
-        "Geopolítica",
-        "Mudanças Climáticas",
-        "Relações Internacionais"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/o-encolhimento-do-g20-e-o-significado-da-declaracao-de-doral-sem-o-endosso-do-brasil-299340",
-      "publishedAt": "2026-12-17T11:57:39.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T14:36:36.373Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "b0c5d26157163b2e889359cd",
-      "title": "Raoni Metuktire: o líder Kayapó que levou a luta da Amazônia ao mundo",
-      "summary": "Raoni Metuktire defendeu os territórios Kayapó ao longo da vida e tornou-se símbolo mundial da preservação da Amazônia. Nasceu na década de 1930 em território Kayapó, hoje no Mato Grosso.",
-      "repertoryTip": "Cite para trabalhar povos indígenas, direitos territoriais, ambientalismo e lideranças socioambientais na Redação e Geografia.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Amazônia",
-        "Direitos Territoriais",
-        "Preservação Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
-      "publishedAt": "2026-12-17T11:36:12.022Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T11:36:28.102Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "a0e4e9323e1fa49b8f174f3c",
-      "title": "MP do Desenrola Brasil 3 é modificada e volta à Câmara",
-      "summary": "O Plenário do Senado aprovou a MP 1.393/2026 do Desenrola Brasil 3, retirando dispositivos que previam multas e sanções por práticas abusivas no mercado de combustíveis. O programa permite ao governo comprar dívidas de pessoas físicas e MEIs.",
-      "repertoryTip": "Repertório sobre política de crédito, endividamento das famílias e atuação do Legislativo em medidas provisórias para Redação e História.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Desenrola Brasil",
-        "Endividamento",
-        "Política Econômica",
-        "Legislação"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/mp-do-desenrola-brasil-3-e-modificada-e-volta-a-camara",
-      "publishedAt": "2026-12-17T11:32:57.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T11:36:28.102Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "82266a8e2de49352c6f3aa3b",
-      "title": "Ocupação Luiz Gonzaga é aberta ao público em SP",
-      "summary": "A Ocupação Luiz Gonzaga está aberta à visitação no Itaú Cultural, na capital paulista, com fotografias, documentos, discos de 78 rotações, LPs, indumentárias e conteúdos audiovisuais do artista. A mostra tem entrada gratuita e fica em cartaz até abril de 2027.",
-      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e valorização da cultura popular nordestina no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Patrimônio Cultural",
-        "Luiz Gonzaga",
-        "Cultura Popular"
-      ],
-      "subjects": [
-        "História",
-        "Arte",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
-      "publishedAt": "2026-12-17T11:28:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T12:06:27.402Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 289,
+      "checkedAt": "2026-12-19T01:51:12.248Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 288,
       "checkedAt": "2026-12-19T01:21:13.059Z",
@@ -6391,16 +6397,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 269,
-      "checkedAt": "2026-12-18T15:36:12.121Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T01:21:13.059Z"
+  "updatedAt": "2026-12-19T01:51:12.248Z"
 }
