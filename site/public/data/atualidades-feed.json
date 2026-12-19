@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "e1ba572c3a63588b8affe47b",
+      "title": "Reforma tributária: governo propõe adiamento da cobrança de CBS e IBS para março de 2027",
+      "summary": "O Ministério da Fazenda anunciou proposta de adiamento para março de 2027 da cobrança dos novos tributos criados pela reforma tributária. A iniciativa atende a pedido de confederações empresariais e depende de aprovação do STF.",
+      "repertoryTip": "Use para discutir a reforma tributária brasileira, simplificação tributária e impactos na economia e no consumo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "CBS",
+        "IBS",
+        "Economia Brasileira"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+      "publishedAt": "2026-12-19T19:44:15.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T19:52:01.743Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1a6eb5aec575530fab449119",
       "title": "El Niño intenso pode afetar padrões de chuva e temperatura em várias regiões",
       "summary": "O atual episódio do El Niño está entre os mais intensos já registrados, com 81% de probabilidade de se manter com intensidade muito forte. A plataforma da NOAA oferece projeções climáticas sobre possíveis mudanças na chuva e temperatura em diferentes partes do mundo.",
@@ -6188,37 +6216,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T14:07:11.169Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "8cd101147897b2906c99a8bd",
-      "title": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
-      "summary": "O ministro da Fazenda estimou que a ampliação do limite de faturamento do Simples Nacional, discutida pelo Congresso, pode gerar impacto de até R$ 100 bilhões anuais nas contas públicas, considerando perdas de arrecadação da União, estados e municípios.",
-      "repertoryTip": "Use como exemplo de tensão entre incentivo ao empreendedorismo e equilíbrio fiscal nas contas públicas do Brasil.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Simples Nacional",
-        "Política Fiscal",
-        "Arrecadação",
-        "Pequenas Empresas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Economia",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
-      "publishedAt": "2026-12-17T16:00:30.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T17:07:14.081Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 325,
+      "checkedAt": "2026-12-19T19:51:35.158Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 324,
       "checkedAt": "2026-12-19T19:21:11.418Z",
@@ -6389,16 +6398,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 305,
-      "checkedAt": "2026-12-19T09:51:06.298Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T19:21:11.418Z"
+  "updatedAt": "2026-12-19T19:51:35.158Z"
 }
