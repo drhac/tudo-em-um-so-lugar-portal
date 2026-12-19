@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "f16442b4342980656bd8fef1",
+      "title": "STF revoga prisão de ex-chefe da Polícia Civil do Rio de Janeiro",
+      "summary": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, revogou a prisão preventiva do delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio, convertendo-a em liberdade provisória com medidas cautelares.",
+      "repertoryTip": "Use para discutir o papel do STF, o sistema prisional brasileiro, a prisão preventiva e questões de segurança pública e corrupção.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "STF",
+        "Segurança Pública",
+        "Polícia Civil",
+        "Direito"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+      "publishedAt": "2026-12-19T17:08:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T17:21:40.730Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "88a72c4b5714616c37948f92",
       "title": "Série da Mongabay sobre microplásticos na Amazônia leva prata de correspondentes da ONU",
       "summary": "Uma série jornalística da Mongabay Brasil sobre microplásticos na Amazônia recebeu a medalha de prata do prêmio de correspondentes da Organização das Nações Unidas (ONU), reconhecendo a cobertura ambiental da região.",
@@ -6190,39 +6217,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T16:06:30.457Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "2a8e1f3ff797a520ac1ce730",
-      "title": "Militarização de crianças avança nas escolas do Irã",
-      "summary": "Em meio às tensões militares, o regime iraniano amplia programas que ensinam crianças a manusear armas e exaltar comandantes militares. Especialistas alertam para os riscos da doutrinação infantil em contextos de conflito.",
-      "repertoryTip": "Cite em discussões sobre direitos humanos, infância, educação em zonas de conflito e os limites da soberania estatal frente a convenções internacionais de proteção à criança.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Infância",
-        "Geopolítica do Oriente Médio",
-        "Educação"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/militariza%C3%A7%C3%A3o-de-crian%C3%A7as-avan%C3%A7a-nas-escolas-do-ir%C3%A3/a-80253555?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-17T15:03:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T15:36:29.951Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 320,
+      "checkedAt": "2026-12-19T17:21:12.398Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 319,
       "checkedAt": "2026-12-19T16:51:11.900Z",
@@ -6393,16 +6399,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 300,
-      "checkedAt": "2026-12-19T07:21:15.447Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T16:51:11.900Z"
+  "updatedAt": "2026-12-19T17:21:12.398Z"
 }
