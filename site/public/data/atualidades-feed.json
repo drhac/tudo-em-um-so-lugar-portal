@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "501c8284719499da52ccae6b",
+      "title": "Bombas movidas a energia solar levam água limpa ao interior de Moçambique",
+      "summary": "Sistema de bombeamento à base de energia solar substitui o uso de água de poços, turva e imprópria para o consumo, em Hindane, distrito de Matutuíne, província de Maputo, Moçambique. A tecnologia leva água canalizada para o fontanário local, beneficiando famílias da região.",
+      "repertoryTip": "Use como exemplo de tecnologia social e energia renovável para discutir acesso à água potável, desenvolvimento sustentável e cooperação internacional em redações de ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Energia Solar",
+        "Água Potável",
+        "Moçambique",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/bombas-movidas-a-energia-solar-levam-agua-limpa-ao-interior-de-mocambique/",
+      "publishedAt": "2026-12-19T13:21:10.655Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T13:21:30.318Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d4b47045ea1283e3ad5586e0",
+      "title": "Rio alerta para mudança na circulação do vírus da Influenza A",
+      "summary": "A baixa cobertura vacinal contra o vírus Influenza A levou a SES-RJ a divulgar alerta sobre a mudança no perfil de circulação do vírus no estado. Dados da vigilância de SRAG atualizados em 15 de dezembro de 2026 mostram que o subtipo H1N1 passou a ser o mais identificado entre os vírus influenza A nas amostras analisadas.",
+      "repertoryTip": "Cite como exemplo de desafio da saúde pública brasileira: baixa cobertura vacinal e vigilância epidemiológica do SUS para discutir prevenção de doenças respiratórias e acesso à imunização na redação.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Influenza A",
+        "H1N1",
+        "Vacinação",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+      "publishedAt": "2026-12-19T12:48:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T13:21:30.318Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2e9f06d2e7ebb6efe6a4e7a3",
       "title": "Receita Federal recupera R$ 30 bilhões em acordos tributários",
       "summary": "A Receita Federal recuperou aproximadamente R$ 30 bilhões em créditos tributários por meio de negociações com os grupos Americanas e Raízen. Os acordos reduziram o contencioso fiscal e promoveram um modelo mais moderno de administração tributária.",
@@ -6162,65 +6218,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:36:44.024Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "aa2af81fe4d7119ee33bc393",
-      "title": "IBGE lança novas funcionalidades da Rede Maregráfica Permanente para Geodésia",
-      "summary": "O IBGE lançou novas funcionalidades na página da Rede Maregráfica Permanente para Geodésia, que completa 30 anos, ampliando o acesso a dados geodésicos do país.",
-      "repertoryTip": "Use em redações sobre ciência, tecnologia e desenvolvimento nacional, citando o IBGE como produtor de dados estratégicos para o planejamento territorial.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "IBGE",
-        "Geodésia",
-        "Dados Territoriais",
-        "Ciência e Tecnologia"
-      ],
-      "subjects": [
-        "Geografia",
-        "Matemática",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49094-novo-portal-rmpg.html",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T21:06:29.689Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ed5d2be1793eef6f478228ff",
-      "title": "Mineração pode receber selo de sustentabilidade apesar de impactos, alerta Inesc",
-      "summary": "Nota técnica aponta contradições na segunda edição da Taxonomia Sustentável Brasileira, que amplia de 10 para 32 as atividades minerárias passíveis de reconhecimento como sustentáveis. O Inesc alerta para impactos ambientais.",
-      "repertoryTip": "Cite em debates sobre greenwashing, política ambiental brasileira e conflitos entre desenvolvimento econômico e preservação.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Mineração",
-        "Sustentabilidade",
-        "Taxonomia Sustentável"
-      ],
-      "subjects": [
-        "Geografia",
-        "Ciência",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/noticias/mineracao-pode-receber-selo-de-sustentabilidade-apesar-de-impactos-ambientais-alerta-inesc/",
-      "publishedAt": "2026-12-17T12:43:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T13:06:31.201Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 312,
+      "checkedAt": "2026-12-19T13:21:08.464Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 311,
       "checkedAt": "2026-12-19T12:51:10.802Z",
@@ -6391,16 +6400,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 292,
-      "checkedAt": "2026-12-19T03:21:12.387Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T12:51:10.802Z"
+  "updatedAt": "2026-12-19T13:21:08.464Z"
 }
