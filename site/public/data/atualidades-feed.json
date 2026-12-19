@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "8520a69af8e752509f0ad74d",
+      "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+      "summary": "O programa Wi-Fi Brasil instalou pontos de internet gratuitos em 2.845 municípios dos 26 estados e do Distrito Federal desde 2023. Ao todo, 23,8 mil estruturas chegaram a localidades com dificuldades de acesso, como comunidades indígenas, quilombolas e ribeirinhas, utilizando tecnologia via satélite.",
+      "repertoryTip": "Cite como exemplo de política pública de inclusão digital e redução de desigualdades regionais, conectando tecnologia à cidadania e ao acesso a serviços essenciais, como a saúde, em áreas remotas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Inclusão Digital",
+        "Políticas Públicas",
+        "Conectividade",
+        "Desigualdades Regionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+      "publishedAt": "2026-12-19T11:42:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T11:52:05.978Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "c4905eaf6543249845f384ff",
+      "title": "Governo Trump quer deportar mais de 4 mil refugiados somalianos",
+      "summary": "O Departamento de Estado dos EUA alega que a comunidade somaliana representa uma 'ameaça terrorista persistente'. ONGs afirmam que autoridades já haviam paralisado a análise de pedidos de residência de cidadãos somalianos antes da decisão.",
+      "repertoryTip": "Cite em redações sobre migrações, xenofobia, políticas de asilo e direitos humanos, discutindo o impacto de medidas restritivas sobre refugiados e a geopolítica internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "Refugiados",
+        "Direitos Humanos",
+        "Política Imigratória"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos/a-80266025?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-19T11:37:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T11:52:05.978Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d44588112ee9eae4ccdb8e5d",
       "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
       "summary": "O Projeto de Integração do Rio São Francisco (PISF) funcionou como seguro durante secas intensas nas primeiras cidades beneficiadas, reforçando o abastecimento, reduzindo evasão escolar e internações infantis e evitando perdas agrícolas em momentos de piora da estiagem.",
@@ -6161,65 +6219,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T12:36:32.372Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "0606f85ceb4ccde8c6808bbe",
-      "title": "Proposta aprovada obriga provedores a comunicar imediatamente às autoridades indícios de emergência",
-      "summary": "Proposta aprovada pela Câmara estabelece mecanismos de controle do fornecimento de dados por provedores de internet e amplia medidas de combate a crimes no ambiente digital. A medida visa agilizar a comunicação de indícios de emergência às autoridades.",
-      "repertoryTip": "Use a regulação de provedores e combate a crimes digitais para discutir privacidade, segurança cibernética e o papel do Estado na regulação da internet.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Internet",
-        "Segurança digital",
-        "Câmara dos Deputados",
-        "Privacidade"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330885-proposta-aprovada-obriga-provedores-a-comunicar-imediatamente-as-autoridades-indicios-de-emergencia",
-      "publishedAt": "2026-12-17T12:18:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T12:36:32.372Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "839af58d3a1f4db683596ad6",
-      "title": "Pampa: agricultura avança sobre campos nativos usados como pastos",
-      "summary": "As áreas de vegetação natural do Pampa transformadas em plantio agrícola alcançaram 30% do bioma em 2025, equivalente a 5,8 milhões de hectares. Os campos nativos usados como pasto natural passaram a representar apenas 28,7% do território do bioma, somando 5,6 milhões de hectares. Os dados são da Coleção 11 de mapas anuais de cobertura e uso da terra do Mapbiomas.",
-      "repertoryTip": "Cite o avanço da agricultura sobre o Pampa como exemplo de pressão antrópica sobre biomas menos conhecidos que a Amazônia, associando à perda de biodiversidade e à necessidade de políticas de uso sustentável do solo na redação.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Bioma Pampa",
-        "Uso da terra",
-        "Mapbiomas",
-        "Agricultura"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos",
-      "publishedAt": "2026-12-17T12:15:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T12:36:32.372Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 309,
+      "checkedAt": "2026-12-19T11:51:20.600Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 308,
       "checkedAt": "2026-12-19T11:21:12.776Z",
@@ -6390,16 +6401,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 289,
-      "checkedAt": "2026-12-19T01:51:12.248Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T11:21:12.776Z"
+  "updatedAt": "2026-12-19T11:51:20.600Z"
 }
