@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "88bc0bcc8a96bda755f7e12f",
+      "title": "Governo aceita aumentar período de testes da Reforma Tributária",
+      "summary": "O Ministério da Fazenda acolheu pedido de confederações nacionais para propor ao STF um acordo sobre o início da Reforma Tributária, previsto para 1º de janeiro de 2027. A decisão envolve a AGU e o Comitê Gestor do IBS.",
+      "repertoryTip": "Cite como exemplo de tensão entre simplificação tributária e interesses setoriais na discussão sobre justiça fiscal e desenvolvimento econômico.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Imposto sobre Bens e Serviços",
+        "Política Econômica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+      "publishedAt": "2026-12-19T20:26:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-19T20:51:34.353Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e1ba572c3a63588b8affe47b",
       "title": "Reforma tributária: governo propõe adiamento da cobrança de CBS e IBS para março de 2027",
       "summary": "O Ministério da Fazenda anunciou proposta de adiamento para março de 2027 da cobrança dos novos tributos criados pela reforma tributária. A iniciativa atende a pedido de confederações empresariais e depende de aprovação do STF.",
@@ -6187,38 +6214,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T16:06:30.457Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "99433f6379c207d8c71fb3be",
-      "title": "Câmara aprova inclusão de novos dados no Relatório Socioeconômico da Mulher",
-      "summary": "A comissão aprovou a inclusão de novos dados no Relatório Anual Socioeconômico da Mulher, que segue em análise na Câmara dos Deputados. A medida visa aprimorar o monitoramento das condições de vida das mulheres no país.",
-      "repertoryTip": "Use para discutir políticas de gênero, desigualdade salarial e a importância de dados estatísticos para a formulação de políticas públicas femininas.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Direitos da Mulher",
-        "Desigualdade de Gênero",
-        "Política Pública",
-        "Dados Socioeconômicos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "História"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331035-comissao-aprova-inclusao-de-novos-dados-no-relatorio-anual-socioeconomico-da-mulher",
-      "publishedAt": "2026-12-17T16:06:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T14:07:11.169Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 327,
+      "checkedAt": "2026-12-19T20:51:09.373Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 326,
       "checkedAt": "2026-12-19T20:21:07.066Z",
@@ -6389,16 +6396,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 307,
-      "checkedAt": "2026-12-19T10:51:04.384Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-19T20:21:07.066Z"
+  "updatedAt": "2026-12-19T20:51:09.373Z"
 }
