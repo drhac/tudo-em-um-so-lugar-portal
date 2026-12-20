@@ -30,6 +30,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "beaf76b63720381c6dbaff99",
+      "title": "Posse de Lula terá festival cultural com Seu Jorge, Pabllo Vittar e outros artistas",
+      "summary": "Artistas como Seu Jorge, Pabllo Vittar, Ney Matogrosso e Alceu Valença se apresentarão no Festival do Brasil durante a cerimônia de posse presidencial em 5 de janeiro.",
+      "repertoryTip": "Exemplo de política cultural e valorização da diversidade artística brasileira em eventos institucionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Cultura Brasileira",
+        "Posse Presidencial",
+        "Diversidade",
+        "Música"
+      ],
+      "subjects": [
+        "Arte",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
+      "publishedAt": "2026-12-20T21:02:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T23:36:22.472Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "1c16f4b7f749bfaddb2dabd0",
       "title": "Brasil saiu do isolamento internacional, diz ministro Mauro Vieira",
       "summary": "O ministro das Relações Exteriores, Mauro Vieira, afirmou em mensagem de despedida que o Brasil deixou o isolamento internacional e passou a ser influente e respeitado no mundo. O texto foi publicado no perfil oficial do Itamaraty após o presidente Lula anunciar que Vieira será substituído no próximo mandato.",
@@ -6164,37 +6193,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T22:06:27.806Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "2f229189bafafc67ceafb7f4",
-      "title": "Congresso dos EUA derruba veto de Trump à abertura de arquivos Epstein",
-      "summary": "O Congresso dos Estados Unidos derrubou o veto do presidente Trump à abertura de arquivos relacionados a Epstein. O resultado é lido como sinal da influência reduzida do republicano em Washington.",
-      "repertoryTip": "Use como exemplo de equilíbrio de poderes, transparência institucional e influência política em sistemas presidenciais, para redações sobre democracia e geopolítica.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Estados Unidos",
-        "Democracia",
-        "Transparência",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-%C3%A0-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-17T19:23:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T08:37:08.751Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 380,
+      "checkedAt": "2026-12-20T23:36:07.383Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 379,
       "checkedAt": "2026-12-20T23:06:13.425Z",
@@ -6365,16 +6375,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 360,
-      "checkedAt": "2026-12-20T13:21:05.952Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T23:06:13.425Z"
+  "updatedAt": "2026-12-20T23:36:07.383Z"
 }
