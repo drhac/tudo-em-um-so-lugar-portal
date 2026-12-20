@@ -6215,6 +6215,15 @@
   ],
   "syncRuns": [
     {
+      "id": 339,
+      "checkedAt": "2026-12-20T02:51:22.892Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 338,
       "checkedAt": "2026-12-20T02:21:14.101Z",
       "sourcesChecked": 33,
@@ -6384,16 +6393,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 319,
-      "checkedAt": "2026-12-19T16:51:11.900Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T02:21:14.101Z"
+  "updatedAt": "2026-12-20T02:51:22.892Z"
 }
