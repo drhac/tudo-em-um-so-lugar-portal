@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "8affefaaf121681fd134e604",
+      "title": "A estratégia de pressão máxima de Trump contra Cuba",
+      "summary": "Washington repete frente a Havana diversos passos dados antes da captura de Nicolás Maduro na Venezuela, gerando questionamentos sobre uma possível operação militar contra Cuba.",
+      "repertoryTip": "Repertório de geopolítica internacional sobre relações entre Estados Unidos, Cuba e Venezuela e estratégias de pressão diplomática e econômica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Estados Unidos",
+        "Cuba",
+        "Venezuela"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o",
+      "publishedAt": "2026-12-20T09:35:37.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T09:51:31.849Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9348333e68f592efb5c429fc",
       "title": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
       "summary": "O presidente Miguel Díaz-Canel afirmou que Cuba está preparada para resistir a uma eventual invasão dos Estados Unidos, após declarações de Donald Trump.",
@@ -6181,38 +6209,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:06:52.546Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "36874682d4c9e16befc3021b",
-      "title": "Comissão aprova projeto que federaliza trecho da rodovia TO-080 no Tocantins",
-      "summary": "A comissão aprovou projeto que federaliza trecho da rodovia TO-080 no Tocantins. O texto poderá seguir para sanção presidencial, transferindo a gestão da via para o governo federal.",
-      "repertoryTip": "Use como exemplo de federalização de infraestrutura, desigualdade regional e papel do Estado na integração de regiões menos desenvolvidas do Brasil.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Infraestrutura",
-        "Federalização",
-        "Região Norte",
-        "Transporte"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331011-comissao-aprova-projeto-que-federaliza-trecho-da-rodovia-to-080-no-tocantins",
-      "publishedAt": "2026-12-17T17:03:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T17:36:44.426Z",
-      "relevanceScore": 3
     }
   ],
   "syncRuns": [
+    {
+      "id": 353,
+      "checkedAt": "2026-12-20T09:51:12.570Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 352,
       "checkedAt": "2026-12-20T09:21:04.878Z",
@@ -6383,16 +6391,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 333,
-      "checkedAt": "2026-12-19T23:51:10.294Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T09:21:04.878Z"
+  "updatedAt": "2026-12-20T09:51:12.570Z"
 }
