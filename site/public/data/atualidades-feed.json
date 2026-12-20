@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "83cbe1ec4ff08b99e8dbf4b9",
+      "title": "Morte de guru dos estudos sul-coreano expõe pressão por exames e fraude com IA",
+      "summary": "A morte de Lee Jin-woo lança luz sobre o enorme peso dos exames na definição do futuro dos jovens sul-coreanos, após suspeitas de fraude com inteligência artificial.",
+      "repertoryTip": "Use como repertório comparativo sobre sistemas educacionais competitivos, saúde mental de estudantes e uso ético da IA na educação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Coreia do Sul",
+        "Exames Vestibulares",
+        "Inteligência Artificial",
+        "Saúde Mental"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cv5yy85gw8p1o",
+      "publishedAt": "2026-12-20T21:08:12.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T22:36:55.778Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1c16f4b7f749bfaddb2dabd0",
       "title": "Brasil saiu do isolamento internacional, diz ministro Mauro Vieira",
       "summary": "O ministro das Relações Exteriores, Mauro Vieira, afirmou em mensagem de despedida que o Brasil deixou o isolamento internacional e passou a ser influente e respeitado no mundo. O texto foi publicado no perfil oficial do Itamaraty após o presidente Lula anunciar que Vieira será substituído no próximo mandato.",
@@ -6163,38 +6192,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T08:37:08.751Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "eac7b72e9335ece5cc728688",
-      "title": "Subcomissão do Senado acompanhará políticas para pessoas desaparecidas",
-      "summary": "A Comissão de Direitos Humanos do Senado criou subcomissão para acompanhar políticas públicas de busca de pessoas desaparecidas no país, aprovada via REQ 146/2026 - CDH.",
-      "repertoryTip": "Cite em redações sobre direitos humanos, violência de Estado e políticas de memória, verdade e justiça, especialmente para UEL, UEM e ENEM.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Pessoas Desaparecidas",
-        "Política Pública",
-        "Senado Federal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/subcomissao-vai-acompanhar-acoes-do-governo-sobre-pessoas-desaparecidas",
-      "publishedAt": "2026-12-17T19:16:51.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:36:43.867Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 378,
+      "checkedAt": "2026-12-20T22:36:27.978Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 377,
       "checkedAt": "2026-12-20T21:51:08.137Z",
@@ -6365,16 +6374,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 358,
-      "checkedAt": "2026-12-20T12:21:06.023Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T21:51:08.137Z"
+  "updatedAt": "2026-12-20T22:36:27.978Z"
 }
