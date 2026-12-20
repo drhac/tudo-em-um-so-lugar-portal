@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "1c16f4b7f749bfaddb2dabd0",
+      "title": "Brasil saiu do isolamento internacional, diz ministro Mauro Vieira",
+      "summary": "O ministro das Relações Exteriores, Mauro Vieira, afirmou em mensagem de despedida que o Brasil deixou o isolamento internacional e passou a ser influente e respeitado no mundo. O texto foi publicado no perfil oficial do Itamaraty após o presidente Lula anunciar que Vieira será substituído no próximo mandato.",
+      "repertoryTip": "Cite como exemplo de retomada da diplomacia brasileira e reinserção do país em fóruns internacionais, útil para argumentar sobre soberania, relações exteriores e papel do Brasil no cenário global.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Diplomacia Brasileira",
+        "Itamaraty"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+      "publishedAt": "2026-12-20T20:35:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T20:51:29.483Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "72fd1201e5b2d1016734fb96",
       "title": "Por que Jesus 'deu certo' e tantos outros messias de seu tempo ficaram pelo caminho",
       "summary": "Reportagem analisa o cristianismo a partir de uma perspectiva histórica, comparando Jesus a outros líderes messiânicos de sua época.",
@@ -6165,38 +6192,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T23:06:54.863Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "3b65778dfa36787a06845dbf",
-      "title": "Dois terços dos resíduos plásticos coletados deixam de ser reciclados no Brasil",
-      "summary": "Estudo encomendado pela Ancat mostra que, a cada três quilos de resíduos plásticos triados, apenas um quilo é reaproveitado. Os outros dois quilos são descartados em aterros sanitários e lixões.",
-      "repertoryTip": "Cite como exemplo da ineficiência da logística reversa e da necessidade de políticas públicas de reciclagem e economia circular na Redação ENEM.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Resíduos Plásticos",
-        "Reciclagem",
-        "Meio Ambiente",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados",
-      "publishedAt": "2026-12-17T18:53:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:06:52.546Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 375,
+      "checkedAt": "2026-12-20T20:51:12.058Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 374,
       "checkedAt": "2026-12-20T20:21:09.672Z",
@@ -6367,16 +6374,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 355,
-      "checkedAt": "2026-12-20T10:51:17.999Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T20:21:09.672Z"
+  "updatedAt": "2026-12-20T20:51:12.058Z"
 }
