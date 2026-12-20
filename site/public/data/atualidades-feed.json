@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "0824012eca4a00569f7e2866",
+      "title": "Hezbollah reúne 200 mil em desafio ao governo do Líbano",
+      "summary": "O grupo islamista libanês Hezbollah reuniu multidões em protesto contra iniciativas do governo para desarmá-lo; um tiroteio após a manifestação deixou dois mortos.",
+      "repertoryTip": "Use para abordar geopolítica do Oriente Médio, grupos armados não estatais e crises de governança no Líbano.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Hezbollah",
+        "Líbano",
+        "Geopolítica",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/hezbollah-re%C3%BAne-200-mil-em-desafio-ao-governo-do-l%C3%ADbano/a-80268323?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-20T17:19:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T17:51:38.154Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "81c1c7c167d4886178f9c1e6",
       "title": "Exposição em São Luís homenageia impérios africanos antes da colonização",
       "summary": "A exposição fotográfica Preto Real, em São Luís, celebra a nobreza de reinos africanos e resgata a memória dos impérios antes da invasão e colonização europeia. A iniciativa reúne 19 fotografias coloridas, sendo 18 retratos de crianças e jovens negros da comunidade do Cajueiro, caracterizados com trajes e adornos étnicos.",
@@ -6178,37 +6207,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:06:52.546Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "4a6b80a018b9ec2deffc2766",
-      "title": "Ataque russo destrói navios do século 18 em museu ucraniano",
-      "summary": "Um ataque russo a um museu na Ucrânia destruiu navios de guerra do século 18 recuperados do rio Dnipro. Funcionários relatam que o edifício foi um alvo deliberado, e a documentação digital é agora o principal registro das peças.",
-      "repertoryTip": "Cite para discutir a destruição do patrimônio cultural em conflitos armados e o papel da memória histórica nas relações internacionais contemporâneas.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Patrimônio Cultural",
-        "Guerra na Ucrânia",
-        "Relações Internacionais",
-        "Memória Histórica"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/ataque-russo-a-museu-ucraniano-destr%C3%B3i-navios-de-guerra-do-s%C3%A9culo-18/a-80256777?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-17T18:11:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T18:37:01.654Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 369,
+      "checkedAt": "2026-12-20T17:51:09.606Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 11,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 368,
       "checkedAt": "2026-12-20T17:21:11.956Z",
@@ -6379,16 +6389,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 349,
-      "checkedAt": "2026-12-20T07:51:10.203Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T17:21:11.956Z"
+  "updatedAt": "2026-12-20T17:51:09.606Z"
 }
