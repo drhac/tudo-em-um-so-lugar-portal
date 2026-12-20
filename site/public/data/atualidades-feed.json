@@ -56,6 +56,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "91f66c2a7b2b3aef04d9c95f",
+      "title": "El Niño: mudanças climáticas e falta de políticas afetam todo o Brasil",
+      "summary": "Reportagem abrange queimadas e chuvas, mostrando como mudanças climáticas e ausência de políticas públicas impactam diferentes regiões do país.",
+      "repertoryTip": "Use como exemplo de eventos climáticos extremos e omissão do Estado em redações sobre meio ambiente e responsabilidade governamental.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "El Niño",
+        "Mudanças Climáticas",
+        "Queimadas",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/hq/2026/12/de-norte-a-sul-el-nino/",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T15:52:10.751Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4577391583635a68dea66792",
       "title": "Adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
       "summary": "Cerca de 60 soldados ucranianos foram vítimas dessa tática, e várias das suspeitas eram menores de idade, segundo a polícia. Notícia revela uso de adolescentes em operações de guerra no conflito entre Rússia e Ucrânia.",
@@ -6177,38 +6206,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T18:06:29.646Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "0651cd2e08e99fd9a1bc7ed2",
-      "title": "Corrida por vacina de mpox em meio a surto de casos e novas mortes",
-      "summary": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral, sendo o público-alvo prioritário restrito a pessoas vivendo com HIV e com imunodepressão grave.",
-      "repertoryTip": "Use em redações sobre saúde pública, SUS e priorização de grupos de risco em campanhas de vacinação durante surtos epidemiológicos.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Mpox",
-        "Vacinação",
-        "SUS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo",
-      "publishedAt": "2026-12-17T17:52:40.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T18:06:29.646Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 365,
+      "checkedAt": "2026-12-20T15:51:11.019Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 364,
       "checkedAt": "2026-12-20T15:21:12.224Z",
@@ -6379,16 +6388,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 345,
-      "checkedAt": "2026-12-20T05:51:15.339Z",
-      "sourcesChecked": 29,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T15:21:12.224Z"
+  "updatedAt": "2026-12-20T15:51:11.019Z"
 }
