@@ -28,6 +28,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "d41786dd47a616c1c592360d",
+      "title": "EUA suspeitam de sabotagem russa em explosões na Sérvia, diz NYT",
+      "summary": "Inteligência americana vê indícios de ação do serviço secreto militar russo contra fábrica de explosivos que deixou 16 mortos e 1,8 mil feridos. Belgrado pede ajuda internacional nas investigações.",
+      "repertoryTip": "Repertório de geopolítica contemporânea, tensões entre potências e conflitos internacionais para redações sobre segurança global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Rússia",
+        "EUA",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-suspeitam-de-sabotagem-russa-em-explos%C3%B5es-na-s%C3%A9rvia-diz-nyt/a-80268053?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-20T14:41:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T15:21:47.116Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4577391583635a68dea66792",
       "title": "Adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
       "summary": "Cerca de 60 soldados ucranianos foram vítimas dessa tática, e várias das suspeitas eram menores de idade, segundo a polícia. Notícia revela uso de adolescentes em operações de guerra no conflito entre Rússia e Ucrânia.",
@@ -6178,38 +6206,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T18:06:29.646Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "9ee919895f1bd38ed2a1925e",
-      "title": "Governo pode devolver outorgas para facilitar fim das bets",
-      "summary": "O ministro da Fazenda, Dario Durigan, afirmou que o governo está aberto a negociar a devolução das outorgas pagas pelas empresas de apostas esportivas. O ressarcimento poderia fazer parte de acordo com o Congresso para aprovar a MP nº 1.394/2026, que proíbe a atividade no Brasil.",
-      "repertoryTip": "Cite como exemplo de regulação estatal sobre mercados emergentes e tensão entre interesses econômicos e proteção social em redações sobre tecnologia, jogo responsável e políticas públicas.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Apostas Esportivas",
-        "Regulação Estatal",
-        "Medida Provisória",
-        "Economia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets",
-      "publishedAt": "2026-12-17T17:31:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T17:36:44.426Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 364,
+      "checkedAt": "2026-12-20T15:21:12.224Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 363,
       "checkedAt": "2026-12-20T14:51:13.632Z",
@@ -6380,16 +6388,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 344,
-      "checkedAt": "2026-12-20T05:21:10.455Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T14:51:13.632Z"
+  "updatedAt": "2026-12-20T15:21:12.224Z"
 }
