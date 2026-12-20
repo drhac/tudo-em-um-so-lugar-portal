@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "39c629b07c961012227d859a",
+      "title": "Lula critica submissão a líderes estrangeiros e propõe bloco regional",
+      "summary": "O presidente Luiz Inácio Lula da Silva criticou lideranças políticas que adotam postura submissa frente a governantes estrangeiros na expectativa de apoio político ou econômico externo. Durante transmissão ao vivo no YouTube, questionou o chamado Escudo das Américas, coalizão liderada pelos Estados Unidos que reúne mais de uma dezena de países.",
+      "repertoryTip": "Cite como exemplo de autonomia nacional e soberania em redações sobre relações internacionais, geopolítica e papel do Brasil no cenário global.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Soberania Nacional",
+        "Blocos Regionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+      "publishedAt": "2026-12-20T18:12:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T18:21:47.532Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0824012eca4a00569f7e2866",
       "title": "Hezbollah reúne 200 mil em desafio ao governo do Líbano",
       "summary": "O grupo islamista libanês Hezbollah reuniu multidões em protesto contra iniciativas do governo para desarmá-lo; um tiroteio após a manifestação deixou dois mortos.",
@@ -6178,38 +6205,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:06:45.251Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "691b05237a00b1cf46dffa0f",
-      "title": "Pós-graduandos da UFPR levam curso de extensão ao interior da Guiné-Bissau",
-      "summary": "Projeto da UFPR aproximou a universidade da Universidade Ciências e Tecnologia Reino Bassarel, em Canchungo, resultando em acordo de cooperação educacional.",
-      "repertoryTip": "Use como exemplo de internacionalização do ensino superior e cooperação Sul-Sul na área de educação para Redação e Sociologia.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Educação Superior",
-        "Cooperação Internacional",
-        "Extensão Universitária",
-        "Guiné-Bissau"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "UFPR Notícias",
-      "sourceDomain": "ufpr.br",
-      "sourceUrl": "https://ufpr.br/iniciativa-de-pos-graduandos-da-ufpr-leva-curso-de-extensao-ao-interior-da-guine-bissau/",
-      "publishedAt": "2026-12-17T18:12:23.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:06:52.546Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 370,
+      "checkedAt": "2026-12-20T18:21:14.928Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 369,
       "checkedAt": "2026-12-20T17:51:09.606Z",
@@ -6380,16 +6387,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 350,
-      "checkedAt": "2026-12-20T08:21:08.585Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T17:51:09.606Z"
+  "updatedAt": "2026-12-20T18:21:14.928Z"
 }
