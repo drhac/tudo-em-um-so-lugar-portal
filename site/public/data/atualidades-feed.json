@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "72fd1201e5b2d1016734fb96",
+      "title": "Por que Jesus 'deu certo' e tantos outros messias de seu tempo ficaram pelo caminho",
+      "summary": "Reportagem analisa o cristianismo a partir de uma perspectiva histórica, comparando Jesus a outros líderes messiânicos de sua época.",
+      "repertoryTip": "Pode ser usado como pano de fundo histórico para discussões sobre origem do cristianismo, mas tem aplicação limitada em redação de ENEM.",
+      "axis": "historico",
+      "secondaryAxes": [],
+      "topics": [
+        "Cristianismo",
+        "História Antiga",
+        "Religião"
+      ],
+      "subjects": [
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ceql2w58rxlo",
+      "publishedAt": "2026-12-20T19:06:35.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T19:21:45.988Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "39c629b07c961012227d859a",
       "title": "Lula critica submissão a líderes estrangeiros e propõe bloco regional",
       "summary": "O presidente Luiz Inácio Lula da Silva criticou lideranças políticas que adotam postura submissa frente a governantes estrangeiros na expectativa de apoio político ou econômico externo. Durante transmissão ao vivo no YouTube, questionou o chamado Escudo das Américas, coalizão liderada pelos Estados Unidos que reúne mais de uma dezena de países.",
@@ -55,6 +79,33 @@
       "publishedDate": "2026-12-20",
       "curatedAt": "2026-12-20T17:51:38.154Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "d19dfb5c6a56d9fe84678c4c",
+      "title": "Governo da Austrália vira alvo de hackers durante onda de ciberataques",
+      "summary": "Departamento de segurança cibernética da Austrália retirou parte dos serviços do ar; autoridades atribuem à IA o desafio de conter ameaças que afetam supermercados e bancos.",
+      "repertoryTip": "Útil para discutir cibersegurança, infraestrutura crítica digital e desafios da inteligência artificial na proteção de dados governamentais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Cibersegurança",
+        "Austrália",
+        "Inteligência Artificial",
+        "Ataque Hacker"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/governo-da-austr%C3%A1lia-vira-alvo-de-hackers-durante-onda-de-ciberataques/a-80268247?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-20T16:33:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T19:21:45.988Z",
+      "relevanceScore": 3
     },
     {
       "id": "81c1c7c167d4886178f9c1e6",
@@ -1942,6 +1993,31 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T21:21:39.638Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "43554e8407f893a82ddcb6af",
+      "title": "Para ouvir, assistir e descobrir: conteúdos digitais aproximam o público do conhecimento produzido na USP",
+      "summary": "Conteúdos gratuitos como podcasts, entrevistas e cursos online da USP permitem ao público acessar conhecimento acadêmico durante o período de férias.",
+      "repertoryTip": "Pode ser citado como exemplo de divulgação científica e democratização do acesso ao conhecimento produzido na universidade pública.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Divulgação Científica",
+        "USP",
+        "Conteúdos Digitais",
+        "Educação"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/universidade/para-ouvir-assistir-e-descobrir-producoes-digitais-aproximam-o-publico-do-conhecimento-produzido-na-usp/",
+      "publishedAt": "2026-12-18T20:56:11.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-20T19:21:45.988Z",
+      "relevanceScore": 3
     },
     {
       "id": "9de3abde5780adbc4fc23e37",
@@ -6119,95 +6195,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:06:52.546Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "e78896b2aad53ede900101b0",
-      "title": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027",
-      "summary": "A proposta prevê despesas de R$ 7,5 trilhões e salário-mínimo de R$ 1.741, seguindo agora para votação no Plenário do Congresso Nacional.",
-      "repertoryTip": "Cite dados orçamentários e o valor do salário-mínimo para discutir desigualdade social e gestão fiscal na Redação e em questões de Economia/Geografia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Salário Mínimo",
-        "Economia Brasileira",
-        "Gastos Públicos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
-      "publishedAt": "2026-12-17T18:36:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:06:52.546Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a26c7a3b7cc78a32035022ab",
-      "title": "Medicina da Unicamp atinge nota máxima no Enamed pelo segundo ano consecutivo",
-      "summary": "O curso de Medicina da Unicamp obteve nota máxima no Exame Nacional de Desempenho de Estudantes (Enamed) pelo segundo ano seguido, avaliando competências clínicas e habilidades práticas.",
-      "repertoryTip": "Use como exemplo de excelência no ensino superior público e formação em saúde em redações sobre educação, SUS e qualidade do ensino para UEM, UEL e ENEM.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "Ensino Superior",
-        "Medicina",
-        "Enamed",
-        "Unicamp"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "Jornal da Unicamp",
-      "sourceDomain": "jornal.unicamp.br",
-      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/17/medicina-atinge-nota-maxima-no-enamed-pelo-segundo-ano-consecutivo/",
-      "publishedAt": "2026-12-17T18:31:45.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:36:43.867Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f31231d15af445587337276a",
-      "title": "Expedição identifica espécies potencialmente novas na Amazônia",
-      "summary": "Pesquisa reuniu 16 cientistas durante 19 dias na Serra do Aracá para investigar a biodiversidade de uma região ainda pouco explorada da Amazônia.",
-      "repertoryTip": "Cite para defender a preservação da biodiversidade amazônica e a importância da pesquisa científica para o conhecimento e uso sustentável dos recursos naturais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Amazônia",
-        "Biodiversidade",
-        "Pesquisa Científica",
-        "Conservação"
-      ],
-      "subjects": [
-        "Biologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/radio-usp/expedicao-identifica-especies-potencialmente-novas-na-amazonia/",
-      "publishedAt": "2026-12-17T18:17:49.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:06:45.251Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 372,
+      "checkedAt": "2026-12-20T19:21:11.732Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 12,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 371,
       "checkedAt": "2026-12-20T18:51:15.112Z",
@@ -6378,16 +6377,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 352,
-      "checkedAt": "2026-12-20T09:21:04.878Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T18:51:15.112Z"
+  "updatedAt": "2026-12-20T19:21:11.732Z"
 }
