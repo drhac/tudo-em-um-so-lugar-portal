@@ -28,6 +28,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "e6d838a7e9eb6d5a3055d764",
+      "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+      "summary": "O Senado dos Estados Unidos aprovou três projetos de lei para reforçar o controle das exportações de chips após escândalo envolvendo a Nvidia, o que pode provocar reação negativa da China e reacender o conflito comercial entre as duas potências.",
+      "repertoryTip": "Utilize como repertório de geopolítica tecnológica, disputas comerciais entre EUA e China e a importância estratégica de semicondutores na economia global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Tecnologia",
+        "Comércio Internacional",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
+      "publishedAt": "2026-12-20T19:09:31.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T21:21:57.163Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "72fd1201e5b2d1016734fb96",
       "title": "Por que Jesus 'deu certo' e tantos outros messias de seu tempo ficaram pelo caminho",
       "summary": "Reportagem analisa o cristianismo a partir de uma perspectiva histórica, comparando Jesus a outros líderes messiânicos de sua época.",
@@ -6163,38 +6192,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "b6ec860bf1ec5a18ed317396",
-      "title": "IA na matemática é eleito maior avanço científico de 2026",
-      "summary": "A revista Science elegeu a inteligência artificial aplicada à matemática como o maior avanço científico de 2026, citando centenas de trabalhos e soluções para problemas complexos.",
-      "repertoryTip": "Use para discutir o impacto da IA na educação, ciência e sociedade, explorando oportunidades e desafios tecnológicos na redação de ENEM e vestibulares.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Matemática",
-        "Ciência e Tecnologia",
-        "Inovação"
-      ],
-      "subjects": [
-        "Matemática",
-        "Redação",
-        "Ciência"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T23:06:54.863Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 376,
+      "checkedAt": "2026-12-20T21:21:34.124Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 375,
       "checkedAt": "2026-12-20T20:51:12.058Z",
@@ -6365,16 +6374,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 356,
-      "checkedAt": "2026-12-20T11:21:15.711Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T20:51:12.058Z"
+  "updatedAt": "2026-12-20T21:21:34.124Z"
 }
