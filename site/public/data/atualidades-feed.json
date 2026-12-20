@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "94f0e44ab27e525508b24e5c",
+      "title": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
+      "summary": "Professora da educação infantil relata que diretora a chama de “tia” e “bonitinha”, desvalorizando seu papel docente. O caso ilustra tensão entre reconhecimento legal da profissão e práticas escolares que infantilizam o magistério.",
+      "repertoryTip": "Cite na Redação ENEM para discutir desvalorização docente e a importância do respeito à profissão docente na construção de uma educação de qualidade.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Valorização Docente",
+        "Educação Infantil",
+        "Direitos dos Professores"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
+      "publishedAt": "2026-12-20T14:41:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-20T14:51:41.930Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4577391583635a68dea66792",
       "title": "Adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
       "summary": "Cerca de 60 soldados ucranianos foram vítimas dessa tática, e várias das suspeitas eram menores de idade, segundo a polícia. Notícia revela uso de adolescentes em operações de guerra no conflito entre Rússia e Ucrânia.",
@@ -6180,38 +6207,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T17:36:44.426Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "14c6fac3521d83738391b0bc",
-      "title": "TSE tem maioria para impedir posse de Deltan Dallagnol no Senado, mas Mendonça suspende julgamento com pedido de vista",
-      "summary": "O Tribunal Superior Eleitoral formou maioria para impedir a posse do ex-procurador Deltan Dallagnol no Senado, mas o ministro Mendonça suspendeu o julgamento com pedido de vista. Não há decisão definitiva sobre a diplomação no TRE do Paraná.",
-      "repertoryTip": "Cite em redações sobre ficha limpa, inelegibilidade, jurisprudência eleitoral e tensão entre direito de candidatura e moralidade administrativa.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Direito Eleitoral",
-        "Inelegibilidade",
-        "TSE",
-        "Ficha Limpa"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/ckeq447389weo",
-      "publishedAt": "2026-12-17T17:28:21.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T17:36:44.426Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 363,
+      "checkedAt": "2026-12-20T14:51:13.632Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 362,
       "checkedAt": "2026-12-20T14:21:12.145Z",
@@ -6382,16 +6389,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 343,
-      "checkedAt": "2026-12-20T04:51:10.346Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T14:21:12.145Z"
+  "updatedAt": "2026-12-20T14:51:13.632Z"
 }
