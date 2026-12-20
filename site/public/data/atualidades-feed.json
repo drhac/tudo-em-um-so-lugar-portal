@@ -3393,6 +3393,34 @@
       "relevanceScore": 3
     },
     {
+      "id": "aa772484cd0ef1c8dc50e6b7",
+      "title": "Sete pedidos para sete ondas na virada para 2027",
+      "summary": "Artigo da Agência Pública traz reflexões sobre expectativas e demandas sociais para o ano de 2027, após um ano intenso de transformações.",
+      "repertoryTip": "Utilize como repertório de leitura crítica da atualidade e construção de argumentos sobre justiça social e cidadania na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Justiça Social",
+        "Cidadania",
+        "Atualidades",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/sete-pedidos-para-sete-ondas-na-virada-para-2027/",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-20T20:21:29.515Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "dc7f364ef27397118cd4263a",
       "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
       "summary": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo a Receita Federal. No acumulado de janeiro a novembro, a arrecadação alcançou R$ 2,899 trilhões, alta real de 6,99%.",
@@ -6166,38 +6194,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:06:52.546Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "b10e17c1333d527fe9ef7bce",
-      "title": "Nova morte ligada à mpox: o que se sabe sobre o surto no Brasil",
-      "summary": "Ministério da Saúde confirmou quatro mortes; número de casos dobrou neste ano, mas ainda é inferior ao de 2022, quando ocorreu o último grande surto.",
-      "repertoryTip": "Use como exemplo de vigilância epidemiológica, vacinação e desafios do SUS em provas de Biologia, Saúde e Redação.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Mpox",
-        "Epidemiologia",
-        "Vacinação",
-        "SUS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo",
-      "publishedAt": "2026-12-17T18:48:01.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:06:52.546Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 374,
+      "checkedAt": "2026-12-20T20:21:09.672Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 373,
       "checkedAt": "2026-12-20T19:51:13.813Z",
@@ -6368,16 +6376,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 354,
-      "checkedAt": "2026-12-20T10:21:15.561Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T19:51:13.813Z"
+  "updatedAt": "2026-12-20T20:21:09.672Z"
 }
