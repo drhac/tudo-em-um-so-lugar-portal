@@ -170,6 +170,33 @@
       "relevanceScore": 3
     },
     {
+      "id": "bc71fc81cd9da3ca3d02c6e8",
+      "title": "Esqueletos de mais de 600 anos são encontrados na Torre de Londres",
+      "summary": "Os vestígios abrangem 600 anos, desde a construção da Torre no século 11 até o século 17, revelando aspectos da história da Inglaterra.",
+      "repertoryTip": "Use como exemplo de patrimônio cultural e arqueologia para discutir a preservação da memória histórica e o estudo de sociedades passadas por meio de fontes materiais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Arqueologia",
+        "Patrimônio Cultural",
+        "Idade Média",
+        "Inglaterra"
+      ],
+      "subjects": [
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c680828eye8zo",
+      "publishedAt": "2026-12-20T20:13:49.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-21T05:06:34.310Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "e6d838a7e9eb6d5a3055d764",
       "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
       "summary": "O Senado dos Estados Unidos aprovou três projetos de lei para reforçar o controle das exportações de chips após escândalo envolvendo a Nvidia, o que pode provocar reação negativa da China e reacender o conflito comercial entre as duas potências.",
@@ -6161,38 +6188,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "8d3b0a2e74188b45cfe1507d",
-      "title": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
-      "summary": "O Ministério da Saúde distribuirá 25 mil doses da vacina contra a mpox, sendo 13.120 doses enviadas a 18 estados a partir desta sexta-feira (18). São Paulo e Rio de Janeiro receberão 3 mil doses cada, e o Ceará, 1,5 mil, estados que concentram 73,75% dos diagnósticos no país em 2026.",
-      "repertoryTip": "Cite como exemplo de política pública do SUS e vigilância epidemiológica em redações sobre saúde pública, emergências sanitárias e direito à saúde no ENEM e vestibulares.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Mpox",
-        "Vacinação",
-        "SUS",
-        "Epidemiologia"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
-      "publishedAt": "2026-12-17T19:30:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:36:43.867Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 391,
+      "checkedAt": "2026-12-21T05:06:11.938Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 390,
       "checkedAt": "2026-12-21T04:36:07.666Z",
@@ -6363,16 +6370,7 @@
       "itemsAdded": 12,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 371,
-      "checkedAt": "2026-12-20T18:51:15.112Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T04:36:07.666Z"
+  "updatedAt": "2026-12-21T05:06:11.938Z"
 }
