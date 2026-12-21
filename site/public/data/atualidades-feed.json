@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "8889274858cac9b537a5dbc0",
+      "title": "Exportações do agro brasileiro batem recorde e impulsionam geopolítica do setor",
+      "summary": "As exportações do agro bateram recorde em novembro e acumulam alta de 6% nos primeiros 11 meses de 2026 em relação a 2025. O setor representou 44% das exportações do país, com superávit de R$ 13,6 bilhões, sendo o Brasil maior exportador mundial de vários produtos.",
+      "repertoryTip": "Aplique em redações sobre a economia brasileira, a importância do agronegócio na balança comercial e a posição do Brasil no comércio global de alimentos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Agronegócio",
+        "Exportações",
+        "Geopolítica",
+        "Economia do Brasil"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/21/o-tamanho-do-brasil-na-geopolitica-do-agro-o-assunto-1870.ghtml",
+      "publishedAt": "2026-12-21T03:30:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T03:37:11.601Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "83cbe1ec4ff08b99e8dbf4b9",
       "title": "Morte de guru dos estudos sul-coreano expõe pressão por exames e fraude com IA",
       "summary": "A morte de Lee Jin-woo lança luz sobre o enorme peso dos exames na definição do futuro dos jovens sul-coreanos, após suspeitas de fraude com inteligência artificial.",
@@ -6162,38 +6190,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "cec2168e031ecb96d781ae1b",
-      "title": "Nova maquete do Congresso substitui a quebrada no 8 de janeiro",
-      "summary": "Foi inaugurada nova maquete do Congresso Nacional, substituindo a danificada durante os atos de 8 de janeiro, junto com exposição Monumentais sobre a construção de Brasília.",
-      "repertoryTip": "Use como símbolo de defesa da democracia e patrimônio institucional em redações sobre 8 de janeiro, Estado Democrático de Direito e memória histórica para ENEM e UFPR.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "8 de Janeiro",
-        "Democracia",
-        "Patrimônio Cultural",
-        "Brasília"
-      ],
-      "subjects": [
-        "História",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331108-nova-maquete-do-congresso-substitui-a-que-foi-quebrada-no-8-de-janeiro-na-camara",
-      "publishedAt": "2026-12-17T19:29:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:36:43.867Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 388,
+      "checkedAt": "2026-12-21T03:36:29.109Z",
+      "sourcesChecked": 29,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 387,
       "checkedAt": "2026-12-21T03:06:13.017Z",
@@ -6364,16 +6372,7 @@
       "itemsAdded": 11,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 368,
-      "checkedAt": "2026-12-20T17:21:11.956Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T03:06:13.017Z"
+  "updatedAt": "2026-12-21T03:36:29.109Z"
 }
