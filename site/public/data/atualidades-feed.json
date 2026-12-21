@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "b2348610649a130e998c40fa",
+      "title": "STF inicia julgamento sobre limites das decisões monocráticas",
+      "summary": "O presidente do STF, ministro Edson Fachin, convocou sessão virtual extraordinária do plenário para analisar questão de ordem sobre os limites das decisões monocráticas na Corte. O julgamento teve início em 21 de dezembro de 2026 e término previsto para 8 de janeiro de 2027.",
+      "repertoryTip": "Cite como exemplo de tensão entre poderes e controle de constitucionalidade no STF, útil para argumentar sobre separação dos poderes e democracia no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "STF",
+        "Decisões Monocráticas",
+        "Direito Constitucional"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+      "publishedAt": "2026-12-21T14:07:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T14:37:05.902Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2ded48eaa9ca4e5c5c85c849",
       "title": "Comissão aprova proposta que amplia prazo para regularização de núcleos urbanos informais",
       "summary": "Proposta aprovada na comissão da Câmara segue agora para análise do Senado Federal, visando ampliar o prazo para regularização de núcleos urbanos informais.",
@@ -53,6 +80,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "b6fb728d9b250896eabb6683",
+      "title": "Impasse na escolha do novo secretário-geral expõe paralisia da ONU",
+      "summary": "Em 11 rodadas de votações secretas, o Conselho de Segurança da ONU não chegou a consenso sobre o sucessor de António Guterres, que deixa o cargo em 31 de dezembro após dez anos. ONU deve nomear secretário-geral interino pela primeira vez em 65 anos.",
+      "repertoryTip": "Use como exemplo de crise de governança global, dificuldades de consenso no Conselho de Segurança e desafios do multilateralismo contemporâneo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "ONU",
+        "Secretário-Geral",
+        "Conselho de Segurança",
+        "Multilateralismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/21/impasse-na-escolha-do-novo-secretario-geral-expoe-a-paralisia-da-onu.ghtml",
+      "publishedAt": "2026-12-21T13:39:23.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T14:37:05.902Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d29d6d40c09171d96c445115",
       "title": "Pesquisadora da Fiocruz, Aldina Barral recebe a Grã-Cruz da Ordem Nacional do Mérito Científico",
       "summary": "A pesquisadora da Fiocruz Bahia, Aldina Barral, foi condecorada com a Grã-Cruz da Ordem Nacional do Mérito Científico, a mais alta honraria da ciência brasileira, por contribuições ao avanço da ciência, tecnologia e inovação no país.",
@@ -76,6 +131,35 @@
       "publishedAt": "2026-12-21T13:36:53.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T14:07:00.046Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "404d0cfae6b94e46d2df9099",
+      "title": "Pix bate recorde com 331,3 milhões de transações em um único dia",
+      "summary": "O volume diário de transações por Pix bateu novo recorde na última sexta-feira (18), com 331,3 milhões de transações que movimentaram R$ 220,7 bilhões, segundo o Banco Central. O recorde anterior era de 330,5 milhões, registrado em 4 de dezembro.",
+      "repertoryTip": "Cite como exemplo de inclusão financeira digital, transformação tecnológica na economia brasileira e papel do Banco Central como infraestrutura pública digital.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Pix",
+        "Inclusão Financeira",
+        "Banco Central",
+        "Economia Digital"
+      ],
+      "subjects": [
+        "Geografia",
+        "Matemática",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+      "publishedAt": "2026-12-21T13:30:27.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T14:37:05.902Z",
       "relevanceScore": 4
     },
     {
@@ -6099,94 +6183,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T01:06:18.693Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "df190cc2ca85c4f920d5bf90",
-      "title": "Mortes de bebês por vírus sincicial caem 38% entre 2025 e 2026",
-      "summary": "O Ministério da Saúde registrou queda de 38,6% nas mortes de bebês menores de seis meses pelo vírus sincicial respiratório (VSR) entre 2025 e 2026, passando de 184 para 113 óbitos no SUS. Os casos graves também diminuíram 44,2%, de 21.068 para 11.766 no mesmo período.",
-      "repertoryTip": "Cite como exemplo de política pública de saúde eficaz e impacto da vacinação/prevenção no SUS para discutir direito à vida e redução da mortalidade infantil na Redação ENEM.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Saúde Pública",
-        "Mortalidade Infantil",
-        "SUS",
-        "Vírus Sincicial Respiratório"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
-      "publishedAt": "2026-12-18T00:15:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T00:36:38.091Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "2ce5c1586b65f7364f79584c",
-      "title": "Câmara pode votar projeto que regulamenta inteligência artificial na segunda-feira",
-      "summary": "O Projeto de Lei 2338/23, que estabelece o marco legal da inteligência artificial no Brasil, deve ser votado na Câmara dos Deputados na próxima segunda-feira (21). A votação foi adiada pela Mesa do Congresso Nacional.",
-      "repertoryTip": "Use como exemplo de regulação tecnológica e desafios éticos da IA para discutir autonomia humana, privacidade e papel do Estado na Redação ENEM e vestibulares.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "educacao"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Marco Legal",
-        "Regulação",
-        "Tecnologia"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial",
-      "publishedAt": "2026-12-18T00:15:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T00:36:38.091Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "9326d2736e8bc0cc261e98dd",
-      "title": "Justiça argentina flexibiliza visitas e retira tornozeleira de Cristina Kirchner",
-      "summary": "A Justiça argentina determinou a retirada da tornozeleira eletrônica da ex-presidente Cristina Kirchner e suspendeu restrições a visitas durante prisão domiciliar por corrupção em Buenos Aires.",
-      "repertoryTip": "Cite como exemplo de processos judiciais contra ex-chefes de Estado e debates sobre corrupção e democracia na América Latina.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "América Latina",
-        "Corrupção",
-        "Democracia",
-        "Argentina"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/17/justica-argentina-flexibiliza-visitas-e-retira-tornozeleira-eletronica-da-ex-presidente-kirchner.ghtml",
-      "publishedAt": "2026-12-17T23:36:01.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T02:36:55.945Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 410,
+      "checkedAt": "2026-12-21T14:36:22.628Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 409,
       "checkedAt": "2026-12-21T14:06:19.784Z",
@@ -6357,16 +6365,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 390,
-      "checkedAt": "2026-12-21T04:36:07.666Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T14:06:19.784Z"
+  "updatedAt": "2026-12-21T14:36:22.628Z"
 }
