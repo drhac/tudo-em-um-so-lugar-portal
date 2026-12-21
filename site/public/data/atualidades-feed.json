@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "120f536e58eac762ae57f15b",
+      "title": "Senado aprova projeto sobre negociação trabalhista no setor público",
+      "summary": "O Senado aprovou projeto de lei que trata da representação sindical e da negociação de relações de trabalho no setor público (PL 1.893/2026). O texto retornará à Câmara dos Deputados para nova análise.",
+      "repertoryTip": "Aplique em redações sobre direitos trabalhistas, papel do Estado e relações entre capital e trabalho, especialmente no contexto do serviço público brasileiro.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Setor Público",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/volta-a-camara-projeto-sobre-negociacao-trabalhista-no-setor-publico",
+      "publishedAt": "2026-12-21T23:20:06.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T23:36:51.303Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "572fb2185f9d8b022192f169",
+      "title": "Embaixadora Vanessa Dolce de Faria é indicada secretária-geral do Itamaraty",
+      "summary": "O Ministério das Relações Exteriores confirmou a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty. Ela integrará a equipe do futuro chanceler Audo Faleiro, escolhido pelo presidente Lula para comandar a pasta a partir de 2027.",
+      "repertoryTip": "Cite como exemplo de representatividade feminina e diplomática em cargos de alta gestão pública, vinculando ao debate sobre diversidade e inclusão nas instituições estatais brasileiras.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Diplomacia",
+        "Gênero",
+        "Itamaraty"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
+      "publishedAt": "2026-12-21T23:18:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T23:36:51.303Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b5cceba2b642be56da42234d",
       "title": "STF tem 2 votos para adiar início da cobrança da reforma tributária para março de 2027",
       "summary": "Os ministros Luiz Fux e Dias Toffoli votaram a favor do adiamento do início da cobrança dos novos tributos da reforma tributária. O acordo transfere a data de 1º de janeiro para 1º de março de 2027 a cobrança da CBS, do IBS e do Imposto Seletivo.",
@@ -531,6 +584,30 @@
       "relevanceScore": 4
     },
     {
+      "id": "5388f34b39a0887c2ff01882",
+      "title": "LabLínguas da UEL abre inscrições para 11 cursos de idiomas em 2027",
+      "summary": "O Laboratório de Línguas da UEL divulgou inscrições para 11 cursos de idiomas com aulas no primeiro semestre de 2027, em salas virtuais ou presenciais no CLCH.",
+      "repertoryTip": "Cite como exemplo de democratização do acesso ao ensino de línguas e internacionalização da educação superior pública brasileira.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Ensino Superior",
+        "Idiomas",
+        "UEL"
+      ],
+      "subjects": [
+        "Língua Estrangeira",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/comunidade/2026/12/21/lablinguas-divulga-inscricoes-para-11-cursos-aulas-primeiro-semestre-de-2027/",
+      "publishedAt": "2026-12-21T19:39:17.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T23:36:51.303Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "eced7a83d425ced4ca92d627",
       "title": "STF avalia adiamento da reforma tributária para março de 2027",
       "summary": "O plenário virtual do STF analisa a decisão do ministro Dias Toffoli de aprovar acordo para adiar o início da reforma tributária para 1º de março de 2027. A sessão foi convocada pelo presidente do STF, ministro Edson Fachin, com término previsto para terça-feira (22).",
@@ -729,6 +806,32 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T19:06:48.545Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "1854fe6640c544a2bee59b5c",
+      "title": "Encceja 2026: resultados individuais são divulgados pelo Inep",
+      "summary": "O Inep divulgou os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026, incluindo a versão PPL para pessoas privadas de liberdade.",
+      "repertoryTip": "Cite como política pública de educação de jovens e adultos, destacando o direito à certificação escolar e a inclusão de pessoas privadas de liberdade.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação de Jovens e Adultos",
+        "Encceja",
+        "Inclusão Educacional"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/21/encceja-2026-resultados-individuais-sao-divulgados-veja-como-consultar-a-nota.ghtml",
+      "publishedAt": "2026-12-21T18:38:41.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T23:36:51.303Z",
+      "relevanceScore": 3
     },
     {
       "id": "94abf84d082b624d9c8af74b",
@@ -6075,119 +6178,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-20T20:21:29.515Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "dc7f364ef27397118cd4263a",
-      "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-      "summary": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo a Receita Federal. No acumulado de janeiro a novembro, a arrecadação alcançou R$ 2,899 trilhões, alta real de 6,99%.",
-      "repertoryTip": "Cite como exemplo de crescimento da arrecadação pública e sua relação com políticas fiscais e investimentos em áreas sociais em redações de economia e geografia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Arrecadação Federal",
-        "Economia",
-        "Política Fiscal"
-      ],
-      "subjects": [
-        "Geografia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-      "publishedAt": "2026-12-18T14:52:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T15:07:02.425Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b8a2edec70f9ef8449b4b691",
-      "title": "Seminário debate políticas públicas para pessoas com deficiência",
-      "summary": "A Comissão de Defesa dos Direitos das Pessoas com Deficiência da Câmara dos Deputados promove seminário sobre políticas públicas e planejamento governamental voltados às pessoas com deficiência. O debate aborda acessibilidade e ocorre no plenário 13, às 10 horas, atendendo a pedido da deputada Erika Kokay (PT-DF).",
-      "repertoryTip": "Use como exemplo de inclusão social, acessibilidade e direitos humanos em redações sobre cidadania e políticas públicas.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos das Pessoas com Deficiência",
-        "Acessibilidade",
-        "Políticas Públicas",
-        "Inclusão"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
-      "publishedAt": "2026-12-18T14:49:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T15:07:02.425Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "dbc7b7f8f6c266d95dac9584",
-      "title": "Lei institucionaliza Força Nacional do SUS",
-      "summary": "Norma detalha atribuições da Força Nacional do SUS, amplia possibilidades de composição das equipes e dá respaldo legal à estrutura de atuação emergencial no sistema de saúde público.",
-      "repertoryTip": "Use como repertório sobre fortalecimento do SUS, universalização do acesso à saúde e papel do Estado na garantia de direitos sociais.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "SUS",
-        "Saúde Pública",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
-      "publishedAt": "2026-12-18T14:25:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T14:36:35.970Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "f3ffbecdbb3cdc91553403df",
-      "title": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
-      "summary": "A câmara alta do Parlamento alemão pede ao governo federal a criação de uma comissão para avaliar banimento da AfD ou exclusão do partido de ultradireita de mecanismos de financiamento público. O debate envolve limites à atuação de partidos extremistas na democracia alemã.",
-      "repertoryTip": "Cite em redações sobre democracia, extremismo de direita e limites à liberdade de organização partidária em sociedades democráticas.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Democracia",
-        "Extremismo de Direita",
-        "Alemanha",
-        "Partidos Políticos"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibi%C3%A7%C3%A3o-da-afd/a-80262720?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-18T14:23:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T15:07:02.425Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 428,
+      "checkedAt": "2026-12-21T23:36:19.674Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 427,
       "checkedAt": "2026-12-21T23:06:21.767Z",
@@ -6358,16 +6360,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 408,
-      "checkedAt": "2026-12-21T13:36:12.420Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T23:06:21.767Z"
+  "updatedAt": "2026-12-21T23:36:19.674Z"
 }
