@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "f78112748946e4aef8695e04",
+      "title": "STF homologa acordo que adia início da reforma tributária para março de 2027",
+      "summary": "O ministro Dias Toffoli homologou acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos sobre o consumo. A decisão tem efeito imediato, mas ainda será analisada pelo plenário do STF. O acordo foi firmado entre governo federal e confederações do setor produtivo.",
+      "repertoryTip": "Cite como exemplo de tensão entre política fiscal e setor produtivo em redações sobre economia, tributação e desenvolvimento nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Economia",
+        "STF"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+      "publishedAt": "2026-12-21T17:46:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T18:06:45.160Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1b067d10b02b1f7855fbbc66",
+      "title": "Senado avança projeto de cota para pessoas com deficiência em publicidade do governo",
+      "summary": "A Comissão de Ciência e Tecnologia do Senado deu parecer favorável ao PL 5.333/2023, que prevê a presença de pessoas com deficiência em pelo menos 5% das campanhas publicitárias do governo. O texto segue para votação no Plenário.",
+      "repertoryTip": "Cite em redações sobre inclusão, acessibilidade, direitos das pessoas com deficiência e representatividade nas mídias.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Inclusão",
+        "Pessoas com Deficiência",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-fixa-cota-para-pessoas-com-deficiencia-em-publicidade-do-governo",
+      "publishedAt": "2026-12-21T17:26:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T18:06:45.160Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "679b6013d6ae8a99eb2e2669",
       "title": "Toffoli homologa adiamento da Reforma Tributária para 1º de março de 2027",
       "summary": "O ministro Dias Toffoli, do STF, homologou acordo para adiar o início da reforma tributária para 1º de março de 2027, incluindo mudanças nas regras para renda com aluguel.",
@@ -312,6 +366,34 @@
       "publishedAt": "2026-12-21T15:29:27.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T15:36:42.979Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a516ebba9aba5304ffa7a993",
+      "title": "Fiocruz homenageia pesquisadores cassados no Massacre de Manguinhos",
+      "summary": "No Dia Nacional da Saúde, a Fiocruz concede título póstumo a pesquisadores cassados em 1970, no episódio conhecido como Massacre de Manguinhos. A homenagem reconhece a perseguição política durante o regime militar.",
+      "repertoryTip": "Use como repertório histórico sobre ditadura militar, perseguição a cientistas e resistência intelectual no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Ditadura Militar",
+        "Massacre de Manguinhos",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-massacre",
+      "publishedAt": "2026-12-21T15:26:16.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T18:06:45.160Z",
       "relevanceScore": 5
     },
     {
@@ -904,6 +986,33 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T16:36:59.366Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "12f1f55f058dce42a6d844ea",
+      "title": "China emite alerta sobre infecções por coronavírus Mers-CoV",
+      "summary": "O vírus tem origem em camelos e dromedários infectados e causa síndrome respiratória do Oriente Médio. Três casos foram identificados em Urumqi, e um deles resultou em morte. A doença é conhecida desde 2012.",
+      "repertoryTip": "Use em redações sobre saúde pública, vigilância epidemiológica e riscos de novas zoonoses em escala global.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Zoonoses",
+        "Vigilância Epidemiológica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855220",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T18:06:45.160Z",
+      "relevanceScore": 4
     },
     {
       "id": "d8a54d2503f2b15afe64d5ee",
@@ -6076,123 +6185,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T12:06:29.103Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "f2f35805f6b457462596f3ed",
-      "title": "Oposição a Trump após veto a documentos do caso Epstein é prévia de Congresso hostil",
-      "summary": "O presidente americano enfrenta resistência do Congresso após veto a documentos do caso Epstein, sinalizando dificuldades de governabilidade com um legislativo hostil nos próximos meses.",
-      "repertoryTip": "Cite como exemplo de tensão entre Executivo e Legislativo em sistemas presidenciais e os desafios da governança em cenários de polarização política.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Geopolítica",
-        "Estados Unidos",
-        "Relações Internacionais",
-        "Democracia"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o",
-      "publishedAt": "2026-12-18T11:25:23.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-19T01:51:35.093Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "14fa005d4c6eab4ef037da6f",
-      "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
-      "summary": "O Congresso dos Estados Unidos aprovou lei que proíbe carros chineses até 2042. Sindicatos e montadoras americanas celebram a medida, enquanto a China critica a \"politização\" de questões comerciais e promete defender suas empresas.",
-      "repertoryTip": "Use como exemplo de protecionismo, guerra comercial e geopolítica entre EUA e China em redações sobre economia global e relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Guerra Comercial",
-        "EUA",
-        "China",
-        "Protecionismo"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Sociologia"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-at%C3%A9-2042/a-80261181?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-18T11:04:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T11:36:40.039Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "40b51694d5b6cfec7c312a17",
-      "title": "Diálogos que marcaram o ano",
-      "summary": "Fechamento da temporada do Pauta Pública destaca conversas sobre um mundo em que a realidade esteve em disputa.",
-      "repertoryTip": "Use como referência ao debate sobre pós-verdade, bolhas de informação e construção da realidade na sociedade contemporânea.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Pós-verdade",
-        "Desinformação",
-        "Sociedade da Informação"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/podcast/2026/12/podcast-pauta-publica/dialogos-que-marcaram-o-ano/",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-20T21:51:31.390Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "7e87dcb9bdd19065e34d0f6b",
-      "title": "O legado de resistência de Raoni para a luta dos povos indígenas",
-      "summary": "O líder Kayapó Raoni foi por décadas o principal articulador do movimento indígena brasileiro, reconhecido mundialmente pela luta pelos direitos dos povos originários e das florestas.",
-      "repertoryTip": "Cite como símbolo da resistência indígena e da defesa ambiental em redações sobre demarcação de terras, biomas e lideranças socioambientais.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "ambiental",
-        "social"
-      ],
-      "topics": [
-        "Povos Indígenas",
-        "Liderança Indígena",
-        "Direitos Ambientais",
-        "Amazônia"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/o-legado-de-resist%C3%AAncia-de-raoni-para-a-luta-dos-povos-ind%C3%ADgenas/a-80261045?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-18T10:13:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T15:36:36.191Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 417,
+      "checkedAt": "2026-12-21T18:06:14.772Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 416,
       "checkedAt": "2026-12-21T17:36:31.051Z",
@@ -6363,16 +6367,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 397,
-      "checkedAt": "2026-12-21T08:06:11.738Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T17:36:31.051Z"
+  "updatedAt": "2026-12-21T18:06:14.772Z"
 }
