@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "ca9564ed70a6a691f31f9d72",
+      "title": "Número de identidades digitais de crianças chega a 2 milhões no país",
+      "summary": "O governo federal divulgou que mais de dois milhões de versões digitais da Carteira de Identidade Nacional (CIN) de crianças de até 6 anos foram incorporadas à carteira de documentos do Gov.br por mães, pais e responsáveis legais. A CIN digital é um dos serviços disponíveis no ambiente virtual Gov.br, lançado pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI).",
+      "repertoryTip": "Cite como exemplo de inclusão digital e cidadania infantil, mostrando como políticas públicas de tecnologia facilitam o acesso a direitos básicos e documentação oficial para a população mais vulnerável.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Identidade Digital",
+        "Carteira de Identidade Nacional",
+        "Gov.br",
+        "Inclusão Digital"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Tecnologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais",
+      "publishedAt": "2026-12-21T22:30:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T22:36:52.213Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "08a66b326f4d0937ccadc3e0",
+      "title": "Como está a vida na Arábia Saudita sob ataque dos houthis",
+      "summary": "Com acesso raro a Riad, a BBC foi às ruas da capital saudita para entender como a população está lidando com o avanço do conflito que abala a sensação de segurança do país, envolvendo ataques dos houthis.",
+      "repertoryTip": "Use como repertório de geopolítica sobre conflitos no Oriente Médio, discutindo segurança internacional, intervenções regionais e impactos humanitários de conflitos armados na vida civil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito no Oriente Médio",
+        "Arábia Saudita",
+        "Houthis",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/watch/cr866l6lj95lo",
+      "publishedAt": "2026-12-21T22:21:45.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T22:36:52.213Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0f16fae66fa7204be520ed3e",
+      "title": "Senado aprova reajuste das custas da Justiça do Trabalho e criação de vagas em TRFs",
+      "summary": "O Senado aprovou o PL 1.290/2022, que prevê reajuste anual das custas e emolumentos da Justiça do Trabalho pelo IPCA e cria o Fundo Especial da Justiça do Trabalho. Também aprovou o PL 6.502/2026, autorizando a abertura de 1.594 vagas em tribunais regionais federais (TRFs). Ambas seguem para sanção presidencial.",
+      "repertoryTip": "Cite como exemplo de estrutura do Poder Judiciário e acesso à justiça, discutindo o papel dos tribunais regionais federais e o financiamento da Justiça do Trabalho no contexto dos direitos trabalhistas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Justiça do Trabalho",
+        "Tribunais Regionais Federais",
+        "Legislação",
+        "Direitos Trabalhistas"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-reajuste-das-custas-da-justica-do-trabalho-e-criacao-de-vagas-em-trfs",
+      "publishedAt": "2026-12-21T22:20:33.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T22:36:52.213Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "579115299dcfba2211b46629",
       "title": "Negociação coletiva no serviço público volta à Câmara com mudança do Senado",
       "summary": "O PL 1.893/2026 regulamenta a negociação coletiva e a representação sindical no setor público, prevendo ao menos uma rodada anual de negociação sobre remuneração, carreira e condições de trabalho. O projeto foi aprovado pelo Senado e retorna à Câmara.",
@@ -588,6 +673,34 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T18:36:55.785Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c327315c56a8d7ac01d3066f",
+      "title": "UEM forma novos profissionais com extensão incorporada aos currículos",
+      "summary": "Levantamentos apontam avanço na graduação e crescimento de projetos, bolsas e ações voltadas à comunidade, com a extensão incorporada aos currículos de cursos da Universidade Estadual de Maringá (UEM).",
+      "repertoryTip": "Pode ser citado como exemplo de extensão universitária e formação integral, mostrando como a integração entre ensino, pesquisa e extensão fortalece a formação profissional e o compromisso social da universidade pública.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Extensão Universitária",
+        "Graduação",
+        "Formação Profissional",
+        "UEM"
+      ],
+      "subjects": [
+        "Educação",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-forma-novos-profissionais-com-extensao-incorporada-aos-curriculos",
+      "publishedAt": "2026-12-21T18:02:48.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T22:36:52.213Z",
+      "relevanceScore": 3
     },
     {
       "id": "f78112748946e4aef8695e04",
@@ -4478,6 +4591,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "606a53aa8abc16381074f9e2",
+      "title": "O que esperar de 2027? Produções da USP analisam os desafios de um mundo em transformação",
+      "summary": "Colunas, podcasts, artigos e reportagens da USP analisam conflitos geopolíticos, mudanças climáticas e inteligência artificial, discutindo os impactos das transformações tecnológicas, ambientais, econômicas e sociais no mundo contemporâneo.",
+      "repertoryTip": "Use como repertório multidisciplinar sobre os desafios globais contemporâneos, conectando tecnologia, meio ambiente e geopolítica na redação de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Mudanças Climáticas",
+        "Inteligência Artificial",
+        "Transformações Tecnológicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/universidade/o-que-esperar-de-2027-producoes-da-usp-analisam-os-desafios-de-um-mundo-em-transformacao/",
+      "publishedAt": "2026-12-18T20:45:09.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-21T22:36:52.213Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "190c81cfd000c483a67e605b",
       "title": "Senadores defendem fortalecimento da indústria da informação no DF em sessão especial",
       "summary": "Durante sessão especial pelos 40 anos do Sinfor/DF, senadores defenderam instrumentos legislativos para criar ambiente favorável ao avanço tecnológico e geração de oportunidades no país.",
@@ -6042,150 +6184,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T14:07:11.169Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "9638569380d361a6901cd613",
-      "title": "Gravidade das infecções respiratórias infantis eleva custos e riscos à saúde na América Latina",
-      "summary": "Estudo internacional acompanhou crianças hospitalizadas no Brasil, na Argentina e na Colômbia e identificou impactos associados à necessidade de internação em UTI. A pesquisa aponta para custos elevados e riscos à saúde infantil decorrentes de infecções respiratórias graves na região.",
-      "repertoryTip": "Cite em redações sobre saúde pública, SUS e vulnerabilidade infantil, destacando a necessidade de investimento em atenção básica e pediatria.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Saúde Infantil",
-        "Infecções Respiratórias",
-        "América Latina",
-        "UTI Pediátrica"
-      ],
-      "subjects": [
-        "Biologia",
-        "Saúde",
-        "Redação"
-      ],
-      "sourceName": "Jornal da USP",
-      "sourceDomain": "jornal.usp.br",
-      "sourceUrl": "https://jornal.usp.br/ciencias/gravidade-das-infeccoes-respiratorias-infantis-eleva-custos-e-riscos-a-saude-na-america-latina/",
-      "publishedAt": "2026-12-18T13:54:33.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T15:07:02.425Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "8b000509692630fda844b1e6",
-      "title": "Lei cria Força Nacional do SUS para atuação em emergências",
-      "summary": "A Força Nacional do Sistema Único de Saúde (FN-SUS) ganhou respaldo legal para atuar em epidemias, desastres e acidentes com múltiplas vítimas. A lei busca apoiar estados e municípios quando as capacidades locais de resposta forem insuficientes.",
-      "repertoryTip": "Cite como marco legal para o fortalecimento do SUS e a coordenação federativa em crises de saúde pública no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "saude",
-        "social"
-      ],
-      "topics": [
-        "FN-SUS",
-        "Legislação Sanitária",
-        "Emergências em Saúde",
-        "Política Pública"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia",
-        "História"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/18/lei-cria-forca-nacional-do-sus-e-estabelece-regras-para-atuacao-em-emergencias",
-      "publishedAt": "2026-12-18T13:49:12.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T14:07:11.169Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "e107ba9ca163bea0c04544e5",
-      "title": "Pesquisa da UEL desenvolve estratégias para prevenir violência física infantil",
-      "summary": "Iniciativa contemplada com Bolsa de Produtividade CNPq visa desenvolver estratégias de prevenção à violência física infantil até 2030. A pesquisa é conduzida pela Universidade Estadual de Londrina.",
-      "repertoryTip": "Apresente como exemplo de extensão universitária e pesquisa aplicada para a proteção de direitos de crianças e adolescentes.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Violência Infantil",
-        "Pesquisa Universitária",
-        "CNPq",
-        "Direitos da Criança"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Biologia"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/18/projeto-validar-materiais-identificacao-e-a-prevencao-de-agressoes-fisicas-contra-criancas/",
-      "publishedAt": "2026-12-18T13:47:58.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T14:07:11.169Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "9766af213c2471fc663ad4b3",
-      "title": "Fiocruz e Instituto Aegea desenvolvem sistema de alerta precoce para surtos de doenças diarreicas",
-      "summary": "Pesquisadores da Fiocruz e do Instituto Aegea criaram um sistema de alerta precoce para detectar surtos de doenças diarreicas, aprimorando a vigilância epidemiológica.",
-      "repertoryTip": "Aplique em redações sobre SUS, vigilância epidemiológica e ciência a serviço da saúde pública, especialmente em contextos de mudanças climáticas e saneamento.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "ambiental"
-      ],
-      "topics": [
-        "Doenças Diarreicas",
-        "Vigilância Epidemiológica",
-        "Fiocruz",
-        "Sistema de Alerta"
-      ],
-      "subjects": [
-        "Biologia",
-        "Saúde",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-e-instituto-aegea-desenvolvem-sistema-de-alerta-precoce-para-surtos-de-doencas-diarreicas",
-      "publishedAt": "2026-12-18T13:46:05.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T15:36:36.191Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "0da077dbc5ddb1b2557078cb",
-      "title": "Sisu 2027: inscrições começam em 19 de janeiro",
-      "summary": "As inscrições no Sistema de Seleção Unificada (Sisu) de 2027 começam em 19 de janeiro e vão até 23 de janeiro, conforme edital do MEC. O programa seleciona estudantes para instituições públicas de ensino superior com base no ENEM.",
-      "repertoryTip": "Referencie como política pública de acesso ao ensino superior e democratização da educação em redações sobre educação e ENEM.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Sisu",
-        "Ensino Superior",
-        "ENEM",
-        "MEC"
-      ],
-      "subjects": [
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "G1 Educação",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/18/sisu-2027-inscricoes-comecam-em-19-de-janeiro-confira-o-cronograma.ghtml",
-      "publishedAt": "2026-12-18T13:43:27.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T16:06:43.282Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 426,
+      "checkedAt": "2026-12-21T22:36:06.362Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 425,
       "checkedAt": "2026-12-21T22:06:16.432Z",
@@ -6356,16 +6366,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 406,
-      "checkedAt": "2026-12-21T12:36:12.864Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T22:06:16.432Z"
+  "updatedAt": "2026-12-21T22:36:06.362Z"
 }
