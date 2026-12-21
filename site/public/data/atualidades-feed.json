@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "3808334e3952f6dcace8355c",
+      "title": "Acordo entre Japão e Taiwan acirra tensão com China",
+      "summary": "Cooperação econômica entre Japão e Taiwan provoca reação de Pequim e ameaça agravar crise diplomática na região, segundo analistas ouvidos pela DW.",
+      "repertoryTip": "Use como exemplo de geopolítica contemporânea, disputas regionais na Ásia-Pacífico e tensões entre potências globais em redações de relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Ásia-Pacífico",
+        "Relações Internacionais",
+        "China"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/acordo-entre-jap%C3%A3o-e-taiwan-acirra-tens%C3%A3o-com-china/a-80271635?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-21T16:19:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T16:36:59.366Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4b977df50077d93449240b24",
+      "title": "Mortes violentas intencionais caem 9,4% nos 11 primeiros meses de 2026",
+      "summary": "O Brasil registrou 34.185 mortes violentas intencionais de janeiro a novembro de 2026, queda de 9,4% em relação aos 37.730 casos do mesmo período de 2025, segundo o Sistema Nacional de Informações de Segurança Pública.",
+      "repertoryTip": "Cite como exemplo de política de segurança pública e redução da violência urbana em redações sobre cidadania, direitos humanos e violência no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Violência Urbana",
+        "Estatísticas Criminales"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano",
+      "publishedAt": "2026-12-21T16:09:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T16:36:59.366Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2ebe12c95033280d6e1d1bd6",
+      "title": "Estudos mostram importância da Finep nas políticas de inovação no país",
+      "summary": "Pesquisadores avaliaram resultados dos investimentos públicos da Finep em inovação e estimaram seus efeitos na economia brasileira durante seminário no Instituto de Economia da Unicamp.",
+      "repertoryTip": "Aplique em redações sobre ciência, tecnologia, inovação e desenvolvimento econômico nacional, vinculando investimento público a avanço tecnológico.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Inovação Tecnológica",
+        "Investimento Público",
+        "Desenvolvimento Econômico"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/21/estudos-mostram-importancia-da-finep-nas-politicas-de-inovacao-no-pais/",
+      "publishedAt": "2026-12-21T15:42:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T16:36:59.366Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "591d4415562adfa4d223e14f",
       "title": "Audiência Pública discute estruturação de PPPs do Complexo Industrial de Biotecnologia em Saúde",
       "summary": "A Fiocruz abriu audiência pública para receber contribuições sobre a estruturação de Parcerias Público-Privadas (PPPs) do Complexo Industrial de Biotecnologia em Saúde (Cibs), visando fortalecer a produção nacional de insumos estratégicos.",
@@ -618,6 +700,35 @@
       "publishedAt": "2026-12-21T12:00:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T12:06:35.651Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "470a216508a844bad627e06c",
+      "title": "Unicef: infância no Afeganistão tem barreiras à educação e alimentação",
+      "summary": "O Unicef alerta que meninas são proibidas de frequentar escola pelo regime Talibã, número de menores em desnutrição aguda é o maior já registrado em um ano e insegurança alimentar deve atingir 40% dos afegãos em 2027.",
+      "repertoryTip": "Cite em redações sobre direitos humanos, educação de meninas, crises humanitárias e impacto de regimes autoritários na infância.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Educação",
+        "Crise Humanitária",
+        "Afeganistão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855215",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T16:36:59.366Z",
       "relevanceScore": 5
     },
     {
@@ -6075,121 +6186,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T08:37:08.751Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "00e995124af7d85e69f2bd2e",
-      "title": "Explosão de mina na Índia chega a 42 mortos",
-      "summary": "Número de mortos em explosão em mina subterrânea de carvão no leste da Índia subiu para 42. Equipes de resgate enfrentam gases tóxicos e possibilidade de incêndio após seis dias.",
-      "repertoryTip": "Cite para discutir condições de trabalho, mineração, segurança do trabalhador e impactos socioambientais da extração de carvão na redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Mineração",
-        "Acidentes de Trabalho",
-        "Índia",
-        "Carvão"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/18/mortos-em-explosao-de-mina-na-india-familias-de-desaparecidos-perdem-esperanca.ghtml",
-      "publishedAt": "2026-12-18T06:39:10.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T09:06:29.907Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "152987d1e04495a5fae87fb3",
-      "title": "Reino Unido debate fim da Câmara dos Lordes e criação de Senado eleito",
-      "summary": "O primeiro-ministro britânico anunciou plano para extinguir a Câmara dos Lordes, uma das instituições políticas mais antigas do Reino Unido, substituindo-a por Senado eleito pelo voto popular.",
-      "repertoryTip": "Cite em redações sobre democracia, reforma política, bicameralismo e comparação entre sistemas políticos.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Reino Unido",
-        "Democracia",
-        "Parlamento",
-        "Reforma Política"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "G1 Mundo",
-      "sourceDomain": "g1.globo.com",
-      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/18/o-que-e-a-camara-dos-lordes-do-reino-unido-primeiro-ministro-quer-senadores-eleitos-no-lugar.ghtml",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T06:06:41.384Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "cb51de1084a75f0588439943",
-      "title": "Congresso aprova LDO 2027 com meta de superávit primário de R$ 73,2 bilhões",
-      "summary": "O Congresso Nacional aprovou a Lei de Diretrizes Orçamentárias para 2027, com previsão de despesas de R$ 7,5 trilhões e meta de superávit primário de R$ 73,2 bilhões, equivalente a 0,5% do PIB.",
-      "repertoryTip": "Cite em redações sobre gestão fiscal, papel do Estado e orçamento público, discutindo prioridades orçamentárias e responsabilidade fiscal nas contas do governo federal.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Superávit Primário",
-        "LDO 2027",
-        "Política Fiscal"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes",
-      "publishedAt": "2026-12-18T02:55:42.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T03:06:25.531Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "ccff66e5ebf90c129a3a2920",
-      "title": "Congresso Nacional aprova Orçamento 2027 com R$ 7,5 trilhões",
-      "summary": "O Congresso aprovou a LOA 2027 com despesas de R$ 7,5 trilhões e previsão de superávit primário de R$ 108,5 bilhões, acima da meta fiscal de R$ 73,2 bilhões. O texto segue para sanção presidencial.",
-      "repertoryTip": "Cite em redações sobre gestão fiscal, políticas públicas e papel do Estado, conectando orçamento público a áreas como educação, saúde e meio ambiente.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Política Fiscal",
-        "Gestão Pública",
-        "Estado"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
-      "publishedAt": "2026-12-18T02:39:02.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T04:06:44.980Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 414,
+      "checkedAt": "2026-12-21T16:36:19.261Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 413,
       "checkedAt": "2026-12-21T16:06:12.729Z",
@@ -6360,16 +6368,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 394,
-      "checkedAt": "2026-12-21T06:36:29.335Z",
-      "sourcesChecked": 29,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T16:06:12.729Z"
+  "updatedAt": "2026-12-21T16:36:19.261Z"
 }
