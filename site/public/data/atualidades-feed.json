@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "591d4415562adfa4d223e14f",
+      "title": "Audiência Pública discute estruturação de PPPs do Complexo Industrial de Biotecnologia em Saúde",
+      "summary": "A Fiocruz abriu audiência pública para receber contribuições sobre a estruturação de Parcerias Público-Privadas (PPPs) do Complexo Industrial de Biotecnologia em Saúde (Cibs), visando fortalecer a produção nacional de insumos estratégicos.",
+      "repertoryTip": "Cite como exemplo de parceria público-privada para desenvolvimento científico e soberania em saúde no Brasil.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Complexo Industrial de Saúde",
+        "PPPs",
+        "Biotecnologia",
+        "Soberania Sanitária"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-estruturacao-do-cibs",
+      "publishedAt": "2026-12-21T15:34:01.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T16:06:43.797Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1028267e7292735c4c7f5b57",
       "title": "Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm brasileira",
       "summary": "A Fiocruz recebeu autorização da Anvisa para realizar testes clínicos da primeira vacina de RNA mensageiro desenvolvida no Brasil. A notícia integra a retrospectiva 2026 da instituição e marca um avanço na produção nacional de imunizantes.",
@@ -142,6 +171,35 @@
       "publishedAt": "2026-12-21T14:36:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T15:06:52.294Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c0b2b252a10eb53362b535c0",
+      "title": "Governadores do Nordeste discutem recursos e crise climática com União",
+      "summary": "Governadores e representantes dos nove estados do Nordeste participam de reunião do Consórcio Nordeste, grupo criado em 2019 para estimular cooperação regional, atrair investimentos e viabilizar projetos conjuntos. O encontro conta com a ministra da Casa Civil, Miriam Belchior, para discutir investimentos e a crise climática.",
+      "repertoryTip": "Cite como exemplo de federalismo cooperativo e governança regional para enfrentar desafios climáticos e econômicos no Nordeste brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Consórcio Nordeste",
+        "Crise Climática",
+        "Federalismo",
+        "Investimentos Regionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
+      "publishedAt": "2026-12-21T14:36:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T16:06:43.797Z",
       "relevanceScore": 4
     },
     {
@@ -6129,67 +6187,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T04:06:44.980Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "fa3f2bf614742806ef4716f1",
-      "title": "Congresso aprova LDO e Orçamento de 2027",
-      "summary": "O Congresso Nacional aprovou os projetos da Lei de Diretrizes Orçamentárias e do Orçamento de 2027, que seguem para sanção presidencial.",
-      "repertoryTip": "Cite como exemplo do processo orçamentário brasileiro e da alocação de recursos públicos para políticas sociais e econômicas.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "LDO",
-        "Política Fiscal",
-        "Gestão Pública"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "História"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027",
-      "publishedAt": "2026-12-18T02:18:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T03:36:39.380Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "cc5008681587945ce852fef3",
-      "title": "Congresso derruba veto e cria Programa Contrato de Primeiro Emprego",
-      "summary": "O Congresso Nacional derrubou vetos presidenciais, incluindo o PL 5.228/2019, que cria o Programa Contrato de Primeiro Emprego, com redução de encargos para contratação de jovens sem experiência profissional.",
-      "repertoryTip": "Aplique em redações sobre mercado de trabalho, juventude e desigualdade social, citando iniciativas estatais para inserção de jovens no emprego formal.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Emprego Juvenil",
-        "Legislação Trabalhista",
-        "Política Pública",
-        "Jovens"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubado-veto-ao-programa-contrato-de-primeiro-emprego",
-      "publishedAt": "2026-12-18T02:12:07.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T04:36:41.517Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 413,
+      "checkedAt": "2026-12-21T16:06:12.729Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 412,
       "checkedAt": "2026-12-21T15:36:11.892Z",
@@ -6360,16 +6369,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 393,
-      "checkedAt": "2026-12-21T06:06:33.991Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T15:36:11.892Z"
+  "updatedAt": "2026-12-21T16:06:12.729Z"
 }
