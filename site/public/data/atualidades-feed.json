@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "3105ef50940e646ef5e815b8",
+      "title": "Câmara pode votar projeto que institui a Lei Geral de Inteligência Artificial",
+      "summary": "A Câmara dos Deputados pode votar projeto que institui a Lei Geral de Inteligência Artificial no Brasil.",
+      "repertoryTip": "Aborde na redação como marco regulatório da tecnologia, discutindo ética, automação e impactos da IA na sociedade e no trabalho.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Legislação",
+        "Tecnologia",
+        "Regulação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T12:06:35.651Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3a1d88d1f00e5825514f84b2",
+      "title": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia",
+      "summary": "Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia; substância pode matar por asfixia em minutos e contaminar solo e água.",
+      "repertoryTip": "Cite como exemplo de impacto ambiental e violação de direitos de povos originários, ligando garimpo ilegal e saúde da população indígena.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "saude"
+      ],
+      "topics": [
+        "Garimpo Ilegal",
+        "Povos Indígenas",
+        "Contaminação",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T12:06:35.651Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "86f1fde47f62023bf3a9bd23",
       "title": "CNBB critica ditadura militar em carta de 1976 após assassinato de padres",
       "summary": "Documento de 1976, após violência sofrida por religiosos, é considerado uma das manifestações mais incisivas da CNBB contra a ditadura militar no Brasil.",
@@ -55,6 +113,35 @@
       "publishedAt": "2026-12-21T10:46:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T11:06:44.155Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b4c6e10e05a939069d4a6139",
+      "title": "Nenhum frigorífico na Amazônia controla toda a cadeia da carne, aponta Radar Verde",
+      "summary": "Relatório de 2026 do Radar Verde mostra que nenhum frigorífico com atuação na Amazônia e nenhum grande grupo varejista controla todos os fornecedores.",
+      "repertoryTip": "Use para discutir desmatamento, rastreabilidade da carne bovina e responsabilidade socioambiental de empresas na Amazônia.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Amazônia",
+        "Pecuária",
+        "Desmatamento",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/qual-e-o-grau-de-controle-da-cadeia-do-setor-da-carne/",
+      "publishedAt": "2026-12-21T10:44:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T12:06:35.651Z",
       "relevanceScore": 5
     },
     {
@@ -6103,94 +6190,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T21:06:29.689Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "bdf28edb171da9a648a14609",
-      "title": "Peruanos processam empresa alemã por mudanças climáticas",
-      "summary": "Moradores de cidade nos Andes processam gigante da energia alemã, uma das maiores emissoras de gases de efeito estufa da Europa, pedindo proteção para lago glacial contra risco de inundação.",
-      "repertoryTip": "Cite como exemplo de litígio climático internacional e responsabilidade corporativa por emissões, conectando geopolítica, meio ambiente e justiça climática.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "ambiental",
-        "historico"
-      ],
-      "topics": [
-        "Mudanças Climáticas",
-        "Litígio Climático",
-        "Gases de Efeito Estufa",
-        "Responsabilidade Corporativa"
-      ],
-      "subjects": [
-        "Geografia",
-        "Redação",
-        "Sociologia"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/peruanos-processam-gigante-da-energia-alem%C3%A3-por-mudan%C3%A7as-clim%C3%A1ticas/a-80259952?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-17T20:51:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T23:06:54.863Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "f2785fdb333f2ffa43fff8ae",
-      "title": "Comissão aprova projeto de lei que estabelece controle na venda de ácidos no país",
-      "summary": "A comissão aprovou proposta que estabelece controle na venda de ácidos no Brasil. O projeto poderá seguir para o Senado, a menos que haja recurso para votação no Plenário da Câmara.",
-      "repertoryTip": "Utilize em redações sobre violência, direitos humanos e políticas de segurança pública, citando a regulação como medida de proteção à cidadania.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Segurança Pública",
-        "Legislação",
-        "Violência"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331034-comissao-aprova-projeto-de-lei-que-estabelece-controle-na-venda-de-acidos-no-pais",
-      "publishedAt": "2026-12-17T20:44:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T21:06:29.689Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "23b32381df4fdd331cdc9c77",
-      "title": "Congresso dos EUA derruba veto de Trump sobre documentos de Epstein",
-      "summary": "A Câmara dos Representantes dos EUA derrubou o veto de Trump ao projeto que amplia o acesso de vítimas e estados aos arquivos de Epstein, por 415 votos a 5. No Senado, o placar foi 98 a 1.",
-      "repertoryTip": "Use como exemplo de equilíbrio de poderes e transparência institucional em redações sobre democracia e geopolítica internacional.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Geopolítica",
-        "Estados Unidos",
-        "Democracia",
-        "Transparência"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo",
-      "publishedAt": "2026-12-17T20:43:26.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T21:06:29.689Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 405,
+      "checkedAt": "2026-12-21T12:06:12.313Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 404,
       "checkedAt": "2026-12-21T11:36:13.078Z",
@@ -6361,16 +6372,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 385,
-      "checkedAt": "2026-12-21T02:06:22.201Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T11:36:13.078Z"
+  "updatedAt": "2026-12-21T12:06:12.313Z"
 }
