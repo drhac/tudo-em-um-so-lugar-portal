@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "ad80d97c25ada44d3a3f3fcb",
+      "title": "Ponte que liga Crimeia à Rússia segue na mira da Ucrânia",
+      "summary": "Nova ofensiva com drones e foguetes interrompeu temporariamente o tráfego ferroviário na ponte de Kerch, alvo de dois ataques em três dias. Putin prometeu retaliação, enquanto a tensão se espalha por países vizinhos.",
+      "repertoryTip": "Aplique como repertório de geopolítica contemporânea, abordando o conflito Rússia-Ucrânia, infraestrutura estratégica e impactos nas relações internacionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Crimeia",
+        "Geopolítica",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ponte-que-liga-crimeia-%C3%A0-r%C3%BAssia-segue-na-mira-da-ucr%C3%A2nia/a-80269443?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T10:06:30.144Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "976684b245cc90c88922a65c",
       "title": "Indígenas e fazendeiros se unem para proteger corredor ecológico em MS",
       "summary": "Em Mato Grosso do Sul, indígenas e fazendeiros unem forças para proteger um corredor ecológico, com brigadistas indígenas atuando no combate a incêndios em meio a eventos climáticos extremos.",
@@ -6161,37 +6189,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:06:45.251Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "2a2a4a816749b8d3bb27596b",
-      "title": "Degradação florestal na Amazônia aumenta 24 vezes em novembro",
-      "summary": "A degradação florestal na Amazônia cresceu 24 vezes em novembro, impulsionada principalmente por queimadas no Pará, que responderam por 84% da área degradada no bioma. O desmatamento também subiu no período.",
-      "repertoryTip": "Use como evidência de crise ambiental e desafios à sustentabilidade na Redação ENEM, vinculando à responsabilidade estatal e à proteção de biomas.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Amazônia",
-        "Desmatamento",
-        "Queimadas",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/degradacao-florestal-na-amazonia-aumenta-24-vezes-em-novembro/",
-      "publishedAt": "2026-12-17T20:01:35.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T21:06:29.689Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 401,
+      "checkedAt": "2026-12-21T10:06:05.256Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 400,
       "checkedAt": "2026-12-21T09:36:12.333Z",
@@ -6362,16 +6371,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 381,
-      "checkedAt": "2026-12-21T00:06:11.753Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T09:36:12.333Z"
+  "updatedAt": "2026-12-21T10:06:05.256Z"
 }
