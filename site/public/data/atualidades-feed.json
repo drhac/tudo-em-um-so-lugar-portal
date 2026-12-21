@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "2397939e1825b40d42467981",
+      "title": "Meninas que defenderam igualdade de gênero em 1971 questionavam falta de oportunidades",
+      "summary": "Em 1971, Polly Weitzman e Vivienne Cole questionavam por que as mulheres tinham tão poucas oportunidades profissionais, com comentários à frente de seu tempo.",
+      "repertoryTip": "Use como marco histórico da luta feminista e igualdade de gênero no mercado de trabalho.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Igualdade de Gênero",
+        "Feminismo",
+        "Direitos das Mulheres",
+        "Trabalho"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/watch/c6kgg2rmyrzro",
+      "publishedAt": "2026-12-21T21:32:35.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T21:36:36.207Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "32b98a387d2de55ce95fc082",
+      "title": "Plenário pode votar acompanhamento de pacientes desde a suspeita de câncer",
+      "summary": "O Senado pode votar projeto que estende acompanhamento individualizado a pessoas com suspeita de câncer, já garantido a pacientes com diagnóstico confirmado (PL 4.272/2021).",
+      "repertoryTip": "Cite em redações sobre direito à saúde, SUS e acesso ao diagnóstico precoce no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Direito à Saúde",
+        "Câncer",
+        "Política Pública",
+        "SUS"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-pode-votar-acompanhamento-de-pacientes-desde-a-suspeita-de-cancer",
+      "publishedAt": "2026-12-21T21:28:07.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T21:36:36.207Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "132c28b6e19644d2f64d1577",
+      "title": "Defesa Civil do Rio alerta para chuva intensa na maior parte do estado",
+      "summary": "A Defesa Civil do Rio de Janeiro emitiu alerta meteorológico de chuvas intensas para a maior parte do estado, válido até 2h de terça-feira (22). O aviso abrange todos os municípios, exceto os do Norte e Noroeste Fluminense.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e vulnerabilidade socioambiental em redações sobre mudanças climáticas e gestão de riscos urbanos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Chuvas Intensas",
+        "Defesa Civil",
+        "Risco Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado",
+      "publishedAt": "2026-12-21T21:14:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T21:36:36.207Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "00edd02e875f10d12d7b3da3",
       "title": "Petróleo fecha em alta entre oferta excessiva e tensões no Oriente Médio",
       "summary": "Os preços do petróleo oscilaram entre expectativas de excesso de oferta e preocupações com ataques a petroleiros e instalações de petróleo e gás na Arábia Saudita, realizados pelos houthis do Iêmen. O Brent fechou em alta de 0,66%, a US$ 90,61 por barril.",
@@ -6099,93 +6183,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T13:36:35.960Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "d1204ec7cda36b08c71ffdad",
-      "title": "Incubadas da UEL têm êxito em saúde mental e biotecnologia",
-      "summary": "Empresas incubadas na Aintec/UEL se destacam nas áreas de saúde mental e biotecnologia, com foco em resultados e inovação. A incubação universitária apoia o desenvolvimento de startups com impacto social e tecnológico.",
-      "repertoryTip": "Aplique em redações sobre empreendedorismo universitário, ciência aplicada e o papel das universidades públicas no desenvolvimento tecnológico e social.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "saude"
-      ],
-      "topics": [
-        "Universidade Pública",
-        "Biotecnologia",
-        "Saúde Mental",
-        "Inovação"
-      ],
-      "subjects": [
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "O Perobal (UEL)",
-      "sourceDomain": "operobal.uel.br",
-      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/18/com-trajetorias-incubadas-exito-areas-saude-mental-biotecnologia/",
-      "publishedAt": "2026-12-18T13:11:21.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T13:36:35.960Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a11524960d8991cbb5ab6fed",
-      "title": "Ucrânia lança novo ataque contra ponte da Crimeia",
-      "summary": "Rússia informa que ataque com drones interromveu temporariamente o tráfego ferroviário na ponte que liga a península anexada da Crimeia ao território russo; no mês anterior, outro ataque destruiu via rodoviária da estrutura.",
-      "repertoryTip": "Use como exemplo de conflito geopolítico contemporâneo, disputas territoriais e impactos da guerra na Ucrânia nas relações internacionais e na economia global.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Guerra na Ucrânia",
-        "Geopolítica",
-        "Relações Internacionais"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/ucr%C3%A2nia-lan%C3%A7a-novo-ataque-contra-ponte-da-crimeia-diz-r%C3%BAssia/a-80261874?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-18T13:08:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T14:36:35.970Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "8ca1c4281e6e67c492a0e7d5",
-      "title": "Pelo menos quatro milhões de mulheres sofreram a primeira violência sexual até os 9 anos de idade",
-      "summary": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual antes de completarem 14 anos de idade no Brasil. Os dados do IBGE revelam que parte significativa dessas vítimas teve o primeiro abuso ainda na infância, até os 9 anos.",
-      "repertoryTip": "Use como dado estatístico sobre violência de gênero e violação de direitos humanos, reforçando argumentos sobre proteção à infância e políticas públicas de enfrentamento à violência sexual.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "saude"
-      ],
-      "topics": [
-        "Violência Sexual",
-        "Direitos da Mulher",
-        "IBGE",
-        "Infância"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "História"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49127-pelo-menos-quatro-milhoes-de-mulheres-sofreram-a-primeira-violencia-sexual-ate-os-9-anos-de-idade.html",
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T13:06:46.804Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 424,
+      "checkedAt": "2026-12-21T21:36:06.341Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 423,
       "checkedAt": "2026-12-21T21:06:27.692Z",
@@ -6356,16 +6365,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 404,
-      "checkedAt": "2026-12-21T11:36:13.078Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T21:06:27.692Z"
+  "updatedAt": "2026-12-21T21:36:06.341Z"
 }
