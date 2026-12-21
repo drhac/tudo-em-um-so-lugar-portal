@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "fe2692e41da84b682479aa43",
+      "title": "Meta deve frear 'garimpo ostentação' nas redes sociais, alertam especialistas",
+      "summary": "Especialistas alertam que a Meta não vê o garimpo ilegal como algo grave e suas ações para coibir a promoção dessa atividade no Facebook, Instagram e WhatsApp são insuficientes, segundo procurador da República na Amazônia Ocidental.",
+      "repertoryTip": "Use para discutir responsabilidade socioambiental de big techs, crimes ambientais na Amazônia e regulação de plataformas digitais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Garimpo Ilegal",
+        "Amazônia",
+        "Meta",
+        "Crime Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/meta-deve-frear-garimpo-ostentacao-nas-redes-sociais-alertam-especialistas/",
+      "publishedAt": "2026-12-21T13:06:14.916Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T13:06:41.586Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b35ae82f76ced6768a4a3258",
+      "title": "Programa Pé-de-Meia paga parcela de R$ 200 a estudantes do ensino médio",
+      "summary": "O Ministério da Educação inicia o pagamento da parcela de outubro do Programa Pé-de-Meia, no valor de R$ 200, a estudantes regulares do ensino médio. Os pagamentos ocorrem até 28 de dezembro, conforme o mês de nascimento, incluindo estudantes da EJA.",
+      "repertoryTip": "Cite como exemplo de política pública de permanência escolar e combate à evasão no ensino médio, vinculando educação à redução de desigualdades sociais.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Pé-de-Meia",
+        "Ensino Médio",
+        "Política Educacional",
+        "Evasão Escolar"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/programa-pe-de-meia-paga-mais-uma-parcela-estudantes-do-ensino-medio",
+      "publishedAt": "2026-12-21T12:59:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T13:06:41.586Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7f03b32ba61039a0b6f82b37",
       "title": "Comissão aprova vale-cultura em formato de cartão com chip e uso online",
       "summary": "A comissão aprovou proposta que institui o vale-cultura em formato de cartão com chip, permitindo seu uso online. A proposta segue para análise do Senado.",
@@ -142,6 +199,33 @@
       "publishedAt": "2026-12-21T11:42:26.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T12:37:04.119Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "dc25b356053f41255d9282b9",
+      "title": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
+      "summary": "A comissão externa da Câmara votou relatório que recomenda ampliar o financiamento, facilitar o diagnóstico e reduzir a interrupção do tratamento da tuberculose no Brasil.",
+      "repertoryTip": "Use como exemplo de doença negligenciada e desafio do SUS, ligando saúde pública a políticas de financiamento e acesso ao diagnóstico.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Tuberculose",
+        "SUS",
+        "Política de Saúde",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
+      "publishedAt": "2026-12-21T11:15:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T13:06:41.586Z",
       "relevanceScore": 4
     },
     {
@@ -6103,97 +6187,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T22:36:49.190Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "93209508d13d30026f6b3be2",
-      "title": "Senado aprova adiamento de cobrança de IBS e CBS sobre produtos in natura",
-      "summary": "O Senado aprovou PLP 342/2026, que adia o momento da quitação da CBS e do IBS em operações com produtos agrícolas in natura não sujeitos à industrialização. O novo responsável pelo recolhimento será quem compra esses produtos.",
-      "repertoryTip": "Use para discutir reforma tributária, impacto no agronegócio e custo de vida, conectando economia e justiça fiscal na redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Reforma tributária",
-        "IBS",
-        "CBS",
-        "Produtos in natura"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/mudanca-na-cobranca-de-ibs-e-cbs-sobre-produtos-in-natura-vai-a-camara",
-      "publishedAt": "2026-12-17T21:58:51.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T22:06:27.806Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "c5d80084948d5e614020d118",
-      "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
-      "summary": "Dados do Departamento do Censo dos Estados Unidos mostram que a população dos EUA cresce no ritmo mais lento da história, com saldo migratório negativo, período em que o presidente Donald Trump conduziu campanha contra a migração.",
-      "repertoryTip": "Use este dado para discutir geopolítica migratória, políticas de imigraçãorestritivas e tendências demográficas globais em Redações de Geografia e Sociologia.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Migração internacional",
-        "Estados Unidos",
-        "Demografia",
-        "Política imigratória"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno",
-      "publishedAt": "2026-12-17T21:57:20.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T22:36:49.190Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "4f7c080324209c5873106179",
-      "title": "TSE suspende diplomação de Deltan Dallagnol",
-      "summary": "O ministro Floriano de Azevedo Marques, do TSE, tornou sem efeito a diplomação do ex-procurador e senador eleito Deltan Dallagnol e dos suplentes Wilson Picler e Markenson Marques dos Santos. A decisão atendeu a pedido das coligações Paraná Para Todos e Federação Brasil da Esperança.",
-      "repertoryTip": "Cite como exemplo de tensão entre Justiça Eleitoral e elegibilidade, abordando democracia, estado democrático de direito e regras de inelegibilidade na redação.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "TSE",
-        "Diplomação",
-        "Elegibilidade",
-        "Democracia"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol",
-      "publishedAt": "2026-12-17T21:54:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T22:06:27.806Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 407,
+      "checkedAt": "2026-12-21T13:06:10.652Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 406,
       "checkedAt": "2026-12-21T12:36:12.864Z",
@@ -6364,16 +6369,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 387,
-      "checkedAt": "2026-12-21T03:06:13.017Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T12:36:12.864Z"
+  "updatedAt": "2026-12-21T13:06:10.652Z"
 }
