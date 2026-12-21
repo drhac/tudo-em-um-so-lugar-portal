@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "679b6013d6ae8a99eb2e2669",
+      "title": "Toffoli homologa adiamento da Reforma Tributária para 1º de março de 2027",
+      "summary": "O ministro Dias Toffoli, do STF, homologou acordo para adiar o início da reforma tributária para 1º de março de 2027, incluindo mudanças nas regras para renda com aluguel.",
+      "repertoryTip": "Cite em discussões sobre política econômica, tributação e gestão fiscal do Estado brasileiro em redações de UFPR, UEL, UEM e ENEM.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Economia Brasileira",
+        "STF",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+      "publishedAt": "2026-12-21T17:00:12.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T17:37:05.946Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "6e7170c8fbc0e9d5fd90389d",
       "title": "Ministro francês do Exterior é o 1º a visitar Gaza desde a guerra",
       "summary": "Jean-Noël Barrot é o único alto diplomata estrangeiro a pisar no território palestino desde outubro de 2023. O novo governo israelense promete aumentar ajuda, enquanto mantém ofensiva contra o Hamas no enclave.",
@@ -56,6 +85,35 @@
       "publishedAt": "2026-12-21T16:41:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T17:07:04.598Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "683e89d695baa0d444a01f5b",
+      "title": "Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora",
+      "summary": "Fortes chuvas causaram desabamentos e deslizamentos em Juiz de Fora, Minas Gerais, resultando em quatro mortes. Dois corpos foram encontrados em uma casa que desabou no bairro Borboleta.",
+      "repertoryTip": "Use como exemplo de desastres ambientais relacionados a eventos climáticos extremos e vulnerabilidade urbana em redações de ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Chuvas",
+        "Desastres Ambientais",
+        "Vulnerabilidade Social",
+        "Minas Gerais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora",
+      "publishedAt": "2026-12-21T16:39:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T17:37:05.946Z",
       "relevanceScore": 4
     },
     {
@@ -6132,64 +6190,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T15:36:36.191Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "766a753f8271d09cc934f5ff",
-      "title": "Cinco estados avançam na implementação do Código Florestal, afirma estudo",
-      "summary": "Estudo da CPI/PUC-Rio indica que processos de automação impulsionaram progressos na implementação do Código Florestal em cinco estados. Desafios incluem ampliar a regularização de passivos ambientais de propriedades cadastradas no CAR.",
-      "repertoryTip": "Aplique em textos sobre política ambiental brasileira, regularização fundiária, Código Florestal e desafios da gestão de passivos ambientais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Código Florestal",
-        "Regularização Ambiental",
-        "CAR",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/reportagens/cinco-estados-avancam-na-implementacao-do-codigo-florestal-afirma-estudo/",
-      "publishedAt": "2026-12-18T10:11:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T10:36:28.852Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "52d73627cd4fbf0ede7a1156",
-      "title": "Retrocesso dos EUA no controle do sarampo e desafios para o Brasil",
-      "summary": "Artigo do The Conversation Brasil alerta para a necessidade de vigilância epidemiológica atenta e sensível no Brasil para detectar precocemente casos suspeitos de sarampo. Destaca a importância da mobilização social para manter elevada a cobertura vacinal.",
-      "repertoryTip": "Cite em redações sobre saúde pública, SUS, vacinação, epidemiologia e ameaças de retorno de doenças imunopreveníveis.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Sarampo",
-        "Vacinação",
-        "Vigilância Epidemiológica",
-        "SUS"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/o-retrocesso-dos-estados-unidos-no-controle-do-sarampo-e-os-desafios-para-o-brasil-298532",
-      "publishedAt": "2026-12-18T10:06:22.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T10:36:28.852Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 416,
+      "checkedAt": "2026-12-21T17:36:31.051Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 415,
       "checkedAt": "2026-12-21T17:06:15.996Z",
@@ -6360,16 +6372,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 396,
-      "checkedAt": "2026-12-21T07:36:29.472Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T17:06:15.996Z"
+  "updatedAt": "2026-12-21T17:36:31.051Z"
 }
