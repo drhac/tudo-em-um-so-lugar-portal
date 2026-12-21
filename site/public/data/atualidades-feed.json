@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "94abf84d082b624d9c8af74b",
+      "title": "Ação humana responde por 51,1% das mortes por calor entre pobres",
+      "summary": "Estudo estima que 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana entre 2000 e 2018, média de 11 mortes por dia. Isso corresponde a 51,1% do total de mortes associadas ao calor entre pessoas de baixa renda.",
+      "repertoryTip": "Cite como exemplo de justiça climática e desigualdade socioambiental na Redação ENEM, vinculando responsabilidade humana, vulnerabilidade social e impactos na saúde pública.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Desigualdade Social",
+        "Saúde Pública",
+        "Ação Humana"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
+      "publishedAt": "2026-12-21T18:30:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T18:36:55.785Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e94523fea00c11dab71b181f",
+      "title": "Senado aprova aposentadoria diferenciada para agentes de saúde e endemias",
+      "summary": "O Senado aprovou a aposentadoria diferenciada para agentes comunitários de saúde e agentes de combate às endemias, além de propostas sobre câncer, saúde da mulher, vacinação e direitos dos pacientes.",
+      "repertoryTip": "Use como exemplo de valorização de trabalhadores da saúde e políticas públicas de atenção básica na Redação ENEM, vinculando ao SUS e direitos trabalhistas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Saúde Pública",
+        "Políticas Públicas",
+        "Aposentadoria"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confira-os-destaques-do-senado-na-area-da-saude-em-2026",
+      "publishedAt": "2026-12-21T18:17:49.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T18:36:55.785Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f78112748946e4aef8695e04",
       "title": "STF homologa acordo que adia início da reforma tributária para março de 2027",
       "summary": "O ministro Dias Toffoli homologou acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos sobre o consumo. A decisão tem efeito imediato, mas ainda será analisada pelo plenário do STF. O acordo foi firmado entre governo federal e confederações do setor produtivo.",
@@ -423,6 +481,35 @@
       "publishedAt": "2026-12-21T15:16:47.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T15:36:42.979Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "da8e9bf621af8ae74033b17e",
+      "title": "Lula inaugura sede do Centro de Desenvolvimento Tecnológico em Saúde na Fiocruz",
+      "summary": "O presidente Lula inaugurou a sede do Centro de Desenvolvimento Tecnológico em Saúde (CDTS) da Fiocruz, visando avançar em pesquisa e produção tecnológica na área da saúde no Brasil.",
+      "repertoryTip": "Cite como exemplo de investimento em ciência, tecnologia e saúde pública (SUS) para discutir desenvolvimento nacional e soberania sanitária em redações de vestibular.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Tecnologia em Saúde",
+        "Pesquisa Científica",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-cdts",
+      "publishedAt": "2026-12-21T15:15:45.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T18:36:55.785Z",
       "relevanceScore": 4
     },
     {
@@ -6102,92 +6189,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T23:51:31.361Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "25ae8968ca451a57e8a31cb0",
-      "title": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
-      "summary": "O Conselho de Segurança da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz. Relatório do secretário-geral aponta que, desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.",
-      "repertoryTip": "Use como repertório de relações internacionais e ONU na Redação, abordando a dificuldade de enforcer o direito internacional e proteger missões de paz.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "ONU",
-        "Forças de Paz",
-        "Direito Internacional"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-19T18:51:35.587Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "7726e0a6edb3f1635a66f0cd",
-      "title": "Transplante de pulmão de doador de 3 dias salva bebê na Espanha",
-      "summary": "Uma bebê espanhola recebeu transplante duplo de pulmão de um dos doadores mais jovens do mundo, com apenas 3 dias de vida, salvando sua vida.",
-      "repertoryTip": "Use como exemplo de avanço médico e ética em transplantes pediátricos em redações sobre ciência e saúde.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Transplante",
-        "Medicina",
-        "Doação de Órgãos",
-        "Pediatria"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqj9mmk4pvggo",
-      "publishedAt": "2026-12-18T11:54:53.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-19T01:21:37.992Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "4f36bbaedf601110b8b370b1",
-      "title": "COP 31 ainda deve respostas às juventudes",
-      "summary": "Mensagem cobra que o presente e o futuro não fiquem nas mãos de quem reduz a vida a lucro, exigindo reparação e compromissos climáticos que saiam do papel.",
-      "repertoryTip": "Use como repertório de ativismo climático jovem e cobrança por compromissos concretos em redações sobre meio ambiente e futuro para vestibulares e ENEM.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Mudanças Climáticas",
-        "COP 31",
-        "Juventude",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/colunas/cop-31-ainda-deve-respostas-as-juventudes/",
-      "publishedAt": "2026-12-18T11:35:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T12:06:29.103Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 418,
+      "checkedAt": "2026-12-21T18:36:08.567Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 417,
       "checkedAt": "2026-12-21T18:06:14.772Z",
@@ -6358,16 +6371,7 @@
       "itemsAdded": 10,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 398,
-      "checkedAt": "2026-12-21T08:36:20.752Z",
-      "sourcesChecked": 29,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T18:06:14.772Z"
+  "updatedAt": "2026-12-21T18:36:08.567Z"
 }
