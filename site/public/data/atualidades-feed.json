@@ -115,6 +115,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "8455dca19fa1d120b4d510e8",
+      "title": "Governo edita MP para proteger depósitos judiciais e precatórios no BRB",
+      "summary": "Medida Provisória estabelece plano de emergência para garantir a disponibilidade de recursos de processos judiciais, precatórios e RPVs mantidos no Banco de Brasília.",
+      "repertoryTip": "Use para discutir gestão fiscal pública, papel do Estado na garantia de direitos e a relação entre governo e instituições financeiras.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Política Pública",
+        "Economia",
+        "Direito",
+        "Governo Federal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+      "publishedAt": "2026-12-20T20:19:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-21T00:06:32.473Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "e6d838a7e9eb6d5a3055d764",
       "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
       "summary": "O Senado dos Estados Unidos aprovou três projetos de lei para reforçar o controle das exportações de chips após escândalo envolvendo a Nvidia, o que pode provocar reação negativa da China e reacender o conflito comercial entre as duas potências.",
@@ -6164,38 +6191,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T19:36:43.867Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "1ff4316e43c12c48432919f3",
-      "title": "Comissão aprova acesso gratuito de entregadores de aplicativos a água potável e sanitários",
-      "summary": "A comissão aprovou projeto de lei que garante acesso gratuito de entregadores de aplicativos a água potável e sanitários. O projeto poderá seguir para o Senado Federal.",
-      "repertoryTip": "Cite como exemplo de luta por direitos trabalhistas e condições dignas no trabalho por aplicativo, tema recorrente em redações de vestibular.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "educacao"
-      ],
-      "topics": [
-        "Trabalho por aplicativo",
-        "Direitos trabalhistas",
-        "Saneamento",
-        "Entregadores"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Geografia"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331051-comissao-aprova-acesso-gratuito-de-entregadores-de-aplicativos-a-agua-potavel-e-sanitarios",
-      "publishedAt": "2026-12-17T19:25:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T22:06:27.806Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 381,
+      "checkedAt": "2026-12-21T00:06:11.753Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 380,
       "checkedAt": "2026-12-20T23:36:07.383Z",
@@ -6366,16 +6373,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 361,
-      "checkedAt": "2026-12-20T13:51:11.597Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-20T23:36:07.383Z"
+  "updatedAt": "2026-12-21T00:06:11.753Z"
 }
