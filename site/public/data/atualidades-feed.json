@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "2d6ab5557c941120f1c9a9d6",
+      "title": "SP terá verão mais quente e chuvoso que a média histórica",
+      "summary": "O verão 2026/2027 no hemisfério sul será mais quente e com chuvas intensas acima da média histórica em São Paulo, segundo a Defesa Civil Estadual. O fenômeno El Niño, provocado pela troca de calor entre o Oceano Pacífico e a atmosfera, contribui para o cenário.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e vulnerabilidade urbana em redações sobre meio ambiente, desastres naturais e políticas de adaptação climática.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "El Niño",
+        "Chuvas Intensas",
+        "São Paulo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Ciências"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica",
+      "publishedAt": "2026-12-21T10:22:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T10:36:41.858Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a50ba0cca09eeafce6ab7afb",
+      "title": "Jacutinga será reintroduzida em reserva no Paraná",
+      "summary": "Com apoio do Instituto Alok, a SPVS prepara o reforço da população da jacutinga, ave que ajuda a regenerar florestas. O programa de reintrodução terá duração de um ano em reserva no Paraná.",
+      "repertoryTip": "Use como exemplo de conservação da biodiversidade, restauração ecológica e papel de instituições na preservação de biomas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Mata Atlântica",
+        "Reintrodução de Espécies",
+        "Paraná"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/jacutinga-sera-reintroduzida-em-reserva-no-parana/",
+      "publishedAt": "2026-12-21T10:09:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T10:36:41.858Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "ad80d97c25ada44d3a3f3fcb",
       "title": "Ponte que liga Crimeia à Rússia segue na mira da Ucrânia",
       "summary": "Nova ofensiva com drones e foguetes interrompeu temporariamente o tráfego ferroviário na ponte de Kerch, alvo de dois ataques em três dias. Putin prometeu retaliação, enquanto a tensão se espalha por países vizinhos.",
@@ -6131,67 +6187,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:36:44.024Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "b7916b5cd5c4b71b3ecd4a5e",
-      "title": "Pesquisa aponta que drones e PPPs não resolvem segurança da BR-319",
-      "summary": "Pesquisa com participação do Ministério da Defesa evidencia que a recuperação da BR-319 favorece a expansão do crime organizado na Amazônia. O estudo recomenda suspensão das obras e implementação de rede permanente de postos de fiscalização.",
-      "repertoryTip": "Use como repertório sobre desenvolvimento na Amazônia, crime organizado e políticas públicas ambientais em redações de ENEM e vestibulares.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Amazônia",
-        "BR-319",
-        "Crime Organizado"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/analises/drones-e-ppps-nao-resolvem-os-problemas-de-seguranca-da-br-319/",
-      "publishedAt": "2026-12-17T20:10:08.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:36:44.024Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "ca2d28ea3e4434729044362f",
-      "title": "Congresso termina legislatura com saldo negativo na agenda ambiental, aponta levantamento",
-      "summary": "Levantamento analisa 54 medidas e aponta prejuízos provocados por leis sobre licenciamento ambiental, agrotóxicos e terras indígenas ao final da legislatura.",
-      "repertoryTip": "Use para criticar o retrocesso na legislação ambiental brasileira e discutir o equilíbrio entre desenvolvimento econômico e proteção dos biomas e povos tradicionais.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "historico",
-        "social"
-      ],
-      "topics": [
-        "Licenciamento Ambiental",
-        "Agrotóxicos",
-        "Terras Indígenas",
-        "Legislação Ambiental"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "((o))eco",
-      "sourceDomain": "oeco.org.br",
-      "sourceUrl": "https://oeco.org.br/salada-verde/congresso-termina-legislatura-com-saldo-negativo-na-agenda-ambiental-aponta-levantamento/",
-      "publishedAt": "2026-12-17T20:04:20.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:06:45.251Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 402,
+      "checkedAt": "2026-12-21T10:36:10.336Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 401,
       "checkedAt": "2026-12-21T10:06:05.256Z",
@@ -6362,16 +6369,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 382,
-      "checkedAt": "2026-12-21T00:36:08.737Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T10:06:05.256Z"
+  "updatedAt": "2026-12-21T10:36:10.336Z"
 }
