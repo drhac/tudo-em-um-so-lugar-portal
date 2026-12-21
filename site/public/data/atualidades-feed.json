@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "1028267e7292735c4c7f5b57",
+      "title": "Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm brasileira",
+      "summary": "A Fiocruz recebeu autorização da Anvisa para realizar testes clínicos da primeira vacina de RNA mensageiro desenvolvida no Brasil. A notícia integra a retrospectiva 2026 da instituição e marca um avanço na produção nacional de imunizantes.",
+      "repertoryTip": "Cite como exemplo de soberania sanitária e investimento em ciência e tecnologia no Brasil, vinculando ao papel do SUS e à redução da dependência de insumos importados em saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Vacina RNAm",
+        "Fiocruz",
+        "Soberania Sanitária",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-vacina-rnam-brasileira",
+      "publishedAt": "2026-12-21T15:29:27.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T15:36:42.979Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "86810c0fff0f1b32876db4f9",
+      "title": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+      "summary": "A Lei Complementar 242, de 2026, sancionada pelo presidente, mantém incentivos fiscais à cultura, ao audiovisual e ao esporte fora da redução de benefícios tributários. A partir de 1º de janeiro de 2027, recursos para projetos culturais ficam livres de IR e CSLL.",
+      "repertoryTip": "Use para discutir políticas públicas de cultura, financiamento público e o papel do Estado na promoção da identidade nacional e do acesso à arte na redação de ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Lei Complementar 242",
+        "Incentivos Fiscais",
+        "Cultura",
+        "Tributação"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+      "publishedAt": "2026-12-21T15:16:47.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T15:36:42.979Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "17697cbe16d773cc4cf3a57a",
       "title": "Transplante de órgãos no SUS avança com medicamento imunossupressor produzido no Brasil",
       "summary": "Transferência de tecnologia avança com medicamento imunossupressor produzido totalmente em solo brasileiro, ampliando a soberania nacional no setor de transplantes pelo SUS.",
@@ -84,6 +142,34 @@
       "publishedAt": "2026-12-21T14:36:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T15:06:52.294Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b659ff693f1cc17a7660e077",
+      "title": "Comissão aprova projeto que cria estatuto de proteção financeira da pessoa idosa",
+      "summary": "A comissão da Câmara dos Deputados aprovou projeto que cria estatuto de proteção financeira da pessoa idosa. O texto segue em análise na Casa e busca ampliar a proteção de idosos contra golpes e abusos financeiros.",
+      "repertoryTip": "Aplique em discussões sobre envelhecimento populacional, direitos do idoso e proteção social, conectando previdência, cidadania e políticas de atendimento à população idosa.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Pessoa Idosa",
+        "Proteção Financeira",
+        "Direitos Humanos",
+        "Estatuto do Idoso"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331802-comissao-aprova-projeto-que-cria-estatuto-de-protecao-financeira-da-pessoa-idosa",
+      "publishedAt": "2026-12-21T14:32:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T15:36:42.979Z",
       "relevanceScore": 4
     },
     {
@@ -6101,92 +6187,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T04:36:41.517Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "eefedb4aaac75ea59fda2d99",
-      "title": "Congresso torna permanente comissão de combate à violência contra a mulher",
-      "summary": "O Congresso Nacional aprovou a continuidade dos trabalhos da Comissão Permanente Mista de Combate à Violência contra a Mulher (CMCVM), que encerraria atividades em janeiro de 2027. O projeto de resolução segue para promulgação.",
-      "repertoryTip": "Cite em redações sobre violência de gênero, institucionalização de políticas de proteção à mulher e avanços legislativos em direitos humanos.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Violência contra a Mulher",
-        "Direitos Humanos",
-        "Legislação",
-        "Congresso Nacional"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-torna-permanente-comissao-de-combate-a-violencia-contra-a-mulher",
-      "publishedAt": "2026-12-18T02:08:21.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T05:06:33.794Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "aa8bc6f7d1eb9aa649b0b8d4",
-      "title": "Congresso cria comissão permanente sobre dados, IA e segurança cibernética",
-      "summary": "O Congresso Nacional aprovou a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). A comissão elaborará e analisará propostas, fiscalizará políticas públicas e acompanhará avanços tecnológicos nessas áreas.",
-      "repertoryTip": "Use como exemplo de regulação estatal e governança tecnológica em redações sobre inteligência artificial, privacidade e soberania digital.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Proteção de Dados",
-        "Segurança Cibernética"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial",
-      "publishedAt": "2026-12-18T02:05:10.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T05:36:33.772Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "9fbe268af1031a5578847c4a",
-      "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
-      "summary": "O Congresso Nacional aprovou o Projeto de Lei Orçamentária Anual (PLOA) de 2027 em sessão conjunta. A proposta prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo em R$ 1.743.",
-      "repertoryTip": "Cite como exemplo de gestão fiscal pública e prioridades orçamentárias do Estado brasileiro em redações sobre economia, direitos sociais e papel do governo.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Salário Mínimo",
-        "Política Fiscal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Economia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
-      "publishedAt": "2026-12-18T01:41:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T02:06:37.358Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 412,
+      "checkedAt": "2026-12-21T15:36:11.892Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 411,
       "checkedAt": "2026-12-21T15:06:13.473Z",
@@ -6357,16 +6369,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 392,
-      "checkedAt": "2026-12-21T05:36:17.464Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T15:06:13.473Z"
+  "updatedAt": "2026-12-21T15:36:11.892Z"
 }
