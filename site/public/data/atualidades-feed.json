@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "fda203df4bd4b9e82ee1b5ca",
+      "title": "Mongabay vence Prêmio ARI/Banrisul com série sobre mercúrio na Amazônia",
+      "summary": "Investigação da Mongabay mapeou a contaminação por mercúrio em três rios amazônicos conectados — rio Madeira (Brasil), rio Madre de Dios (Peru) e rio Beni (Bolívia) — conquistando o primeiro lugar na categoria nacional do 68º Prêmio ARI/Banrisul de Jornalismo.",
+      "repertoryTip": "Use como exemplo de jornalismo investigativo ambiental e contaminação de biomas em redações sobre Amazônia, mineração ilegal e direitos dos povos tradicionais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Mercúrio",
+        "Contaminação Ambiental",
+        "Mineração Ilegal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/short-article/2026/12/mongabay-conquista-premio-ari-banrisul-com-serie-sobre-mercurio-na-amazonia/",
+      "publishedAt": "2026-12-21T19:06:19.586Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T19:06:48.545Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "95b0facb53eb61c8f3dcf8be",
+      "title": "STF aprova acordo de R$ 1 bilhão entre União e Rondônia para redução de dívida",
+      "summary": "O ministro Gilmar Mendes, do STF, aprovou acordo entre a AGU e o governo de Rondônia no valor de R$ 1 bilhão, que prevê redução da dívida do estado. A ação trata da transferência para os quadros federais de servidores do extinto território e do ressarcimento dos salários pagos pelo Estado.",
+      "repertoryTip": "Cite como exemplo de federalismo fiscal e gestão da dívida pública em redações sobre economia brasileira, federalismo e responsabilidade fiscal dos entes federados.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Dívida Pública",
+        "Federalismo",
+        "Rondônia",
+        "STF"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
+      "publishedAt": "2026-12-21T18:54:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T19:06:48.545Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "94abf84d082b624d9c8af74b",
       "title": "Ação humana responde por 51,1% das mortes por calor entre pobres",
       "summary": "Estudo estima que 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana entre 2000 e 2018, média de 11 mortes por dia. Isso corresponde a 51,1% do total de mortes associadas ao calor entre pessoas de baixa renda.",
@@ -511,6 +569,35 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T18:36:55.785Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "978298df0540f88060a80f04",
+      "title": "Fiocruz destaca ondas de calor como ameaça à saúde pública",
+      "summary": "Estudo liderado pela Fiocruz reforça o calor extremo como ameaça à saúde pública e destaca a necessidade de fortalecer a agenda de adaptação diante do aquecimento global e da intensificação e frequência de ondas de calor.",
+      "repertoryTip": "Cite em redações sobre mudanças climáticas, saúde pública e vulnerabilidade social, conectando meio ambiente e bem-estar da população.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Aquecimento Global",
+        "Saúde Pública",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-ondas-de-calor",
+      "publishedAt": "2026-12-21T15:11:54.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T19:06:48.545Z",
+      "relevanceScore": 5
     },
     {
       "id": "17697cbe16d773cc4cf3a57a",
@@ -6103,95 +6190,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T14:07:11.169Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "19acb837009de415da2e6380",
-      "title": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
-      "summary": "Relatora especial da ONU recomenda dados confiáveis, autonomia, independência e emprego em áreas como inteligência artificial para pessoas com deficiência, com foco em mulheres e meninas. O relatório defende o reforço dos direitos desse grupo na Índia.",
-      "repertoryTip": "Cite em redações sobre inclusão, direitos humanos e acessibilidade, conectando com debates globais sobre deficiência e tecnologia assistiva.",
-      "axis": "social",
-      "secondaryAxes": [
-        "educacao"
-      ],
-      "topics": [
-        "Direitos Humanos",
-        "Pessoas com Deficiência",
-        "ONU",
-        "Inclusão"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T22:21:52.054Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "c2c08dc1bf1ae4f934fdf7b2",
-      "title": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
-      "summary": "Enviado especial da ONU na África Ocidental e no Sahel afirma que o tráfico de drogas deixou de ser apenas questão de trânsito internacional para se tornar ameaça direta à estabilidade política, saúde pública e segurança regional.",
-      "repertoryTip": "Use como repertório de geopolítica e segurança internacional, abordando crime organizado transnacional e fragilidade institucional em regiões em desenvolvimento.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Tráfico de drogas",
-        "África Ocidental",
-        "Segurança internacional",
-        "Instituições democráticas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "História"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T23:22:03.886Z",
-      "relevanceScore": 5
-    },
-    {
-      "id": "a5b3f753602284bd48e15c7b",
-      "title": "ONU diz que migração bem gerida é força para o bem no Dia Internacional do Migrante",
-      "summary": "São 168 milhões de trabalhadores vivendo fora de seus países de origem, movimento que impulsiona o desenvolvimento. Para o secretário-geral, a migração traz prosperidade e faz parte de um mundo interconectado; as remessas impactam 1 bilhão de pessoas.",
-      "repertoryTip": "Cite em redações sobre migrações internacionais, geopolítica, direitos humanos e desenvolvimento econômico global.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Migrações",
-        "ONU",
-        "Remessas",
-        "Desenvolvimento"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T23:51:31.361Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 419,
+      "checkedAt": "2026-12-21T19:06:16.173Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 418,
       "checkedAt": "2026-12-21T18:36:08.567Z",
@@ -6362,16 +6372,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 399,
-      "checkedAt": "2026-12-21T09:06:11.012Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 10,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T18:36:08.567Z"
+  "updatedAt": "2026-12-21T19:06:16.173Z"
 }
