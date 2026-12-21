@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "86f1fde47f62023bf3a9bd23",
+      "title": "CNBB critica ditadura militar em carta de 1976 após assassinato de padres",
+      "summary": "Documento de 1976, após violência sofrida por religiosos, é considerado uma das manifestações mais incisivas da CNBB contra a ditadura militar no Brasil.",
+      "repertoryTip": "Use para discutir o papel da Igreja na resistência à ditadura, direitos humanos e memória histórica do período autoritário brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ditadura Militar",
+        "Direitos Humanos",
+        "CNBB",
+        "Memória Histórica"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ck5yn0n9580no",
+      "publishedAt": "2026-12-21T10:46:57.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T11:06:44.155Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7bc9000af4f1204d0ad3c8ec",
+      "title": "Pará planeja expansão do rebanho bovino sem avanço na rastreabilidade",
+      "summary": "O estado quer adicionar 14 milhões de cabeças de gado, mas não avança na rastreabilidade, colocando em evidência o desafio de conciliar produtividade e combate ao desmatamento.",
+      "repertoryTip": "Aplique em redações sobre desenvolvimento sustentável, desmatamento na Amazônia e políticas públicas de rastreabilidade ambiental.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Desmatamento",
+        "Pecuária",
+        "Amazônia",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/para-quer-mais-14-milhoes-de-cabecas-de-gado-mas-nao-avanca-na-rastreabilidade-desses-animais/",
+      "publishedAt": "2026-12-21T10:46:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T11:06:44.155Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "d655bac6c400ccafa0a6abd6",
+      "title": "Cidade em Goiás com terras raras é peça-chave na disputa global entre EUA e China",
+      "summary": "Minaçu, no norte de Goiás, ganha destaque mundial na mineração de terras raras, minerais estratégicos para tecnologia e transição energética, na disputa entre potências globais.",
+      "repertoryTip": "Use para discutir geopolítica dos minerais críticos, soberania nacional sobre recursos naturais e a inserção do Brasil na economia global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "educacao"
+      ],
+      "topics": [
+        "Terras Raras",
+        "Geopolítica",
+        "Mineração",
+        "EUA e China"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/go/goias/noticia/2026/12/21/como-uma-pequena-cidade-rica-em-terras-raras-no-interior-de-goias-virou-peca-chave-da-disputa-global-entre-eua-e-china.ghtml",
+      "publishedAt": "2026-12-21T10:33:59.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T11:06:44.155Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2d6ab5557c941120f1c9a9d6",
       "title": "SP terá verão mais quente e chuvoso que a média histórica",
       "summary": "O verão 2026/2027 no hemisfério sul será mais quente e com chuvas intensas acima da média histórica em São Paulo, segundo a Defesa Civil Estadual. O fenômeno El Niño, provocado pela troca de calor entre o Oceano Pacífico e a atmosfera, contribui para o cenário.",
@@ -6102,94 +6188,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T21:06:29.689Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "20bb64dba0b23f2cac1372f6",
-      "title": "Refugiados sul-africanos nos EUA vivem entre esperança e decepção",
-      "summary": "Participantes de programa de acolhimento de sul-africanos brancos nos EUA relatam sentimentos conflitantes, com alguns retornando ao país de origem e outros enfrentando arrependimento.",
-      "repertoryTip": "Use como exemplo de fluxos migratórios contemporâneos, políticas de asilo e desafios da integração de refugiados em redações de geografia e relações internacionais.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Migrações",
-        "Refugiados",
-        "Política de Asilo"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Sociologia"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/refugiados-sul-africanos-nos-eua-vivem-entre-esperan%C3%A7a-e-decep%C3%A7%C3%A3o/a-80255052?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-17T20:41:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T23:36:39.065Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "4c93e719280d35dea52b1b81",
-      "title": "Os riscos da estratégia chinesa de IA de baixo custo",
-      "summary": "A China investe bilhões em inteligência artificial sem o retorno esperado, enquanto os EUA dificultam o acesso a chips avançados da Nvidia, intensificando a disputa tecnológica global.",
-      "repertoryTip": "Cite em redações sobre geopolítica da tecnologia, disputa EUA-China e soberania digital em provas de geografia e redação.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "educacao",
-        "historico"
-      ],
-      "topics": [
-        "Inteligência Artificial",
-        "Geopolítica",
-        "China",
-        "EUA"
-      ],
-      "subjects": [
-        "Geografia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "DW Brasil",
-      "sourceDomain": "www.dw.com",
-      "sourceUrl": "https://www.dw.com/pt-br/os-riscos-da-estrat%C3%A9gia-chinesa-de-ia-de-baixo-custo/a-80251441?maca=bra-rss-br-all-1030-rdf",
-      "publishedAt": "2026-12-17T20:15:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T02:06:37.358Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "184a54b4d7030b796cc093f6",
-      "title": "Rádio Senado vence prêmio por reportagem sobre enfermeiras na 2ª Guerra",
-      "summary": "A Rádio Senado conquistou o 1º Prêmio Cofen de Jornalismo com a reportagem 'Além do Front: as enfermeiras brasileiras na Segunda Guerra Mundial'. A premiação valoriza o reconhecimento da enfermagem, da saúde e do SUS na sociedade.",
-      "repertoryTip": "Use como marco histórico e cultural sobre a participação brasileira na Segunda Guerra e o papel das mulheres na saúde, relevante para redações de história e direitos humanos.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Segunda Guerra Mundial",
-        "Enfermagem",
-        "Patrimônio Cultural"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/radio-senado-ganha-premio-por-reportagem-sobre-enfermeiras-na-2a-guerra",
-      "publishedAt": "2026-12-17T20:13:55.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:36:44.024Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 403,
+      "checkedAt": "2026-12-21T11:06:10.492Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 402,
       "checkedAt": "2026-12-21T10:36:10.336Z",
@@ -6360,16 +6370,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 383,
-      "checkedAt": "2026-12-21T01:06:11.099Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T10:36:10.336Z"
+  "updatedAt": "2026-12-21T11:06:10.492Z"
 }
