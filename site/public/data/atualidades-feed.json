@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "976684b245cc90c88922a65c",
+      "title": "Indígenas e fazendeiros se unem para proteger corredor ecológico em MS",
+      "summary": "Em Mato Grosso do Sul, indígenas e fazendeiros unem forças para proteger um corredor ecológico, com brigadistas indígenas atuando no combate a incêndios em meio a eventos climáticos extremos.",
+      "repertoryTip": "Use como exemplo de cooperação intersetorial para conservação ambiental e valorização de conhecimentos tradicionais na gestão de biomas e prevenção de desastres climáticos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Biomas",
+        "Povos Indígenas",
+        "Mudanças Climáticas",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/indigenas-e-fazendeiros-se-unem-para-proteger-corredor-ecologico-em-ms/",
+      "publishedAt": "2026-12-21T09:06:14.757Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T09:06:50.432Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c5384d1cd41b16300e896501",
       "title": "Cacau se expande na Amazônia sem derrubar floresta, aponta Embrapa",
       "summary": "Estudo indica que o cultivo de cacau na Amazônia brasileira avança sobre terras já desmatadas, diferentemente da África Ocidental. A área cultivada no Pará cresceu um terço.",
@@ -332,6 +361,35 @@
       "publishedAt": "2026-12-20T19:06:35.000Z",
       "publishedDate": "2026-12-20",
       "curatedAt": "2026-12-20T19:21:45.988Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "15357b5ac60e335b2a17479a",
+      "title": "Empresas chinesas contratam jovens africanos para jogar videogames",
+      "summary": "Jogadores do game Delta Force na China pagam a gamers africanos para jogar as partes maçantes do jogo, configurando uma nova forma de trabalho digital transfronteiriço.",
+      "repertoryTip": "Explore a geopolítica do trabalho digital, a divisão internacional do trabalho e a exploração de mão de obra barata em plataformas globais de jogos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Trabalho Digital",
+        "Geopolítica",
+        "África",
+        "China"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cme8772re8jdo",
+      "publishedAt": "2026-12-20T18:19:03.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-21T09:06:50.432Z",
       "relevanceScore": 3
     },
     {
@@ -6131,65 +6189,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T21:06:29.689Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "a507e818c8c6042f4fbb7563",
-      "title": "Senado aprova novo limite para emissão de títulos no exterior",
-      "summary": "O Senado aprovou projeto que altera o limite de operações para captação de recursos no exterior por meio de títulos públicos, passando de um limite cumulativo de US$ 100 bilhões para um limite anual de US$ 35 bilhões.",
-      "repertoryTip": "Cite para discutir gestão fiscal, dívida pública e soberania econômica, mostrando como o Estado se financia no mercado internacional e controla seus gastos.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Economia Global",
-        "Dívida Pública",
-        "Senado Federal",
-        "Finanças Públicas"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovado-novo-limite-para-emissao-de-titulos-no-exterior",
-      "publishedAt": "2026-12-17T20:00:23.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:06:45.251Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "7106b7e31bce582d20d1f8ee",
-      "title": "Congresso inicia sessão para votar vetos e leis orçamentárias",
-      "summary": "O Congresso Nacional iniciou sessão conjunta para votar vetos presidenciais, leis de abertura de créditos orçamentários, a LDO e a lei orçamentária anual.",
-      "repertoryTip": "Use como exemplo do processo legislativo brasileiro e da importância do orçamento público para a implementação de políticas sociais e educacionais.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Orçamento Público",
-        "Legislação",
-        "Congresso Nacional",
-        "Políticas Públicas"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331001-congresso-inicia-sessao-para-votar-vetos-e-leis-orcamentarias-acompanhe",
-      "publishedAt": "2026-12-17T19:47:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:06:45.251Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 399,
+      "checkedAt": "2026-12-21T09:06:11.012Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 10,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 398,
       "checkedAt": "2026-12-21T08:36:20.752Z",
@@ -6360,16 +6371,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 379,
-      "checkedAt": "2026-12-20T23:06:13.425Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T08:36:20.752Z"
+  "updatedAt": "2026-12-21T09:06:11.012Z"
 }
