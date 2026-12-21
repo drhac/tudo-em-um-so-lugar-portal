@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "17697cbe16d773cc4cf3a57a",
+      "title": "Transplante de órgãos no SUS avança com medicamento imunossupressor produzido no Brasil",
+      "summary": "Transferência de tecnologia avança com medicamento imunossupressor produzido totalmente em solo brasileiro, ampliando a soberania nacional no setor de transplantes pelo SUS.",
+      "repertoryTip": "Cite como exemplo de política pública de saúde, soberania tecnológica e acesso universal a tratamentos de alta complexidade pelo SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "SUS",
+        "Transplante de Órgãos",
+        "Soberania Tecnológica",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-transplante-no-sus",
+      "publishedAt": "2026-12-21T14:59:51.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T15:06:52.294Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b4f3364487e42d09011bd793",
+      "title": "Comissão aprova plano de logística integrada para a Zona Franca de Manaus e a Amazônia Legal",
+      "summary": "Proposta segue em análise na Câmara dos Deputados e prevê plano de logística integrada para a Zona Franca de Manaus e a Amazônia Legal.",
+      "repertoryTip": "Use para discutir desenvolvimento regional, políticas de incentivo fiscal e tensão entre crescimento econômico e preservação ambiental na Amazônia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Zona Franca de Manaus",
+        "Amazônia Legal",
+        "Logística",
+        "Desenvolvimento Regional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331810-comissao-aprova-plano-de-logistica-integrada-para-a-zona-franca-de-manaus-e-a-amazonia-legal",
+      "publishedAt": "2026-12-21T14:54:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T15:06:52.294Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "24c1ecae8cde81ae57ca6e77",
+      "title": "Governadores do Nordeste discutem investimentos e clima com União",
+      "summary": "Governadores e representantes dos nove estados do Nordeste participam de reunião do Consórcio Nordeste, grupo criado em 2019 para estimular cooperação regional, atrair investimentos e viabilizar projetos conjuntos. O encontro conta com a participação da ministra da Casa Civil, Miriam Belchior, para discutir investimentos e clima.",
+      "repertoryTip": "Cite como exemplo de federalismo cooperativo e regionalismo brasileiro, mostrando como estados se organizam para negociar com o governo federal e atrair investimentos para regiões com desigualdades históricas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Consórcio Nordeste",
+        "Federalismo",
+        "Desenvolvimento Regional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-investimentos-e-clima-com-uniao",
+      "publishedAt": "2026-12-21T14:36:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T15:06:52.294Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8b5974bf9c9f697c7edde7b0",
+      "title": "Ucraniano de 102 anos lembra fome sob Stalin que matou milhões",
+      "summary": "O Holodomor, nos anos 1930, é hoje reconhecido por vários países como um genocídio. Mykhailo Rudenko, de 102 anos, perdeu quase toda a família e lembra carroças especiais recolhendo os mortos no vilarejo.",
+      "repertoryTip": "Use como exemplo de genocídio histórico, memória política e uso da fome como arma de Estado, útil para discussões sobre direitos humanos e totalitarismo.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Holodomor",
+        "Genocídio",
+        "Memória Histórica",
+        "Ucrânia"
+      ],
+      "subjects": [
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ucraniano-de-102-anos-lembra-fome-sob-stalin-que-matou-milh%C3%B5es/a-80270812?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-21T14:24:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T15:06:52.294Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b2348610649a130e998c40fa",
       "title": "STF inicia julgamento sobre limites das decisões monocráticas",
       "summary": "O presidente do STF, ministro Edson Fachin, convocou sessão virtual extraordinária do plenário para analisar questão de ordem sobre os limites das decisões monocráticas na Corte. O julgamento teve início em 21 de dezembro de 2026 e término previsto para 8 de janeiro de 2027.",
@@ -6071,121 +6184,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-18T02:06:37.358Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "268d1e1154d79fc52af4693f",
-      "title": "Congresso decide que despesas do Fust não poderão ser bloqueadas",
-      "summary": "O Congresso Nacional derrubou veto presidencial e decidiu que os recursos do Fundo de Universalização dos Serviços de Telecomunicações (Fust) não poderão sofrer cortes nem limitação de empenho, garantindo sua execução.",
-      "repertoryTip": "Apresente como marco de política pública de inclusão digital e universalização das telecomunicações, relevante para redações sobre tecnologia, educação e cidadania.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "educacao",
-        "social"
-      ],
-      "topics": [
-        "Fust",
-        "Inclusão Digital",
-        "Política Pública",
-        "Telecomunicações"
-      ],
-      "subjects": [
-        "História",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/despesas-do-fust-nao-poderao-ser-bloqueadas-decide-congresso",
-      "publishedAt": "2026-12-18T01:02:16.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T01:36:26.270Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "01dc88194704d08f14dcaf8e",
-      "title": "Congresso rejeita vetos a 18 projetos, que se tornam lei",
-      "summary": "O Congresso Nacional rejeitou vetos presidenciais a 18 projetos, que serão convertidos em norma legal. Entre eles, está o projeto que reduz o recolhimento do FGTS e da Previdência para contratação de jovens em primeiro emprego.",
-      "repertoryTip": "Use como exemplo do processo legislativo, papel do Congresso e políticas de incentivo ao primeiro emprego e formalização do trabalho jovem.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Legislação",
-        "Primeiro Emprego",
-        "Processo Legislativo"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
-      "publishedAt": "2026-12-18T00:54:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T01:06:18.693Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "6183288d4348c12886398b5a",
-      "title": "Senado e Câmara convocam sessões conjuntas para segunda-feira",
-      "summary": "O presidente do Senado, Davi Alcolumbre, anunciou sessão do Senado para segunda-feira (21) e acordo com a Câmara dos Deputados para sessão no mesmo dia. A pauta inclui votações pendentes, como o marco legal da inteligência artificial.",
-      "repertoryTip": "Cite para ilustrar o funcionamento do Poder Legislativo brasileiro e o processo de tramitação de leis em redações sobre tecnologia, democracia e Estado.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Poder Legislativo",
-        "Democracia",
-        "Inteligência Artificial",
-        "Legislação"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/17/davi-anuncia-sessoes-no-senado-e-na-camara-para-segunda-feira",
-      "publishedAt": "2026-12-18T00:34:05.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T00:36:38.091Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "32a296251c89fb66d79db2d9",
-      "title": "Fux determina restabelecimento de diplomação de senador eleito do Paraná",
-      "summary": "O ministro do STF Luiz Fux determinou que o TRE do Paraná restabeleça a validade da diplomação do senador eleito Deltan Dallagnol, afirmando que decisão anterior violou o princípio do juiz natural e uma medida cautelar.",
-      "repertoryTip": "Cite em redações sobre democracia, Estado Democrático de Direito, jurisdição eleitoral e princípios constitucionais, como o juiz natural e o devido processo legal.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico"
-      ],
-      "topics": [
-        "STF",
-        "Direito Eleitoral",
-        "Democracia",
-        "Princípio do Juiz Natural"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Brasil (EBC)",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
-      "publishedAt": "2026-12-18T00:34:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-18T01:06:18.693Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 411,
+      "checkedAt": "2026-12-21T15:06:13.473Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 410,
       "checkedAt": "2026-12-21T14:36:22.628Z",
@@ -6356,16 +6366,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 391,
-      "checkedAt": "2026-12-21T05:06:11.938Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T14:36:22.628Z"
+  "updatedAt": "2026-12-21T15:06:13.473Z"
 }
