@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "00edd02e875f10d12d7b3da3",
+      "title": "Petróleo fecha em alta entre oferta excessiva e tensões no Oriente Médio",
+      "summary": "Os preços do petróleo oscilaram entre expectativas de excesso de oferta e preocupações com ataques a petroleiros e instalações de petróleo e gás na Arábia Saudita, realizados pelos houthis do Iêmen. O Brent fechou em alta de 0,66%, a US$ 90,61 por barril.",
+      "repertoryTip": "Use para ilustrar a interdependência entre geopolítica, conflitos regionais e economia global, mostrando como tensões no Oriente Médio afetam mercados internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Petróleo",
+        "Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml",
+      "publishedAt": "2026-12-21T21:04:16.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T21:07:00.526Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1aad108ea5a31e4e7747b2a5",
+      "title": "Congresso aprova tornar obsolescência programada prática abusiva",
+      "summary": "A Câmara dos Deputados aprovou proposta que classifica como prática abusiva a obsolescência programada e a recusa à manutenção de produtos reparados fora de assistências autorizadas. O PL 805/2024 inclui o tema no Código de Defesa do Consumidor e depende de sanção presidencial para entrar em vigor.",
+      "repertoryTip": "Cite como exemplo de regulação do consumo sustentável e direitos do consumidor, vinculando à responsabilidade socioambiental de empresas e ao descarte de resíduos eletrônicos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Direito do Consumidor",
+        "Obsolescência Programada",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Direito"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
+      "publishedAt": "2026-12-21T20:45:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T21:07:00.526Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "7eb171f2f3e917fa649749f0",
+      "title": "Calor extremo afeta saúde de trabalhadores e economia no Brasil",
+      "summary": "O aumento das temperaturas em ano de El Niño ameaça a segurança laboral, a produtividade e a renda no Brasil, com perdas para a economia que podem chegar a bilhões de dólares.",
+      "repertoryTip": "Cite como exemplo dos impactos das mudanças climáticas no mundo do trabalho, vinculando meio ambiente, economia e direitos trabalhistas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Trabalho",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-o-calor-extremo-afeta-a-sa%C3%BAde-dos-trabalhadores-e-a-economia/a-80271420?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-21T20:45:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T21:07:00.526Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1f3575c98d4dcf54b51d98fe",
       "title": "Governador de Sergipe presidirá o Consórcio Nordeste em 2027",
       "summary": "O governador de Sergipe, Fábio Mitidieri, foi eleito por unanimidade para presidir o Consórcio Nordeste em 2027. O grupo reúne os nove estados da região desde 2019 para estimular cooperação, atrair investimentos e viabilizar projetos conjuntos.",
@@ -6100,96 +6183,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T13:06:46.804Z",
       "relevanceScore": 5
-    },
-    {
-      "id": "7ed9657345d2849b3ab80a3a",
-      "title": "Comissão debate aplicação da Convenção de Haia em casos de violência doméstica",
-      "summary": "A comissão discutiu a aplicação da Convenção de Haia, criada para combater o sequestro internacional de crianças, em situações de violência doméstica. O debate envolve a proteção de menores e a articulação entre ordens jurídicas nacionais e internacionais.",
-      "repertoryTip": "Cite em argumentos sobre proteção da infância, direitos humanos e cooperação jurídica internacional, conectando convenções globais à realidade da violência doméstica no Brasil.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "social",
-        "saude"
-      ],
-      "topics": [
-        "Convenção de Haia",
-        "Violência Doméstica",
-        "Direitos da Criança",
-        "Direito Internacional"
-      ],
-      "subjects": [
-        "História",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331368-comissao-debate-aplicacao-da-convencao-de-haia-em-casos-de-violencia-domestica",
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T13:06:46.804Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "b7eacf0d312da57f87b0ae94",
-      "title": "Jovens e pessoas sem religião ganham espaço, aponta PNDS do IBGE",
-      "summary": "A Pesquisa Nacional de Demografia e Saúde mostra que o catolicismo, embora ainda majoritário, representa menos da metade da população em faixas etárias específicas. Jovens e pessoas sem religião aumentam sua presença na composição religiosa do país.",
-      "repertoryTip": "Use para discutir laicidade do Estado, pluralismo religioso e transformações demográficas e culturais da sociedade brasileira contemporânea.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social"
-      ],
-      "topics": [
-        "Religião",
-        "Demografia",
-        "Juventude",
-        "Laicidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49129-jovens-e-pessoas-sem-religiao-ganham-espaco-aponta-pesquisa-nacional-de-demografia-e-saude.html",
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T13:36:35.960Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "cd5b7aa42097b6aa747f5afc",
-      "title": "IBGE: mais da metade de mulheres e homens viviam em união conjugal em 2023",
-      "summary": "Em 2023, 53,7% das mulheres de 15 a 49 anos e 56,2% dos homens de 15 a 59 anos viviam em união conjugal no Brasil. Os dados são parte dos primeiros resultados de pesquisa nacional divulgados pelo IBGE.",
-      "repertoryTip": "Use esses dados demográficos para discutir mudanças na estrutura familiar e nas relações de gênero na sociedade brasileira contemporânea.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "IBGE",
-        "União Conjugal",
-        "Demografia",
-        "Estrutura Familiar"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49141-em-2023-53-7-das-mulheres-e-56-2-dos-homens-de-15-a-49-anos-viviam-em-uniao-conjugal-no-pais.html",
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T14:07:11.169Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 423,
+      "checkedAt": "2026-12-21T21:06:27.692Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 422,
       "checkedAt": "2026-12-21T20:36:09.409Z",
@@ -6360,16 +6365,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 403,
-      "checkedAt": "2026-12-21T11:06:10.492Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T20:36:09.409Z"
+  "updatedAt": "2026-12-21T21:06:27.692Z"
 }
