@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "97c83b899b8c4013d85f9d08",
+      "title": "Câmara aprova exigência de educador físico em academias",
+      "summary": "A Câmara dos Deputados aprovou projeto de lei que obriga academias a manter, no mínimo, um profissional de educação física habilitado em cada unidade durante todo o período de funcionamento. O texto segue agora para análise do Senado antes de entrar em vigor.",
+      "repertoryTip": "Cite como exemplo de regulação do trabalho e valorização de profissões regulamentadas, vinculando saúde pública, qualidade de vida e direitos trabalhistas em redações sobre educação física ou mercado de trabalho.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Academias",
+        "Educação Física",
+        "Legislação Trabalhista",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
+      "publishedAt": "2026-12-21T19:20:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T19:36:55.243Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1d82ae34573d45c2a4bd995e",
+      "title": "Mourão alerta para cenário difícil em 2027",
+      "summary": "O senador Hamilton Mourão alertou para riscos ao Brasil em 2027, citando conjuntura internacional, situação fiscal, inflação e segurança pública, incluindo disputas entre EUA e China, guerra na Ucrânia e conflitos no Oriente Médio.",
+      "repertoryTip": "Aplique em redações sobre geopolítica, economia global e desafios fiscais, citando tensões internacionais e seus reflexos na economia e segurança brasileiras.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Economia Global",
+        "Segurança Pública",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/mourao-alerta-para-cenario-dificil-em-2027",
+      "publishedAt": "2026-12-21T19:16:59.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T19:36:55.243Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fda203df4bd4b9e82ee1b5ca",
       "title": "Mongabay vence Prêmio ARI/Banrisul com série sobre mercúrio na Amazônia",
       "summary": "Investigação da Mongabay mapeou a contaminação por mercúrio em três rios amazônicos conectados — rio Madeira (Brasil), rio Madre de Dios (Peru) e rio Beni (Bolívia) — conquistando o primeiro lugar na categoria nacional do 68º Prêmio ARI/Banrisul de Jornalismo.",
@@ -28,6 +86,35 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T19:06:48.545Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "c6d63c636b032951cd8b39d2",
+      "title": "BCE recomenda dinheiro vivo em casa por risco de ciberataques",
+      "summary": "O Banco Central Europeu alerta que ataques cibernéticos contra instituições financeiras dobraram em 2026 e recomenda manter dinheiro em espécie em casa devido ao risco de interrupções frequentes nos serviços bancários.",
+      "repertoryTip": "Aplique em redações sobre tecnologia, segurança digital e economia, discutindo vulnerabilidades de sistemas financeiros, cibersegurança e inclusão financeira em cenários de crise tecnológica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Cibersegurança",
+        "Banco Central Europeu",
+        "Sistema Financeiro",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/bce-recomenda-manter-dinheiro-vivo-em-casa-por-risco-de-ciberataques/a-80272876?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-21T18:55:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T19:36:55.243Z",
+      "relevanceScore": 4
     },
     {
       "id": "95b0facb53eb61c8f3dcf8be",
@@ -6104,95 +6191,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T12:36:48.042Z",
       "relevanceScore": 3
-    },
-    {
-      "id": "b7b51a133cdde589edc1bdf7",
-      "title": "Projeto prevê teleperícia médica permanente do INSS em todo o País",
-      "summary": "Proposta na Câmara quer instituir a teleperícia médica permanente do INSS para reduzir o tempo de espera e os custos de deslocamento da população. O atendimento remoto busca agilizar perícias previdenciárias.",
-      "repertoryTip": "Use para debater digitalização de serviços públicos, acesso à previdência social e desigualdades regionais no atendimento do SUS e INSS.",
-      "axis": "social",
-      "secondaryAxes": [
-        "saude"
-      ],
-      "topics": [
-        "INSS",
-        "Telemedicina",
-        "Direitos Previdenciários",
-        "Acesso à Saúde"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1309872-projeto-preve-telepericia-medica-permanente-do-inss-em-todo-o-pais",
-      "publishedAt": "2026-12-18T12:19:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T13:36:35.960Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "11b67cd10d397ab5c3a17eda",
-      "title": "IBGE participa da 13ª ExpoCatadores em São Paulo",
-      "summary": "O IBGE participou da 13ª edição da ExpoCatadores 2026, no Expo Center Norte, em São Paulo, evento voltado a catadores e catadoras de materiais recicláveis.",
-      "repertoryTip": "Cite em redações sobre economia solidária, reciclagem, inclusão social e dados socioambientais do IBGE.",
-      "axis": "social",
-      "secondaryAxes": [
-        "ambiental",
-        "geografico"
-      ],
-      "topics": [
-        "Catadores",
-        "Reciclagem",
-        "Economia Solidária",
-        "IBGE"
-      ],
-      "subjects": [
-        "Geografia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência IBGE Notícias",
-      "sourceDomain": "agenciadenoticias.ibge.gov.br",
-      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49153-ibge-participa-de-encontro-de-catadores-e-catadoras-em-sao-paulo.html",
-      "publishedAt": "2026-12-18T12:12:05.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-19T01:21:37.992Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "3af9c508290be6aca699ffe9",
-      "title": "RD Congo: ataques em hospitais dificultam controle do ebola",
-      "summary": "A atuação de grupos armados gera medo e impede o acesso a unidades de saúde, fazendo com que pacientes e suspeitos de infecção fugam e espalhem a doença. A violência dificulta as ações de controle e rastreamento do ebola na região.",
-      "repertoryTip": "Apresente como exemplo de como conflitos armados e a falta de infraestrutura de saúde agravam crises sanitárias e humanitárias globalmente.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Ebola",
-        "Conflito Armado",
-        "Saúde Pública Global",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "ONU News Português",
-      "sourceDomain": "news.un.org",
-      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T14:07:11.169Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 420,
+      "checkedAt": "2026-12-21T19:36:14.357Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 419,
       "checkedAt": "2026-12-21T19:06:16.173Z",
@@ -6363,16 +6373,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 400,
-      "checkedAt": "2026-12-21T09:36:12.333Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T19:06:16.173Z"
+  "updatedAt": "2026-12-21T19:36:14.357Z"
 }
