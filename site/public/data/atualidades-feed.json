@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "48b38ce40ab41ca4c8f364e4",
+      "title": "Tailândia resgata 240 migrantes de acampamentos em ilhas e investiga rede de tráfico humano",
+      "summary": "Autoridades tailandesas resgataram 240 pessoas da minoria Rohingya de Bangladesh e Myanmar em ilhas na província de Krabi e investigam suspeita rede de tráfico humano.",
+      "repertoryTip": "Aplique em redações sobre migrações forçadas, tráfico de pessoas e vulnerabilidade de minorias étnicas, citando a crise dos Rohingya como exemplo atual.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Migração",
+        "Tráfico Humano",
+        "Rohingya",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/tailandia-resgata-240-migrantes-de-acampamentos-em-ilhas-e-investiga-rede-de-trafico-humano.ghtml",
+      "publishedAt": "2026-12-21T06:37:43.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T07:06:34.661Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "8889274858cac9b537a5dbc0",
       "title": "Exportações do agro brasileiro batem recorde e impulsionam geopolítica do setor",
       "summary": "As exportações do agro bateram recorde em novembro e acumulam alta de 6% nos primeiros 11 meses de 2026 em relação a 2025. O setor representou 44% das exportações do país, com superávit de R$ 13,6 bilhões, sendo o Brasil maior exportador mundial de vários produtos.",
@@ -6159,38 +6188,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T21:36:35.783Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "c5384d1cd41b16300e896501",
-      "title": "Cacau se expande na Amazônia sem derrubar floresta, aponta Embrapa",
-      "summary": "Estudo da Embrapa mostra que o cultivo de cacau no Pará avançou sobre terras já desmatadas, crescendo um terço na área cultivada, diferentemente da África Ocidental, onde há desmatamento nativo.",
-      "repertoryTip": "Use como exemplo de agrofloresta e desenvolvimento sustentável em redações sobre Amazônia, desmatamento zero e bioeconomia para ENEM, UFPR e UEL.",
-      "axis": "ambiental",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Amazônia",
-        "Agrofloresta",
-        "Desmatamento",
-        "Sustentabilidade"
-      ],
-      "subjects": [
-        "Geografia",
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Mongabay Brasil",
-      "sourceDomain": "brasil.mongabay.com",
-      "sourceUrl": "https://brasil.mongabay.com/2026/12/como-o-cacau-vem-se-expandindo-na-amazonia-sem-derrubar-a-floresta/",
-      "publishedAt": "2026-12-17T19:36:13.435Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T19:36:43.867Z",
-      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 395,
+      "checkedAt": "2026-12-21T07:06:12.662Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 394,
       "checkedAt": "2026-12-21T06:36:29.335Z",
@@ -6361,16 +6370,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 375,
-      "checkedAt": "2026-12-20T20:51:12.058Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T06:36:29.335Z"
+  "updatedAt": "2026-12-21T07:06:12.662Z"
 }
