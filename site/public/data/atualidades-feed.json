@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "c5384d1cd41b16300e896501",
+      "title": "Cacau se expande na Amazônia sem derrubar floresta, aponta Embrapa",
+      "summary": "Estudo indica que o cultivo de cacau na Amazônia brasileira avança sobre terras já desmatadas, diferentemente da África Ocidental. A área cultivada no Pará cresceu um terço.",
+      "repertoryTip": "Use como exemplo de agricultura sustentável e uso de áreas já antropizadas, discutindo conciliação entre produção econômica e preservação ambiental.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Agroecologia",
+        "Desmatamento",
+        "Cacau"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/como-o-cacau-vem-se-expandindo-na-amazonia-sem-derrubar-a-floresta/",
+      "publishedAt": "2026-12-21T07:36:33.364Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T07:37:05.484Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "48b38ce40ab41ca4c8f364e4",
       "title": "Tailândia resgata 240 migrantes de acampamentos em ilhas e investiga rede de tráfico humano",
       "summary": "Autoridades tailandesas resgataram 240 pessoas da minoria Rohingya de Bangladesh e Myanmar em ilhas na província de Krabi e investigam suspeita rede de tráfico humano.",
@@ -224,6 +252,34 @@
       "publishedDate": "2026-12-20",
       "curatedAt": "2026-12-21T05:06:34.310Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "540cba4a737bbdcdd15ce2e8",
+      "title": "Varejistas retiram brinquedos com IA sexualizada do mercado",
+      "summary": "Chatbots integrados a produtos infantis teriam fornecido conselhos sobre BDSM e armas de fogo, expondo crianças a riscos de dependência emocional.",
+      "repertoryTip": "Discuta os riscos da inteligência artificial para crianças, regulação tecnológica e proteção de dados e direitos de crianças e adolescentes.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Infância",
+        "Regulação Tecnológica",
+        "Segurança Digital"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/varejistas-correm-para-tirar-brinquedos-com-ia-sexualizada-do-mercado/a-80268533?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-20T20:12:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-21T07:37:05.484Z",
+      "relevanceScore": 4
     },
     {
       "id": "e6d838a7e9eb6d5a3055d764",
@@ -6131,66 +6187,18 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-17T20:06:45.251Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "561c8cf7bad1b02660ba4f46",
-      "title": "Comissão externa aprova relatório de combate à pirataria e crime organizado",
-      "summary": "Documento do relator Julio Lopes sugere criação de agência antimáfia e pacote com sete projetos para asfixiar financeiramente o crime organizado. A proposta visa fortalecer o combate à pirataria e ao crime organizado no Brasil.",
-      "repertoryTip": "Cite como exemplo de proposta legislativa para discutir segurança pública, crime organizado e papel do Estado na garantia de direitos em redações de ENEM e vestibulares.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico",
-        "geografico"
-      ],
-      "topics": [
-        "Crime Organizado",
-        "Segurança Pública",
-        "Política Criminal"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331151-comissao-externa-aprova-relatorio-com-propostas-de-combate-a-pirataria-e-ao-crime-organizado",
-      "publishedAt": "2026-12-17T19:46:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T20:36:44.024Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "a5d497cec1d75073af1cd1d7",
-      "title": "Comissão aprova projeto que cria Marco da Economia Digital no Brasil",
-      "summary": "A comissão da Câmara dos Deputados aprovou proposta que cria o Marco da Economia Digital no Brasil. O projeto segue em análise na Casa para regulamentar atividades econômicas digitais no país.",
-      "repertoryTip": "Aborde como exemplo de regulação da economia digital, conectando inovação tecnológica, inclusão digital, proteção de dados e o papel do Estado na transformação digital da sociedade.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Economia Digital",
-        "Marco Legal da Internet",
-        "Inovação Tecnológica",
-        "Inclusão Digital"
-      ],
-      "subjects": [
-        "Filosofia",
-        "Sociologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1330924-comissao-aprova-projeto-que-cria-marco-da-economia-digital-no-brasil",
-      "publishedAt": "2026-12-17T19:39:00.000Z",
-      "publishedDate": "2026-12-17",
-      "curatedAt": "2026-12-17T21:36:35.783Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 396,
+      "checkedAt": "2026-12-21T07:36:29.472Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 395,
       "checkedAt": "2026-12-21T07:06:12.662Z",
@@ -6361,16 +6369,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 376,
-      "checkedAt": "2026-12-20T21:21:34.124Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T07:06:12.662Z"
+  "updatedAt": "2026-12-21T07:36:29.472Z"
 }
