@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "6e7170c8fbc0e9d5fd90389d",
+      "title": "Ministro francês do Exterior é o 1º a visitar Gaza desde a guerra",
+      "summary": "Jean-Noël Barrot é o único alto diplomata estrangeiro a pisar no território palestino desde outubro de 2023. O novo governo israelense promete aumentar ajuda, enquanto mantém ofensiva contra o Hamas no enclave.",
+      "repertoryTip": "Cite como exemplo de conflito no Oriente Médio, diplomacia internacional e crise humanitária em Gaza, relevante para redações sobre geopolítica e direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Gaza",
+        "Conflito Israel-Palestina",
+        "Diplomacia",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ministro-franc%C3%AAs-do-exterior-%C3%A9-o-1%C2%BA-a-visitar-gaza-desde-a-guerra/a-80272140?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-21T16:50:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T17:07:04.598Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "def2370abfcfc1eeb2a2c184",
+      "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
+      "summary": "O Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas. Somente no último dia 18, foram feitas 331,3 milhões de transferências via Pix para usuários finais.",
+      "repertoryTip": "Cite como exemplo de digitalização da economia brasileira e inclusão financeira via tecnologia, útil em redações sobre transformação digital, economia e modernização dos meios de pagamento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Pix",
+        "Inclusão Financeira",
+        "Economia Digital",
+        "Banco Central"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+      "publishedAt": "2026-12-21T16:41:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T17:07:04.598Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f4ce9a8895eec5bddccfc8ac",
+      "title": "Projeto aumenta penas para crimes cometidos com drones",
+      "summary": "A Comissão de Segurança Pública do Senado deu parecer favorável a um projeto de lei que aumenta as penas para crimes cometidos com o uso de drones. O projeto (PL 4.597/2025) segue para análise na Comissão de Constituição e Justiça do Senado (CCJ).",
+      "repertoryTip": "Use para discutir regulação de novas tecnologias, segurança pública e o papel do Legislativo no enfrentamento de crimes envolvendo inovações tecnológicas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Drones",
+        "Segurança Pública",
+        "Legislação",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-aumenta-penas-para-crimes-cometidos-com-drones",
+      "publishedAt": "2026-12-21T16:25:46.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T17:07:04.598Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3808334e3952f6dcace8355c",
       "title": "Acordo entre Japão e Taiwan acirra tensão com China",
       "summary": "Cooperação econômica entre Japão e Taiwan provoca reação de Pequim e ameaça agravar crise diplomática na região, segundo analistas ouvidos pela DW.",
@@ -53,6 +140,35 @@
       "publishedAt": "2026-12-21T16:09:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T16:36:59.366Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2efde5ae4a0ef53b42c1c107",
+      "title": "Fiocruz concede título Honoris Causa a Tedros Adhanom Ghebreyesus",
+      "summary": "A Fiocruz concedeu o título de Doutor Honoris Causa ao diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom Ghebreyesus. A homenagem reconhece sua atuação à frente da OMS em temas de saúde global.",
+      "repertoryTip": "Cite como exemplo de cooperação internacional em saúde e liderança global em crises sanitárias, relevante para redações sobre SUS, OMS e governança em saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "OMS",
+        "Saúde Global",
+        "Fiocruz",
+        "Cooperação Internacional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-honoris-causa-tedros",
+      "publishedAt": "2026-12-21T15:47:27.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-21T17:07:04.598Z",
       "relevanceScore": 4
     },
     {
@@ -6071,124 +6187,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T10:36:28.852Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "c5b8e46d78a67402a4027817",
-      "title": "Queda de Santiago Peña expõe instabilidade do presidencialismo paraguaio",
-      "summary": "Intervenção do Banco Central no Ueno Bank foi o estopim de crise no Paraguai. O impeachment funciona como ferramenta de persuasão política, mantendo o Partido Colorado no poder com troca de rostos no comando.",
-      "repertoryTip": "Cite em redações sobre presidencialismo, democracia e instabilidade política na América Latina, usando o caso do Paraguai como repertório comparativo.",
-      "axis": "historico",
-      "secondaryAxes": [
-        "geografico",
-        "social"
-      ],
-      "topics": [
-        "Presidencialismo",
-        "Paraguai",
-        "Democracia",
-        "América Latina"
-      ],
-      "subjects": [
-        "História",
-        "Geografia",
-        "Sociologia"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/a-queda-de-santiago-pena-e-a-instabilidade-latente-do-presidencialismo-paraguaio-299243",
-      "publishedAt": "2026-12-18T10:06:01.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T11:36:40.039Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "248ad5c2470e02d7f7235cdb",
-      "title": "Luta contra violência de gênero resiste sob governo de ultradireita de Milei na Argentina",
-      "summary": "Ativistas enfrentam cortes de programas de assistência e desmonte de políticas públicas, mas mantêm mobilização e criam iniciativas de autoproteção diante da ausência de garantias mínimas do Estado.",
-      "repertoryTip": "Use como repertório internacional de retrocesso de direitos femininos e resistência social em redações sobre gênero, democracia e Estado para ENEM e vestibulares.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Violência de Gênero",
-        "Argentina",
-        "Políticas Públicas",
-        "Direitos das Mulheres"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Geografia",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/a-luta-contra-a-violencia-de-genero-sob-o-governo-de-ultradireita-de-milei-na-argentina-298184",
-      "publishedAt": "2026-12-18T10:05:47.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T12:06:29.103Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "e6205b62f9c9ea0b9677b3ce",
-      "title": "Recuperação do financiamento da Ciência no Brasil também deve assegurar a equidade regional",
-      "summary": "O artigo argumenta que o aumento de recursos para a ciência brasileira não basta por si só; o verdadeiro êxito será medido pela capacidade de transformar a geografia histórica das oportunidades no país. A equidade regional é apresentada como critério essencial da política científica.",
-      "repertoryTip": "Aplique em redações sobre ciência, tecnologia e desenvolvimento regional, defendendo que investimento em pesquisa deve reduzir desigualdades entre regiões do Brasil.",
-      "axis": "educacao",
-      "secondaryAxes": [
-        "social",
-        "geografico"
-      ],
-      "topics": [
-        "Financiamento da Ciência",
-        "Equidade Regional",
-        "Pesquisa Científica",
-        "Desenvolvimento"
-      ],
-      "subjects": [
-        "Redação",
-        "Geografia",
-        "Sociologia"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/recuperacao-do-financiamento-da-ciencia-no-brasil-tambem-deve-assegurar-a-equidade-regional-299034",
-      "publishedAt": "2026-12-18T10:05:18.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T13:06:46.804Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "99bbceebfc47febb744b84f1",
-      "title": "Tabata Amaral questiona salários de desembargadores e indicação ao STF",
-      "summary": "Deputada Tabata Amaral critica salários de R$ 500 mil de desembargadores e discute indicação de mulheres ao STF, além de sua possível candidatura à prefeitura de São Paulo em 2028.",
-      "repertoryTip": "Cite como exemplo de debate sobre desigualdade salarial no Judiciário, representatividade feminina e política institucional brasileira.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "social",
-        "historico"
-      ],
-      "topics": [
-        "Judiciário",
-        "Desigualdade Salarial",
-        "STF",
-        "Política Brasileira"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Filosofia",
-        "Redação"
-      ],
-      "sourceName": "BBC News Brasil",
-      "sourceDomain": "www.bbc.com",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o",
-      "publishedAt": "2026-12-18T08:26:39.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T08:37:08.751Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 415,
+      "checkedAt": "2026-12-21T17:06:15.996Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 9,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 414,
       "checkedAt": "2026-12-21T16:36:19.261Z",
@@ -6359,16 +6369,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 395,
-      "checkedAt": "2026-12-21T07:06:12.662Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T16:36:19.261Z"
+  "updatedAt": "2026-12-21T17:06:15.996Z"
 }
