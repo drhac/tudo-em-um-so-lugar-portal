@@ -1,6 +1,117 @@
 {
   "items": [
     {
+      "id": "9068d2f2079409f0901352df",
+      "title": "EUA fazem exercícios militares perto de Cuba",
+      "summary": "Exercícios militares dos EUA acontecem perto de Cuba em meio a especulações sobre possível intervenção militar de Washington na ilha comunista, sob tensões crescentes.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas na América Latina, influência dos EUA na região e disputas de poder na Guerra Fria e pós-Guerra Fria.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Exercícios Militares"
+      ],
+      "subjects": [
+        "Geografia",
+        "História"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-fazem-exerc%C3%ADcios-militares-perto-de-cuba-sob-tens%C3%B5es-crescentes/a-80282095?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T19:58:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:06:38.496Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d78eeb84930d59afedc16631",
+      "title": "Brasileira se torna primeira mestra surdocega da América Latina",
+      "summary": "Janinne Pires Farias nasceu prematura em Itabuna, Bahia, e ficou surdocega. Trinta e quatro anos depois, tornou-se a primeira pessoa surdocega a concluir um mestrado na América Latina.",
+      "repertoryTip": "Cite como exemplo de superação de barreiras e direito à educação inclusiva para pessoas com deficiência, reforçando a necessidade de políticas de acessibilidade no ensino superior.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Inclusiva",
+        "Surdocegueira",
+        "Mestrado",
+        "Acessibilidade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+      "publishedAt": "2026-12-22T19:54:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:06:38.496Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2a37ece38094570155eda024",
+      "title": "Starship da SpaceX realiza primeira recuperação completa de foguete orbital",
+      "summary": "Foguete gigante Starship retornou da órbita para sua torre de lançamento no Texas, marcando a primeira recuperação completa de um foguete orbital. A espaçonave tem 17 andares e realizou viagem orbital de 22 horas.",
+      "repertoryTip": "Use como exemplo de avanço tecnológico na exploração espacial, reutilização de foguetes e nova corrida espacial envolvendo empresas privadas e países.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Exploração Espacial",
+        "SpaceX",
+        "Foguete Reutilizável",
+        "Tecnologia Aeroespacial"
+      ],
+      "subjects": [
+        "Física",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/starship-space-x-texas-1a-recuperacao-completa-foguete-orbital.ghtml",
+      "publishedAt": "2026-12-22T19:51:31.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:06:38.496Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bc1a36969aeb946ba900a9a6",
+      "title": "Senado encaminha ofício sobre veto europeu à carne brasileira",
+      "summary": "Presidente do Senado encaminhou à Casa Civil ofício pedindo ativação da Lei de Reciprocidade Econômica contra a União Europeia. Senadora afirma que decisão ignora fundamentos técnicos favoráveis da própria Comunidade Europeia.",
+      "repertoryTip": "Cite em redações sobre protecionismo, relações comerciais internacionais e soberania nacional em acordos comerciais, especialmente entre Brasil e União Europeia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Comércio Internacional",
+        "União Europeia",
+        "Agronegócio",
+        "Reciprocidade Econômica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Economia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/davi-encaminha-ao-planalto-oficio-sobre-veto-europeu-a-carne-brasileira",
+      "publishedAt": "2026-12-22T19:07:17.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:06:38.496Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9b5a2e9a28e35f2e05940ae8",
       "title": "Senado aprova ampliação da vacinação contra HPV para até 25 anos",
       "summary": "O Senado aprovou projeto que amplia de 14 para 25 anos a idade máxima para vacinação gratuita contra o HPV pelo SUS. O PL 4.829/2025 segue para análise da Câmara dos Deputados.",
@@ -54,6 +165,34 @@
       "publishedAt": "2026-12-22T18:49:00.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T19:06:51.630Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5ea4b53ce46d4451a0c29c98",
+      "title": "Lobby do agronegócio influencia livros didáticos no Brasil",
+      "summary": "Análise das raízes e do modus operandi do lobby do agronegócio sobre a produção de materiais didáticos escolares e na formação de professores no Brasil, chamado de 'necrocurrículo'.",
+      "repertoryTip": "Use para discutir influência de interesses econômicos no currículo escolar, desinformação educacional e a importância de materiais didáticos críticos e independentes.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Livros Didáticos",
+        "Agronegócio",
+        "Currículo Escolar",
+        "Formação de Professores"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/na-fronteira-do-necrocurriculo-o-impacto-pedagogico-do-lobby-do-agronegocio-nos-livros-didaticos-298827",
+      "publishedAt": "2026-12-22T18:45:27.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:06:38.496Z",
       "relevanceScore": 4
     },
     {
@@ -1561,6 +1700,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T19:06:51.630Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "04a32e29b941b0cdd2940b99",
+      "title": "Crianças ucranianas passam seu quinto Natal fugindo da guerra",
+      "summary": "Unicef alerta para aumento de 79% nas vítimas infantis na Ucrânia. Menores passam boa parte da infância em abrigos e escolas subterrâneas, com alertas de ataque aéreo afetando horas de aprendizado.",
+      "repertoryTip": "Use como repertório sobre violações de direitos humanos em conflitos armados, impacto da guerra na infância e direito à educação em zonas de conflito.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Guerra na Ucrânia",
+        "Direitos Humanos",
+        "Infância",
+        "Educação em Emergências"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855230",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:06:38.496Z",
+      "relevanceScore": 5
     },
     {
       "id": "4e970d792b3244130d99dffb",
@@ -11791,6 +11959,15 @@
   ],
   "syncRuns": [
     {
+      "id": 469,
+      "checkedAt": "2026-12-22T20:06:14.530Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 468,
       "checkedAt": "2026-12-22T19:36:09.396Z",
       "sourcesChecked": 28,
@@ -11960,16 +12137,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 449,
-      "checkedAt": "2026-12-22T10:06:10.937Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T19:36:09.396Z"
+  "updatedAt": "2026-12-22T20:06:14.530Z"
 }
