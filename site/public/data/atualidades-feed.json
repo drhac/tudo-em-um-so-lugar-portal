@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "9b5a2e9a28e35f2e05940ae8",
+      "title": "Senado aprova ampliação da vacinação contra HPV para até 25 anos",
+      "summary": "O Senado aprovou projeto que amplia de 14 para 25 anos a idade máxima para vacinação gratuita contra o HPV pelo SUS. O PL 4.829/2025 segue para análise da Câmara dos Deputados.",
+      "repertoryTip": "Cite como exemplo de ampliação de direitos à saúde preventiva e políticas públicas de imunização, relevante para discussões sobre SUS e cidadania.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "HPV",
+        "Vacinação",
+        "SUS",
+        "Direitos à Saúde"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/idade-maxima-para-vacinacao-contra-hpv-no-sus-pode-passar-de-14-para-25-anos",
+      "publishedAt": "2026-12-22T19:02:03.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T19:06:51.630Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2a7d84ac1324b85faa06a667",
+      "title": "Cartola espanhol multado por beijo forçado em atleta",
+      "summary": "Luis Rubiales, da Federação Espanhola de Futebol, foi multado em R$ 65 mil por beijar à força a atleta Jenni Hermoso durante celebração da Copa do Mundo Feminina de 2023. Juízes rejeitaram seu recurso.",
+      "repertoryTip": "Cite como exemplo de assédio sexual, violência de gênero e luta por igualdade no esporte, relevante para discussões sobre direitos humanos e machismo estrutural.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Assédio Sexual",
+        "Igualdade de Gênero",
+        "Direitos Humanos",
+        "Esporte"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/cartola-espanhol-que-beijou-atleta-%C3%A0-for%C3%A7a-%C3%A9-multado-em-r-65-mil/a-80281556?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T18:49:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T19:06:51.630Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "602b2187ea65520e4a2d52bf",
       "title": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
       "summary": "Deslizamento de terra matou pelo menos 23 pessoas no departamento de Puno, no sul do Peru, em 18 de dezembro de 2026, sendo o segundo grande deslizamento em duas semanas no país andino afetado pelo fenômeno climático El Niño.",
@@ -197,6 +253,33 @@
       "publishedAt": "2026-12-22T17:33:00.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "7641fd606bbb70ea74096e1d",
+      "title": "Brasil registra 3.379 casos de Mpox e reforça importância da vacinação",
+      "summary": "O Brasil contabilizou 3.379 casos de mpox em 2026, com 351 hospitalizações e cinco óbitos. Os dados do Ministério da Saúde mostram que 94,3% dos pacientes são do sexo masculino e 44,8% têm entre 30 e 39 anos.",
+      "repertoryTip": "Cite como exemplo de desafio da saúde pública brasileira e da importância da vacinação e vigilância epidemiológica no SUS para discutir direito à saúde e prevenção de doenças infecciosas.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mpox",
+        "Vacinação",
+        "Saúde Pública",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+      "publishedAt": "2026-12-22T17:33:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T19:06:51.630Z",
       "relevanceScore": 5
     },
     {
@@ -1449,6 +1532,62 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T18:36:45.312Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "247228787da90cccbc8a17c1",
+      "title": "ONU diz que comida no Haiti é questão de estabilidade política",
+      "summary": "O diretor executivo do Programa Mundial de Alimentos afirma que paz e segurança alimentar caminham juntas. O WFP informou que 650 mil crianças receberam merenda escolar, enquanto a ONU pediu proteção para famílias afetadas pela violência.",
+      "repertoryTip": "Use como repertório sobre segurança alimentar, crise humanitária e a relação entre fome e instabilidade política em contextos de desigualdade global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Segurança Alimentar",
+        "Haiti",
+        "ONU",
+        "Crise Humanitária"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855217",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T19:06:51.630Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4e970d792b3244130d99dffb",
+      "title": "Projeto dispensa pagamento prévio de multa para recorrer de punição",
+      "summary": "Texto em análise na Câmara dos Deputados propõe dispensar o pagamento prévio de multa como condição para recorrer de punições administrativas.",
+      "repertoryTip": "Use para discutir acesso à justiça, direito de defesa e igualdade perante a lei, especialmente para população de baixa renda.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direito de Recurso",
+        "Acesso à Justiça",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1308072-projeto-dispensa-pagamento-previo-de-multa-para-recorrer-de-punicao",
+      "publishedAt": "2026-12-22T11:51:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T19:06:51.630Z",
+      "relevanceScore": 3
     },
     {
       "id": "fcc44ae60703a2c3c4e6281e",
@@ -11652,6 +11791,15 @@
   ],
   "syncRuns": [
     {
+      "id": 467,
+      "checkedAt": "2026-12-22T19:06:15.774Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 466,
       "checkedAt": "2026-12-22T18:36:13.260Z",
       "sourcesChecked": 33,
@@ -11821,16 +11969,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 447,
-      "checkedAt": "2026-12-22T09:06:16.413Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T18:36:13.260Z"
+  "updatedAt": "2026-12-22T19:06:15.774Z"
 }
