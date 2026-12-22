@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "6bec18a7a647e9d45094abc1",
+      "title": "São Paulo registra recorde de calor de 34,9°C em 2026",
+      "summary": "A cidade de São Paulo atingiu 34,9°C nesta terça-feira (22), recorde de calor do ano, segundo o Inmet. A marca foi registrada no Mirante de Santana, superando o máximo anterior de 34,6°C de 10 de janeiro.",
+      "repertoryTip": "Use como exemplo de eventos climáticos extremos e ondas de calor urbanas em redações sobre meio ambiente, saúde pública e políticas de adaptação climática nas cidades.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "saude"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "São Paulo",
+        "Inmet"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-neste-terca-feira",
+      "publishedAt": "2026-12-22T20:21:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:36:43.293Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "00486645f9b02fb6ed68015b",
+      "title": "Anvisa proíbe venda de incensos e cosméticos irregulares",
+      "summary": "A Anvisa determinou a proibição e apreensão de produtos como incensos, cosméticos e dispositivo médico da marca HXJ Chen por ausência de regularização e fórmulas diferentes das aprovadas.",
+      "repertoryTip": "Cite em redações sobre vigilância sanitária, proteção do consumidor, regulação estatal e saúde pública no SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Anvisa",
+        "Vigilância Sanitária",
+        "Proteção ao Consumidor",
+        "Produtos Irregulares"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
+      "publishedAt": "2026-12-22T20:16:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:36:43.293Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "9068d2f2079409f0901352df",
       "title": "EUA fazem exercícios militares perto de Cuba",
       "summary": "Exercícios militares dos EUA acontecem perto de Cuba em meio a especulações sobre possível intervenção militar de Washington na ilha comunista, sob tensões crescentes.",
@@ -84,6 +142,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "74274bbd2918036b3edcac0e",
+      "title": "Carro voador da Embraer atinge 157 km/h em voo inédito",
+      "summary": "O eVTOL da Eve Air Mobility, do Grupo Embraer, realizou voo de transição completa para voo sustentado pelas asas em Gavião Peixoto (SP), atingindo cerca de 157 km/h. O teste marca avanço na aeronave elétrica.",
+      "repertoryTip": "Use como exemplo de inovação tecnológica brasileira, mobilidade urbana sustentável e indústria aeroespacial nacional em redações sobre ciência e desenvolvimento.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Embraer",
+        "eVTOL",
+        "Mobilidade Urbana",
+        "Inovação Tecnológica"
+      ],
+      "subjects": [
+        "Física",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/22/carro-voador-da-embraer-atinge-velocidade-de-157-kmh-em-voo-inedito-no-interior-de-sp.ghtml",
+      "publishedAt": "2026-12-22T19:18:25.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:36:43.293Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "bc1a36969aeb946ba900a9a6",
       "title": "Senado encaminha ofício sobre veto europeu à carne brasileira",
       "summary": "Presidente do Senado encaminhou à Casa Civil ofício pedindo ativação da Lei de Reciprocidade Econômica contra a União Europeia. Senadora afirma que decisão ignora fundamentos técnicos favoráveis da própria Comunidade Europeia.",
@@ -110,6 +197,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T20:06:38.496Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "8f1cd2c997018e4b69cc8fd0",
+      "title": "Congresso analisa empréstimo de R$ 3 bi ao BRB via MP",
+      "summary": "A MP 1.408/2026 autoriza a Caixa Econômica Federal a emprestar R$ 3 bilhões ao Banco de Brasília (BRB). A medida provisória agora será analisada pelo Congresso Nacional.",
+      "repertoryTip": "Cite em redações sobre federalismo, gestão de recursos públicos, bancos estatais e papel do Congresso no controle orçamentário.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Política Pública",
+        "Economia",
+        "Banco Central",
+        "Congresso Nacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-vai-analisar-autorizacao-de-emprestimo-de-r-3-bilhoes-ao-brb",
+      "publishedAt": "2026-12-22T19:07:02.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:36:43.293Z",
+      "relevanceScore": 3
     },
     {
       "id": "9b5a2e9a28e35f2e05940ae8",
@@ -994,6 +1110,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "25b8a5e4ec8041191c427eca",
+      "title": "Editora Fiocruz celebra produção editorial de 2026",
+      "summary": "A Editora Fiocruz divulgou balanço de sua produção editorial ao longo de 2026, destacando publicações científicas e técnicas na área da saúde pública.",
+      "repertoryTip": "Use como exemplo de produção científica brasileira e divulgação de conhecimento em saúde para redações sobre ciência, tecnologia e SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Saúde Pública",
+        "Produção Científica",
+        "Editoria Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/editora-fiocruz-celebra-producao-editorial-de-2026",
+      "publishedAt": "2026-12-22T15:06:58.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:36:43.293Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "066bcd98981baef962fe4ee8",
       "title": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
       "summary": "O ministro Alexandre de Moraes, do STF, revisou para baixo as penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes em Brasília. Com a decisão, já são 220 condenados que tiveram as penas reduzidas por Moraes.",
@@ -1729,6 +1874,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T20:06:38.496Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "3406f9b57396760b1366adaa",
+      "title": "ONU debate navegação em conflitos e navios autônomos",
+      "summary": "O Comitê de Segurança Marítima da OMI discutiu ataques a embarcações comerciais em áreas de tensão e a regulação de navios autônomos. O chefe da organização defendeu mecanismos para aumentar a proteção de marinheiros.",
+      "repertoryTip": "Cite em redações sobre geopolítica, segurança internacional, comércio global e regulação tecnológica de transportes marítimos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Segurança Marítima",
+        "OMI",
+        "Navios Autônomos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855225",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T20:36:43.293Z",
+      "relevanceScore": 4
     },
     {
       "id": "4e970d792b3244130d99dffb",
@@ -11959,6 +12133,15 @@
   ],
   "syncRuns": [
     {
+      "id": 470,
+      "checkedAt": "2026-12-22T20:36:13.070Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 469,
       "checkedAt": "2026-12-22T20:06:14.530Z",
       "sourcesChecked": 33,
@@ -12128,16 +12311,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 450,
-      "checkedAt": "2026-12-22T10:36:09.751Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T20:06:14.530Z"
+  "updatedAt": "2026-12-22T20:36:13.070Z"
 }
