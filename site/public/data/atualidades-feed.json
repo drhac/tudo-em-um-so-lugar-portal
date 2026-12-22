@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "745c5337884822afbfddf6af",
+      "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+      "summary": "A governadora do DF encaminhou projeto de lei para executar acordo entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília. A proposta tramita em regime de urgência.",
+      "repertoryTip": "Use para debater gestão fiscal pública, crise de instituições financeiras estaduais e o papel do Estado na economia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Política Pública",
+        "Economia",
+        "Gestão Fiscal",
+        "Distrito Federal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+      "publishedAt": "2026-12-22T21:01:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:06:36.653Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7d0d64cf6da079f9782b32bb",
+      "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+      "summary": "A Secretaria de Saúde de Goiás confirmou a primeira morte por Mpox no estado. Somam-se seis mortes no país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 em investigação.",
+      "repertoryTip": "Cite como exemplo de desafios da vigilância epidemiológica e do SUS no enfrentamento de doenças emergentes e reemergentes, especialmente em populações vulneráveis.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mpox",
+        "Saúde Pública",
+        "SUS",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+      "publishedAt": "2026-12-22T21:00:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:06:36.653Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "d78a9ad03bf0ee508a2ba10c",
+      "title": "Irã acusa EUA de estar por trás da morte de iranianos no Iraque e promete vingança",
+      "summary": "O Irã responsabilizou os Estados Unidos por um ataque com drones que matou três iranianos e um comandante do grupo pró-iraniano Kataeb Hezbollah no Iraque. A Guarda Revolucionária iraniana prometeu uma resposta decisiva e dura aos EUA.",
+      "repertoryTip": "Use como repertório de geopolítica do Oriente Médio, tensões entre Irã e EUA e conflitos regionais com impacto na segurança internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Oriente Médio",
+        "Conflitos Internacionais",
+        "Irã"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/ira-acusa-eua-de-estar-por-tras-da-morte-de-iranianos-no-iraque-e-promete-vinganca.ghtml",
+      "publishedAt": "2026-12-22T20:32:58.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:06:36.653Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "6bec18a7a647e9d45094abc1",
       "title": "São Paulo registra recorde de calor de 34,9°C em 2026",
       "summary": "A cidade de São Paulo atingiu 34,9°C nesta terça-feira (22), recorde de calor do ano, segundo o Inmet. A marca foi registrada no Mirante de Santana, superando o máximo anterior de 34,6°C de 10 de janeiro.",
@@ -27,6 +111,35 @@
       "publishedAt": "2026-12-22T20:21:00.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T20:36:43.293Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "003a8251d9044ecee3c6fe70",
+      "title": "\"Sibéria\" da Grécia sofre com frio e alta dos preços da energia",
+      "summary": "Moradores de região montanhosa da Grécia enfrentam dificuldades para se aquecer durante inverno rigoroso, em meio à disparada dos preços da energia provocada por conflitos no Irã e na Ucrânia.",
+      "repertoryTip": "Cite para ilustrar a interconexão entre crises energéticas, conflitos geopolíticos e impactos sociais nas populações vulneráveis.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Crise Energética",
+        "Mudanças Climáticas",
+        "Conflitos Internacionais",
+        "Pobreza Energética"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/sib%C3%A9ria-da-gr%C3%A9cia-sofre-com-frio-e-alta-dos-pre%C3%A7os-da-energia/a-80273274?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T20:21:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:06:36.653Z",
       "relevanceScore": 4
     },
     {
@@ -57,6 +170,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T20:36:43.293Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "78eb02b2692c9b31cc45d28c",
+      "title": "O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta",
+      "summary": "Cientista atmosférica explica que, além do El Niño, a ação humana tem papel ainda mais importante nas tempestades e no calor extraordinários de 2026.",
+      "repertoryTip": "Cite para discutir mudanças climáticas, responsabilidade humana por eventos extremos e a necessidade de políticas públicas de mitigação e adaptação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "El Niño",
+        "Eventos Extremos",
+        "Aquecimento Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-que-alimentou-as-tempestades-e-o-calor-extraordinarios-de-2026-o-el-nino-e-apenas-parte-da-resposta-299593",
+      "publishedAt": "2026-12-22T20:15:59.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:06:36.653Z",
+      "relevanceScore": 5
     },
     {
       "id": "9068d2f2079409f0901352df",
@@ -5969,6 +6111,35 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T17:06:31.853Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "760762592f5645d6b40e9de4",
+      "title": "Conselho de Segurança recomenda primeira secretária-geral interina da ONU",
+      "summary": "O Conselho de Segurança adotou resolução recomendando Catherine Pollard, da Guiana, como secretária-geral interina da ONU, enquanto prossegue o processo de sucessão de António Guterres.",
+      "repertoryTip": "Use para discutir governança global, representatividade de países em desenvolvimento em organismos internacionais e liderança feminina na ONU.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Relações Internacionais",
+        "Governança Global",
+        "Liderança Feminina"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855227",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T21:06:36.653Z",
+      "relevanceScore": 4
     },
     {
       "id": "d8a54d2503f2b15afe64d5ee",
@@ -12133,6 +12304,15 @@
   ],
   "syncRuns": [
     {
+      "id": 471,
+      "checkedAt": "2026-12-22T21:06:08.227Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 470,
       "checkedAt": "2026-12-22T20:36:13.070Z",
       "sourcesChecked": 33,
@@ -12302,16 +12482,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 451,
-      "checkedAt": "2026-12-22T11:06:10.402Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T20:36:13.070Z"
+  "updatedAt": "2026-12-22T21:06:08.227Z"
 }
