@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "09b99ab853c929fd38d11d95",
+      "title": "Presidente da Câmara é alvo de inquérito no caso Master",
+      "summary": "Hugo Motta afirmou que não teme investigação da Polícia Federal sobre suas relações com Daniel Vorcaro, ex-dono do Banco Master, preso sob acusação de fraudes financeiras e corrupção. A abertura do inquérito foi autorizada pelo ministro André Mendonça, do STF.",
+      "repertoryTip": "Use para discutir ética na política, mecanismos de controle e accountability de agentes públicos em redações sobre corrupção e democracia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Corrupção",
+        "Política Brasileira",
+        "STF",
+        "Controle Externo"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
+      "publishedAt": "2026-12-22T01:10:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T02:36:41.837Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a6563ebc72b3ce6b37df829b",
       "title": "STF levará reforma tributária ao plenário físico após destaque de Dino",
       "summary": "O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a homologação do acordo sobre a cobrança dos tributos criados pela reforma tributária. A análise será reiniciada no plenário físico do STF, em data a ser definida pelo presidente Edson Fachin.",
@@ -533,6 +562,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "eb692270ab7cba65b6e9354b",
+      "title": "Senado Cultural inaugura exposição sobre 200 anos de história do Senado",
+      "summary": "O espaço Senado Cultural - Senador Eunício Oliveira recebeu 1.473 visitantes nos primeiros 10 dias. A exposição 'Senado em Movimento: 200 Anos de História' apresenta a trajetória do Senado Federal desde sua criação, com peças do acervo histórico e recursos tecnológicos interativos.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural e memória institucional democrática, útil em redações sobre história política brasileira e cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Patrimônio Cultural",
+        "Senado Federal",
+        "História do Brasil"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/senado-cultural-recebe-quase-1-5-mil-visitantes-nos-primeiros-10-dias",
+      "publishedAt": "2026-12-21T21:22:10.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T02:36:41.837Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b1b50b1043214ab9ee2251a0",
       "title": "Premiê da Groenlândia diz que temeu ser capturado pelos EUA",
       "summary": "A ação americana contra Nicolás Maduro na Venezuela deixou líderes da Groenlândia em alerta. O governo local já tinha plano de contingência para eventual captura do premiê pelos Estados Unidos.",
@@ -1060,6 +1118,32 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T18:36:55.785Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "3a0bc10c6db84f6591f1daef",
+      "title": "Câmara aprova comissão representativa do Congresso para o recesso",
+      "summary": "A Câmara dos Deputados aprovou a lista de deputados que comporão a comissão representativa do Congresso Nacional durante o recesso parlamentar, de 23 de dezembro de 2026 a 1º de fevereiro de 2027. Prevista na Constituição, a comissão exerce atribuições urgentes que não possam aguardar o retorno das atividades legislativas.",
+      "repertoryTip": "Cite como exemplo do funcionamento do Poder Legislativo e da separação de poderes em redações sobre cidadania e instituições democráticas.",
+      "axis": "historico",
+      "secondaryAxes": [],
+      "topics": [
+        "Congresso Nacional",
+        "Constituição Federal",
+        "Poder Legislativo",
+        "Instituições Democráticas"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331993-camara-aprova-integrantes-da-comissao-representativa-do-congresso-nacional",
+      "publishedAt": "2026-12-21T18:30:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T02:36:41.837Z",
+      "relevanceScore": 3
     },
     {
       "id": "e94523fea00c11dab71b181f",
@@ -2387,6 +2471,35 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T02:06:39.009Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "8df6e7d7a1c821abef3be6ab",
+      "title": "PCC expande atuação para Portugal e Europa com engenharia financeira",
+      "summary": "A produção mundial de cocaína chegou a 4.100 toneladas em 2024, quase quatro vezes mais que há uma década. Com o aperto fiscalizatório nos megaportos do Norte europeu, organizações criminosas fragmentaram remessas e migraram para o sul da Europa.",
+      "repertoryTip": "Cite como exemplo de crime organizado transnacional e desafios à segurança pública e cooperação internacional em redações sobre violência, fronteiras e geopolítica do tráfico.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Crime Organizado",
+        "Tráfico Internacional",
+        "Europa",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/do-narcotrafico-a-engenharia-financeira-como-o-pcc-consolidou-sua-presenca-em-portugal-e-na-europa-299456",
+      "publishedAt": "2026-12-21T11:15:07.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T02:36:41.837Z",
+      "relevanceScore": 5
     },
     {
       "id": "dc25b356053f41255d9282b9",
@@ -6462,6 +6575,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "b7916b5cd5c4b71b3ecd4a5e",
+      "title": "Pesquisa aponta que obras na BR-319 favorecem crime organizado na Amazônia",
+      "summary": "Estudo com participação do Ministério da Defesa evidencia que a recuperação da BR-319 favorece a expansão do crime organizado na Amazônia e recomenda a suspensão das obras e implementação de rede permanente de postos de fiscalização.",
+      "repertoryTip": "Use como repertório sobre tensão entre infraestrutura, preservação ambiental e segurança na Amazônia, citando riscos de desmatamento e crime organizado.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Amazônia",
+        "BR-319",
+        "Crime Organizado",
+        "Desmatamento"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/analises/drones-e-ppps-nao-resolvem-os-problemas-de-seguranca-da-br-319/",
+      "publishedAt": "2026-12-17T20:10:08.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T02:36:41.837Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a26c7a3b7cc78a32035022ab",
       "title": "Medicina da Unicamp atinge nota máxima no Enamed pelo segundo ano consecutivo",
       "summary": "A avaliação nacional verifica a formação oferecida, o desempenho dos estudantes em competências clínicas e habilidades práticas, e o curso de Medicina da Unicamp obteve nota máxima novamente.",
@@ -6571,6 +6713,36 @@
       "relevanceScore": 4
     },
     {
+      "id": "85f1f04b7470e82158c448f6",
+      "title": "Doação privada para ciência ganha terreno no Brasil",
+      "summary": "Falta de incentivo fiscal e desconfiança da academia ainda limitam a filantropia científica no país, segundo reportagem sobre financiamento privado à pesquisa.",
+      "repertoryTip": "Apresente como desafio ao financiamento da ciência brasileira, discutindo papel do Estado, incentivos fiscais e autonomia da pesquisa em redações sobre educação e desenvolvimento.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Ciência e Tecnologia",
+        "Financiamento Público",
+        "Pesquisa Científica",
+        "Filantropia"
+      ],
+      "subjects": [
+        "Física",
+        "Química",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/doacao-privada-para-a-ciencia-ganha-terreno-no-brasil/",
+      "publishedAt": "2026-12-15T12:03:56.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-22T02:36:41.837Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f8fdf22cd80ff04179ca3b10",
       "title": "OPAS lança roteiro regional para fortalecer qualidade do ar e saúde",
       "summary": "A Organização Pan-Americana da Saúde (OPAS/OMS) apresentou um roteiro regional para fortalecer ações em qualidade do ar e saúde, visando reduzir impactos da poluição atmosférica na população.",
@@ -6656,6 +6828,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 434,
+      "checkedAt": "2026-12-22T02:36:14.982Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 433,
       "checkedAt": "2026-12-22T02:06:13.407Z",
@@ -6826,16 +7007,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 414,
-      "checkedAt": "2026-12-21T16:36:19.261Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T02:06:13.407Z"
+  "updatedAt": "2026-12-22T02:36:14.982Z"
 }
