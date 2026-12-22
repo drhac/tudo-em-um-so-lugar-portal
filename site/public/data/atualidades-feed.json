@@ -1,6 +1,178 @@
 {
   "items": [
     {
+      "id": "4c07edec4e8b51116813b2b3",
+      "title": "Cidade na Ucrânia cobre árvore de Natal com capa anti-drone",
+      "summary": "A prefeitura de Zaporizhzhia, no sudeste da Ucrânia, cobriu sua árvore de Natal com uma rede de proteção contra drones. A medida busca impedir que o monumento seja alvejado por ataques russos, que têm focado parte da ofensiva contra a cidade.",
+      "repertoryTip": "Use o exemplo de Zaporizhzhia para ilustrar o impacto do conflito Rússia-Ucrânia na vida civil e urbana, conectando ao debate sobre geopolítica contemporânea e direitos humanos em zonas de guerra.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Zaporizhzhia",
+        "Conflito Armado",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/video-cidade-na-ucrania-cobre-arvore-de-natal-com-capa-anti-drone.ghtml",
+      "publishedAt": "2026-12-22T14:24:10.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T14:36:46.315Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "496bcf7c9c0fafd1ccf2c873",
+      "title": "Nova lei altera tributação de passagens aéreas e de projetos culturais",
+      "summary": "A Lei Complementar 224, de 2025, mantém incentivos fiscais à cultura, ao audiovisual e ao esporte fora da redução de benefícios tributários. A partir de 1º de janeiro de 2027, recursos para projetos culturais ficarão livres de Imposto de Renda e CSLL, com mudanças nas alíquotas de IBS e CBS sobre passagens aéreas.",
+      "repertoryTip": "Cite a Lei Complementar 224/2025 para discutir o papel do Estado no financiamento da cultura e os efeitos da reforma tributária sobre setores estratégicos, como audiovisual e turismo aéreo.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Lei Complementar 224/2025",
+        "Incentivos Fiscais à Cultura",
+        "Reforma Tributária",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+      "publishedAt": "2026-12-22T14:18:49.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T14:36:46.315Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "701b701e33e8e196803de60f",
+      "title": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal acende alerta das autoridades",
+      "summary": "Dados do Ministério da Saúde mostram que, até 12 de novembro, foram 1.009 notificações confirmadas de mpox e uma morte em 2026. Os estados que mais acumulam casos são São Paulo (385), Rio de Janeiro, Ceará e Distrito Federal, reforçando ações de vigilância das autoridades de saúde.",
+      "repertoryTip": "Cite o crescimento de casos de mpox como exemplo de desafio à vigilância epidemiológica e à resposta do SUS a doenças emergentes, vinculando ao direito à saúde e à importância de políticas públicas de prevenção.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mpox",
+        "Saúde Pública",
+        "SUS",
+        "Vigilância Epidemiológica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/mpox-alta-de-casos-no-rio-de-janeiro-sao-paulo-ceara-e-distrito-federal-tem-acendido-alerta-das",
+      "publishedAt": "2026-12-22T14:12:25.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T14:36:46.315Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ac875c2ef331f2ec0e830e84",
+      "title": "Raro mosaico é encontrado em escola de Alexandre, o Grande",
+      "summary": "Arqueólogos descobriram no sítio do Ginásio Real, em Mieza, na Grécia, um dos maiores e mais belos exemplos de arte do mosaico do período clássico. O local é associado à escola onde Alexandre, o Grande, teria estudado na Antiguidade.",
+      "repertoryTip": "Cite a descoberta arqueológica em Mieza como exemplo de patrimônio cultural da Antiguidade Clássica, vinculando ao estudo da educação grega e à preservação do patrimônio histórico mundial.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Arqueologia",
+        "Alexandre, o Grande",
+        "Patrimônio Cultural",
+        "Grécia Antiga"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/raro-mosaico-%C3%A9-encontrado-em-escola-de-alexandre-o-grande/a-80278682?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T13:53:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T14:36:46.315Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "482b32c14173a6829d96bffc",
+      "title": "Projeto restringe propaganda e proíbe crédito para apostas online",
+      "summary": "Projeto em análise na Câmara dos Deputados busca proteger a saúde mental, o consumidor e a economia familiar, restringindo propaganda e proibindo crédito para apostas online. A proposta visa reduzir riscos associados às bets no orçamento das famílias brasileiras.",
+      "repertoryTip": "Apresente a regulação das apostas online como exemplo de proteção ao consumidor e à saúde mental, conectando ao debate sobre endividamento familiar e responsabilidade do Estado na regulação de mercados.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Apostas Online",
+        "Saúde Mental",
+        "Economia Familiar",
+        "Regulação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1312665-projeto-restringe-propaganda-e-proibe-credito-para-apostas-online",
+      "publishedAt": "2026-12-22T13:45:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T14:36:46.315Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3b5967614d8721fcf1c214e4",
+      "title": "IBGE divulga primeiros resultados da PNDS 2023 em evento no Rio de Janeiro",
+      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou os primeiros resultados da Pesquisa Nacional de Demografia e Saúde (PNDS) 2023 na Casa Brasil IBGE, no Rio de Janeiro. O evento reuniu a direção do instituto e especialistas para discutir os dados demográficos e de saúde da população brasileira.",
+      "repertoryTip": "Use os dados da PNDS 2023 como base para discutir demografia brasileira, desigualdades regionais de saúde e a importância de indicadores estatísticos para formulação de políticas públicas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "IBGE",
+        "Demografia",
+        "PNDS 2023",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49165-ibge-divulga-primeiros-resultados-da-pnds-2023-em-evento-no-rio-de-janeiro.html",
+      "publishedAt": "2026-12-22T13:44:03.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T14:36:46.315Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1bfb61b9793b3009d2a5b821",
       "title": "STF suspende julgamento sobre limites de decisões monocráticas",
       "summary": "O ministro André Mendonça pediu vista e suspendeu o julgamento no STF sobre os limites das decisões monocráticas, que permitem juízes decidir individualmente contra decisões anteriores. O julgamento fica parado por até 90 dias a partir de 1º de fevereiro.",
@@ -10370,6 +10542,15 @@
   ],
   "syncRuns": [
     {
+      "id": 458,
+      "checkedAt": "2026-12-22T14:36:13.131Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 457,
       "checkedAt": "2026-12-22T14:06:26.290Z",
       "sourcesChecked": 28,
@@ -10539,16 +10720,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 438,
-      "checkedAt": "2026-12-22T04:36:08.672Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T14:06:26.290Z"
+  "updatedAt": "2026-12-22T14:36:13.131Z"
 }
