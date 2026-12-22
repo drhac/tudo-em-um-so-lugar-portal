@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "e4cf312bedcae933593f8536",
+      "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+      "summary": "O estado de São Paulo distribuiu mais 2.800 frascos da vacina contra o vírus Mpox, sendo 2 mil destinados à capital paulista. As doses são voltadas a grupos prioritários, como pessoas que vivem com HIV/aids e profissionais de laboratórios que manipulam amostras do vírus.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de saúde e vigilância epidemiológica em doenças emergentes, vinculando ao direito à saúde e ao papel do SUS na prevenção de surtos.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Vacinação",
+        "Mpox",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+      "publishedAt": "2026-12-22T11:06:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T11:36:33.423Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5851ffee32ba7e1245cf945f",
       "title": "Brasil entra na mira dos EUA por importação de chips de IA da Nvidia",
       "summary": "O Brasil foi incluído em lista de países que enfrentam restrições dos EUA para importar chips de inteligência artificial de empresas americanas a partir de novembro.",
@@ -83,6 +111,34 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T10:36:32.670Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "62c73917276597b3bd208aea",
+      "title": "Como a Alemanha quer transformar suas Forças Armadas em 2027",
+      "summary": "A Bundeswehr terá orçamento recorde no próximo ano, mas enfrenta incertezas estratégicas sobre em que tipo de armas investir e sobre a capacidade de recrutar milhares de novos soldados.",
+      "repertoryTip": "Utilize como exemplo de rearme e realinhamento geopolítico na Europa pós-Guerra Fria, discutindo soberania nacional, gastos militares e alianças internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Alemanha",
+        "Forças Armadas",
+        "Orçamento Militar"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-a-alemanha-quer-transformar-suas-for%C3%A7as-armadas-em-2027/a-80270694?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T10:15:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T11:36:33.423Z",
+      "relevanceScore": 4
     },
     {
       "id": "d4605cb722a4fb254f54dcab",
@@ -2940,6 +2996,35 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T16:36:59.366Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "253a3c0f31fc64a3768b006a",
+      "title": "Moraes reduz penas de mais 27 condenados por atos golpistas",
+      "summary": "O ministro Alexandre de Moraes, do STF, revisou as penas de mais 27 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes em Brasília. Com isso, já são 134 condenados com penas reduzidas com base na Lei da Dosimetria (Lei 15.402/2024).",
+      "repertoryTip": "Use como repertório sobre Estado Democrático de Direito, separação dos Poderes e consequências jurídicas de atentados às instituições democráticas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Democracia",
+        "8 de Janeiro",
+        "STF",
+        "Direito Penal"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
+      "publishedAt": "2026-12-21T16:04:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T11:36:33.423Z",
+      "relevanceScore": 5
     },
     {
       "id": "2efde5ae4a0ef53b42c1c107",
@@ -8114,6 +8199,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "a200edf5bba7e1baccdc8248",
+      "title": "“Humano” é a palavra do ano de 2026 e reforça a importância das pessoas diante da inteligência artificial",
+      "summary": "Professora da USP destaca a singularidade humana, o valor das emoções e da linguagem, e alerta para a concentração das tecnologias de IA nas mãos de poucas empresas. A escolha da palavra reflete o debate sobre o papel das pessoas frente à inteligência artificial.",
+      "repertoryTip": "Cite como repertório sobre ética tecnológica, impacto da IA no trabalho e na sociedade, e a centralidade do ser humano em redações sobre tecnologia e futuro.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Ética Tecnológica",
+        "Humanidade",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/radio-usp/humano-e-a-palavra-do-ano-de-2026-e-reforca-a-importancia-das-pessoas-diante-da-inteligencia-artificial/",
+      "publishedAt": "2026-12-18T15:46:35.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T11:36:33.423Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f1f128f2d57e1fe210b65834",
       "title": "Lei aumenta pena para tráfico de animais silvestres e crimes ambientais",
       "summary": "A Lei 15.587/2026 endurece penas para tráfico de animais silvestres e outros crimes ambientais, com prisão de dois a cinco anos, podendo chegar a oito em casos graves. Vetos parciais serão analisados pelo Congresso.",
@@ -8902,6 +9016,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "0a2242d884a470aa68673026",
+      "title": "Brasil tem que enfrentar desigualdades estruturais para vencer pobreza, diz relatora",
+      "summary": "Relatora da ONU encerrou visita de nove dias ao Brasil e alertou que mais de 52 milhões de brasileiros são pobres, enquanto 9,8 milhões vivem em extrema pobreza. Ela apontou violência, discriminação e acesso desigual a serviços como fatores que agravam a situação.",
+      "repertoryTip": "Cite em redações sobre desigualdade social, erradicação da pobreza e direitos humanos, trazendo dados da ONU para embasar argumentos sobre justiça social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Desigualdade Social",
+        "Pobreza",
+        "Direitos Humanos",
+        "ONU"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T11:36:33.423Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9de4c2ce56458479cadc70e2",
       "title": "Testes genéticos de risco de doenças são atraentes, mas estatisticamente prematuros",
       "summary": "Índices de risco poligênico somam mutações espalhadas pelo genoma para indicar risco de desenvolver determinada doença, mas ainda não está claro em quais áreas da medicina devem ser utilizados. O desafio estatístico limita sua aplicação clínica atual.",
@@ -9610,6 +9753,15 @@
   ],
   "syncRuns": [
     {
+      "id": 452,
+      "checkedAt": "2026-12-22T11:36:07.011Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 451,
       "checkedAt": "2026-12-22T11:06:10.402Z",
       "sourcesChecked": 32,
@@ -9779,16 +9931,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 432,
-      "checkedAt": "2026-12-22T01:36:11.166Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T11:06:10.402Z"
+  "updatedAt": "2026-12-22T11:36:07.011Z"
 }
