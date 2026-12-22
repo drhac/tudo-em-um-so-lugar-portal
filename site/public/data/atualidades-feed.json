@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "4ac25d87152acbe9fe6ac9eb",
+      "title": "Senado aprova 30 propostas prioritárias, incluindo PECs do fim da escala 6x1 e Segurança Pública",
+      "summary": "O Senado aprovou 30 matérias consideradas prioritárias pelo governo federal em menos de seis meses. Entre as propostas estão três PECs, incluindo as que tratam do fim da jornada 6x1 e da Segurança Pública, além da Política Nacional de Minerais Críticos.",
+      "repertoryTip": "Cite como exemplo de pauta legislativa atual sobre direitos trabalhistas e segurança pública, útil para argumentar sobre regulação do trabalho e papel do Estado na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Legislação Trabalhista",
+        "Segurança Pública",
+        "Reforma Tributária",
+        "Direitos do Trabalho"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprovou-30-propostas-prioritarias-para-o-executivo-diz-lider-do-governo",
+      "publishedAt": "2026-12-22T12:00:06.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T12:06:45.028Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "13321d8aaf1bf2c3632ec6a9",
+      "title": "Dólar opera estável com adiamento da reforma tributária e dados de inflação",
+      "summary": "O dólar opera praticamente estável, cotado a R$ 5,6540, com recuo de 0,05%. O mercado acompanha o adiamento da reforma tributária e indicadores de inflação e emprego nos Estados Unidos.",
+      "repertoryTip": "Use como dado econômico atual para discutir reforma tributária, inflação e impacto da política fiscal na economia brasileira em redações de Geografia e Economia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Economia",
+        "Reforma Tributária",
+        "Inflação",
+        "Câmbio"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T12:06:45.028Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "fcc44ae60703a2c3c4e6281e",
+      "title": "Projeto inclui misoginia na lei contra o racismo e gera debate na Câmara",
+      "summary": "O projeto que inclui a misoginia na lei contra o racismo ainda tramita na Câmara dos Deputados. O debate exige um texto penal preciso e a escuta das mulheres, inclusive das religiosas, segundo análise.",
+      "repertoryTip": "Use como repertório sobre direitos humanos, igualdade de gênero e interseccionalidade entre racismo e misoginia em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Igualdade de Gênero",
+        "Racismo",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/pl-da-misoginia-proteger-as-mulheres-e-a-liberdade-religiosa-nao-sao-direitos-opostos-299506",
+      "publishedAt": "2026-12-22T11:50:50.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T12:06:45.028Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5bc84d6c65975455a34be748",
+      "title": "Militares chineses treinam sem camisa em temperatura negativa na Mongólia",
+      "summary": "Imagens da mídia estatal chinesa mostram fuzileiros navais treinando na neve sem camisa, correndo, rastejando e fazendo flexões em solo coberto de neve com temperaturas abaixo de zero.",
+      "repertoryTip": "Cite como exemplo de geopolítica e projeção de potência militar chinesa, útil para redações sobre relações internacionais e disputa global por influência.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "China",
+        "Forças Armadas",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/video-militares-chineses-treinam-sem-camisa-em-temperatura-negativa-na-mongolia.ghtml",
+      "publishedAt": "2026-12-22T11:38:50.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T12:06:45.028Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "e4cf312bedcae933593f8536",
       "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
       "summary": "O estado de São Paulo distribuiu mais 2.800 frascos da vacina contra o vírus Mpox, sendo 2 mil destinados à capital paulista. As doses são voltadas a grupos prioritários, como pessoas que vivem com HIV/aids e profissionais de laboratórios que manipulam amostras do vírus.",
@@ -26,6 +139,35 @@
       "publishedAt": "2026-12-22T11:06:00.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T11:36:33.423Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5464cffc9923c0180dd44b98",
+      "title": "Prefeitura do Rio lança plano municipal de segurança pública para dez anos",
+      "summary": "A prefeitura do Rio apresentou plano municipal de segurança pública com diretrizes para os próximos dez anos. O plano prevê ações integradas, uso de tecnologia e inteligência, policiamento preventivo e políticas sociais de prevenção à violência.",
+      "repertoryTip": "Aplique em redações sobre segurança pública, políticas de prevenção à violência e atuação municipal complementar às forças estaduais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Política Pública",
+        "Prevenção à Violência",
+        "Gestão Municipal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-lanca-plano-municipal-de-seguranca-publica",
+      "publishedAt": "2026-12-22T11:02:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T12:06:45.028Z",
       "relevanceScore": 4
     },
     {
@@ -8114,6 +8256,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "966ce61c0f644347bd4a9f56",
+      "title": "Lideranças femininas conquistam espaço na extrema direita brasileira",
+      "summary": "Livro publicado pela Editora Elefante reúne pesquisas sobre a participação feminina na extrema direita no Brasil. A obra analisa relações entre conservadorismo, religião e hierarquias de gênero.",
+      "repertoryTip": "Use como repertório sobre participação política feminina, conservadorismo e dinâmicas de gênero na política contemporânea brasileira.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Extrema Direita",
+        "Participação Política Feminina",
+        "Conservadorismo",
+        "Gênero"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/radio-usp/liderancas-femininas-conquistam-espaco-na-extrema-direita-brasileira/",
+      "publishedAt": "2026-12-18T16:06:15.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T12:06:45.028Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ee6e8eddf3f34d55b5d53cce",
       "title": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
       "summary": "O ministro Alexandre de Moraes, do STF, revisou as penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. A análise priorizou condenados presos e aqueles com as menores penas.",
@@ -9753,6 +9923,15 @@
   ],
   "syncRuns": [
     {
+      "id": 453,
+      "checkedAt": "2026-12-22T12:06:20.354Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 452,
       "checkedAt": "2026-12-22T11:36:07.011Z",
       "sourcesChecked": 28,
@@ -9922,16 +10101,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 433,
-      "checkedAt": "2026-12-22T02:06:13.407Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T11:36:07.011Z"
+  "updatedAt": "2026-12-22T12:06:20.354Z"
 }
