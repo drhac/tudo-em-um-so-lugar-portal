@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "3430c210cf1521db10c0e671",
+      "title": "Cientistas acham pistas sobre anfíbios que sumiram de floresta em SP há 50 anos",
+      "summary": "Pesquisadores acreditam ter solucionado o mistério do desaparecimento de anfíbios na Mata Atlântica nos anos 1970 e 1980, apontando o fungo Batrachochytrium dendrobatidis como principal suspeito.",
+      "repertoryTip": "Cite em redações sobre biodiversidade, Mata Atlântica e impacto de espécies invasoras ou patógenos em ecossistemas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "educacao"
+      ],
+      "topics": [
+        "Mata Atlântica",
+        "Biodiversidade",
+        "Anfíbios",
+        "Fungo"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/investigacao-fungo-pode-ter-matado-anfibios-da-mata-atlantica-nos-anos-1970-e-1980/",
+      "publishedAt": "2026-12-22T08:06:21.848Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T08:06:39.678Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "63307a044e9e9b90b938de74",
+      "title": "Brasil entra na mira dos EUA por importação de chips de IA da Nvidia",
+      "summary": "O Brasil e outros quatro países asiáticos agora precisam de licença do governo americano para comprar semicondutores avançados, segundo a BBC News Brasil.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica tecnológica e dependência de insumos estratégicos em redações sobre soberania tecnológica ou disputa EUA-China.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Tecnologia",
+        "Semicondutores",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/crpdw6p74zlyo",
+      "publishedAt": "2026-12-22T08:02:58.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T08:06:39.678Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "16180143f8fda1c7c0f3f3e6",
+      "title": "China adverte EUA sobre laços com América Latina após revogação de vistos",
+      "summary": "A China alertou os Estados Unidos contra a interrupção da cooperação com países latino-americanos, após Washington revogar vistos de nove latino-americanos por ligações com o Partido Comunista.",
+      "repertoryTip": "Use como repertório de disputa de influência na América Latina e tensões diplomáticas entre potências globais em redações de geopolítica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "China",
+        "Estados Unidos",
+        "América Latina",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/china-adverte-os-eua-para-que-parem-de-prejudicar-seus-lacos-com-a-america-latina.ghtml",
+      "publishedAt": "2026-12-22T07:56:05.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T08:06:39.678Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1f6d1a10a1bdfcfbf29e4407",
       "title": "Universidades federais pagam R$ 35,8 milhões por serviço do Google que era gratuito",
       "summary": "O que começou como armazenamento ilimitado de graça agora custa R$ 35,8 milhões e afeta 94% das universidades federais brasileiras, segundo reportagem da Agência Pública.",
@@ -1309,6 +1396,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "e61257b652221a6f1fe27507",
+      "title": "Inscrições abertas até fevereiro para 34 cursos de especialização na UEL",
+      "summary": "A Universidade Estadual de Londrina abriu inscrições para 34 cursos de especialização, com aulas começando em 15 de março de 2027, pelo site da Proppg.",
+      "repertoryTip": "Use como exemplo de expansão da educação superior e formação continuada no Brasil em redações sobre educação e desenvolvimento.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Superior",
+        "UEL",
+        "Especialização",
+        "Pós-Graduação"
+      ],
+      "subjects": [
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/ensino/2026/12/21/inscricoes-abertas-fevereiro-34-cursos-de-especializacao/",
+      "publishedAt": "2026-12-21T19:28:49.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T08:06:39.678Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "97c83b899b8c4013d85f9d08",
       "title": "Câmara aprova exigência de educador físico em academias",
       "summary": "A Câmara dos Deputados aprovou projeto de lei que obriga academias a manter, no mínimo, um profissional de educação física habilitado em cada unidade durante todo o período de funcionamento. O texto segue agora para análise do Senado antes de entrar em vigor.",
@@ -1984,6 +2098,35 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T17:37:05.946Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "15913f784c627bf1ebb40a2c",
+      "title": "Mesa Diretora da Câmara passará a fazer redação final dos projetos",
+      "summary": "O Plenário aprovou o Projeto de Resolução 63/26, que centraliza na Mesa Diretora da Câmara a elaboração dos textos definitivos das propostas, tirando essa tarefa da CCJ e comissões especiais.",
+      "repertoryTip": "Cite como exemplo de mudança no processo legislativo brasileiro e concentração de poder no Parlamento em redações sobre democracia e instituições.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Câmara dos Deputados",
+        "Legislação",
+        "Processo Legislativo",
+        "Instituições"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331900-mesa-diretora-da-camara-passara-a-fazer-a-redacao-final-dos-projetos",
+      "publishedAt": "2026-12-21T16:58:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T08:06:39.678Z",
+      "relevanceScore": 4
     },
     {
       "id": "6e7170c8fbc0e9d5fd90389d",
@@ -7955,6 +8098,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "535fa6d0d5217688d459e2d5",
+      "title": "O encolhimento do G20 e o significado da Declaração de Doral sem o Brasil",
+      "summary": "A agenda do G20 sob comando de Trump foi enxuta e deixou de fora questões como mudanças climáticas, transição energética justa e a Aliança Global contra a Fome, sem o endosso do Brasil.",
+      "repertoryTip": "Use como exemplo de retrocesso na governança global e exclusão de pautas sociais e ambientais em redações sobre fome, clima e multilateralismo.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Fome",
+        "Mudanças Climáticas",
+        "Governança Global"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-encolhimento-do-g20-e-o-significado-da-declaracao-de-doral-sem-o-endosso-do-brasil-299340",
+      "publishedAt": "2026-12-17T11:57:39.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T08:06:39.678Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8795ecdd8ffc128d74a381c9",
       "title": "MEC reduz vagas e suspende contratos do Fies e Prouni em cursos de Medicina com nota baixa no Enamed",
       "summary": "O Ministério da Educação instaurou processos de supervisão contra cursos de graduação em Medicina que obtiveram conceito 1 no Enamed 2026, determinando redução de vagas e suspensão de novos contratos do Fies e do Prouni.",
@@ -8435,6 +8607,15 @@
   ],
   "syncRuns": [
     {
+      "id": 445,
+      "checkedAt": "2026-12-22T08:06:19.386Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 444,
       "checkedAt": "2026-12-22T07:36:11.343Z",
       "sourcesChecked": 28,
@@ -8604,16 +8785,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 425,
-      "checkedAt": "2026-12-21T22:06:16.432Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T07:36:11.343Z"
+  "updatedAt": "2026-12-22T08:06:19.386Z"
 }
