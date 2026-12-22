@@ -24,7 +24,7 @@ const CLOUDFLARE_API_TOKEN = (process.env.CLOUDFLARE_API_TOKEN || "").trim();
 const AI_API_KEY = (process.env.AI_API_KEY || "").trim();
 const AI_BASE_URL = (process.env.AI_BASE_URL || "https://integrate.api.nvidia.com/v1").replace(/\/+$/, "");
 const AI_MODEL = (process.env.AI_MODEL || "nvidia/nemotron-3.5-super-vl-120b-a12b").trim();
-const LIVE_NEWS_API = (process.env.LIVE_NEWS_API || "https://tudo-em-um-so-lugar.pages.dev/api/public/news?limit=200").trim();
+const LIVE_NEWS_API = (process.env.LIVE_NEWS_API || "https://tudo-em-um-so-lugar.pages.dev/api/public/news?limit=3500").trim();
 const BOOTSTRAP = String(process.env.NEWS_BOOTSTRAP || "false").toLowerCase() === "true";
 const FORCE_RUN = String(process.env.NEWS_FORCE || "false").toLowerCase() === "true";
 
@@ -886,7 +886,7 @@ async function main() {
   const schemaCheck = await ensureD1NewsSchema();
   if (schemaCheck.ok) {
     d1Available = true;
-    const existingRes = await d1Query(`SELECT url_hash FROM curated_news ORDER BY published_at DESC LIMIT 400`);
+    const existingRes = await d1Query(`SELECT url_hash FROM curated_news ORDER BY published_at DESC LIMIT 3500`);
     if (existingRes.ok) {
       for (const row of existingRes.results) {
         if (row?.url_hash) existingIds.add(String(row.url_hash));
@@ -972,10 +972,10 @@ async function main() {
       [checkedAt, okFeeds.length, candidates.length, itemsAdded, status, errorNote],
     );
 
-    // Keep D1 lean: retain newest 300 curated official articles
+    // Keep D1 lean: retain newest 3500 curated official articles (last ~90 days)
     await d1Query(
       `DELETE FROM curated_news WHERE url_hash NOT IN (
-        SELECT url_hash FROM curated_news ORDER BY published_at DESC LIMIT 300
+        SELECT url_hash FROM curated_news ORDER BY published_at DESC LIMIT 3500
       )`,
     );
 
@@ -997,9 +997,14 @@ async function main() {
       }
     }
 
+    const cutoff90dMs = Date.now() - 90 * 24 * 60 * 60 * 1000;
     const mergedItems = Array.from(mergedMap.values())
+      .filter((it) => {
+        const ts = Date.parse(it?.publishedAt || "");
+        return !Number.isFinite(ts) || ts >= cutoff90dMs;
+      })
       .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
-      .slice(0, 220);
+      .slice(0, 3500);
 
     const nextRun = {
       id: (staticFeed.syncRuns[0]?.id || 0) + 1,

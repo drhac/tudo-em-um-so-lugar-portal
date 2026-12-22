@@ -38,6 +38,7 @@ import {
 import { openOmegaTutor } from "@/lib/omega-tutor-store";
 
 type PeriodFilter = "todas" | "hoje" | "7d" | "30d";
+const PAGE_SIZE = 24;
 
 const AXIS_ICONS: Record<RepertoryAxisId, typeof GraduationCap> = {
   educacao: GraduationCap,
@@ -114,6 +115,11 @@ export function AtualidadesView(): ReactNode {
   const [activeDate, setActiveDate] = useState<string>("");
   const [activeSource, setActiveSource] = useState<string>("");
   const [searchQuery, setSearchQuery] = useState<string>("");
+  const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [activeAxis, activeTopic, activePeriod, activeDate, activeSource, searchQuery]);
 
   const loadNews = useCallback(async (isManualRefresh = false) => {
     if (isManualRefresh) setRefreshing(true);
@@ -121,7 +127,7 @@ export function AtualidadesView(): ReactNode {
     setErrorMsg(null);
 
     try {
-      const res = await fetch("/api/public/news?limit=220", {
+      const res = await fetch("/api/public/news?limit=3500", {
         cache: isManualRefresh ? "no-store" : "default",
       });
       if (!res.ok) {
@@ -248,16 +254,21 @@ export function AtualidadesView(): ReactNode {
     });
   }, [payload, activeAxis, activeTopic, activeSource, activeDate, activePeriod, searchQuery]);
 
+  const visibleItems = useMemo(
+    () => filteredItems.slice(0, visibleCount),
+    [filteredItems, visibleCount],
+  );
+
   const groupedByDate = useMemo(() => {
     const map = new Map<string, CuratedNewsItem[]>();
-    for (const item of filteredItems) {
+    for (const item of visibleItems) {
       const key = item.publishedDate || "Recentes";
       const list = map.get(key);
       if (list) list.push(item);
       else map.set(key, [item]);
     }
     return Array.from(map.entries()).sort((a, b) => b[0].localeCompare(a[0]));
-  }, [filteredItems]);
+  }, [visibleItems]);
 
   const hasActiveFilters =
     activeAxis !== "todos" ||
@@ -648,7 +659,8 @@ export function AtualidadesView(): ReactNode {
           <div className="space-y-8">
             <div className="flex items-center justify-between text-xs text-text-muted">
               <span>
-                Exibindo <strong className="text-text">{filteredItems.length}</strong>{" "}
+                Exibindo <strong className="text-text">{visibleItems.length}</strong> de{" "}
+                <strong className="text-text">{filteredItems.length}</strong>{" "}
                 {filteredItems.length === 1 ? "notícia oficial verificada" : "notícias oficiais verificadas"}
               </span>
               <span>Ordenadas da mais recente para a mais antiga</span>
@@ -802,6 +814,22 @@ export function AtualidadesView(): ReactNode {
                 </div>
               </div>
             ))}
+
+            {visibleCount < filteredItems.length ? (
+              <div className="flex flex-col items-center gap-2 pt-2">
+                <button
+                  type="button"
+                  data-testid="load-more-news"
+                  onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
+                  className="inline-flex h-11 items-center gap-2 rounded-2xl border border-outros/55 bg-outros/14 px-6 text-xs font-semibold text-text transition-colors hover:border-outros hover:bg-outros/22"
+                >
+                  Carregar mais notícias (+{Math.min(PAGE_SIZE, filteredItems.length - visibleCount)})
+                </button>
+                <span className="text-[11px] text-text-muted">
+                  Restam {filteredItems.length - visibleCount} notícias neste filtro
+                </span>
+              </div>
+            ) : null}
           </div>
         )}
       </section>

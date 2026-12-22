@@ -62,7 +62,7 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
   const dateParam = (url.searchParams.get("date") || "").trim();
   const qParam = normalizeSearch(url.searchParams.get("q") || "");
   const rawLimit = Number(url.searchParams.get("limit") || 60);
-  const limit = Number.isFinite(rawLimit) ? Math.min(220, Math.max(1, Math.floor(rawLimit))) : 60;
+  const limit = Number.isFinite(rawLimit) ? Math.min(3500, Math.max(1, Math.floor(rawLimit))) : 60;
 
   let allItems: NormalizedNewsItem[] = [];
   let syncRuns: NormalizedSyncRun[] = [];
@@ -78,7 +78,7 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
                 published_at, published_date, curated_at, relevance_score
          FROM curated_news
          ORDER BY published_at DESC
-         LIMIT 250`,
+         LIMIT 3500`,
       ).all<CuratedNewsRow>();
 
       const runsRes = await context.env.ADMIN_DB.prepare(
@@ -163,7 +163,7 @@ export async function onRequestGet(context: PagesEventContext<AdminEnv>): Promis
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt-BR"))
     .map(([name, count]) => ({ name, count }));
 
-  const availableDates = Array.from(datesSet).sort((a, b) => b.localeCompare(a)).slice(0, 30);
+  const availableDates = Array.from(datesSet).sort((a, b) => b.localeCompare(a)).slice(0, 90);
 
   // Apply active filters
   const now = new Date();

@@ -540,7 +540,7 @@ export async function onRequest(context: PagesEventContext<AdminEnv>): Promise<R
             `SELECT url_hash, title, summary, repertory_tip, axis, secondary_axes_json,
                     topics_json, subjects_json, source_name, source_domain, source_url,
                     published_at, published_date, curated_at, relevance_score
-             FROM curated_news ORDER BY published_at DESC LIMIT 250`,
+             FROM curated_news ORDER BY published_at DESC LIMIT 3500`,
           ).all<CuratedNewsRow>(),
           env.ADMIN_DB.prepare(
             `SELECT id, checked_at, sources_checked, candidates_found, items_added, status, error_note

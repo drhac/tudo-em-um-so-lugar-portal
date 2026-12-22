@@ -249,9 +249,14 @@ async function main() {
         for (const it of currNewsFeed.items || []) {
           if (it?.id && !mergedMap.has(it.id)) mergedMap.set(it.id, it);
         }
+        const cutoff90dMs = Date.now() - 90 * 24 * 60 * 60 * 1000;
         const mergedItems = Array.from(mergedMap.values())
+          .filter((it) => {
+            const ts = Date.parse(it?.publishedAt || "");
+            return !Number.isFinite(ts) || ts >= cutoff90dMs;
+          })
           .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
-          .slice(0, 220);
+          .slice(0, 3500);
 
         const runSeen = new Set();
         const mergedRuns = [...(currNewsFeed.syncRuns || []), ...(latestNews.syncRuns || [])]
