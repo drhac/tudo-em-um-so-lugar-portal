@@ -1,6 +1,149 @@
 {
   "items": [
     {
+      "id": "b9260f0c08aa5e894a5c3234",
+      "title": "Senador cobra apuração de conflitos de interesse no futebol brasileiro",
+      "summary": "O senador Eduardo Girão (Novo-CE) pediu apuração de possíveis conflitos de interesse envolvendo a fiscalização financeira dos clubes de futebol e a atuação de fundos de investimento. O pronunciamento ocorreu no Plenário do Senado em 22 de dezembro.",
+      "repertoryTip": "Use como repertório sobre transparência na gestão pública e privada, regulação de setores econômicos e combate à corrupção em esferas institucionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Conflito de Interesse",
+        "Futebol Brasileiro",
+        "Fundos de Investimento",
+        "Fiscalização"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/22/girao-cobra-apuracao-de-conflitos-de-interesse-no-futebol-brasileiro",
+      "publishedAt": "2026-12-22T15:32:28.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T15:36:30.422Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "aa16c96dbf7d29c9cbaae6c0",
+      "title": "Projeto cria direitos para cuidador de pessoa com deficiência",
+      "summary": "Projeto de lei em análise na Câmara dos Deputados propõe a criação de direitos específicos para cuidadores de pessoas com deficiência. O texto ainda está em tramitação legislativa.",
+      "repertoryTip": "Aplique em redações sobre inclusão social, direitos humanos, políticas de cuidado e valorização do trabalho de cuidadores no contexto do SUS e da assistência social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Direitos da Pessoa com Deficiência",
+        "Cuidadores",
+        "Inclusão",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1309622-projeto-cria-direitos-para-cuidador-de-pessoa-com-deficiencia",
+      "publishedAt": "2026-12-22T15:30:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T15:36:30.422Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2837f244c540c35f7d40653b",
+      "title": "Inmet prevê chuva intensa no Sul e seca no Nordeste na semana de Natal",
+      "summary": "O Instituto Nacional de Meteorologia (Inmet) informa que o Sul, Norte e partes do Centro-Oeste e Sudeste terão grande volume de chuva até 28 de dezembro, com destaque para o sudeste gaúcho. Já o Nordeste e grande parte do Centro-Oeste devem enfrentar calor e poucas chuvas.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e desigualdade regional na distribuição de chuvas, vinculando à discussão sobre mudanças climáticas e vulnerabilidade socioambiental no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Inmet",
+        "Chuvas",
+        "Seca"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
+      "publishedAt": "2026-12-22T15:19:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T15:36:30.422Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d62e97d7bef3d582fe6d1548",
+      "title": "PF investiga elos entre Flávio Bolsonaro e Willer Tomaz em operação sobre lavagem de dinheiro",
+      "summary": "A Polícia Federal deflagrou operação investigando lavagem de dinheiro envolvendo o senador Flávio Bolsonaro e o advogado Willer Tomaz. O senador afirma ter amizade legítima e desconhecer que aeronave usada por sua família pertencia também ao banqueiro Daniel Vorcaro.",
+      "repertoryTip": "Cite em discussões sobre ética na política, combate à corrupção, lavagem de dinheiro e papel das instituições de controle no Estado Democrático de Direito.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Lavagem de Dinheiro",
+        "Política Brasileira",
+        "Polícia Federal",
+        "Corrupção"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o",
+      "publishedAt": "2026-12-22T15:12:21.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T15:36:30.422Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3b3de2991331b243ad14b724",
+      "title": "Rússia intensifica sabotagem na Europa, diz DW Brasil",
+      "summary": "Serviços de inteligência da Rússia estariam recorrendo cada vez mais à sabotagem na Europa, segundo especialistas. O Kremlin nega as acusações, mas analistas apontam objetivo estratégico por trás das ações.",
+      "repertoryTip": "Utilize como exemplo de geopolítica contemporânea, guerra híbrida, tensões entre Rússia e OTAN e instabilidade na segurança europeia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Rússia",
+        "Europa",
+        "Segurança Internacional",
+        "Guerra Híbrida"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/a-escalada-da-guerra-de-sabotagem-da-r%C3%BAssia-na-europa/a-80277854?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T15:12:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T15:36:30.422Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "066bcd98981baef962fe4ee8",
       "title": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
       "summary": "O ministro Alexandre de Moraes, do STF, revisou para baixo as penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes em Brasília. Com a decisão, já são 220 condenados que tiveram as penas reduzidas por Moraes.",
@@ -10654,6 +10797,15 @@
   ],
   "syncRuns": [
     {
+      "id": 460,
+      "checkedAt": "2026-12-22T15:36:07.633Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 459,
       "checkedAt": "2026-12-22T15:06:17.199Z",
       "sourcesChecked": 33,
@@ -10823,16 +10975,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 440,
-      "checkedAt": "2026-12-22T05:36:13.445Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T15:06:17.199Z"
+  "updatedAt": "2026-12-22T15:36:07.633Z"
 }
