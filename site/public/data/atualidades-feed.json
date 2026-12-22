@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "33c2e167f1a3cdc7b9c8e0b7",
+      "title": "Canadá pede população guarde dinheiro em espécie por risco de ciberataque com IA",
+      "summary": "O Canadá orientou cidadãos a se prepararem para emergências, incluindo um grande ciberataque viabilizado por inteligência artificial, recomendando reserva de dinheiro em espécie.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade de infraestruturas críticas à IA e à cibersegurança, discutindo riscos tecnológicos e resiliência estatal em redações de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Cibersegurança",
+        "Inteligência Artificial",
+        "Canadá",
+        "Emergências"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cr5yyjlj5d0po",
+      "publishedAt": "2026-12-22T17:27:27.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T17:36:40.157Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2be4204b59588032462c4a35",
       "title": "Comissão aprova assistência multidisciplinar a idosos em situação de vulnerabilidade em processos judiciais",
       "summary": "A comissão da Câmara dos Deputados aprovou proposta que garante assistência multidisciplinar a idosos em situação de vulnerabilidade em processos judiciais. O texto segue em análise na Casa.",
@@ -55,6 +84,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T17:06:31.853Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "c6ec73fd73f5e8c707e36a0c",
+      "title": "Senado Cultural recebe quase 1,5 mil visitantes com exposição dos 200 anos do Senado",
+      "summary": "O espaço Senado Cultural - Senador Eunício Oliveira recebeu 1.473 visitantes em 10 dias, com exposição sobre a trajetória do Senado desde sua criação.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural e educação patrimonial, conectando história institucional brasileira à cidadania e à memória democrática.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Senado Federal",
+        "História do Brasil",
+        "Memória Democrática"
+      ],
+      "subjects": [
+        "História",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-alcanca-quase-1-5-mil-visitantes-em-10-dias-de-inauguracao",
+      "publishedAt": "2026-12-22T16:34:06.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T17:36:40.157Z",
+      "relevanceScore": 3
     },
     {
       "id": "c31db88509d4eef1022baae2",
@@ -794,6 +852,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T14:06:55.976Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "78777193a88ef49c49cfa902",
+      "title": "Sessenta deputados se despedem da Câmara em discursos no Plenário",
+      "summary": "Sessenta deputados fizeram discursos de despedida no Plenário; ao todo, 202 deputados da atual legislatura não retornam no próximo período.",
+      "repertoryTip": "Use para discutir renovação política, representatividade e dinâmica legislativa no Brasil, relevante para Redação e Sociologia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Renovação Política",
+        "Câmara dos Deputados",
+        "Representatividade",
+        "Legislatura"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331737-sessenta-deputados-se-despedem-da-camara-em-discursos-no-plenario",
+      "publishedAt": "2026-12-22T13:02:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T17:36:40.157Z",
+      "relevanceScore": 3
     },
     {
       "id": "907fc4ed02accd847839a8f2",
@@ -10428,6 +10515,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "0a3d2b19e3a370d55ec3b722",
+      "title": "ONU debate deepfakes e dificuldade de provar a verdade com IA",
+      "summary": "Especialistas da ONU discutiram como a inteligência artificial está se tornando mais sofisticada, dificultando a comprovação do que é real em eventos públicos.",
+      "repertoryTip": "Use para abordar pós-verdade, desinformação e desafios éticos da IA na formação de opinião pública, útil em Redação e Sociologia.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Deepfakes",
+        "Inteligência Artificial",
+        "Desinformação",
+        "ONU"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T17:36:40.157Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9de4c2ce56458479cadc70e2",
       "title": "Testes genéticos de risco de doenças são atraentes, mas estatisticamente prematuros",
       "summary": "Índices de risco poligênico somam mutações espalhadas pelo genoma para indicar risco de desenvolver determinada doença, mas ainda não está claro em quais áreas da medicina devem ser utilizados. O desafio estatístico limita sua aplicação clínica atual.",
@@ -11165,6 +11281,15 @@
   ],
   "syncRuns": [
     {
+      "id": 464,
+      "checkedAt": "2026-12-22T17:36:13.712Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 463,
       "checkedAt": "2026-12-22T17:06:11.123Z",
       "sourcesChecked": 33,
@@ -11334,16 +11459,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 444,
-      "checkedAt": "2026-12-22T07:36:11.343Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T17:06:11.123Z"
+  "updatedAt": "2026-12-22T17:36:13.712Z"
 }
