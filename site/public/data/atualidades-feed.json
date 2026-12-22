@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "d88eddca62fae0bf19d886d3",
+      "title": "Reformas em casas de Kim Jong-un revelam aspectos do regime da Coreia do Norte",
+      "summary": "Reparos nas residências do líder norte-coreano começaram cerca de três meses após a morte do aiatolá Ali Khamenei em bombardeio em Teerã.",
+      "repertoryTip": "Cite em redações sobre geopolítica, autoritarismo, Coreia do Norte e relações internacionais no contexto asiático.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Coreia do Norte",
+        "Geopolítica",
+        "Regime Autoritário"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o",
+      "publishedAt": "2026-12-22T08:21:44.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T08:36:39.130Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3430c210cf1521db10c0e671",
       "title": "Cientistas acham pistas sobre anfíbios que sumiram de floresta em SP há 50 anos",
       "summary": "Pesquisadores acreditam ter solucionado o mistério do desaparecimento de anfíbios na Mata Atlântica nos anos 1970 e 1980, apontando o fungo Batrachochytrium dendrobatidis como principal suspeito.",
@@ -224,6 +251,32 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T01:06:54.596Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "3f50dcb896c148463a4a640c",
+      "title": "Passaporte do MetrôRio para réveillon é vendido exclusivamente online",
+      "summary": "Venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027 em Copacabana será exclusivamente pelo aplicativo ou site oficial, encerrando às 18h do dia 31 ou antes.",
+      "repertoryTip": "Cite como exemplo de digitalização de serviços públicos urbanos e mobilidade em grandes cidades em redações sobre tecnologia e urbanização.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Mobilidade Urbana",
+        "Transformação Digital",
+        "Rio de Janeiro"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
+      "publishedAt": "2026-12-22T00:26:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T08:36:39.130Z",
+      "relevanceScore": 3
     },
     {
       "id": "efe63f199ac4d209e10a2f92",
@@ -2040,6 +2093,33 @@
       "publishedAt": "2026-12-21T17:23:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T05:36:38.435Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6fb31b9215ba92aa8cbc6e53",
+      "title": "Britânico é condenado à prisão perpétua por dopar esposa e permitir estupros",
+      "summary": "Philip Young, ex-vereador britânico, confessou ter dopado a ex-esposa durante anos para que outros homens a estuprassem. Foi condenado à prisão perpétua pelo juiz Pushpinder Saini, de Winchester, nesta segunda-feira (21).",
+      "repertoryTip": "Cite como exemplo de violação de direitos humanos e violência de gênero em redações sobre proteção à mulher, justiça e cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência de Gênero",
+        "Direitos Humanos",
+        "Justiça Criminal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Direito"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/britanico-e-condenado-a-prisao-perpetua-por-dopar-esposa-e-permitir-que-outros-a-estuprassem.ghtml",
+      "publishedAt": "2026-12-21T17:17:05.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T08:36:39.130Z",
       "relevanceScore": 4
     },
     {
@@ -4244,6 +4324,31 @@
       "publishedDate": "2026-12-20",
       "curatedAt": "2026-12-22T07:36:35.717Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "5c54e029baec7493b998cecc",
+      "title": "Vendas de Natal na Alemanha ficam abaixo das expectativas",
+      "summary": "Pesquisa mostra que 71% dos varejistas alemães estão insatisfeitos com o volume de vendas de Natal, desempenho abaixo das expectativas; apenas 13% avaliam positivamente.",
+      "repertoryTip": "Use como exemplo de economia global, consumo e crise econômica em redações sobre desenvolvimento econômico e comércio internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [],
+      "topics": [
+        "Economia Global",
+        "Consumo",
+        "Alemanha"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/vendas-de-natal-na-alemanha-ficam-abaixo-das-expectativas/a-80268188?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-20T15:47:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-22T08:36:39.130Z",
+      "relevanceScore": 3
     },
     {
       "id": "94f0e44ab27e525508b24e5c",
@@ -7533,6 +7638,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "e107ba9ca163bea0c04544e5",
+      "title": "Pesquisa desenvolve estratégias para prevenir violência física infantil",
+      "summary": "Iniciativa contemplada com Bolsa de Produtividade CNPq desenvolve estratégias para prevenir violência física infantil, com previsão de desenvolvimento até 2030.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de proteção à infância, direitos da criança e investimento em ciência no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "saude"
+      ],
+      "topics": [
+        "Violência Infantil",
+        "Políticas Públicas",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/18/projeto-validar-materiais-identificacao-e-a-prevencao-de-agressoes-fisicas-contra-criancas/",
+      "publishedAt": "2026-12-18T13:47:58.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T08:36:39.130Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0da077dbc5ddb1b2557078cb",
       "title": "Sisu 2027: inscrições começam em 19 de janeiro",
       "summary": "As inscrições no Sistema de Seleção Unificada (Sisu) de 2027 começam no dia 19 de janeiro e vão até 23 de janeiro. O programa seleciona estudantes para instituições públicas de ensino superior pelo desempenho no ENEM.",
@@ -7644,6 +7777,33 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-22T07:36:35.717Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "19acb837009de415da2e6380",
+      "title": "ONU pede efetivação de direitos de pessoas com deficiência na Índia",
+      "summary": "Relatora especial da ONU recomenda dados confiáveis, autonomia, emprego em áreas como IA e foco em mulheres e meninas com deficiência na Índia.",
+      "repertoryTip": "Use como exemplo internacional de inclusão social, acessibilidade e direitos humanos em redações sobre diversidade e cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Inclusão",
+        "Pessoas com Deficiência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T08:36:39.130Z",
+      "relevanceScore": 3
     },
     {
       "id": "4f36bbaedf601110b8b370b1",
@@ -8409,6 +8569,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "976cfc6e0a28e6b2b5808770",
+      "title": "Jornalismo da Unicamp vence Prêmio Feac 2026 com reportagem sobre aborto legal",
+      "summary": "Reportagem do jornalismo da Unicamp aborda o aborto legal e vítimas de violência sexual, recebendo o Prêmio Feac 2026.",
+      "repertoryTip": "Cite em redações sobre saúde reprodutiva, direitos das mulheres, SUS e cobertura jornalística de temas polêmicos de saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Direitos da Mulher",
+        "Jornalismo"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/11/jornalismo-da-unicamp-ganha-premio-feac-2026/",
+      "publishedAt": "2026-12-11T18:40:53.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-22T08:36:39.130Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b40a3b7e4e7a453fb1bdc3f8",
       "title": "FAPESP divulga caminho para quimioterapia menos agressiva",
       "summary": "O boletim Notícias FAPESP anunciou pesquisas que apontam caminhos para uma quimioterapia menos agressiva, buscando reduzir efeitos colaterais do tratamento oncológico.",
@@ -8607,6 +8795,15 @@
   ],
   "syncRuns": [
     {
+      "id": 446,
+      "checkedAt": "2026-12-22T08:36:11.217Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 445,
       "checkedAt": "2026-12-22T08:06:19.386Z",
       "sourcesChecked": 33,
@@ -8776,16 +8973,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 426,
-      "checkedAt": "2026-12-21T22:36:06.362Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T08:06:19.386Z"
+  "updatedAt": "2026-12-22T08:36:11.217Z"
 }
