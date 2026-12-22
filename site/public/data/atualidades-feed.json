@@ -393,6 +393,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "aa82a68029375f8210c80da5",
+      "title": "Senado aprova Política Nacional Mais Cultura nas Escolas",
+      "summary": "O Plenário do Senado aprovou projeto de lei que cria a Política Nacional Mais Cultura nas Escolas, fortalecendo escolas públicas de educação básica como espaços de democratização do acesso à cultura e integrando atividades artísticas ao currículo na perspectiva da educação integral.",
+      "repertoryTip": "Use como argumento sobre educação integral, democratização cultural e o papel da escola na formação cidadã na redação do ENEM e vestibulares.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Educação Integral",
+        "Cultura nas Escolas",
+        "Política Pública",
+        "Democratização do Acesso"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/projeto-que-cria-politica-nacional-mais-cultura-nas-escolas-vai-a-sancao",
+      "publishedAt": "2026-12-21T21:50:34.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T01:36:29.768Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a1da9e99e7cd656671731735",
       "title": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
       "summary": "Equipes de monitoramento identificaram redução do óleo disperso no litoral da Paraíba, Pernambuco e Rio Grande do Norte. O Ministério do Meio Ambiente e Mudança do Clima informou que não foram mais identificadas manchas de óleo no mar.",
@@ -6322,6 +6351,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "4f36bbaedf601110b8b370b1",
+      "title": "COP 31 ainda deve respostas às juventudes",
+      "summary": "Artigo do ((o))eco cobra que a COP 31 dê respostas às juventudes climáticas, afirmando que o presente e o futuro não podem ficar nas mãos de quem reduz a vida ao lucro e ignora compromissos que saem do papel.",
+      "repertoryTip": "Cite em redações sobre meio ambiente para falar de justiça climática, participação juvenil e cobrança por compromissos efetivos de sustentabilidade.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Justiça Climática",
+        "Juventude",
+        "COP"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/cop-31-ainda-deve-respostas-as-juventudes/",
+      "publishedAt": "2026-12-18T11:35:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T01:36:29.768Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a26c7a3b7cc78a32035022ab",
       "title": "Medicina da Unicamp atinge nota máxima no Enamed pelo segundo ano consecutivo",
       "summary": "A avaliação nacional verifica a formação oferecida, o desempenho dos estudantes em competências clínicas e habilidades práticas, e o curso de Medicina da Unicamp obteve nota máxima novamente.",
@@ -6346,6 +6404,62 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-22T01:06:54.596Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "d98d9656bd31ddd3bd55ae6e",
+      "title": "Pesquisador da Unicamp conquista 2º lugar no Prêmio Jovem Cientista 2026 com IA para diagnóstico de linfomas",
+      "summary": "Lucas Lacerda de Souza, da Faculdade de Odontologia de Piracicaba (FOP/Unicamp), desenvolveu modelos de inteligência artificial para diagnóstico de linfomas e conquistou o segundo lugar no Prêmio Jovem Cientista 2026.",
+      "repertoryTip": "Cite como exemplo de avanço da ciência brasileira, aplicação de IA na saúde e importância do investimento em pesquisa e universidades públicas.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Pesquisa Científica",
+        "Saúde",
+        "Universidade Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/17/pesquisador-da-unicamp-conquista-2o-lugar-no-premio-jovem-cientista-2026/",
+      "publishedAt": "2026-12-17T15:00:23.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T01:36:29.768Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7b3e50f68cd6b1ef393d483b",
+      "title": "Historiador analisa formação do Brasil por tratados entre Portugal e Espanha",
+      "summary": "Em projeto financiado pela FAPESP, o historiador José Manuel Santos busca em arquivos espanhóis as marcas da Espanha na formação brasileira, destacando que o Brasil é um gigante por dois tratados entre Portugal e Espanha.",
+      "repertoryTip": "Use como repertório histórico sobre a formação territorial do Brasil, tratados coloniais e influência ibérica na construção nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "História do Brasil",
+        "Tratados de Tordesilhas e Saragoça",
+        "Formação Territorial",
+        "Pesquisa Histórica"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/jose-manuel-santos-o-brasil-e-um-gigante-nao-pela-propria-natureza-mas-por-dois-tratados-com-a-espanha/",
+      "publishedAt": "2026-12-17T11:57:43.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T01:36:29.768Z",
+      "relevanceScore": 4
     },
     {
       "id": "f8fdf22cd80ff04179ca3b10",
@@ -6374,9 +6488,47 @@
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-22T01:06:54.596Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "1e1ca2f65b10c4eb787085ba",
+      "title": "OPAS adverte que risco de dengue persiste apesar da queda de casos e pede preparação para El Niño",
+      "summary": "A Organização Pan-Americana da Saúde (OPAS/OMS) alerta que o risco de dengue permanece mesmo com a redução de casos e recomenda preparação para possíveis impactos do fenômeno El Niño.",
+      "repertoryTip": "Cite como exemplo de desafio da saúde pública brasileira e da necessidade de vigilância epidemiológica e políticas de prevenção de arboviroses vinculadas ao clima.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Dengue",
+        "Saúde Pública",
+        "El Niño",
+        "Vigilância Epidemiológica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "OPAS / OMS Brasil",
+      "sourceDomain": "www.paho.org",
+      "sourceUrl": "https://www.paho.org/en/news/9-12-2026-paho-warns-dengue-risk-persists-despite-decline-cases-urges-preparedness-potential",
+      "publishedAt": "2026-12-09T15:58:11.000Z",
+      "publishedDate": "2026-12-09",
+      "curatedAt": "2026-12-22T01:36:29.768Z",
+      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 432,
+      "checkedAt": "2026-12-22T01:36:11.166Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 431,
       "checkedAt": "2026-12-22T01:06:12.710Z",
@@ -6547,16 +6699,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 412,
-      "checkedAt": "2026-12-21T15:36:11.892Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T01:06:12.710Z"
+  "updatedAt": "2026-12-22T01:36:11.166Z"
 }
