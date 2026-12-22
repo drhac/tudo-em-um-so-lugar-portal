@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "ede6001c56da3a158084621c",
+      "title": "TSE apura redução na frota de ônibus em Salvador durante segundo turno de 2026",
+      "summary": "O Tribunal Superior Eleitoral (TSE) vai apurar a redução na frota de ônibus em circulação em Salvador no dia 25 de outubro, data do segundo turno das eleições de 2026. A Ação de Investigação Judicial Eleitoral (Aije) foi recebida pelo corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva.",
+      "repertoryTip": "Cite como exemplo de desafios à democracia e ao direito ao voto, discutindo mobilidade urbana e acesso ao cidadão nas eleições brasileiras.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Eleições 2026",
+        "Mobilidade Urbana",
+        "Democracia",
+        "TSE"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
+      "publishedAt": "2026-12-21T23:32:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T00:06:40.981Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "120f536e58eac762ae57f15b",
       "title": "Senado aprova projeto sobre negociação trabalhista no setor público",
       "summary": "O Senado aprovou projeto de lei que trata da representação sindical e da negociação de relações de trabalho no setor público (PL 1.893/2026). O texto retornará à Câmara dos Deputados para nova análise.",
@@ -81,6 +110,35 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T23:06:52.670Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "f0acdddbba92d29f705a1797",
+      "title": "Senado pede resposta do governo a restrições da UE à carne brasileira",
+      "summary": "O presidente do Senado encaminhou ao governo pedido de resposta às restrições impostas pela União Europeia às exportações brasileiras de carne, aves e mel, sugerindo adoção de medidas de reciprocidade comercial contra o bloco europeu.",
+      "repertoryTip": "Cite em redações sobre agronegócio, balança comercial e relações internacionais, destacando tensões entre protecionismo ambiental e comércio global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Comércio Exterior",
+        "União Europeia",
+        "Agronegócio",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/carne-brasileira-davi-envia-ao-governo-pedido-de-resposta-a-restricoes-da-ue",
+      "publishedAt": "2026-12-21T22:59:47.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T00:06:40.981Z",
+      "relevanceScore": 4
     },
     {
       "id": "d622edf2c6a9c0b307b0790e",
@@ -6122,65 +6180,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-18T18:36:38.609Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "9454dacbdd0f5ae2d017756d",
-      "title": "CCJ aprova distinção entre câmbio manual e automático na CNH",
-      "summary": "A Comissão de Constituição e Justiça da Câmara aprovou projeto que diferencia a habilitação para veículos com câmbio manual e automático, podendo seguir para o Senado.",
-      "repertoryTip": "Cite para debater burocracia estatal, direitos do cidadão e modernização da legislação de trânsito no Brasil.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "CNH",
-        "Legislação de Trânsito",
-        "Direitos do Cidadão",
-        "Câmara dos Deputados"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Direito",
-        "Redação"
-      ],
-      "sourceName": "Agência Câmara",
-      "sourceDomain": "www.camara.leg.br",
-      "sourceUrl": "https://www.camara.leg.br/noticias/1331448-comissao-de-constituicao-e-justica-aprova-distincao-entre-cambio-manual-e-automatico-na-cnh",
-      "publishedAt": "2026-12-18T15:13:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-19T10:21:30.024Z",
-      "relevanceScore": 3
-    },
-    {
-      "id": "aa772484cd0ef1c8dc50e6b7",
-      "title": "Sete pedidos para sete ondas na virada para 2027",
-      "summary": "Artigo da Agência Pública traz reflexões sobre expectativas e demandas sociais para o ano de 2027, após um ano intenso de transformações.",
-      "repertoryTip": "Utilize como repertório de leitura crítica da atualidade e construção de argumentos sobre justiça social e cidadania na redação.",
-      "axis": "social",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Justiça Social",
-        "Cidadania",
-        "Atualidades",
-        "Direitos Humanos"
-      ],
-      "subjects": [
-        "Sociologia",
-        "Redação",
-        "Filosofia"
-      ],
-      "sourceName": "Agência Pública",
-      "sourceDomain": "apublica.org",
-      "sourceUrl": "https://apublica.org/2026/12/sete-pedidos-para-sete-ondas-na-virada-para-2027/",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-20T20:21:29.515Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 429,
+      "checkedAt": "2026-12-22T00:06:13.909Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 428,
       "checkedAt": "2026-12-21T23:36:19.674Z",
@@ -6351,16 +6362,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 409,
-      "checkedAt": "2026-12-21T14:06:19.784Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-21T23:36:19.674Z"
+  "updatedAt": "2026-12-22T00:06:13.909Z"
 }
