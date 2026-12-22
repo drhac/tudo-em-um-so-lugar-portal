@@ -446,6 +446,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "e76f460fafd4a3a95fb6f177",
+      "title": "Congresso dos EUA aprova restrições à exportação de chips",
+      "summary": "O Congresso dos Estados Unidos aprovou medidas para reforçar controles de exportação de chips semicondutores, em meio a temores de espionagem da China na corrida tecnológica envolvendo inteligência artificial.",
+      "repertoryTip": "Use como exemplo de disputa tecnológica EUA-China, soberania tecnológica e impacto da geopolítica na economia global e na inovação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Disputa Tecnológica",
+        "Chips Semicondutores",
+        "Inteligência Artificial",
+        "EUA-China"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
+      "publishedAt": "2026-12-21T22:13:53.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T03:36:31.479Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "579115299dcfba2211b46629",
       "title": "Negociação coletiva no serviço público volta à Câmara com mudança do Senado",
       "summary": "O PL 1.893/2026 regulamenta a negociação coletiva e a representação sindical no setor público, prevendo ao menos uma rodada anual de negociação sobre remuneração, carreira e condições de trabalho. O projeto foi aprovado pelo Senado e retorna à Câmara.",
@@ -695,6 +723,33 @@
       "publishedAt": "2026-12-21T21:15:20.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T23:06:52.670Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "231f8ee78801f566727c1b35",
+      "title": "Senado aprova criação de 48 cargos de desembargador federal",
+      "summary": "O Plenário do Senado aprovou projeto de lei que cria 48 cargos de desembargador federal nos Tribunais Regionais Federais (TRF) da 1ª à 5ª Região. A proposta (PL 6.502/2026) foi enviada pelo STJ e aprovada na Câmara em novembro de 2025, seguindo agora para sanção presidencial.",
+      "repertoryTip": "Cite como exemplo de estrutura do Judiciário brasileiro e expansão da infraestrutura jurídica para discutir acesso à justiça e funcionamento dos poderes na Redação ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Poder Judiciário",
+        "Tribunais Regionais Federais",
+        "Acesso à Justiça"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/aprovada-criacao-de-48-cargos-de-desembargador-federal",
+      "publishedAt": "2026-12-21T21:15:08.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T03:36:31.479Z",
       "relevanceScore": 4
     },
     {
@@ -1251,6 +1306,33 @@
       "publishedAt": "2026-12-21T18:17:49.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T18:36:55.785Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d5a5c2c204b3e70707fb940a",
+      "title": "Câmara aprova regras para associações civis de assistência mútua",
+      "summary": "A Câmara dos Deputados aprovou projeto que estabelece regras para associações civis de assistência mútua, evitando que sejam enquadradas como operadoras de planos privados de saúde.",
+      "repertoryTip": "Use para debater regulação do setor de saúde suplementar, proteção do consumidor e limites entre solidariedade e mercado na saúde pública e privada.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Saúde Suplementar",
+        "Assistência Mútua",
+        "Regulação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331967-camara-aprova-regras-para-associacoes-civis-de-assistencia-mutua",
+      "publishedAt": "2026-12-21T18:11:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T03:36:31.479Z",
       "relevanceScore": 4
     },
     {
@@ -2974,6 +3056,35 @@
       "publishedAt": "2026-12-21T03:30:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T03:37:11.601Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "56e7972f8d805d15e6d891e5",
+      "title": "Estudante sul-coreano referência em provas é encontrado morto",
+      "summary": "Lee Jin-woo se apresentava como especialista em técnicas de estudo e lançou livro de autoajuda com dicas de preparação para provas. Teve desempenho excepcional no exame nacional de admissão às universidades da Coreia do Sul em 2023 e foi alvo de suspeitas de fraude com IA.",
+      "repertoryTip": "Cite para debater pressão por desempenho acadêmico, uso de IA na educação e saúde mental de estudantes em contextos de alta competição.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Pressão Acadêmica",
+        "Inteligência Artificial na Educação",
+        "Saúde Mental",
+        "Exames Vestibulares"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/20/como-o-estudante-sul-coreano-que-virou-referencia-em-provas-e-foi-alvo-de-suspeitas-de-fraude-com-ia-acabou-encontrado-morto.ghtml",
+      "publishedAt": "2026-12-20T23:27:57.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-22T03:36:31.479Z",
       "relevanceScore": 4
     },
     {
@@ -6569,6 +6680,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "71da40c5dd54897aa10ee432",
+      "title": "Brasil após o G20 de Miami: desafios da política externa de Lula",
+      "summary": "O artigo analisa a projeção do Brasil como liderança do Sul Global na política externa do governo Lula 4, questionando se o país conseguirá sustentar ambições globais sem uma base regional sólida.",
+      "repertoryTip": "Cite para discutir inserção internacional do Brasil, liderança do Sul Global e geopolítica contemporânea em redações de ENEM, UFPR e UEL.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Política Externa",
+        "Sul Global",
+        "G20",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/brasil-apos-o-g20-de-miami-os-desafios-da-politica-externa-de-lula-299470",
+      "publishedAt": "2026-12-18T15:17:47.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T03:36:31.479Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0c7560453a2085187f7beebd",
       "title": "Ciência mundial cresce cinco vezes em 30 anos com Ásia no topo",
       "summary": "A produção científica mundial disparou e mudou de eixo nos últimos 30 anos, com a Ásia assumindo a liderança na produção de conhecimento científico global.",
@@ -6933,6 +7072,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "b40a3b7e4e7a453fb1bdc3f8",
+      "title": "FAPESP divulga caminho para quimioterapia menos agressiva",
+      "summary": "O boletim Notícias FAPESP anunciou pesquisas que apontam caminhos para uma quimioterapia menos agressiva, buscando reduzir efeitos colaterais do tratamento oncológico.",
+      "repertoryTip": "Apresente como avanço da ciência brasileira financiada por agência de fomento, vinculando tecnologia, saúde pública e investimento em pesquisa na redação.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Quimioterapia",
+        "Pesquisa Científica",
+        "Tratamento do Câncer"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/o-boletim-noticias-fapesp-e-os-caminhos-para-uma-quimioterapia-menos-agressiva/",
+      "publishedAt": "2026-12-11T13:18:16.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-22T03:36:31.479Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1e1ca2f65b10c4eb787085ba",
       "title": "OPAS adverte que risco de dengue persiste apesar da queda de casos e pede preparação para El Niño",
       "summary": "A Organização Pan-Americana da Saúde (OPAS/OMS) alerta que o risco de dengue permanece mesmo com a redução de casos e recomenda preparação para possíveis impactos do fenômeno El Niño.",
@@ -6990,6 +7156,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 436,
+      "checkedAt": "2026-12-22T03:36:07.316Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 435,
       "checkedAt": "2026-12-22T03:06:23.188Z",
@@ -7160,16 +7335,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 416,
-      "checkedAt": "2026-12-21T17:36:31.051Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T03:06:23.188Z"
+  "updatedAt": "2026-12-22T03:36:07.316Z"
 }
