@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "095ddde10010c077eddae84e",
+      "title": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+      "summary": "Termômetros podem superar 40 graus Celsius no Rio de Janeiro nos próximos três dias. A cidade entrou no nível de Calor 4, acionado quando há previsão de permanência ou aumento de temperatura entre 40ºC e 44ºC por ao menos três dias consecutivos.",
+      "repertoryTip": "Use como evidência de eventos climáticos extremos e ondas de calor urbanas, conectando à discussão sobre mudanças climáticas e adaptação de cidades.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Saúde Pública",
+        "Urbanização"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+      "publishedAt": "2026-12-22T23:11:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T23:36:56.996Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e9280eea5bd691cb0b9a8dbc",
+      "title": "EUA e Brasil encerram impasse diplomático sobre embaixadores",
+      "summary": "Estados Unidos e Brasil chegaram a acordo para pôr fim a impasse envolvendo os embaixadores dos dois países, após conversa entre o secretário de Estado americano Marco Rubio e o ministro das Relações Exteriores Mauro Vieira.",
+      "repertoryTip": "Cite como exemplo de diplomacia bilateral e negociação internacional entre potências, útil para argumentar sobre soberania e relações exteriores na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Diplomacia",
+        "Brasil e EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/rubio-e-mauro-vieira-chegam-a-acordo-para-restaurar-visto-de-embaixadora-do-brasil-em-washington.ghtml",
+      "publishedAt": "2026-12-22T23:01:31.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T23:36:56.996Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "6987b14bd4ca6af2175a3775",
       "title": "Banco Central comunica exposição de dados de 471 mil chaves Pix",
       "summary": "O Banco Central informou que 471.843 chaves Pix da Neon Pagamentos tiveram dados expostos entre 1º de agosto e 27 de novembro de 2026. Foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema em novembro de 2020.",
@@ -583,6 +639,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T21:06:36.653Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "c34bd154023edcf77239a8f2",
+      "title": "Flávio Bolsonaro deverá manter foro privilegiado no STF após fim do mandato, dizem juristas",
+      "summary": "Juristas apontam que investigações em curso envolvem atos cometidos durante o mandato parlamentar relacionados ao cargo, o que mantém os casos na jurisdição do Supremo Tribunal Federal.",
+      "repertoryTip": "Use para debater foro privilegiado, igualdade perante a lei e mecanismos de accountability no sistema político brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Foro Privilegiado",
+        "STF",
+        "Democracia",
+        "Direito"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ck5yyj34wl58o",
+      "publishedAt": "2026-12-22T20:06:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T23:36:56.996Z",
+      "relevanceScore": 4
     },
     {
       "id": "9068d2f2079409f0901352df",
@@ -11698,6 +11783,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "de568fb0161c3ff75df52406",
+      "title": "Surto de mpox atravessa comunidade LGBTQIA+ entre feridas, estigma e pressão por vacinas",
+      "summary": "Reportagem aborda como o surto da doença tem afetado a comunidade LGBTQIA+, tratando de feridas, estigma social e pressão por vacinas.",
+      "repertoryTip": "Cite para discutir estigma, direito à saúde e desigualdades no acesso a políticas públicas de saúde, especialmente para populações vulneráveis.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Mpox",
+        "Estigma",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/o-que-a-gente-faz-e-o-medo-precisamos-falar-sobre-a-mpox/",
+      "publishedAt": "2026-12-17T22:54:03.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T23:36:56.996Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b7916b5cd5c4b71b3ecd4a5e",
       "title": "Pesquisa aponta que obras na BR-319 favorecem crime organizado na Amazônia",
       "summary": "Estudo com participação do Ministério da Defesa evidencia que a recuperação da BR-319 favorece a expansão do crime organizado na Amazônia e recomenda a suspensão das obras e implementação de rede permanente de postos de fiscalização.",
@@ -12744,6 +12857,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "28ae4bf8371520554d8dc9b7",
+      "title": "Inteligência artificial resolve problemas em aberto e divide matemáticos",
+      "summary": "Em um ano, modelos da OpenAI e da Anthropic derrubaram conjecturas que resistiam há décadas e puseram em discussão o papel dos pesquisadores humanos na área da matemática.",
+      "repertoryTip": "Explore como repertório sobre o impacto da inteligência artificial na ciência e na produção do conhecimento, debatendo limites entre máquina e inteligência humana.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Matemática",
+        "Pesquisa Científica",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Matemática",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/inteligencia-artificial-resolve-problemas-em-aberto-e-divide-matematicos/",
+      "publishedAt": "2026-12-07T13:40:43.000Z",
+      "publishedDate": "2026-12-07",
+      "curatedAt": "2026-12-22T23:36:56.996Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4340870eef4816947d638047",
       "title": "Mortes por sarampo atingem mínimo histórico, mas lacunas de imunização ameaçam avanços",
       "summary": "A OPAS/OMS registrou o menor número histórico de mortes por sarampo. No entanto, o organismo alerta que falhas na cobertura vacinal podem reverter os avanços conquistados na imunização.",
@@ -12772,6 +12913,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 476,
+      "checkedAt": "2026-12-22T23:36:33.910Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 475,
       "checkedAt": "2026-12-22T23:06:12.420Z",
@@ -12942,16 +13092,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 456,
-      "checkedAt": "2026-12-22T13:36:09.276Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T23:06:12.420Z"
+  "updatedAt": "2026-12-22T23:36:33.910Z"
 }
