@@ -1,6 +1,147 @@
 {
   "items": [
     {
+      "id": "5075aea5e1ca47d51cce4bac",
+      "title": "Doutorandos relatam avanço científico com experiências internacionais na UEL",
+      "summary": "A UEL oferta doutorado sanduíche por meio de ampla rede de acordos de cooperação internacional com instituições de vários países, promovendo avanço científico e de vida.",
+      "repertoryTip": "Use como exemplo de internacionalização do ensino superior, mobilidade acadêmica e cooperação científica entre países.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Mobilidade Acadêmica",
+        "Cooperação Internacional",
+        "Pesquisa"
+      ],
+      "subjects": [
+        "Educação",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/internacionalizacao/2026/12/22/doutorandos-relatam-avanco-cientifico-e-de-vida-com-experiencias-internacionais/",
+      "publishedAt": "2026-12-22T18:01:26.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a2802bb5fed2c27766159b3b",
+      "title": "Fiocruz investiga surto de doença de Chagas oral no Pará",
+      "summary": "A Fiocruz atua na investigação de um surto de doença de Chagas por via oral no estado do Pará, doença infecciosa associada a condições de saneamento e vetores.",
+      "repertoryTip": "Cite como exemplo de doença negligenciada e desafio da saúde pública em regiões amazônicas, ligando saneamento básico e prevenção.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Doença de Chagas",
+        "Fiocruz",
+        "Pará",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-atua-em-investigacao-de-surto-de-doenca-de-chagas-oral-no-para",
+      "publishedAt": "2026-12-22T17:51:53.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ae210d5a5a830b0aed5f00a7",
+      "title": "Serviço alemão de intercâmbio acadêmico sofre ataque hacker",
+      "summary": "O DAAD, maior organização de financiamento de intercâmbio acadêmico do mundo, investiga possível vazamento de dados, especialmente e-mails, e desativou plataformas.",
+      "repertoryTip": "Cite como exemplo de cibersegurança em instituições educacionais e riscos de vazamento de dados em cooperação acadêmica internacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Cibersegurança",
+        "Intercâmbio Acadêmico",
+        "Vazamento de Dados",
+        "Alemanha"
+      ],
+      "subjects": [
+        "Educação",
+        "Tecnologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/servi%C3%A7o-alem%C3%A3o-de-interc%C3%A2mbio-acad%C3%AAmico-sofre-ataque-hacker/a-80281115?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T17:40:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "b6e65ce24e6089a04db7f849",
+      "title": "Comissão aprova projeto que atualiza custas judiciais no Distrito Federal",
+      "summary": "Texto fixa custas iniciais de 2% do valor da causa para a maioria das ações cíveis e aumenta valores cobrados pela apresentação de recursos no DF.",
+      "repertoryTip": "Cite como exemplo de acesso à justiça e barreiras financeiras ao cidadão, discutindo cidadania e igualdade perante a lei.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Acesso à Justiça",
+        "Custas Judiciais",
+        "Direitos Humanos",
+        "Distrito Federal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332310-comissao-aprova-projeto-que-atualiza-custas-judiciais-no-distrito-federal",
+      "publishedAt": "2026-12-22T17:36:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c38e9e2de3102dc5a55fc998",
+      "title": "Brasil registra 3.379 casos de Mpox em 2026 e reforça vacinação",
+      "summary": "O Brasil contabilizou 3.379 casos de mpox em 2026, com 351 hospitalizações e cinco óbitos. Dados do Ministério da Saúde mostram que 94,3% dos pacientes são do sexo masculino e 44,8% têm entre 30 e 39 anos.",
+      "repertoryTip": "Cite como exemplo de emergência sanitária contemporânea e desafio de políticas públicas de saúde no SUS, abordando vigilância epidemiológica e imunização.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mpox",
+        "Saúde Pública",
+        "Vacinação",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--Mpox-em-2026-brasil-reforca-vacinacao",
+      "publishedAt": "2026-12-22T17:33:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "33c2e167f1a3cdc7b9c8e0b7",
       "title": "Canadá pede população guarde dinheiro em espécie por risco de ciberataque com IA",
       "summary": "O Canadá orientou cidadãos a se prepararem para emergências, incluindo um grande ciberataque viabilizado por inteligência artificial, recomendando reserva de dinheiro em espécie.",
@@ -172,6 +313,34 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T16:36:44.270Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "05d68a54419b947fc639ab5d",
+      "title": "Senador cobra investigações sobre influência de bets no Congresso",
+      "summary": "O senador Veneziano Vital do Rêgo defendeu a continuidade das investigações sobre Daniel Vorcaro e as apostas online, criticando a influência de interesses privados sobre mandatos parlamentares.",
+      "repertoryTip": "Use como exemplo de regulação de apostas online, influência de interesses privados na política e necessidade de transparência legislativa.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Apostas Online",
+        "Corrupção",
+        "Legislação",
+        "Política"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/22/veneziano-defende-mais-investigacoes-sobre-daniel-vorcaro-e-a-influencia-das-bets",
+      "publishedAt": "2026-12-22T16:18:32.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 4
     },
     {
       "id": "8df0b4ddd388fd810f288141",
@@ -10544,6 +10713,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "f922ecacb2e6219e3db49935",
+      "title": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
+      "summary": "Reunião em Genebra com mais de 40 países divulgou recomendações para reduzir emissões de veículos, equipamentos de construção, aeronaves, trens e barcos, substituindo versão de 2016.",
+      "repertoryTip": "Use como repertório de cooperação internacional e políticas ambientais para mitigar mudanças climáticas e melhorar a qualidade do ar urbano.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Poluição do Ar",
+        "Transporte",
+        "Emissões",
+        "Cooperação Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9de4c2ce56458479cadc70e2",
       "title": "Testes genéticos de risco de doenças são atraentes, mas estatisticamente prematuros",
       "summary": "Índices de risco poligênico somam mutações espalhadas pelo genoma para indicar risco de desenvolver determinada doença, mas ainda não está claro em quais áreas da medicina devem ser utilizados. O desafio estatístico limita sua aplicação clínica atual.",
@@ -11281,6 +11478,15 @@
   ],
   "syncRuns": [
     {
+      "id": 465,
+      "checkedAt": "2026-12-22T18:06:19.672Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 464,
       "checkedAt": "2026-12-22T17:36:13.712Z",
       "sourcesChecked": 33,
@@ -11450,16 +11656,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 445,
-      "checkedAt": "2026-12-22T08:06:19.386Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T17:36:13.712Z"
+  "updatedAt": "2026-12-22T18:06:19.672Z"
 }
