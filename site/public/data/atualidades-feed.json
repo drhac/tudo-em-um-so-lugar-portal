@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "657f242431ff60a942104b28",
+      "title": "Trump recebe novo premiê de Israel nos EUA",
+      "summary": "Donald Trump recebeu o primeiro-ministro de Israel, Gadi Eisenkot, em Mar-a-Lago, na Flórida. Eisenkot assumiu o cargo após eleições de outubro que destituíram Benjamin Netanyahu.",
+      "repertoryTip": "Aplique em redações sobre relações internacionais, conflito no Oriente Médio e influência dos EUA na geopolítica global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Oriente Médio",
+        "Geopolítica",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
+      "publishedAt": "2026-12-22T22:20:09.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T22:36:29.857Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ea7f53706e2411a5bda1a5ff",
       "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
       "summary": "Equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, Pernambuco e Rio Grande do Norte. Pequenos fragmentos do material ainda foram encontrados espalhados pela areia, ocupando menos de 1% da faixa de areia nos trechos atingidos.",
@@ -108,6 +137,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T22:06:24.812Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "0d9fbd24db846066493a2984",
+      "title": "UE promete reagir a restrições dos EUA à exportação de chips",
+      "summary": "Bruxelas afirma que defenderá seus interesses após o Congresso dos EUA aprovar restrições à exportação de equipamentos para fabricação de chips a países considerados adversários. A China promete adotar contramedidas.",
+      "repertoryTip": "Use como repertório de geopolítica tecnológica e disputa comercial entre blocos econômicos em redações sobre economia global e soberania tecnológica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Tecnologia",
+        "Comércio Internacional",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ue-promete-reagir-a-restri%C3%A7%C3%B5es-dos-eua-%C3%A0s-exporta%C3%A7%C3%B5es-de-chips/a-80282407?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T21:24:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T22:36:29.857Z",
+      "relevanceScore": 5
     },
     {
       "id": "61b0ed58b415b2b2751b4a64",
@@ -357,6 +415,34 @@
       "publishedAt": "2026-12-22T20:21:00.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T21:06:36.653Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "db6f7202e01ae18844b0cdbb",
+      "title": "São Paulo registra recorde de calor do ano com 34,9°C",
+      "summary": "A cidade de São Paulo atingiu 34,9°C nesta terça-feira (22), o maior índice de 2026, segundo o Inmet. O recorde anterior era de 34,6°C, registrado em 10 de janeiro.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e ilhas de calor urbanas em redações sobre meio ambiente e políticas públicas urbanas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "São Paulo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira",
+      "publishedAt": "2026-12-22T20:21:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T22:36:29.857Z",
       "relevanceScore": 4
     },
     {
@@ -10855,6 +10941,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "aa772484cd0ef1c8dc50e6b7",
+      "title": "Sete pedidos para sete ondas na virada para 2027",
+      "summary": "Artigo da Agência Pública apresenta reflexões e demandas sociais para o ano de 2027, após um ano intenso. O texto traz perspectivas sobre direitos e transformações sociais.",
+      "repertoryTip": "Utilize como referência de repertório crítico sobre justiça social, cidadania e demandas da sociedade civil em redações de direitos humanos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Cidadania",
+        "Justiça Social",
+        "Desigualdade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/sete-pedidos-para-sete-ondas-na-virada-para-2027/",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T22:36:29.857Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "fb5ed4b600c6134c1623f13f",
       "title": "Biossensor ultrassensível tem potencial para detectar vírus da Mpox",
       "summary": "Pesquisadores desenvolveram tecnologia com 45 sensores em um único chip que explora capacitância quântica para detectar o vírus da Mpox rapidamente, com baixa incidência de falsos positivos e negativos.",
@@ -12042,6 +12157,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "01e11d4e203c86ec763833d8",
+      "title": "Artista Lygia Eluf celebra 70 anos com exposição na Unicamp",
+      "summary": "Exposição reúne obras inéditas da professora que marcou a história do Instituto de Artes da Unicamp, em diálogo com desenhos-respostas criados por ex-alunos a partir de suas obras.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural, educação artística e valorização de mulheres na cultura brasileira em redações sobre educação e cultura.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Arte",
+        "Patrimônio Cultural",
+        "Educação",
+        "Mulheres na Cultura"
+      ],
+      "subjects": [
+        "Arte",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/16/aos-70-artista-lygia-eluf-celebra-trajetoria-em-dialogo-com-ex-alunos/",
+      "publishedAt": "2026-12-16T19:02:16.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-22T22:36:29.857Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "8cadb4ae38207aed9ec4991a",
       "title": "Bolsistas do Prouni superam média nacional em proficiência médica no Enamed",
       "summary": "Entre os estudantes de Medicina beneficiados pelo Prouni, 89% atingiram o nível de proficiência exigido no Enamed de 2026. O percentual ficou 16 pontos acima da média nacional, de 73%. Os dados foram divulgados pelo Ministério da Educação (MEC).",
@@ -12521,6 +12665,15 @@
   ],
   "syncRuns": [
     {
+      "id": 474,
+      "checkedAt": "2026-12-22T22:36:08.345Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 473,
       "checkedAt": "2026-12-22T22:06:06.431Z",
       "sourcesChecked": 33,
@@ -12690,16 +12843,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 454,
-      "checkedAt": "2026-12-22T12:36:17.619Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T22:06:06.431Z"
+  "updatedAt": "2026-12-22T22:36:08.345Z"
 }
