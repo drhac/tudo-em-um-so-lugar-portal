@@ -30,6 +30,29 @@
       "relevanceScore": 4
     },
     {
+      "id": "ffe53b17d264e0ac66204986",
+      "title": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
+      "summary": "O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. O encerramento foi em Dushanbe, Tajiquistão.",
+      "repertoryTip": "Use como exemplo de esporte de alto rendimento e representatividade brasileira em competições internacionais, embora com relevância limitada para vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [],
+      "topics": [
+        "Judô",
+        "Esporte",
+        "Competição Internacional"
+      ],
+      "subjects": [
+        "Educação Física"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
+      "publishedAt": "2026-12-22T00:44:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T03:06:50.608Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "a6563ebc72b3ce6b37df829b",
       "title": "STF levará reforma tributária ao plenário físico após destaque de Dino",
       "summary": "O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a homologação do acordo sobre a cobrança dos tributos criados pela reforma tributária. A análise será reiniciada no plenário físico do STF, em data a ser definida pelo presidente Edson Fachin.",
@@ -56,6 +79,34 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T01:06:54.596Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "efe63f199ac4d209e10a2f92",
+      "title": "EUA anunciam sanções para combater influência chinesa no Caribe e na América Central",
+      "summary": "O chefe da diplomacia americana, Marco Rubio, anunciou sanções contra pessoas acusadas de trabalhar em benefício da China em Belize, Jamaica, Panamá e Trinidad e Tobago. As medidas integram a nova estratégia de segurança nacional de Donald Trump focada na América Latina e na China.",
+      "repertoryTip": "Cite como exemplo de geopolítica contemporânea e disputa de influência entre potências globais na América Latina, abordando soberania nacional e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "América Latina",
+        "China"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/eua-anunciam-sancoes-para-combater-influencia-chinesa-no-caribe-e-na-america-central.ghtml",
+      "publishedAt": "2026-12-22T00:02:39.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T03:06:50.608Z",
+      "relevanceScore": 5
     },
     {
       "id": "ede6001c56da3a158084621c",
@@ -1144,6 +1195,34 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T02:36:41.837Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "68b8cbd7f60134eabac75841",
+      "title": "Câmara aprova projeto que exige profissional de educação física em academias",
+      "summary": "A Câmara dos Deputados aprovou projeto que obriga a presença de profissional de educação física em academias. O texto será enviado ao Senado para apreciação.",
+      "repertoryTip": "Use como exemplo de regulação do mercado de trabalho e valorização de profissões, conectando educação física, saúde e direitos trabalhistas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Educação Física",
+        "Mercado de Trabalho",
+        "Legislação",
+        "Saúde"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331972-camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-em-academias",
+      "publishedAt": "2026-12-21T18:21:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T03:06:50.608Z",
+      "relevanceScore": 4
     },
     {
       "id": "e94523fea00c11dab71b181f",
@@ -2526,6 +2605,33 @@
       "publishedAt": "2026-12-21T11:15:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T13:06:41.586Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "da80eaf17f375e2d8a3129b9",
+      "title": "Síndrome de Li-Fraumeni: os mistérios de um câncer hereditário brasileiro",
+      "summary": "Na Síndrome Li-Fraumeni, o câncer não aparece só como sarcoma infantil. Há casos de câncer de mama em mulheres jovens, tumores cerebrais e neoplasias múltiplas e primárias na mesma pessoa, atravessando gerações. O Brasil é o campeão em números no ranking mundial da doença.",
+      "repertoryTip": "Cite como exemplo de genética, doenças hereditárias e desigualdade no acesso ao diagnóstico e tratamento do câncer no Brasil.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Câncer Hereditário",
+        "Genética",
+        "Saúde Pública",
+        "Síndrome de Li-Fraumeni"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/sindrome-de-li-fraumeni-os-misterios-de-um-cancer-hereditario-brasileiro-298777",
+      "publishedAt": "2026-12-21T11:14:58.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T03:06:50.608Z",
       "relevanceScore": 4
     },
     {
@@ -6604,6 +6710,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "ca2d28ea3e4434729044362f",
+      "title": "Congresso termina legislatura com saldo negativo na agenda ambiental, aponta levantamento",
+      "summary": "Estudo analisa 54 medidas aprovadas ou acompanhadas até novembro e aponta prejuízos provocados por leis sobre licenciamento, agrotóxicos e terras indígenas. O levantamento foi divulgado pelo ((o))eco.",
+      "repertoryTip": "Use como repertório sobre retrocessos na política ambiental brasileira, conectando licenciamento ambiental, agrotóxicos e direitos dos povos indígenas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Política Ambiental",
+        "Licenciamento Ambiental",
+        "Terras Indígenas",
+        "Agrotóxicos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/congresso-termina-legislatura-com-saldo-negativo-na-agenda-ambiental-aponta-levantamento/",
+      "publishedAt": "2026-12-17T20:04:20.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T03:06:50.608Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a26c7a3b7cc78a32035022ab",
       "title": "Medicina da Unicamp atinge nota máxima no Enamed pelo segundo ano consecutivo",
       "summary": "A avaliação nacional verifica a formação oferecida, o desempenho dos estudantes em competências clínicas e habilidades práticas, e o curso de Medicina da Unicamp obteve nota máxima novamente.",
@@ -6771,6 +6906,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "b09a415db2c1feb0c7c127fb",
+      "title": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
+      "summary": "Reclassificação brasileira reacende o debate sobre os parâmetros da doença hipertensão. A notícia traz novas diretrizes sobre os valores de pressão arterial considerados normais ou patológicos.",
+      "repertoryTip": "Cite em redações sobre saúde pública, SUS e prevenção de doenças crônicas, mostrando como parâmetros médicos impactam o diagnóstico e o tratamento da população.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Hipertensão",
+        "Saúde Pública",
+        "SUS",
+        "Diretrizes Médicas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/pressao-12-por-8-ja-e-hipertensao-conheca-novas-diretrizes/",
+      "publishedAt": "2026-12-14T11:57:53.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-22T03:06:50.608Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1e1ca2f65b10c4eb787085ba",
       "title": "OPAS adverte que risco de dengue persiste apesar da queda de casos e pede preparação para El Niño",
       "summary": "A Organização Pan-Americana da Saúde (OPAS/OMS) alerta que o risco de dengue permanece mesmo com a redução de casos e recomenda preparação para possíveis impactos do fenômeno El Niño.",
@@ -6828,6 +6990,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 435,
+      "checkedAt": "2026-12-22T03:06:23.188Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 434,
       "checkedAt": "2026-12-22T02:36:14.982Z",
@@ -6998,16 +7169,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 415,
-      "checkedAt": "2026-12-21T17:06:15.996Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T02:36:14.982Z"
+  "updatedAt": "2026-12-22T03:06:23.188Z"
 }
