@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "6bf7821e171d1a103a73e9a8",
+      "title": "Novas regras da CNH geram economia de R$ 8,2 bi",
+      "summary": "O Ministério dos Transportes divulgou balanço do primeiro ano das novas regras para a primeira Carteira Nacional de Habilitação: os brasileiros economizaram R$ 8,2 bilhões e a procura pela primeira CNH aumentou 3,2 vezes, embora a emissão de novos documentos não tenha crescido no mesmo ritmo.",
+      "repertoryTip": "Utilize como dado concreto de política pública e impacto econômico para discutir burocracia estatal, acesso a direitos e custos para o cidadão na Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "CNH",
+        "Política pública",
+        "Economia",
+        "Direitos do cidadão"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/22/cnh-do-brasil.ghtml",
+      "publishedAt": "2026-12-22T09:00:01.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T09:06:48.814Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3723bf85951135eac7d008c5",
+      "title": "Missionário vira ateu ao estudar língua dos pirahã",
+      "summary": "Daniel Everett, então missionário, ficou surpreso com a estrutura incomum do idioma dos pirahã e com a vida cotidiana da tribo, processo que o levou a se tornar ateu, segundo reportagem sobre história da linguagem.",
+      "repertoryTip": "Cite em redações sobre diversidade cultural, relativismo e respeito a povos tradicionais, ilustrando o encontro entre cosmovisões distintas e a construção do conhecimento antropológico.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Povos indígenas",
+        "Linguagem",
+        "Antropologia",
+        "Diversidade cultural"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmd66qyndl83o",
+      "publishedAt": "2026-12-22T08:49:13.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T09:06:48.814Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d88eddca62fae0bf19d886d3",
       "title": "Reformas em casas de Kim Jong-un revelam aspectos do regime da Coreia do Norte",
       "summary": "Reparos nas residências do líder norte-coreano começaram cerca de três meses após a morte do aiatolá Ali Khamenei em bombardeio em Teerã.",
@@ -557,6 +613,34 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T01:06:54.596Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c214e9dea76a3a681a358071",
+      "title": "STF aprova súmula vinculante para barrar pautas-bomba",
+      "summary": "O Supremo Tribunal Federal aprovou, por unanimidade, uma súmula vinculante para conter as “pautas-bomba”, propostas que aumentam gastos ou benefícios fiscais sem apresentar impacto nas contas públicas ou compensações. O julgamento foi concluído em plenário virtual na sexta-feira (18), com proposta do ministro Gilmar Mendes e relatoria do presidente Edson Fachin.",
+      "repertoryTip": "Cite como exemplo de controle de constitucionalidade e responsabilidade fiscal no debate sobre gestão pública e equilíbrio entre os Poderes na Redação ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "STF",
+        "Pautas-bomba",
+        "Gestão pública",
+        "Responsabilidade fiscal"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+      "publishedAt": "2026-12-21T22:34:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T09:06:48.814Z",
+      "relevanceScore": 5
     },
     {
       "id": "ca9564ed70a6a691f31f9d72",
@@ -7721,6 +7805,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "d1204ec7cda36b08c71ffdad",
+      "title": "Incubadas da UEL se destacam em saúde mental e biotecnologia",
+      "summary": "As empresas Blumini e Bio3, incubadas na Aintec da UEL, tiveram êxito nas áreas de saúde mental e biotecnologia, demonstrando o papel da incubação no desenvolvimento de negócios com foco em resultados.",
+      "repertoryTip": "Use como exemplo de empreendedorismo acadêmico e inovação em saúde para discutir ciência aplicada, startups universitárias e desenvolvimento regional na Redação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Biotecnologia",
+        "Saúde mental",
+        "Incubadora de empresas",
+        "Pesquisa universitária"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/sociedade/2026/12/18/com-trajetorias-incubadas-exito-areas-saude-mental-biotecnologia/",
+      "publishedAt": "2026-12-18T13:11:21.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T09:06:48.814Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "25ae8968ca451a57e8a31cb0",
       "title": "ONU debate rigor para punir assassinatos de soldados da paz",
       "summary": "O Conselho de Segurança da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz. Relatório do secretário-geral aponta que, desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.",
@@ -7804,6 +7915,35 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-22T08:36:39.130Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "c2c08dc1bf1ae4f934fdf7b2",
+      "title": "ONU alerta que tráfico de drogas ameaça paz na África Ocidental",
+      "summary": "Enviado especial das Nações Unidas na África Ocidental e no Sahel afirma que o tráfico de drogas deixou de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, à saúde pública e à segurança regional.",
+      "repertoryTip": "Use como repertório de geopolítica e segurança internacional para discutir crime organizado transnacional e fragilidade institucional em países em desenvolvimento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Tráfico de drogas",
+        "África Ocidental",
+        "Segurança internacional",
+        "ONU"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T09:06:48.814Z",
+      "relevanceScore": 5
     },
     {
       "id": "4f36bbaedf601110b8b370b1",
@@ -8597,6 +8737,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "188a47faee1fdb2a59d7804e",
+      "title": "Unicamp apoia Hub Nacional de Tecnologias Quânticas",
+      "summary": "Encontro reuniu Ministério, Prefeitura e instituições de pesquisa da região de Campinas para incentivar formação e pesquisa no Hub Nacional de Tecnologias Quânticas, iniciativa voltada ao desenvolvimento científico e tecnológico avançado.",
+      "repertoryTip": "Apresente como exemplo de investimento em ciência, tecnologia e inovação para argumentar sobre soberania tecnológica e desenvolvimento nacional na Redação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Tecnologias quânticas",
+        "Pesquisa científica",
+        "Inovação",
+        "Unicamp"
+      ],
+      "subjects": [
+        "Física",
+        "Matemática",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/11/unicamp-incentiva-formacao-e-pesquisa-para-hub-nacional-de-tecnologias-quanticas/",
+      "publishedAt": "2026-12-11T16:06:07.000Z",
+      "publishedDate": "2026-12-11",
+      "curatedAt": "2026-12-22T09:06:48.814Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "b40a3b7e4e7a453fb1bdc3f8",
       "title": "FAPESP divulga caminho para quimioterapia menos agressiva",
       "summary": "O boletim Notícias FAPESP anunciou pesquisas que apontam caminhos para uma quimioterapia menos agressiva, buscando reduzir efeitos colaterais do tratamento oncológico.",
@@ -8795,6 +8963,15 @@
   ],
   "syncRuns": [
     {
+      "id": 447,
+      "checkedAt": "2026-12-22T09:06:16.413Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 446,
       "checkedAt": "2026-12-22T08:36:11.217Z",
       "sourcesChecked": 28,
@@ -8964,16 +9141,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 427,
-      "checkedAt": "2026-12-21T23:06:21.767Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T08:36:11.217Z"
+  "updatedAt": "2026-12-22T09:06:16.413Z"
 }
