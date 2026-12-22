@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "6987b14bd4ca6af2175a3775",
+      "title": "Banco Central comunica exposição de dados de 471 mil chaves Pix",
+      "summary": "O Banco Central informou que 471.843 chaves Pix da Neon Pagamentos tiveram dados expostos entre 1º de agosto e 27 de novembro de 2026. Foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema em novembro de 2020.",
+      "repertoryTip": "Cite como exemplo de desafios da transformação digital e da necessidade de proteção de dados pessoais (LGPD) em serviços financeiros públicos, abordando segurança digital e cidadania na era da informação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Proteção de Dados",
+        "Sistema Pix",
+        "Segurança Digital"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Tecnologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "publishedAt": "2026-12-22T22:49:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T23:06:29.977Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "782c77874524375f3882cff8",
+      "title": "Surto de sarampo atinge região de fronteira entre Suíça e Alemanha",
+      "summary": "Mais de 70 pessoas foram colocadas em quarentena após surto de sarampo na região de Basileia. Autoridades identificaram mais de 300 contatos de infectados, inclusive nos lados alemão e francês da fronteira.",
+      "repertoryTip": "Cite como exemplo de desafios da saúde pública global, ressurgimento de doenças preveníveis por vacina e importância da vigilância epidemiológica transfronteiriça.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Sarampo",
+        "Vacinação",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/surto-de-sarampo-atinge-regi%C3%A3o-de-fronteira-entre-su%C3%AD%C3%A7a-e-alemanha/a-80282563?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T22:27:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T23:06:29.977Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "657f242431ff60a942104b28",
       "title": "Trump recebe novo premiê de Israel nos EUA",
       "summary": "Donald Trump recebeu o primeiro-ministro de Israel, Gadi Eisenkot, em Mar-a-Lago, na Flórida. Eisenkot assumiu o cargo após eleições de outubro que destituíram Benjamin Netanyahu.",
@@ -27,6 +81,33 @@
       "publishedAt": "2026-12-22T22:20:09.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T22:36:29.857Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "da0ff0133a002abb333a895d",
+      "title": "Trabuco pode anunciar equipe do Ministério da Fazenda na quarta",
+      "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, pode anunciar os principais integrantes de sua equipe econômica, com nomes de experiência em gestão de governo e contas públicas. Trabuco deve desembarcar em Brasília para as conversas sobre o assunto.",
+      "repertoryTip": "Use para discutir a transição de governo, a gestão da economia pública e a importância da equipe ministerial na definição de políticas fiscais e sociais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Economia Pública",
+        "Ministério da Fazenda",
+        "Governo Federal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/22/trabuco-deve-anunciar-equipe-do-ministerio-da-fazenda-na-quarta.ghtml",
+      "publishedAt": "2026-12-22T22:05:44.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T23:06:29.977Z",
       "relevanceScore": 4
     },
     {
@@ -12522,6 +12603,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "a1c903d7293ecc73316f5b05",
+      "title": "Novo curso do MEC usa como base pesquisa do IEL sobre educação digital",
+      "summary": "Tese de doutorado de Priscila Gonsales ajudou a repensar o uso de tecnologias nas escolas, especialmente da inteligência artificial. O novo curso do MEC tem como base pesquisa sobre educação digital.",
+      "repertoryTip": "Use como repertório sobre a incorporação da inteligência artificial no ensino médio e a importância de políticas públicas educacionais baseadas em evidências científicas.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Educação Digital",
+        "MEC"
+      ],
+      "subjects": [
+        "Educação",
+        "Tecnologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/10/novo-curso-do-mec-usa-como-base-pesquisa-do-iel-sobre-educacao-digital/",
+      "publishedAt": "2026-12-10T18:53:22.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-22T23:06:29.977Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cba34af734b4eab79732184c",
       "title": "Fotos de borboletas e peixes da Amazônia são premiadas pela Royal Society",
       "summary": "Fotografias de borboletas e peixes da Amazônia receberam prêmios da Royal Society, destacando a biodiversidade da região e o trabalho de documentação científica da floresta.",
@@ -12664,6 +12772,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 475,
+      "checkedAt": "2026-12-22T23:06:12.420Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 474,
       "checkedAt": "2026-12-22T22:36:08.345Z",
@@ -12834,16 +12951,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 455,
-      "checkedAt": "2026-12-22T13:06:07.193Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T22:36:08.345Z"
+  "updatedAt": "2026-12-22T23:06:12.420Z"
 }
