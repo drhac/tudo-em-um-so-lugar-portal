@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "396ffdc07f341af813c21052",
+      "title": "EUA realizam exercícios militares perto de Guantánamo em meio a tensão com Cuba",
+      "summary": "Forças Armadas dos EUA realizaram exercícios de treinamento marítimo e anfíbio no Caribe, inclusive perto da base naval na Baía de Guantánamo, em Cuba. Os treinamentos ocorrem em meio ao aumento da tensão entre os dois países, dentro da nova estratégia de segurança nacional de Donald Trump.",
+      "repertoryTip": "Cite como exemplo de geopolítica contemporânea e disputas territoriais no Caribe, útil para Redação ENEM e questões de Geografia sobre relações internacionais e soberania.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Estados Unidos",
+        "Cuba",
+        "Baía de Guantánamo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/militares-dos-eua-realizam-exercicios-perto-da-baia-de-guantanamo-em-cuba.ghtml",
+      "publishedAt": "2026-12-22T05:47:04.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T06:06:49.929Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "09b99ab853c929fd38d11d95",
       "title": "Presidente da Câmara é alvo de inquérito no caso Master",
       "summary": "Hugo Motta afirmou que não teme investigação da Polícia Federal sobre suas relações com Daniel Vorcaro, ex-dono do Banco Master, preso sob acusação de fraudes financeiras e corrupção. A abertura do inquérito foi autorizada pelo ministro André Mendonça, do STF.",
@@ -1030,6 +1059,35 @@
       "publishedAt": "2026-12-21T20:34:04.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T05:36:38.435Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5f4b2224dd81f4a1b081494d",
+      "title": "Senado aprova reajuste das taxas da Justiça do Trabalho pelo IPCA",
+      "summary": "O Plenário do Senado aprovou o reajuste das custas e emolumentos da Justiça do Trabalho pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA). O PL 1.290/2022, do Tribunal Superior do Trabalho, já havia sido aprovado na Câmara e segue agora para sanção presidencial.",
+      "repertoryTip": "Utilize como exemplo de acesso à justiça, direitos trabalhistas e impacto da inflação nos custos processuais em Redação ENEM e vestibulares de direito e ciências sociais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Justiça do Trabalho",
+        "Direitos Trabalhistas",
+        "IPCA",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/reajuste-das-taxas-da-justica-do-trabalho-segue-para-sancao",
+      "publishedAt": "2026-12-21T20:33:15.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T06:06:49.929Z",
       "relevanceScore": 4
     },
     {
@@ -3338,6 +3396,35 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T10:06:30.144Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "90a3ccf86c2bc990ba60fe0b",
+      "title": "Familiares alemães de Trump foram membros do partido nazista",
+      "summary": "Jornal alemão revela que um primo do pai de Donald Trump e um tio-avô do presidente foram filiados ao Partido Nazista. O ramo paterno da família de Trump é originário do oeste da Alemanha.",
+      "repertoryTip": "Use como exemplo de relações entre história familiar e política contemporânea, além de debates sobre memória histórica e extrema direita em Redação ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Segunda Guerra Mundial",
+        "Nazismo",
+        "Estados Unidos",
+        "Memória Histórica"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/familiares-alem%C3%A3es-de-trump-foram-membros-do-partido-nazista/a-80269326?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-21T09:33:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T06:06:49.929Z",
+      "relevanceScore": 4
     },
     {
       "id": "976684b245cc90c88922a65c",
@@ -7495,6 +7582,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "9de4c2ce56458479cadc70e2",
+      "title": "Testes genéticos de risco de doenças são atraentes, mas estatisticamente prematuros",
+      "summary": "Índices de risco poligênico somam mutações espalhadas pelo genoma para indicar risco de desenvolver determinada doença, mas ainda não está claro em quais áreas da medicina devem ser utilizados. O desafio estatístico limita sua aplicação clínica atual.",
+      "repertoryTip": "Cite em Redação ENEM sobre ética na ciência, limites da tecnologia genética e desafios da saúde pública diante de novas tecnologias de diagnóstico.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Genética",
+        "Saúde Pública",
+        "Tecnologia Médica",
+        "Ética"
+      ],
+      "subjects": [
+        "Biologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/testes-geneticos-que-avaliam-o-risco-de-doencas-sao-atraentes-mas-prematuros-o-desafio-estatistico-dos-indices-de-risco-poligenicos-298570",
+      "publishedAt": "2026-12-17T11:58:56.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T06:06:49.929Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7b3e50f68cd6b1ef393d483b",
       "title": "Historiador analisa formação do Brasil por tratados entre Portugal e Espanha",
       "summary": "Em projeto financiado pela FAPESP, o historiador José Manuel Santos busca em arquivos espanhóis as marcas da Espanha na formação brasileira, destacando que o Brasil é um gigante por dois tratados entre Portugal e Espanha.",
@@ -7578,6 +7694,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-22T05:36:38.435Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "8d819d4e4044b3ce0ac8736a",
+      "title": "Queda nas matrículas de engenharias e licenciaturas cresce em saúde e tecnologia",
+      "summary": "Levantamento do G1 com base no Censo da Educação Superior mostra queda na busca por engenharias e licenciaturas entre 2015 e 2025, com crescimento nas áreas de saúde e tecnologia. A Engenharia Civil, tradicionalmente uma das mais procuradas, perdeu posições no ranking de estudantes.",
+      "repertoryTip": "Use como repertório de dados concretos sobre transformação do mercado de trabalho e escolhas educacionais na Redação ENEM, vinculando à valorização de carreiras e políticas de formação de professores.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Educação Superior",
+        "Mercado de Trabalho",
+        "Censo da Educação Superior",
+        "Engenharia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/17/o-sobe-e-desce-da-escolha-de-cursos-universitarios-e-o-futuro-das-carreiras-o-assunto-1868.ghtml",
+      "publishedAt": "2026-12-17T03:30:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T06:06:49.929Z",
+      "relevanceScore": 5
     },
     {
       "id": "74e2c283d6f5ee48cdc92a71",
@@ -7862,6 +8007,15 @@
   ],
   "syncRuns": [
     {
+      "id": 441,
+      "checkedAt": "2026-12-22T06:06:14.583Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 440,
       "checkedAt": "2026-12-22T05:36:13.445Z",
       "sourcesChecked": 33,
@@ -8031,16 +8185,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 421,
-      "checkedAt": "2026-12-21T20:06:11.822Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T05:36:13.445Z"
+  "updatedAt": "2026-12-22T06:06:14.583Z"
 }
