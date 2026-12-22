@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "060a4ec750240d7227d24f63",
+      "title": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+      "summary": "Pesquisa da Fiocruz indica que novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050, contribuindo para o controle da doença.",
+      "repertoryTip": "Use como repertório científico em redações sobre saúde pública, SUS, vacinação e combate a doenças infecciosas no Brasil e no mundo.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Tuberculose",
+        "Vacinas",
+        "Saúde Pública",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/novas-vacinas-contra-tuberculose-podem-evitar-15-milhao-de-casos-ate-2050",
+      "publishedAt": "2026-12-22T15:56:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T16:06:34.120Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "49b7245b1a820514f5b65c4b",
+      "title": "Ministro defende frente ampla com lealdade a Lula no Congresso",
+      "summary": "O ministro das Relações Institucionais, José Guimarães, defendeu a manutenção de um governo de frente ampla no próximo mandato de Lula. Ele afirmou que partidos precisam demonstrar lealdade nas votações do Congresso Nacional.",
+      "repertoryTip": "Cite como exemplo de articulação política e governabilidade em redações sobre democracia, coalizão partidária e desafios do presidencialismo no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Frente Ampla",
+        "Congresso Nacional",
+        "Governo Federal"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
+      "publishedAt": "2026-12-22T15:43:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T16:06:34.120Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b1866be7c0b4417b04168859",
+      "title": "Por que acidentes fatais continuam assolando a mineração na Ásia",
+      "summary": "Após acidente na Índia que matou dezenas, especialistas apontam falhas sistêmicas e defendem maior controle de segurança na mineração asiática.",
+      "repertoryTip": "Cite em redações sobre mineração, segurança do trabalho, regulação estatal e impactos socioambientais da exploração mineral.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Mineração",
+        "Segurança do Trabalho",
+        "Ásia",
+        "Acidentes Ambientais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/por-que-acidentes-fatais-continuam-assolando-a-minera%C3%A7%C3%A3o-na-%C3%A1sia/a-80279727?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T15:34:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T16:06:34.120Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b9260f0c08aa5e894a5c3234",
       "title": "Senador cobra apuração de conflitos de interesse no futebol brasileiro",
       "summary": "O senador Eduardo Girão (Novo-CE) pediu apuração de possíveis conflitos de interesse envolvendo a fiscalização financeira dos clubes de futebol e a atuação de fundos de investimento. O pronunciamento ocorreu no Plenário do Senado em 22 de dezembro.",
@@ -3249,6 +3332,33 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T05:06:31.566Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "eb49bbb966904236218b1805",
+      "title": "Professores e alunos do curso de Ciências Econômicas participam do 54º Encontro de Economia da ANPEC",
+      "summary": "Viagem acadêmica a Foz do Iguaçu aproximou estudantes e professores da produção científica em Economia durante o 54º Encontro da ANPEC.",
+      "repertoryTip": "Use como exemplo de produção acadêmica, pesquisa econômica e formação universitária em redações sobre educação superior e ciência no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Economia",
+        "Ensino Superior",
+        "Pesquisa Científica",
+        "ANPEC"
+      ],
+      "subjects": [
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "O Perobal (UEL)",
+      "sourceDomain": "operobal.uel.br",
+      "sourceUrl": "https://operobal.uel.br/cesa/2026/12/21/professores-alunos-curso-ciencias-economicas-participam-do-54o-encontro-de-economia-da-anpec/",
+      "publishedAt": "2026-12-21T17:54:16.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T16:06:34.120Z",
+      "relevanceScore": 3
     },
     {
       "id": "f78112748946e4aef8695e04",
@@ -10797,6 +10907,15 @@
   ],
   "syncRuns": [
     {
+      "id": 461,
+      "checkedAt": "2026-12-22T16:06:13.660Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 460,
       "checkedAt": "2026-12-22T15:36:07.633Z",
       "sourcesChecked": 33,
@@ -10966,16 +11085,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 441,
-      "checkedAt": "2026-12-22T06:06:14.583Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T15:36:07.633Z"
+  "updatedAt": "2026-12-22T16:06:13.660Z"
 }
