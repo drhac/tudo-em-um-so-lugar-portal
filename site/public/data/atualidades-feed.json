@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "ddf727f5a23450fc78ce52ee",
+      "title": "Missionário que virou ateu desafia tese sobre história da linguagem",
+      "summary": "O linguista Daniel Everett viveu com os indígenas pirahã na Amazônia nos anos 1970 e desenvolveu uma teoria linguística que desafia a tese predominante sobre a estrutura da linguagem humana.",
+      "repertoryTip": "Cite em redações sobre diversidade cultural, direitos dos povos indígenas e a relação entre linguagem, cognição e cultura.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Linguística",
+        "Amazônia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Língua Portuguesa",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/22/o-missionario-que-virou-ateu-ao-viver-com-indigenas-brasileiros-e-fez-surpreendente-descoberta-sobre-historia-da-linguagem.ghtml",
+      "publishedAt": "2026-12-22T12:13:15.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T12:36:41.111Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c89237a13b2fe9359507fdae",
+      "title": "Senado aprova regulamentação da profissão de brigadista florestal",
+      "summary": "O Senado aprovou o PL 3.485/2024, que cria e regulamenta a profissão de brigadista florestal. A proposta prevê capacitação dos trabalhadores, equipamentos de proteção individual, seguro de vida, assistência médica e psicológica, além de adicional de periculosidade e insalubridade.",
+      "repertoryTip": "Cite como exemplo de política pública de proteção ao meio ambiente e valorização do trabalho em redações sobre clima, desmatamento ou direitos trabalhistas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Brigadista Florestal",
+        "Meio Ambiente",
+        "Direitos Trabalhistas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-brigadista-florestal-vai-a-sancao",
+      "publishedAt": "2026-12-22T12:05:10.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T12:36:41.111Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4ac25d87152acbe9fe6ac9eb",
       "title": "Senado aprova 30 propostas prioritárias, incluindo PECs do fim da escala 6x1 e Segurança Pública",
       "summary": "O Senado aprovou 30 matérias consideradas prioritárias pelo governo federal em menos de seis meses. Entre as propostas estão três PECs, incluindo as que tratam do fim da jornada 6x1 e da Segurança Pública, além da Política Nacional de Minerais Críticos.",
@@ -366,6 +422,33 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T10:06:31.162Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "289c0a9d6c0e5d4a40f68d4e",
+      "title": "Líder democrata diz que invasão dos EUA em Cuba seria 'convite ao desastre'",
+      "summary": "O senador democrata Jack Reed afirmou que qualquer tentativa militar dos Estados Unidos em Cuba pode levar a uma ocupação prolongada e custos elevados para os contribuintes americanos, em meio a ameaças de Trump.",
+      "repertoryTip": "Utilize em redações sobre geopolítica, soberania nacional e relações internacionais entre Estados Unidos e América Latina.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/invasao-dos-eua-em-cuba-seria-convite-ao-desastre-diz-lider-democrata-a-bbc.ghtml",
+      "publishedAt": "2026-12-22T09:44:53.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T12:36:41.111Z",
+      "relevanceScore": 4
     },
     {
       "id": "9644dfa34a35ea0a5e52b5f6",
@@ -4295,6 +4378,34 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T03:06:50.608Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c90c554af8896e22b17e0e88",
+      "title": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+      "summary": "A temporada de verão, que vai até 20 de março de 2027, será marcada por um Super El Niño. O fenômeno deve intensificar o calor no centro-norte do Brasil e as chuvas no centro-sul do país.",
+      "repertoryTip": "Use como evidência científica sobre eventos climáticos extremos e vulnerabilidade socioambiental em redações sobre mudanças climáticas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "saude"
+      ],
+      "topics": [
+        "El Niño",
+        "Mudanças Climáticas",
+        "Eventos Extremos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+      "publishedAt": "2026-12-21T11:02:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T12:36:41.111Z",
+      "relevanceScore": 5
     },
     {
       "id": "3a1d88d1f00e5825514f84b2",
@@ -8484,6 +8595,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "fb5ed4b600c6134c1623f13f",
+      "title": "Biossensor ultrassensível tem potencial para detectar vírus da Mpox",
+      "summary": "Pesquisadores desenvolveram tecnologia com 45 sensores em um único chip que explora capacitância quântica para detectar o vírus da Mpox rapidamente, com baixa incidência de falsos positivos e negativos.",
+      "repertoryTip": "Use como exemplo de avanço científico brasileiro em saúde pública e vigilância epidemiológica em redações sobre tecnologia e SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Mpox",
+        "Biotecnologia",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/ciencias/biossensor-ultrassensivel-tem-potencial-para-detectar-virus-da-mpox/",
+      "publishedAt": "2026-12-18T14:45:31.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T12:36:41.111Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0c7560453a2085187f7beebd",
       "title": "Ciência mundial cresce cinco vezes em 30 anos com Ásia no topo",
       "summary": "A produção científica mundial disparou e mudou de eixo nos últimos 30 anos, com a Ásia assumindo a liderança na produção de conhecimento científico global.",
@@ -8703,6 +8841,34 @@
       "publishedAt": "2026-12-18T13:00:00.000Z",
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-22T11:06:39.462Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "05e9d422b5c1d14ade65fcec",
+      "title": "Homens têm percepção mais favorável de saúde física e mental",
+      "summary": "Pesquisa Nacional de Demografia e Saúde (PNDS) do IBGE mostra que homens de 15 a 59 anos apresentam percentuais mais elevados de avaliação positiva da saúde física e mental em comparação com outros recortes.",
+      "repertoryTip": "Aplique em discussões sobre saúde pública, gênero e desigualdades no acesso e percepção do cuidado com a saúde no SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Gênero",
+        "IBGE"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49140-entre-homens-ha-percepcao-mais-favoravel-de-saude-fisica-e-mental.html",
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T12:36:41.111Z",
       "relevanceScore": 4
     },
     {
@@ -9923,6 +10089,15 @@
   ],
   "syncRuns": [
     {
+      "id": 454,
+      "checkedAt": "2026-12-22T12:36:17.619Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 453,
       "checkedAt": "2026-12-22T12:06:20.354Z",
       "sourcesChecked": 32,
@@ -10092,16 +10267,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 434,
-      "checkedAt": "2026-12-22T02:36:14.982Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T12:06:20.354Z"
+  "updatedAt": "2026-12-22T12:36:17.619Z"
 }
