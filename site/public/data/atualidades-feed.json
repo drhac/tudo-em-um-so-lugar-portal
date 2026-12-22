@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "602b2187ea65520e4a2d52bf",
+      "title": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
+      "summary": "Deslizamento de terra matou pelo menos 23 pessoas no departamento de Puno, no sul do Peru, em 18 de dezembro de 2026, sendo o segundo grande deslizamento em duas semanas no país andino afetado pelo fenômeno climático El Niño.",
+      "repertoryTip": "Cite como exemplo de desastre climático, vulnerabilidade socioambiental e impactos do El Niño, útil para Geografia e Redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Deslizamento de Terra",
+        "El Niño",
+        "Peru",
+        "Desastres Ambientais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml",
+      "publishedAt": "2026-12-22T18:20:07.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:36:45.312Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5075aea5e1ca47d51cce4bac",
       "title": "Doutorandos relatam avanço científico com experiências internacionais na UEL",
       "summary": "A UEL oferta doutorado sanduíche por meio de ampla rede de acordos de cooperação internacional com instituições de vários países, promovendo avanço científico e de vida.",
@@ -26,6 +55,35 @@
       "publishedAt": "2026-12-22T18:01:26.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T18:06:54.187Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3ecd282b053d2957f251cf8b",
+      "title": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia",
+      "summary": "O Senado italiano aprovou projeto com regras econômicas para as 'big techs', ampliando a cobrança de impostos sobre empresas como Spotify, TikTok e Google, investigando sonegação do Imposto sobre Valor Agregado (IVA).",
+      "repertoryTip": "Use para discutir regulação de big techs, economia digital e tributação internacional, relevante para Redação, Economia e Geografia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Big Techs",
+        "Tributação",
+        "Itália",
+        "Economia Digital"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
+      "publishedAt": "2026-12-22T17:58:54.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:36:45.312Z",
       "relevanceScore": 4
     },
     {
@@ -168,6 +226,35 @@
       "publishedAt": "2026-12-22T17:27:27.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T17:36:40.157Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "df81939473fd4d323d26d980",
+      "title": "Roubo de celulares representa mais de 60% dos crimes de rua em São Paulo",
+      "summary": "Levantamento do Instituto Sou da Paz, com dados da Secretaria de Segurança Pública de São Paulo, mostra que o roubo de celulares foi 60,9% dos roubos de rua na capital de janeiro a outubro de 2026. A proporção se manteve estável em relação a 2025 (60,4%) e 2024 (60,2%).",
+      "repertoryTip": "Cite como exemplo de violência urbana e impacto da tecnologia no cotidiano, discutindo segurança pública e exclusão digital na Redação do ENEM ou UFPR.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Violência Urbana",
+        "Tecnologia",
+        "São Paulo"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
+      "publishedAt": "2026-12-22T17:01:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:36:45.312Z",
       "relevanceScore": 4
     },
     {
@@ -453,6 +540,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T16:06:34.120Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "8e543cec04e7f56d7bf8a369",
+      "title": "Fiocruz divulga materiais sobre poluição do ar e queimadas na Amazônia",
+      "summary": "A Fiocruz disponibiliza novos materiais sobre a poluição do ar decorrente das queimadas na Amazônia, abordando impactos ambientais e na saúde pública.",
+      "repertoryTip": "Cite para discutir desmatamento, mudanças climáticas e saúde coletiva, conectando meio ambiente e SUS em provas de Biologia e Redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Queimadas",
+        "Amazônia",
+        "Poluição do Ar",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-divulga-novos-materiais-sobre-poluicao-do-ar-frente-queimadas-na-amazonia",
+      "publishedAt": "2026-12-22T15:33:19.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:36:45.312Z",
+      "relevanceScore": 5
     },
     {
       "id": "b9260f0c08aa5e894a5c3234",
@@ -1108,6 +1224,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "9dc9610bb9727f1ef06f7a10",
+      "title": "Comissão aprova inclusão de imagem da infração em notificações de trânsito",
+      "summary": "Proposta aprovada em comissão prevê inclusão da imagem da infração nas notificações de infração e de multa de trânsito, podendo seguir para o Senado se não houver recurso para votação no Plenário da Câmara.",
+      "repertoryTip": "Use para debater transparência pública, tecnologia na fiscalização e direitos do cidadão, relevante para Redação e Sociologia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Trânsito",
+        "Legislação",
+        "Transparência",
+        "Direitos do Cidadão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332172-comissao-aprova-inclusao-da-imagem-da-infracao-nas-notificacoes-de-infracao-e-de-multa-de-transito",
+      "publishedAt": "2026-12-22T12:35:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:36:45.312Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "91a8f05b71237df1150c410b",
       "title": "PF investiga esquema de lavagem de dinheiro em apostas esportivas",
       "summary": "Operação da Polícia Federal mira Flávio Bolsonaro e Willer Tomaz em esquema suspeito de esconder dinheiro de origem ilegal por meio de empresas, contas de terceiros e plataformas de apostas esportivas. A investigação cumpre mandados de busca e apreensão no Distrito Federal e no Rio de Janeiro.",
@@ -1275,6 +1420,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T12:06:45.028Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "aef8242bf80bb13021de04e2",
+      "title": "ONU pede ação urgente contra risco de fome no Sudão do Sul",
+      "summary": "Agências da ONU solicitam apoio para envio de alimentação, nutrição e meios de subsistência no Sudão do Sul, visando prevenir a fome e salvar vidas antes do período de escassez, quando a crise pode se agravar.",
+      "repertoryTip": "Use como repertório de crise humanitária, insegurança alimentar e papel da ONU em conflitos, útil para Redação e Geografia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Fome",
+        "Sudão do Sul",
+        "ONU",
+        "Crise Humanitária"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855221",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T18:36:45.312Z",
+      "relevanceScore": 5
     },
     {
       "id": "fcc44ae60703a2c3c4e6281e",
@@ -11478,6 +11652,15 @@
   ],
   "syncRuns": [
     {
+      "id": 466,
+      "checkedAt": "2026-12-22T18:36:13.260Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 465,
       "checkedAt": "2026-12-22T18:06:19.672Z",
       "sourcesChecked": 33,
@@ -11647,16 +11830,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 446,
-      "checkedAt": "2026-12-22T08:36:11.217Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T18:06:19.672Z"
+  "updatedAt": "2026-12-22T18:36:13.260Z"
 }
