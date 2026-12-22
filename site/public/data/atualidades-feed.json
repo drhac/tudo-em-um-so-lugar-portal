@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "61b0ed58b415b2b2751b4a64",
+      "title": "Avanço da IA aumenta riscos de cibersegurança para bancos digitais",
+      "summary": "Novos modelos de inteligência artificial expõem vulnerabilidades em velocidade sem precedentes, permitindo que agentes pouco sofisticados as explorem em larga escala.",
+      "repertoryTip": "Use para discutir os impactos da tecnologia na economia digital, a necessidade de regulação da IA e os desafios da cibersegurança no setor financeiro.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Cibersegurança",
+        "Bancos Digitais"
+      ],
+      "subjects": [
+        "Matemática",
+        "Tecnologia",
+        "Economia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/avan%C3%A7o-da-ia-aumenta-riscos-de-ciberseguran%C3%A7a-para-bancos-digitais/a-80275595?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T21:07:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:36:39.193Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a9776d6778c65f377c4269e3",
+      "title": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+      "summary": "Quatro policiais militares do Bope do Rio de Janeiro foram denunciados por impedirem câmeras corporais de registrarem incursão no Complexo da Penha. O MP-RJ pediu que a Justiça torne os militares réus por desobediência.",
+      "repertoryTip": "Cite como exemplo de violação de direitos humanos e falta de transparência na segurança pública, abordando o papel do Ministério Público e o controle social sobre a polícia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Direitos Humanos",
+        "Polícia Militar"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+      "publishedAt": "2026-12-22T21:02:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:36:39.193Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "745c5337884822afbfddf6af",
       "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
       "summary": "A governadora do DF encaminhou projeto de lei para executar acordo entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília. A proposta tramita em regime de urgência.",
@@ -55,6 +109,60 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T21:06:36.653Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "c8106007a8be90c6b4f40f52",
+      "title": "Félix usa app de mensagens para facilitar envio de dinheiro dos EUA para o Brasil",
+      "summary": "A fintech Félix movimentou mais de US$ 20 milhões em transferências para o Brasil em menos de um ano, facilitando remessas de brasileiros no exterior para familiares e compromissos financeiros.",
+      "repertoryTip": "Aplique em redações sobre migração, globalização e o papel das fintechs na inclusão financeira e na economia de remessas internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Remessas Internacionais",
+        "Fintechs",
+        "Migração"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/especial-publicitario/felix-pago/noticia/2026/12/22/felix-usa-app-de-mensagens-para-facilitar-envio-de-dinheiro-dos-eua-para-o-brasil.ghtml",
+      "publishedAt": "2026-12-22T20:57:50.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:36:39.193Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5cf427d23fcffd27fd89dc9b",
+      "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
+      "summary": "Exposição gratuita 'Picasso ─ A Construção de um Gênio', organizada pelo Sesc, está em cartaz na Galeria Vão, no Centro de Ciências e Culturas do Sesc RJ, até 14 de fevereiro.",
+      "repertoryTip": "Explore como repertório cultural na Redação, relacionando arte, patrimônio cultural e democratização do acesso à cultura por meio de espaços públicos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Arte",
+        "Patrimônio Cultural",
+        "Picasso"
+      ],
+      "subjects": [
+        "Arte",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
+      "publishedAt": "2026-12-22T20:47:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T21:36:39.193Z",
+      "relevanceScore": 3
     },
     {
       "id": "d78a9ad03bf0ee508a2ba10c",
@@ -12304,6 +12412,15 @@
   ],
   "syncRuns": [
     {
+      "id": 472,
+      "checkedAt": "2026-12-22T21:36:24.340Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 471,
       "checkedAt": "2026-12-22T21:06:08.227Z",
       "sourcesChecked": 32,
@@ -12473,16 +12590,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 452,
-      "checkedAt": "2026-12-22T11:36:07.011Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T21:06:08.227Z"
+  "updatedAt": "2026-12-22T21:36:24.340Z"
 }
