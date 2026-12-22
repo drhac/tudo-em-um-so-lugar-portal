@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "1f6d1a10a1bdfcfbf29e4407",
+      "title": "Universidades federais pagam R$ 35,8 milhões por serviço do Google que era gratuito",
+      "summary": "O que começou como armazenamento ilimitado de graça agora custa R$ 35,8 milhões e afeta 94% das universidades federais brasileiras, segundo reportagem da Agência Pública.",
+      "repertoryTip": "Use como repertório sobre gestão de recursos públicos, dependência tecnológica de grandes corporações e impacto orçamentário nas universidades federais.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Universidades Públicas",
+        "Tecnologia",
+        "Gestão Pública",
+        "Google"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/como-o-google-entrou-de-graca-nas-universidades-publicas-brasileiras/",
+      "publishedAt": "2026-12-22T07:00:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T07:36:35.717Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "396ffdc07f341af813c21052",
       "title": "EUA realizam exercícios militares perto de Guantánamo em meio a tensão com Cuba",
       "summary": "Forças Armadas dos EUA realizaram exercícios de treinamento marítimo e anfíbio no Caribe, inclusive perto da base naval na Baía de Guantánamo, em Cuba. Os treinamentos ocorrem em meio ao aumento da tensão entre os dois países, dentro da nova estratégia de segurança nacional de Donald Trump.",
@@ -4045,6 +4074,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "317b34425d1d0d6520cb5c68",
+      "title": "Polícia prende suspeito de planejar ataque a feira de Natal em Berlim",
+      "summary": "Homem de origem síria teria violado proibição de visitar mercados, enquanto estava sob observação desde atentado a celebrações do Orgulho LGBT, segundo a DW Brasil.",
+      "repertoryTip": "Cite para discutir segurança pública, terrorismo, integração de imigrantes e desafios da governança urbana na Europa.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Imigração",
+        "Europa",
+        "Terrorismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/pol%C3%ADcia-prende-suspeito-de-planejar-ataque-a-feira-de-natal-em-berlim/a-80268180?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-20T15:56:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-22T07:36:35.717Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "94f0e44ab27e525508b24e5c",
       "title": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
       "summary": "Professora da educação infantil relata que diretora a chama de “tia” e “bonitinha”, desvalorizando seu papel docente. O caso ilustra tensão entre reconhecimento legal da profissão e práticas escolares que infantilizam o magistério.",
@@ -7416,6 +7474,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "3af9c508290be6aca699ffe9",
+      "title": "Ataques em hospitais fazem ebola se espalhar na RD Congo",
+      "summary": "Atuação de grupos armados gera medo a moradores e profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem, dificultando ações de controle e rastreamento da doença.",
+      "repertoryTip": "Use como exemplo de como conflitos armados agravam crises de saúde pública e dificultam o acesso a serviços essenciais em regiões vulneráveis.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Ebola",
+        "Saúde Pública",
+        "Conflito Armado",
+        "RD Congo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T07:36:35.717Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4f36bbaedf601110b8b370b1",
       "title": "COP 31 ainda deve respostas às juventudes",
       "summary": "Artigo do ((o))eco cobra que a COP 31 dê respostas às juventudes climáticas, afirmando que o presente e o futuro não podem ficar nas mãos de quem reduz a vida ao lucro e ignora compromissos que saem do papel.",
@@ -7811,6 +7898,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "85fab4bcb67f3dddedd1c796",
+      "title": "Fogo e fumaça na Amazônia são violação do direito universal à respiração",
+      "summary": "Alastramento das queimadas, desmatamento e devastação fazem a Amazônia sofrer com qualidade do ar ruim, reforçando o quadro de vulnerabilidade socioambiental da região.",
+      "repertoryTip": "Cite na redação para discutir direitos ambientais, saúde coletiva e responsabilidade estatal na proteção da Amazônia e das populações tradicionais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Amazônia",
+        "Queimadas",
+        "Qualidade do Ar",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/fogo-e-fumaca-na-amazonia-sao-uma-violacao-do-direito-universal-a-respiracao-298546",
+      "publishedAt": "2026-12-17T11:58:06.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T07:36:35.717Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7b3e50f68cd6b1ef393d483b",
       "title": "Historiador analisa formação do Brasil por tratados entre Portugal e Espanha",
       "summary": "Em projeto financiado pela FAPESP, o historiador José Manuel Santos busca em arquivos espanhóis as marcas da Espanha na formação brasileira, destacando que o Brasil é um gigante por dois tratados entre Portugal e Espanha.",
@@ -8005,6 +8121,34 @@
       "publishedAt": "2026-12-16T13:30:04.000Z",
       "publishedDate": "2026-12-16",
       "curatedAt": "2026-12-22T07:07:02.354Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8738a09143a015a10ec16d14",
+      "title": "Enamed 2026: 58 cursos de Medicina recebem notas insatisfatórias 1 e 2 pelo MEC",
+      "summary": "Cinquenta e oito cursos de medicina do Brasil receberam conceito 1 ou 2 no Exame Nacional de Avaliação da Formação Médica (Enamed) 2026, segundo dados divulgados pelo Inep. Essas são as notas consideradas insatisfatórias pelo Ministério da Educação (MEC).",
+      "repertoryTip": "Cite como exemplo de crise na formação médica e desafios da educação superior pública e privada no Brasil, abordando qualidade do ensino e regulação do MEC.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Superior",
+        "Medicina",
+        "Avaliação do Ensino",
+        "MEC"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Biologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/16/enamed-2026-veja-lista-dos-58-cursos-de-medicina-com-notas-1-e-2-consideradas-insatisfatorias-pelo-mec.ghtml",
+      "publishedAt": "2026-12-16T13:30:02.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-22T07:36:35.717Z",
       "relevanceScore": 5
     },
     {
@@ -8291,6 +8435,15 @@
   ],
   "syncRuns": [
     {
+      "id": 444,
+      "checkedAt": "2026-12-22T07:36:11.343Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 443,
       "checkedAt": "2026-12-22T07:06:31.203Z",
       "sourcesChecked": 28,
@@ -8460,16 +8613,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 424,
-      "checkedAt": "2026-12-21T21:36:06.341Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T07:06:31.203Z"
+  "updatedAt": "2026-12-22T07:36:11.343Z"
 }
