@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "id": "c31db88509d4eef1022baae2",
+      "title": "Projeto cria Dia Nacional da Dança Afro-Brasileira e vai à sanção",
+      "summary": "A Comissão de Educação e Cultura do Senado aprovou o PL 3.420/2024, que institui 18 de agosto como o Dia Nacional da Dança Afro-Brasileira. O projeto segue agora para sanção da Presidência da República.",
+      "repertoryTip": "Aplique em redações sobre valorização da cultura afro-brasileira, políticas de igualdade racial e reconhecimento de matrizes africanas na formação nacional.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Cultura Afro-Brasileira",
+        "Igualdade Racial",
+        "Políticas Públicas",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Artes",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-que-cria-o-dia-nacional-da-danca-afro-brasileira-vai-a-sancao",
+      "publishedAt": "2026-12-22T16:28:15.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T16:36:44.270Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "06b959eef74aa91968d83804",
+      "title": "França devolve restos mortais de indígenas da Guiana Francesa vítimas de zoológicos humanos",
+      "summary": "A França devolveu os restos mortais de seis indígenas da Guiana Francesa que foram enganados em 1892 e incluídos nos chamados “zoológicos humanos” em Paris. O caso revela práticas coloniais de exibição de corpos humanos como atração pública na Europa.",
+      "repertoryTip": "Cite como exemplo de racismo científico e colonialismo europeu para discutir direitos humanos, memória histórica e reparação em redações de ENEM, UFPR, UEL e UEM.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Colonialismo",
+        "Direitos Humanos",
+        "Racismo",
+        "Memória Histórica"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/watch/cqrkkdn31rzxo",
+      "publishedAt": "2026-12-22T16:22:10.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T16:36:44.270Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8df0b4ddd388fd810f288141",
+      "title": "Mpox volta a crescer no Brasil: quem pode se vacinar",
+      "summary": "O Brasil registrou mais de 3.200 casos de mpox neste ano, além de 3.456 suspeitas, segundo o Ministério da Saúde. O imunizante está disponível apenas pelo SUS para grupos específicos.",
+      "repertoryTip": "Use como repertório sobre desafios da saúde pública brasileira, acesso desigual a vacinas e atuação do SUS no controle de doenças emergentes.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "SUS",
+        "Epidemiologia",
+        "Vacinação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/mpox-volta-a-crescer-no-brasil-quem-pode-se-vacinar/a-80280290?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T16:15:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T16:36:44.270Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "060a4ec750240d7227d24f63",
       "title": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
       "summary": "Pesquisa da Fiocruz indica que novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050, contribuindo para o controle da doença.",
@@ -142,6 +230,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "d393c8f05433d1cfa21c8673",
+      "title": "Tribunal argentino condena equipe médica de Maradona por homicídio",
+      "summary": "Um tribunal argentino condenou membros da equipe médica de Diego Maradona por homicídio culposo em sua morte em 2020. O médico Leopoldo Luque foi sentenciado a dez anos de prisão.",
+      "repertoryTip": "Use para discutir responsabilidade médica, ética no cuidado à saúde e o impacto de figuras públicas na cultura latino-americana.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Direito",
+        "Ética Médica",
+        "América Latina",
+        "Cultura Popular"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/22/tribunal-argentino-condena-membros-da-equipe-medica-de-diego-maradona-por-homicidio-diz-agencia.ghtml",
+      "publishedAt": "2026-12-22T15:29:31.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T16:36:44.270Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "2837f244c540c35f7d40653b",
       "title": "Inmet prevê chuva intensa no Sul e seca no Nordeste na semana de Natal",
       "summary": "O Instituto Nacional de Meteorologia (Inmet) informa que o Sul, Norte e partes do Centro-Oeste e Sudeste terão grande volume de chuva até 28 de dezembro, com destaque para o sudeste gaúcho. Já o Nordeste e grande parte do Centro-Oeste devem enfrentar calor e poucas chuvas.",
@@ -168,6 +285,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T15:36:30.422Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "530c8574bc6fc3658b3ed42d",
+      "title": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
+      "summary": "O cardeal Sergio da Rocha foi nomeado pelo papa Leão XIV como novo Arcebispo Metropolitano de São Paulo. Ele sucederá o cardeal Odilo Pedro Scherer, que comandava a Arquidiocese desde 2007 e apresentou renúncia após completar 75 anos.",
+      "repertoryTip": "Cite em redações sobre a influência da Igreja Católica na sociedade brasileira, laicidade do Estado e lideranças religiosas em grandes centros urbanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Igreja Católica",
+        "São Paulo",
+        "Liderança Religiosa",
+        "Laicidade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
+      "publishedAt": "2026-12-22T15:19:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T16:36:44.270Z",
+      "relevanceScore": 3
     },
     {
       "id": "d62e97d7bef3d582fe6d1548",
@@ -10907,6 +11053,15 @@
   ],
   "syncRuns": [
     {
+      "id": 462,
+      "checkedAt": "2026-12-22T16:36:20.290Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 461,
       "checkedAt": "2026-12-22T16:06:13.660Z",
       "sourcesChecked": 33,
@@ -11076,16 +11231,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 442,
-      "checkedAt": "2026-12-22T06:36:31.592Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T16:06:13.660Z"
+  "updatedAt": "2026-12-22T16:36:20.290Z"
 }
