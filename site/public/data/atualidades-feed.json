@@ -530,6 +530,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "9cb8434aebfe3d8d6cc646ff",
+      "title": "Catherine Pollard é escolhida secretária-geral interina da ONU",
+      "summary": "O Conselho de Segurança da ONU escolheu a diplomata guianesa Catherine Pollard para ocupar, de forma interina, o posto de secretária-geral da organização, em meio a um impasse inédito.",
+      "repertoryTip": "Use para discutir governança global, representatividade de países em desenvolvimento e o papel da ONU em crises internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "ONU",
+        "Geopolítica",
+        "Diplomacia",
+        "Organizações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/burocrata-experiente-esperanca-para-crise-quem-e-catherine-pollard-nova-secretaria-geral-da-onu.ghtml",
+      "publishedAt": "2026-12-21T21:40:18.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T04:06:56.027Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a1da9e99e7cd656671731735",
       "title": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
       "summary": "Equipes de monitoramento identificaram redução do óleo disperso no litoral da Paraíba, Pernambuco e Rio Grande do Norte. O Ministério do Meio Ambiente e Mudança do Clima informou que não foram mais identificadas manchas de óleo no mar.",
@@ -1336,6 +1364,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "d013ed4a728576f455bc1440",
+      "title": "Comissão aprova 12 recomendações para erradicação da tuberculose no Brasil",
+      "summary": "Dados de 2025 registraram 86.609 novos casos de tuberculose e 6.593 mortes no Brasil. A comissão aprovou 12 recomendações para a erradicação da doença.",
+      "repertoryTip": "Cite como exemplo de desafio de saúde pública e desigualdade social no Brasil, vinculando à necessidade de políticas de prevenção e acesso ao SUS.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Tuberculose",
+        "Saúde Pública",
+        "SUS",
+        "Mortalidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331929-comissao-aprova-12-recomendacoes-para-a-erradicacao-da-tuberculose",
+      "publishedAt": "2026-12-21T18:04:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T04:06:56.027Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c327315c56a8d7ac01d3066f",
       "title": "UEM forma novos profissionais com extensão incorporada aos currículos",
       "summary": "Levantamentos apontam avanço na graduação e crescimento de projetos, bolsas e ações voltadas à comunidade, com a extensão incorporada aos currículos de cursos da Universidade Estadual de Maringá (UEM).",
@@ -1389,6 +1445,34 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T18:06:45.160Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "7b52d3f20e5916609d9cadb4",
+      "title": "Câmara aprova criação de 48 cargos de desembargador para TRFs",
+      "summary": "A Câmara dos Deputados aprovou a criação de 48 cargos de desembargador para tribunais regionais federais. O projeto de lei será enviado ao Senado.",
+      "repertoryTip": "Cite para debater estrutura do Judiciário brasileiro, acesso à justiça e expansão da infraestrutura jurídica no país.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Judiciário",
+        "Direito",
+        "Tribunais Regionais Federais",
+        "Legislação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331943-camara-aprova-criacao-de-48-cargos-de-desembargador-para-tribunais-regionais-federais",
+      "publishedAt": "2026-12-21T17:44:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T04:06:56.027Z",
+      "relevanceScore": 3
     },
     {
       "id": "1b067d10b02b1f7855fbbc66",
@@ -6736,6 +6820,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "0da077dbc5ddb1b2557078cb",
+      "title": "Sisu 2027: inscrições começam em 19 de janeiro",
+      "summary": "As inscrições no Sistema de Seleção Unificada (Sisu) de 2027 começam no dia 19 de janeiro e vão até 23 de janeiro. O programa seleciona estudantes para instituições públicas de ensino superior pelo desempenho no ENEM.",
+      "repertoryTip": "Cite como mecanismo de democratização do acesso ao ensino superior público e política educacional federal vinculada ao ENEM.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Sisu",
+        "Ensino Superior",
+        "ENEM",
+        "MEC"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/18/sisu-2027-inscricoes-comecam-em-19-de-janeiro-confira-o-cronograma.ghtml",
+      "publishedAt": "2026-12-18T13:43:27.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T04:06:56.027Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c25eb346816ee1a394585da1",
       "title": "Cooperativa de Rondônia gera renda com restauração de áreas destruídas",
       "summary": "A Coopprojirau, cooperativa de Rondônia, mantém ações de restauração ambiental e diversifica fontes de renda mesmo diante da paralisação de parte da agroindústria local.",
@@ -6818,6 +6929,34 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-22T02:06:39.009Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "52d73627cd4fbf0ede7a1156",
+      "title": "Retrocesso dos EUA no controle do sarampo e desafios para o Brasil",
+      "summary": "O Brasil precisa de vigilância epidemiológica atenta e sensível para detectar precocemente casos suspeitos e de mobilização social para manter a cobertura vacinal elevada.",
+      "repertoryTip": "Aborde como exemplo de ameaça à saúde pública global e a importância da vacinação e da ciência para o controle de doenças infecciosas.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Sarampo",
+        "Vacinação",
+        "Epidemiologia",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-retrocesso-dos-estados-unidos-no-controle-do-sarampo-e-os-desafios-para-o-brasil-298532",
+      "publishedAt": "2026-12-18T10:06:22.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T04:06:56.027Z",
+      "relevanceScore": 5
     },
     {
       "id": "b7916b5cd5c4b71b3ecd4a5e",
@@ -7099,6 +7238,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "0c94d6d284ef008392c72e5b",
+      "title": "Pão quentinho já estava na dieta amazônica antes da colonização, revela estudo",
+      "summary": "Pesquisa identificou variedades de técnicas e ingredientes usados na Amazônia antes da colonização, confrontando a ideia de que a floresta sempre foi um ambiente hostil.",
+      "repertoryTip": "Use para demonstrar a sofisticação de povos originários e a importância da biodiversidade amazônica como patrimônio cultural e alimentar.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Povos Originários",
+        "Alimentação",
+        "Arqueologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Biologia"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/pao-quentinho-ja-estava-na-dieta-amazonica-desde-antes-da-colonizacao-revela-estudo/",
+      "publishedAt": "2026-12-10T19:01:22.000Z",
+      "publishedDate": "2026-12-10",
+      "curatedAt": "2026-12-22T04:06:56.027Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1e1ca2f65b10c4eb787085ba",
       "title": "OPAS adverte que risco de dengue persiste apesar da queda de casos e pede preparação para El Niño",
       "summary": "A Organização Pan-Americana da Saúde (OPAS/OMS) alerta que o risco de dengue permanece mesmo com a redução de casos e recomenda preparação para possíveis impactos do fenômeno El Niño.",
@@ -7156,6 +7323,15 @@
     }
   ],
   "syncRuns": [
+    {
+      "id": 437,
+      "checkedAt": "2026-12-22T04:06:31.819Z",
+      "sourcesChecked": 29,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 436,
       "checkedAt": "2026-12-22T03:36:07.316Z",
@@ -7326,16 +7502,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 417,
-      "checkedAt": "2026-12-21T18:06:14.772Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T03:36:07.316Z"
+  "updatedAt": "2026-12-22T04:06:31.819Z"
 }
