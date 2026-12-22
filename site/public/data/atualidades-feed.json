@@ -1,6 +1,115 @@
 {
   "items": [
     {
+      "id": "ea7f53706e2411a5bda1a5ff",
+      "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "summary": "Equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, Pernambuco e Rio Grande do Norte. Pequenos fragmentos do material ainda foram encontrados espalhados pela areia, ocupando menos de 1% da faixa de areia nos trechos atingidos.",
+      "repertoryTip": "Cite como exemplo de desastre ambiental e desafios de monitoramento e limpeza de biomas costeiros, abordando responsabilidade estatal e impactos socioambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Poluição Marinha",
+        "Nordeste",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+      "publishedAt": "2026-12-22T21:58:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T22:06:24.812Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "623340a01bbf05ab8111c5cc",
+      "title": "BC comunica vazamento de dados de mais de 471 mil chaves Pix da Neon",
+      "summary": "O Banco Central informou incidente de segurança com dados pessoais vinculados a 471.843 chaves Pix da Neon Pagamentos. Dados expostos incluem nome, CPF, instituição, agência, número e tipo da conta.",
+      "repertoryTip": "Aborde como exemplo de desafios da transformação digital, proteção de dados pessoais (LGPD) e segurança financeira no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Proteção de Dados",
+        "Pix",
+        "Segurança Digital"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Matemática"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
+      "publishedAt": "2026-12-22T21:56:41.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T22:06:24.812Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6f366c0338bac2ea8cf8c1a3",
+      "title": "Alemanha prende suspeitos de planejar ataque a fábrica de armas",
+      "summary": "Dois homens foram detidos sob acusação de planejar ataque incendiário a fábrica que produz componentes para drones montados na Ucrânia. O envolvimento da Rússia não está descartado.",
+      "repertoryTip": "Use para discutir geopolítica do conflito Rússia-Ucrânia, segurança internacional e o papel de países terceiros na cadeia de armamentos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Rússia-Ucrânia",
+        "Segurança Internacional",
+        "Indústria de Defesa"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/alemanha-prende-suspeitos-de-planejar-ataque-a-f%C3%A1brica-de-armas/a-80282507?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T21:52:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T22:06:24.812Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "32dd9e7eff244c5c919fc16f",
+      "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+      "summary": "Prefeitura do Rio de Janeiro estima 1,1 milhão de turistas entre 23 de dezembro e 3 de janeiro, com aumento de 7,4% de visitantes nacionais e 8,2% de internacionais. Plano operacional foi apresentado para o período.",
+      "repertoryTip": "Cite para discutir turismo como atividade econômica, urbanização, sazonalidade e impactos nas cidades grandes.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Turismo",
+        "Rio de Janeiro",
+        "Economia Local"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+      "publishedAt": "2026-12-22T21:47:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-22T22:06:24.812Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "61b0ed58b415b2b2751b4a64",
       "title": "Avanço da IA aumenta riscos de cibersegurança para bancos digitais",
       "summary": "Novos modelos de inteligência artificial expõem vulnerabilidades em velocidade sem precedentes, permitindo que agentes pouco sofisticados as explorem em larga escala.",
@@ -12412,6 +12521,15 @@
   ],
   "syncRuns": [
     {
+      "id": 473,
+      "checkedAt": "2026-12-22T22:06:06.431Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 472,
       "checkedAt": "2026-12-22T21:36:24.340Z",
       "sourcesChecked": 33,
@@ -12581,16 +12699,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 453,
-      "checkedAt": "2026-12-22T12:06:20.354Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T21:36:24.340Z"
+  "updatedAt": "2026-12-22T22:06:06.431Z"
 }
