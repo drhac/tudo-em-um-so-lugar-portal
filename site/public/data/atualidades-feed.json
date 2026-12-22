@@ -1004,6 +1004,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "c35f695eb01df97a760fe5fd",
+      "title": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+      "summary": "O pesquisador Eliseu Alves, um dos idealizadores e primeiros dirigentes da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), morreu aos 95 anos. O senador Confúcio Moura homenageou sua contribuição para a criação da instituição e para o desenvolvimento da agricultura brasileira.",
+      "repertoryTip": "Cite a Embrapa como exemplo de política pública de Estado e ciência aplicada ao desenvolvimento nacional, vinculando soberania alimentar e tecnologia agrícola.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Embrapa",
+        "Agricultura Brasileira",
+        "Ciência e Tecnologia",
+        "Desenvolvimento Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confucio-lamenta-morte-de-eliseu-alves-um-dos-fundadores-da-embrapa",
+      "publishedAt": "2026-12-21T20:34:04.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T05:36:38.435Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1f3575c98d4dcf54b51d98fe",
       "title": "Governador de Sergipe presidirá o Consórcio Nordeste em 2027",
       "summary": "O governador de Sergipe, Fábio Mitidieri, foi eleito por unanimidade para presidir o Consórcio Nordeste em 2027. O grupo reúne os nove estados da região desde 2019 para estimular cooperação, atrair investimentos e viabilizar projetos conjuntos.",
@@ -1277,6 +1306,34 @@
       "publishedAt": "2026-12-21T19:06:19.586Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T19:06:48.545Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "80f7e6a25c3e6c27e160752b",
+      "title": "Premiê da Groenlândia diz que temia captura por militares dos EUA e traçou plano de contingência",
+      "summary": "O primeiro-ministro da Groenlândia, Jens-Frederik Nielsen, revelou que o governo do território elaborou um plano para o caso de captura por militares dos Estados Unidos, citando o precedente do ex-presidente venezuelano Nicolás Maduro.",
+      "repertoryTip": "Use como exemplo de tensões geopolíticas contemporâneas, soberania nacional e disputas por territórios estratégicos no Ártico.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Soberania Nacional",
+        "Relações Internacionais",
+        "Ártico"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/groenlandia-diz-ter-feito-plano-em-caso-de-eua-capturarem-premie-do-territorio.ghtml",
+      "publishedAt": "2026-12-21T19:04:48.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T05:36:38.435Z",
       "relevanceScore": 5
     },
     {
@@ -1696,6 +1753,63 @@
       "publishedAt": "2026-12-21T17:26:00.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T18:06:45.160Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "945ad6300c8d60345ecbdade",
+      "title": "Sicília oferece 500 euros mensais para conter êxodo de jovens",
+      "summary": "A região italiana da Sicília aprovou benefício de 500 euros mensais para jovens de 18 a 25 anos que decidirem permanecer na ilha. A medida tenta conter a fuga de cérebros e a perda de mão de obra local.",
+      "repertoryTip": "Use como exemplo comparativo de políticas públicas para retenção de população jovem e combate à desertificação demográfica em regiões periféricas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Migrações",
+        "Desenvolvimento Regional",
+        "Políticas Públicas",
+        "Juventude"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/sic%C3%ADlia-oferece-500-euros-mensais-para-conter-%C3%AAxodo-de-jovens/a-80272317?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-21T17:23:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T05:36:38.435Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "085e2e6b50175569a8df3938",
+      "title": "Câmara aprova destinação de emendas de bancada estadual a fundos municipais de assistência social",
+      "summary": "A Câmara dos Deputados aprovou projeto que permite a destinação de emendas de bancada estadual a múltiplos fundos municipais de assistência social. A proposta será enviada ao Senado para apreciação.",
+      "repertoryTip": "Use como exemplo de descentralização de recursos públicos e fortalecimento do Sistema Único de Assistência Social (SUAS) na argumentação sobre políticas sociais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Assistência Social",
+        "Políticas Públicas",
+        "Federalismo",
+        "Direitos Sociais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1331933-camara-aprova-destinacao-de-emendas-de-bancada-estadual-a-multiplos-fundos-municipais-de-assistencia-social",
+      "publishedAt": "2026-12-21T17:16:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T05:36:38.435Z",
       "relevanceScore": 4
     },
     {
@@ -7213,6 +7327,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "e6205b62f9c9ea0b9677b3ce",
+      "title": "Recuperação do financiamento da Ciência no Brasil deve assegurar equidade regional",
+      "summary": "Artigo aponta que a recuperação do financiamento científico é uma conquista, mas o verdadeiro êxito da política científica brasileira será medido pela capacidade de transformar a geografia histórica das oportunidades no país.",
+      "repertoryTip": "Cite como repertório sobre desigualdades regionais e a importância da ciência para o desenvolvimento nacional e redução de disparidades entre regiões.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Ciência e Tecnologia",
+        "Desigualdade Regional",
+        "Financiamento Público",
+        "Desenvolvimento Nacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/recuperacao-do-financiamento-da-ciencia-no-brasil-tambem-deve-assegurar-a-equidade-regional-299034",
+      "publishedAt": "2026-12-18T10:05:18.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T05:36:38.435Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b7916b5cd5c4b71b3ecd4a5e",
       "title": "Pesquisa aponta que obras na BR-319 favorecem crime organizado na Amazônia",
       "summary": "Estudo com participação do Ministério da Defesa evidencia que a recuperação da BR-319 favorece a expansão do crime organizado na Amazônia e recomenda a suspensão das obras e implementação de rede permanente de postos de fiscalização.",
@@ -7407,6 +7550,34 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-22T05:06:31.566Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "6af36affcbc33d6790ee2f69",
+      "title": "Cursos de medicina adotam medidas emergenciais após desempenho insatisfatório no Enamed",
+      "summary": "Após um terço dos cursos de medicina ter desempenho insatisfatório na estreia do Enamed em 2025, faculdades recorreram a medidas emergenciais. Dos 104 cursos na 'zona de punição', 62 conseguiram subir de conceito.",
+      "repertoryTip": "Cite o Enamed como exemplo de avaliação externa da qualidade do ensino superior e a importância da regulação e accountability na formação profissional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Avaliação Educacional",
+        "Medicina",
+        "Qualidade do Ensino"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/17/estragegias-cursos-de-medicina-tentaram-sair-do-buraco-no-enamed.ghtml",
+      "publishedAt": "2026-12-17T07:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T05:36:38.435Z",
+      "relevanceScore": 4
     },
     {
       "id": "74e2c283d6f5ee48cdc92a71",
@@ -7691,6 +7862,15 @@
   ],
   "syncRuns": [
     {
+      "id": 440,
+      "checkedAt": "2026-12-22T05:36:13.445Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 439,
       "checkedAt": "2026-12-22T05:06:08.249Z",
       "sourcesChecked": 33,
@@ -7860,16 +8040,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 420,
-      "checkedAt": "2026-12-21T19:36:14.357Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T05:06:08.249Z"
+  "updatedAt": "2026-12-22T05:36:13.445Z"
 }
