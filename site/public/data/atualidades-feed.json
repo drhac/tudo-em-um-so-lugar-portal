@@ -169,6 +169,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "081eeb3603ce10a4e84f3f43",
+      "title": "Regulamentação da profissão de brigadista florestal vai à sanção",
+      "summary": "O Senado aprovou projeto de lei que cria e regulamenta a profissão de brigadista florestal, estabelecendo regras de formação, direitos e proteção, além de reconhecer comunidades tradicionais e voluntários no combate a incêndios.",
+      "repertoryTip": "Use como repertório sobre proteção ambiental, valorização do trabalho e reconhecimento de comunidades tradicionais na gestão de biomas e prevenção de desastres climáticos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Brigadista Florestal",
+        "Combate a Incêndios",
+        "Comunidades Tradicionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/regulamentacao-da-profissao-de-brigadista-florestal-vai-a-sancao",
+      "publishedAt": "2026-12-21T22:47:08.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T00:36:32.670Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2b0df890254ad3fe2205beae",
       "title": "SpaceX lança Starship e recupera propulsor em teste de voo",
       "summary": "O mega foguete Starship decolou da Starbase, no Texas, e conseguiu capturar o propulsor do primeiro estágio de volta à plataforma de lançamento, aproximando a empresa da reutilização total dos estágios.",
@@ -2163,6 +2191,33 @@
       "publishedAt": "2026-12-21T11:26:25.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T13:37:05.307Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a2f7f1bd058b520e8294e4b5",
+      "title": "Previsão de Sam Altman de avançar mil anos de Ciência em um ano é argumento de venda",
+      "summary": "O artigo argumenta que, embora a IA possa transformar a produção do conhecimento, a velocidade das descobertas científicas não depende apenas da capacidade computacional.",
+      "repertoryTip": "Use para discutir inteligência artificial, limites da tecnologia na produção científica e a necessidade de pensamento crítico frente a promessas tecnológicas exageradas.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Ciência",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/previsao-de-sam-altman-de-avancar-mil-anos-de-ciencia-em-apenas-um-ano-e-apenas-argumento-de-venda-299247",
+      "publishedAt": "2026-12-21T11:15:31.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T00:36:32.670Z",
       "relevanceScore": 4
     },
     {
@@ -6125,64 +6180,18 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-19T06:51:28.612Z",
       "relevanceScore": 4
-    },
-    {
-      "id": "957d7c4089023b4295f96a6a",
-      "title": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde",
-      "summary": "A Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde, ampliando cooperação técnica entre as instituições dos dois países.",
-      "repertoryTip": "Cite como exemplo de cooperação internacional Sul-Sul em saúde e biotecnologia em redações sobre ciência e desenvolvimento.",
-      "axis": "saude",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Fiocruz",
-        "Biotecnologia",
-        "Cooperação Internacional",
-        "Saúde"
-      ],
-      "subjects": [
-        "Biologia",
-        "Redação"
-      ],
-      "sourceName": "Agência Fiocruz",
-      "sourceDomain": "agencia.fiocruz.br",
-      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-saude",
-      "publishedAt": "2026-12-18T15:34:52.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-19T00:21:36.184Z",
-      "relevanceScore": 4
-    },
-    {
-      "id": "71da40c5dd54897aa10ee432",
-      "title": "Brasil após o G20 de Miami: desafios da política externa de Lula",
-      "summary": "Artigo analisa a projeção do Brasil como liderança do Sul Global na política externa de Lula 4. Discute os desafios de sustentar ambições globais sem uma base regional sólida, após a presidência brasileira do G20.",
-      "repertoryTip": "Aplique em redações sobre geopolítica, papel do Brasil no cenário internacional e relações entre países do Sul Global.",
-      "axis": "geografico",
-      "secondaryAxes": [
-        "historico"
-      ],
-      "topics": [
-        "Política Externa",
-        "G20",
-        "Sul Global",
-        "Geopolítica"
-      ],
-      "subjects": [
-        "Geografia",
-        "História",
-        "Redação"
-      ],
-      "sourceName": "The Conversation Brasil",
-      "sourceDomain": "theconversation.com",
-      "sourceUrl": "https://theconversation.com/brasil-apos-o-g20-de-miami-os-desafios-da-politica-externa-de-lula-299470",
-      "publishedAt": "2026-12-18T15:17:47.000Z",
-      "publishedDate": "2026-12-18",
-      "curatedAt": "2026-12-18T18:36:38.609Z",
-      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 430,
+      "checkedAt": "2026-12-22T00:36:06.894Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 429,
       "checkedAt": "2026-12-22T00:06:13.909Z",
@@ -6353,16 +6362,7 @@
       "itemsAdded": 8,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 410,
-      "checkedAt": "2026-12-21T14:36:22.628Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T00:06:13.909Z"
+  "updatedAt": "2026-12-22T00:36:06.894Z"
 }
