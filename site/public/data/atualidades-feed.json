@@ -449,6 +449,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "b49fe89360c2d36fc851d46f",
+      "title": "Senado aprova tempo pedagógico em secretarias como magistério para aposentadoria",
+      "summary": "O Senado decidiu que atividades pedagógicas exercidas em secretarias de Educação contarão como tempo de magistério para aposentadoria. Também será considerado continuidade o afastamento para treinamento ou pós-graduação stricto sensu.",
+      "repertoryTip": "Use para discutir a valorização dos profissionais da educação e a relação entre legislação trabalhista e a qualidade do ensino público no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Aposentadoria",
+        "Magistério",
+        "Política Educacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio",
+      "publishedAt": "2026-12-21T21:38:36.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T02:06:39.009Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2397939e1825b40d42467981",
       "title": "Meninas que defenderam igualdade de gênero em 1971 questionavam falta de oportunidades",
       "summary": "Em 1971, Polly Weitzman e Vivienne Cole questionavam por que as mulheres tinham tão poucas oportunidades profissionais, com comentários à frente de seu tempo.",
@@ -2332,6 +2360,33 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T01:06:54.596Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "0b2e728b08894ceca4c1af99",
+      "title": "Ciência analisa treino cerebral para prevenir declínio cognitivo na terceira idade",
+      "summary": "Pesquisa indica que, mesmo diante de dificuldades cognitivas na velhice, ainda há oportunidades para melhorar essas habilidades por meio de estímulos e treinos específicos.",
+      "repertoryTip": "Utilize para discutir envelhecimento populacional, saúde mental do idoso e a importância de políticas públicas de cuidado e inclusão social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Envelhecimento",
+        "Saúde Mental",
+        "Cognição"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-que-diz-a-ciencia-sobre-as-dicas-de-treino-cerebral-que-prometem-prevenir-o-declinio-cognitivo-299245",
+      "publishedAt": "2026-12-21T11:15:14.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T02:06:39.009Z",
+      "relevanceScore": 3
     },
     {
       "id": "dc25b356053f41255d9282b9",
@@ -6380,6 +6435,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "766a753f8271d09cc934f5ff",
+      "title": "Cinco estados avançam na implementação do Código Florestal, aponta estudo",
+      "summary": "Estudo da CPI/PUC-Rio indica que processos de automação impulsionaram a implementação do Código Florestal em cinco estados. Ainda há desafios para ampliar a regularização de passivos ambientais no CAR.",
+      "repertoryTip": "Apresente como repertório sobre sustentabilidade e gestão ambiental, conectando tecnologia, legislação e preservação de biomas na Redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Código Florestal",
+        "Meio Ambiente",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/cinco-estados-avancam-na-implementacao-do-codigo-florestal-afirma-estudo/",
+      "publishedAt": "2026-12-18T10:11:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T02:06:39.009Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a26c7a3b7cc78a32035022ab",
       "title": "Medicina da Unicamp atinge nota máxima no Enamed pelo segundo ano consecutivo",
       "summary": "A avaliação nacional verifica a formação oferecida, o desempenho dos estudantes em competências clínicas e habilidades práticas, e o curso de Medicina da Unicamp obteve nota máxima novamente.",
@@ -6462,6 +6544,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "74e2c283d6f5ee48cdc92a71",
+      "title": "Mineração de terras-raras no Brasil avança, mas falta mão de obra qualificada",
+      "summary": "O Brasil possui a segunda maior reserva mundial de terras-raras, mas extrai pouco. O setor se moderniza, porém enfrenta escassez de profissionais qualificados para a nova fase da mineração.",
+      "repertoryTip": "Cite para abordar a transição energética, a importância de minerais estratégicos e a necessidade de investimento em educação técnica e profissionalizante.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Terras-raras",
+        "Mineração",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/a-mineracao-do-futuro-e-o-futuro-da-mineracao/",
+      "publishedAt": "2026-12-16T14:43:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-22T02:06:39.009Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f8fdf22cd80ff04179ca3b10",
       "title": "OPAS lança roteiro regional para fortalecer qualidade do ar e saúde",
       "summary": "A Organização Pan-Americana da Saúde (OPAS/OMS) apresentou um roteiro regional para fortalecer ações em qualidade do ar e saúde, visando reduzir impactos da poluição atmosférica na população.",
@@ -6517,9 +6626,45 @@
       "publishedDate": "2026-12-09",
       "curatedAt": "2026-12-22T01:36:29.768Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "4340870eef4816947d638047",
+      "title": "Mortes por sarampo atingem mínimo histórico, mas lacunas de imunização ameaçam avanços",
+      "summary": "A OPAS/OMS registrou o menor número histórico de mortes por sarampo. No entanto, o organismo alerta que falhas na cobertura vacinal podem reverter os avanços conquistados na imunização.",
+      "repertoryTip": "Cite como exemplo de tensão entre avanços científicos e desafios de gestão pública de saúde, defendendo a importância da vacinação universal e do SUS para garantir direitos sociais.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Sarampo",
+        "Imunização",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "OPAS / OMS Brasil",
+      "sourceDomain": "www.paho.org",
+      "sourceUrl": "https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
+      "publishedAt": "2026-11-30T21:18:00.000Z",
+      "publishedDate": "2026-11-30",
+      "curatedAt": "2026-12-22T02:06:39.009Z",
+      "relevanceScore": 5
     }
   ],
   "syncRuns": [
+    {
+      "id": 433,
+      "checkedAt": "2026-12-22T02:06:13.407Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 432,
       "checkedAt": "2026-12-22T01:36:11.166Z",
@@ -6690,16 +6835,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 413,
-      "checkedAt": "2026-12-21T16:06:12.729Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T01:36:11.166Z"
+  "updatedAt": "2026-12-22T02:06:13.407Z"
 }
