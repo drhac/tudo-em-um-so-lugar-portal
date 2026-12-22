@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "a6563ebc72b3ce6b37df829b",
+      "title": "STF levará reforma tributária ao plenário físico após destaque de Dino",
+      "summary": "O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a homologação do acordo sobre a cobrança dos tributos criados pela reforma tributária. A análise será reiniciada no plenário físico do STF, em data a ser definida pelo presidente Edson Fachin.",
+      "repertoryTip": "Cite como exemplo de tensão entre Judiciário e política fiscal na discussão da reforma tributária brasileira, útil para argumentar sobre tributação progressiva e justiça fiscal na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "STF",
+        "Política Fiscal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+      "publishedAt": "2026-12-22T00:41:00.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T01:06:54.596Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ede6001c56da3a158084621c",
       "title": "TSE apura redução na frota de ônibus em Salvador durante segundo turno de 2026",
       "summary": "O Tribunal Superior Eleitoral (TSE) vai apurar a redução na frota de ônibus em circulação em Salvador no dia 25 de outubro, data do segundo turno das eleições de 2026. A Ação de Investigação Judicial Eleitoral (Aije) foi recebida pelo corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva.",
@@ -222,6 +250,34 @@
       "publishedAt": "2026-12-21T22:37:14.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T23:06:52.670Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a6d63c7fdd8173677067b2f0",
+      "title": "Senador defende Lei da Reciprocidade contra restrições da UE à carne brasileira",
+      "summary": "O presidente do Senado, Davi Alcolumbre, endossou manifestação da senadora Tereza Cristina sobre restrições impostas pela União Europeia à carne brasileira, pedindo aplicação da Lei da Reciprocidade Econômica para adotar contramedidas.",
+      "repertoryTip": "Apresente como exemplo de disputa comercial e soberania nacional em relações internacionais, relevante para temas de agronegócio, protecionismo e geopolítica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Agronegócio",
+        "União Europeia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/restricoes-a-carne-brasileira-davi-defende-lei-da-reciprocidade-com-uniao-europeia",
+      "publishedAt": "2026-12-21T22:34:39.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T01:06:54.596Z",
       "relevanceScore": 4
     },
     {
@@ -2218,6 +2274,34 @@
       "publishedAt": "2026-12-21T11:15:31.000Z",
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-22T00:36:32.670Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "caa8ccb28f497d376a1ba8ad",
+      "title": "Defesa Civil: próxima gestão federal precisa mudar para proteger melhor a população",
+      "summary": "O Brasil ganhou em 2025 seu primeiro Plano Nacional de Proteção e Defesa Civil, mas levantamento do TCU mostra que o país ainda destina mais recursos ao atendimento e recuperação após desastres do que à prevenção.",
+      "repertoryTip": "Cite como exemplo de gestão de riscos e desastres ambientais, conectando prevenção, mudanças climáticas e responsabilidade do Estado na proteção da população.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Defesa Civil",
+        "Desastres Naturais",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/defesa-civil-o-que-a-proxima-gestao-federal-precisa-mudar-para-proteger-melhor-a-populacao-299059",
+      "publishedAt": "2026-12-21T11:15:21.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-22T01:06:54.596Z",
       "relevanceScore": 4
     },
     {
@@ -6180,9 +6264,128 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-19T06:51:28.612Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "0c7560453a2085187f7beebd",
+      "title": "Ciência mundial cresce cinco vezes em 30 anos com Ásia no topo",
+      "summary": "A produção científica mundial disparou e mudou de eixo nos últimos 30 anos, com a Ásia assumindo a liderança na produção de conhecimento científico global.",
+      "repertoryTip": "Use para discutir geopolítica do conhecimento, desigualdade científica global e a ascensão asiática na produção de pesquisa, relevante para redações sobre ciência e tecnologia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Produção Científica",
+        "Ásia",
+        "Geopolítica do Conhecimento"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/ciencia-mundial-cresce-cinco-vezes-em-30-anos-com-asia-no-topo/",
+      "publishedAt": "2026-12-18T14:13:20.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T01:06:54.596Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c25eb346816ee1a394585da1",
+      "title": "Cooperativa de Rondônia gera renda com restauração de áreas destruídas",
+      "summary": "A Coopprojirau, cooperativa de Rondônia, mantém ações de restauração ambiental e diversifica fontes de renda mesmo diante da paralisação de parte da agroindústria local.",
+      "repertoryTip": "Apresente como caso de economia sustentável e restauração ecológica na Amazônia, unindo preservação ambiental, geração de renda e desenvolvimento local.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Restauração Ecológica",
+        "Amazônia",
+        "Economia Solidária"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/como-uma-cooperativa-de-rondonia-gera-renda-com-restauracao-de-areas-destruidas-pelo-homem/",
+      "publishedAt": "2026-12-18T13:38:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-22T01:06:54.596Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a26c7a3b7cc78a32035022ab",
+      "title": "Medicina da Unicamp atinge nota máxima no Enamed pelo segundo ano consecutivo",
+      "summary": "A avaliação nacional verifica a formação oferecida, o desempenho dos estudantes em competências clínicas e habilidades práticas, e o curso de Medicina da Unicamp obteve nota máxima novamente.",
+      "repertoryTip": "Cite como exemplo de excelência no ensino médico brasileiro e qualidade da formação em saúde pública, útil para discussões sobre educação e SUS.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Enamed",
+        "Medicina",
+        "Unicamp"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da Unicamp",
+      "sourceDomain": "jornal.unicamp.br",
+      "sourceUrl": "https://jornal.unicamp.br/noticias/2026/12/17/medicina-atinge-nota-maxima-no-enamed-pelo-segundo-ano-consecutivo/",
+      "publishedAt": "2026-12-17T18:31:45.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-22T01:06:54.596Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "f8fdf22cd80ff04179ca3b10",
+      "title": "OPAS lança roteiro regional para fortalecer qualidade do ar e saúde",
+      "summary": "A Organização Pan-Americana da Saúde (OPAS/OMS) apresentou um roteiro regional para fortalecer ações em qualidade do ar e saúde, visando reduzir impactos da poluição atmosférica na população.",
+      "repertoryTip": "Use como repertório sobre saúde ambiental e políticas públicas de prevenção, conectando qualidade do ar a direitos humanos e desenvolvimento sustentável.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Qualidade do Ar",
+        "Saúde Pública",
+        "OPAS/OMS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "OPAS / OMS Brasil",
+      "sourceDomain": "www.paho.org",
+      "sourceUrl": "https://www.paho.org/en/news/14-12-2026-paho-launches-regional-roadmap-strengthen-action-air-quality-and-health",
+      "publishedAt": "2026-12-14T20:18:09.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-22T01:06:54.596Z",
+      "relevanceScore": 4
     }
   ],
   "syncRuns": [
+    {
+      "id": 431,
+      "checkedAt": "2026-12-22T01:06:12.710Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
     {
       "id": 430,
       "checkedAt": "2026-12-22T00:36:06.894Z",
@@ -6353,16 +6556,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 411,
-      "checkedAt": "2026-12-21T15:06:13.473Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 8,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-22T00:36:06.894Z"
+  "updatedAt": "2026-12-22T01:06:12.710Z"
 }
