@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "65dd204ac727a6a8bd4c7bf4",
+      "title": "Chester menor, panetone zero e menos álcool: como a indústria se adapta ao Natal na era das canetas emagrecedoras",
+      "summary": "Empresas como Cacau Show, Perdigão e Diageo diversificam portfólios com chocolates funcionais, porções menores de Chester e drinques com menor teor alcoólico. Vendas de panetones e chocolates recuaram, assim como maionese, frios e embutidos usados na ceia de Natal dos brasileiros.",
+      "repertoryTip": "Use como exemplo de transformação dos hábitos de consumo e influência de tecnologias farmacêuticas na economia e no comportamento social, útil para redações sobre consumo, saúde e mercado.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Consumo",
+        "Indústria Alimentícia",
+        "Saúde",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/empreendedorismo/noticia/2026/12/23/chester-menor-panetone-zero-e-menos-alcool-como-a-industria-se-adapta-ao-natal-na-era-das-canetas-emagrecedoras.ghtml",
+      "publishedAt": "2026-12-23T06:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T06:06:28.374Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e39cbe70670d5e6a249b6241",
       "title": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco",
       "summary": "Especialistas alertam que o avanço da inteligência artificial gera novas ameaças cibernéticas à segurança de serviços bancários online, criptomoedas e infraestrutura financeira. A Agência de Segurança Nacional dos EUA (NSA) e oito grandes instituições apontam riscos crescentes.",
@@ -8851,6 +8880,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "b2892891545ec2b9e8ed6742",
+      "title": "Brasil deve registrar menor número de casos de malária em 48 anos",
+      "summary": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço da Reunião Nacional de Malária. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos, indicando menos de 100 mil notificações no ano. Em 2025, o país registrou aproximadamente 118 mil casos, uma queda de 15%.",
+      "repertoryTip": "Cite como exemplo de avanço em políticas públicas de saúde e controle de doenças negligenciadas, vinculando ao SUS e à vigilância epidemiológica em redações sobre saúde pública ou desenvolvimento social.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Malária",
+        "Saúde Pública",
+        "SUS",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+      "publishedAt": "2026-12-19T19:51:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-23T06:06:28.374Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e1ba572c3a63588b8affe47b",
       "title": "Reforma tributária: governo propõe adiamento da cobrança de CBS e IBS para março de 2027",
       "summary": "O Ministério da Fazenda anunciou proposta de adiamento para março de 2027 da cobrança dos novos tributos criados pela reforma tributária. A iniciativa atende a pedido de confederações empresariais e depende de aprovação do STF.",
@@ -12389,6 +12447,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "ae25e7ba963a0cf22e2ec086",
+      "title": "Agentes Codificadores e Vibe Coding",
+      "summary": "Coluna analisa o uso de agentes de inteligência artificial na criação de softwares, suas possibilidades de democratização da programação e os riscos para a segurança e a formação de novos profissionais.",
+      "repertoryTip": "Cite como exemplo de impacto da inteligência artificial na educação tecnológica e no mercado de trabalho, relevante para redações sobre tecnologia, educação e futuro das profissões.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Programação",
+        "Educação Tecnológica",
+        "Mercado de Trabalho"
+      ],
+      "subjects": [
+        "Matemática",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/radio-usp/agentes-codificadores-e-vibe-coding/",
+      "publishedAt": "2026-12-18T11:42:45.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-23T06:06:28.374Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4f36bbaedf601110b8b370b1",
       "title": "COP 31 ainda deve respostas às juventudes",
       "summary": "Artigo do ((o))eco cobra que a COP 31 dê respostas às juventudes climáticas, afirmando que o presente e o futuro não podem ficar nas mãos de quem reduz a vida ao lucro e ignora compromissos que saem do papel.",
@@ -13972,6 +14059,15 @@
   ],
   "syncRuns": [
     {
+      "id": 489,
+      "checkedAt": "2026-12-23T06:06:11.421Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 488,
       "checkedAt": "2026-12-23T05:36:14.204Z",
       "sourcesChecked": 33,
@@ -14141,16 +14237,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 469,
-      "checkedAt": "2026-12-22T20:06:14.530Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T05:36:14.204Z"
+  "updatedAt": "2026-12-23T06:06:11.421Z"
 }
