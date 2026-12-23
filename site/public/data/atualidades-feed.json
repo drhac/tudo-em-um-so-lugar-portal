@@ -13096,6 +13096,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "3bc533663f92087532673022",
+      "title": "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão",
+      "summary": "O Réveillon da Avenida Paulista, em São Paulo, terá 14 horas de shows gratuitos e 16 minutos de queima de fogos silenciosos. A festa começa às 7h do dia 31 de dezembro, com a dupla de DJs Dubdogz durante a 101ª Corrida Internacional de São Silvestre. Às 13h, haverá apresentações religiosas de Flavio Vitor Jr., Frei Gilson e Padre Marcelo Rossi.",
+      "repertoryTip": "Use como exemplo de cultura urbana e eventos públicos em grandes centros, discutindo a relação entre lazer, turismo e a dinâmica das metrópoles brasileiras.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Cultura Urbana",
+        "São Paulo",
+        "Eventos Públicos",
+        "Turismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
+      "publishedAt": "2026-12-17T23:06:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-23T10:06:29.463Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "de568fb0161c3ff75df52406",
       "title": "Surto de mpox atravessa comunidade LGBTQIA+ entre feridas, estigma e pressão por vacinas",
       "summary": "Reportagem aborda como o surto da doença tem afetado a comunidade LGBTQIA+, tratando de feridas, estigma social e pressão por vacinas.",
@@ -13918,6 +13947,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "8a46f625ac947a560ab16b4d",
+      "title": "Cacique Raoni é enterrado em aldeia depois de dois dias de cerimônias",
+      "summary": "O corpo do cacique Raoni Metuktire foi enterrado na aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no Mato Grosso. O líder Mẽbêngôkre (Kayapó) morreu aos 94 anos, após complicações de saúde decorrentes de um câncer no aparelho digestório. Autoridades, incluindo o ministro dos Povos Indígenas, estiveram na aldeia para prestar homenagens.",
+      "repertoryTip": "Cite a morte de Raoni como símbolo da luta indígena pela preservação da Amazônia e dos direitos dos povos originários, conectando à defesa do meio ambiente e à demarcação de terras.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Direitos Indígenas",
+        "Amazônia",
+        "Lideranças Indígenas",
+        "Povos Originários"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias",
+      "publishedAt": "2026-12-16T21:17:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-23T10:06:29.463Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "01e11d4e203c86ec763833d8",
       "title": "Artista Lygia Eluf celebra 70 anos com exposição na Unicamp",
       "summary": "Exposição reúne obras inéditas da professora que marcou a história do Instituto de Artes da Unicamp, em diálogo com desenhos-respostas criados por ex-alunos a partir de suas obras.",
@@ -14594,6 +14652,15 @@
   ],
   "syncRuns": [
     {
+      "id": 497,
+      "checkedAt": "2026-12-23T10:06:07.932Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 496,
       "checkedAt": "2026-12-23T09:36:24.260Z",
       "sourcesChecked": 28,
@@ -14763,16 +14830,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 477,
-      "checkedAt": "2026-12-23T00:06:06.516Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T09:36:24.260Z"
+  "updatedAt": "2026-12-23T10:06:07.932Z"
 }
