@@ -1,6 +1,121 @@
 {
   "items": [
     {
+      "id": "9da26128b9ce416b2e3582a8",
+      "title": "EUA atacam embarcação no Caribe e especialistas denunciam execuções extrajudiciais",
+      "summary": "As Forças Armadas dos EUA informaram que duas pessoas morreram em ataque a uma embarcação no Caribe, alegando alvos “narcoterroristas”. Especialistas em direitos humanos condenam a ação como execuções extrajudiciais. O Comando Sul dos EUA divulgou o ataque nas redes sociais.",
+      "repertoryTip": "Cite como exemplo de violação de direitos humanos e soberania nacional em redações sobre geopolítica, intervenções estrangeiras e Estado Democrático de Direito.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Geopolítica",
+        "Caribe",
+        "Intervenção Militar"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T13:06:36.817Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "854746b971310c33ef70761f",
+      "title": "Câmara aprova Plano Nacional de Cultura com vigência de dez anos",
+      "summary": "Nova lei institui o Plano Nacional de Cultura, com objetivos como distribuição equilibrada de recursos e fortalecimento da presença da cultura nas escolas. A vigência é de dez anos.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de cultura, direito à educação artística e democratização do acesso à cultura no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Política Nacional de Cultura",
+        "Educação Cultural",
+        "Direitos Culturais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332202-retrospectiva-2026-camara-aprova-lei-que-institui-plano-nacional-de-cultura",
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T13:06:36.817Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "649a95c4f8dff33958898b33",
+      "title": "Câmara aprova Política Nacional de Minerais Críticos e rastreabilidade do ouro",
+      "summary": "Deputados aprovaram a Política Nacional de Minerais Críticos e Estratégicos e proposta que cria sistema de rastreabilidade da venda do ouro para coibir o comércio ilegal.",
+      "repertoryTip": "Use como repertório sobre meio ambiente, mineração ilegal, desenvolvimento sustentável e política industrial nacional.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mineração",
+        "Minerais Críticos",
+        "Comércio Ilegal de Ouro",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332194-retrospectiva-2026-camara-aprova-politica-nacional-de-minerais-criticos-e-estrategicos",
+      "publishedAt": "2026-12-23T12:59:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T13:06:36.817Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b1c6142099914790d2b82871",
+      "title": "Operação Anti Impetum investiga suspeitos de planejar ataques à posse presidencial",
+      "summary": "A Polícia Civil do Distrito Federal cumpriu mandados contra 15 suspeitos de mobilização e planejamento de ataques próximos à posse do presidente Lula, em janeiro de 2027. A operação ocorre em oito estados.",
+      "repertoryTip": "Cite em textos sobre democracia brasileira, segurança pública, extremismo político e proteção de instituições democráticas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Democracia",
+        "Segurança Pública",
+        "Extremismo",
+        "Posse Presidencial"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-prevenir-ataques-durante-posse-presidencial",
+      "publishedAt": "2026-12-23T12:31:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T13:06:36.817Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2fafdcb1246a17a8c550a1a0",
       "title": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
       "summary": "O presidente dos EUA não confirmou se assinará projeto que reforça controles sobre exportação de chips avançados de IA à China, mas defendeu venda de chips não de ponta ao país.",
@@ -52,6 +167,34 @@
       "publishedAt": "2026-12-23T12:11:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T12:36:36.017Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "06319a090e0784002b803a05",
+      "title": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 acima do teto da meta de inflação",
+      "summary": "O IBGE divulgou que o IPCA-15, prévia da inflação oficial, subiu 0,67% em dezembro. O resultado fechou 2026 acima do teto da meta de inflação, com destaque para o setor de serviços.",
+      "repertoryTip": "Aplique em redações sobre economia, poder de compra, desigualdade social e impacto da inflação na população de baixa renda.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inflação",
+        "IBGE",
+        "Economia Brasileira",
+        "Custo de Vida"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-sobe-067percent-em-dezembro.ghtml",
+      "publishedAt": "2026-12-23T12:00:32.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T13:06:36.817Z",
       "relevanceScore": 5
     },
     {
@@ -15254,6 +15397,15 @@
   ],
   "syncRuns": [
     {
+      "id": 503,
+      "checkedAt": "2026-12-23T13:06:12.902Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 502,
       "checkedAt": "2026-12-23T12:36:12.036Z",
       "sourcesChecked": 33,
@@ -15423,16 +15575,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 483,
-      "checkedAt": "2026-12-23T03:06:11.377Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T12:36:12.036Z"
+  "updatedAt": "2026-12-23T13:06:12.902Z"
 }
