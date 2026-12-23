@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "4625d03a48351b189965d326",
+      "title": "El Niño na América do Sul: Paraguai declara catástrofe climática e 34 morrem no Peru",
+      "summary": "Deslizamento de terra no sul do Peru matou pelo menos 34 pessoas devido a chuvas intensas do El Niño mais forte já registrado. O Paraguai declarou catástrofe climática diante dos efeitos do fenômeno.",
+      "repertoryTip": "Cite para discutir mudanças climáticas, vulnerabilidade socioambiental e desastres naturais em redações sobre meio ambiente e desenvolvimento sustentável.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "El Niño",
+        "Mudanças Climáticas",
+        "Desastres Ambientais",
+        "América do Sul"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/23/el-nino-na-america-do-sul-paraguai-declara-catastrofe-climatica-e-deslizamentos-de-terra-no-peru-deixa-mortos.ghtml",
+      "publishedAt": "2026-12-23T13:59:44.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T14:06:41.104Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b512b18dee1a18f718c47475",
+      "title": "IBGE: prévia da inflação sobe 0,67% em dezembro e fecha ano em 5,08%",
+      "summary": "A prévia da inflação oficial em dezembro ficou em 0,67%, acelerando em relação a novembro (0,22%). O IPCA-15 fechou o ano em 5,08%, segundo dados divulgados pelo IBGE.",
+      "repertoryTip": "Cite como exemplo de indicador macroeconômico para discutir custo de vida, poder de compra e políticas econômicas em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inflação",
+        "IPCA-15",
+        "Economia Brasileira"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+      "publishedAt": "2026-12-23T13:36:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T14:06:41.104Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "9ed8acec4866866d3488857f",
+      "title": "Coreia do Norte transforma roubo de criptomoedas em indústria estatal",
+      "summary": "Norte-coreanos foram responsáveis por 83% de todas as criptomoedas roubadas no mundo em 2026, segundo empresa. O regime de Kim Jong-un transformou o crime cibernético internacional em indústria estatal.",
+      "repertoryTip": "Use como repertório de geopolítica e segurança digital para abordar ciberguerra, sanções internacionais e financiamento de regimes autoritários.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cibersegurança",
+        "Coreia do Norte",
+        "Criptomoedas",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/coreia-do-norte-transforma-roubo-de-criptomoedas-em-ind%C3%BAstria-estatal/a-80280882?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T13:23:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T14:06:41.104Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "79a4bbf5f112d6ff2e96372c",
       "title": "2026: ano de avanços trabalhistas e novas oportunidades para brasileiros",
       "summary": "Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas aprovadas pelo Congresso Nacional incluem o fim da escala 6x1, ampliação gradual da licença-paternidade e criação de novas oportunidades para microempreendedores individuais (MEIs).",
@@ -389,6 +473,33 @@
       "publishedAt": "2026-12-23T11:36:23.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T12:06:39.493Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "061ea61d06fda5e1c73db061",
+      "title": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo",
+      "summary": "A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos após abordagem da Guarda Civil Metropolitana, que usou spray de pimenta. O caso é tratado como morte suspeita pela 14ª DP de Pinheiros.",
+      "repertoryTip": "Use como exemplo de violação de direitos humanos e violência estatal para discutir segurança pública e cidadania em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Segurança Pública",
+        "Violência Estatal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
+      "publishedAt": "2026-12-23T11:28:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T14:06:41.104Z",
       "relevanceScore": 4
     },
     {
@@ -15058,6 +15169,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "b7da3cfec246b55b8d8dd41a",
+      "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
+      "summary": "O presidente Lula declarou que nenhum país deve buscar supremacia sobre os outros e que o Brasil precisa ser respeitado como respeita países ricos. As declarações foram dadas em Miami após a Cúpula do G20.",
+      "repertoryTip": "Cite para abordar relações internacionais, multipolaridade e soberania nacional em redações sobre geopolítica e democracia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "G20",
+        "Relações Internacionais",
+        "Soberania",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
+      "publishedAt": "2026-12-16T01:08:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-23T14:06:41.104Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "85f1f04b7470e82158c448f6",
       "title": "Doação privada para ciência ganha terreno no Brasil",
       "summary": "Falta de incentivo fiscal e desconfiança da academia ainda limitam a filantropia científica no país, segundo reportagem sobre financiamento privado à pesquisa.",
@@ -15508,6 +15647,15 @@
   ],
   "syncRuns": [
     {
+      "id": 505,
+      "checkedAt": "2026-12-23T14:06:15.458Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 504,
       "checkedAt": "2026-12-23T13:36:05.689Z",
       "sourcesChecked": 32,
@@ -15677,16 +15825,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 485,
-      "checkedAt": "2026-12-23T04:06:05.314Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T13:36:05.689Z"
+  "updatedAt": "2026-12-23T14:06:15.458Z"
 }
