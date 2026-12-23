@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "1cef912f2eba5a61d9403790",
+      "title": "Quem é Laura Carvalho, economista anunciada para a equipe de Trabuco na Fazenda",
+      "summary": "A economista Laura Carvalho foi anunciada como integrante da equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, e ficará à frente da Secretaria de Reformas Econômicas a partir de janeiro de 2027. Ela é professora da Faculdade de Economia, Administração e Contabilidade da Universidade de São Paulo (FEA-USP) e participa da Comissão de Assuntos Econômicos no Senado.",
+      "repertoryTip": "Use como repertório sobre política econômica, papel do Estado na economia e representatividade feminina em cargos de alta gestão pública em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Economia",
+        "Política Pública",
+        "Reformas Econômicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml",
+      "publishedAt": "2026-12-23T16:24:39.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T16:36:58.819Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "de61857087c7cc0bef24270e",
       "title": "Brasil está coberto de lixo, mas ninguém liga",
       "summary": "O lixo espalhado pelo país é apresentado como um problema ambiental que expõe mazelas sociais históricas, alimentadas por consumismo, desigualdade e desprezo pelo bem comum. A matéria destaca a falta de atenção da sociedade e do poder público diante do acúmulo de resíduos em todo o território nacional.",
@@ -57,6 +85,60 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T16:06:50.435Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "850a783581a05bb7af82b818",
+      "title": "Planalto afirma que segurança para a posse de Lula está garantida",
+      "summary": "O Palácio do Planalto afirmou que as forças de segurança estão preparadas para proteger a população, autoridades e delegações nacionais e internacionais na posse do presidente Luiz Inácio Lula da Silva, marcada para 5 de janeiro. A declaração ocorre após a Operação Anti Impetum, da Polícia Civil do Distrito Federal, contra 15 suspeitos de planejar ataques.",
+      "repertoryTip": "Cite como exemplo de desafios à democracia e à segurança institucional em transições de poder, conectando ao debate sobre Estado Democrático de Direito e proteção de autoridades na Redação ENEM.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Democracia",
+        "Posse Presidencial"
+      ],
+      "subjects": [
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
+      "publishedAt": "2026-12-23T15:56:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T16:36:58.819Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "29fd9b57aae5d76b90735d6c",
+      "title": "O Ministério da Pesca não pode ser moeda de troca",
+      "summary": "Movimentos da pesca artesanal indicaram um de seus representantes para comandar o Ministério da Pesca. Enquanto o anúncio não sai, o presidente Lula ainda pode escolher entre a cota partidária e quem vive da pesca, segundo o artigo.",
+      "repertoryTip": "Use como exemplo de conflito entre interesses partidários e representatividade de setores tradicionais, conectando a políticas públicas, desenvolvimento sustentável e direitos de trabalhadores da pesca artesanal.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Pesca Artesanal",
+        "Política Pública",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/o-ministerio-da-pesca-nao-pode-ser-moeda-de-troca/",
+      "publishedAt": "2026-12-23T15:38:49.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T16:36:58.819Z",
+      "relevanceScore": 3
     },
     {
       "id": "377b18730a8cb518fa29e19c",
@@ -990,6 +1072,34 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T12:36:36.017Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "eeca907c658328f2e710d437",
+      "title": "ONU supera meta de ajuda humanitária e alcança 95 milhões de pessoas este ano",
+      "summary": "A ONU superou a meta inicial de atender 87 milhões de pessoas e alcançou 95 milhões em 2026, apesar de apenas 46% das necessidades de financiamento terem sido entregues. Para 2027, a organização pretende auxiliar 148 milhões de pessoas afetadas por crises, com foco em coordenação e parcerias.",
+      "repertoryTip": "Cite em redações sobre crises humanitárias, cooperação internacional, desigualdade global e o papel de organismos multilaterais como a ONU no enfrentamento de emergências.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Ajuda Humanitária",
+        "ONU",
+        "Crises Globais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855236",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T16:36:58.819Z",
+      "relevanceScore": 4
     },
     {
       "id": "dceaa4096cef2a6ea011e18e",
@@ -4977,6 +5087,34 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T11:06:39.462Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "ff08c97c3c66d262a5851a0f",
+      "title": "O que se perde quando um quintal perde suas frutíferas",
+      "summary": "As árvores frutíferas ajudam a refrescar a cidade pela sombra e pela evapotranspiração, e os espaços verdes abrem tempo e lugar para descanso e convívio. O texto discute perdas ambientais e sociais com a supressão dessas árvores em áreas urbanas.",
+      "repertoryTip": "Cite em redações sobre urbanização, ilhas de calor, qualidade de vida nas cidades e importância de espaços verdes e arborização urbana para o meio ambiente e a saúde da população.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Arborização Urbana",
+        "Espaços Verdes",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/analises/o-que-se-perde-quando-um-quintal-perde-suas-frutiferas/",
+      "publishedAt": "2026-12-22T10:33:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T16:36:58.819Z",
+      "relevanceScore": 3
     },
     {
       "id": "041889b0ab24804ad91b1907",
@@ -16191,6 +16329,15 @@
   ],
   "syncRuns": [
     {
+      "id": 510,
+      "checkedAt": "2026-12-23T16:36:30.532Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 509,
       "checkedAt": "2026-12-23T16:06:13.187Z",
       "sourcesChecked": 33,
@@ -16360,16 +16507,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 490,
-      "checkedAt": "2026-12-23T06:36:10.669Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T16:06:13.187Z"
+  "updatedAt": "2026-12-23T16:36:30.532Z"
 }
