@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "7493ee67c193fa1c23426d09",
+      "title": "Canadá pede que população guarde dinheiro em espécie por risco de ciberataques",
+      "summary": "O primeiro-ministro Mark Carney recomendou que canadenses mantenham quantia modesta em espécie para interrupções digitais temporárias, em meio a preocupações com ciberataques a instituições financeiras viabilizados por inteligência artificial.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade de infraestruturas críticas à cibersegurança e ao uso da IA, relevante para redações sobre tecnologia, sociedade e riscos globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Cibersegurança",
+        "Inteligência Artificial",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml",
+      "publishedAt": "2026-12-23T07:00:01.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T07:06:37.198Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0f5fa357ffc2fe5d3b70114c",
+      "title": "Quênia declara fim de surto de Ebola após 42 dias sem novos casos",
+      "summary": "O Ministério da Saúde do Quênia declarou o fim do surto de Ebola após completar 42 dias sem confirmação de novos casos, período de contagem regressiva adotado para encerrar emergências da doença.",
+      "repertoryTip": "Use como repertório de saúde global e emergências epidemiológicas, abordando cooperação internacional e sistemas de vigilância sanitária em países africanos.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Ebola",
+        "Saúde Pública",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/saude/noticia/2026/12/23/quenia-declara-o-fim-do-surto-de-ebola-apos-contagem-regressiva-de-42-dias.ghtml",
+      "publishedAt": "2026-12-23T06:43:15.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T07:06:37.198Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "65dd204ac727a6a8bd4c7bf4",
       "title": "Chester menor, panetone zero e menos álcool: como a indústria se adapta ao Natal na era das canetas emagrecedoras",
       "summary": "Empresas como Cacau Show, Perdigão e Diageo diversificam portfólios com chocolates funcionais, porções menores de Chester e drinques com menor teor alcoólico. Vendas de panetones e chocolates recuaram, assim como maionese, frios e embutidos usados na ceia de Natal dos brasileiros.",
@@ -12218,6 +12272,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "cebdc3dbe11591a1bf02cb6f",
+      "title": "Pesquisa mostra avaliação da saúde física e mental de mulheres e homens no Brasil",
+      "summary": "Em 2023, entre 56,1 milhões de mulheres de 15 a 49 anos, 68,7% avaliaram a saúde física como muito boa ou boa e 64,8% a saúde mental. Entre 66,8 milhões de homens de 15 a 59 anos, 75,3% avaliaram a saúde física positivamente e 83,1% a saúde mental.",
+      "repertoryTip": "Use os dados do IBGE/Agência Brasil para discutir desigualdades de gênero no acesso e percepção da saúde pública no Brasil, citando percentuais concretos na redação do ENEM ou UFPR.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Desigualdade de Gênero",
+        "Pesquisa IBGE"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa",
+      "publishedAt": "2026-12-18T13:03:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-23T07:06:37.198Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8ca1c4281e6e67c492a0e7d5",
       "title": "IBGE: 6,7 milhões de mulheres sofreram violência sexual antes dos 14 anos",
       "summary": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos no Brasil sofreram a primeira violência sexual antes de completarem 14 anos de idade, segundo dados do IBGE; desse total, pelo menos quatro milhões tiveram a primeira violência até os 9 anos.",
@@ -14142,6 +14223,15 @@
   ],
   "syncRuns": [
     {
+      "id": 491,
+      "checkedAt": "2026-12-23T07:06:13.358Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 490,
       "checkedAt": "2026-12-23T06:36:10.669Z",
       "sourcesChecked": 33,
@@ -14311,16 +14401,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 471,
-      "checkedAt": "2026-12-22T21:06:08.227Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T06:36:10.669Z"
+  "updatedAt": "2026-12-23T07:06:13.358Z"
 }
