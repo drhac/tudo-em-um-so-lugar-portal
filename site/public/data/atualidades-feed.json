@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "70049ab6c50286ae092265ef",
+      "title": "Estudante absolvido por insanidade é processado pela mãe de vítima na Malásia",
+      "summary": "A mãe de uma menina morta por um menino de 14 anos processa o estudante, seus pais, autoridades escolares e o governo da Malásia. O jovem foi absolvido por insanidade mental no julgamento criminal.",
+      "repertoryTip": "Use para discutir responsabilidade penal, saúde mental, justiça juvenil e comparação entre sistemas jurídicos em diferentes países.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Justiça Juvenil",
+        "Saúde Mental",
+        "Direito Penal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Filosofia"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/ckpqrr5xxnleo",
+      "publishedAt": "2026-12-23T17:57:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:06:33.047Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3d006f53846374a275556467",
       "title": "Funai usa tecnologia Lidar para comprovar presença ancestral indígena",
       "summary": "Acordo entre Funai e Museu da Amazônia vai mapear territórios e identificar sinais arqueológicos da presença de ancestrais indígenas, reforçando demarcação e proteção de terras.",
@@ -170,6 +199,34 @@
       "publishedAt": "2026-12-23T16:17:33.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T17:36:36.718Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8d277e14b0d4f938dba0456e",
+      "title": "Governo anuncia Felipe Salto no Tesouro Nacional e novo pacote fiscal",
+      "summary": "O futuro ministro da Fazenda anunciou Felipe Salto como novo secretário do Tesouro Nacional, junto com outros nomes da equipe econômica. Todos assumirão os cargos no início de 2027, com propostas para meta de inflação e ajuste das contas públicas.",
+      "repertoryTip": "Cite em redações sobre economia brasileira, política fiscal, responsabilidade com contas públicas e o papel do Estado na regulação econômica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia Brasileira",
+        "Política Fiscal",
+        "Contas Públicas",
+        "Inflação"
+      ],
+      "subjects": [
+        "Economia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml",
+      "publishedAt": "2026-12-23T16:14:35.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:06:33.047Z",
       "relevanceScore": 4
     },
     {
@@ -716,6 +773,34 @@
       "relevanceScore": 3
     },
     {
+      "id": "8f21c306f99c530199713f21",
+      "title": "CSP aprova isenção de taxas para aeronaves estaduais e municipais",
+      "summary": "A Comissão de Segurança Pública aprovou projeto que isenta aeronaves civis de uso público de taxas de pouso, decolagem e uso de infraestrutura em missões oficiais de segurança, saúde e defesa civil. O PL busca equiparar tratamento a aeronaves federais e militares.",
+      "repertoryTip": "Cite como exemplo de política pública de segurança e defesa civil, abordando gestão de recursos públicos e atendimento emergencial por estados e municípios.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Defesa Civil",
+        "Políticas Públicas",
+        "Gestão Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-isencao-de-taxas-para-aeronaves-estaduais-e-municipais",
+      "publishedAt": "2026-12-23T13:55:27.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:06:33.047Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "5794850eb76f2da6056c981c",
       "title": "Câmara aprova PEC da Segurança e aumenta penas",
       "summary": "Na retrospectiva de 2026, a Câmara aprovou a PEC da Segurança, a Lei Antifacção e aumentou penas, além de votar projetos sobre crimes sexuais, desaparecimento forçado, golpe do falso advogado, fraude em curatela e drones em presídios.",
@@ -1167,6 +1252,62 @@
       "publishedAt": "2026-12-23T12:59:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T13:06:36.817Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "380d3b58af1e98db727cd9fc",
+      "title": "Câmara aprova regras para negociação de relações de trabalho no setor público",
+      "summary": "A Câmara dos Deputados aprovou projeto de lei que trata de representação sindical e licença remunerada para servidores públicos. A proposta segue agora para análise do Senado Federal.",
+      "repertoryTip": "Cite como exemplo de regulação das relações de trabalho no serviço público, abordando direitos trabalhistas, negociação coletiva e o papel do Estado como empregador na redação de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Setor Público",
+        "Negociação Coletiva"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332181-retrospectiva-2026-camara-aprova-regras-para-negociacao-das-relacoes-de-trabalho-no-setor-publico",
+      "publishedAt": "2026-12-23T12:56:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:06:33.047Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "55d22bc63f6500c415b25367",
+      "title": "Câmara aprova lei de incentivo a fábricas de fertilizantes no Brasil",
+      "summary": "A Câmara aprovou lei de incentivo à instalação de fábricas de fertilizantes no país. Também foram aprovados a Política Nacional de Agroecologia e Produção Orgânica, renegociação de dívidas de produtores afetados por desastres climáticos e reformulação do seguro rural.",
+      "repertoryTip": "Use como repertório sobre políticas públicas agrícolas, segurança alimentar, incentivos à indústria nacional e adaptação às mudanças climáticas no campo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Agricultura",
+        "Segurança Alimentar",
+        "Políticas Públicas",
+        "Desastres Climáticos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Biologia"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332204-retrospectiva-2026-camara-aprova-lei-de-incentivo-a-fabricas-de-fertilizantes-no-brasil",
+      "publishedAt": "2026-12-23T12:54:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:06:33.047Z",
       "relevanceScore": 4
     },
     {
@@ -16675,6 +16816,15 @@
   ],
   "syncRuns": [
     {
+      "id": 513,
+      "checkedAt": "2026-12-23T18:06:09.061Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 512,
       "checkedAt": "2026-12-23T17:36:13.286Z",
       "sourcesChecked": 33,
@@ -16844,16 +16994,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 493,
-      "checkedAt": "2026-12-23T08:06:10.446Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T17:36:13.286Z"
+  "updatedAt": "2026-12-23T18:06:09.061Z"
 }
