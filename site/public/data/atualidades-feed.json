@@ -2480,6 +2480,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "816a4290d90d9641db8c9ff0",
+      "title": "Senado amplia instrumentos de combate à violência contra a mulher em 2026",
+      "summary": "Pesquisa Nacional de Violência contra a Mulher de 2025, do DataSenado, aponta que 3,7 milhões de brasileiras sofreram violência doméstica ou familiar nos 12 meses anteriores ao levantamento. Em 71% dos casos, havia outras pessoas presentes durante as agressões, sendo 70% das testemunhas crianças, geralmente filhos das vítimas.",
+      "repertoryTip": "Cite os dados do DataSenado para argumentar sobre a necessidade de políticas públicas de proteção à mulher e o impacto da violência doméstica nas crianças, demonstrando conhecimento de estatísticas oficiais e direitos humanos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Violência contra a mulher",
+        "Direitos humanos",
+        "Políticas públicas",
+        "Infância"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Direito"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/22/senado-amplia-instrumentos-de-combate-a-violencia-contra-a-mulher-em-2026",
+      "publishedAt": "2026-12-22T13:06:55.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T02:36:27.767Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "78777193a88ef49c49cfa902",
       "title": "Sessenta deputados se despedem da Câmara em discursos no Plenário",
       "summary": "Sessenta deputados fizeram discursos de despedida no Plenário; ao todo, 202 deputados da atual legislatura não retornam no próximo período.",
@@ -2960,6 +2989,34 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T12:06:45.028Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "cbe6e0e65ebdfb8504b7f073",
+      "title": "Como a matemática pode nos ajudar a embrulhar presentes melhor",
+      "summary": "Reportagem explica como conceitos matemáticos podem ser aplicados para otimizar o embrulho de presentes, evitando desperdício de papel e fita adesiva, com base em princípios de geometria e eficiência.",
+      "repertoryTip": "Aplique na redação como exemplo de interdisciplinaridade entre matemática e cotidiano, mostrando como a ciência escolar pode resolver problemas práticos e promover sustentabilidade.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Matemática",
+        "Educação",
+        "Sustentabilidade",
+        "Geometria"
+      ],
+      "subjects": [
+        "Matemática",
+        "Redação",
+        "Ciências"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/22/como-a-matematica-pode-nos-ajudar-a-embrulhar-presentes-melhor.ghtml",
+      "publishedAt": "2026-12-22T11:45:28.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T02:36:27.767Z",
+      "relevanceScore": 3
     },
     {
       "id": "5bc84d6c65975455a34be748",
@@ -6603,6 +6660,32 @@
       "publishedDate": "2026-12-21",
       "curatedAt": "2026-12-21T14:37:05.902Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "460b79008e1aa5681707e624",
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro",
+      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou a Agenda IBGE para a semana de 21 a 25 de dezembro de 2026. A publicação reúne os principais compromissos do Instituto.",
+      "repertoryTip": "Use como exemplo de transparência e planejamento de instituições públicas brasileiras, citando o papel do IBGE na produção de dados oficiais para o país.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "IBGE",
+        "Instituições públicas",
+        "Dados oficiais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49154-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-25-de-dezembro.html",
+      "publishedAt": "2026-12-21T13:39:08.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-23T02:36:27.767Z",
+      "relevanceScore": 3
     },
     {
       "id": "d29d6d40c09171d96c445115",
@@ -13446,6 +13529,15 @@
   ],
   "syncRuns": [
     {
+      "id": 482,
+      "checkedAt": "2026-12-23T02:36:12.453Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 481,
       "checkedAt": "2026-12-23T02:06:07.475Z",
       "sourcesChecked": 33,
@@ -13615,16 +13707,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 462,
-      "checkedAt": "2026-12-22T16:36:20.290Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T02:06:07.475Z"
+  "updatedAt": "2026-12-23T02:36:12.453Z"
 }
