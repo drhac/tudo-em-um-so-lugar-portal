@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "374ff0ff5795c8ce59683b64",
+      "title": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos",
+      "summary": "O Brasil registrou mais de 3 milhões de veículos emplacados em um único ano, marca não alcançada desde 2014, segundo dados da Associação Nacional dos Fabricantes de Veículos Automotores (Anfavea).",
+      "repertoryTip": "Use como dado econômico para discutir consumo, mobilidade urbana, impacto ambiental e desenvolvimento industrial no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Economia",
+        "Mobilidade Urbana",
+        "Indústria Automobilística"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/23/brasil-supera-3-milhoes-de-veiculos-emplacados-pesquisa.ghtml",
+      "publishedAt": "2026-12-23T10:56:46.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T11:06:28.808Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ecea29669a2bd6f054fccbf8",
+      "title": "Brasil e EUA encerram crise diplomática envolvendo embaixadores",
+      "summary": "O Brasil aceitou a nomeação de Daniel Perez como embaixador dos Estados Unidos em Brasília, e a Casa Branca restabeleceu o visto diplomático da brasileira Maria Luiza Viotti em Washington, encerrando crise que se arrastava desde agosto.",
+      "repertoryTip": "Cite como exemplo de relações internacionais e diplomacia entre potências, mostrando como crises diplomáticas afetam a cooperação bilateral e a imagem dos países no cenário global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Diplomacia",
+        "Brasil e EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/brasil-e-eua-encerram-crise-envolvendo-embaixadores/a-80285187?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T10:48:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T11:06:28.808Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5a7226ce8af919caea87eb46",
+      "title": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+      "summary": "A Rodoviária do Rio, segundo terminal da América Latina em movimentação, prevê receber mais de 865 mil viajantes até 4 de janeiro de 2027, com 27.390 ônibus programados, incluindo 7.919 extras.",
+      "repertoryTip": "Cite para abordar mobilidade, turismo, sazonalidade e infraestrutura de transporte em grandes centros urbanos brasileiros.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Transporte",
+        "Turismo",
+        "Infraestrutura Urbana"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+      "publishedAt": "2026-12-23T10:27:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T11:06:28.808Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "5cb84b8f49613878a718fd9e",
       "title": "O que se sabe sobre o novo míssil balístico 100% ucraniano",
       "summary": "Presidente Zelenski anunciou que a Ucrânia atacou com sucesso tropas russas com o FP-7, um novo míssil balístico inteiramente desenvolvido e fabricado no país.",
@@ -79,6 +161,33 @@
       "publishedAt": "2026-12-23T10:06:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T10:36:42.177Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6bdc25e428ca85aa37377135",
+      "title": "A materialização dos sonhos: escolhas, coragem e ação para restaurar o mundo",
+      "summary": "O texto discute como sonhos coletivos podem se transformar em sementes de mudança, escolhas políticas e futuros possíveis, ligando floresta e ação ambiental.",
+      "repertoryTip": "Use como repertório filosófico e ambiental para argumentar sobre sustentabilidade, ação coletiva e responsabilidade socioambiental na redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Sustentabilidade",
+        "Ação Coletiva",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/analises/a-materializacao-dos-sonhos-escolhas-coragem-e-acao-para-restaurar-o-mundo/",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T11:06:28.808Z",
       "relevanceScore": 4
     },
     {
@@ -166,6 +275,30 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T08:36:34.819Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "a7a9ec63789ecdf25cdf7388",
+      "title": "‘Feliz Natal à todos’ ou ‘a todos’? Escape dos erros de português mais comuns nas mensagens de fim de ano",
+      "summary": "O guia ensina a evitar deslizes de português em mensagens festivas, explicando regras de ortografia e pontuação com exemplos práticos do cotidiano.",
+      "repertoryTip": "Cite para valorizar a norma culta da língua portuguesa e a importância da comunicação escrita correta em contextos formais e informais.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Língua Portuguesa",
+        "Norma Culta",
+        "Comunicação Escrita"
+      ],
+      "subjects": [
+        "Português",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/23/feliz-natal-a-todos-ou-a-todos-escape-dos-erros-de-portugues-mais-comuns-nas-mensagens-de-fim-de-ano.ghtml",
+      "publishedAt": "2026-12-23T08:00:01.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T11:06:28.808Z",
+      "relevanceScore": 3
     },
     {
       "id": "859652d2a3bed3f1b02dcc0c",
@@ -14761,6 +14894,15 @@
   ],
   "syncRuns": [
     {
+      "id": 499,
+      "checkedAt": "2026-12-23T11:06:08.193Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 498,
       "checkedAt": "2026-12-23T10:36:17.927Z",
       "sourcesChecked": 33,
@@ -14930,16 +15072,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 479,
-      "checkedAt": "2026-12-23T01:06:36.796Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T10:36:17.927Z"
+  "updatedAt": "2026-12-23T11:06:08.193Z"
 }
