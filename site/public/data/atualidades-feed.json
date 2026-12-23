@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "9842a31b7c1a359b222c4096",
+      "title": "Prévia da inflação (IPCA-15) sobe 0,67% em dezembro",
+      "summary": "O IPCA-15, prévia da inflação oficial do Brasil, registrou alta de 0,67% em dezembro de 2026, segundo o IBGE. A alimentação no domicílio teve variação de 1,43%, com destaque para o aumento do tomate (16,52%).",
+      "repertoryTip": "Use como dado econômico concreto em redações sobre custo de vida, inflação e políticas de estabilização de preços, citando o IBGE como fonte oficial.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inflação",
+        "IPCA-15",
+        "Alimentação",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49167-previa-da-inflacao-foi-de-0-67-em-dezembro.html",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T12:06:39.493Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "dceaa4096cef2a6ea011e18e",
+      "title": "Técnicas de remoção de carbono e a COP31",
+      "summary": "Texto fraco da COP31, que não reafirmou o combate elementar à crise climática, gerou insatisfação entre negociadores ao propor tecnologias controversas de remoção de carbono. A proposta azedou os ânimos nas negociações climáticas.",
+      "repertoryTip": "Use em redações sobre meio ambiente, acordos climáticos internacionais e o papel de tecnologias de remoção de carbono na mitigação das mudanças climáticas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "COP31",
+        "Remoção de Carbono",
+        "Acordo Climático"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/como-tecnicas-de-remocao-de-carbono-ajudaram-a-implodir-a-cop31/",
+      "publishedAt": "2026-12-23T11:36:23.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T12:06:39.493Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e1aae6600d9c5b854eaceea4",
       "title": "Enchentes associadas ao El Niño deixam 35 trabalhadores presos em mina na Bolívia e 6 mortos",
       "summary": "Trinta e cinco trabalhadores ficaram presos em uma mina de ouro no norte de La Paz após inundações repentinas associadas ao fenômeno climático El Niño. As enchentes também causaram seis mortes na Bolívia, segundo autoridades do país andino.",
@@ -140,6 +196,34 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T11:06:28.808Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "7202430177387f0225623a95",
+      "title": "Casa de três andares desaba na Grande São Paulo",
+      "summary": "Uma casa de três andares desabou na madrugada de 23 de dezembro em Franco da Rocha, na Grande São Paulo, devido a chuvas na região. Uma adolescente de 17 anos foi resgatada com vida pelo Samu; bombeiros buscam mais três pessoas com apoio de cães farejadores.",
+      "repertoryTip": "Use como exemplo de desastre ambiental urbano, vulnerabilidade habitacional e impactos das chuvas intensas em redações sobre meio ambiente e políticas públicas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desastre Ambiental",
+        "Chuvas",
+        "Vulnerabilidade Habitacional",
+        "Grande São Paulo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo",
+      "publishedAt": "2026-12-23T10:45:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T12:06:39.493Z",
+      "relevanceScore": 4
     },
     {
       "id": "5a7226ce8af919caea87eb46",
@@ -1835,6 +1919,34 @@
       "publishedAt": "2026-12-22T18:20:07.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T18:36:45.312Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "23c4149fbba6e92154cfc61f",
+      "title": "Radis de dezembro destaca Consultório na Rua do SUS",
+      "summary": "A edição de dezembro do Radis, da Fiocruz, destaca a experiência do Consultório na Rua do SUS, voltada à população em situação de rua. A matéria aborda a atuação da equipe multiprofissional no atendimento à saúde pública.",
+      "repertoryTip": "Cite como exemplo de política pública de inclusão e acesso à saúde para populações vulneráveis em redações sobre SUS e desigualdade social.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "SUS",
+        "Consultório na Rua",
+        "Saúde Pública",
+        "População em Situação de Rua"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/radis-de-dezembro-destaca-experiencia-do-consultorio-na-rua-do-sus",
+      "publishedAt": "2026-12-22T18:11:54.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T12:06:39.493Z",
       "relevanceScore": 4
     },
     {
@@ -15008,6 +15120,15 @@
   ],
   "syncRuns": [
     {
+      "id": 501,
+      "checkedAt": "2026-12-23T12:06:14.606Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 500,
       "checkedAt": "2026-12-23T11:36:15.700Z",
       "sourcesChecked": 33,
@@ -15177,16 +15298,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 481,
-      "checkedAt": "2026-12-23T02:06:07.475Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T11:36:15.700Z"
+  "updatedAt": "2026-12-23T12:06:14.606Z"
 }
