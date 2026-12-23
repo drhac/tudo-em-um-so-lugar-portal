@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "e1aae6600d9c5b854eaceea4",
+      "title": "Enchentes associadas ao El Niño deixam 35 trabalhadores presos em mina na Bolívia e 6 mortos",
+      "summary": "Trinta e cinco trabalhadores ficaram presos em uma mina de ouro no norte de La Paz após inundações repentinas associadas ao fenômeno climático El Niño. As enchentes também causaram seis mortes na Bolívia, segundo autoridades do país andino.",
+      "repertoryTip": "Use para discutir a relação entre eventos climáticos extremos, vulnerabilidade socioambiental e impactos na economia e na vida de trabalhadores em países da América Latina.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "El Niño",
+        "Desastres Ambientais",
+        "Bolívia",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/23/enchentes-associadas-ao-el-nino-deixam-35-trabalhadores-presos-em-mina-na-bolivia.ghtml",
+      "publishedAt": "2026-12-23T11:21:43.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T11:36:38.042Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2750bf25ff9d1917aae20b83",
+      "title": "Em crise, montadoras alemãs ampliam incentivo para demissão voluntária",
+      "summary": "A indústria automobilística alemã enfrenta pressão com a transição para a mobilidade elétrica, queda nas vendas na China e concorrência de fabricantes chineses. A Volkswagen oferece bônus de 50 mil euros para funcionários que assinarem acordos de rescisão voluntária.",
+      "repertoryTip": "Aplique em redações sobre transformação tecnológica, indústria 4.0, desemprego estrutural e a disputa geopolítica e econômica entre potências tradicionais e emergentes.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Indústria Automobilística",
+        "Mobilidade Elétrica",
+        "Alemanha",
+        "Crise Econômica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/23/em-crise-montadoras-alemas-ampliam-incentivo-para-demissao-voluntaria.ghtml",
+      "publishedAt": "2026-12-23T11:13:47.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T11:36:38.042Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f0207bd6fc1d0b14fb58b18b",
+      "title": "Rui Tavares: “As guerras culturais não são opcionais”",
+      "summary": "O historiador Rui Tavares discute como enfrentar a extrema direita, os limites do janonismo e a convivência com a inteligência artificial, contextualizando as chamadas guerras culturais na sociedade contemporânea.",
+      "repertoryTip": "Utilize para abordar polarização política, democracia, direitos humanos e o papel da educação e da cultura na formação crítica da sociedade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerras Culturais",
+        "Extrema Direita",
+        "Democracia",
+        "Inteligência Artificial"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/rui-tavares-as-guerras-culturais-nao-sao-opcionais/",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T11:36:38.042Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "374ff0ff5795c8ce59683b64",
       "title": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos",
       "summary": "O Brasil registrou mais de 3 milhões de veículos emplacados em um único ano, marca não alcançada desde 2014, segundo dados da Associação Nacional dos Fabricantes de Veículos Automotores (Anfavea).",
@@ -14302,6 +14388,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "c6e773ab94d1416e251bb56b",
+      "title": "Um em cada 6 cursos de medicina tem conceito insatisfatório",
+      "summary": "O Ministério da Educação informou que 58 cursos de medicina tiveram conceitos insatisfatórios no Exame Nacional de Avaliação da Formação Médica (Enamed). Seis cursos receberam nota 1 e 52 receberam nota 2, números menores que os do ano anterior, quando 107 cursos foram avaliados negativamente.",
+      "repertoryTip": "Cite como exemplo de desafios na qualidade do ensino superior brasileiro e na formação de profissionais de saúde, vinculando à necessidade de avaliação institucional e políticas públicas de educação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Avaliação da Educação",
+        "Medicina",
+        "MEC"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio",
+      "publishedAt": "2026-12-16T13:32:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-23T11:36:38.042Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c0e3a059886173be9fded50e",
       "title": "Inep divulga resultado do Enamed 2026 com notas de cursos de Medicina",
       "summary": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulgou o resultado do Exame Nacional de Avaliação da Formação Médica (Enamed) 2026. Cada curso de medicina do país recebeu um conceito de 1 a 5, calculado a partir do percentual de concluintes que atingiram o nível de proficiência na prova.",
@@ -14894,6 +15008,15 @@
   ],
   "syncRuns": [
     {
+      "id": 500,
+      "checkedAt": "2026-12-23T11:36:15.700Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 499,
       "checkedAt": "2026-12-23T11:06:08.193Z",
       "sourcesChecked": 33,
@@ -15063,16 +15186,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 480,
-      "checkedAt": "2026-12-23T01:36:15.688Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T11:06:08.193Z"
+  "updatedAt": "2026-12-23T11:36:15.700Z"
 }
