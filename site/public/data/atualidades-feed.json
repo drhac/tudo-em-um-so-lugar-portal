@@ -1,6 +1,118 @@
 {
   "items": [
     {
+      "id": "2b81a9c35a4406128d896194",
+      "title": "Novas bombas de combustível do Brasil prometem dificultar fraudes",
+      "summary": "As bombas de combustível dos postos brasileiros deverão ser trocadas ou modernizadas até 31 de dezembro de 2031. As novas regras do Conmetro visam garantir que o motorista receba a quantidade de combustível indicada no visor, coibindo fraudes.",
+      "repertoryTip": "Utilize como exemplo de regulação estatal, defesa do consumidor e metrologia legal, conectando à proteção de direitos econômicos e à transparência em relações de consumo.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Defesa do Consumidor",
+        "Regulação Estatal",
+        "Economia",
+        "Combustíveis"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/23/novas-bombas-de-combustivel.ghtml",
+      "publishedAt": "2026-12-23T20:00:04.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T20:05:30.727Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "3f5ede685a5655aba9831081",
+      "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+      "summary": "O imunoterápico pembrolizumabe, de alto custo, pode chegar aos centros especializados de câncer do SUS no primeiro semestre de 2027. A medida atenderá aproximadamente 10 mil pacientes que tratam cinco tipos de câncer, conforme anunciado pelo ministro da Saúde, Alexandre Padilha.",
+      "repertoryTip": "Cite como exemplo de direito à saúde e acesso a tratamentos de alto custo no SUS, vinculando ao princípio da universalidade e ao papel do Estado na garantia de políticas públicas de saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "SUS",
+        "Imunoterapia",
+        "Câncer",
+        "Política Pública de Saúde"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
+      "publishedAt": "2026-12-23T19:55:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T20:05:30.727Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3b7544326b3260c9c5062b58",
+      "title": "Chefe da ONU se une a apelo por Cuba e se diz 'profundamente preocupado'",
+      "summary": "O secretário-geral da ONU, António Guterres, declarou-se 'profundamente preocupado' com a escalada da retórica sobre Cuba. A manifestação ocorreu após os Estados Unidos anunciarem exercícios militares no entorno da ilha, pedindo diálogo entre Washington e Havana.",
+      "repertoryTip": "Aplique em redações sobre geopolítica, soberania nacional e o papel de organismos internacionais como a ONU na mediação de conflitos e tensões entre nações.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "ONU",
+        "Cuba",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/23/chefe-da-onu-se-une-a-apelo-por-cuba-e-se-diz-profundamente-preocupado.ghtml",
+      "publishedAt": "2026-12-23T19:50:20.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T20:05:30.727Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ebc97809dc38a6853aeee01c",
+      "title": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
+      "summary": "Nove cidadãos chineses foram presos e julgados sem respeito ao processo legal logo após o início da ditadura militar no Brasil. O reconhecimento do erro ocorre décadas depois, envolvendo comerciantes, jornalistas e economistas que viviam regularmente no país.",
+      "repertoryTip": "Use como repertório sobre violações de direitos humanos durante o regime militar, destacando a importância da memória histórica, da justiça de transição e do Estado Democrático de Direito.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ditadura Militar",
+        "Direitos Humanos",
+        "Memória Histórica",
+        "Estado Democrático de Direito"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
+      "publishedAt": "2026-12-23T19:50:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T20:05:30.727Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "80cc2077e7dbf1e649932947",
       "title": "Rio de Janeiro emite primeiro alerta sonoro de calor extremo da Defesa Civil",
       "summary": "A Defesa Civil do Rio de Janeiro enviou, pela primeira vez, um alerta sonoro via Cell Broadcast sobre calor extremo. O comunicado foi feito às 13h30 do dia 22, informando que a cidade entrou no nível Calor 4, com temperaturas entre 40°C e 44°C.",
@@ -17215,6 +17327,15 @@
   ],
   "syncRuns": [
     {
+      "id": 517,
+      "checkedAt": "2026-12-23T20:05:08.789Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 516,
       "checkedAt": "2026-12-23T19:36:07.724Z",
       "sourcesChecked": 33,
@@ -17384,16 +17505,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 497,
-      "checkedAt": "2026-12-23T10:06:07.932Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T19:36:07.724Z"
+  "updatedAt": "2026-12-23T20:05:08.789Z"
 }
