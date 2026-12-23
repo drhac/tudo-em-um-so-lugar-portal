@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "351e022a480be2f1ab8116f9",
+      "title": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
+      "summary": "A Polícia Civil do Distrito Federal deflagrou a Operação Anti Impetum contra um grupo que planejava ataques contra autoridades e prédios públicos em Brasília. Os investigados mantinham um 'banco de talentos' informal para catalogar habilidades dos integrantes, como manuseio de armas de fogo.",
+      "repertoryTip": "Use para discutir segurança pública, radicalização política e ameaças às instituições democráticas no Brasil contemporâneo.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Democracia",
+        "Extremismo"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos",
+      "publishedAt": "2026-12-23T20:55:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T21:06:44.639Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b4e1c993dcd301a48bc14551",
+      "title": "AfD nomeia condenado por atropelar manifestante a chefia de gabinete",
+      "summary": "Felix Cassel, condenado por atropelar um manifestante anti-AfD em 2019, assumiu a chefia de gabinete da Secretaria de Justiça do governo da Saxônia-Anhalt, na Alemanha, segundo a imprensa local. O caso envolve o partido Alternativa para a Alemanha (AfD).",
+      "repertoryTip": "Cite como exemplo de ascensão de partidos de extrema direita na Europa e seus impactos nas instituições democráticas e na justiça.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Extrema Direita",
+        "Alemanha",
+        "Democracia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/afd-nomeia-condenado-por-atropelar-manifestante-a-chefia-de-gabinete/a-80289930?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T20:50:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T21:06:44.639Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c6ecf1688232b758030b3f7a",
+      "title": "Lula assina indulto de Natal que exclui crimes contra a democracia",
+      "summary": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026, publicado no Diário Oficial da União. O ato concede perdão ou redução de pena para quem se enquadra em critérios específicos, excluindo crimes hediondos, atentados ao Estado Democrático de Direito e outros delitos graves.",
+      "repertoryTip": "Cite como exemplo de tensão entre direito penal, justiça de transição e preservação do Estado Democrático de Direito em redações sobre democracia, segurança pública e direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Indulto de Natal",
+        "Estado Democrático de Direito",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
+      "publishedAt": "2026-12-23T20:39:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T21:06:44.639Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "96d0403ec03e95fec992886e",
       "title": "ONU confirma Catherine Pollard como secretária-geral interina",
       "summary": "A Assembleia Geral da ONU confirmou Catherine Pollard como chefe interina da organização, dois dias após indicação do Conselho de Segurança. Ela ocupará o cargo enquanto o conselho não decide por um nome definitivo para substituir António Guterres.",
@@ -256,6 +338,61 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T20:05:30.727Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "accf115b17d043f9308ce915",
+      "title": "Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos",
+      "summary": "A Polícia Federal indiciou o ex-ministro Paulo Guedes por suposto envolvimento com o grupo Onil, esquema suspeito de fraude com criptoativos. Investigadores apontam que ele ajudou a dar credibilidade ao grupo e atrair investidores; a defesa afirma que o indiciamento é 'vazio de provas'.",
+      "repertoryTip": "Aplique em redações sobre economia, corrupção, regulação de mercados financeiros e responsabilidade de agentes públicos no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Economia",
+        "Criptomoedas",
+        "Corrupção"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o",
+      "publishedAt": "2026-12-23T19:35:46.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T21:06:44.639Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9835a3627da750d39de19ad1",
+      "title": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
+      "summary": "A jornalista e radialista Mara Régia, da Empresa Brasil de Comunicação (EBC), integrará a galeria do projeto 'Depoimentos para a Posteridade', do Museu da Imagem e do Som do Rio de Janeiro (MIS-RJ). A honraria coincide com os 45 anos do programa Viva Maria, apresentado por ela na Rádio Nacional.",
+      "repertoryTip": "Use como repertório sobre comunicação popular, voz das mulheres na mídia brasileira e patrimônio cultural imaterial.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Comunicação",
+        "Patrimônio Cultural",
+        "Gênero"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Artes"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
+      "publishedAt": "2026-12-23T19:33:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T21:06:44.639Z",
+      "relevanceScore": 3
     },
     {
       "id": "80cc2077e7dbf1e649932947",
@@ -17472,6 +17609,15 @@
   ],
   "syncRuns": [
     {
+      "id": 519,
+      "checkedAt": "2026-12-23T21:06:15.861Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 518,
       "checkedAt": "2026-12-23T20:36:11.269Z",
       "sourcesChecked": 33,
@@ -17641,16 +17787,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 499,
-      "checkedAt": "2026-12-23T11:06:08.193Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T20:36:11.269Z"
+  "updatedAt": "2026-12-23T21:06:15.861Z"
 }
