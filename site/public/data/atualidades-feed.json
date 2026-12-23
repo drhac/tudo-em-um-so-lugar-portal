@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "afb8150f1fb61bfe5442403a",
+      "title": "Megaporto ameaça manguezais e golfinhos no litoral de SC",
+      "summary": "A construção de um megaporto na baía da Babitonga, em São Francisco do Sul (SC), coloca em risco manguezais e golfinhos da região, afetando comunidades tradicionais que vivem da pesca artesanal há gerações.",
+      "repertoryTip": "Use como repertório de impacto ambiental de grandes empreendimentos e tensão entre desenvolvimento econômico e preservação de biomas costeiros.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Manguezais",
+        "Megaporto",
+        "Biodiversidade",
+        "Santa Catarina"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/megaporto-ameaca-manguezais-e-golfinhos-no-litoral-de-santa-catarina/",
+      "publishedAt": "2026-12-23T08:36:14.087Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T08:36:34.819Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5ab469c18c4fa5ffb67a81d7",
+      "title": "Licença-paternidade aumenta pela 1ª vez em 40 anos no Brasil",
+      "summary": "A partir de 2027, a licença-paternidade no Brasil aumentará gradualmente até atingir 20 dias. O país ainda está longe de modelos de licença parental compartilhada adotados por outras nações com resultados positivos.",
+      "repertoryTip": "Cite em redações sobre igualdade de gênero, divisão social do trabalho de cuidados e políticas públicas de proteção à família.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Licença-paternidade",
+        "Igualdade de Gênero",
+        "Políticas Públicas",
+        "Trabalho"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmrrg4gngql4o",
+      "publishedAt": "2026-12-23T08:30:11.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T08:36:34.819Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "859652d2a3bed3f1b02dcc0c",
       "title": "Sapos sobrevivem a ciclos de congelamento em montanhas tropicais do Sudeste",
       "summary": "Estudo com sapos e pererecas de campos de altitude e da Mata Atlântica no Sudeste do Brasil mostrou que, nos cumes das montanhas tropicais, uma noite de geada seguida por um dia mais ameno pode gerar ciclos de exposição noturna ao congelamento.",
@@ -28,6 +85,35 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T08:06:21.907Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "8aa0aca7090c65f0a4d58092",
+      "title": "Planos de manejo do Mosaico do Jalapão apagam comunidades quilombolas",
+      "summary": "O Mosaico do Jalapão, reconhecido em 2016, reúne nove áreas protegidas, mas não cita as comunidades quilombolas. Os planos de manejo tratam como provisória e incompatível uma presença centenária dessas comunidades no território.",
+      "repertoryTip": "Cite como exemplo de conflito entre conservação ambiental e direitos de povos tradicionais, abordando racismo ambiental e invisibilidade institucional na redação de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Quilombos",
+        "Direitos Humanos",
+        "Conservação Ambiental",
+        "Mosaico do Jalapão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/quilombo-nao-e-localidade-como-os-planos-de-manejo-apagam-as-comunidades-no-mosaico-do-jalapao-299422",
+      "publishedAt": "2026-12-23T07:49:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T08:36:34.819Z",
+      "relevanceScore": 5
     },
     {
       "id": "7493ee67c193fa1c23426d09",
@@ -9719,6 +9805,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "fed647a2880891460b514a84",
+      "title": "TV Brasil celebra Leny Andrade no programa Cena Musical",
+      "summary": "O programa Cena Musical apresenta o show exclusivo 'Leny Sempre Presente' para homenagear a cantora Leny Andrade, ícone da música nacional e do jazz, reunindo três amigos de diferentes gerações para celebrar sua trajetória e influência.",
+      "repertoryTip": "Use como exemplo de patrimônio cultural imaterial e valorização de artistas negras na música brasileira, relevante para redações sobre cultura e identidade nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Música Brasileira",
+        "Patrimônio Cultural",
+        "Leny Andrade",
+        "Jazz"
+      ],
+      "subjects": [
+        "Arte",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-leny-andrade-no-programa-cena-musical",
+      "publishedAt": "2026-12-19T12:04:00.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-23T08:36:34.819Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "8520a69af8e752509f0ad74d",
       "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
       "summary": "O programa Wi-Fi Brasil instalou pontos de internet gratuitos em 2.845 municípios dos 26 estados e do Distrito Federal desde 2023. Ao todo, 23,8 mil estruturas chegaram a localidades com dificuldades de acesso, como comunidades indígenas, quilombolas e ribeirinhas, utilizando tecnologia via satélite.",
@@ -14281,6 +14395,15 @@
   ],
   "syncRuns": [
     {
+      "id": 494,
+      "checkedAt": "2026-12-23T08:36:10.837Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 493,
       "checkedAt": "2026-12-23T08:06:10.446Z",
       "sourcesChecked": 33,
@@ -14450,16 +14573,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 474,
-      "checkedAt": "2026-12-22T22:36:08.345Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T08:06:10.446Z"
+  "updatedAt": "2026-12-23T08:36:10.837Z"
 }
