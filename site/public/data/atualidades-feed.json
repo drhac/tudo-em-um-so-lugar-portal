@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "f9b4fc0d6ffb0c400d4d2526",
+      "title": "Senado aprova reforço da educação inclusiva nas escolas",
+      "summary": "A Comissão de Educação e Cultura do Senado aprovou o PL 365/2026, que altera a LDB e determina a previsão de atendimento educacional especializado (AEE), além de adaptações de currículos, métodos, materiais e avaliações no planejamento escolar.",
+      "repertoryTip": "Cite como exemplo de política pública de inclusão e direito à educação para pessoas com deficiência, conectando ao princípio da igualdade e à acessibilidade no ensino médio.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Educação Inclusiva",
+        "LDB",
+        "AEE",
+        "Direitos da Pessoa com Deficiência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-do-senado-vai-analisar-reforco-da-educacao-inclusiva-nas-escolas",
+      "publishedAt": "2026-12-23T14:09:37.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T14:36:47.002Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8c42db982d9154aaab0eb3eb",
+      "title": "Sírias vivem em limbo no aeroporto de Munique",
+      "summary": "Uma mulher síria e sua filha de 4 anos estão retidas desde 14 de novembro na área de trânsito do aeroporto de Munique, em meio a uma disputa judicial e tentativa fracassada de deportação, com críticas do Conselho de Refugiados às condições.",
+      "repertoryTip": "Explore como exemplo de crise migratória, direitos humanos de refugiados e vulnerabilidade de mulheres e crianças em contextos de deslocamento forçado.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "Refugiados",
+        "Direitos Humanos",
+        "Síria"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/s%C3%ADrias-vivem-h%C3%A1-semanas-em-limbo-no-aeroporto-de-munique/a-80288044?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T14:09:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T14:36:47.002Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ab2a8b782f59b9369c71c8ae",
+      "title": "Câmara aprova tributação das big techs e regras de concorrência digital",
+      "summary": "Na retrospectiva de 2026, a Câmara aprovou a tributação das big techs e novas regras de concorrência no mercado digital, incluindo limites ao uso de tecnologias de reconhecimento facial para proteger direitos individuais.",
+      "repertoryTip": "Use para debater regulação de plataformas digitais, tributação de grandes corporações tecnológicas e proteção de dados e privacidade na era da inteligência artificial.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Big Techs",
+        "Tributação Digital",
+        "Reconhecimento Facial",
+        "Concorrência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Direito"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+      "publishedAt": "2026-12-23T14:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T14:36:47.002Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4625d03a48351b189965d326",
       "title": "El Niño na América do Sul: Paraguai declara catástrofe climática e 34 morrem no Peru",
       "summary": "Deslizamento de terra no sul do Peru matou pelo menos 34 pessoas devido a chuvas intensas do El Niño mais forte já registrado. O Paraguai declarou catástrofe climática diante dos efeitos do fenômeno.",
@@ -28,6 +115,34 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T14:06:41.104Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "5794850eb76f2da6056c981c",
+      "title": "Câmara aprova PEC da Segurança e aumenta penas",
+      "summary": "Na retrospectiva de 2026, a Câmara aprovou a PEC da Segurança, a Lei Antifacção e aumentou penas, além de votar projetos sobre crimes sexuais, desaparecimento forçado, golpe do falso advogado, fraude em curatela e drones em presídios.",
+      "repertoryTip": "Aplique em redações sobre segurança pública, sistema prisional, direitos humanos e tensão entre ordem jurídica e garantias individuais no Estado Democrático de Direito.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Sistema Prisional",
+        "Direitos Humanos",
+        "Legislação Penal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "História"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
+      "publishedAt": "2026-12-23T13:55:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T14:36:47.002Z",
+      "relevanceScore": 4
     },
     {
       "id": "b512b18dee1a18f718c47475",
@@ -15647,6 +15762,15 @@
   ],
   "syncRuns": [
     {
+      "id": 506,
+      "checkedAt": "2026-12-23T14:36:24.683Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 505,
       "checkedAt": "2026-12-23T14:06:15.458Z",
       "sourcesChecked": 28,
@@ -15816,16 +15940,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 486,
-      "checkedAt": "2026-12-23T04:36:11.701Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T14:06:15.458Z"
+  "updatedAt": "2026-12-23T14:36:24.683Z"
 }
