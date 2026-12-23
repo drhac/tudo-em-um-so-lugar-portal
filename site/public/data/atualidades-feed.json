@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "c35c35cba28a46b21876e9d9",
+      "title": "Brasil aceita embaixador dos EUA e países fecham acordo diplomático",
+      "summary": "O governo brasileiro concedeu o agrément para o embaixador Daniel Perez, indicado pelos Estados Unidos, atuar em Brasília. Em troca, os países entraram em acordo para restaurar o visto diplomático da embaixadora Maria Luiza Viotti para trabalhar em Washington.",
+      "repertoryTip": "Cite como exemplo de diplomacia bilateral e relações internacionais entre Brasil e Estados Unidos, abordando a importância do reconhecimento mútuo de representantes diplomáticos para a cooperação entre nações.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Diplomacia",
+        "Brasil e Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+      "publishedAt": "2026-12-23T00:50:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T01:06:52.772Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0194d545a4e962c6fb6628a0",
       "title": "Brasil e EUA encerram impasse diplomático sobre embaixadores",
       "summary": "Brasil e Estados Unidos chegaram a acordo sobre embaixadores, encerrando impasse de quatro meses. O deputado Daniel Perez foi autorizado como embaixador dos EUA em Brasília, e a embaixadora brasileira Maria Luisa Viotti terá seu visto restabelecido em Washington.",
@@ -577,6 +604,34 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T21:36:39.193Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "44bbe0b7b6036836e648d4d8",
+      "title": "Projeto reforça proteção de dados de aposentados e pensionistas",
+      "summary": "Proposta proíbe o compartilhamento comercial de informações de beneficiários e veda ofertas automáticas de crédito consignado. A medida busca proteger dados pessoais de aposentados e pensionistas contra uso indevido por instituições financeiras.",
+      "repertoryTip": "Use como repertório sobre proteção de dados pessoais, direitos do consumidor e combate a práticas abusivas no crédito consignado, especialmente voltado a idosos e aposentados.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Proteção de Dados",
+        "Direitos do Idoso",
+        "Crédito Consignado",
+        "LGPD"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1313775-projeto-reforca-protecao-de-dados-de-aposentados-e-pensionistas",
+      "publishedAt": "2026-12-22T20:44:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T01:06:52.772Z",
+      "relevanceScore": 4
     },
     {
       "id": "d78a9ad03bf0ee508a2ba10c",
@@ -2056,6 +2111,34 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T15:06:39.244Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "979ccf3773431f2333dd3303",
+      "title": "Fiocruz conquista efetivação de benefício para servidores",
+      "summary": "A Fiocruz conquistou a efetividade da implementação do Reconhecimento de Resultado de Aprendizagem (RRA). O benefício foi formalizado e publicado no Diário Oficial da União, resultado de articulação junto aos poderes Executivo e Legislativo.",
+      "repertoryTip": "Use como exemplo de valorização de servidores públicos e políticas de incentivo à educação continuada e aprendizagem em instituições de pesquisa e saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Servidor Público",
+        "Saúde Pública",
+        "Educação Continuada"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-conquista-efetivacao-de-beneficio-para-servidores",
+      "publishedAt": "2026-12-22T14:04:37.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T01:06:52.772Z",
+      "relevanceScore": 3
     },
     {
       "id": "44a1f4a32cfa5707fb5b7ab5",
@@ -12172,6 +12255,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "aa2af81fe4d7119ee33bc393",
+      "title": "IBGE lança novas funcionalidades da Rede Maregráfica Permanente para Geodésia",
+      "summary": "O IBGE lança novas funcionalidades na página da Rede Maregráfica Permanente para Geodésia (RMPG), em comemoração aos 30 anos de existência da Rede. A atualização amplia as ferramentas disponíveis para estudos geodésicos e monitoramento do nível do mar.",
+      "repertoryTip": "Cite como exemplo de produção de dados geográficos e científicos pelo IBGE, fundamentais para estudos de clima, oceanografia e planejamento territorial no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Geodésia",
+        "IBGE",
+        "Monitoramento Ambiental",
+        "Nível do Mar"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências da Natureza",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49094-novo-portal-rmpg.html",
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-23T01:06:52.772Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "af44230ac66de74b30c20c99",
       "title": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
       "summary": "A população de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%.",
@@ -13136,6 +13247,15 @@
   ],
   "syncRuns": [
     {
+      "id": 479,
+      "checkedAt": "2026-12-23T01:06:36.796Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 478,
       "checkedAt": "2026-12-23T00:36:13.265Z",
       "sourcesChecked": 32,
@@ -13305,16 +13425,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 459,
-      "checkedAt": "2026-12-22T15:06:17.199Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T00:36:13.265Z"
+  "updatedAt": "2026-12-23T01:06:36.796Z"
 }
