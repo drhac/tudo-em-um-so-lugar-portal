@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "id": "5cb84b8f49613878a718fd9e",
+      "title": "O que se sabe sobre o novo míssil balístico 100% ucraniano",
+      "summary": "Presidente Zelenski anunciou que a Ucrânia atacou com sucesso tropas russas com o FP-7, um novo míssil balístico inteiramente desenvolvido e fabricado no país.",
+      "repertoryTip": "Use para discutir a geopolítica do conflito Rússia-Ucrânia, a autonomia tecnológica de defesa e as implicações para a segurança internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Rússia-Ucrânia",
+        "Tecnologia de Defesa",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-o-novo-m%C3%ADssil-bal%C3%ADstico-100-ucraniano/a-80284805?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T10:12:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T10:36:42.177Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "873fafeb5aca4ec6f3307018",
+      "title": "Licença-paternidade aumenta pela 1ª vez em 40 anos, mas Brasil está longe de países com igualdade entre homens e mulheres",
+      "summary": "Reportagem aborda o aumento da licença-paternidade no Brasil após quatro décadas e compara a situação do país com nações que possuem maior igualdade de gênero nos cuidados parentais.",
+      "repertoryTip": "Cite para argumentar sobre igualdade de gênero, divisão social do trabalho de cuidados e políticas públicas de proteção à família no ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Licença-paternidade",
+        "Igualdade de Gênero",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/licenca-paternidade-aumenta-pela-1a-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.ghtml",
+      "publishedAt": "2026-12-23T10:11:09.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T10:36:42.177Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6a6847c6d6f8fd20ec9855d8",
+      "title": "Pinheiros exóticos podem alterar comunidades de artrópodes no Cerrado, aponta estudo",
+      "summary": "Estudo identifica como a estrutura da vegetação, a sazonalidade e as condições do solo influenciam os artrópodes de serapilheira, grupo afetado pela invasão de Pinus no Cerrado.",
+      "repertoryTip": "Cite como exemplo de impacto de espécies exóticas na biodiversidade brasileira, abordando a relação entre espécies invasoras e desequilíbrio ecológico em biomas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Espécies Exóticas Invasoras",
+        "Cerrado",
+        "Biodiversidade"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/pinheiros-exoticos-podem-alterar-comunidades-de-artropodes-no-cerrado-aponta-estudo/",
+      "publishedAt": "2026-12-23T10:06:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T10:36:42.177Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7770657b6ccb29e28a4a3e37",
       "title": "Ecoturismo transforma onça-pintada em símbolo de ascensão social no Pantanal",
       "summary": "Diretor do filme 'Marcha das Onças', da Netflix, narra à BBC News Brasil como o ecoturismo tem gerado transformação positiva na região do Pantanal, tornando a onça-pintada um instrumento de ascensão social.",
@@ -14033,6 +14114,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "c81dddf5ea74c5113017360f",
+      "title": "Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026",
+      "summary": "Recém-formados em medicina que ingressaram por ações afirmativas ou bolsas do ProUni superaram a média nacional no Exame Nacional de Avaliação da Formação Médica, segundo balanço do MEC e Inep.",
+      "repertoryTip": "Use como repertório sobre políticas de ações afirmativas, democratização do acesso ao ensino superior e qualidade da formação médica pública no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "ProUni",
+        "Cotas",
+        "Ensino Médico",
+        "Ações Afirmativas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Biologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsistas-do-prouni-e-cotistas-lideram-desempenho-no-enamed-2026",
+      "publishedAt": "2026-12-16T17:03:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-23T10:36:42.177Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "74e2c283d6f5ee48cdc92a71",
       "title": "Mineração de terras-raras no Brasil avança, mas falta mão de obra qualificada",
       "summary": "O Brasil possui a segunda maior reserva mundial de terras-raras, mas extrai pouco. O setor se moderniza, porém enfrenta escassez de profissionais qualificados para a nova fase da mineração.",
@@ -14652,6 +14761,15 @@
   ],
   "syncRuns": [
     {
+      "id": 498,
+      "checkedAt": "2026-12-23T10:36:17.927Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 497,
       "checkedAt": "2026-12-23T10:06:07.932Z",
       "sourcesChecked": 33,
@@ -14821,16 +14939,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 478,
-      "checkedAt": "2026-12-23T00:36:13.265Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T10:06:07.932Z"
+  "updatedAt": "2026-12-23T10:36:17.927Z"
 }
