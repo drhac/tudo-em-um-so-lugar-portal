@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "e14bd9bf3e5c54fb4431a23c",
+      "title": "Comissão aprova extensão de benefício tributário a todos os estados da Região Norte",
+      "summary": "Proposta segue em análise na Câmara e estende benefício tributário das áreas de livre comércio a todos os estados da Região Norte. A medida busca reduzir desigualdades regionais e fomentar o desenvolvimento econômico da Amazônia.",
+      "repertoryTip": "Use para discutir desenvolvimento regional, políticas públicas de incentivo fiscal e redução de desigualdades entre regiões do Brasil, especialmente na Amazônia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "ambiental"
+      ],
+      "topics": [
+        "Desigualdade Regional",
+        "Área de Livre Comércio",
+        "Região Norte",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-das-areas-de-livre-comercio-a-todos-os-estados-da-regiao-norte",
+      "publishedAt": "2026-12-23T18:31:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:36:42.883Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0f970d8f2ccb6353bdc673e6",
+      "title": "Projeto na Argentina quer proibir carros chineses por 10 anos",
+      "summary": "Projeto de lei no Congresso argentino propõe proibir, por 10 anos, a importação de carros elétricos e híbridos fabricados na China, incluindo modelos novos e usados, além de motos elétricas e híbridas. A medida tem como objetivo proteger a indústria automobilística local.",
+      "repertoryTip": "Use como repertório de geopolítica e economia global, abordando protecionismo, disputas comerciais e relações entre China e América Latina em provas de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Protecionismo",
+        "China",
+        "Argentina"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml",
+      "publishedAt": "2026-12-23T18:17:19.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:36:42.883Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2dae5ad4c3b157aad3243b13",
+      "title": "Deslizamento de terra no Peru deixa 54 mortos e 60 desaparecidos",
+      "summary": "Deslizamento de terra no Peru na noite de segunda-feira (21) subiu para 54 mortos, segundo balanço das autoridades locais divulgado nesta quarta-feira (23). A tragédia é a segunda do tipo em duas semanas e 60 pessoas seguem desaparecidas. O evento está associado ao fenômeno El Niño na América do Sul.",
+      "repertoryTip": "Cite como exemplo de desastre ambiental agravado por fenômenos climáticos (El Niño) e vulnerabilidade socioambiental em regiões da América do Sul, útil para redações sobre mudanças climáticas e gestão de riscos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Desastres Ambientais",
+        "El Niño",
+        "Peru",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/23/deslizamento-de-terra-peru-mortos-sobe-desaparecidos.ghtml",
+      "publishedAt": "2026-12-23T18:10:33.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:36:42.883Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "70049ab6c50286ae092265ef",
       "title": "Estudante absolvido por insanidade é processado pela mãe de vítima na Malásia",
       "summary": "A mãe de uma menina morta por um menino de 14 anos processa o estudante, seus pais, autoridades escolares e o governo da Malásia. O jovem foi absolvido por insanidade mental no julgamento criminal.",
@@ -1308,6 +1395,35 @@
       "publishedAt": "2026-12-23T12:54:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T18:06:33.047Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "911033df42fb15cf2a81dbb1",
+      "title": "Retrospectiva 2026: Câmara aprova minirreforma eleitoral e nova agência de dados",
+      "summary": "Balanço da área política e administração inclui aprovação de minirreforma eleitoral, criação de nova agência de dados e filtro de relevância no STJ. Também há projeto que impede condomínios de vetar locação a partidos e medidas sobre proteção de dados que já viraram lei.",
+      "repertoryTip": "Cite como marco institucional recente sobre proteção de dados pessoais, reforma eleitoral e regulação digital, relevante para redações sobre cidadania, democracia e tecnologia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Proteção de Dados",
+        "Reforma Eleitoral",
+        "Democracia",
+        "LGPD"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332189-retrospectiva-2026-camara-aprova-minirreforma-eleitoral-nova-agencia-de-dados-e-filtro-de-relevancia-no-stj",
+      "publishedAt": "2026-12-23T12:50:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T18:36:42.883Z",
       "relevanceScore": 4
     },
     {
@@ -16816,6 +16932,15 @@
   ],
   "syncRuns": [
     {
+      "id": 514,
+      "checkedAt": "2026-12-23T18:36:20.419Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 513,
       "checkedAt": "2026-12-23T18:06:09.061Z",
       "sourcesChecked": 33,
@@ -16985,16 +17110,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 494,
-      "checkedAt": "2026-12-23T08:36:10.837Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T18:06:09.061Z"
+  "updatedAt": "2026-12-23T18:36:20.419Z"
 }
