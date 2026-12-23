@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "cfbf2363d3f772490682cfd2",
+      "title": "BNDES seleciona instituições para o Restaura Rio Doce com investimento de R$ 618,75 milhões",
+      "summary": "O BNDES divulgou o resultado final do Restaura Rio Doce, processo seletivo de restauração ambiental que prevê investimentos de até R$ 618,75 milhões na Bacia do Rio Doce. A iniciativa busca recuperar áreas afetadas pelo desastre ambiental na região.",
+      "repertoryTip": "Cite como exemplo de política pública de reparação ambiental e uso de bancos de desenvolvimento para financiar a recuperação de biomas e bacias hidrográficas no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Restauração Ambiental",
+        "Rio Doce",
+        "BNDES",
+        "Bacia Hidrográfica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
+      "publishedAt": "2026-12-23T21:56:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T22:06:59.864Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5161eb9f515a3ab8fde0a7a8",
       "title": "Receita apreende 111 toneladas de mercadorias irregulares no Porto do Rio",
       "summary": "A Receita Federal apreendeu cinco contêineres com 111 toneladas de mercadorias no Porto do Rio de Janeiro, avaliadas em R$ 50 milhões. As cargas, provenientes da China, apresentavam indícios de falsa declaração de conteúdo e violações de direitos de propriedade intelectual.",
@@ -54,6 +82,34 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T21:36:39.319Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "dfc246a8a0cbaff4d6b58695",
+      "title": "Finlândia abate objeto voador proveniente da Rússia",
+      "summary": "Artefato foi neutralizado a mais de 200 quilômetros da fronteira finlandesa. Autoridades não detalharam se era drone ou míssil, nem se carregava explosivos. A tensão no espaço aéreo tornou-se comum por causa da guerra na Ucrânia.",
+      "repertoryTip": "Use para ilustrar tensões geopolíticas na Europa, segurança de fronteiras e os desdobramentos da guerra na Ucrânia para países nórdicos e a OTAN.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Guerra na Ucrânia",
+        "Segurança Internacional",
+        "Finlândia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/finl%C3%A2ndia-abate-objeto-voador-proveniente-da-r%C3%BAssia/a-80289957?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T21:03:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T22:06:59.864Z",
+      "relevanceScore": 4
     },
     {
       "id": "351e022a480be2f1ab8116f9",
@@ -673,6 +729,34 @@
       "publishedAt": "2026-12-23T18:41:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T19:06:37.246Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8d3c877def47a6a077d3f2fa",
+      "title": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
+      "summary": "O senador eleito Rui Costa será o próximo ministro de Minas e Energia do governo federal a partir de janeiro de 2027. O anúncio foi oficializado após reunião no Palácio da Alvorada com o presidente Lula e o atual ministro Alexandre Silveira.",
+      "repertoryTip": "Cite como exemplo de composição ministerial, transição de gestão pública e políticas energéticas no contexto do governo federal brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Ministério de Minas e Energia",
+        "Política Energética",
+        "Governo Federal",
+        "Nomeações Políticas"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
+      "publishedAt": "2026-12-23T18:36:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T22:06:59.864Z",
       "relevanceScore": 4
     },
     {
@@ -17745,6 +17829,15 @@
   ],
   "syncRuns": [
     {
+      "id": 521,
+      "checkedAt": "2026-12-23T22:06:27.725Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 520,
       "checkedAt": "2026-12-23T21:36:07.755Z",
       "sourcesChecked": 33,
@@ -17914,16 +18007,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 501,
-      "checkedAt": "2026-12-23T12:06:14.606Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T21:36:07.755Z"
+  "updatedAt": "2026-12-23T22:06:27.725Z"
 }
