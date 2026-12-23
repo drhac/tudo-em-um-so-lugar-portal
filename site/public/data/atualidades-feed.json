@@ -12299,6 +12299,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "be1646e3afe4080f4f4367d1",
+      "title": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
+      "summary": "No Brasil, 4 milhões de mulheres com idade entre 15 e 49 anos sofreram a primeira violência sexual até os 9 anos de idade e outras 2,7 milhões tinham entre 10 e 13 anos. Mais de 2 milhões de mulheres vivenciaram a primeira agressão sexual entre 14 e 18 anos.",
+      "repertoryTip": "Cite esses dados do IBGE para fundamentar argumentos sobre violação de direitos humanos, proteção à infância e necessidade de políticas públicas de combate à violência de gênero na Redação do ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Violência Sexual",
+        "Direitos Humanos",
+        "IBGE",
+        "Proteção à Infância"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Direito"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
+      "publishedAt": "2026-12-18T13:01:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-23T07:36:22.757Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "8ca1c4281e6e67c492a0e7d5",
       "title": "IBGE: 6,7 milhões de mulheres sofreram violência sexual antes dos 14 anos",
       "summary": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos no Brasil sofreram a primeira violência sexual antes de completarem 14 anos de idade, segundo dados do IBGE; desse total, pelo menos quatro milhões tiveram a primeira violência até os 9 anos.",
@@ -14223,6 +14252,15 @@
   ],
   "syncRuns": [
     {
+      "id": 492,
+      "checkedAt": "2026-12-23T07:36:09.425Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 491,
       "checkedAt": "2026-12-23T07:06:13.358Z",
       "sourcesChecked": 33,
@@ -14392,16 +14430,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 472,
-      "checkedAt": "2026-12-22T21:36:24.340Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T07:06:13.358Z"
+  "updatedAt": "2026-12-23T07:36:09.425Z"
 }
