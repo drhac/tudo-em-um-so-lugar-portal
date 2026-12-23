@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "377b18730a8cb518fa29e19c",
+      "title": "Senado recebe projeto que prevê igualdade salarial entre mulheres e homens no esporte",
+      "summary": "O PL 6.559/2026, apresentado pela senadora Soraya Thronicke, prevê igualdade salarial entre mulheres e homens em todas as modalidades esportivas. O texto também condiciona o acesso de organizações esportivas a recursos públicos federais, incluindo loterias e apostas esportivas, à adoção de medidas de igualdade entre as categorias feminina e masculina.",
+      "repertoryTip": "Cite como exemplo de política pública voltada à equidade de gênero e combate à discriminação no esporte, vinculando ao princípio constitucional da igualdade e à promoção dos direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Igualdade de Gênero",
+        "Esporte",
+        "Direitos Humanos",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Educação Física"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/igualdade-salarial-no-esporte-e-tema-de-projeto-no-senado",
+      "publishedAt": "2026-12-23T15:32:04.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T15:36:42.859Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "bc6be2b9629549eb0960bbaa",
+      "title": "Organizações ambientalistas cobram de Lula decreto para democratizar composição do Conama",
+      "summary": "Em carta aberta, entidades ambientalistas pedem que o presidente publique ainda em 2026 a nova composição do Conama, aprovada pelo colegiado em abril de 2025 e encaminhada à Casa Civil no mesmo ano. O objetivo é democratizar a composição do conselho nacional de meio ambiente.",
+      "repertoryTip": "Cite como exemplo de participação social e gestão ambiental em redações sobre sustentabilidade, licenciamento ambiental e papel dos conselhos políticos na formulação de políticas públicas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Meio Ambiente",
+        "Conama",
+        "Política Ambiental",
+        "Participação Social"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/organizacoes-ambientalistas-cobram-de-lula-decreto-para-democratizar-composicao-do-conama/",
+      "publishedAt": "2026-12-23T15:18:54.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T15:36:42.859Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "af201023455871e259cd20cd",
       "title": "Paraguai declara catástrofe climática em todo o país",
       "summary": "O presidente do Paraguai, Pedro Alliana, declarou catástrofe climática nacional devido a inundações generalizadas provocadas pelo El Niño mais intenso já registrado. A medida autoriza o uso das Forças Armadas em operações de resgate e retirada de pessoas em áreas afetadas.",
@@ -27,6 +84,34 @@
       "publishedAt": "2026-12-23T14:48:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T15:06:54.395Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "fd7d1c0fa273dc4a3e930253",
+      "title": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
+      "summary": "A Consultoria de Orçamento da Câmara dos Deputados divulgou o Raio X do Orçamento de 2027 (PLN 24/26) com números atualizados após aprovação pelo Congresso Nacional em 17 de dezembro. As receitas de impostos e contribuições somam R$ 3,4 trilhões, dos quais R$ 612,7 bilhões serão transferidos para estados e municípios.",
+      "repertoryTip": "Use como dado concreto sobre gestão fiscal, federalismo e alocação de recursos públicos em redações sobre economia, orçamento público e desenvolvimento regional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Federalismo",
+        "Economia",
+        "Gestão Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
+      "publishedAt": "2026-12-23T14:46:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T15:36:42.859Z",
       "relevanceScore": 5
     },
     {
@@ -231,6 +316,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "8a9280207eab8c37d34a54eb",
+      "title": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
+      "summary": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão desaparecidas. Uma adolescente foi resgatada com vida dos escombros.",
+      "repertoryTip": "Cite como recorte de problema estrutural de habitação e risco urbano em redações sobre desigualdade social, direito à moradia e planejamento urbano.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Habitação",
+        "Desigualdade Urbana",
+        "Segurança Pública",
+        "Direito à Moradia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
+      "publishedAt": "2026-12-23T13:49:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T15:36:42.859Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c7dae439e5a82a9e4f6003ca",
       "title": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
       "summary": "O IBGE divulgou que o IPCA-15 subiu 0,67% na prévia de dezembro de 2026, considerando preços coletados entre 16 de novembro e 15 de dezembro. O índice mede a inflação oficial do país e indica variações nos preços dos alimentos e outros itens de consumo.",
@@ -340,6 +453,34 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T13:36:37.779Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "4696e77e9ae628d7db3ff3b1",
+      "title": "Câmara aprova cancelamento simplificado de assinaturas e medidas contra obsolescência programada",
+      "summary": "Deputados aprovaram regras para cancelamento simplificado de assinaturas e medidas contra a obsolescência programada. Também foram aprovadas regras para a venda, transferência e conversão de milhas em dinheiro, integrando a retrospectiva 2026 da Câmara.",
+      "repertoryTip": "Use como exemplo de defesa do consumidor e regulação de mercado em redações sobre direitos do cidadão, sustentabilidade e consumo consciente.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Direitos do Consumidor",
+        "Obsolescência Programada",
+        "Sustentabilidade",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332210-retrospectiva-2026-camara-aprovou-cancelamento-simplificado-de-assinaturas-e-medidas-contra-a-obsolescencia-programada",
+      "publishedAt": "2026-12-23T13:18:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T15:36:42.859Z",
+      "relevanceScore": 4
     },
     {
       "id": "a892c6ae5cb7054e12fd2293",
@@ -15876,6 +16017,15 @@
   ],
   "syncRuns": [
     {
+      "id": 508,
+      "checkedAt": "2026-12-23T15:36:12.325Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 507,
       "checkedAt": "2026-12-23T15:06:27.154Z",
       "sourcesChecked": 28,
@@ -16045,16 +16195,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 488,
-      "checkedAt": "2026-12-23T05:36:14.204Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T15:06:27.154Z"
+  "updatedAt": "2026-12-23T15:36:12.325Z"
 }
