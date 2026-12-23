@@ -1857,6 +1857,35 @@
       "relevanceScore": 3
     },
     {
+      "id": "690c3f24ecbaa79ef413c88c",
+      "title": "Senador cobra transparência sobre medidas para recuperar BRB",
+      "summary": "O senador Izalci Lucas cobrou transparência sobre custos e riscos da operação para recuperar o Banco de Brasília, criticando pontos da MP 1.408/2026 que viabiliza acordo entre União e Distrito Federal. Ele alertou para impactos sobre recursos públicos, o FCDF e serviços à população.",
+      "repertoryTip": "Cite como exemplo de controle social, fiscalização legislativa e gestão de recursos públicos em temas de economia e cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Gestão Pública",
+        "Transparência",
+        "Economia",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/22/izalci-cobra-transparencia-sobre-medidas-para-recuperar-brb",
+      "publishedAt": "2026-12-22T15:25:02.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T02:06:22.814Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2837f244c540c35f7d40653b",
       "title": "Inmet prevê chuva intensa no Sul e seca no Nordeste na semana de Natal",
       "summary": "O Instituto Nacional de Meteorologia (Inmet) informa que o Sul, Norte e partes do Centro-Oeste e Sudeste terão grande volume de chuva até 28 de dezembro, com destaque para o sudeste gaúcho. Já o Nordeste e grande parte do Centro-Oeste devem enfrentar calor e poucas chuvas.",
@@ -2053,6 +2082,34 @@
       "publishedAt": "2026-12-22T14:42:00.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T15:06:39.244Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "836d1314b325da424be9948d",
+      "title": "Recesso parlamentar começa e Comissão Representativa atua até 1º de fevereiro",
+      "summary": "Com o início do recesso parlamentar, a Comissão Representativa do Congresso Nacional passa a atuar oficialmente até 1º de fevereiro de 2027. Composta por 16 deputados e 7 senadores titulares, o colegiado exercerá atribuições urgentes que não podem aguardar o período legislativo.",
+      "repertoryTip": "Utilize para explicar o funcionamento do Legislativo brasileiro e a continuidade do Estado durante recessos em temas de cidadania e política.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Congresso Nacional",
+        "Legislação",
+        "Democracia",
+        "Instituições Políticas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
+      "publishedAt": "2026-12-22T14:39:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T02:06:22.814Z",
       "relevanceScore": 4
     },
     {
@@ -12937,6 +12994,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "5cfddca7655f283e5aa3dd3a",
+      "title": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios visitados",
+      "summary": "O IBGE concluiu a etapa de entrevistas da Pesquisa Nacional de Saúde 2026, realizada em parceria com o Ministério da Saúde, visitando mais de 140 mil domicílios em todo o país. A terceira edição do levantamento produz dados essenciais sobre a saúde da população brasileira.",
+      "repertoryTip": "Use como dado empírico de monitoramento de indicadores de saúde pública e planejamento de políticas do SUS em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Pesquisa Nacional de Saúde",
+        "IBGE",
+        "Saúde Pública",
+        "Dados Demográficos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49113-ibge-encerra-coleta-da-pesquisa-nacional-de-saude-2026-com-mais-de-140-mil-domicilios-visitados-no-pais.html",
+      "publishedAt": "2026-12-16T07:33:14.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-23T02:06:22.814Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "85f1f04b7470e82158c448f6",
       "title": "Doação privada para ciência ganha terreno no Brasil",
       "summary": "Falta de incentivo fiscal e desconfiança da academia ainda limitam a filantropia científica no país, segundo reportagem sobre financiamento privado à pesquisa.",
@@ -13360,6 +13446,15 @@
   ],
   "syncRuns": [
     {
+      "id": 481,
+      "checkedAt": "2026-12-23T02:06:07.475Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 480,
       "checkedAt": "2026-12-23T01:36:15.688Z",
       "sourcesChecked": 33,
@@ -13529,16 +13624,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 461,
-      "checkedAt": "2026-12-22T16:06:13.660Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T01:36:15.688Z"
+  "updatedAt": "2026-12-23T02:06:07.475Z"
 }
