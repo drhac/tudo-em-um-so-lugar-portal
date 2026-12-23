@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "3f6dcbfd4258d83e2079bfa6",
+      "title": "Crise do capitalismo e IA ampliam desigualdade, diz BlackRock",
+      "summary": "CEO da BlackRock afirma que o velho modelo do capitalismo está se fragmentando, com riqueza cada vez mais concentrada. A inteligência artificial pode ampliar ainda mais a desigualdade, alinhando-se a relatório do PNUD.",
+      "repertoryTip": "Use como repertório sobre transformações do trabalho, desigualdade econômica e impactos da inteligência artificial na sociedade, temas recorrentes em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Desigualdade Social",
+        "Economia Global",
+        "Capitalismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/23/reprise-a-crise-do-modelo-economico-e-a-inteligencia-artificial-o-assunto-1872.ghtml",
+      "publishedAt": "2026-12-23T03:30:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T03:36:30.438Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c35c35cba28a46b21876e9d9",
       "title": "Brasil aceita embaixador dos EUA e países fecham acordo diplomático",
       "summary": "O governo brasileiro concedeu o agrément para o embaixador Daniel Perez, indicado pelos Estados Unidos, atuar em Brasília. Em troca, os países entraram em acordo para restaurar o visto diplomático da embaixadora Maria Luiza Viotti para trabalhar em Washington.",
@@ -12144,6 +12173,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "40b51694d5b6cfec7c312a17",
+      "title": "Diálogos que marcaram o ano: realidade em disputa",
+      "summary": "Encerramento da temporada do Pauta Pública destaca conversas sobre um mundo em que a realidade esteve em disputa, abordando temas de desinformação e construção da verdade no espaço público.",
+      "repertoryTip": "Aplique em discussões sobre pós-verdade, desinformação, mídia e cidadania digital, conectando à formação de opinião pública e ao papel da imprensa na democracia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Desinformação",
+        "Democracia",
+        "Mídia",
+        "Pós-verdade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/podcast/2026/12/podcast-pauta-publica/dialogos-que-marcaram-o-ano/",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-23T03:36:30.438Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "766a753f8271d09cc934f5ff",
       "title": "Cinco estados avançam na implementação do Código Florestal, aponta estudo",
       "summary": "Estudo da CPI/PUC-Rio indica que processos de automação impulsionaram a implementação do Código Florestal em cinco estados. Ainda há desafios para ampliar a regularização de passivos ambientais no CAR.",
@@ -13162,6 +13220,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "5f31031b40214acffa4defec",
+      "title": "Cursos de Medicina com nota baixa caem quase pela metade no Enamed 2026",
+      "summary": "O número de cursos de Medicina com conceito 1 ou 2 no Enamed caiu de 107 em 2025 para 58 em 2026, segundo o Inep. A redução no número de alunos avaliados, no entanto, acende alerta sobre a qualidade da formação médica.",
+      "repertoryTip": "Cite como exemplo de políticas de avaliação e regulação do ensino superior no Brasil, vinculando à discussão sobre qualidade da educação e responsabilidade do Estado na formação de profissionais de saúde.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Enamed",
+        "Ensino Superior",
+        "Medicina",
+        "Avaliação Educacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/16/enamed-2026-desempenho-medicina.ghtml",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-23T03:36:30.438Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5cfddca7655f283e5aa3dd3a",
       "title": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios visitados",
       "summary": "O IBGE concluiu a etapa de entrevistas da Pesquisa Nacional de Saúde 2026, realizada em parceria com o Ministério da Saúde, visitando mais de 140 mil domicílios em todo o país. A terceira edição do levantamento produz dados essenciais sobre a saúde da população brasileira.",
@@ -13614,6 +13700,15 @@
   ],
   "syncRuns": [
     {
+      "id": 484,
+      "checkedAt": "2026-12-23T03:36:11.427Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 483,
       "checkedAt": "2026-12-23T03:06:11.377Z",
       "sourcesChecked": 28,
@@ -13783,16 +13878,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 464,
-      "checkedAt": "2026-12-22T17:36:13.712Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T03:06:11.377Z"
+  "updatedAt": "2026-12-23T03:36:11.427Z"
 }
