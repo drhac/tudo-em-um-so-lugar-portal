@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "e39cbe70670d5e6a249b6241",
+      "title": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco",
+      "summary": "Especialistas alertam que o avanço da inteligência artificial gera novas ameaças cibernéticas à segurança de serviços bancários online, criptomoedas e infraestrutura financeira. A Agência de Segurança Nacional dos EUA (NSA) e oito grandes instituições apontam riscos crescentes.",
+      "repertoryTip": "Cite como exemplo de risco tecnológico contemporâneo em redações sobre transformação digital, segurança de dados e regulação de inteligência artificial, conectando ao debate sobre proteção do consumidor e soberania digital.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Cibersegurança",
+        "Sistema Financeiro",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/ia-risco-bancos.ghtml",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T05:06:27.999Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "3f6dcbfd4258d83e2079bfa6",
       "title": "Crise do capitalismo e IA ampliam desigualdade, diz BlackRock",
       "summary": "CEO da BlackRock afirma que o velho modelo do capitalismo está se fragmentando, com riqueza cada vez mais concentrada. A inteligência artificial pode ampliar ainda mais a desigualdade, alinhando-se a relatório do PNUD.",
@@ -8157,6 +8186,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "fafae81ab77cc3267718160d",
+      "title": "Maioria dos consumidores deixa compras de Natal para a última semana",
+      "summary": "Pesquisa do Reclame Aqui mostra que 76,7% das pessoas que pretendem presentear ainda não fecharam a lista de compras, 40,9% nem começaram a pesquisar e apenas 23,3% anteciparam tudo. O maior volume de vendas no varejo natalino deve ocorrer na próxima semana.",
+      "repertoryTip": "Use como dado empírico de comportamento de consumo e sazonalidade econômica em redações sobre mercado de trabalho, comércio varejista e datas comemorativas no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Consumo",
+        "Varejo",
+        "Economia",
+        "Comportamento do Consumidor"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+      "publishedAt": "2026-12-20T17:16:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-23T05:06:27.999Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d19dfb5c6a56d9fe84678c4c",
       "title": "Governo da Austrália vira alvo de hackers durante onda de ciberataques",
       "summary": "Departamento de segurança cibernética da Austrália retirou parte dos serviços do ar; autoridades atribuem à IA o desafio de conter ameaças que afetam supermercados e bancos.",
@@ -8347,6 +8404,35 @@
       "publishedDate": "2026-12-20",
       "curatedAt": "2026-12-20T15:21:47.116Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "e3a82f1fa08197f6678ee782",
+      "title": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
+      "summary": "O sétimo programa inédito da nova temporada de Meu Pedaço do Brasil, exibido pela TV Brasil, mostra que Brasília ainda vibra ao som do rock dos anos 1980, mas cultua outros ritmos como choro, forró, funk, piseiro e música eletrônica.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e diversidade musical urbana em redações sobre identidade nacional, cultura brasileira e políticas de fomento à arte.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Música Brasileira",
+        "Brasília",
+        "Diversidade Cultural"
+      ],
+      "subjects": [
+        "Arte",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
+      "publishedAt": "2026-12-20T14:16:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-23T05:06:27.999Z",
+      "relevanceScore": 4
     },
     {
       "id": "91f66c2a7b2b3aef04d9c95f",
@@ -13700,6 +13786,15 @@
   ],
   "syncRuns": [
     {
+      "id": 487,
+      "checkedAt": "2026-12-23T05:06:11.565Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 486,
       "checkedAt": "2026-12-23T04:36:11.701Z",
       "sourcesChecked": 32,
@@ -13869,16 +13964,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 467,
-      "checkedAt": "2026-12-22T19:06:15.774Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T04:36:11.701Z"
+  "updatedAt": "2026-12-23T05:06:11.565Z"
 }
