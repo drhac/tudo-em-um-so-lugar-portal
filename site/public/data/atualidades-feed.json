@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "99809730b2b21d8eca5428ec",
+      "title": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
+      "summary": "A Amazônia sofreu degradação florestal de 1.873 km² em novembro, área 24 vezes maior que os 78 km² registrados no mesmo mês do ano anterior, segundo o Imazon. O aumento está ligado às queimadas no Pará, onde ficam nove dos dez municípios mais degradados, como Mojuí dos Campos, Uruará e Monte Alegre.",
+      "repertoryTip": "Cite como exemplo de crise ambiental e desafio à sustentabilidade na Amazônia, conectando desmatamento, queimadas e políticas públicas de proteção ambiental na redação do ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Amazônia",
+        "Queimadas",
+        "Desmatamento",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
+      "publishedAt": "2026-12-23T22:26:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T22:36:25.167Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cfbf2363d3f772490682cfd2",
       "title": "BNDES seleciona instituições para o Restaura Rio Doce com investimento de R$ 618,75 milhões",
       "summary": "O BNDES divulgou o resultado final do Restaura Rio Doce, processo seletivo de restauração ambiental que prevê investimentos de até R$ 618,75 milhões na Bacia do Rio Doce. A iniciativa busca recuperar áreas afetadas pelo desastre ambiental na região.",
@@ -757,6 +786,35 @@
       "publishedAt": "2026-12-23T18:36:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T22:06:59.864Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6d460a435a189c4449b48db6",
+      "title": "PF indiciou Paulo Guedes por suspeita de fraude com criptomoedas",
+      "summary": "A Polícia Federal indiciou o ex-ministro da Economia Paulo Guedes por oferta irregular de valores mobiliários, no âmbito da Operação Iznop. A investigação apura uma organização criminosa suspeita de captar fraudulentamente recursos de investidores em criptomoedas, cometendo crimes contra o Sistema Financeiro Nacional.",
+      "repertoryTip": "Use como repertório sobre regulação do mercado financeiro, combate à corrupção e responsabilidade de agentes públicos em temas de economia e ética na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Criptomoedas",
+        "Corrupção",
+        "Sistema Financeiro Nacional",
+        "Polícia Federal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
+      "publishedAt": "2026-12-23T18:34:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T22:36:25.167Z",
       "relevanceScore": 4
     },
     {
@@ -17829,6 +17887,15 @@
   ],
   "syncRuns": [
     {
+      "id": 522,
+      "checkedAt": "2026-12-23T22:36:13.285Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 521,
       "checkedAt": "2026-12-23T22:06:27.725Z",
       "sourcesChecked": 28,
@@ -17998,16 +18065,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 502,
-      "checkedAt": "2026-12-23T12:36:12.036Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T22:06:27.725Z"
+  "updatedAt": "2026-12-23T22:36:13.285Z"
 }
