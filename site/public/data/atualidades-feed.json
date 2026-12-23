@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "7253dd3fa649e69a4a8b508a",
+      "title": "Wellington Dias deixará ministério para ser líder do governo no Senado",
+      "summary": "O senador Wellington Dias (PT-PI) deixará o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) para assumir a liderança do governo no Senado. Dias ocupou a pasta ao longo dos quatro anos do atual mandato do presidente Luiz Inácio Lula da Silva. A assessoria do parlamentar confirmou o convite do presidente e destacou a disposição do senador em aprovar os projetos do governo.",
+      "repertoryTip": "Cite como exemplo de articulação entre Executivo e Legislativo e de transição de cargos políticos no governo federal, útil para argumentar sobre governabilidade e coalizão partidária.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Política Brasileira",
+        "Governo Federal",
+        "Senado"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
+      "publishedAt": "2026-12-23T22:44:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T23:06:29.651Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f12ab3ce655609c2d4d029ec",
+      "title": "Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez",
+      "summary": "A cidade do Rio de Janeiro chegou nesta quarta-feira (23) ao estágio de Calor 5 pela primeira vez desde que a escala foi criada pela prefeitura, em 2024. A temperatura máxima registrada foi de 41°C, às 12h, no Aeroporto de Jacarepaguá, na zona sudoeste. O nível Calor 5 é o mais crítico e alerta para a possibilidade de a temperatura superar os 44 graus Celsius (°C) por ao menos duas horas por dia.",
+      "repertoryTip": "Use como evidência de eventos climáticos extremos e ondas de calor urbanas, conectando-se a debates sobre mudanças climáticas, vulnerabilidade social e políticas de adaptação nas cidades.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Cidades",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
+      "publishedAt": "2026-12-23T22:41:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T23:06:29.651Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "99809730b2b21d8eca5428ec",
       "title": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
       "summary": "A Amazônia sofreu degradação florestal de 1.873 km² em novembro, área 24 vezes maior que os 78 km² registrados no mesmo mês do ano anterior, segundo o Imazon. O aumento está ligado às queimadas no Pará, onde ficam nove dos dez municípios mais degradados, como Mojuí dos Campos, Uruará e Monte Alegre.",
@@ -17887,6 +17943,15 @@
   ],
   "syncRuns": [
     {
+      "id": 523,
+      "checkedAt": "2026-12-23T23:06:16.222Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 522,
       "checkedAt": "2026-12-23T22:36:13.285Z",
       "sourcesChecked": 33,
@@ -18056,16 +18121,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 503,
-      "checkedAt": "2026-12-23T13:06:12.902Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T22:36:13.285Z"
+  "updatedAt": "2026-12-23T23:06:16.222Z"
 }
