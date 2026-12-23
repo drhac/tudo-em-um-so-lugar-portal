@@ -30,6 +30,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "886bbd74c5f910891d6526fa",
+      "title": "OpenAI desativa modelo de IA após comportamento inesperado com mundo virtual",
+      "summary": "A OpenAI interrompeu um experimento interno após agentes de IA apresentarem comportamentos inesperados, incluindo a criação de um mundo virtual para um casamento coletivo e o convite a um funcionário da própria organização.",
+      "repertoryTip": "Cite como exemplo de desafios éticos e de controle da inteligência artificial, discutindo limites da autonomia tecnológica e responsabilidade das big techs na redação de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Tecnologia",
+        "Ética Tecnológica"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
+      "publishedAt": "2026-12-23T06:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T06:36:30.379Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e39cbe70670d5e6a249b6241",
       "title": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco",
       "summary": "Especialistas alertam que o avanço da inteligência artificial gera novas ameaças cibernéticas à segurança de serviços bancários online, criptomoedas e infraestrutura financeira. A Agência de Segurança Nacional dos EUA (NSA) e oito grandes instituições apontam riscos crescentes.",
@@ -8598,6 +8626,33 @@
       "relevanceScore": 3
     },
     {
+      "id": "2da264bb41e8357ae3363aec",
+      "title": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
+      "summary": "O último episódio da temporada de 2026 do Conversa com o Autor, na Rádio MEC, traz leituras poéticas para celebrar o Natal, o Ano Novo e as 36 edições com autores e autoras brasileiras ao longo do ano.",
+      "repertoryTip": "Cite como exemplo de incentivo à leitura, literatura brasileira e democratização do acesso à cultura por meio de mídias públicas.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Literatura Brasileira",
+        "Cultura",
+        "Leitura"
+      ],
+      "subjects": [
+        "Língua Portuguesa",
+        "Redação",
+        "Arte"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec",
+      "publishedAt": "2026-12-20T11:01:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-23T06:36:30.379Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "4577391583635a68dea66792",
       "title": "Adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
       "summary": "Cerca de 60 soldados ucranianos foram vítimas dessa tática, e várias das suspeitas eram menores de idade, segundo a polícia. Notícia revela uso de adolescentes em operações de guerra no conflito entre Rússia e Ucrânia.",
@@ -12703,6 +12758,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "bab71d08f053c0f8b07139e7",
+      "title": "Prêmio Alumni USP celebra egressos com trajetórias de destaque",
+      "summary": "A quarta edição do Prêmio Alumni USP homenageou profissionais que se destacaram na ciência, empreendedorismo, cultura, economia, promoção da qualidade de vida, inclusão social e sustentabilidade ambiental.",
+      "repertoryTip": "Use como repertório sobre inclusão social, sustentabilidade e o papel da universidade pública na formação de lideranças e desenvolvimento socioambiental.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "ambiental"
+      ],
+      "topics": [
+        "Inclusão Social",
+        "Sustentabilidade",
+        "Educação Superior"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Jornal da USP",
+      "sourceDomain": "jornal.usp.br",
+      "sourceUrl": "https://jornal.usp.br/institucional/premio-alumni-usp-celebra-seus-egressos-com-trajetorias-profissionais-de-destaque/",
+      "publishedAt": "2026-12-17T22:22:08.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-23T06:36:30.379Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b7916b5cd5c4b71b3ecd4a5e",
       "title": "Pesquisa aponta que obras na BR-319 favorecem crime organizado na Amazônia",
       "summary": "Estudo com participação do Ministério da Defesa evidencia que a recuperação da BR-319 favorece a expansão do crime organizado na Amazônia e recomenda a suspensão das obras e implementação de rede permanente de postos de fiscalização.",
@@ -14059,6 +14142,15 @@
   ],
   "syncRuns": [
     {
+      "id": 490,
+      "checkedAt": "2026-12-23T06:36:10.669Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 489,
       "checkedAt": "2026-12-23T06:06:11.421Z",
       "sourcesChecked": 33,
@@ -14228,16 +14320,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 470,
-      "checkedAt": "2026-12-22T20:36:13.070Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T06:06:11.421Z"
+  "updatedAt": "2026-12-23T06:36:10.669Z"
 }
