@@ -1,6 +1,146 @@
 {
   "items": [
     {
+      "id": "17e65493a9bd1fd3d1fac738",
+      "title": "Brasil pode aprender com técnica chinesa ancestral que substitui ar-condicionado",
+      "summary": "O interesse por arquitetura tradicional chinesa está renascendo com a restauração de edifícios históricos e o reaproveitamento de técnicas tradicionais sustentáveis de climatização.",
+      "repertoryTip": "Use como exemplo de tecnologia social e arquitetura sustentável na redução do consumo energético e adaptação ao calor urbano.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Arquitetura Sustentável",
+        "Eficiência Energética",
+        "Tecnologia Tradicional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cvzeege7l6exo",
+      "publishedAt": "2026-12-23T18:54:32.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:06:37.246Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "925338a94bcc917e281f9c8a",
+      "title": "Governo do RJ alerta municípios para cuidados com calor extremo",
+      "summary": "O Centro de Informações Estratégicas de Vigilância em Saúde emitiu alerta aos 92 municípios fluminenses sobre riscos à saúde provocados pelo excesso de calor. A Secretaria de Estado de Saúde pede reforço nos cuidados com grupos vulneráveis e trabalhadores expostos ao sol.",
+      "repertoryTip": "Use para ilustrar políticas de proteção à saúde diante de eventos climáticos extremos e a responsabilidade dos gestores públicos com populações vulneráveis.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Calor Extremo",
+        "Saúde Pública",
+        "Grupos Vulneráveis"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo",
+      "publishedAt": "2026-12-23T18:54:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:06:37.246Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c63eb9f4fa71aeab26a9bb62",
+      "title": "Inmet alerta para onda de calor 5°C acima da média em DF e 15 estados",
+      "summary": "O Instituto Nacional de Meteorologia emitiu alerta de grande perigo para onda de calor que atinge áreas do Nordeste, Centro-Oeste e Sudeste do Brasil. As temperaturas devem ficar 5 graus Celsius acima da média por mais de cinco dias, representando riscos à saúde.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e seus impactos na saúde pública, conectando à discussão sobre mudanças climáticas e vulnerabilidade social na redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Onda de Calor",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media",
+      "publishedAt": "2026-12-23T18:52:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:06:37.246Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e51d352ce5f3f737181c059b",
+      "title": "Judiciário do RJ mantém plantão para mulheres vítimas de violência no Natal",
+      "summary": "Durante o recesso de Natal e Ano-Novo, o Judiciário fluminense manterá plantão para atendimento a mulheres vítimas de violência doméstica e familiar. Medidas protetivas de urgência e encaminhamento à rede de proteção seguem disponíveis até 6 de janeiro de 2027.",
+      "repertoryTip": "Apresente como exemplo de política pública de enfrentamento à violência de gênero e garantia de direitos humanos durante períodos de recesso institucional.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Violência Doméstica",
+        "Direitos das Mulheres",
+        "Acesso à Justiça"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia",
+      "publishedAt": "2026-12-23T18:41:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:06:37.246Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c15a8facc26724de620606c3",
+      "title": "Polícia Civil investiga grupo que planejou ataques em Brasília na posse de Lula",
+      "summary": "Operação mira 15 suspeitos em todo o país que ameaçaram Congresso, Planalto e aeroportos nas redes sociais. Um deles foi preso em flagrante por posse de explosivos.",
+      "repertoryTip": "Cite para discutir ameaças à democracia, segurança pública e o papel das instituições na proteção dos poderes da República.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Segurança Pública",
+        "Ataques a Instituições"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-que-se-sabe-do-grupo-que-planejou-atacar-bras%C3%ADlia-na-posse-de-lula/a-80289323?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T18:33:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:06:37.246Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e14bd9bf3e5c54fb4431a23c",
       "title": "Comissão aprova extensão de benefício tributário a todos os estados da Região Norte",
       "summary": "Proposta segue em análise na Câmara e estende benefício tributário das áreas de livre comércio a todos os estados da Região Norte. A medida busca reduzir desigualdades regionais e fomentar o desenvolvimento econômico da Amazônia.",
@@ -16932,6 +17072,15 @@
   ],
   "syncRuns": [
     {
+      "id": 515,
+      "checkedAt": "2026-12-23T19:06:10.664Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 514,
       "checkedAt": "2026-12-23T18:36:20.419Z",
       "sourcesChecked": 33,
@@ -17101,16 +17250,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 495,
-      "checkedAt": "2026-12-23T09:06:13.207Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T18:36:20.419Z"
+  "updatedAt": "2026-12-23T19:06:10.664Z"
 }
