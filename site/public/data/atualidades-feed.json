@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "3d006f53846374a275556467",
+      "title": "Funai usa tecnologia Lidar para comprovar presença ancestral indígena",
+      "summary": "Acordo entre Funai e Museu da Amazônia vai mapear territórios e identificar sinais arqueológicos da presença de ancestrais indígenas, reforçando demarcação e proteção de terras.",
+      "repertoryTip": "Cite como exemplo de uso de tecnologia a serviço dos direitos originários e da demarcação de terras indígenas na redação sobre povos tradicionais e meio ambiente.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Povos Indígenas",
+        "Demarcação de Terras",
+        "Tecnologia Lidar",
+        "Direitos Ancestrais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena",
+      "publishedAt": "2026-12-23T17:29:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:36:36.718Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "b24d36b69b15e713189d5d2d",
       "title": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
       "summary": "Texto em análise na Câmara dos Deputados confirma que o período de auxílio-doença conta como tempo de contribuição para a Previdência Social. A proposta busca garantir direitos previdenciários a trabalhadores afastados por motivo de saúde.",
@@ -115,6 +144,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "401a79bad445abbff903f987",
+      "title": "Felipe Salto é anunciado como novo secretário do Tesouro Nacional",
+      "summary": "Economista especialista em contas públicas foi anunciado para a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, integrando o novo pacote fiscal do governo.",
+      "repertoryTip": "Use como exemplo de gestão fiscal, responsabilidade com contas públicas e política econômica em redações sobre economia e Estado.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Economia Brasileira",
+        "Contas Públicas",
+        "Política Fiscal",
+        "Tesouro Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-especialista-em-contas-publicas-anunciado-para-a-equipe-de-trabuco.ghtml",
+      "publishedAt": "2026-12-23T16:17:33.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:36:36.718Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "de61857087c7cc0bef24270e",
       "title": "Brasil está coberto de lixo, mas ninguém liga",
       "summary": "O lixo espalhado pelo país é apresentado como um problema ambiental que expõe mazelas sociais históricas, alimentadas por consumismo, desigualdade e desprezo pelo bem comum. A matéria destaca a falta de atenção da sociedade e do poder público diante do acúmulo de resíduos em todo o território nacional.",
@@ -196,6 +254,35 @@
       "publishedAt": "2026-12-23T15:56:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T16:36:58.819Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bc47f1f3cc015230956b36c0",
+      "title": "Milei provoca oposição e parlamentares deixam sessão na Argentina",
+      "summary": "O presidente Javier Milei imitou choro para deboche a parlamentares da oposição durante sessão na Câmara dos Deputados argentina, após aprovação do Orçamento de 2027.",
+      "repertoryTip": "Cite como exemplo de polarização política, institucionalidade e conflitos entre Executivo e Legislativo em redações sobre democracia e geopolítica latino-americana.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Argentina",
+        "Democracia",
+        "Instituições Políticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/23/milei-choro-provocar-oposicao-parlamentares-sessao-camara-argentina.ghtml",
+      "publishedAt": "2026-12-23T15:53:53.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:36:36.718Z",
       "relevanceScore": 4
     },
     {
@@ -600,6 +687,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "4dc81542b8fabe0cc9fac6f6",
+      "title": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
+      "summary": "Instituições renovaram acordo de cooperação em ciência, tecnologia e inovação, fortalecendo parcerias de pesquisa entre Brasil e Portugal.",
+      "repertoryTip": "Use como exemplo de cooperação internacional em ciência e tecnologia para redações sobre desenvolvimento, inovação e parcerias acadêmicas.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Ciência e Tecnologia",
+        "Cooperação Internacional",
+        "Pesquisa",
+        "Inovação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-e-universidade-de-aveiro-renovam-cooperacao-em-cti",
+      "publishedAt": "2026-12-23T13:58:05.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:36:36.718Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "5794850eb76f2da6056c981c",
       "title": "Câmara aprova PEC da Segurança e aumenta penas",
       "summary": "Na retrospectiva de 2026, a Câmara aprovou a PEC da Segurança, a Lei Antifacção e aumentou penas, além de votar projetos sobre crimes sexuais, desaparecimento forçado, golpe do falso advogado, fraude em curatela e drones em presídios.",
@@ -939,6 +1055,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "d39bbe51b3d11b703f8457ae",
+      "title": "Câmara aprova fim da escala 6x1 e Estatuto do Aprendiz",
+      "summary": "Foi aprovado o fim da escala de trabalho 6x1, com redução de jornada e sem diminuição do salário, além do Estatuto do Aprendiz para jovens de 14 a 24 anos e pessoas com deficiência.",
+      "repertoryTip": "Use como repertório sobre valorização do trabalho, jornada reduzida e inclusão de jovens e pessoas com deficiência no mercado de trabalho.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Jornada de Trabalho",
+        "Inclusão",
+        "Estatuto do Aprendiz"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario",
+      "publishedAt": "2026-12-23T13:06:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:36:36.718Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9da26128b9ce416b2e3582a8",
       "title": "EUA atacam embarcação no Caribe e especialistas denunciam execuções extrajudiciais",
       "summary": "As Forças Armadas dos EUA informaram que duas pessoas morreram em ataque a uma embarcação no Caribe, alegando alvos “narcoterroristas”. Especialistas em direitos humanos condenam a ação como execuções extrajudiciais. O Comando Sul dos EUA divulgou o ataque nas redes sociais.",
@@ -1022,6 +1167,35 @@
       "publishedAt": "2026-12-23T12:59:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T13:06:36.817Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7d4de5d1c87bb2770ca1d782",
+      "title": "InfoGripe: SRAG por Covid-19 mantém crescimento no país",
+      "summary": "Boletim InfoGripe da Fiocruz indica crescimento dos casos de Síndrome Respiratória Aguda Grave por Covid-19 no Brasil.",
+      "repertoryTip": "Cite em redações sobre saúde pública, SUS e vigilância epidemiológica para ilustrar a necessidade de monitoramento contínuo de doenças respiratórias.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Covid-19",
+        "Epidemiologia",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/infogripe-srag-por-covid-19-mantem-crescimento-no-pais",
+      "publishedAt": "2026-12-23T12:35:07.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:36:36.718Z",
       "relevanceScore": 4
     },
     {
@@ -16501,6 +16675,15 @@
   ],
   "syncRuns": [
     {
+      "id": 512,
+      "checkedAt": "2026-12-23T17:36:13.286Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 511,
       "checkedAt": "2026-12-23T17:06:16.358Z",
       "sourcesChecked": 33,
@@ -16670,16 +16853,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 492,
-      "checkedAt": "2026-12-23T07:36:09.425Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T17:06:16.358Z"
+  "updatedAt": "2026-12-23T17:36:13.286Z"
 }
