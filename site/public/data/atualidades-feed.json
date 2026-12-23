@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "2fafdcb1246a17a8c550a1a0",
+      "title": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
+      "summary": "O presidente dos EUA não confirmou se assinará projeto que reforça controles sobre exportação de chips avançados de IA à China, mas defendeu venda de chips não de ponta ao país.",
+      "repertoryTip": "Cite em redações sobre geopolítica tecnológica, disputa EUA-China e soberania digital.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Inteligência Artificial",
+        "Comércio Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
+      "publishedAt": "2026-12-23T12:11:03.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T12:36:36.017Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4961a283116a8135440fed0f",
+      "title": "Comissão aprova projeto que criminaliza apologia à pedofilia com bonecos infantis",
+      "summary": "A comissão da Câmara dos Deputados aprovou projeto que criminaliza a apologia à pedofilia com bonecos de aparência infantil. O texto segue em análise na Casa.",
+      "repertoryTip": "Use como exemplo de avanço legislativo na proteção de crianças e adolescentes e combate à violência sexual.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Legislação",
+        "Proteção à Criança"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332394-comissao-aprova-projeto-que-criminaliza-apologia-a-pedofilia-com-bonecos-de-aparencia-infantil",
+      "publishedAt": "2026-12-23T12:11:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T12:36:36.017Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9842a31b7c1a359b222c4096",
       "title": "Prévia da inflação (IPCA-15) sobe 0,67% em dezembro",
       "summary": "O IPCA-15, prévia da inflação oficial do Brasil, registrou alta de 0,67% em dezembro de 2026, segundo o IBGE. A alimentação no domicílio teve variação de 1,43%, com destaque para o aumento do tomate (16,52%).",
@@ -27,6 +81,33 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T12:06:39.493Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "0ae88f0dbd96901f5dfefd37",
+      "title": "IPCA-15 fecha 2026 com inflação de 5,08%",
+      "summary": "O IPCA-15 foi de 0,67% em dezembro, 0,45 ponto percentual acima de novembro. Com isso, o índice fechou o ano de 2026 com variação de 5,08%.",
+      "repertoryTip": "Cite como dado econômico concreto em redações sobre inflação, poder de compra e políticas monetárias no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inflação",
+        "Economia Brasileira",
+        "IBGE"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T12:36:36.017Z",
+      "relevanceScore": 5
     },
     {
       "id": "dceaa4096cef2a6ea011e18e",
@@ -2404,6 +2485,32 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T16:36:44.270Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "03598991404c296f068ce11f",
+      "title": "Fiocruz divulga Retrospectiva 2026",
+      "summary": "A Fiocruz publicou sua Retrospectiva 2026, reunindo as principais ações e pesquisas da instituição ao longo do ano.",
+      "repertoryTip": "Use como referência institucional de pesquisa científica e saúde pública no Brasil.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Pesquisa Científica",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-divulga-sua-retrospectiva-2026",
+      "publishedAt": "2026-12-22T16:11:41.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T12:36:36.017Z",
+      "relevanceScore": 4
     },
     {
       "id": "060a4ec750240d7227d24f63",
@@ -14528,6 +14635,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "e257a9166ad5048c6c6da5cc",
+      "title": "Enamed: 49 cursos de medicina têm nota máxima no Brasil",
+      "summary": "O MEC informou que 49 cursos de medicina receberam nota 5 no Exame Nacional de Avaliação da Formação Médica. Ao todo, 352 cursos participaram da prova, obrigatória para o exercício da profissão.",
+      "repertoryTip": "Apresente como dado sobre qualidade do ensino superior e formação de profissionais de saúde no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Medicina",
+        "Avaliação Educacional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame",
+      "publishedAt": "2026-12-16T13:31:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-23T12:36:36.017Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c0e3a059886173be9fded50e",
       "title": "Inep divulga resultado do Enamed 2026 com notas de cursos de Medicina",
       "summary": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulgou o resultado do Exame Nacional de Avaliação da Formação Médica (Enamed) 2026. Cada curso de medicina do país recebeu um conceito de 1 a 5, calculado a partir do percentual de concluintes que atingiram o nível de proficiência na prova.",
@@ -15120,6 +15254,15 @@
   ],
   "syncRuns": [
     {
+      "id": 502,
+      "checkedAt": "2026-12-23T12:36:12.036Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 501,
       "checkedAt": "2026-12-23T12:06:14.606Z",
       "sourcesChecked": 33,
@@ -15289,16 +15432,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 482,
-      "checkedAt": "2026-12-23T02:36:12.453Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T12:06:14.606Z"
+  "updatedAt": "2026-12-23T12:36:12.036Z"
 }
