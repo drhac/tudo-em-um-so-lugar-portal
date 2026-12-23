@@ -8237,6 +8237,34 @@
       "relevanceScore": 3
     },
     {
+      "id": "cd6dc0f6357ac73eed592038",
+      "title": "TV Brasil transmite tributo a Nara Leão pelos 85 anos da cantora",
+      "summary": "A TV Brasil resgata especial produzido com Nara Leão no programa Recordar TV, homenageando a cantora e compositora que faria 85 anos em janeiro. A produção apresenta edição do Chão de Estrelas de 1983 com sambistas do Cacique de Ramos.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e valorização da música popular brasileira na formação da identidade nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "MPB",
+        "Bossa Nova",
+        "Patrimônio Cultural",
+        "Nara Leão"
+      ],
+      "subjects": [
+        "Arte",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
+      "publishedAt": "2026-12-20T15:10:00.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-23T03:06:30.495Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "94f0e44ab27e525508b24e5c",
       "title": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
       "summary": "Professora da educação infantil relata que diretora a chama de “tia” e “bonitinha”, desvalorizando seu papel docente. O caso ilustra tensão entre reconhecimento legal da profissão e práticas escolares que infantilizam o magistério.",
@@ -12343,6 +12371,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "ddea90074fea463038829e34",
+      "title": "Investigação revela padrão machista e racista de objetificação de mulheres por banqueiro",
+      "summary": "A Agência Pública divulgou que o celular de um banqueiro revela um padrão de objetificação de mulheres, com conteúdos machistas e racistas, incluindo a frase 'Mulher raiz não fala. Entuba o estupro feliz'.",
+      "repertoryTip": "Use como repertório sobre misoginia, racismo estrutural e violência de gênero em discussões de direitos humanos e cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Misoginia",
+        "Racismo Estrutural",
+        "Violência de Gênero",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/dinheiro-poder-e-misoginia-vorcaro-e-os-homens-que-nao-amavam-as-mulheres/",
+      "publishedAt": "2026-12-17T19:00:40.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-23T03:06:30.495Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "b6ec860bf1ec5a18ed317396",
       "title": "IA na matemática é eleita maior avanço científico de 2026 pela Science",
       "summary": "A revista Science elegeu a inteligência artificial aplicada à matemática como o maior avanço científico de 2026. Sistemas de IA produziram centenas de trabalhos e ajudaram a encontrar soluções para problemas complexos da área.",
@@ -13077,6 +13133,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "a55d00d0b3ab757f175f8f1b",
+      "title": "Mudanças nas regras do Enamed alteram punições a cursos de Medicina com baixo desempenho",
+      "summary": "O Ministério da Educação decidiu arquivar os processos de supervisão abertos com base nos resultados de 2025 do Exame Nacional de Avaliação da Formação Médica (Enamed), após questionamentos na Justiça e suspensão de restrições. As novas regras valem para 2025 e 2026.",
+      "repertoryTip": "Cite como exemplo de regulação do ensino superior e tensão entre qualidade da formação médica e decisões judiciais/administrativas no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Educação Médica",
+        "Enamed",
+        "MEC",
+        "Regulação do Ensino Superior"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Biologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/16/enamed-o-que-vale-para-2025-e-2026.ghtml",
+      "publishedAt": "2026-12-16T13:30:01.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-23T03:06:30.495Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5cfddca7655f283e5aa3dd3a",
       "title": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios visitados",
       "summary": "O IBGE concluiu a etapa de entrevistas da Pesquisa Nacional de Saúde 2026, realizada em parceria com o Ministério da Saúde, visitando mais de 140 mil domicílios em todo o país. A terceira edição do levantamento produz dados essenciais sobre a saúde da população brasileira.",
@@ -13529,6 +13614,15 @@
   ],
   "syncRuns": [
     {
+      "id": 483,
+      "checkedAt": "2026-12-23T03:06:11.377Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 482,
       "checkedAt": "2026-12-23T02:36:12.453Z",
       "sourcesChecked": 33,
@@ -13698,16 +13792,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 463,
-      "checkedAt": "2026-12-22T17:06:11.123Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T02:36:12.453Z"
+  "updatedAt": "2026-12-23T03:06:11.377Z"
 }
