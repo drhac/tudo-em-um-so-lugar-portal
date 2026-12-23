@@ -116,6 +116,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "7fdc8254909c7c3e1912db47",
+      "title": "Por que não existem mais preguiças do tamanho de elefantes?",
+      "summary": "Pesquisas buscam entender como esses animais passaram de um dos grupos mais diversos de mamíferos das Américas para apenas dois gêneros viventes.",
+      "repertoryTip": "Use como repertório sobre biodiversidade, extinção de espécies e evolução, conectando com debates ambientais e a importância da preservação da fauna brasileira.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Extinção de Espécies",
+        "Evolução"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/por-que-nao-existem-mais-preguicas-do-tamanho-de-elefantes-299171",
+      "publishedAt": "2026-12-23T07:48:05.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T09:06:26.914Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7493ee67c193fa1c23426d09",
       "title": "Canadá pede que população guarde dinheiro em espécie por risco de ciberataques",
       "summary": "O primeiro-ministro Mark Carney recomendou que canadenses mantenham quantia modesta em espécie para interrupções digitais temporárias, em meio a preocupações com ciberataques a instituições financeiras viabilizados por inteligência artificial.",
@@ -13039,6 +13066,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "a485940243c7ea244444d385",
+      "title": "Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
+      "summary": "A Universidade do Estado do Rio de Janeiro (Uerj) abriu processo de apuração sobre comentários racistas publicados em grupo de WhatsApp criado para acolher calouros da Faculdade de Direito. A universidade afirmou que o teor das colocações é absolutamente inaceitável.",
+      "repertoryTip": "Cite como exemplo de racismo estrutural no ambiente acadêmico brasileiro, abordando a necessidade de políticas de inclusão e combate à discriminação racial nas universidades públicas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Racismo",
+        "Educação Superior",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Direito"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
+      "publishedAt": "2026-12-17T21:19:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-23T09:06:26.914Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "b7916b5cd5c4b71b3ecd4a5e",
       "title": "Pesquisa aponta que obras na BR-319 favorecem crime organizado na Amazônia",
       "summary": "Estudo com participação do Ministério da Defesa evidencia que a recuperação da BR-319 favorece a expansão do crime organizado na Amazônia e recomenda a suspensão das obras e implementação de rede permanente de postos de fiscalização.",
@@ -14395,6 +14450,15 @@
   ],
   "syncRuns": [
     {
+      "id": 495,
+      "checkedAt": "2026-12-23T09:06:13.207Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 494,
       "checkedAt": "2026-12-23T08:36:10.837Z",
       "sourcesChecked": 33,
@@ -14564,16 +14628,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 475,
-      "checkedAt": "2026-12-22T23:06:12.420Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T08:36:10.837Z"
+  "updatedAt": "2026-12-23T09:06:13.207Z"
 }
