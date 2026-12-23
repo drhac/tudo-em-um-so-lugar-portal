@@ -55,6 +55,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "014a6a77b4e3674e2b4baeaf",
+      "title": "Anac amplia presença de fiscais em 19 aeroportos do país",
+      "summary": "A Agência Nacional de Aviação Civil ampliará a presença de fiscais em 19 aeroportos até 6 de janeiro, na operação Fim de Ano. O objetivo é verificar o cumprimento de normas sobre direitos dos passageiros, acessibilidade e qualidade dos serviços das empresas aéreas.",
+      "repertoryTip": "Use para discutir direitos do consumidor, regulação estatal de serviços essenciais e mobilidade urbana em períodos de alta demanda nos transportes.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Direitos do Consumidor",
+        "Transporte Aéreo",
+        "Regulação Estatal",
+        "Acessibilidade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+      "publishedAt": "2026-12-22T23:12:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T00:36:35.049Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "095ddde10010c077eddae84e",
       "title": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
       "summary": "Termômetros podem superar 40 graus Celsius no Rio de Janeiro nos próximos três dias. A cidade entrou no nível de Calor 4, acionado quando há previsão de permanência ou aumento de temperatura entre 40ºC e 44ºC por ao menos três dias consecutivos.",
@@ -1544,6 +1572,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "377bd0bd006db637938fac41",
+      "title": "Senador destaca política industrial e inovação entre avanços da CCT",
+      "summary": "A Comissão de Ciência, Tecnologia, Inovação e Informática do Senado realizou 85 reuniões e apreciou 847 matérias em dois anos. Destaque para o PL 4.133/2023, que estabelece diretrizes para política industrial, tecnológica e de inovação, encaminhado à sanção presidencial.",
+      "repertoryTip": "Cite como exemplo de marco regulatório para desenvolvimento tecnológico nacional, produção de vacinas e soberania industrial em debates sobre desenvolvimento econômico e ciência no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Política Industrial",
+        "Inovação Tecnológica",
+        "Legislação",
+        "Produção Nacional de Vacinas"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/flavio-arns-destaca-politica-industrial-e-inovacao-entre-avancos-da-cct",
+      "publishedAt": "2026-12-22T15:40:17.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T00:36:35.049Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b1866be7c0b4417b04168859",
       "title": "Por que acidentes fatais continuam assolando a mineração na Ásia",
       "summary": "Após acidente na Índia que matou dezenas, especialistas apontam falhas sistêmicas e defendem maior controle de segurança na mineração asiática.",
@@ -1999,6 +2055,34 @@
       "publishedAt": "2026-12-22T14:04:37.000Z",
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T15:06:39.244Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "44a1f4a32cfa5707fb5b7ab5",
+      "title": "Fiocruz celebra autorização para nomeações de 137 profissionais em concurso público",
+      "summary": "A Fiocruz recebeu autorização do Governo Federal para nomear mais 137 profissionais pelo concurso público 2023/2024, sendo 65 tecnologistas e 72 pesquisadores. O total de vagas autorizadas chega a 737, fortalecendo a pesquisa em saúde pública.",
+      "repertoryTip": "Use como argumento sobre investimento em ciência e tecnologia no Brasil, fortalecimento do SUS e valorização da pesquisa científica pública para enfrentar desafios sanitários.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Pesquisa Científica",
+        "Concurso Público",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-celebra-autorizacao-para-nomeacoes-no-concurso-publico",
+      "publishedAt": "2026-12-22T13:57:50.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T00:36:35.049Z",
       "relevanceScore": 4
     },
     {
@@ -12060,6 +12144,34 @@
       "relevanceScore": 3
     },
     {
+      "id": "d76a9cda621bb2a5ea73c15b",
+      "title": "IBGE celebra 30 anos da Rede Maregráfica Permanente e divulga dados sobre nível do mar",
+      "summary": "O IBGE divulgou nova publicação sobre a variação do nível médio do mar nas estações da Rede Maregráfica Permanente para Geodésia, marcando 30 anos da rede. Os dados são fundamentais para estudos de geodésia e monitoramento ambiental costeiro.",
+      "repertoryTip": "Cite como exemplo de monitoramento científico de longo prazo do nível do mar, relevante para discussões sobre mudanças climáticas, erosão costeira e planejamento urbano em áreas vulneráveis.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Nível do Mar",
+        "Geodésia",
+        "Monitoramento Ambiental",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências da Natureza",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49111-ibge-celebra-30-anos-da-rede-maregrafica-permanente-para-geodesia-e-divulga-resultados-sobre-a-variacao-do-nivel-do-mar.html",
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-23T00:36:35.049Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "af44230ac66de74b30c20c99",
       "title": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
       "summary": "A população de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%.",
@@ -13024,6 +13136,15 @@
   ],
   "syncRuns": [
     {
+      "id": 478,
+      "checkedAt": "2026-12-23T00:36:13.265Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 477,
       "checkedAt": "2026-12-23T00:06:06.516Z",
       "sourcesChecked": 33,
@@ -13193,16 +13314,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 458,
-      "checkedAt": "2026-12-22T14:36:13.131Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T00:06:06.516Z"
+  "updatedAt": "2026-12-23T00:36:13.265Z"
 }
