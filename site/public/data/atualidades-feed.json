@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "b24d36b69b15e713189d5d2d",
+      "title": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
+      "summary": "Texto em análise na Câmara dos Deputados confirma que o período de auxílio-doença conta como tempo de contribuição para a Previdência Social. A proposta busca garantir direitos previdenciários a trabalhadores afastados por motivo de saúde.",
+      "repertoryTip": "Utilize em redações sobre seguridade social, direitos trabalhistas, Previdência e proteção social do trabalhador no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Previdência Social",
+        "Direitos Trabalhistas",
+        "Auxílio-Doença",
+        "Seguridade Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
+      "publishedAt": "2026-12-23T17:03:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:06:46.685Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "efeb8daf82adb09fc6d46df7",
+      "title": "Trégua de Natal pode abrir caminho para o fim da guerra na Ucrânia?",
+      "summary": "Rússia e Ucrânia se preparam para três breves pausas nos combates durante as festas de fim de ano. Especialistas apontam motivações políticas e veem poucas chances de paz duradoura no conflito.",
+      "repertoryTip": "Aplique em redações sobre geopolítica contemporânea, conflitos armados, soberania nacional e o papel de organizações internacionais na mediação de paz.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra na Ucrânia",
+        "Geopolítica",
+        "Conflitos Armados",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/tr%C3%A9gua-de-natal-pode-abrir-caminho-para-o-fim-da-guerra-na-ucr%C3%A2nia/a-80287652?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T16:53:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:06:46.685Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1cef912f2eba5a61d9403790",
       "title": "Quem é Laura Carvalho, economista anunciada para a equipe de Trabuco na Fazenda",
       "summary": "A economista Laura Carvalho foi anunciada como integrante da equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, e ficará à frente da Secretaria de Reformas Econômicas a partir de janeiro de 2027. Ela é professora da Faculdade de Economia, Administração e Contabilidade da Universidade de São Paulo (FEA-USP) e participa da Comissão de Assuntos Econômicos no Senado.",
@@ -26,6 +84,34 @@
       "publishedAt": "2026-12-23T16:24:39.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T16:36:58.819Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4bc42bb16a37e00552c37013",
+      "title": "Economista Samuel Pessôa é escolhido para a Secretaria de Política Econômica",
+      "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou o economista Samuel Pessôa, pesquisador do FGV Ibre, para comandar a Secretaria de Política Econômica (SPE). Bráulio Borges será o subsecretário. A SPE formula e acompanha propostas de política econômica e produz estudos para o Ministério da Fazenda.",
+      "repertoryTip": "Use como exemplo de política econômica, atuação do Ministério da Fazenda e desafios da gestão fiscal e orçamentária no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Política Econômica",
+        "Ministério da Fazenda",
+        "Economia Brasileira",
+        "Secretaria de Política Econômica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml",
+      "publishedAt": "2026-12-23T16:18:36.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:06:46.685Z",
       "relevanceScore": 4
     },
     {
@@ -370,6 +456,34 @@
       "relevanceScore": 3
     },
     {
+      "id": "6e225e68e8d34ee5f8a5428f",
+      "title": "Linhagem PJ.2.1 do Sars-CoV-2 se espalha por todas as regiões do Brasil",
+      "summary": "A linhagem PJ.2.1 do vírus Sars-CoV-2, causador da Covid-19, se espalhou para todas as regiões do Brasil, segundo a Agência Fiocruz. O monitoramento genômico acompanha a circulação de variantes do vírus no país.",
+      "repertoryTip": "Cite em redações sobre saúde pública, vigilância epidemiológica, papel da Fiocruz e desafios do SUS no monitoramento de doenças infecciosas emergentes.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Covid-19",
+        "Saúde Pública",
+        "Vigilância Epidemiológica",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/covid-19-linhagem-pj21-do-sars-cov-2-se-espalha-para-todas-regioes-do-brasil",
+      "publishedAt": "2026-12-23T14:10:06.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:06:46.685Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f9b4fc0d6ffb0c400d4d2526",
       "title": "Senado aprova reforço da educação inclusiva nas escolas",
       "summary": "A Comissão de Educação e Cultura do Senado aprovou o PL 365/2026, que altera a LDB e determina a previsão de atendimento educacional especializado (AEE), além de adaptações de currículos, métodos, materiais e avaliações no planejamento escolar.",
@@ -568,6 +682,35 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T15:06:54.395Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "8a7dd43cc95a0b40948110d0",
+      "title": "Senado suspende resolução do Conanda sobre atendimento a crianças vítimas de violência sexual",
+      "summary": "O Decreto Legislativo 105/2026 suspende integralmente a resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda) que estabelecia regras para o atendimento de crianças e adolescentes vítimas de violência sexual. A norma foi promulgada pelo presidente do Senado e publicada no Diário Oficial da União em 23 de dezembro de 2026.",
+      "repertoryTip": "Cite como exemplo de tensão entre direitos humanos, proteção à infância e atuação do Legislativo sobre políticas públicas de saúde e assistência social, útil em redações sobre violência de gênero e infância.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Infância e Adolescência",
+        "Violência Sexual",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
+      "publishedAt": "2026-12-23T13:39:55.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:06:46.685Z",
+      "relevanceScore": 5
     },
     {
       "id": "b512b18dee1a18f718c47475",
@@ -1100,6 +1243,35 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T16:36:58.819Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "f5de6bd63c78e5408d45a93a",
+      "title": "Agência propõe seguro climático contra efeitos do El Niño na América Latina e Caribe",
+      "summary": "Proposta de seguro climático busca apoiar governos da Guatemala, Haiti e Honduras a se prepararem para os efeitos do El Niño, com serviços financeiros e sistemas de alerta precoce. Até 16 milhões de pessoas a mais podem enfrentar fome aguda até o final do ano devido ao fenômeno climático.",
+      "repertoryTip": "Use como repertório sobre justiça climática, vulnerabilidade de países em desenvolvimento e impactos socioambientais de fenômenos climáticos extremos na segurança alimentar.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "El Niño",
+        "Segurança Alimentar",
+        "América Latina"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855232",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T17:06:46.685Z",
+      "relevanceScore": 5
     },
     {
       "id": "dceaa4096cef2a6ea011e18e",
@@ -16329,6 +16501,15 @@
   ],
   "syncRuns": [
     {
+      "id": 511,
+      "checkedAt": "2026-12-23T17:06:16.358Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 510,
       "checkedAt": "2026-12-23T16:36:30.532Z",
       "sourcesChecked": 28,
@@ -16498,16 +16679,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 491,
-      "checkedAt": "2026-12-23T07:06:13.358Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T16:36:30.532Z"
+  "updatedAt": "2026-12-23T17:06:16.358Z"
 }
