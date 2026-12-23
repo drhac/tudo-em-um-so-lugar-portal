@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "80cc2077e7dbf1e649932947",
+      "title": "Rio de Janeiro emite primeiro alerta sonoro de calor extremo da Defesa Civil",
+      "summary": "A Defesa Civil do Rio de Janeiro enviou, pela primeira vez, um alerta sonoro via Cell Broadcast sobre calor extremo. O comunicado foi feito às 13h30 do dia 22, informando que a cidade entrou no nível Calor 4, com temperaturas entre 40°C e 44°C.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de adaptação climática e proteção da população frente a eventos extremos, vinculando ao debate sobre mudanças climáticas e gestão de riscos urbanos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Calor Extremo",
+        "Defesa Civil",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
+      "publishedAt": "2026-12-23T19:25:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:36:30.279Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "295a7f6e2edaf0451393a55e",
+      "title": "São Paulo registra aumento de crimes contra mulheres em outubro",
+      "summary": "O estado de São Paulo registrou 22 feminicídios em outubro, mesmo número do ano anterior. Todos os outros registros de violência contra a mulher que não levaram a óbito tiveram aumento no período, segundo dados da Secretaria de Segurança Pública.",
+      "repertoryTip": "Cite em redações sobre violência de gênero, feminicídio e políticas de proteção à mulher, conectando com direitos humanos e segurança pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Violência contra a Mulher",
+        "Feminicídio",
+        "Segurança Pública",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Direito"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo",
+      "publishedAt": "2026-12-23T19:19:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:36:30.279Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ed7de465f3f46f41b5e4a2cd",
+      "title": "Lula escolhe Rui Costa para Minas e Energia; ministros do quarto mandato",
+      "summary": "O presidente Lula anunciou Rui Costa como ministro de Minas e Energia para o quarto mandato, a partir de janeiro de 2027. Quatro ministros já foram confirmados até o momento.",
+      "repertoryTip": "Use como exemplo de composição do Executivo federal, prioridades da política energética brasileira e transição de governo, relevante para temas de economia e geopolítica nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "ambiental"
+      ],
+      "topics": [
+        "Política Energética",
+        "Governo Federal",
+        "Ministros de Estado",
+        "Transição Energética"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo",
+      "publishedAt": "2026-12-23T19:10:53.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:36:30.279Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "17e65493a9bd1fd3d1fac738",
       "title": "Brasil pode aprender com técnica chinesa ancestral que substitui ar-condicionado",
       "summary": "O interesse por arquitetura tradicional chinesa está renascendo com a restauração de edifícios históricos e o reaproveitamento de técnicas tradicionais sustentáveis de climatização.",
@@ -167,6 +254,35 @@
       "publishedAt": "2026-12-23T18:31:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T18:36:42.883Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4a21f1dedb6e2f086beec1ac",
+      "title": "Comissão aprova extensão de benefício tributário de livre comércio a estados do Norte",
+      "summary": "A comissão da Câmara aprovou projeto que estende benefício tributário de áreas de livre comércio a todos os estados da Região Norte. A proposta segue em análise na Casa.",
+      "repertoryTip": "Use como repertório sobre políticas de desenvolvimento regional, redução de desigualdades entre regiões e incentivos fiscais para a Amazônia e o Norte do Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Desenvolvimento Regional",
+        "Incentivos Fiscais",
+        "Região Norte",
+        "Reforma Tributária"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
+      "publishedAt": "2026-12-23T18:31:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:36:30.279Z",
       "relevanceScore": 4
     },
     {
@@ -1166,6 +1282,33 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T14:06:41.104Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "566cf494064d49dd4d038b1c",
+      "title": "Matrícula dos aprovados no Vestibular e PAS da UEM começa em janeiro",
+      "summary": "Candidatos convocados na primeira chamada do Vestibular e PAS da UEM têm de 13 a 18 de janeiro para garantir a vaga na Universidade Estadual de Maringá.",
+      "repertoryTip": "Cite como exemplo de acesso ao ensino superior público, políticas de inclusão educacional e vestibulares estaduais no Paraná.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino Superior",
+        "Vestibular",
+        "Acesso à Universidade",
+        "UEM"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/matricula-dos-aprovados-no-vestibular-e-pas-da-uem-comeca-em-janeiro",
+      "publishedAt": "2026-12-23T13:33:17.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T19:36:30.279Z",
+      "relevanceScore": 3
     },
     {
       "id": "9ed8acec4866866d3488857f",
@@ -17072,6 +17215,15 @@
   ],
   "syncRuns": [
     {
+      "id": 516,
+      "checkedAt": "2026-12-23T19:36:07.724Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 515,
       "checkedAt": "2026-12-23T19:06:10.664Z",
       "sourcesChecked": 28,
@@ -17241,16 +17393,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 496,
-      "checkedAt": "2026-12-23T09:36:24.260Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T19:06:10.664Z"
+  "updatedAt": "2026-12-23T19:36:07.724Z"
 }
