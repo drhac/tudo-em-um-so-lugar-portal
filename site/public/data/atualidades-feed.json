@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "7770657b6ccb29e28a4a3e37",
+      "title": "Ecoturismo transforma onça-pintada em símbolo de ascensão social no Pantanal",
+      "summary": "Diretor do filme 'Marcha das Onças', da Netflix, narra à BBC News Brasil como o ecoturismo tem gerado transformação positiva na região do Pantanal, tornando a onça-pintada um instrumento de ascensão social.",
+      "repertoryTip": "Cite como exemplo de desenvolvimento sustentável e economia verde em redações sobre meio ambiente, turismo responsável e biomas brasileiros.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Pantanal",
+        "Ecoturismo",
+        "Onça-pintada",
+        "Desenvolvimento sustentável"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqdeenzgrk8wo",
+      "publishedAt": "2026-12-23T09:07:01.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-23T09:36:47.264Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "afb8150f1fb61bfe5442403a",
       "title": "Megaporto ameaça manguezais e golfinhos no litoral de SC",
       "summary": "A construção de um megaporto na baía da Babitonga, em São Francisco do Sul (SC), coloca em risco manguezais e golfinhos da região, afetando comunidades tradicionais que vivem da pesca artesanal há gerações.",
@@ -778,6 +807,35 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T21:36:39.193Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "d09f33deddfc5188477f217a",
+      "title": "Justiça argentina condena equipe médica por morte de Maradona",
+      "summary": "A Justiça da Argentina condenou seis membros da equipe médica de Diego Maradona por sua morte em 2020, ocorrida durante recuperação de cirurgia. As penas variam de três a dez anos de prisão.",
+      "repertoryTip": "Use como exemplo de responsabilização médica, direito do consumidor e impacto cultural de ídolos esportivos na América Latina.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Argentina",
+        "Direito",
+        "Saúde pública",
+        "Cultura latino-americana"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/justi%C3%A7a-argentina-condena-equipe-m%C3%A9dica-por-morte-de-maradona/a-80282426?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-22T21:04:00.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-23T09:36:47.264Z",
+      "relevanceScore": 3
     },
     {
       "id": "a9776d6778c65f377c4269e3",
@@ -7105,6 +7163,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "5fc50dc1e16c59fc5b7004e8",
+      "title": "Universidade Aberta do Brasil abre seleção para coordenadores na UEM",
+      "summary": "Processo seletivo executado pelo Gabinete da Reitoria da UEM oferta vagas para bolsistas coordenadores da UAB, com carga horária de 20 horas semanais.",
+      "repertoryTip": "Cite como exemplo de expansão do ensino superior a distância e políticas públicas de educação inclusiva no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino superior",
+        "EaD",
+        "Políticas públicas de educação",
+        "Inclusão educacional"
+      ],
+      "subjects": [
+        "Educação",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/universidade-aberta-do-brasil-abre-selecao-para-coordenadores-na-uem",
+      "publishedAt": "2026-12-21T13:20:49.000Z",
+      "publishedDate": "2026-12-21",
+      "curatedAt": "2026-12-23T09:36:47.264Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "fe2692e41da84b682479aa43",
       "title": "Meta deve frear 'garimpo ostentação' nas redes sociais, alertam especialistas",
       "summary": "Especialistas alertam que a Meta não vê o garimpo ilegal como algo grave e suas ações para coibir a promoção dessa atividade no Facebook, Instagram e WhatsApp são insuficientes, segundo procurador da República na Amazônia Ocidental.",
@@ -13233,6 +13319,35 @@
       "relevanceScore": 3
     },
     {
+      "id": "d1e318d8e39602fc5a18fba3",
+      "title": "Programa Caminhos da Reportagem vence prêmio latino-americano de TVs",
+      "summary": "O programa 'Caminhos da Reportagem', da TV Brasil, venceu o Prêmio TAL 2026 na categoria Conteúdo com perspectiva de Gênero e Diversidade com o episódio 'A Nova Roupa do Machismo', veiculado em março de 2026.",
+      "repertoryTip": "Use como repertório sobre mídia pública, combate ao machismo e diversidade de gênero em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Gênero e diversidade",
+        "Machismo",
+        "Mídia pública",
+        "Direitos humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas",
+      "publishedAt": "2026-12-17T18:20:00.000Z",
+      "publishedDate": "2026-12-17",
+      "curatedAt": "2026-12-23T09:36:47.264Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d98d9656bd31ddd3bd55ae6e",
       "title": "Pesquisador da Unicamp conquista 2º lugar no Prêmio Jovem Cientista 2026 com IA para diagnóstico de linfomas",
       "summary": "Lucas Lacerda de Souza, da Faculdade de Odontologia de Piracicaba (FOP/Unicamp), desenvolveu modelos de inteligência artificial para diagnóstico de linfomas e conquistou o segundo lugar no Prêmio Jovem Cientista 2026.",
@@ -13772,6 +13887,35 @@
       "publishedDate": "2026-12-17",
       "curatedAt": "2026-12-22T06:06:49.929Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "37d1b6800ea5baa3f26deae7",
+      "title": "Professor espancado no Rio recebe alta após 32 dias internado",
+      "summary": "O professor e escritor André Aires, de 42 anos, recebeu alta do Hospital Municipal Miguel Couto após 32 dias internado. Ele foi espancado por vários homens ao tentar defender uma mulher e acionar a polícia.",
+      "repertoryTip": "Cite em redações sobre violência urbana, segurança pública, direitos humanos e valorização do magistério no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Violência urbana",
+        "Direitos humanos",
+        "Educação",
+        "Segurança pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
+      "publishedAt": "2026-12-17T00:30:00.000Z",
+      "publishedDate": "2026-12-16",
+      "curatedAt": "2026-12-23T09:36:47.264Z",
+      "relevanceScore": 4
     },
     {
       "id": "01e11d4e203c86ec763833d8",
@@ -14450,6 +14594,15 @@
   ],
   "syncRuns": [
     {
+      "id": 496,
+      "checkedAt": "2026-12-23T09:36:24.260Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 495,
       "checkedAt": "2026-12-23T09:06:13.207Z",
       "sourcesChecked": 33,
@@ -14619,16 +14772,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 476,
-      "checkedAt": "2026-12-22T23:36:33.910Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T09:06:13.207Z"
+  "updatedAt": "2026-12-23T09:36:24.260Z"
 }
