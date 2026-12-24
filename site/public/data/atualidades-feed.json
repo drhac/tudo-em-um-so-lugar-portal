@@ -88,6 +88,91 @@
       "relevanceScore": 5
     },
     {
+      "id": "1d17a0f5721b18504db8b308",
+      "title": "Presidente da Alemanha defende democracia e solidariedade em discurso de Natal",
+      "summary": "Em seu último discurso de Natal, o presidente da Alemanha, Frank-Walter Steinmeier, destacou o papel da solidariedade e do engajamento dos cidadãos na defesa da democracia. O discurso ocorre em meio a preocupações com a segurança europeia e o avanço da ultradireita.",
+      "repertoryTip": "Cite como exemplo de defesa institucional da democracia e participação cidadã em contextos de crise política e ascensão de movimentos de extrema direita na Europa.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Alemanha",
+        "Ultradireita",
+        "Segurança Europeia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/steinmeier-democracia-alem%C3%A3-%C3%A9-mais-forte-do-que-muitos-pensam/a-80291884?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-24T11:02:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T11:36:31.731Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "54860a7a99dd2ff16d35f171",
+      "title": "PSS abre 39 vagas para Mestrado Nacional em Ensino de Física no Paraná",
+      "summary": "O Processo Seletivo Simplificado oferece 39 vagas distribuídas entre instituições do estado do Paraná, sendo dez delas disponíveis para a Universidade Estadual de Maringá (UEM). O curso é voltado aos polos regionais.",
+      "repertoryTip": "Use como exemplo de políticas de formação de professores e expansão da educação científica e tecnológica no ensino médio e superior brasileiro.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ensino de Física",
+        "Mestrado",
+        "Educação no Paraná",
+        "Formação de Professores"
+      ],
+      "subjects": [
+        "Física",
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/pss-extra-abre-vagas-no-parana-para-mestrado-nacional-em-ensino-de-fisica",
+      "publishedAt": "2026-12-24T11:00:10.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T11:36:31.731Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "8e90eee96e9c4f830bd6a017",
+      "title": "Superlua de dezembro, a maior desde 2019, é vista em vários países",
+      "summary": "A superlua de dezembro, conhecida como Lua Fria, pôde ser observada de diferentes países tanto do Hemisfério Norte quanto do Hemisfério Sul. Trata-se da última e maior superlua registrada desde 2019.",
+      "repertoryTip": "Cite como fenômeno astronômico visível globalmente para ilustrar temas de ciência, observação do céu e interesse público por eventos naturais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Astronomia",
+        "Superlua",
+        "Fenômenos Naturais",
+        "Ciência"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Ciências"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c61mmlp1kevxo",
+      "publishedAt": "2026-12-24T10:44:45.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T11:36:31.731Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "185b5f63ce6dc002c18e1ca8",
       "title": "Nova equipe econômica de Luiz Carlos Trabuco divide visões entre Estado e mercado",
       "summary": "A formação da equipe econômica de Luiz Carlos Trabuco reúne Laura Carvalho, da FEA-USP, alinhada a ajustes fiscais robustos, e Samuel Pessôa, mais próximo das demandas do mercado financeiro.",
@@ -19339,6 +19424,15 @@
   ],
   "syncRuns": [
     {
+      "id": 548,
+      "checkedAt": "2026-12-24T11:36:11.644Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 547,
       "checkedAt": "2026-12-24T11:06:16.567Z",
       "sourcesChecked": 33,
@@ -19508,16 +19602,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 528,
-      "checkedAt": "2026-12-24T01:36:12.080Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T11:06:16.567Z"
+  "updatedAt": "2026-12-24T11:36:11.644Z"
 }
