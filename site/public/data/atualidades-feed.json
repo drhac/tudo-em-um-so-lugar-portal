@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "188003e95227b9b7db2fd97f",
+      "title": "Bombas de combustível terão proteção contra fraude até 2031 no Brasil",
+      "summary": "O Conmetro aprovou regras exigindo que todas as bombas de combustível do país sejam trocadas ou modernizadas até 31 de dezembro de 2031. O objetivo é dificultar fraudes e garantir que o motorista receba a quantidade correta de combustível.",
+      "repertoryTip": "Cite como exemplo de regulação estatal e proteção do consumidor em redações sobre economia, mercado e direitos do cidadão, vinculando à eficiência dos órgãos de metrologia e normalização.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia",
+        "Proteção ao Consumidor",
+        "Regulação Estatal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml",
+      "publishedAt": "2026-12-24T03:00:01.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T03:06:29.396Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5c93d6609c5137e81e27dd44",
       "title": "Bandeira tarifária verde mantém energia sem custo extra em janeiro",
       "summary": "A Aneel manteve a bandeira tarifária verde pelo quarto mês seguido, sem cobrança de taxa extra nas contas de energia elétrica. A decisão reflete condições favoráveis de geração no país, reduzindo a necessidade de usinas termelétricas mais caras.",
@@ -5417,6 +5444,34 @@
       "publishedDate": "2026-12-22",
       "curatedAt": "2026-12-22T19:06:51.630Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "c7c02f2e995e1e0778ab2efa",
+      "title": "UEM abre inscrições para exposições em galerias de arte em 2027",
+      "summary": "Dois chamamentos públicos são voltados às comunidades interna e externa da UEM para exposições em suas galerias de arte em 2027. O prazo para inscrições termina em 14 de fevereiro.",
+      "repertoryTip": "Cite como exemplo de política cultural universitária e democratização do acesso à arte, conectando educação, cultura e inclusão social em redações sobre educação e patrimônio.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Arte",
+        "Cultura",
+        "Universidade Pública"
+      ],
+      "subjects": [
+        "Arte",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-abre-inscricoes-para-exposicoes-em-suas-galerias-de-arte-em-2027",
+      "publishedAt": "2026-12-22T17:29:44.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-24T03:06:29.396Z",
+      "relevanceScore": 3
     },
     {
       "id": "33c2e167f1a3cdc7b9c8e0b7",
@@ -14788,6 +14843,34 @@
       "relevanceScore": 3
     },
     {
+      "id": "4e577c0e2be4717471e7d02e",
+      "title": "Ações de extensão e cultura aproximam UFPR da sociedade em 2026",
+      "summary": "Retrospectiva 2026 da UFPR destaca público expressivo na Siepe, espetáculos gratuitos, participação em circuito natalino e ações no Litoral. As iniciativas de extensão e cultura aproximaram a universidade da sociedade ao longo do ano.",
+      "repertoryTip": "Use como repertório sobre o papel da universidade pública na extensão cultural e na democratização do acesso à arte e ao conhecimento, relevante para redações sobre educação e cultura.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Extensão Universitária",
+        "Cultura",
+        "Acesso à Educação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/acoes-de-extensao-e-cultura-aproximaram-a-ufpr-da-sociedade-ao-longo-de-2026/",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-24T03:06:29.396Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "eb73a14e9cfad46e6834b30c",
       "title": "Senadores criticam suspensão de insumos para medicamentos para emagrecer",
       "summary": "Audiência pública da Comissão de Direitos Humanos do Senado debateu a suspensão de importação de insumos para manipulação de medicamentos para emagrecimento, com risco ao tratamento da obesidade.",
@@ -18669,6 +18752,15 @@
   ],
   "syncRuns": [
     {
+      "id": 531,
+      "checkedAt": "2026-12-24T03:06:12.532Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 530,
       "checkedAt": "2026-12-24T02:36:12.140Z",
       "sourcesChecked": 33,
@@ -18838,16 +18930,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 511,
-      "checkedAt": "2026-12-23T17:06:16.358Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T02:36:12.140Z"
+  "updatedAt": "2026-12-24T03:06:12.532Z"
 }
