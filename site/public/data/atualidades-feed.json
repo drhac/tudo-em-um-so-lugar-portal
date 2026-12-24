@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "a5eb9eb1ef86a6cb52365ba4",
+      "title": "Cuba vive clima de apreensão diante de rumores sobre ataque dos EUA",
+      "summary": "Rumores sobre preparativos americanos para uma possível ação militar contra o regime cubano geram clima de incerteza na ilha, que sofre crise humanitária em meio à intensificação de pressão dos EUA.",
+      "repertoryTip": "Citar como exemplo de tensões geopolíticas contemporâneas e impacto de crises internacionais em populações vulneráveis.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Crise Humanitária"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/cuba-vive-clima-de-apreens%C3%A3o-diante-de-rumores-sobre-ataque-dos-eua/a-80293514?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-24T22:16:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T22:36:34.931Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "60d17f78ea6808c4e33980e2",
+      "title": "Trump diz que tomará decisão sobre ação em Cuba nas próximas semanas",
+      "summary": "Presidente americano tem redobrado pressão e levantado possibilidade sobre uma eventual incursão militar na ilha. Trump também lamentou que, ao contrário da Venezuela, 'Cuba não tem petróleo'.",
+      "repertoryTip": "Usar para discutir relações de poder, imperialismo e interesses econômicos em conflitos internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Estados Unidos",
+        "Cuba",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/trump-diz-que-tomar%C3%A1-decis%C3%A3o-sobre-a%C3%A7%C3%A3o-em-cuba-nas-pr%C3%B3ximas-semanas/a-80293441?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-24T21:20:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T22:36:34.931Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5ea63197cd06b7271de95281",
+      "title": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
+      "summary": "O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal aeroportuário. A Gol e a Latam, as duas companhias aéreas com maior número de voos no aeroporto, informaram, em nota, que os cancelamentos foram provocados por condições meteorológicas adversas.",
+      "repertoryTip": "Citar como exemplo de vulnerabilidade da infraestrutura de transporte frente a eventos climáticos extremos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Transporte Aéreo",
+        "Eventos Climáticos Extremos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
+      "publishedAt": "2026-12-24T21:05:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T22:36:34.931Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "12c9a1121c37b6ec6144f859",
       "title": "São Paulo registra maior temperatura do ano: 36,9°C",
       "summary": "A cidade de São Paulo registrou a temperatura máxima mais alta do ano, 36,9°C, segundo a Defesa Civil estadual. O dado foi medido pela estação meteorológica de Interlagos. Mirante do Santana também bateu recorde anual com 36°C.",
@@ -503,6 +588,35 @@
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T17:06:26.930Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "f06018a7120d0cabb040488c",
+      "title": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
+      "summary": "Sem a vontade constante de comer, muitas pessoas que usam medicamentos para emagrecer dizem que conseguem se concentrar mais na família. Outras, porém, admitem que passar o Natal sem excessos pode ser estranho.",
+      "repertoryTip": "Usar para debater medicalização do corpo, padrões estéticos e consumo na sociedade contemporânea.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Medicamentos",
+        "Sociedade de Consumo",
+        "Imagem Corporal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqrkk4m4dnr2o",
+      "publishedAt": "2026-12-24T16:38:29.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T22:36:34.931Z",
+      "relevanceScore": 4
     },
     {
       "id": "eb7dd036cd75ebd1bb1e51bd",
@@ -20714,6 +20828,15 @@
   ],
   "syncRuns": [
     {
+      "id": 570,
+      "checkedAt": "2026-12-24T22:36:11.660Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 569,
       "checkedAt": "2026-12-24T22:06:07.244Z",
       "sourcesChecked": 33,
@@ -20883,16 +21006,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 550,
-      "checkedAt": "2026-12-24T12:36:12.718Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T22:06:07.244Z"
+  "updatedAt": "2026-12-24T22:36:11.660Z"
 }
