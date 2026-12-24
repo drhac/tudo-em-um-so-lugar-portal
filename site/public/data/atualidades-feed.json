@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "e10fbfceabd8674030e2e914",
+      "title": "PREVBarcos realizam mais de 58 mil atendimentos em municípios da Amazônia em 2026",
+      "summary": "As unidades móveis flutuantes da Previdência Social atenderam mais de 58 mil pessoas em 105 municípios brasileiros ao longo de 2026, injetando cerca de R$ 160 milhões na economia local. Na Região Norte, foram concluídas mais de 46,6 mil análises de requerimentos de benefícios e serviços previdenciários.",
+      "repertoryTip": "Cite como exemplo de política pública de inclusão social e acesso a direitos previdenciários em regiões de difícil acesso, vinculando à redução de desigualdades regionais e à universalização do SUS/Previdência.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Previdência Social",
+        "Amazônia",
+        "Políticas Públicas",
+        "Inclusão Social"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+      "publishedAt": "2026-12-24T17:28:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T17:36:43.766Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f69501c79ea642001f45b2a7",
+      "title": "Brasil registra primeiro bioherbicida para combater plantas daninhas",
+      "summary": "O Ministério da Agricultura e Pecuária (Mapa) registrou, em 2026, o primeiro herbicida biológico do Brasil, feito à base de extratos de dendê e laranja, para eliminar ou controlar plantas daninhas nas lavouras.",
+      "repertoryTip": "Use como exemplo de inovação tecnológica na agricultura sustentável, vinculando a temas de meio ambiente, segurança alimentar e redução de agrotóxicos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Agricultura Sustentável",
+        "Bioherbicida",
+        "Meio Ambiente",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Química"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml",
+      "publishedAt": "2026-12-24T17:20:02.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T17:36:43.766Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ee64f91f5633ad8e2d2aa0a5",
+      "title": "China e Estados Unidos prorrogam trégua em guerra comercial",
+      "summary": "China e Estados Unidos anunciam prorrogação de trégua comercial por mais seis meses, até julho de 2027, mantendo tarifas alfandegárias em níveis mais baixos e flexibilizando restrições às exportações.",
+      "repertoryTip": "Cite em redações sobre geopolítica, economia global e relações internacionais, ilustrando a interdependência entre grandes potências e os impactos do comércio internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [],
+      "topics": [
+        "Geopolítica",
+        "Comércio Internacional",
+        "China",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/china-e-estados-unidos-prorrogam-tr%C3%A9gua-em-guerra-comercial/a-80292961?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-24T17:17:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T17:36:43.766Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e7b41641b1d1eab96becc950",
       "title": "Pacientes com câncer contestam acordo bilionário da Bayer sobre agrotóxico glifosato",
       "summary": "Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o agrotóxico mais usado no mundo. Os pacientes afirmam que desenvolveram câncer após serem expostos ao produto.",
@@ -931,6 +1013,34 @@
       "publishedAt": "2026-12-24T06:00:01.000Z",
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T06:06:25.122Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b3abed3c9add9389a1063556",
+      "title": "IBGE discute desafios de participação e gestão para pessoas com deficiência",
+      "summary": "O podcast 'Segundo o IBGE' lança o quarto episódio da série especial baseada na 2ª edição do informativo 'Pessoas com Deficiência e as Desigualdades Sociais no Brasil', tratando do tema Participação e Gestão.",
+      "repertoryTip": "Use como repertório sobre direitos das pessoas com deficiência, acessibilidade e desigualdades sociais, temas recorrentes em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Pessoas com Deficiência",
+        "Desigualdades Sociais",
+        "IBGE",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49182-podcast-segundo-o-ibge-discute-desafios-de-mobilidade-moradia-e-deslocamento-das-pessoas-com-deficiencia-2.html",
+      "publishedAt": "2026-12-24T05:29:46.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T17:36:43.766Z",
       "relevanceScore": 4
     },
     {
@@ -20153,6 +20263,15 @@
   ],
   "syncRuns": [
     {
+      "id": 560,
+      "checkedAt": "2026-12-24T17:36:14.010Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 559,
       "checkedAt": "2026-12-24T17:06:14.791Z",
       "sourcesChecked": 33,
@@ -20322,16 +20441,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 540,
-      "checkedAt": "2026-12-24T07:36:29.167Z",
-      "sourcesChecked": 29,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T17:06:14.791Z"
+  "updatedAt": "2026-12-24T17:36:14.010Z"
 }
