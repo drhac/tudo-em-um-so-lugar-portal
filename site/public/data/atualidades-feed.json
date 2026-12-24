@@ -59,6 +59,64 @@
       "relevanceScore": 4
     },
     {
+      "id": "fc23dcadbe17e0d77ce539dc",
+      "title": "Missão da ONU alerta para aumento da repressão no Irã",
+      "summary": "Especialistas em direitos humanos divulgaram comunicado um ano após protestos sobre crise econômica e resposta brutal do governo. Autoridades usam confrontos com Estados Unidos e Israel como pretexto para impor leis punitivas e pena de morte.",
+      "repertoryTip": "Cite como exemplo de violações de direitos humanos e uso de pretextos geopolíticos para justificar autoritarismo em redações sobre democracia e justiça.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Irã",
+        "Repressão",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T07:36:59.073Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "65d4738bb7b3e9ab55549945",
+      "title": "Incêndio destrói centenas de casas em assentamento na Cidade do Cabo",
+      "summary": "Incêndio de grandes proporções devastou um assentamento informal na Cidade do Cabo, África do Sul, destruindo centenas de casas e deixando dezenas de famílias desabrigadas às vésperas do Natal.",
+      "repertoryTip": "Use para ilustrar desigualdade urbana, habitação precária e vulnerabilidade de populações em assentamentos informais em redações sobre questão social.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Assentamentos Informais",
+        "Desigualdade Urbana",
+        "África do Sul",
+        "Desastres"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/24/incendio-destroi-centenas-de-casas-em-assentamento-da-cidade-do-cabo-na-africa-do-sul.ghtml",
+      "publishedAt": "2026-12-24T07:09:47.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T07:36:59.073Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "01a42c754f73f548059bf165",
       "title": "Empresas chinesas contratam jovens africanos para jogar videogames",
       "summary": "A popularidade dos jogos online disparou na África nos últimos anos e agora se torna uma forma de ganhar dinheiro, com empresas chinesas contratando jovens africanos para jogar videogames.",
@@ -3440,6 +3498,64 @@
       "publishedAt": "2026-12-23T12:00:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-24T01:06:25.898Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c1afb446d83d273335bd1f92",
+      "title": "ONU aprova Catherine Pollard como secretária-geral interina",
+      "summary": "Catherine Pollard foi endossada por aclamação na Assembleia Geral da ONU, tornando-se a primeira mulher a liderar as Nações Unidas. Seu mandato inicial segue até 28 de fevereiro.",
+      "repertoryTip": "Cite como marco de representatividade feminina em organismos internacionais e avanço na igualdade de gênero em instâncias globais de poder.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "ONU",
+        "Mulheres no Poder",
+        "Relações Internacionais",
+        "Igualdade de Gênero"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Filosofia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855245",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T07:36:59.073Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "9faa726ce678ec6d83e90ab9",
+      "title": "Guterres lembra que milhares passarão Natal em países em guerra",
+      "summary": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assolam populações acuadas por conflitos ao redor do globo. Pediu ações concretas pela paz nesta época do ano.",
+      "repertoryTip": "Use para abordar consequências humanitárias de conflitos armados, crise de refugiados e a importância da paz em redações sobre direitos humanos e geopolítica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflitos Armados",
+        "Crise Humanitária",
+        "ONU",
+        "Paz"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T07:36:59.073Z",
       "relevanceScore": 4
     },
     {
@@ -18951,6 +19067,15 @@
   ],
   "syncRuns": [
     {
+      "id": 540,
+      "checkedAt": "2026-12-24T07:36:29.167Z",
+      "sourcesChecked": 29,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 539,
       "checkedAt": "2026-12-24T07:06:14.947Z",
       "sourcesChecked": 33,
@@ -19120,16 +19245,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 520,
-      "checkedAt": "2026-12-23T21:36:07.755Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T07:06:14.947Z"
+  "updatedAt": "2026-12-24T07:36:29.167Z"
 }
