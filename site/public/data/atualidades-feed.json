@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "d41cb11400642aba1ae199e8",
+      "title": "Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo",
+      "summary": "A Ucrânia denunciou que a Rússia cometeu mais de 100 violações do cessar-fogo de Natal, que entrou em vigor em 24 de dezembro e vai até 26. Violações incluem ataques com drones que levaram à morte de civis.",
+      "repertoryTip": "Use para ilustrar a fragilidade de acordos de paz e o impacto humanitário de conflitos armados em redações sobre violência e proteção civil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Direitos Humanos",
+        "Cessar-fogo",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/24/ucrania-denuncia-violacoes-russia-cessar-fogo.ghtml",
+      "publishedAt": "2026-12-24T13:41:28.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T14:06:40.362Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8bc5ba2efdb359500419faa7",
+      "title": "Ucrânia propõe prolongar trégua de Natal, mas Rússia resiste",
+      "summary": "O presidente ucraniano, Volodymyr Zelenski, propôs duas semanas sem combates após o início da pausa de Natal, recebendo apoio de líderes europeus. Moscou negou acordo para prorrogação. Rússia e Ucrânia trocam acusações de violações do cessar-fogo.",
+      "repertoryTip": "Cite como exemplo de conflito geopolítico contemporâneo, envolvendo soberania nacional, mediação internacional e desafios para a paz em redações sobre direitos humanos e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Geopolítica",
+        "Direitos Humanos",
+        "Cessar-fogo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/zelenski-quer-prolongar-tr%C3%A9gua-de-natal-mas-r%C3%BAssia-resiste/a-80292540?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-24T13:33:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T14:06:40.362Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "50d5b4554e820109a8da2ccf",
       "title": "China ameaça responder com firmeza a lei dos EUA que restringe exportação de chips",
       "summary": "O Congresso dos Estados Unidos aprovou uma lei que restringe as exportações de chips. A China afirmou que responderá com firmeza caso a medida entre em vigor, aguardando sanção do presidente Donald Trump.",
@@ -27,6 +85,35 @@
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T13:36:45.647Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "b0901edd2fdd9953b18a742d",
+      "title": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
+      "summary": "TV Brasil e Rádio Nacional exibem especial com a sambista Teresa Cristina em tributo a Cartola, gravado no Teatro da Caixa Cultural em Brasília, marcando o encerramento do 17° Festival de Música da Rádio Nacional.",
+      "repertoryTip": "Use como exemplo de política pública de cultura e incentivo à música brasileira em redações sobre educação artística e valorização cultural.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Música Popular Brasileira",
+        "Política Cultural",
+        "Patrimônio Imaterial",
+        "Festival de Música"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
+      "publishedAt": "2026-12-24T12:30:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T14:06:40.362Z",
+      "relevanceScore": 4
     },
     {
       "id": "4c86a3e3f051990b2ca25dcf",
@@ -141,6 +228,64 @@
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T07:36:59.073Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "304d850eca6f20f10f9bdb2f",
+      "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+      "summary": "Na noite de Natal, o Recordar TV exibe especial com Clara Nunes, gravado em 1979 na extinta TVE do Rio de Janeiro. A artista entoa repertório do disco Esperança, preservado no acervo da TV Brasil.",
+      "repertoryTip": "Cite como patrimônio cultural imaterial e exemplo de valorização da música popular brasileira e da memória audiovisual em redações sobre cultura e identidade nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Música Popular Brasileira",
+        "Memória Audiovisual",
+        "Clara Nunes"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
+      "publishedAt": "2026-12-24T11:40:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T14:06:40.362Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3d845b40d133c35297522e34",
+      "title": "Cartilha gratuita ensina plantar cenoura do preparo do solo à colheita",
+      "summary": "Sebrae e Emater-DF elaboram cartilha gratuita com orientações sobre cultivo de cenoura, incluindo preparo, correção e adubação do solo, escolha de cultivar e semeadura.",
+      "repertoryTip": "Cite como exemplo de agricultura familiar, segurança alimentar e extensão rural em redações sobre desenvolvimento sustentável e campo brasileiro.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Agricultura Familiar",
+        "Segurança Alimentar",
+        "Extensão Rural",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/24/como-plantar-cenoura-cartilha-gratuita-ensina-do-preparo-do-solo-a-colheita.ghtml",
+      "publishedAt": "2026-12-24T11:23:02.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T14:06:40.362Z",
+      "relevanceScore": 3
     },
     {
       "id": "1d17a0f5721b18504db8b308",
@@ -1940,6 +2085,35 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T18:36:42.883Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "93dd6e0705e2e4e51b097383",
+      "title": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
+      "summary": "No Japão, cerca de 1% da população é cristã. Mesmo com árvores iluminadas e presentes, as tradições natalinas do país asiático são muito diferentes das ocidentais.",
+      "repertoryTip": "Use para ilustrar diversidade cultural, globalização e adaptação de tradições religiosas em redações sobre multiculturalismo e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Diversidade Cultural",
+        "Globalização",
+        "Tradições Religiosas",
+        "Japão"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cr3wwpnxzn1vo",
+      "publishedAt": "2026-12-23T18:11:34.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T14:06:40.362Z",
+      "relevanceScore": 3
     },
     {
       "id": "2dae5ad4c3b157aad3243b13",
@@ -19643,6 +19817,15 @@
   ],
   "syncRuns": [
     {
+      "id": 553,
+      "checkedAt": "2026-12-24T14:06:12.689Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 552,
       "checkedAt": "2026-12-24T13:36:07.110Z",
       "sourcesChecked": 33,
@@ -19812,16 +19995,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 533,
-      "checkedAt": "2026-12-24T04:06:06.712Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T13:36:07.110Z"
+  "updatedAt": "2026-12-24T14:06:12.689Z"
 }
