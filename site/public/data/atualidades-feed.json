@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "4f0d5783330dbc22b50e672e",
+      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+      "summary": "O Ministério da Saúde informou que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos não receberam nenhuma dose do imunizante. A pasta alerta que festas de fim de ano e viagens de férias geram encontros e aglomerações.",
+      "repertoryTip": "Cite como exemplo de fragilidade da cobertura vacinal em grupos de risco e desafio do SUS na imunização, abordando saúde pública e responsabilidade estatal na Redação do ENEM e vestibulares.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Vacinação",
+        "Covid-19",
+        "Saúde Pública",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+      "publishedAt": "2026-12-24T17:51:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T18:06:33.263Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e10fbfceabd8674030e2e914",
       "title": "PREVBarcos realizam mais de 58 mil atendimentos em municípios da Amazônia em 2026",
       "summary": "As unidades móveis flutuantes da Previdência Social atenderam mais de 58 mil pessoas em 105 municípios brasileiros ao longo de 2026, injetando cerca de R$ 160 milhões na economia local. Na Região Norte, foram concluídas mais de 46,6 mil análises de requerimentos de benefícios e serviços previdenciários.",
@@ -20263,6 +20292,15 @@
   ],
   "syncRuns": [
     {
+      "id": 561,
+      "checkedAt": "2026-12-24T18:06:16.336Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 560,
       "checkedAt": "2026-12-24T17:36:14.010Z",
       "sourcesChecked": 33,
@@ -20432,16 +20470,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 541,
-      "checkedAt": "2026-12-24T08:06:10.772Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T17:36:14.010Z"
+  "updatedAt": "2026-12-24T18:06:16.336Z"
 }
