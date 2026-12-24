@@ -83,6 +83,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "77e1f830ac728a98b6c62bc7",
+      "title": "STF reduz penas de 57 condenados pelos atos golpistas de 8 de janeiro",
+      "summary": "O ministro Alexandre de Moraes revisou as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023. Ao todo, já foram revisadas 337 penas dos envolvidos na invasão e depredação das sedes dos Três Poderes, em Brasília.",
+      "repertoryTip": "Cite como exemplo de julgamento dos responsáveis pelos ataques às instituições democráticas, reforçando o tema da defesa do Estado Democrático de Direito na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "8 de janeiro",
+        "STF",
+        "Democracia",
+        "Direito"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
+      "publishedAt": "2026-12-24T20:32:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T21:36:19.400Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c4e206ef1afcf07e1edaf26f",
       "title": "Plataforma P-79 da Petrobras atinge produção de 180 mil barris por dia no pré-sal",
       "summary": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal. O topo de produção foi obtido com a entrada em operação do quarto poço produtor, dois meses antes do prazo previsto inicialmente.",
@@ -20686,6 +20714,15 @@
   ],
   "syncRuns": [
     {
+      "id": 568,
+      "checkedAt": "2026-12-24T21:36:08.704Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 567,
       "checkedAt": "2026-12-24T21:06:12.784Z",
       "sourcesChecked": 33,
@@ -20855,16 +20892,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 548,
-      "checkedAt": "2026-12-24T11:36:11.644Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T21:06:12.784Z"
+  "updatedAt": "2026-12-24T21:36:08.704Z"
 }
