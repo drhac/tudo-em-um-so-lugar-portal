@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "2488b51371e2bbee469f41d8",
+      "title": "Abono PIS/Pasep 2026: R$ 263 milhões ainda disponíveis para saque",
+      "summary": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial PIS/Pasep de 2026, segundo o Ministério do Trabalho e Emprego. Ao todo, R$ 263,3 milhões permanecem disponíveis para retirada até o prazo final.",
+      "repertoryTip": "Cite como exemplo de política de transferência de renda e formalização do trabalho no Brasil, vinculando à desigualdade social e ao acesso a direitos trabalhistas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "PIS/Pasep",
+        "Trabalho informal",
+        "Política pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/abono-pispasep-2026-veja-como-retirar.ghtml",
+      "publishedAt": "2026-12-24T06:00:01.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T06:06:25.122Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "35d83645a5be233ae168589a",
       "title": "Militares resgatam 25 trabalhadores presos em mina inundada na Bolívia",
       "summary": "Militares resgataram 25 trabalhadores que estavam presos desde a véspera em uma mina de ouro em Sorata, Bolívia, devido a uma enxurrada causada por tempestades. O incidente está relacionado aos extremos climáticos provocados pelo fenômeno El Niño na América do Sul.",
@@ -18809,6 +18836,15 @@
   ],
   "syncRuns": [
     {
+      "id": 537,
+      "checkedAt": "2026-12-24T06:06:13.872Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 536,
       "checkedAt": "2026-12-24T05:36:12.870Z",
       "sourcesChecked": 33,
@@ -18978,16 +19014,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 517,
-      "checkedAt": "2026-12-23T20:05:08.789Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T05:36:12.870Z"
+  "updatedAt": "2026-12-24T06:06:13.872Z"
 }
