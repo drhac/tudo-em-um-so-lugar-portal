@@ -3617,6 +3617,32 @@
       "relevanceScore": 4
     },
     {
+      "id": "c471d12110af55795bc834a0",
+      "title": "Hospital Universitário da UEM oferta credenciamento na Saúde",
+      "summary": "O Hospital Universitário da UEM oferece oportunidade para credenciados na Saúde por editais de fluxo contínuo, contemplando várias áreas.",
+      "repertoryTip": "Cite como exemplo de integração entre ensino, serviço e comunidade na saúde pública, relevante para discussões sobre SUS e formação profissional.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "SUS",
+        "Formação Profissional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/hospital-universitario-oferece-oportunidade-para-credenciados-na-saude",
+      "publishedAt": "2026-12-23T11:56:04.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T09:36:36.673Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "a98b939c03c6a078989f2d2a",
       "title": "Tesla é processada após morte de médico em acidente com piloto automático",
       "summary": "A família de um médico que morreu em acidente de trânsito em 2025, no estado de Illinois, nos Estados Unidos, entrou com processo contra a Tesla. Os familiares alegam que o sistema de assistência à direção não acionou os freios nem alertou o motorista após identificar um caminhão cruzando a pista.",
@@ -3896,6 +3922,33 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T12:06:39.493Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "9762e99ebd011724afb31465",
+      "title": "Montadoras alemãs ampliam incentivo para demissão voluntária em crise",
+      "summary": "Montadoras alemãs oferecem indenizações de até seis dígitos em euros para demissão voluntária, evidenciando dificuldades do setor pressionado pela transição para mobilidade elétrica e concorrência da China.",
+      "repertoryTip": "Use como repertório de geopolítica e economia global sobre transição energética, descarbonização e disputa comercial entre potências industriais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Transição Energética",
+        "Indústria Automobilística",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/em-crise-montadoras-alem%C3%A3s-ampliam-incentivo-para-demiss%C3%A3o-volunt%C3%A1ria/a-80270963?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T10:29:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T09:36:36.673Z",
+      "relevanceScore": 5
     },
     {
       "id": "5a7226ce8af919caea87eb46",
@@ -13018,6 +13071,32 @@
       "relevanceScore": 3
     },
     {
+      "id": "71e2324a8df5526104b7680a",
+      "title": "Vestibular de Verão e PAS UEM 2026 divulgam resultado com 1.580 vagas",
+      "summary": "A UEM divulgou resultado do Vestibular de Verão e PAS 2026, ofertando 1.580 vagas em mais de 70 cursos de graduação distribuídos entre os câmpus.",
+      "repertoryTip": "Cite como exemplo de políticas de acesso ao ensino superior e expansão de vagas públicas no Brasil, vinculando à democratização da educação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Vestibular",
+        "Ensino Superior",
+        "Acesso à Educação"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/vestibular-de-verao-e-pas-uem-2026-divulgam-resultado-nesta-terca-feira-22",
+      "publishedAt": "2026-12-20T13:00:08.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-24T09:36:36.673Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "91f66c2a7b2b3aef04d9c95f",
       "title": "El Niño: mudanças climáticas e falta de políticas afetam todo o Brasil",
       "summary": "Reportagem abrange queimadas e chuvas, mostrando como mudanças climáticas e ausência de políticas públicas impactam diferentes regiões do país.",
@@ -19206,6 +19285,15 @@
   ],
   "syncRuns": [
     {
+      "id": 544,
+      "checkedAt": "2026-12-24T09:36:23.292Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 543,
       "checkedAt": "2026-12-24T09:06:11.904Z",
       "sourcesChecked": 33,
@@ -19375,16 +19463,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 524,
-      "checkedAt": "2026-12-23T23:36:23.545Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T09:06:11.904Z"
+  "updatedAt": "2026-12-24T09:36:23.292Z"
 }
