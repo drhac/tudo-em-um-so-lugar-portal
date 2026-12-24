@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "a71acf5187cb01827e611b01",
+      "title": "Calor deve predominar na maior parte do país",
+      "summary": "O calor deve predominar na maior parte do Brasil, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. As temperaturas podem ficar até 5 °C acima da média para o período em alguns locais. Apenas o oeste da região Norte e o extremo sul da Região Sul terão chuvas nos próximos dias, informa o Instituto Nacional de Meteorologia.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e ondas de calor para discutir mudanças climáticas, vulnerabilidade urbana e impactos na saúde pública na redação do ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "saude"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Meteorologia",
+        "Instituto Nacional de Meteorologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais",
+      "publishedAt": "2026-12-24T14:22:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T14:36:27.475Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2cb8b506abbd5216c1a1df0b",
+      "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "summary": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
+      "repertoryTip": "Use como dado concreto sobre política de renda, poder de compra e proteção social em redações sobre desigualdade, trabalho digno e desenvolvimento econômico.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Salário Mínimo",
+        "Política de Renda",
+        "Desigualdade Social",
+        "Diário Oficial da União"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-0",
+      "publishedAt": "2026-12-24T14:08:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T14:36:27.475Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d41cb11400642aba1ae199e8",
       "title": "Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo",
       "summary": "A Ucrânia denunciou que a Rússia cometeu mais de 100 violações do cessar-fogo de Natal, que entrou em vigor em 24 de dezembro e vai até 26. Violações incluem ataques com drones que levaram à morte de civis.",
@@ -28,6 +86,35 @@
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T14:06:40.362Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "21e993ab134b3a7aed478d97",
+      "title": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+      "summary": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente. Uma adolescente de 17 anos foi resgatada com vida.",
+      "repertoryTip": "Cite como exemplo de tragédia urbana ligada à habitação irregular, déficit habitacional e falta de fiscalização em redações sobre direito à moradia e planejamento urbano.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Desabamento",
+        "Grande São Paulo",
+        "Habitação",
+        "Defesa Civil"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
+      "publishedAt": "2026-12-24T13:41:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T14:36:27.475Z",
+      "relevanceScore": 4
     },
     {
       "id": "8bc5ba2efdb359500419faa7",
@@ -19817,6 +19904,15 @@
   ],
   "syncRuns": [
     {
+      "id": 554,
+      "checkedAt": "2026-12-24T14:36:04.904Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 553,
       "checkedAt": "2026-12-24T14:06:12.689Z",
       "sourcesChecked": 33,
@@ -19986,16 +20082,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 534,
-      "checkedAt": "2026-12-24T04:36:06.492Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T14:06:12.689Z"
+  "updatedAt": "2026-12-24T14:36:04.904Z"
 }
