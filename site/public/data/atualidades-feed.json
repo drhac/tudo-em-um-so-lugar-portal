@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "a1b87ecfa236e4f882f18012",
+      "title": "Papa reza para que a \"paz do Natal\" se espalhe pelo mundo",
+      "summary": "O papa fez apelo pela paz na Missa do Galo, enquanto vigora cessar-fogo na Ucrânia e cristãos nos territórios palestinos conseguem celebrar Natal após anos de guerra.",
+      "repertoryTip": "Use como repertório sobre conflitos armados contemporâneos, cessar-fogos e o papel de líderes religiosos na mediação de crises internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Rússia-Ucrânia",
+        "Conflito Israel-Palestina",
+        "Paz",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/papa-reza-para-que-a-paz-do-natal-se-espalhe-pelo-mundo/a-80293607?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-24T22:35:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T23:06:31.811Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d5eb4b800b5133c1987fdd67",
+      "title": "Macacos-pregos isolados na Restinga da Marambaia são laboratório natural para estudo evolutivo",
+      "summary": "Preservação de população de macacos-pregos que vive isolada na restinga é importante para buscar novas pistas sobre a história evolutiva do gênero na Mata Atlântica.",
+      "repertoryTip": "Cite como exemplo de conservação da biodiversidade e importância de unidades de proteção para estudos científicos em biologia e ecologia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "educacao"
+      ],
+      "topics": [
+        "Mata Atlântica",
+        "Biodiversidade",
+        "Evolução",
+        "Conservação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/isolamento-entre-o-mar-e-a-floresta-o-laboratorio-natural-da-restinga-da-marambaia-298552",
+      "publishedAt": "2026-12-24T22:20:41.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T23:06:31.811Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a5eb9eb1ef86a6cb52365ba4",
       "title": "Cuba vive clima de apreensão diante de rumores sobre ataque dos EUA",
       "summary": "Rumores sobre preparativos americanos para uma possível ação militar contra o regime cubano geram clima de incerteza na ilha, que sofre crise humanitária em meio à intensificação de pressão dos EUA.",
@@ -953,6 +1011,34 @@
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T14:36:27.475Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "35fe07edf5c6f9efce1174a6",
+      "title": "BRB adia publicação de balanço pendente desde 2025 para janeiro de 2027",
+      "summary": "O presidente do Banco de Brasília (BRB), Nelson Souza, anunciou que o balanço do banco, pendente desde 2025, deve ser publicado até o final de janeiro de 2027.",
+      "repertoryTip": "Cite em redações sobre governança corporativa, transparência fiscal, controle de contas públicas e responsabilidade de instituições financeiras estatais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia",
+        "Transparência Pública",
+        "Bancos Estatais",
+        "Governança"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
+      "publishedAt": "2026-12-24T14:05:11.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T23:06:31.811Z",
+      "relevanceScore": 3
     },
     {
       "id": "d41cb11400642aba1ae199e8",
@@ -20828,6 +20914,15 @@
   ],
   "syncRuns": [
     {
+      "id": 571,
+      "checkedAt": "2026-12-24T23:06:12.857Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 570,
       "checkedAt": "2026-12-24T22:36:11.660Z",
       "sourcesChecked": 28,
@@ -20997,16 +21092,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 551,
-      "checkedAt": "2026-12-24T13:06:16.956Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T22:36:11.660Z"
+  "updatedAt": "2026-12-24T23:06:12.857Z"
 }
