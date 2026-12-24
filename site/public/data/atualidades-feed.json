@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "5c93d6609c5137e81e27dd44",
+      "title": "Bandeira tarifária verde mantém energia sem custo extra em janeiro",
+      "summary": "A Aneel manteve a bandeira tarifária verde pelo quarto mês seguido, sem cobrança de taxa extra nas contas de energia elétrica. A decisão reflete condições favoráveis de geração no país, reduzindo a necessidade de usinas termelétricas mais caras.",
+      "repertoryTip": "Cite como exemplo de política de regulação energética e impacto no custo de vida da população, vinculando à matriz energética brasileira e à economia doméstica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Energia Elétrica",
+        "Tarifa Verde",
+        "Aneel"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "publishedAt": "2026-12-24T00:56:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T01:06:25.898Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "937f184d3cebadd60f97c27f",
+      "title": "Congresso suspende resolução sobre aborto a vítimas de estupro",
+      "summary": "O Congresso Nacional promulgou Decreto Legislativo que suspende resolução do Conanda sobre atendimento a crianças e adolescentes vítimas de violência sexual. A medida dificulta o aborto legal em casos de gravidez resultante de estupro.",
+      "repertoryTip": "Use como repertório sobre direitos humanos, saúde reprodutiva e tensão entre legislação e políticas públicas de proteção à infância e adolescência.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Aborto Legal",
+        "Conanda"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+      "publishedAt": "2026-12-24T00:38:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T01:06:25.898Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c5d18fcce88adc0c22be1538",
       "title": "Cessar-fogo limitado entre Ucrânia e Rússia é anunciado durante festas de fim de ano",
       "summary": "Rússia e Ucrânia chegaram a um raro acordo de cessar-fogo limitado durante as festas de fim de ano. O presidente dos Estados Unidos, Donald Trump, comemorou o início do período de trégua nas redes sociais.",
@@ -981,6 +1036,33 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T19:36:30.279Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "1459aa77a5dfb31691002180",
+      "title": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
+      "summary": "A Lei 15.595 abre crédito suplementar de R$ 15,2 milhões para três empresas estatais, com foco em tecnologia da informação, transporte de gás natural e adequação de imóveis. A sanção foi publicada no Diário Oficial da União.",
+      "repertoryTip": "Cite como exemplo de gestão de empresas estatais, orçamento público e investimento em infraestrutura energética no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Estatais",
+        "Orçamento Público",
+        "Gás Natural"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais",
+      "publishedAt": "2026-12-23T18:58:27.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T01:06:25.898Z",
+      "relevanceScore": 3
     },
     {
       "id": "17e65493a9bd1fd3d1fac738",
@@ -3019,6 +3101,33 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T21:36:39.319Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "50ff5f7e535fb46bf71bc062",
+      "title": "Dólar fecha em queda e Ibovespa sobe após anúncio de equipe econômica",
+      "summary": "O dólar fechou em queda de 0,10%, a R$ 5,6476, e o Ibovespa subiu 0,63% após anúncio de nova equipe econômica. Indicadores do mercado de trabalho e ISM industrial dos EUA influenciaram os investidores.",
+      "repertoryTip": "Aplique em redações sobre economia brasileira, política monetária, juros e influência de indicadores internacionais nos investimentos internos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia",
+        "Dólar",
+        "Ibovespa"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T01:06:25.898Z",
+      "relevanceScore": 4
     },
     {
       "id": "dceaa4096cef2a6ea011e18e",
@@ -18303,6 +18412,15 @@
   ],
   "syncRuns": [
     {
+      "id": 527,
+      "checkedAt": "2026-12-24T01:06:06.707Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 526,
       "checkedAt": "2026-12-24T00:36:13.617Z",
       "sourcesChecked": 33,
@@ -18472,16 +18590,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 507,
-      "checkedAt": "2026-12-23T15:06:27.154Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T00:36:13.617Z"
+  "updatedAt": "2026-12-24T01:06:06.707Z"
 }
