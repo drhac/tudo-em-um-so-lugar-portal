@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "ff603b1d965c62c604ddc42b",
+      "title": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que assinará o projeto de lei que endurece as restrições ao acesso da China a chips de inteligência artificial americanos, apesar do risco de retaliação chinesa. A medida foi aprovada pelo Congresso americano.",
+      "repertoryTip": "Use como repertório de geopolítica contemporânea para discutir a disputa tecnológica entre EUA e China, hegemonia global e o papel da tecnologia na economia e segurança nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Inteligência Artificial",
+        "EUA",
+        "China"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
+      "publishedAt": "2026-12-24T18:51:47.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T19:06:46.793Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e0b359d2f463d01c3ee716c2",
+      "title": "Tensões entre EUA e Cuba crescem com ameaça de intervenção militar",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, indicou repetidas vezes a possibilidade de uma intervenção militar para derrubar o governo comunista de Cuba, considerada uma ameaça à segurança nacional americana. Washington mantém uma campanha de 'pressão máxima', incluindo um bloqueio de petróleo imposto em janeiro.",
+      "repertoryTip": "Aplique em redações sobre relações internacionais, soberania nacional, bloqueios econômicos e a influência dos Estados Unidos na América Latina durante a Guerra Fria e no cenário atual.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "EUA",
+        "Cuba",
+        "Guerra Fria"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/24/por-que-as-tensoes-entre-eua-e-cuba-estao-crescendo-agora.ghtml",
+      "publishedAt": "2026-12-24T18:51:26.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T19:06:46.793Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "9842aff7be6b32a19813cea3",
+      "title": "Anvisa determina recolhimento de alvejante, esmaltes e finalizador de cabelo",
+      "summary": "A Anvisa determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou distribuídos para venda. As medidas preventivas foram motivadas por irregularidades sanitárias e de rotulagem, conforme três resoluções publicadas no Diário Oficial da União.",
+      "repertoryTip": "Cite como exemplo de atuação de agências reguladoras na proteção do consumidor e vigilância sanitária no Brasil, abordando o papel do Estado na garantia da saúde pública e segurança dos produtos.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Vigilância Sanitária",
+        "Proteção ao Consumidor",
+        "Anvisa"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
+      "publishedAt": "2026-12-24T18:32:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T19:06:46.793Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "980f8172dda467ec7a436275",
       "title": "Tensões entre EUA e Cuba crescem com especulações de intervenção militar",
       "summary": "Especulações sobre uma possível intervenção militar dos EUA em Cuba ganharam força após relatos de exercícios militares americanos próximos às águas cubanas.",
@@ -360,6 +443,35 @@
       "publishedAt": "2026-12-24T15:39:00.000Z",
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T16:06:29.422Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8fcf8a0faa5da1f979adf246",
+      "title": "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito",
+      "summary": "Teólogos e astrônomos analisam o mito da estrela de Belém, discutindo se o fenômeno pode ter sido um cometa, uma conjunção de planetas ou um sinal divino. A reportagem explora interpretações científicas e religiosas sobre o evento.",
+      "repertoryTip": "Utilize para trabalhar o diálogo entre ciência e religião, mitos culturais e a construção do conhecimento, mostrando como diferentes áreas interpretam fenômenos naturais e históricos.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Ciência e Religião",
+        "Astronomia",
+        "Mitos Culturais",
+        "Interpretação Histórica"
+      ],
+      "subjects": [
+        "Física",
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqy4j38w2rljo",
+      "publishedAt": "2026-12-24T15:25:04.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T19:06:46.793Z",
       "relevanceScore": 4
     },
     {
@@ -20406,6 +20518,15 @@
   ],
   "syncRuns": [
     {
+      "id": 563,
+      "checkedAt": "2026-12-24T19:06:25.402Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 562,
       "checkedAt": "2026-12-24T18:36:09.423Z",
       "sourcesChecked": 33,
@@ -20575,16 +20696,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 543,
-      "checkedAt": "2026-12-24T09:06:11.904Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T18:36:09.423Z"
+  "updatedAt": "2026-12-24T19:06:25.402Z"
 }
