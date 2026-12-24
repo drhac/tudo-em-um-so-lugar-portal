@@ -88,6 +88,64 @@
       "relevanceScore": 5
     },
     {
+      "id": "b85499c13d4d22f2e805a1ce",
+      "title": "Atentado a bomba deixa ao menos 13 mortos no Paquistão, diz polícia",
+      "summary": "Pelo menos 13 pessoas morreram em um suposto atentado suicida no noroeste do Paquistão nesta quinta-feira (24), informou a polícia. A explosão ocorreu durante o funeral de dois moradores no distrito de Khyber, na província de Khyber Pakhtunkhwa.",
+      "repertoryTip": "Cite como exemplo de instabilidade geopolítica e violência em regiões de conflito, abordando impactos humanitários e desafios à segurança internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflitos Armados",
+        "Paquistão",
+        "Segurança Internacional",
+        "Terrorismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/24/atentado-a-bomba-no-paquistao.ghtml",
+      "publishedAt": "2026-12-24T08:02:38.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T08:06:34.720Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2604db822c0daeba4a301f5d",
+      "title": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+      "summary": "Estudos indicam que a inteligência artificial está impactando o mercado de trabalho para jovens na Índia, especialmente na área de tecnologia da informação (TI), setor que historicamente oferecia oportunidades para recém-formados em engenharia e ciência da computação.",
+      "repertoryTip": "Use para discutir transformações tecnológicas, futuro do trabalho e desigualdades geracionais na economia global, conectando educação e empregabilidade.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Mercado de Trabalho",
+        "Jovens",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T08:06:34.720Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "65d4738bb7b3e9ab55549945",
       "title": "Incêndio destrói centenas de casas em assentamento na Cidade do Cabo",
       "summary": "Incêndio de grandes proporções devastou um assentamento informal na Cidade do Cabo, África do Sul, destruindo centenas de casas e deixando dezenas de famílias desabrigadas às vésperas do Natal.",
@@ -18561,6 +18619,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "c116a88867a2664e9fd69851",
+      "title": "Aviões colidem no solo em aeroporto de Nova York",
+      "summary": "As caudas de dois aviões colidiram no solo no Aeroporto Internacional John F. Kennedy, em Nova York, durante a madrugada, causando ferimentos leves em três pessoas, mas sem interromper as operações do terminal. Os aviões envolvidos foram o voo 008 da El Al Israel Airlines e o voo 5264 da Endeavor Air.",
+      "repertoryTip": "Cite como exemplo de segurança na aviação civil e gestão de infraestrutura de transporte em grandes centros urbanos globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Aviação Civil",
+        "Segurança",
+        "Transporte Urbano",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york",
+      "publishedAt": "2026-12-15T12:03:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-24T08:06:34.720Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "f8fdf22cd80ff04179ca3b10",
       "title": "OPAS lança roteiro regional para fortalecer qualidade do ar e saúde",
       "summary": "A Organização Pan-Americana da Saúde (OPAS/OMS) apresentou um roteiro regional para fortalecer ações em qualidade do ar e saúde, visando reduzir impactos da poluição atmosférica na população.",
@@ -19067,6 +19152,15 @@
   ],
   "syncRuns": [
     {
+      "id": 541,
+      "checkedAt": "2026-12-24T08:06:10.772Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 540,
       "checkedAt": "2026-12-24T07:36:29.167Z",
       "sourcesChecked": 29,
@@ -19236,16 +19330,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 521,
-      "checkedAt": "2026-12-23T22:06:27.725Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T07:36:29.167Z"
+  "updatedAt": "2026-12-24T08:06:10.772Z"
 }
