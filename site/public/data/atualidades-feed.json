@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "7f8c6bf64f27d1335cb883cf",
+      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
+      "summary": "O vendedor ambulante Selmir Cerqueira sente os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país na véspera de Natal. O Rio registrou 41°C e acionou nível de alerta, com o calor sendo descrito como um desastre silencioso.",
+      "repertoryTip": "Cite como exemplo de impacto das mudanças climáticas na população urbana vulnerável, conectando meio ambiente e desigualdade social na Redação ENEM.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Mudanças Climáticas",
+        "Saúde Pública",
+        "Desigualdade Urbana"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+      "publishedAt": "2026-12-24T19:16:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T19:36:21.199Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ff603b1d965c62c604ddc42b",
       "title": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
       "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que assinará o projeto de lei que endurece as restrições ao acesso da China a chips de inteligência artificial americanos, apesar do risco de retaliação chinesa. A medida foi aprovada pelo Congresso americano.",
@@ -20518,6 +20547,15 @@
   ],
   "syncRuns": [
     {
+      "id": 564,
+      "checkedAt": "2026-12-24T19:36:08.444Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 563,
       "checkedAt": "2026-12-24T19:06:25.402Z",
       "sourcesChecked": 33,
@@ -20687,16 +20725,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 544,
-      "checkedAt": "2026-12-24T09:36:23.292Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T19:06:25.402Z"
+  "updatedAt": "2026-12-24T19:36:08.444Z"
 }
