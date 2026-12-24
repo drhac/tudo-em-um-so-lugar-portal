@@ -2885,6 +2885,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "2e2d4f3378660ca2e6a66327",
+      "title": "Criação do Dia Nacional da Previdência Complementar vai à sanção",
+      "summary": "O PL 3.346/2025, que cria o Dia Nacional da Previdência Complementar em 16 de abril, foi aprovado pela Comissão de Assuntos Sociais do Senado e segue para sanção presidencial.",
+      "repertoryTip": "Cite em redações sobre previdência, seguridade social e direitos trabalhistas para ilustrar debates sobre aposentadoria e proteção social no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Previdência",
+        "Legislação",
+        "Direitos Sociais",
+        "Senado"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/criacao-do-dia-nacional-da-previdencia-complementar-vai-a-sancao",
+      "publishedAt": "2026-12-23T12:36:02.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T02:36:28.367Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "7d4de5d1c87bb2770ca1d782",
       "title": "InfoGripe: SRAG por Covid-19 mantém crescimento no país",
       "summary": "Boletim InfoGripe da Fiocruz indica crescimento dos casos de Síndrome Respiratória Aguda Grave por Covid-19 no Brasil.",
@@ -18192,6 +18220,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "00ede6cba9f40dee19b6cd90",
+      "title": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+      "summary": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China, na província de Gansu, segundo a mídia estatal e o Centro de Redes Sísmicas da China.",
+      "repertoryTip": "Cite como exemplo de desastre natural e vulnerabilidade socioambiental em redações sobre gestão de riscos, políticas públicas de prevenção e desigualdade na reconstrução pós-desastre.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Terremoto",
+        "Desastre Natural",
+        "China",
+        "Gestão de Riscos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+      "publishedAt": "2026-12-14T12:39:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-24T02:36:28.367Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b09a415db2c1feb0c7c127fb",
       "title": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
       "summary": "Reclassificação brasileira reacende o debate sobre os parâmetros da doença hipertensão. A notícia traz novas diretrizes sobre os valores de pressão arterial considerados normais ou patológicos.",
@@ -18216,6 +18272,35 @@
       "publishedAt": "2026-12-14T11:57:53.000Z",
       "publishedDate": "2026-12-14",
       "curatedAt": "2026-12-22T03:06:50.608Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c55435ce46dd5091b30046f9",
+      "title": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+      "summary": "O presidente Luiz Inácio Lula da Silva embarca para Miami para participar da cúpula do G20, que reúne as 19 maiores economias do planeta, mais União Europeia e União Africana, com agenda incluindo reunião trilateral com China, México e Canadá.",
+      "repertoryTip": "Use como repertório de geopolítica e economia global em redações sobre inserção do Brasil no mundo, blocos econômicos e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "G20",
+        "Relações Internacionais",
+        "Brasil",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+      "publishedAt": "2026-12-13T14:07:00.000Z",
+      "publishedDate": "2026-12-13",
+      "curatedAt": "2026-12-24T02:36:28.367Z",
       "relevanceScore": 4
     },
     {
@@ -18584,6 +18669,15 @@
   ],
   "syncRuns": [
     {
+      "id": 530,
+      "checkedAt": "2026-12-24T02:36:12.140Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 529,
       "checkedAt": "2026-12-24T02:06:25.832Z",
       "sourcesChecked": 33,
@@ -18753,16 +18847,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 510,
-      "checkedAt": "2026-12-23T16:36:30.532Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T02:06:25.832Z"
+  "updatedAt": "2026-12-24T02:36:12.140Z"
 }
