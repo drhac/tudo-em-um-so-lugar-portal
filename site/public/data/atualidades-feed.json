@@ -57,6 +57,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "e7994f62477d3c8338f23299",
+      "title": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+      "summary": "A Aneel anunciou que a bandeira tarifária para janeiro de 2027 será verde, sem valor adicional na conta de luz. O volume de chuvas e os níveis dos reservatórios das usinas hidrelétricas permitem a manutenção da bandeira verde, em vigor desde outubro.",
+      "repertoryTip": "Use para discutir matriz energética brasileira, hidrelétricas e impacto de políticas públicas no custo de vida da população em redações de ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Energia Limpa",
+        "Recursos Hídricos",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml",
+      "publishedAt": "2026-12-23T23:21:20.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T00:06:26.748Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "30bdfae1a13446bd41378284",
       "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
       "summary": "O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, contribuiu para o desempenho positivo dos ativos brasileiros.",
@@ -758,6 +785,33 @@
       "relevanceScore": 3
     },
     {
+      "id": "763f9e5b809b4769e5731124",
+      "title": "TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados",
+      "summary": "Lei publicada no Diário Oficial da União libera R$ 2,28 milhões para órgãos do Judiciário, sendo R$ 2,22 milhões (97%) destinados ao TJDFT para pagamento de magistrados aposentados compulsoriamente por interesse público. Outros R$ 60 mil vão para o Tribunal Superior Eleitoral.",
+      "repertoryTip": "Use para discutir orçamento público, previdência de servidores e alocação de recursos do Judiciário em redações sobre gestão estatal e direitos trabalhistas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Judiciário",
+        "Servidores Públicos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/23/tjdft-recebera-r-2-22-milhoes-para-pagamento-de-magistrados-aposentados",
+      "publishedAt": "2026-12-23T19:30:01.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T00:06:26.748Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "80cc2077e7dbf1e649932947",
       "title": "Rio de Janeiro emite primeiro alerta sonoro de calor extremo da Defesa Civil",
       "summary": "A Defesa Civil do Rio de Janeiro enviou, pela primeira vez, um alerta sonoro via Cell Broadcast sobre calor extremo. O comunicado foi feito às 13h30 do dia 22, informando que a cidade entrou no nível Calor 4, com temperaturas entre 40°C e 44°C.",
@@ -1097,6 +1151,33 @@
       "publishedAt": "2026-12-23T18:31:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T19:36:30.279Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c7bea9d93269e79e0176678a",
+      "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+      "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou os nomes que integrarão a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne profissionais do setor público, mercado financeiro e pesquisa acadêmica, com diferentes perspectivas sobre política fiscal e papel do Estado na economia.",
+      "repertoryTip": "Cite para abordar gestão econômica, papel do Estado e política fiscal em redações sobre desenvolvimento, desigualdade e papel do governo na economia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia",
+        "Política Fiscal",
+        "Gestão Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+      "publishedAt": "2026-12-23T18:22:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T00:06:26.748Z",
       "relevanceScore": 4
     },
     {
@@ -17633,6 +17714,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "ca56fc30bd526d5ef4df5fca",
+      "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+      "summary": "O Brasil não assinou a “Declaração de Doral”, texto divulgado pela Casa Branca após a Cúpula do G20 em Miami, assinado por todos os outros países participantes, além da União Europeia e da União Africana. O Itamaraty divulgou comunicado afirmando que não reconhece o documento.",
+      "repertoryTip": "Cite como exemplo de divergência diplomática e autonomia da política externa brasileira em fóruns multilaterais, útil para argumentar sobre soberania nacional e relações internacionais na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "G20",
+        "Relações Internacionais",
+        "Política Externa"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+      "publishedAt": "2026-12-15T23:02:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-24T00:06:26.748Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "85f1f04b7470e82158c448f6",
       "title": "Doação privada para ciência ganha terreno no Brasil",
       "summary": "Falta de incentivo fiscal e desconfiança da academia ainda limitam a filantropia científica no país, segundo reportagem sobre financiamento privado à pesquisa.",
@@ -18083,6 +18191,15 @@
   ],
   "syncRuns": [
     {
+      "id": 525,
+      "checkedAt": "2026-12-24T00:06:05.489Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 524,
       "checkedAt": "2026-12-23T23:36:23.545Z",
       "sourcesChecked": 33,
@@ -18252,16 +18369,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 505,
-      "checkedAt": "2026-12-23T14:06:15.458Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-23T23:36:23.545Z"
+  "updatedAt": "2026-12-24T00:06:05.489Z"
 }
