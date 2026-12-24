@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "e7b41641b1d1eab96becc950",
+      "title": "Pacientes com câncer contestam acordo bilionário da Bayer sobre agrotóxico glifosato",
+      "summary": "Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o agrotóxico mais usado no mundo. Os pacientes afirmam que desenvolveram câncer após serem expostos ao produto.",
+      "repertoryTip": "Cite como exemplo de conflito entre interesses corporativos e saúde pública, abordando regulação de agrotóxicos, responsabilidade socioambiental e o papel do Judiciário na proteção do consumidor.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Agrotóxicos",
+        "Glifosato",
+        "Saúde Pública",
+        "Direito"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
+      "publishedAt": "2026-12-24T16:45:19.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T17:06:26.930Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "604567fc42be9841172e1d5e",
       "title": "Governo divulga novo calendário de pagamento do Bolsa Família",
       "summary": "O Ministério do Desenvolvimento publicou portaria no Diário Oficial da União estabelecendo pagamentos mensais do Bolsa Família ao longo de quatro dias úteis, a partir da terceira semana de cada mês, seguindo o último dígito do NIS.",
@@ -20124,6 +20153,15 @@
   ],
   "syncRuns": [
     {
+      "id": 559,
+      "checkedAt": "2026-12-24T17:06:14.791Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 558,
       "checkedAt": "2026-12-24T16:36:06.285Z",
       "sourcesChecked": 33,
@@ -20293,16 +20331,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 539,
-      "checkedAt": "2026-12-24T07:06:14.947Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T16:36:06.285Z"
+  "updatedAt": "2026-12-24T17:06:14.791Z"
 }
