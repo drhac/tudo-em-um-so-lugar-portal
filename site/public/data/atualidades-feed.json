@@ -88,6 +88,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "185b5f63ce6dc002c18e1ca8",
+      "title": "Nova equipe econômica de Luiz Carlos Trabuco divide visões entre Estado e mercado",
+      "summary": "A formação da equipe econômica de Luiz Carlos Trabuco reúne Laura Carvalho, da FEA-USP, alinhada a ajustes fiscais robustos, e Samuel Pessôa, mais próximo das demandas do mercado financeiro.",
+      "repertoryTip": "Cite como exemplo de tensão entre políticas econômicas intervencionistas e liberais no debate sobre o papel do Estado na economia brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia Brasileira",
+        "Política Fiscal",
+        "Desigualdade Social"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo",
+      "publishedAt": "2026-12-24T09:49:03.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T10:06:30.811Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b85499c13d4d22f2e805a1ce",
       "title": "Atentado a bomba deixa ao menos 13 mortos no Paquistão, diz polícia",
       "summary": "Pelo menos 13 pessoas morreram em um suposto atentado suicida no noroeste do Paquistão nesta quinta-feira (24), informou a polícia. A explosão ocorreu durante o funeral de dois moradores no distrito de Khyber, na província de Khyber Pakhtunkhwa.",
@@ -16379,6 +16406,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "c4d582b6df162f6f974201af",
+      "title": "Curso de Petróleo e Gás da UFPR divulga aprovados e pede documentos em janeiro",
+      "summary": "A UFPR divulgou a relação de aprovados e a lista de espera do curso de Petróleo e Gás no dia 17 de dezembro, com prazo para envio de documentos em janeiro.",
+      "repertoryTip": "Use para discutir a expansão do ensino superior público e a formação de mão de obra qualificada para o setor energético brasileiro.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Ensino Superior Público",
+        "Energia",
+        "Petróleo e Gás"
+      ],
+      "subjects": [
+        "Geografia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/candidatos-aprovados-e-em-lista-de-espera-no-curso-de-petroleo-e-gas-deverao-enviar-documentos-para-o-registro-academico-em-janeiro/",
+      "publishedAt": "2026-12-18T16:05:20.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-24T10:06:30.811Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "ee6e8eddf3f34d55b5d53cce",
       "title": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
       "summary": "O ministro Alexandre de Moraes, do STF, revisou as penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. A análise priorizou condenados presos e aqueles com as menores penas.",
@@ -19285,6 +19339,15 @@
   ],
   "syncRuns": [
     {
+      "id": 545,
+      "checkedAt": "2026-12-24T10:06:13.289Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 544,
       "checkedAt": "2026-12-24T09:36:23.292Z",
       "sourcesChecked": 32,
@@ -19454,16 +19517,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 525,
-      "checkedAt": "2026-12-24T00:06:05.489Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T09:36:23.292Z"
+  "updatedAt": "2026-12-24T10:06:13.289Z"
 }
