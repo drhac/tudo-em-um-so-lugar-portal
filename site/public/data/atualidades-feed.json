@@ -1,6 +1,118 @@
 {
   "items": [
     {
+      "id": "63399fef81a9d4164683be53",
+      "title": "França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
+      "summary": "O governo francês decidiu reforçar a segurança em igrejas, locais de culto e mercados de Natal durante as festas de fim de ano, diante de ameaça terrorista. A medida foi anunciada pelo ministro delegado junto ao Ministério do Interior.",
+      "repertoryTip": "Use para abordar segurança pública, terrorismo internacional e equilíbrio entre liberdade e proteção do cidadão em contextos de geopolítica e direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Terrorismo",
+        "França",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/24/franca-reforca-seguranca-no-natal-e-ano-novo-diante-de-ameaca-terrorista.ghtml",
+      "publishedAt": "2026-12-24T15:18:38.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T15:36:27.935Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "63022fcdb16a429d33b1039c",
+      "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
+      "summary": "O Ministério das Relações Exteriores divulgou nota repudiando ameaças dos Estados Unidos contra Cuba, incluindo exercícios militares próximos ao território cubano. O governo brasileiro cita os princípios constitucionais de não intervenção e autodeterminação.",
+      "repertoryTip": "Cite como exemplo de política externa brasileira baseada na não intervenção e autodeterminação dos povos, útil para argumentar sobre soberania nacional e relações internacionais na Redação ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos",
+        "Não Intervenção"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
+      "publishedAt": "2026-12-24T15:17:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T15:36:27.935Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "836c726c6ce24fe6bd097ea3",
+      "title": "Holanda proíbe venda de óculos inteligentes da Meta",
+      "summary": "A Justiça holandesa proibiu a venda de óculos inteligentes da Meta por entender que o uso dos dispositivos pode provocar violação de privacidade. Organizações que moveram a ação celebram a decisão; outros países discutem banir o equipamento.",
+      "repertoryTip": "Cite como exemplo de regulação tecnológica e proteção de dados pessoais, relevante para discutir ética na tecnologia, privacidade digital e direitos do consumidor na Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Privacidade Digital",
+        "Tecnologia",
+        "Regulação",
+        "Meta"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/holanda-pro%C3%ADbe-venda-de-%C3%B3culos-inteligentes-da-meta/a-80292901?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-24T15:13:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T15:36:27.935Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f8db8b2253d284efc09726e1",
+      "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "summary": "A Presidência da República publicou decreto fixando o salário mínimo em R$ 1.743 a partir de 1º de janeiro, com aumento de R$ 122 (7,5%) sobre o valor atual de R$ 1.621. O valor diário corresponde a R$ 58,10.",
+      "repertoryTip": "Use como dado concreto sobre política de renda e poder de compra para discutir desigualdade social, piso salarial e proteção ao trabalhador em provas de Redação e ciências humanas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Salário Mínimo",
+        "Desigualdade Social",
+        "Política Pública",
+        "Renda"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+      "publishedAt": "2026-12-24T15:06:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T15:36:27.935Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a71acf5187cb01827e611b01",
       "title": "Calor deve predominar na maior parte do país",
       "summary": "O calor deve predominar na maior parte do Brasil, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. As temperaturas podem ficar até 5 °C acima da média para o período em alguns locais. Apenas o oeste da região Norte e o extremo sul da Região Sul terão chuvas nos próximos dias, informa o Instituto Nacional de Meteorologia.",
@@ -19904,6 +20016,15 @@
   ],
   "syncRuns": [
     {
+      "id": 556,
+      "checkedAt": "2026-12-24T15:36:06.387Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 555,
       "checkedAt": "2026-12-24T15:06:14.432Z",
       "sourcesChecked": 33,
@@ -20073,16 +20194,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 536,
-      "checkedAt": "2026-12-24T05:36:12.870Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T15:06:14.432Z"
+  "updatedAt": "2026-12-24T15:36:06.387Z"
 }
