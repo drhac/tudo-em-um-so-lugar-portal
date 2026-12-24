@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "50d5b4554e820109a8da2ccf",
+      "title": "China ameaça responder com firmeza a lei dos EUA que restringe exportação de chips",
+      "summary": "O Congresso dos Estados Unidos aprovou uma lei que restringe as exportações de chips. A China afirmou que responderá com firmeza caso a medida entre em vigor, aguardando sanção do presidente Donald Trump.",
+      "repertoryTip": "Cite como exemplo de disputa geopolítica tecnológica entre potências, abordando protecionismo, soberania tecnológica e tensões entre EUA e China na redação de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Tecnologia",
+        "Comércio Internacional",
+        "EUA-China"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml",
+      "publishedAt": "2026-12-24T13:25:57.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T13:36:45.647Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4c86a3e3f051990b2ca25dcf",
       "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
       "summary": "Cristãos de todo o mundo celebram o nascimento de Jesus Cristo em 25 de dezembro, mas diferentes religiões e igrejas vivem o espírito natalino de formas distintas, com rituais e simbolismos variados.",
@@ -14214,6 +14242,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "58335fcf9889247c57123122",
+      "title": "Projeto Women In Science & Sports une pesquisadoras e atletas da UEM",
+      "summary": "Projeto de Ciências do Esporte da UEM busca integrar pesquisas científicas conduzidas por mulheres com atletas, promovendo a visibilidade da ciência feminina e do esporte.",
+      "repertoryTip": "Use como repertório sobre incentivo à participação feminina na ciência e no esporte, discutindo equidade de gênero e inclusão nas universidades públicas.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mulheres na Ciência",
+        "Esporte",
+        "Universidade Pública",
+        "Gênero"
+      ],
+      "subjects": [
+        "Biologia",
+        "Educação Física",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/women-in-science-e-sports-reune-mulheres-pesquisadoras-e-atletas",
+      "publishedAt": "2026-12-19T15:00:11.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-24T13:36:45.647Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "47d29fbe269654e871569254",
       "title": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
       "summary": "O Ministério Público Federal decidiu processar um influenciador e as empresas responsáveis pelas redes sociais TikTok, Instagram, Facebook e X em razão de discursos de ódio direcionados à deputada federal eleita Ana Elisa (PT-MG).",
@@ -15597,6 +15653,33 @@
       "publishedDate": "2026-12-18",
       "curatedAt": "2026-12-24T03:36:25.942Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "00b1ae2a0b1aa6d25e3d5a65",
+      "title": "UFPR divulga retrospectiva de 2026 com avanços e novas perspectivas",
+      "summary": "Retrospectiva da UFPR destaca temas como combate à violência, conquistas institucionais e perspectivas para a universidade ao longo de 2026.",
+      "repertoryTip": "Cite como exemplo de gestão universitária pública e políticas de enfrentamento à violência no ambiente acadêmico, relevante para redações sobre educação e segurança.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Universidade Pública",
+        "Políticas Públicas",
+        "Violência",
+        "Gestão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/2026-ano-de-avancos-institucionais-novos-espacos-parcerias-e-acoes-que-marcaram-a-trajetoria-da-ufpr/",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-24T13:36:45.647Z",
+      "relevanceScore": 3
     },
     {
       "id": "eb73a14e9cfad46e6834b30c",
@@ -19560,6 +19643,15 @@
   ],
   "syncRuns": [
     {
+      "id": 552,
+      "checkedAt": "2026-12-24T13:36:07.110Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 551,
       "checkedAt": "2026-12-24T13:06:16.956Z",
       "sourcesChecked": 28,
@@ -19729,16 +19821,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 532,
-      "checkedAt": "2026-12-24T03:36:11.231Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T13:06:16.956Z"
+  "updatedAt": "2026-12-24T13:36:07.110Z"
 }
