@@ -3758,6 +3758,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "73a4d86dc7496b59f9658cb5",
+      "title": "Chefe da diplomacia dos EUA diz que mudança em Cuba é inevitável",
+      "summary": "O secretário de Estado dos Estados Unidos, Marco Rubio, afirmou que a mudança em Cuba é inevitável, em meio ao aumento da pressão dos EUA sobre o regime da ilha e ao início de exercícios militares na região.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas na América Latina e influência dos Estados Unidos na região, abordando soberania nacional e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/mudan%C3%A7a-em-cuba-%C3%A9-inevit%C3%A1vel-diz-chefe-da-diplomacia-dos-eua/a-80285624?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-23T11:12:00.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T09:06:24.776Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f0207bd6fc1d0b14fb58b18b",
       "title": "Rui Tavares: “As guerras culturais não são opcionais”",
       "summary": "O historiador Rui Tavares discute como enfrentar a extrema direita, os limites do janonismo e a convivência com a inteligência artificial, contextualizando as chamadas guerras culturais na sociedade contemporânea.",
@@ -16021,6 +16049,32 @@
       "relevanceScore": 3
     },
     {
+      "id": "3a0689f2b7019fc993d9d07c",
+      "title": "Docente da UFPR é indicada para presidir Fundação Araucária",
+      "summary": "O reitor da UFPR, Marcos Sunye, recebeu José Carlos para tratar da indicação de uma docente da universidade para presidir a Fundação Araucária, órgão de fomento à ciência, tecnologia e inovação do Paraná.",
+      "repertoryTip": "Use para discutir o papel das fundações de amparo à pesquisa no desenvolvimento científico e tecnológico regional e nacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Ciência e Tecnologia",
+        "Educação Superior",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/docente-da-ufpr-e-indicada-para-presidir-fundacao-araucaria/",
+      "publishedAt": "2026-12-18T16:29:54.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-24T09:06:24.776Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ae5728cdef71048b64343f50",
       "title": "Penas para crimes envolvendo falsa doença podem ter penas aumentadas",
       "summary": "A Comissão de Segurança Pública do Senado aprovou projeto de lei que aumenta penas para roubo, lesão corporal grave decorrente do roubo, latrocínio e estelionato praticado com simulação de deficiência ou doença grave. O PL 1426/2025 também ajusta a tipificação do crime de receptação.",
@@ -19152,6 +19206,15 @@
   ],
   "syncRuns": [
     {
+      "id": 543,
+      "checkedAt": "2026-12-24T09:06:11.904Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 542,
       "checkedAt": "2026-12-24T08:36:10.871Z",
       "sourcesChecked": 33,
@@ -19321,16 +19384,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 523,
-      "checkedAt": "2026-12-23T23:06:16.222Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T08:36:10.871Z"
+  "updatedAt": "2026-12-24T09:06:11.904Z"
 }
