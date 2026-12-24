@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "12c9a1121c37b6ec6144f859",
+      "title": "São Paulo registra maior temperatura do ano: 36,9°C",
+      "summary": "A cidade de São Paulo registrou a temperatura máxima mais alta do ano, 36,9°C, segundo a Defesa Civil estadual. O dado foi medido pela estação meteorológica de Interlagos. Mirante do Santana também bateu recorde anual com 36°C.",
+      "repertoryTip": "Use como exemplo de ondas de calor e ilhas de calor urbanas em redações sobre mudanças climáticas, sustentabilidade e políticas públicas ambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Poluição Urbana"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
+      "publishedAt": "2026-12-24T20:57:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T21:06:29.150Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "53197ad19ccc04bb5fb93c43",
+      "title": "PGR pede que Fachin reassuma relatoria do caso Master",
+      "summary": "O procurador-geral da República, Paulo Gonet, solicitou ao presidente do STF, ministro Edson Fachin, que reassuma a supervisão das investigações do caso Master. O pedido foi feito em caráter cautelar devido ao receio de decisões monocráticas durante o recesso do Judiciário.",
+      "repertoryTip": "Cite em redações sobre Judiciário, separação dos Poderes, combate à corrupção e Estado Democrático de Direito.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "STF",
+        "Combate à Corrupção",
+        "Poder Judiciário"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
+      "publishedAt": "2026-12-24T20:50:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T21:06:29.150Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "285a347b67fabfe8d71238cf",
+      "title": "Governo divulga datas de pagamento do Bolsa Família 2027",
+      "summary": "O governo concentrará os pagamentos do Bolsa Família 2027 em apenas quatro dias úteis por mês, contra dez em 2026. A mudança foi anunciada por portaria no Diário Oficial e os repasses começarão na terceira semana de cada mês.",
+      "repertoryTip": "Use como exemplo de política pública de transferência de renda, combate à fome e desigualdade social em redações sobre seguridade social e cidadania.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Bolsa Família",
+        "Transferência de Renda",
+        "Desigualdade Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+      "publishedAt": "2026-12-24T20:38:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T21:06:29.150Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c4e206ef1afcf07e1edaf26f",
       "title": "Plataforma P-79 da Petrobras atinge produção de 180 mil barris por dia no pré-sal",
       "summary": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal. O topo de produção foi obtido com a entrada em operação do quarto poço produtor, dois meses antes do prazo previsto inicialmente.",
@@ -20604,6 +20686,15 @@
   ],
   "syncRuns": [
     {
+      "id": 567,
+      "checkedAt": "2026-12-24T21:06:12.784Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 566,
       "checkedAt": "2026-12-24T20:36:11.755Z",
       "sourcesChecked": 33,
@@ -20773,16 +20864,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 547,
-      "checkedAt": "2026-12-24T11:06:16.567Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T20:36:11.755Z"
+  "updatedAt": "2026-12-24T21:06:12.784Z"
 }
