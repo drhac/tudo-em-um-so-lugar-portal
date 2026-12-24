@@ -1149,6 +1149,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "5587e5036f2b0874de454d3f",
+      "title": "Congresso cria comissão mista sobre proteção de dados e inteligência artificial",
+      "summary": "O Congresso Nacional terá uma comissão mista para tratar de proteção de dados e inteligência artificial, criada pela Resolução do Congresso Nacional 1/2026, publicada no Diário Oficial da União. Outras comissões tratarão de violência contra a mulher, refugiados e mudanças climáticas.",
+      "repertoryTip": "Use como exemplo de regulação tecnológica e governança de dados, conectando ao debate sobre ética em IA, direitos digitais e soberania tecnológica na redação de ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Proteção de Dados",
+        "Legislação",
+        "Direitos Digitais"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
+      "publishedAt": "2026-12-23T18:50:20.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T01:36:30.909Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e51d352ce5f3f737181c059b",
       "title": "Judiciário do RJ mantém plantão para mulheres vítimas de violência no Natal",
       "summary": "Durante o recesso de Natal e Ano-Novo, o Judiciário fluminense manterá plantão para atendimento a mulheres vítimas de violência doméstica e familiar. Medidas protetivas de urgência e encaminhamento à rede de proteção seguem disponíveis até 6 de janeiro de 2027.",
@@ -3127,6 +3156,35 @@
       "publishedAt": "2026-12-23T12:00:00.000Z",
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-24T01:06:25.898Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a98b939c03c6a078989f2d2a",
+      "title": "Tesla é processada após morte de médico em acidente com piloto automático",
+      "summary": "A família de um médico que morreu em acidente de trânsito em 2025, no estado de Illinois, nos Estados Unidos, entrou com processo contra a Tesla. Os familiares alegam que o sistema de assistência à direção não acionou os freios nem alertou o motorista após identificar um caminhão cruzando a pista.",
+      "repertoryTip": "Cite como caso de regulação de veículos autônomos e responsabilidade tecnológica, conectando ao debate sobre inovação, segurança no trânsito e ética na inteligência artificial aplicada ao transporte.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Tecnologia",
+        "Segurança no Trânsito",
+        "Regulação"
+      ],
+      "subjects": [
+        "Física",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/23/tesla-e-processada-apos-morte-de-medico-em-acidente-com-piloto-automatico.ghtml",
+      "publishedAt": "2026-12-23T11:50:45.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T01:36:30.909Z",
       "relevanceScore": 4
     },
     {
@@ -17962,6 +18020,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "2de167804b6c6c12a794195a",
+      "title": "Inep divulga resultado final da Prova Nacional Docente 2026",
+      "summary": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) divulga o resultado final da Prova Nacional Docente (PND) de 2026 para candidatos e secretarias de educação. O exame anual auxilia estados, municípios e o Distrito Federal a selecionar professores para as redes de ensino.",
+      "repertoryTip": "Cite a PND como exemplo de política pública de valorização docente e melhoria da qualidade da educação básica no Brasil, vinculando ao debate sobre formação de professores e gestão educacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação",
+        "Política Pública",
+        "Formação de Professores"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca",
+      "publishedAt": "2026-12-15T14:04:00.000Z",
+      "publishedDate": "2026-12-15",
+      "curatedAt": "2026-12-24T01:36:30.909Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "85f1f04b7470e82158c448f6",
       "title": "Doação privada para ciência ganha terreno no Brasil",
       "summary": "Falta de incentivo fiscal e desconfiança da academia ainda limitam a filantropia científica no país, segundo reportagem sobre financiamento privado à pesquisa.",
@@ -18412,6 +18497,15 @@
   ],
   "syncRuns": [
     {
+      "id": 528,
+      "checkedAt": "2026-12-24T01:36:12.080Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 527,
       "checkedAt": "2026-12-24T01:06:06.707Z",
       "sourcesChecked": 33,
@@ -18581,16 +18675,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 508,
-      "checkedAt": "2026-12-23T15:36:12.325Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T01:06:06.707Z"
+  "updatedAt": "2026-12-24T01:36:12.080Z"
 }
