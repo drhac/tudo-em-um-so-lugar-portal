@@ -1,6 +1,121 @@
 {
   "items": [
     {
+      "id": "cef1ba6c10f4a7d9e5c97b72",
+      "title": "Quênia fica mais de 40 dias sem casos de ebola, diz ONU",
+      "summary": "O Quênia atuou para conter a disseminação do ebola, monitorando infectados e contatos diretos. Foram nove notificações, com duas mortes e sete recuperações; a OMS elogiou a ação conjunta entre governo, profissionais de saúde e população.",
+      "repertoryTip": "Use como repertório de resposta rápida a surtos epidêmicos, destacando a cooperação entre Estado, sociedade e organismos internacionais como a OMS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Ebola",
+        "Saúde Pública",
+        "OMS",
+        "Epidemiologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T07:06:34.911Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "742b0693b70fef1ea4e0dc50",
+      "title": "ONU marca Dia Internacional contra o Crime Cibernético",
+      "summary": "Mais de dois terços da população mundial utilizaram a internet em 2023. Criminosos utilizam vírus, links maliciosos e invadem contas para roubar dados, dinheiro e informações, pedindo resgate em muitos casos.",
+      "repertoryTip": "Cite na redação para abordar desafios da era digital, cibersegurança e a necessidade de regulação e educação digital para proteger a população.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Crime Cibernético",
+        "Segurança Digital",
+        "Internet",
+        "Direitos Digitais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855246",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T07:06:34.911Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "01a42c754f73f548059bf165",
+      "title": "Empresas chinesas contratam jovens africanos para jogar videogames",
+      "summary": "A popularidade dos jogos online disparou na África nos últimos anos e agora se torna uma forma de ganhar dinheiro, com empresas chinesas contratando jovens africanos para jogar videogames.",
+      "repertoryTip": "Use como exemplo de nova divisão internacional do trabalho, economia digital e relações entre China e África no contexto da globalização.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Economia Digital",
+        "África",
+        "China",
+        "Trabalho"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Economia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/as-empresas-chinesas-que-estao-contratando-jovens-africanos-para-jogar-videogames.ghtml",
+      "publishedAt": "2026-12-24T07:00:01.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T07:06:34.911Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "efcb9ed1ec8c3e949bd2140d",
+      "title": "Trump sanciona pacote agrícola de US$ 1,4 trilhão com subsídios e etanol",
+      "summary": "O presidente dos Estados Unidos sancionou um pacote agrícola de quase US$ 1,4 trilhão que amplia subsídios aos produtores rurais, eleva limites de empréstimos para o setor e permite a venda de gasolina misturada com etanol durante todo o ano.",
+      "repertoryTip": "Cite como exemplo de protecionismo agrícola e política de subsídios nos EUA, conectando à geopolítica do comércio global e à disputa comercial com a China.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Política Agrícola",
+        "Subsídios",
+        "Etanol",
+        "Comércio Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/com-campo-pressionado-pela-guerra-no-ira-e-por-disputa-com-a-china-trump-sanciona-pacote-de-us-14-trilhao.ghtml",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T07:06:34.911Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2488b51371e2bbee469f41d8",
       "title": "Abono PIS/Pasep 2026: R$ 263 milhões ainda disponíveis para saque",
       "summary": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial PIS/Pasep de 2026, segundo o Ministério do Trabalho e Emprego. Ao todo, R$ 263,3 milhões permanecem disponíveis para retirada até o prazo final.",
@@ -18836,6 +18951,15 @@
   ],
   "syncRuns": [
     {
+      "id": 539,
+      "checkedAt": "2026-12-24T07:06:14.947Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 538,
       "checkedAt": "2026-12-24T06:36:18.454Z",
       "sourcesChecked": 33,
@@ -19005,16 +19129,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 519,
-      "checkedAt": "2026-12-23T21:06:15.861Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T06:36:18.454Z"
+  "updatedAt": "2026-12-24T07:06:14.947Z"
 }
