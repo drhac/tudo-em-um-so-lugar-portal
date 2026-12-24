@@ -1038,6 +1038,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "07b24acc3fab111074ad25a2",
+      "title": "TRT do Paraná receberá R$ 3,9 milhões para aquisição de terreno",
+      "summary": "Foi publicada no Diário Oficial da União a lei que libera cerca de R$ 4,2 milhões para a Justiça do Trabalho e para a Justiça Eleitoral (Lei 15.591, de 2026). A maior parte dos recursos, R$ 3,9 milhões, será destinada ao Tribunal Regional do Trabalho da 9ª Região (TRT-9), no Paraná, para a aquisição de um terreno de 737 metros quadrados, em Curitiba, pertencente ao Instituto Brasileiro de Geografia e Estatística.",
+      "repertoryTip": "Use este fato para discutir alocação de recursos públicos, estrutura do Judiciário brasileiro e gestão orçamentária em redações sobre Direito, cidadania e administração pública.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Judiciário",
+        "Orçamento Público",
+        "TRT-9",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/23/trt-do-parana-recebera-r-3-9-milhoes-para-aquisicao-de-terreno",
+      "publishedAt": "2026-12-23T19:02:50.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T02:06:42.743Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "1459aa77a5dfb31691002180",
       "title": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
       "summary": "A Lei 15.595 abre crédito suplementar de R$ 15,2 milhões para três empresas estatais, com foco em tecnologia da informação, transporte de gás natural e adequação de imóveis. A sanção foi publicada no Diário Oficial da União.",
@@ -2654,6 +2683,35 @@
       "publishedDate": "2026-12-23",
       "curatedAt": "2026-12-23T17:36:36.718Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "ca79f9103eb8cdf5513daf05",
+      "title": "Trump tenta incorporar complexo da Cruz Vermelha em Washington à sua biblioteca presidencial",
+      "summary": "O governo dos Estados Unidos anunciou um acordo para vender o complexo histórico da Cruz Vermelha, que ocupa um quarteirão ao lado da Casa Branca, em Washington, DC. A operação disseminou indignação na capital americana e faz parte da ambição do presidente Donald Trump de remodelar a cidade à sua própria imagem.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural, relações entre poder político e instituições humanitárias, e debates sobre preservação histórica em redações sobre geopolítica e cultura.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Estados Unidos",
+        "Cruz Vermelha",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/23/trump-tenta-incorporar-complexo-da-cruz-vermelha-em-washington-a-sua-biblioteca-presidencial.ghtml",
+      "publishedAt": "2026-12-23T13:05:19.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2026-12-24T02:06:42.743Z",
+      "relevanceScore": 4
     },
     {
       "id": "9da26128b9ce416b2e3582a8",
@@ -18105,6 +18163,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "408eea52bfe6a9490f3e4372",
+      "title": "Lula no G20 critica desregulamentação e alerta para risco de catástrofe",
+      "summary": "O presidente Luiz Inácio Lula da Silva discursou na Cúpula do G20 e criticou a defesa da desregulamentação das grandes economias mundiais para acelerar o desenvolvimento global, defendida pelo presidente dos Estados Unidos, Donald Trump. Lula afirmou que 'apostar na desregulamentação é receita para catástrofe' durante a sessão plenária sobre Crescimento e Desregulamentação.",
+      "repertoryTip": "Cite este discurso como exemplo de tensão geopolítica entre regulação estatal e liberalismo econômico em redações sobre economia global, desenvolvimento sustentável ou papel do Estado na redução de desigualdades.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "G20",
+        "Desregulamentação",
+        "Geopolítica",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
+      "publishedAt": "2026-12-14T18:34:00.000Z",
+      "publishedDate": "2026-12-14",
+      "curatedAt": "2026-12-24T02:06:42.743Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "b09a415db2c1feb0c7c127fb",
       "title": "Pressão 12 por 8 já é hipertensão? Conheça novas diretrizes",
       "summary": "Reclassificação brasileira reacende o debate sobre os parâmetros da doença hipertensão. A notícia traz novas diretrizes sobre os valores de pressão arterial considerados normais ou patológicos.",
@@ -18497,6 +18584,15 @@
   ],
   "syncRuns": [
     {
+      "id": 529,
+      "checkedAt": "2026-12-24T02:06:25.832Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 528,
       "checkedAt": "2026-12-24T01:36:12.080Z",
       "sourcesChecked": 33,
@@ -18666,16 +18762,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 509,
-      "checkedAt": "2026-12-23T16:06:13.187Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T01:36:12.080Z"
+  "updatedAt": "2026-12-24T02:06:25.832Z"
 }
