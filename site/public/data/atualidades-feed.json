@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "35d83645a5be233ae168589a",
+      "title": "Militares resgatam 25 trabalhadores presos em mina inundada na Bolívia",
+      "summary": "Militares resgataram 25 trabalhadores que estavam presos desde a véspera em uma mina de ouro em Sorata, Bolívia, devido a uma enxurrada causada por tempestades. O incidente está relacionado aos extremos climáticos provocados pelo fenômeno El Niño na América do Sul.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade socioambiental e impactos de fenômenos climáticos extremos sobre populações em situação de risco, conectando geografia física e desigualdades sociais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "El Niño",
+        "Desastres Ambientais",
+        "Mineração",
+        "Bolívia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/24/trabalhadores-presos-em-mina-inundada-sao-resgatados-na-bolivia.ghtml",
+      "publishedAt": "2026-12-24T03:31:29.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T03:36:25.942Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "188003e95227b9b7db2fd97f",
       "title": "Bombas de combustível terão proteção contra fraude até 2031 no Brasil",
       "summary": "O Conmetro aprovou regras exigindo que todas as bombas de combustível do país sejam trocadas ou modernizadas até 31 de dezembro de 2031. O objetivo é dificultar fraudes e garantir que o motorista receba a quantidade correta de combustível.",
@@ -14871,6 +14900,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "ca69d0ae0833ea007430ac28",
+      "title": "UFPR traz novo formato de vestibular e fortalece políticas de inclusão em 2026",
+      "summary": "A UFPR registrou novo recorde de inscritos no vestibular, além de fortalecer políticas de inclusão e excelência na pós-graduação, marcando o ensino superior no ano de 2026.",
+      "repertoryTip": "Use como repertório sobre democratização do acesso ao ensino superior, políticas afirmativas e expansão da educação pública no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Vestibular",
+        "Políticas de Inclusão",
+        "Ensino Superior Público",
+        "UFPR"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/em-2026-ufpr-trouxe-novo-formato-de-vestibular-fortalecimento-de-politicas-e-trabalho-focado-na-excelencia/",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "curatedAt": "2026-12-24T03:36:25.942Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "eb73a14e9cfad46e6834b30c",
       "title": "Senadores criticam suspensão de insumos para medicamentos para emagrecer",
       "summary": "Audiência pública da Comissão de Direitos Humanos do Senado debateu a suspensão de importação de insumos para manipulação de medicamentos para emagrecimento, com risco ao tratamento da obesidade.",
@@ -18752,6 +18809,15 @@
   ],
   "syncRuns": [
     {
+      "id": 532,
+      "checkedAt": "2026-12-24T03:36:11.231Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 531,
       "checkedAt": "2026-12-24T03:06:12.532Z",
       "sourcesChecked": 33,
@@ -18921,16 +18987,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 512,
-      "checkedAt": "2026-12-23T17:36:13.286Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T03:06:12.532Z"
+  "updatedAt": "2026-12-24T03:36:11.231Z"
 }
