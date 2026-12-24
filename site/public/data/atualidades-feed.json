@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "c4e206ef1afcf07e1edaf26f",
+      "title": "Plataforma P-79 da Petrobras atinge produção de 180 mil barris por dia no pré-sal",
+      "summary": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal. O topo de produção foi obtido com a entrada em operação do quarto poço produtor, dois meses antes do prazo previsto inicialmente.",
+      "repertoryTip": "Cite como exemplo da importância do pré-sal para a economia brasileira, a soberania nacional sobre recursos naturais e o papel da Petrobras na balança comercial e no desenvolvimento tecnológico do país.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Pré-sal",
+        "Petróleo",
+        "Economia",
+        "Petrobras"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+      "publishedAt": "2026-12-24T20:17:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T20:36:27.120Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8a456ef7c69b52d5279bfc92",
+      "title": "Santarém registra fumaça e baixa qualidade do ar por incêndios florestais",
+      "summary": "A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça, nesta quinta-feira (24), véspera de Natal, em decorrência dos incêndios florestais recorrentes nos últimos meses na região. De acordo com o painel de acompanhamento da qualidade do ar da Universidade Federal do Oeste do Pará (Ufopa), durante a maior parte do dia a cidade manteve o nível roxo na escala de classificação, equivalente a má qualidade do ar.",
+      "repertoryTip": "Use como repertório sobre desastres ambientais, queimadas na Amazônia, impactos na saúde pública e a relação entre mudanças climáticas e degradação de biomas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Queimadas",
+        "Amazônia",
+        "Qualidade do ar",
+        "Saúde pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
+      "publishedAt": "2026-12-24T20:00:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-24T20:36:27.120Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7f8c6bf64f27d1335cb883cf",
       "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
       "summary": "O vendedor ambulante Selmir Cerqueira sente os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país na véspera de Natal. O Rio registrou 41°C e acionou nível de alerta, com o calor sendo descrito como um desastre silencioso.",
@@ -20547,6 +20604,15 @@
   ],
   "syncRuns": [
     {
+      "id": 566,
+      "checkedAt": "2026-12-24T20:36:11.755Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 565,
       "checkedAt": "2026-12-24T20:06:07.708Z",
       "sourcesChecked": 33,
@@ -20716,16 +20782,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 546,
-      "checkedAt": "2026-12-24T10:36:11.526Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-24T20:06:07.708Z"
+  "updatedAt": "2026-12-24T20:36:11.755Z"
 }
