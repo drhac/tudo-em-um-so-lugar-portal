@@ -1,6 +1,148 @@
 {
   "items": [
     {
+      "id": "4f98fccf954be3c301e51c6f",
+      "title": "Homem é preso após vítima de abuso fazer sinal para desconhecida",
+      "summary": "Georgiev controlava a vida da mulher, chegando a dizer a ela quanto xampu deveria usar, segundo relatado em tribunal. A vítima fez um sinal para uma desconhecida, o que levou à prisão do agressor.",
+      "repertoryTip": "Utilize como exemplo de violência doméstica, controle coercitivo e importância de redes de apoio e denúncia em redações sobre direitos das mulheres e segurança pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência Doméstica",
+        "Direitos da Mulher",
+        "Segurança Pública",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm1wwqqre5zwo",
+      "publishedAt": "2026-12-25T19:00:24.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T19:06:29.598Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f214ab061e3832bc8f92d643",
+      "title": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+      "summary": "Trump reconheceu que a legislação 'provavelmente causaria uma guerra comercial em grande escala e coisas piores'. A notícia traz alerta da China sobre possíveis impactos econômicos globais decorrentes da lei dos EUA sobre semicondutores.",
+      "repertoryTip": "Aplique em redações sobre guerra comercial, tecnologia estratégica, disputa EUA-China e o papel dos semicondutores na economia global contemporânea.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra Comercial",
+        "Tecnologia",
+        "Economia Global",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo",
+      "publishedAt": "2026-12-25T18:57:22.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T19:06:29.598Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "25e7833d8a7c812706a189b4",
+      "title": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
+      "summary": "O número de mortos em uma avalanche de lama registrada a sudeste de Lima, associada ao fenômeno climático El Niño, subiu para 73. O deslizamento ocorreu na região de Puno, aos pés dos Andes, deixando veículos esmagados e soterrados em uma rodovia.",
+      "repertoryTip": "Use como repertório sobre vulnerabilidade socioambiental, desastres climáticos e impactos do El Niño em populações de regiões andinas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Desastres Ambientais",
+        "El Niño",
+        "Peru"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru.ghtml",
+      "publishedAt": "2026-12-25T18:50:56.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T19:06:29.598Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5462559288692a7492c0b4c0",
+      "title": "Pelo menos cinco trabalhadores morrem em explosão em mina de carvão na Índia",
+      "summary": "Pelo menos cinco trabalhadores morreram e vários outros podem estar presos após explosão em mina de carvão ilegal no estado de Meghalaya, nordeste da Índia. As vítimas seriam trabalhadores migrantes do estado vizinho de Assam.",
+      "repertoryTip": "Cite em discussões sobre trabalho informal, mineração ilegal, condições de trabalho precárias e migração interna em países em desenvolvimento.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Trabalho Informal",
+        "Mineração Ilegal",
+        "Direitos Humanos",
+        "Índia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/pelo-menos-cinco-trabalhadores-morrem-em-explosao-em-mina-de-carvao-na-india.ghtml",
+      "publishedAt": "2026-12-25T18:35:21.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T19:06:29.598Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1e0c6bb5c91e8b52e30f4eb2",
+      "title": "Japão vai gastar R$ 58 bilhões para bancar militares dos EUA no país",
+      "summary": "O Japão desembolsará valor pelos próximos cinco anos para financiar a presença de 55 mil militares dos EUA. O pacote inclui salários e construção de nova sede para o comando das Forças Armadas dos Estados Unidos no Japão.",
+      "repertoryTip": "Cite como exemplo de aliança militar e dependência estratégica em redações sobre geopolítica, soberania nacional e relações internacionais, especialmente no contexto do Indo-Pacífico.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Forças Armadas dos EUA",
+        "Japão"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/jap%C3%A3o-vai-gastar-r-58-bilh%C3%B5es-para-bancar-militares-dos-eua-no-pa%C3%ADs/a-80296337?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T18:30:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T19:06:29.598Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "19966e3ca7a80c2cf527d19f",
       "title": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
       "summary": "O El Niño afeta o clima no país. No Mato Grosso do Sul, inundações atingem pelo menos 63 dos 79 municípios. Duas mortes foram confirmadas na cidade de Fátima do Sul.",
@@ -21728,6 +21870,15 @@
   ],
   "syncRuns": [
     {
+      "id": 611,
+      "checkedAt": "2026-12-25T19:06:13.117Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 610,
       "checkedAt": "2026-12-25T18:36:15.921Z",
       "sourcesChecked": 33,
@@ -21897,16 +22048,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 591,
-      "checkedAt": "2026-12-25T09:06:08.202Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T18:36:15.921Z"
+  "updatedAt": "2026-12-25T19:06:13.117Z"
 }
