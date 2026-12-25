@@ -1,6 +1,118 @@
 {
   "items": [
     {
+      "id": "311d3b1af8327d3de0f07bb7",
+      "title": "Papa alerta sobre IA e guerras globais no Natal",
+      "summary": "Papa Francisco exortou o mundo a despertar para os riscos da inteligência artificial e para o sofrimento humano na Ucrânia e em Gaza.",
+      "repertoryTip": "Boa referência para discutir ética tecnológica e conflitos internacionais contemporâneos na redação de vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Guerra na Ucrânia",
+        "Conflito em Gaza"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/papa-leao-faz-alerta-de-natal-sobre-ia-e-guerras-globais.ghtml",
+      "publishedAt": "2026-12-25T12:01:53.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T12:36:20.781Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7d8e1515e93320200b626ee1",
+      "title": "Ataque hacker expõe dados de 860 mil na Coreia do Sul",
+      "summary": "Autoridades investigam possível uso de inteligência artificial em invasão de sistema alfandegário. Dados de viajantes podem ter sido comprometidos.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade de dados pessoais e riscos da IA na segurança digital, útil para discutir privacidade e tecnologia na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Segurança Digital",
+        "Inteligência Artificial",
+        "Coreia do Sul"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Tecnologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ataque-hacker-pode-ter-exposto-dados-de-860-mil-na-coreia-do-sul/a-80295665?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T11:58:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T12:36:20.781Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ff93f439b45d9132cbc28d9a",
+      "title": "Ultradireita no poder na Alemanha: sociedade civil se mobiliza",
+      "summary": "Cortes de recursos e pressão política ameaçam organizações sociais e culturais no estado de Saxônia-Anhalt. Igrejas, emissoras independentes e projetos comunitários buscam formas de continuar atuando.",
+      "repertoryTip": "Use para ilustrar tensões políticas e o papel da sociedade civil frente a governos de extrema direita, relevante para geopolítica e direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Ultradireita",
+        "Alemanha",
+        "Sociedade Civil"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ultradireita-no-poder-na-alemanha-sociedade-civil-se-mobiliza/a-80295126?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T11:12:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T12:36:20.781Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "1afa4fe43f08c25f0589e978",
+      "title": "Mulheres compram imóveis com amigas e irmãs no Brasil",
+      "summary": "Diante do custo de adquirir um imóvel e da busca por compromissos de confiança, mulheres têm recorrido a um arranjo não tradicional para construir seu patrimônio.",
+      "repertoryTip": "Cite para abordar desigualdade de gênero, autonomia financeira feminina e novas configurações familiares na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Igualdade de Gênero",
+        "Moradia",
+        "Patrimônio Feminino"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo",
+      "publishedAt": "2026-12-25T10:37:42.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T12:36:20.781Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "70f0adefbf4c266aca1cc9c9",
       "title": "Altas temperaturas no Brasil acendem alerta para insolação e golpe de calor",
       "summary": "Altas temperaturas atingem grande parte do Brasil e acendem alerta para riscos à saúde. O texto orienta sobre como reconhecer sintomas, como agir e quais cuidados ajudam a prevenir problemas relacionados ao calor extremo.",
@@ -21111,6 +21223,15 @@
   ],
   "syncRuns": [
     {
+      "id": 598,
+      "checkedAt": "2026-12-25T12:36:06.159Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 597,
       "checkedAt": "2026-12-25T12:06:10.505Z",
       "sourcesChecked": 33,
@@ -21280,16 +21401,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 578,
-      "checkedAt": "2026-12-25T02:36:08.050Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T12:06:10.505Z"
+  "updatedAt": "2026-12-25T12:36:06.159Z"
 }
