@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "69f03a6ba4c2c816d4cccaeb",
+      "title": "EUA e China avaliam manutenção de frágil trégua em 2027",
+      "summary": "No controle do Congresso, democratas devem pressionar por mais apoio a Taiwan e restrições às exportações de chips. O capital político de Trump diminui, enquanto Xi consolida poder.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica entre potências e disputa tecnológica global em redações sobre soberania, tecnologia e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "EUA",
+        "China",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-e-china-conseguir%C3%A3o-manter-sua-fr%C3%A1gil-tr%C3%A9gua-em-2027/a-80289696?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T22:18:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T22:36:36.731Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "0062334333ffe3c01b0feee0",
+      "title": "Como sobreviver ao calor extremo sem ar-condicionado",
+      "summary": "A mudança climática trouxe ao mundo o desafio de ondas de calor mais intensas e frequentes. Aparelhos de ar-condicionado são caros e consomem muita energia. Mas há alternativas sustentáveis.",
+      "repertoryTip": "Aplique em redações sobre mudanças climáticas, adaptação urbana e justiça ambiental, citando alternativas sustentáveis ao ar-condicionado.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Sustentabilidade",
+        "Energia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-sobreviver-ao-calor-extremo-sem-ar-condicionado/a-62517043?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T22:15:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T22:36:36.731Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f944211a38800aca750e02dd",
+      "title": "Cerco internacional aos óculos inteligentes da Meta",
+      "summary": "Justiça da Holanda proíbe venda de óculos da Meta citando preocupações com violação de privacidade. Alemanha, Reino Unido, Brasil e outros países discutem restrições e regulações.",
+      "repertoryTip": "Use para discutir regulação de big techs, privacidade de dados e soberania digital em redações sobre tecnologia e direitos digitais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Privacidade",
+        "Big Tech",
+        "Regulação",
+        "Direitos Digitais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-cerco-internacional-aos-%C3%B3culos-inteligentes-da-meta/a-80296503?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T22:12:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T22:36:36.731Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "cde3babf1466d8cad0790e4c",
       "title": "Sensação térmica não tem cálculo padronizado e depende de umidade, vento e radiação",
       "summary": "O índice que estima a temperatura sentida não possui cálculo padronizado e leva em conta fatores como umidade, vento e radiação solar.",
@@ -15470,6 +15554,30 @@
       "relevanceScore": 5
     },
     {
+      "id": "5d76238702111972ecdf7616",
+      "title": "UFPR manifesta pesar pelo falecimento da doutoranda Juliana Greco Yamaoka",
+      "summary": "A Universidade Federal do Paraná (UFPR) manifesta profundo pesar pelo falecimento de Juliana Greco Yamaoka, doutoranda do Programa.",
+      "repertoryTip": "Cite como exemplo da importância da pesquisa científica e da formação de recursos humanos nas universidades públicas brasileiras.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Pesquisa Científica",
+        "Pós-Graduação",
+        "Universidade Pública"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/ufpr-manifesta-pesar-pelo-falecimento-da-doutoranda-juliana-greco-yamaoka/",
+      "publishedAt": "2026-12-20T17:20:33.000Z",
+      "publishedDate": "2026-12-20",
+      "curatedAt": "2026-12-25T22:36:36.731Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "0824012eca4a00569f7e2866",
       "title": "Hezbollah reúne 200 mil em desafio ao governo do Líbano",
       "summary": "O grupo islamista libanês Hezbollah reuniu multidões em protesto contra iniciativas do governo para desarmá-lo; um tiroteio após a manifestação deixou dois mortos.",
@@ -22099,6 +22207,15 @@
   ],
   "syncRuns": [
     {
+      "id": 618,
+      "checkedAt": "2026-12-25T22:36:18.554Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 617,
       "checkedAt": "2026-12-25T22:06:32.504Z",
       "sourcesChecked": 33,
@@ -22268,16 +22385,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 598,
-      "checkedAt": "2026-12-25T12:36:06.159Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T22:06:32.504Z"
+  "updatedAt": "2026-12-25T22:36:18.554Z"
 }
