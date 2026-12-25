@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "61e51d83080c9d7b0981db12",
+      "title": "Lula celebra fim da escala 6x1 e das bets em pronunciamento de Natal",
+      "summary": "O presidente Luiz Inácio Lula da Silva fez balanço de seu mandato em rede nacional de rádio e televisão no Natal, destacando que o país enfrentou crises internacionais, guerras e tarifaços, mas conseguiu se manter de pé. Ele apresentou desafios e prioridades para os próximos anos.",
+      "repertoryTip": "Cite como exemplo de política de trabalho e regulação econômica na redação, conectando à valorização do trabalhador e ao combate às apostas online como questão de saúde pública e finanças familiares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Política Econômica",
+        "Apostas Online"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Economia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+      "publishedAt": "2026-12-25T00:25:00.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-25T00:36:21.380Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d2b23700ad0317bf46622d3e",
+      "title": "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
+      "summary": "Começou a valer o cessar-fogo de Natal entre Rússia e Ucrânia, após os dois governos registrarem violações consideradas incidentes isolados. Horas antes, a Rússia lançou mais de duzentos drones e mísseis contra a Ucrânia, com pelo menos vinte mortos e dezenas de feridos.",
+      "repertoryTip": "Use como repertório de geopolítica e conflitos internacionais, discutindo a fragilidade de acordos de paz e o impacto humanitário de guerras contemporâneas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Geopolítica",
+        "Conflitos Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/russia-e-ucrania-iniciam-tregua-de-natal-apos-onda-de-ataques.ghtml",
+      "publishedAt": "2026-12-25T00:23:59.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-25T00:36:21.380Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a1b87ecfa236e4f882f18012",
       "title": "Papa reza para que a \"paz do Natal\" se espalhe pelo mundo",
       "summary": "O papa fez apelo pela paz na Missa do Galo, enquanto vigora cessar-fogo na Ucrânia e cristãos nos territórios palestinos conseguem celebrar Natal após anos de guerra.",
@@ -20914,6 +20970,15 @@
   ],
   "syncRuns": [
     {
+      "id": 574,
+      "checkedAt": "2026-12-25T00:36:08.557Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 573,
       "checkedAt": "2026-12-25T00:06:05.536Z",
       "sourcesChecked": 33,
@@ -21083,16 +21148,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 554,
-      "checkedAt": "2026-12-24T14:36:04.904Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T00:06:05.536Z"
+  "updatedAt": "2026-12-25T00:36:08.557Z"
 }
