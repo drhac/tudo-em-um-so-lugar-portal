@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "84722fcc6c2e8731196765be",
+      "title": "China pede que EUA cessem ameaças de uso da força contra Cuba",
+      "summary": "A China afirmou que Washington deveria cessar todas as ameaças de uso da força contra Cuba, após declarações do presidente dos EUA, Donald Trump, sobre possíveis operações militares. O governo chinês também pediu o fim imediato de bloqueios e sanções contra a ilha.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas contemporâneas e disputas de influência entre potências globais, abordando soberania nacional e relações internacionais na Redação ENEM ou em questões de Geografia e História.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml",
+      "publishedAt": "2026-12-25T07:42:28.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T08:06:20.924Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a1869ac1c7e6d8932282fc21",
       "title": "Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
       "summary": "O Serviço Alfandegário da Coreia do Sul detectou acesso anormal em seu sistema online de declaração alfandegária, suspeitando uso de inteligência artificial por hackers. Cerca de 860 mil pessoas tiveram dados pessoais potencialmente expostos.",
@@ -21026,6 +21054,15 @@
   ],
   "syncRuns": [
     {
+      "id": 589,
+      "checkedAt": "2026-12-25T08:06:10.962Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 588,
       "checkedAt": "2026-12-25T07:36:15.812Z",
       "sourcesChecked": 32,
@@ -21195,16 +21232,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 569,
-      "checkedAt": "2026-12-24T22:06:07.244Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T07:36:15.812Z"
+  "updatedAt": "2026-12-25T08:06:10.962Z"
 }
