@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "bc67a9d8fd9d380ff7a5e0c0",
+      "title": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
+      "summary": "O Rio de Janeiro entrou pela primeira vez no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura. Análise do WRI Brasil em mais de 60 cidades mostra que áreas que poderiam receber plantio estão subaproveitadas, principalmente ao longo das ruas.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de adaptação urbana às mudanças climáticas e desigualdade socioespacial na Redação ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Arborização Urbana",
+        "Calor Extremo",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
+      "publishedAt": "2026-12-25T19:31:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T19:36:16.744Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4f98fccf954be3c301e51c6f",
       "title": "Homem é preso após vítima de abuso fazer sinal para desconhecida",
       "summary": "Georgiev controlava a vida da mulher, chegando a dizer a ela quanto xampu deveria usar, segundo relatado em tribunal. A vítima fez um sinal para uma desconhecida, o que levou à prisão do agressor.",
@@ -21870,6 +21899,15 @@
   ],
   "syncRuns": [
     {
+      "id": 612,
+      "checkedAt": "2026-12-25T19:36:07.009Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 611,
       "checkedAt": "2026-12-25T19:06:13.117Z",
       "sourcesChecked": 33,
@@ -22039,16 +22077,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 592,
-      "checkedAt": "2026-12-25T09:36:15.722Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T19:06:13.117Z"
+  "updatedAt": "2026-12-25T19:36:07.009Z"
 }
