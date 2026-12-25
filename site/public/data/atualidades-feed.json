@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "70f0adefbf4c266aca1cc9c9",
+      "title": "Altas temperaturas no Brasil acendem alerta para insolação e golpe de calor",
+      "summary": "Altas temperaturas atingem grande parte do Brasil e acendem alerta para riscos à saúde. O texto orienta sobre como reconhecer sintomas, como agir e quais cuidados ajudam a prevenir problemas relacionados ao calor extremo.",
+      "repertoryTip": "Cite como exemplo de impacto das mudanças climáticas na saúde pública e da necessidade de políticas de prevenção e conscientização da população durante ondas de calor.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Prevenção"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-que-fazer-em-caso-de-insola%C3%A7%C3%A3o-e-golpe-de-calor/a-66868084?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T09:42:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T10:06:29.913Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "053e1b4116703c0c93eab741",
+      "title": "Destino incerto de galos resgatados de rinhas no Brasil levanta debate sobre bem-estar animal",
+      "summary": "Aves apreendidas em operações pelo país nem sempre têm local adequado para serem encaminhadas. Desde 2020, o abate desses animais é proibido no Brasil, criando desafios para o destino dos resgatados.",
+      "repertoryTip": "Use para discutir legislação ambiental, proteção animal e a eficácia da aplicação de leis de proteção à fauna no contexto de práticas culturais controversas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Bem-Estar Animal",
+        "Legislação Ambiental",
+        "Fauna Brasileira"
+      ],
+      "subjects": [
+        "Biologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-destino-incerto-dos-galos-resgatados-em-rinhas-no-brasil/a-80288277?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T09:04:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T10:06:29.913Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "84722fcc6c2e8731196765be",
       "title": "China pede que EUA cessem ameaças de uso da força contra Cuba",
       "summary": "A China afirmou que Washington deveria cessar todas as ameaças de uso da força contra Cuba, após declarações do presidente dos EUA, Donald Trump, sobre possíveis operações militares. O governo chinês também pediu o fim imediato de bloqueios e sanções contra a ilha.",
@@ -21054,6 +21111,15 @@
   ],
   "syncRuns": [
     {
+      "id": 593,
+      "checkedAt": "2026-12-25T10:06:14.856Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 592,
       "checkedAt": "2026-12-25T09:36:15.722Z",
       "sourcesChecked": 32,
@@ -21223,16 +21289,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 573,
-      "checkedAt": "2026-12-25T00:06:05.536Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T09:36:15.722Z"
+  "updatedAt": "2026-12-25T10:06:14.856Z"
 }
