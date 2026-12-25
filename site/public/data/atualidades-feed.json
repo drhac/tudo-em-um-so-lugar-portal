@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "46fd1db1bd343333875fef8b",
+      "title": "Pesquisadora defende que brincar com crianças é o melhor presente de Natal",
+      "summary": "Pesquisa aponta que crianças em férias frequentemente ficam sozinhas ou ansiosas diante de telas, quando desejariam tempo de brincadeira com a família. A especialista afirma que brincar é algo sério e o melhor presente é o tempo disponibilizado pelos familiares para estar com a criança.",
+      "repertoryTip": "Cite como exemplo da importância do brincar para o desenvolvimento infantil e da convivência familiar na infância, abordando direitos da criança e sociologia da família.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Infância",
+        "Brincadeira",
+        "Família",
+        "Direitos da Criança"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Psicologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora",
+      "publishedAt": "2026-12-25T14:01:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T14:06:38.376Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "73dbb73f11b202624bf160f0",
+      "title": "A ligação histórica entre o El Niño e o Natal",
+      "summary": "Pescadores peruanos observaram mudanças climáticas no fim do ano e as relacionaram ao nascimento de Jesus, originando a associação entre o fenômeno El Niño e o período natalino.",
+      "repertoryTip": "Use como exemplo de interação entre fenômenos naturais e cultura humana, conectando geografia, história e percepção social do clima em diferentes sociedades.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "ambiental"
+      ],
+      "topics": [
+        "El Niño",
+        "Clima",
+        "Peru",
+        "Relações entre natureza e cultura"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cw8r78y4z331o",
+      "publishedAt": "2026-12-25T13:52:31.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T14:06:38.376Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "311d3b1af8327d3de0f07bb7",
       "title": "Papa alerta sobre IA e guerras globais no Natal",
       "summary": "Papa Francisco exortou o mundo a despertar para os riscos da inteligência artificial e para o sofrimento humano na Ucrânia e em Gaza.",
@@ -110,6 +167,35 @@
       "publishedAt": "2026-12-25T10:37:42.000Z",
       "publishedDate": "2026-12-25",
       "curatedAt": "2026-12-25T12:36:20.781Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e051d61b0ef98d2ee5df959a",
+      "title": "Galos de rinha resgatados passam por reabilitação após maus-tratos",
+      "summary": "Galos resgatados de rinhas em Formiga (MG) eram confinados, tratados com hormônios e treinados para brigar. Após o resgate, eles reaprendem a conviver em ambiente adequado, revelando práticas de maus-tratos animais.",
+      "repertoryTip": "Aborde como repertório sobre maus-tratos animais, falta de regulamentação efetiva e a relação entre tradição cultural e direitos dos animais em redações e questões de sociologia/biologia.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Maus-tratos animais",
+        "Rinha de galos",
+        "Bem-estar animal",
+        "Legislação ambiental"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml",
+      "publishedAt": "2026-12-25T10:35:57.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T14:06:38.376Z",
       "relevanceScore": 4
     },
     {
@@ -21223,6 +21309,15 @@
   ],
   "syncRuns": [
     {
+      "id": 601,
+      "checkedAt": "2026-12-25T14:06:23.620Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 600,
       "checkedAt": "2026-12-25T13:36:09.880Z",
       "sourcesChecked": 33,
@@ -21392,16 +21487,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 581,
-      "checkedAt": "2026-12-25T04:06:12.464Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T13:36:09.880Z"
+  "updatedAt": "2026-12-25T14:06:23.620Z"
 }
