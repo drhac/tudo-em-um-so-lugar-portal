@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "cde3babf1466d8cad0790e4c",
+      "title": "Sensação térmica não tem cálculo padronizado e depende de umidade, vento e radiação",
+      "summary": "O índice que estima a temperatura sentida não possui cálculo padronizado e leva em conta fatores como umidade, vento e radiação solar.",
+      "repertoryTip": "Aplique em discussões sobre clima, meteorologia e percepção ambiental, diferenciando temperatura medida do conforto térmico urbano e rural.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Sensação Térmica",
+        "Clima",
+        "Meteorologia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-%C3%A9-calculada-a-sensa%C3%A7%C3%A3o-t%C3%A9rmica/a-67411899?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T20:49:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T21:06:30.793Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4badab3848c57290955d3380",
+      "title": "Ilhas de calor urbanas podem elevar temperaturas das cidades em até 15 °C",
+      "summary": "O fenômeno das ilhas de calor urbanas pode elevar as temperaturas das cidades de 10 a 15 °C, expondo moradores a riscos associados ao calor extremo.",
+      "repertoryTip": "Use como repertório sobre urbanização, mudanças climáticas e desigualdade socioambiental, mostrando como o espaço urbano intensifica impactos ambientais sobre populações vulneráveis.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Ilhas de Calor",
+        "Urbanização",
+        "Mudanças Climáticas",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-que-s%C3%A3o-ilhas-de-calor-urbanas/a-74059298?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T20:47:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T21:06:30.793Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e7044c430eee959af7511430",
       "title": "Exposição no Rio traz história de quilombos do Pará e do Maranhão",
       "summary": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão apresenta vídeos, fotos, textos e objetos que contam a história cultural ancestral de comunidades quilombolas. A mostra está na Galeria Mestre Vitalino, do Museu do Folclore Edson Cordeiro, no Catete, Rio de Janeiro.",
@@ -28,6 +84,35 @@
       "publishedDate": "2026-12-25",
       "curatedAt": "2026-12-25T20:36:23.184Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "e01985b12b6babd31bc1b79b",
+      "title": "Rússia investe em campanhas contra o aborto diante da queda populacional",
+      "summary": "Com população em queda constante e taxa de natalidade no nível mais baixo dos últimos dois séculos, o governo de Vladimir Putin direciona milhões de rublos para campanhas que desestimulam o aborto.",
+      "repertoryTip": "Cite como exemplo de políticas públicas demográficas e intervencionismo estatal na reprodução, conectando à crise de natalidade e ao controle social sobre o corpo da mulher.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Política Populacional",
+        "Rússia",
+        "Direitos Reprodutivos",
+        "Natalidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/com-popula%C3%A7%C3%A3o-em-queda-r%C3%BAssia-investe-contra-aborto/a-80296472?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T20:22:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T21:06:30.793Z",
+      "relevanceScore": 5
     },
     {
       "id": "193fa2d5309e9e0f23053a14",
@@ -284,6 +369,34 @@
       "publishedDate": "2026-12-25",
       "curatedAt": "2026-12-25T18:36:28.168Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "e8b6701e588e2cf10e3d2627",
+      "title": "Tempestades de inverno prejudicam viagens nos EUA durante as festas de fim de ano",
+      "summary": "Tempestades provocaram centenas de atrasos e cancelamentos de voos e prejudicaram os planos de viagem de milhares de pessoas durante as festas de fim de ano nos Estados Unidos.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e seus impactos na mobilidade, economia e logística global, ilustrando vulnerabilidades de infraestrutura frente a desastres climáticos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Eventos Climáticos Extremos",
+        "Estados Unidos",
+        "Mobilidade Urbana",
+        "Infraestrutura"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/tempestades-eua.ghtml",
+      "publishedAt": "2026-12-25T17:46:19.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T21:06:30.793Z",
+      "relevanceScore": 4
     },
     {
       "id": "1fdde4c73414e20467a1b46d",
@@ -21986,6 +22099,15 @@
   ],
   "syncRuns": [
     {
+      "id": 615,
+      "checkedAt": "2026-12-25T21:06:13.436Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 614,
       "checkedAt": "2026-12-25T20:36:11.096Z",
       "sourcesChecked": 33,
@@ -22155,16 +22277,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 595,
-      "checkedAt": "2026-12-25T11:06:08.496Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T20:36:11.096Z"
+  "updatedAt": "2026-12-25T21:06:13.436Z"
 }
