@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "c09916330ef5352c884ceab6",
+      "title": "Tumulto na Nigéria mata 19 após boato sobre distribuição de comida",
+      "summary": "Pelo menos 19 pessoas morreram e 12 ficaram feridas em Calabar, sul da Nigéria, durante tumulto causado por informações falsas sobre distribuição de arroz no Natal. A polícia do estado de Cross River confirmou as vítimas, incluindo 15 mulheres e quatro homens.",
+      "repertoryTip": "Cite como exemplo de desinformação com consequências reais e vulnerabilidade social em contextos de pobreza e insegurança alimentar, útil para redações sobre fake news e desigualdade global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desinformação",
+        "Insegurança Alimentar",
+        "Nigéria"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
+      "publishedAt": "2026-12-25T15:26:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T15:36:29.105Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "532ffd0095a3d22a0de5880a",
+      "title": "Nova variante da Covid-19 se espalha por todas as regiões do Brasil",
+      "summary": "Levantamento da Fiocruz com dados da plataforma Gisaid até 20 de dezembro mostrou que a linhagem PJ.2.1 do Sars-CoV-2 já está presente em todas as regiões do país, incluindo 17 unidades da federação. A variante chegou ao Brasil no final de agosto.",
+      "repertoryTip": "Use como repertório sobre vigilância epidemiológica, papel da Fiocruz e desafios do SUS no monitoramento de variantes virais em saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Covid-19",
+        "Fiocruz",
+        "SUS",
+        "Variantes Virais"
+      ],
+      "subjects": [
+        "Biologia",
+        "Saúde",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+      "publishedAt": "2026-12-25T15:18:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T15:36:29.105Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5a46d76e6cd7b7150f4330b9",
       "title": "GDF cria estatal para administrar reestruturação do BRB",
       "summary": "A governadora do Distrito Federal sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal enfrenta crise causada por operações fraudulentas do Banco Master, descobertas na Operação Compliance Zero da Polícia Federal. A empresa administrará e liquidará obrigações relacionadas aos depósitos judiciais.",
@@ -141,6 +196,33 @@
       "publishedDate": "2026-12-25",
       "curatedAt": "2026-12-25T14:06:38.376Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "7846273caef9e2dae4c1cea4",
+      "title": "Regras para trocar e devolver compras de Natal em lojas",
+      "summary": "O Código de Defesa do Consumidor (CDC) estabelece regras para troca e devolução de produtos, variando conforme o motivo da devolução e o local da compra. O consumidor deve guardar nota fiscal, recibos, termos de garantia e manter etiqueta do produto intacta.",
+      "repertoryTip": "Cite como exemplo de legislação de proteção ao consumidor e direitos cidadãos, relevante para redações sobre consumo, mercado e legislação brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Código de Defesa do Consumidor",
+        "Direitos do Consumidor",
+        "Legislação Brasileira"
+      ],
+      "subjects": [
+        "Direito",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+      "publishedAt": "2026-12-25T13:19:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T15:36:29.105Z",
+      "relevanceScore": 3
     },
     {
       "id": "311d3b1af8327d3de0f07bb7",
@@ -21422,6 +21504,15 @@
   ],
   "syncRuns": [
     {
+      "id": 604,
+      "checkedAt": "2026-12-25T15:36:12.768Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 603,
       "checkedAt": "2026-12-25T15:06:08.412Z",
       "sourcesChecked": 33,
@@ -21591,16 +21682,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 584,
-      "checkedAt": "2026-12-25T05:36:21.896Z",
-      "sourcesChecked": 27,
-      "candidatesFound": 17,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T15:06:08.412Z"
+  "updatedAt": "2026-12-25T15:36:12.768Z"
 }
