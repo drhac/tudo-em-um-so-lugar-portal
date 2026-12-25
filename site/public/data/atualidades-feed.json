@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "5a46d76e6cd7b7150f4330b9",
+      "title": "GDF cria estatal para administrar reestruturação do BRB",
+      "summary": "A governadora do Distrito Federal sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal enfrenta crise causada por operações fraudulentas do Banco Master, descobertas na Operação Compliance Zero da Polícia Federal. A empresa administrará e liquidará obrigações relacionadas aos depósitos judiciais.",
+      "repertoryTip": "Cite como exemplo de intervenção estatal em crise financeira pública e papel dos bancos estatais na economia regional, conectando a temas de regulação econômica e responsabilidade fiscal na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Banco de Brasília",
+        "Crise Financeira",
+        "Política Pública",
+        "Operação Compliance Zero"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+      "publishedAt": "2026-12-25T15:01:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T15:06:25.185Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "16b9f71ee5789aa179142b09",
+      "title": "Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal",
+      "summary": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante tumulto na cidade de Calabar, sul da Nigéria. A multidão se reuniu após divulgação de informações falsas sobre distribuição de arroz no Natal. A polícia do estado de Cross River investiga o caso.",
+      "repertoryTip": "Cite para discutir desigualdade social, insegurança alimentar e os perigos da desinformação em contextos de pobreza, conectando a temas de cidadania e políticas sociais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Desigualdade Social",
+        "Desinformação",
+        "Insegurança Alimentar",
+        "África"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/tumulto-mortes-nigeria.ghtml",
+      "publishedAt": "2026-12-25T14:52:52.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T15:06:25.185Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "eb75ad1a740ffa8c86a30c1b",
+      "title": "Papa alerta para a 'escuridão' do mundo em bênção de Natal",
+      "summary": "Da sacada da Basílica de São Pedro, Leão 14 denuncia sofrimento causado pelas guerras na Ucrânia, em Gaza e no Sudão durante tradicional bênção 'Urbi et Orbi'. O pontífice faz apelo pela paz em conflitos internacionais em curso.",
+      "repertoryTip": "Use como repertório sobre geopolítica contemporânea, conflitos armados e o papel de líderes religiosos na mediação internacional e defesa dos direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerras Internacionais",
+        "Direitos Humanos",
+        "Geopolítica",
+        "Religião"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/papa-alerta-para-a-escurid%C3%A3o-do-mundo-em-b%C3%AAn%C3%A7%C3%A3o-de-natal/a-80295981?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T14:06:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T15:06:25.185Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "46fd1db1bd343333875fef8b",
       "title": "Pesquisadora defende que brincar com crianças é o melhor presente de Natal",
       "summary": "Pesquisa aponta que crianças em férias frequentemente ficam sozinhas ou ansiosas diante de telas, quando desejariam tempo de brincadeira com a família. A especialista afirma que brincar é algo sério e o melhor presente é o tempo disponibilizado pelos familiares para estar com a criança.",
@@ -844,6 +929,34 @@
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T18:36:35.625Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "e2357a66866e36321060882a",
+      "title": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
+      "summary": "Batalha judicial de divórcio envolvendo o presidente do conglomerado SK Group chegou ao fim após rejeição de recurso pela Suprema Corte da Coreia do Sul. Chey Tae-won deverá pagar 944 bilhões de wons coreanos (US$ 706 milhões) à ex-esposa em um dos casos mais caros do país.",
+      "repertoryTip": "Use para abordar concentração de renda, poder das grandes corporações (chaebols) e desigualdade de gênero na divisão de bens, conectando a temas econômicos e sociais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desigualdade de Renda",
+        "Coreia do Sul",
+        "Direito de Família",
+        "Grandes Corporações"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
+      "publishedAt": "2026-12-24T18:12:14.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-25T15:06:25.185Z",
+      "relevanceScore": 3
     },
     {
       "id": "2bdeaaccf74224a3573add4f",
@@ -21309,6 +21422,15 @@
   ],
   "syncRuns": [
     {
+      "id": 603,
+      "checkedAt": "2026-12-25T15:06:08.412Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 602,
       "checkedAt": "2026-12-25T14:36:05.443Z",
       "sourcesChecked": 33,
@@ -21478,16 +21600,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 583,
-      "checkedAt": "2026-12-25T05:06:09.193Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T14:36:05.443Z"
+  "updatedAt": "2026-12-25T15:06:08.412Z"
 }
