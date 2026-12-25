@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "7f5dbc19c022e7114a5e3324",
+      "title": "Finlândia abate objeto voador que provavelmente era míssil russo",
+      "summary": "O governo finlandês informou que um objeto que invadiu seu espaço aéreo vindo da Rússia era muito provavelmente um míssil de cruzeiro Kh-101 com ogiva explosiva. A derrubada ocorreu a quilômetros de um depósito de munições.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas na Europa e riscos à segurança nacional em conflitos internacionais, útil para redações sobre soberania e guerra.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Segurança Internacional",
+        "Conflito Rússia-Ucrânia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/finl%C3%A2ndia-objeto-voador-abatido-era-provavelmente-m%C3%ADssil-russo/a-80296205?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T15:32:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T16:36:23.978Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c09916330ef5352c884ceab6",
       "title": "Tumulto na Nigéria mata 19 após boato sobre distribuição de comida",
       "summary": "Pelo menos 19 pessoas morreram e 12 ficaram feridas em Calabar, sul da Nigéria, durante tumulto causado por informações falsas sobre distribuição de arroz no Natal. A polícia do estado de Cross River confirmou as vítimas, incluindo 15 mulheres e quatro homens.",
@@ -21504,6 +21531,15 @@
   ],
   "syncRuns": [
     {
+      "id": 606,
+      "checkedAt": "2026-12-25T16:36:14.736Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 605,
       "checkedAt": "2026-12-25T16:06:10.358Z",
       "sourcesChecked": 33,
@@ -21673,16 +21709,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 586,
-      "checkedAt": "2026-12-25T06:36:11.571Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T16:06:10.358Z"
+  "updatedAt": "2026-12-25T16:36:14.736Z"
 }
