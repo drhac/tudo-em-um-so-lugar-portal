@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "1fdde4c73414e20467a1b46d",
+      "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+      "summary": "O Boletim InfoGripe da Fiocruz indica que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam crescendo no Brasil. Seis estados apresentam incidência em nível de alerta, risco ou alto risco, com tendência de crescimento a longo prazo.",
+      "repertoryTip": "Cite como exemplo de desafios do SUS e vigilância epidemiológica em redações sobre saúde pública, prevenção de doenças respiratórias e gestão de crises sanitárias no Brasil.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Epidemiologia",
+        "SUS",
+        "Doenças Respiratórias"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+      "publishedAt": "2026-12-25T17:44:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T18:06:29.188Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "21a29a341a2e5d6e4b1a15e0",
+      "title": "Ucrânia e Rússia denunciam violações antes do fim da trégua de Natal",
+      "summary": "Ucrânia e Rússia relatam violações antes do término da primeira trégua do período de festas. O Kremlin rejeitou a prorrogação da pausa nos combates.",
+      "repertoryTip": "Use como repertório sobre conflitos armados contemporâneos, geopolítica internacional e dificuldades de negociações de paz em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra na Ucrânia",
+        "Relações Internacionais",
+        "Conflito Rússia-Ucrânia",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ucr%C3%A2nia-e-r%C3%BAssia-denunciam-viola%C3%A7%C3%B5es-antes-do-fim-da-tr%C3%A9gua-de-natal/a-80296296?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T17:33:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T18:06:29.188Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9ce1c9ddca383c9ca38c1be5",
       "title": "Primeira Casa da Mulher Brasileira de Fronteira é inaugurada em Foz do Iguaçu",
       "summary": "O Brasil inaugurou a primeira Casa da Mulher Brasileira (CMB) de Fronteira, localizada em Foz do Iguaçu, Paraná. A unidade reúne acolhimento, atendimento psicossocial, alojamento de passagem, promoção da autonomia econômica, Delegacia Especializada de Atendimento à Mulher e Patrulha Maria da Penha.",
@@ -251,6 +307,34 @@
       "publishedAt": "2026-12-25T14:06:00.000Z",
       "publishedDate": "2026-12-25",
       "curatedAt": "2026-12-25T15:06:25.185Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0de633269512e66188044b17",
+      "title": "Em bênção de Natal, papa reza pelo fim da 'escuridão da humanidade'",
+      "summary": "O papa Leão 14, da sacada da Basílica de São Pedro, denunciou o sofrimento causado por guerras na Ucrânia, Gaza e Sudão durante a bênção 'Urbi et Orbi' de Natal.",
+      "repertoryTip": "Cite como exemplo de atuação de líderes religiosos em pautas de paz global e direitos humanos em redações sobre conflitos internacionais e solidariedade.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Conflitos Armados",
+        "Direitos Humanos",
+        "Paz Global",
+        "Religião e Sociedade"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/em-b%C3%AAn%C3%A7%C3%A3o-de-natal-papa-reza-pelo-fim-da-escurid%C3%A3o-da-humanidade/a-80295981?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T14:06:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T18:06:29.188Z",
       "relevanceScore": 4
     },
     {
@@ -21617,6 +21701,15 @@
   ],
   "syncRuns": [
     {
+      "id": 609,
+      "checkedAt": "2026-12-25T18:06:11.412Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 608,
       "checkedAt": "2026-12-25T17:36:10.991Z",
       "sourcesChecked": 33,
@@ -21786,16 +21879,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 589,
-      "checkedAt": "2026-12-25T08:06:10.962Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T17:36:10.991Z"
+  "updatedAt": "2026-12-25T18:06:11.412Z"
 }
