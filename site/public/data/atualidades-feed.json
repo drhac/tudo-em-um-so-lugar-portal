@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "9ce1c9ddca383c9ca38c1be5",
+      "title": "Primeira Casa da Mulher Brasileira de Fronteira é inaugurada em Foz do Iguaçu",
+      "summary": "O Brasil inaugurou a primeira Casa da Mulher Brasileira (CMB) de Fronteira, localizada em Foz do Iguaçu, Paraná. A unidade reúne acolhimento, atendimento psicossocial, alojamento de passagem, promoção da autonomia econômica, Delegacia Especializada de Atendimento à Mulher e Patrulha Maria da Penha.",
+      "repertoryTip": "Cite como exemplo de política pública de enfrentamento à violência de gênero e proteção de mulheres em regiões de fronteira, integrando segurança, saúde e autonomia econômica.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Violência contra a mulher",
+        "Políticas públicas",
+        "Fronteira",
+        "Direitos humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira",
+      "publishedAt": "2026-12-25T17:25:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T17:36:25.707Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8b2a782589f8dc8a9e65affd",
+      "title": "Rei Charles III alerta que IA não deve ofuscar qualidades humanas",
+      "summary": "Em mensagem de Natal, o rei Charles III fez apelo para que avanços tecnológicos, especialmente a inteligência artificial, não ofusquem a humanidade das pessoas, mencionando as mudanças e preocupações geradas pela IA.",
+      "repertoryTip": "Aplique em redação sobre tecnologia e sociedade, discutindo ética da inteligência artificial, impacto das novas tecnologias na condição humana e necessidade de regulação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Tecnologia e sociedade",
+        "Ética tecnológica"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml",
+      "publishedAt": "2026-12-25T17:15:24.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T17:36:25.707Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d3dfe889ad56a3fd2b08d6ac",
+      "title": "Ataques de colonos na Cisjordânia atingem maior nível em 20 anos",
+      "summary": "Dados da ONU indicam que o território ocupado por Israel registrou milhares de ataques de colonos contra palestinos em 2026, com aumento de 62% dos casos em relação ao ano anterior, o maior nível em duas décadas.",
+      "repertoryTip": "Use como repertório de geopolítica do Oriente Médio, abordando ocupação territorial, violações de direitos humanos e tensões internacionais no contexto do conflito israelense-palestino.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Direitos humanos",
+        "Geopolítica",
+        "ONU"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ataques-de-colonos-na-cisjord%C3%A2nia-atingem-maior-n%C3%ADvel-em-20-anos/a-80296222?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-25T16:58:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T17:36:25.707Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7f5dbc19c022e7114a5e3324",
       "title": "Finlândia abate objeto voador que provavelmente era míssil russo",
       "summary": "O governo finlandês informou que um objeto que invadiu seu espaço aéreo vindo da Rússia era muito provavelmente um míssil de cruzeiro Kh-101 com ogiva explosiva. A derrubada ocorreu a quilômetros de um depósito de munições.",
@@ -21531,6 +21617,15 @@
   ],
   "syncRuns": [
     {
+      "id": 608,
+      "checkedAt": "2026-12-25T17:36:10.991Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 607,
       "checkedAt": "2026-12-25T17:06:14.170Z",
       "sourcesChecked": 32,
@@ -21700,16 +21795,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 588,
-      "checkedAt": "2026-12-25T07:36:15.812Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T17:06:14.170Z"
+  "updatedAt": "2026-12-25T17:36:10.991Z"
 }
