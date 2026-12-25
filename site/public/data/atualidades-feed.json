@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "e7044c430eee959af7511430",
+      "title": "Exposição no Rio traz história de quilombos do Pará e do Maranhão",
+      "summary": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão apresenta vídeos, fotos, textos e objetos que contam a história cultural ancestral de comunidades quilombolas. A mostra está na Galeria Mestre Vitalino, do Museu do Folclore Edson Cordeiro, no Catete, Rio de Janeiro.",
+      "repertoryTip": "Cite como exemplo de resistência cultural afro-brasileira e preservação da memória quilombola em redações sobre racismo estrutural, patrimônio imaterial e direitos de comunidades tradicionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Quilombos",
+        "Cultura Afro-brasileira",
+        "Patrimônio Cultural",
+        "Resistência"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
+      "publishedAt": "2026-12-25T20:24:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T20:36:23.184Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "193fa2d5309e9e0f23053a14",
+      "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "summary": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) será automático e gratuito a partir de 1º de janeiro de 2027. A medida beneficiará cerca de 4 milhões de contribuintes, segundo a Procuradoria-Geral da Fazenda Nacional (PGFN).",
+      "repertoryTip": "Use como dado concreto sobre formalização do trabalho, empreendedorismo popular e políticas de inclusão econômica em redações sobre desigualdade social e economia informal.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "MEI",
+        "Empreendedorismo",
+        "Economia Informal",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+      "publishedAt": "2026-12-25T20:05:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T20:36:23.184Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "bc67a9d8fd9d380ff7a5e0c0",
       "title": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
       "summary": "O Rio de Janeiro entrou pela primeira vez no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura. Análise do WRI Brasil em mais de 60 cidades mostra que áreas que poderiam receber plantio estão subaproveitadas, principalmente ao longo das ruas.",
@@ -28,6 +86,35 @@
       "publishedDate": "2026-12-25",
       "curatedAt": "2026-12-25T19:36:16.744Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "a037c0f89f684a93495ccd4f",
+      "title": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+      "summary": "O Banco do Brasil passou a oferecer o eSIM Correios Celular no Shopping BB, marketplace integrado ao aplicativo da instituição. A novidade permite contratar linhas móveis pré-pagas diretamente pelo App BB, sem necessidade de chip físico, utilizando a mesma estrutura dos gift cards.",
+      "repertoryTip": "Cite como exemplo de inclusão digital, transformação tecnológica nos serviços públicos e democratização do acesso à conectividade em redações sobre tecnologia e sociedade.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Inclusão Digital",
+        "Tecnologia",
+        "Serviços Públicos",
+        "Conectividade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
+      "publishedAt": "2026-12-25T19:02:00.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-25T20:36:23.184Z",
+      "relevanceScore": 3
     },
     {
       "id": "4f98fccf954be3c301e51c6f",
@@ -21899,6 +21986,15 @@
   ],
   "syncRuns": [
     {
+      "id": 614,
+      "checkedAt": "2026-12-25T20:36:11.096Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 613,
       "checkedAt": "2026-12-25T20:06:11.263Z",
       "sourcesChecked": 33,
@@ -22068,16 +22164,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 594,
-      "checkedAt": "2026-12-25T10:36:24.514Z",
-      "sourcesChecked": 31,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-25T20:06:11.263Z"
+  "updatedAt": "2026-12-25T20:36:11.096Z"
 }
