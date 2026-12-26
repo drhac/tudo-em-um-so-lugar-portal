@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "77bca55d5808ddddd9f78b1d",
+      "title": "Surto de ebola ultrapassa 7 mil mortos na República Democrática do Congo",
+      "summary": "O Ministério da Saúde do Congo confirmou mais de 7 mil mortes e 13.946 casos de ebola no surto atual. A tragédia ocorre na província de Kivu do Norte, com profissionais de saúde realizando enterros de vítimas do vírus.",
+      "repertoryTip": "Cite como exemplo de crise de saúde pública global e desigualdade no acesso a sistemas de saúde, vinculando ao direito à vida e à responsabilidade internacional em emergências sanitárias.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Ebola",
+        "Saúde Pública",
+        "República Democrática do Congo",
+        "Epidemias"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml",
+      "publishedAt": "2026-12-26T10:25:20.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T10:36:29.325Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "093b3bf1e83797f21c41f4f8",
       "title": "Ataque do Boko Haram mata 56 soldados no Chade, informa G1",
       "summary": "Um ataque do grupo extremista Boko Haram matou 56 soldados do Chade e deixou outros 145 feridos na região do Lago Chade. O ataque ocorreu quando o grupo armado atacou uma patrulha militar.",
@@ -26,6 +55,34 @@
       "publishedAt": "2026-12-26T09:49:07.000Z",
       "publishedDate": "2026-12-26",
       "curatedAt": "2026-12-26T10:06:35.784Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7af9b2edf8ed4b8c4bf6b004",
+      "title": "Incêndio em lar de idosos deixa mortos no litoral de Santa Catarina",
+      "summary": "Ao menos 14 pessoas morreram e oito foram resgatadas das chamas em uma casa de repouso em Porto Belo. Autoridades investigam as causas da tragédia que atingiu idosos.",
+      "repertoryTip": "Use para discutir envelhecimento da população, falta de fiscalização em instituições de longa permanência e direitos do idoso na Redação de vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Idosos",
+        "Segurança Pública",
+        "Santa Catarina",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/inc%C3%AAndio-em-lar-de-idosos-deixa-mortos-no-litoral-de-santa-catarina/a-80297622?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T09:35:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T10:36:29.325Z",
       "relevanceScore": 4
     },
     {
@@ -110,6 +167,33 @@
       "publishedDate": "2026-12-26",
       "curatedAt": "2026-12-26T09:06:42.101Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "71c2ab14741dbadae29b42e7",
+      "title": "Direitos do consumidor e troca de presentes de Natal",
+      "summary": "O Código de Defesa do Consumidor não obriga lojas físicas a trocar produtos sem defeito por preferência pessoal. A troca depende da política de cada estabelecimento, exceto em casos de vício do produto.",
+      "repertoryTip": "Aplique em redações sobre consumo consciente, direitos do cidadão e proteção ao consumidor, citando o CDC como marco legal brasileiro.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Código de Defesa do Consumidor",
+        "Direitos do Consumidor",
+        "Relações de Consumo"
+      ],
+      "subjects": [
+        "Direito",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T10:36:29.325Z",
+      "relevanceScore": 3
     },
     {
       "id": "a2abe701f714cb5bcadbc6ef",
@@ -22596,6 +22680,15 @@
   ],
   "syncRuns": [
     {
+      "id": 642,
+      "checkedAt": "2026-12-26T10:36:10.957Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 641,
       "checkedAt": "2026-12-26T10:06:18.917Z",
       "sourcesChecked": 28,
@@ -22765,16 +22858,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 622,
-      "checkedAt": "2026-12-26T00:36:12.528Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T10:06:18.917Z"
+  "updatedAt": "2026-12-26T10:36:10.957Z"
 }
