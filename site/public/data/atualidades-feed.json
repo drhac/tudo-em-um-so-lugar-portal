@@ -1,6 +1,148 @@
 {
   "items": [
     {
+      "id": "60be92113ae5d35171b37ae4",
+      "title": "Ondas de calor afetam sono e saúde, ampliando desigualdades sociais",
+      "summary": "Temperaturas cada vez mais intensas aumentam a privação de sono, problema global que pode agravar doenças, reduzir produtividade e ampliar desigualdades sociais.",
+      "repertoryTip": "Use para discutir mudanças climáticas como questão de saúde pública e justiça ambiental, ligando calor extremo a impactos sociais e econômicos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Saúde Pública",
+        "Desigualdade Social",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-ondas-de-calor-podem-afetar-o-sono-e-a-sa%C3%BAde/a-78054353?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T11:59:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T12:06:34.143Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8a7bb8c871e988d21f2f80f4",
+      "title": "El Niño causa deslizamentos e chuvas no Equador, deixando 17 mortos",
+      "summary": "O governo do Equador confirmou 17 mortes após deslizamentos de terra provocados por fortes chuvas associadas ao fenômeno El Niño. Outras 20 pessoas seguiam desaparecidas, e as consequências também afetam Peru e Paraguai.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade socioambiental e impactos de fenômenos climáticos extremos em países da América do Sul, abordando desigualdade na exposição a desastres.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "El Niño",
+        "Desastres Ambientais",
+        "América do Sul",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml",
+      "publishedAt": "2026-12-26T11:56:10.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T12:06:34.143Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f2ed29b3ab88e81c23d0d9d2",
+      "title": "Grupo extremista aliado ao Irã alerta vizinhos sobre ataque à embaixada dos EUA no Iraque",
+      "summary": "O Kataib Hezbollah, grupo armado iraquiano apoiado pelo Irã, alertou moradores próximos à embaixada dos EUA em Bagdá para se afastarem e ameaçou parceiros comerciais do primeiro-ministro.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas no Oriente Médio, envolvendo atores não estatais, influência iraniana e instabilidade estatal no Iraque.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Oriente Médio",
+        "Irã",
+        "Conflitos Armados"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml",
+      "publishedAt": "2026-12-26T11:53:01.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T12:06:34.143Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f31ccef32e9a5ca4d9128905",
+      "title": "Calor mata mais mulheres, e causa pode ser social",
+      "summary": "Estudos mostram que mulheres morrem mais durante ondas de calor. Especialistas apontam que fatores sociais, demográficos e de trabalho pesam mais do que diferenças biológicas.",
+      "repertoryTip": "Aborde como recorte de gênero nas mudanças climáticas, mostrando que vulnerabilidades sociais se sobrepõem a fatores biológicos em crises ambientais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "saude"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Gênero",
+        "Desigualdade Social",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/calor-mata-mais-mulheres-e-causa-pode-ser-social/a-78214149?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T11:32:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T12:06:34.143Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "9bafb47d9407ac412e9e2f63",
+      "title": "Cientistas explicam como medem os recordes de calor",
+      "summary": "Temperaturas históricas dominam manchetes. O texto explica o que define um recorde de calor, como é medido e por que umidade e urbanização agravam seus efeitos.",
+      "repertoryTip": "Use para fundamentar argumentos sobre evidências científicas das mudanças climáticas e a importância da meteorologia na formulação de políticas públicas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ciência",
+        "Temperatura",
+        "Urbanização"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-os-cientistas-medem-os-recordes-de-calor/a-78283431?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T11:23:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T12:06:34.143Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9773daee0f224b1eaaca6022",
       "title": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
       "summary": "Um incêndio em uma casa de repouso em Porto Belo, no litoral norte de Santa Catarina, deixou 14 mortos. Sete pessoas foram resgatadas e a causa do fogo ainda não foi divulgada.",
@@ -22764,6 +22906,15 @@
   ],
   "syncRuns": [
     {
+      "id": 645,
+      "checkedAt": "2026-12-26T12:06:12.972Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 644,
       "checkedAt": "2026-12-26T11:36:08.460Z",
       "sourcesChecked": 33,
@@ -22933,16 +23084,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 625,
-      "checkedAt": "2026-12-26T02:06:23.697Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T11:36:08.460Z"
+  "updatedAt": "2026-12-26T12:06:12.972Z"
 }
