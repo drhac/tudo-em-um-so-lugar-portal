@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "60aef2169ae43765e2c536b1",
+      "title": "Israel bombardeia Gaza após o Natal e ataques matam 8, incluindo uma criança",
+      "summary": "Ataques de Israel à Faixa de Gaza neste sábado (26) mataram oito palestinos, incluindo uma criança, segundo a Defesa Civil Palestina em Gaza. As Forças Armadas de Israel confirmaram as operações na Cidade de Gaza, na Faixa de Gaza.",
+      "repertoryTip": "Use este fato como repertório sobre conflitos armados contemporâneos, crise humanitária e violações de direitos humanos em Redações de ENEM, UFPR e UEM, conectando ao direito internacional e à geopolítica do Oriente Médio.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Direitos Humanos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml",
+      "publishedAt": "2026-12-26T15:43:01.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T16:06:48.121Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ebfe3ddd6f7dbcfc41cb3340",
       "title": "Tumultos em distribuição de alimentos deixam 39 mortos na Nigéria",
       "summary": "Pelo menos 20 mulheres morreram em tumulto com pisoteamento em Bauchi, nordeste da Nigéria, durante distribuição de alimentos de Natal. É o segundo episódio em dois dias; 19 pessoas morreram na sexta-feira (25).",
@@ -27,6 +55,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "690626a14a3eaf1cca643a23",
+      "title": "Rio de Janeiro permanece no quarto dia com nível máximo de Calor 5",
+      "summary": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44 graus Celsius (°C) por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por dia.",
+      "repertoryTip": "Cite este dado como exemplo de eventos climáticos extremos e ondas de calor urbanas na Redação ENEM, vinculando à emergência climática e à necessidade de políticas públicas de adaptação urbana e resiliência climática.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Mudanças Climáticas",
+        "Resiliência Urbana"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Ciências"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+      "publishedAt": "2026-12-26T14:55:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T16:06:48.121Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5d00f9abf3e55bda469da99a",
       "title": "Ataque de drone em escola de refugiados deixa 7 mortos no Iêmen",
       "summary": "Ataque de drone matou sete civis e feriu 60 em uma escola que abrigava pessoas deslocadas em Taiz, Iêmen. O governo iemenita atribui a autoria aos rebeldes Houthis, que disputam o território.",
@@ -51,6 +107,34 @@
       "publishedAt": "2026-12-26T14:44:57.000Z",
       "publishedDate": "2026-12-26",
       "curatedAt": "2026-12-26T15:06:29.440Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e8f33da7b58821c81b8e9a45",
+      "title": "Incêndio em casa de idosos em Porto Belo deixa 14 mortos; alvarás estavam regulares",
+      "summary": "A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alvarás regulares. O local funcionava há 13 anos e tinha capacidade autorizada para até 30 pessoas. Catorze idosos morreram no incêndio no local na sexta-feira (25).",
+      "repertoryTip": "Apresente como exemplo de falha na fiscalização e proteção de grupos vulneráveis (idosos), discutindo envelhecimento populacional, responsabilidade do Estado e direitos do idoso na Redação de vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "saude"
+      ],
+      "topics": [
+        "Envelhecimento Populacional",
+        "Direitos do Idoso",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Direito"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+      "publishedAt": "2026-12-26T14:31:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T16:06:48.121Z",
       "relevanceScore": 4
     },
     {
@@ -23125,6 +23209,15 @@
   ],
   "syncRuns": [
     {
+      "id": 653,
+      "checkedAt": "2026-12-26T16:06:30.125Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 652,
       "checkedAt": "2026-12-26T15:36:09.736Z",
       "sourcesChecked": 33,
@@ -23294,16 +23387,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 633,
-      "checkedAt": "2026-12-26T06:06:16.009Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T15:36:09.736Z"
+  "updatedAt": "2026-12-26T16:06:30.125Z"
 }
