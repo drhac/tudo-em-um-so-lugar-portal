@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "ed93b04758f1dfcdeaf842e1",
+      "title": "PGR pede ao STF reassumir caso Master e Fachin ouve Mendonça",
+      "summary": "O procurador-geral da República, Paulo Gonet, pediu que a Presidência do Supremo reassuma a condução das investigações do caso Master. O presidente do STF, ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do caso, antes de analisar o pedido.",
+      "repertoryTip": "Cite como exemplo de tensão entre os Poderes (Judiciário e Ministério Público) e de mecanismos de controle e responsabilização em casos de corrupção, útil para argumentos sobre Estado Democrático de Direito.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "STF",
+        "PGR",
+        "Caso Master",
+        "Corrupção"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+      "publishedAt": "2026-12-26T14:06:27.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T14:36:36.007Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8fd143293da3fdf6d799637b",
+      "title": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+      "summary": "Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, em Porto Belo (SC), na noite de sexta-feira. Outras sete foram conduzidas para hospitais da região. A remoção dos corpos contou com auxílio do Corpo de Bombeiros e da Polícia Científica.",
+      "repertoryTip": "Use para discutir envelhecimento populacional, falta de fiscalização de asilos e direitos do idoso, abordando vulnerabilidades sociais e responsabilidade do Estado.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Idosos",
+        "Segurança Pública",
+        "Direitos Humanos",
+        "Envelhecimento Populacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+      "publishedAt": "2026-12-26T13:25:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T14:36:36.007Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "aa07479065736ccd13d8b305",
       "title": "Justiça determina restabelecimento de energia a consumidores no Rio durante calor extremo",
       "summary": "A Defensoria Pública do Rio de Janeiro obteve liminar que obriga a concessionária Light a restabelecer o fornecimento de energia elétrica em até 24 horas. A decisão atende a ação civil pública ajuizada pelo Núcleo de Defesa dos Direitos Humanos, diante do calor extremo de nível 5 na cidade.",
@@ -22990,6 +23046,15 @@
   ],
   "syncRuns": [
     {
+      "id": 650,
+      "checkedAt": "2026-12-26T14:36:17.875Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 649,
       "checkedAt": "2026-12-26T14:06:16.696Z",
       "sourcesChecked": 33,
@@ -23159,16 +23224,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 630,
-      "checkedAt": "2026-12-26T04:36:24.357Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T14:06:16.696Z"
+  "updatedAt": "2026-12-26T14:36:17.875Z"
 }
