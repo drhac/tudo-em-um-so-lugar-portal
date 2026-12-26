@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "7b7c52218cd8d105aa6e9ef9",
+      "title": "EUA e China mantêm trégua frágil após guerra comercial em 2025",
+      "summary": "Em 2026, Trump e Xi adotaram tom mais amigável após hostilidade na guerra comercial. Declarações de Trump sobre a China soam mais moderadas e ponderadas do que seu estilo combativo anterior.",
+      "repertoryTip": "Cite como exemplo de geopolítica contemporânea e disputa econômica entre superpotências, abordando protecionismo, relações internacionais e impacto no comércio global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra Comercial",
+        "Relações Internacionais",
+        "EUA",
+        "China"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml",
+      "publishedAt": "2026-12-26T05:00:01.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T05:06:27.798Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "7e7fd6aa99a421de4aa47796",
+      "title": "Mulheres compram imóveis com amigas e irmãs no Brasil",
+      "summary": "Aline e Kelly são irmãs, moram juntas e compraram apartamento em Curitiba após separações. Elas uniram renda para adquirir imóvel, representando nova configuração de moradia e relações familiares.",
+      "repertoryTip": "Cite como exemplo de mudanças nas estruturas familiares, autonomia financeira feminina, moradia e desigualdade de gênero no contexto urbano brasileiro.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Desigualdade de Gênero",
+        "Moradia",
+        "Família",
+        "Economia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/26/as-mulheres-que-escolheram-comprar-imoveis-com-amigas-e-irmas-confiava-mais-nela-do-que-no-meu-marido.ghtml",
+      "publishedAt": "2026-12-26T03:00:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T05:06:27.798Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "76e22e95a4f414d262e2d176",
+      "title": "Finlândia suspeita de violação do espaço aéreo pela Rússia",
+      "summary": "Finlândia informou suspeita de nova invasão de seu espaço aéreo pela Rússia após derrubada de artefato. Imagem mostra região onde Força Aérea Finlandesa interceptou aeronave não tripulada perto de Pihtipudas.",
+      "repertoryTip": "Use para discutir tensões geopolíticas na Europa, expansão da OTAN, segurança nacional e conflitos envolvendo Rússia e países nórdicos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Internacional",
+        "Rússia",
+        "Finlândia",
+        "OTAN"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
+      "publishedAt": "2026-12-26T00:09:38.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-26T05:06:27.798Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "54d034e8e3128c8a713707d9",
       "title": "Truégua de Natal de 48 horas entre Ucrânia e Rússia chega ao fim",
       "summary": "A pausa nas hostilidades de 48 horas entre Ucrânia e Rússia terminou nesta sexta-feira (25), em meio a denúncias de violações do cessar-fogo por ambas as partes e à recusa de Moscou em prorrogar a medida.",
@@ -22342,6 +22426,15 @@
   ],
   "syncRuns": [
     {
+      "id": 631,
+      "checkedAt": "2026-12-26T05:06:11.749Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 630,
       "checkedAt": "2026-12-26T04:36:24.357Z",
       "sourcesChecked": 32,
@@ -22511,16 +22604,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 611,
-      "checkedAt": "2026-12-25T19:06:13.117Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T04:36:24.357Z"
+  "updatedAt": "2026-12-26T05:06:11.749Z"
 }
