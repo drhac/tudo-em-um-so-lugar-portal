@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "9038bc45f8f867fe137735f6",
+      "title": "Navio de guerra dos EUA é avistado perto da costa de Cuba",
+      "summary": "Um navio de guerra norte-americano, o Hershel \"Woody\" Williams, foi avistado navegando próximo à costa de Cuba no dia 24 de dezembro. O flagrante foi feito por passageiros de um cruzeiro e divulgado pela imprensa.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas no Caribe e influência dos Estados Unidos na América Latina, útil para argumentar sobre soberania nacional e relações internacionais na Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Estados Unidos",
+        "Cuba",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/video-navio-de-guerra-dos-eua-e-avistado-perto-da-costa-de-cuba.ghtml",
+      "publishedAt": "2026-12-26T18:44:50.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T19:06:34.418Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f70217a652439c3e46f02728",
       "title": "STF dá prazo de 5 dias para Mendonça se manifestar sobre afastamento da relatoria do caso Master",
       "summary": "O presidente do STF, ministro Edson Fachin, estabeleceu prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste sobre o pedido da PGR para afastá-lo da relatoria do caso Master.",
@@ -23517,6 +23545,15 @@
   ],
   "syncRuns": [
     {
+      "id": 659,
+      "checkedAt": "2026-12-26T19:06:23.691Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 658,
       "checkedAt": "2026-12-26T18:36:11.783Z",
       "sourcesChecked": 33,
@@ -23686,16 +23723,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 639,
-      "checkedAt": "2026-12-26T09:06:24.463Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T18:36:11.783Z"
+  "updatedAt": "2026-12-26T19:06:23.691Z"
 }
