@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "f4ed6396acdc2ae8fddf3b72",
+      "title": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+      "summary": "O presidente Luiz Inácio Lula da Silva se manifestou sobre o incêndio na casa de repouso Lírio do Campo, em Porto Belo (SC), que deixou 14 mortos e sete feridos na noite de sexta-feira (25), prometendo fiscalização do setor.",
+      "repertoryTip": "Aplique na Redação como exemplo de vulnerabilidade da população idosa e falhas na regulação de instituições de longa permanência, vinculando ao envelhecimento populacional e à política de assistência social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Idosos",
+        "Segurança Pública",
+        "Política Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+      "publishedAt": "2026-12-26T15:44:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T16:36:26.432Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "60aef2169ae43765e2c536b1",
       "title": "Israel bombardeia Gaza após o Natal e ataques matam 8, incluindo uma criança",
       "summary": "Ataques de Israel à Faixa de Gaza neste sábado (26) mataram oito palestinos, incluindo uma criança, segundo a Defesa Civil Palestina em Gaza. As Forças Armadas de Israel confirmaram as operações na Cidade de Gaza, na Faixa de Gaza.",
@@ -27,6 +54,61 @@
       "publishedDate": "2026-12-26",
       "curatedAt": "2026-12-26T16:06:48.121Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "57e26471cc5b280e320bc1ee",
+      "title": "Mobilidade urbana é questão de desigualdade social, diz especialista",
+      "summary": "A diretora-executiva do ITDP Brasil, Clarisse Cunha Linke, afirma que a distribuição de empregos, serviços e infraestrutura de transporte gera acesso desigual à cidade, prejudicando principalmente moradores de periferias que enfrentam longos deslocamentos.",
+      "repertoryTip": "Cite como exemplo de desigualdade urbana e direito à cidade na Redação do ENEM, vinculando mobilidade à exclusão social e à segregação espacial nas metrópoles brasileiras.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Mobilidade Urbana",
+        "Desigualdade Social",
+        "Direito à Cidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
+      "publishedAt": "2026-12-26T15:38:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T16:36:26.432Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "936ae35129a80f9215ad1e3f",
+      "title": "Coreia do Norte inaugura estação de esqui turística na fronteira com a China",
+      "summary": "Kim Jong-un inaugurou nesta quinta-feira (24) uma estação de esqui turística no Monte Pukpho-tae, na cidade de Samjiyon, província de Ryanggang, perto da fronteira com a China, segundo a imprensa estatal norte-coreana.",
+      "repertoryTip": "Use como repertório de geopolítica para discutir regimes autoritários, propaganda estatal e o uso de projetos turísticos como instrumento de legitimação política e projeção de imagem internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Coreia do Norte",
+        "Geopolítica",
+        "Regime Autoritário"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/kim-jong-un-inaugura-estacao-de-esqui-turistica-na-coreia-do-norte-ao-lado-da-filha.ghtml",
+      "publishedAt": "2026-12-26T15:13:31.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T16:36:26.432Z",
+      "relevanceScore": 4
     },
     {
       "id": "ebfe3ddd6f7dbcfc41cb3340",
@@ -23209,6 +23291,15 @@
   ],
   "syncRuns": [
     {
+      "id": 654,
+      "checkedAt": "2026-12-26T16:36:12.643Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 653,
       "checkedAt": "2026-12-26T16:06:30.125Z",
       "sourcesChecked": 33,
@@ -23378,16 +23469,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 634,
-      "checkedAt": "2026-12-26T06:36:20.978Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T16:06:30.125Z"
+  "updatedAt": "2026-12-26T16:36:12.643Z"
 }
