@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "2190c9ea84ce2e2fb45d1825",
+      "title": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres",
+      "summary": "O presidente Luiz Inácio Lula da Silva anunciou dois novos ministros para sua equipe a partir de 2027: Gilberto Kassab, presidente nacional do PSD e ex-prefeito de São Paulo, para o Ministério das Cidades, e Fátima Bezerra, governadora do Rio Grande do Norte em fim de mandato, para o Ministério das Mulheres.",
+      "repertoryTip": "Cite como exemplo de composição ministerial e articulação política no Brasil, abordando representatividade feminina e alianças partidárias na gestão pública federal.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Governo Federal",
+        "Ministérios",
+        "Representatividade Feminina",
+        "Articulação Política"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+      "publishedAt": "2026-12-26T17:51:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T18:06:19.012Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "455e9dbc6b563fb490a64e03",
       "title": "Japão vive momento decisivo na luta pelo casamento gay",
       "summary": "Com apoio de cerca de 70% da população, ativistas aguardam decisão da Suprema Corte em 2027 que pode abrir caminho para a legalização de uniões entre pessoas do mesmo sexo no Japão.",
@@ -27,6 +56,34 @@
       "publishedAt": "2026-12-26T16:47:00.000Z",
       "publishedDate": "2026-12-26",
       "curatedAt": "2026-12-26T17:06:22.229Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e53bcbe018551a2911d2e2ce",
+      "title": "Coreia do Norte quer atrair turistas com novo resort de esqui",
+      "summary": "O regime de Kim Jong-un busca atrair turistas chineses e russos com um novo resort de esqui, visando obter moeda estrangeira para compensar as sanções internacionais impostas ao país.",
+      "repertoryTip": "Use como repertório de geopolítica e economia internacional, ilustrando como regimes autoritários buscam alternativas econômicas diante de sanções globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Coreia do Norte",
+        "Sanções Internacionais",
+        "Turismo",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/coreia-do-norte-quer-atrair-turistas-com-novo-resort-de-esqui/a-80298513?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T16:23:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T18:06:19.012Z",
       "relevanceScore": 4
     },
     {
@@ -23320,6 +23377,15 @@
   ],
   "syncRuns": [
     {
+      "id": 657,
+      "checkedAt": "2026-12-26T18:06:06.467Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 656,
       "checkedAt": "2026-12-26T17:36:06.404Z",
       "sourcesChecked": 33,
@@ -23489,16 +23555,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 637,
-      "checkedAt": "2026-12-26T08:06:15.535Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T17:36:06.404Z"
+  "updatedAt": "2026-12-26T18:06:06.467Z"
 }
