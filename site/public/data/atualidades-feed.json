@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "6865135c8067625cccd0f3c6",
+      "title": "São Paulo registra dia mais quente do ano com 37,2°C",
+      "summary": "A capital de São Paulo registrou a maior temperatura do ano, 37,2°C, no bairro de Interlagos, segundo o Inmet. A máxima histórica da cidade ainda é de 37,8°C, registrada em 2014.",
+      "repertoryTip": "Cite como exemplo de ondas de calor e ilhas de calor urbanas em redações sobre mudanças climáticas e políticas públicas ambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Inmet"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
+      "publishedAt": "2026-12-26T20:08:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T20:36:39.056Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5f19d13b40aaff20db83c2a0",
       "title": "Taybeh, último vilarejo totalmente cristão da Cisjordânia, vive sob ataques de colonos",
       "summary": "O vilarejo de Taybeh, na Cisjordânia, é o último totalmente cristão da região e seus moradores relatam viver sob ataques de colonos judeus. O sacerdote Bashar Fawadleh afirma que a comunidade quer permanecer em sua terra e praticar sua fé sem medo.",
@@ -23603,6 +23629,15 @@
   ],
   "syncRuns": [
     {
+      "id": 662,
+      "checkedAt": "2026-12-26T20:36:26.873Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 14,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 661,
       "checkedAt": "2026-12-26T20:06:10.117Z",
       "sourcesChecked": 32,
@@ -23772,16 +23807,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 642,
-      "checkedAt": "2026-12-26T10:36:10.957Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T20:06:10.117Z"
+  "updatedAt": "2026-12-26T20:36:26.873Z"
 }
