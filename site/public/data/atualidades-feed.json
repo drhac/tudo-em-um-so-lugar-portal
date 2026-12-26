@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "ec5b013eb7c2d6cf10a7ab99",
+      "title": "México denuncia agressão sexual contra duas mulheres detidas nos EUA",
+      "summary": "Duas mulheres mexicanas teriam sofrido agressões sexuais durante transferência sob custódia das autoridades migratórias dos Estados Unidos, segundo denúncias recebidas pelo consulado do México em Atlanta. As denúncias surgem após a presidente Claudia Sheinbaum condenar a morte de um mexicano sob custódia de agentes americanos.",
+      "repertoryTip": "Cite como exemplo de violações de direitos humanos de migrantes e tensões diplomáticas entre México e EUA, abordando xenofobia e proteção consular na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "Direitos Humanos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/mexico-relata-denuncias-de-agressao-sexual-contra-duas-mulheres-detidas-nos-eua.ghtml",
+      "publishedAt": "2026-12-26T20:37:17.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T21:06:22.365Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "09de1e7abdac0cf82984ca72",
+      "title": "Exército dos EUA reposiciona aviões-tanque na Flórida, perto de Cuba",
+      "summary": "Nas últimas 24 horas, as Forças Armadas dos Estados Unidos deslocaram cerca de 20 aviões-tanque de diferentes regiões do país para bases na Flórida, perto de Cuba. A informação é de uma análise de dados de voo realizada pela AFP.",
+      "repertoryTip": "Use como repertório de geopolítica e tensões entre EUA e Cuba, ilustrando estratégias militares e disputas de influência no Caribe.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "EUA",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/exercito-dos-eua-cuba.ghtml",
+      "publishedAt": "2026-12-26T20:36:08.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T21:06:22.365Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "6865135c8067625cccd0f3c6",
       "title": "São Paulo registra dia mais quente do ano com 37,2°C",
       "summary": "A capital de São Paulo registrou a maior temperatura do ano, 37,2°C, no bairro de Interlagos, segundo o Inmet. A máxima histórica da cidade ainda é de 37,8°C, registrada em 2014.",
@@ -23629,6 +23684,15 @@
   ],
   "syncRuns": [
     {
+      "id": 663,
+      "checkedAt": "2026-12-26T21:06:12.234Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 662,
       "checkedAt": "2026-12-26T20:36:26.873Z",
       "sourcesChecked": 32,
@@ -23798,16 +23862,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 643,
-      "checkedAt": "2026-12-26T11:06:07.627Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T20:36:26.873Z"
+  "updatedAt": "2026-12-26T21:06:12.234Z"
 }
