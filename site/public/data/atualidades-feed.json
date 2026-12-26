@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "d6bd6ce75786c3d0cf53e42e",
+      "title": "Rússia ataca Kiev com mísseis após fim de trégua de Natal e deixa 1 morto e 13 feridos",
+      "summary": "A Rússia atacou a capital ucraniana com mísseis pouco depois do fim de um cessar-fogo de Natal, deixando uma pessoa morta, mais de uma dezena de feridos e interrompendo o abastecimento. O ataque ocorre no contexto da invasão russa da Ucrânia.",
+      "repertoryTip": "Cite como exemplo de conflito armado contemporâneo, violações do direito internacional humanitário e fragilidade de acordos de cessar-fogo em redações sobre geopolítica, guerra e direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Direito Internacional Humanitário",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/russia-ataca-kiev-com-misseis-apos-fim-de-tregua-de-natal.ghtml",
+      "publishedAt": "2026-12-26T08:47:32.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T09:06:42.101Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a2abe701f714cb5bcadbc6ef",
+      "title": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
+      "summary": "Cidades do Brasil já registraram temperaturas acima de 40°C antes do verão. O texto relata a rotina de um mototaxista no Amazonas enfrentando o calor extremo e seus impactos na saúde e no trabalho.",
+      "repertoryTip": "Use como repertório sobre mudanças climáticas, condições de trabalho, saúde do trabalhador e impactos econômicos de eventos climáticos extremos em redações socioambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Calor Extremo",
+        "Saúde do Trabalhador",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml",
+      "publishedAt": "2026-12-26T07:00:01.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T09:06:42.101Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7b7c52218cd8d105aa6e9ef9",
       "title": "EUA e China mantêm trégua frágil após guerra comercial em 2025",
       "summary": "Em 2026, Trump e Xi adotaram tom mais amigável após hostilidade na guerra comercial. Declarações de Trump sobre a China soam mais moderadas e ponderadas do que seu estilo combativo anterior.",
@@ -82,6 +140,35 @@
       "publishedAt": "2026-12-26T00:09:38.000Z",
       "publishedDate": "2026-12-25",
       "curatedAt": "2026-12-26T05:06:27.798Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "872efbb0ca6c04628be31dce",
+      "title": "O cerco internacional aos óculos inteligentes da Meta",
+      "summary": "Um tribunal determinou que a Meta suspenda imediatamente a venda de seus óculos inteligentes na Holanda, em uma das restrições mais abrangentes já impostas a esse tipo de dispositivo.",
+      "repertoryTip": "Cite em discussões sobre regulação de big tech, privacidade de dados, vigilância tecnológica e impacto social de novas tecnologias na redação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Tecnologia",
+        "Regulação de Big Tech",
+        "Privacidade",
+        "Inovação"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/25/o-cerco-internacional-aos-oculos-inteligentes-da-meta.ghtml",
+      "publishedAt": "2026-12-25T23:42:21.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-26T09:06:42.101Z",
       "relevanceScore": 4
     },
     {
@@ -22426,6 +22513,15 @@
   ],
   "syncRuns": [
     {
+      "id": 639,
+      "checkedAt": "2026-12-26T09:06:24.463Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 638,
       "checkedAt": "2026-12-26T08:36:10.704Z",
       "sourcesChecked": 33,
@@ -22595,16 +22691,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 619,
-      "checkedAt": "2026-12-25T23:06:11.875Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T08:36:10.704Z"
+  "updatedAt": "2026-12-26T09:06:24.463Z"
 }
