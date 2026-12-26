@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "093b3bf1e83797f21c41f4f8",
+      "title": "Ataque do Boko Haram mata 56 soldados no Chade, informa G1",
+      "summary": "Um ataque do grupo extremista Boko Haram matou 56 soldados do Chade e deixou outros 145 feridos na região do Lago Chade. O ataque ocorreu quando o grupo armado atacou uma patrulha militar.",
+      "repertoryTip": "Use como repertório de geopolítica e segurança internacional, discutindo terrorismo, instabilidade na região do Saara e conflitos armados na África.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Terrorismo",
+        "África",
+        "Conflitos Armados",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-boko-haram-no-chade.ghtml",
+      "publishedAt": "2026-12-26T09:49:07.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T10:06:35.784Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "59ec767a2b50fd03222ec919",
+      "title": "Dependência de apostas causa ansiedade e irritabilidade ao parar de jogar, diz BBC",
+      "summary": "Interromper as apostas pode provocar ansiedade, irritabilidade e dificuldade de sentir prazer em atividades cotidianas. Especialistas explicam como o cérebro se readapta e por que o processo pode levar meses.",
+      "repertoryTip": "Cite como exemplo de impacto da ludopatia na saúde mental e na sociedade, abordando dependências comportamentais e a necessidade de políticas públicas de prevenção e tratamento.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Apostas",
+        "Saúde Mental",
+        "Dependência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm1wrnj44jx8o",
+      "publishedAt": "2026-12-26T09:34:24.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T10:06:35.784Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2fe70818b46c16c575fcb0b8",
+      "title": "Fim das bets leva apostadores a sites clandestinos, diz DW",
+      "summary": "Proibição de sites de aposta levou muitos jogadores a migrarem para sites clandestinos. A fiscalização foi intensificada nos últimos meses.",
+      "repertoryTip": "Aplique em redações sobre regulação do mercado de apostas, ludopatia e o papel do Estado no controle de atividades que geram dependência e evasão de divisas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Apostas",
+        "Regulação",
+        "Ludopatia",
+        "Economia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-o-fim-das-bets-impactou-a-vida-de-apostadores/a-80188208?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T09:10:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T10:06:35.784Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d6bd6ce75786c3d0cf53e42e",
       "title": "Rússia ataca Kiev com mísseis após fim de trégua de Natal e deixa 1 morto e 13 feridos",
       "summary": "A Rússia atacou a capital ucraniana com mísseis pouco depois do fim de um cessar-fogo de Natal, deixando uma pessoa morta, mais de uma dezena de feridos e interrompendo o abastecimento. O ataque ocorre no contexto da invasão russa da Ucrânia.",
@@ -22513,6 +22596,15 @@
   ],
   "syncRuns": [
     {
+      "id": 641,
+      "checkedAt": "2026-12-26T10:06:18.917Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 640,
       "checkedAt": "2026-12-26T09:36:11.663Z",
       "sourcesChecked": 33,
@@ -22682,16 +22774,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 621,
-      "checkedAt": "2026-12-26T00:06:17.899Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T09:36:11.663Z"
+  "updatedAt": "2026-12-26T10:06:18.917Z"
 }
