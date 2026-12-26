@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "18d4f8be3797ad21f5bb8f76",
+      "title": "Navio de guerra dos EUA surge perto de Cuba em meio a tensões",
+      "summary": "Passageiros de cruzeiro avistaram embarcação militar americana próxima à costa cubana, onde crescem temores de intervenção dos EUA. Washington afirma que realiza exercícios militares no Caribe.",
+      "repertoryTip": "Cite em redações sobre geopolítica, relações internacionais e soberania nacional, contextualizando tensões no Caribe e atuação dos Estados Unidos na região.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Estados Unidos",
+        "Cuba",
+        "Exercícios Militares"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/navio-de-guerra-dos-eua-surge-perto-de-cuba-em-meio-a-tens%C3%B5es/a-80297925?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T12:54:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T13:06:35.382Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "cfd01d7e83d41002ca3efb43",
+      "title": "São Paulo registra Natal mais quente desde 1943",
+      "summary": "A capital paulista atingiu 36,6 °C no dia 25 de dezembro, a maior temperatura para um Natal desde o início das medições na estação do Mirante de Santana, em 1943. O recorde anterior para a data era de 35,9 °C, registrado em 2025. Os dados são do Centro de Gerenciamento de Emergências da Defesa Civil de São Paulo.",
+      "repertoryTip": "Use como exemplo de ondas de calor e mudanças climáticas em redações sobre meio ambiente, urbanização e saúde pública, citando dados oficiais da Defesa Civil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "saude"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "São Paulo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
+      "publishedAt": "2026-12-26T12:24:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T13:06:35.382Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "60be92113ae5d35171b37ae4",
       "title": "Ondas de calor afetam sono e saúde, ampliando desigualdades sociais",
       "summary": "Temperaturas cada vez mais intensas aumentam a privação de sono, problema global que pode agravar doenças, reduzir produtividade e ampliar desigualdades sociais.",
@@ -22906,6 +22962,15 @@
   ],
   "syncRuns": [
     {
+      "id": 647,
+      "checkedAt": "2026-12-26T13:06:15.571Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 646,
       "checkedAt": "2026-12-26T12:36:22.609Z",
       "sourcesChecked": 33,
@@ -23075,16 +23140,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 627,
-      "checkedAt": "2026-12-26T03:06:06.383Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T12:36:22.609Z"
+  "updatedAt": "2026-12-26T13:06:15.571Z"
 }
