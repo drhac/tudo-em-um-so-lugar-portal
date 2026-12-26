@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "5f19d13b40aaff20db83c2a0",
+      "title": "Taybeh, último vilarejo totalmente cristão da Cisjordânia, vive sob ataques de colonos",
+      "summary": "O vilarejo de Taybeh, na Cisjordânia, é o último totalmente cristão da região e seus moradores relatam viver sob ataques de colonos judeus. O sacerdote Bashar Fawadleh afirma que a comunidade quer permanecer em sua terra e praticar sua fé sem medo.",
+      "repertoryTip": "Cite como exemplo de conflitos territoriais e religiosos no Oriente Médio, abordando direitos humanos, liberdade religiosa e tensões geopolíticas na região.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Cisjordânia",
+        "Conflito Israel-Palestina",
+        "Liberdade Religiosa",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6744572vq7eo",
+      "publishedAt": "2026-12-26T19:19:34.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T19:36:24.803Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c32c025bb2b071c99c7dd146",
+      "title": "Como Cuba se preparou por décadas para uma invasão dos EUA",
+      "summary": "Especialistas indicam que a preparação cubana para uma possível invasão dos Estados Unidos foi militar, política e ideológica. O texto relata a instrução de crianças em acampamentos estudantis de caráter ideológico em Havana.",
+      "repertoryTip": "Use para discutir a Guerra Fria, o embargo dos EUA a Cuba e a resistência ideológica de regimes socialistas frente a pressões externas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Cuba",
+        "Guerra Fria",
+        "Geopolítica",
+        "Embargo dos EUA"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/como-cuba-se-preparou-por-decadas-para-uma-invasao-dos-eua.ghtml",
+      "publishedAt": "2026-12-26T19:08:33.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T19:36:24.803Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9038bc45f8f867fe137735f6",
       "title": "Navio de guerra dos EUA é avistado perto da costa de Cuba",
       "summary": "Um navio de guerra norte-americano, o Hershel \"Woody\" Williams, foi avistado navegando próximo à costa de Cuba no dia 24 de dezembro. O flagrante foi feito por passageiros de um cruzeiro e divulgado pela imprensa.",
@@ -23545,6 +23603,15 @@
   ],
   "syncRuns": [
     {
+      "id": 660,
+      "checkedAt": "2026-12-26T19:36:10.553Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 659,
       "checkedAt": "2026-12-26T19:06:23.691Z",
       "sourcesChecked": 33,
@@ -23714,16 +23781,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 640,
-      "checkedAt": "2026-12-26T09:36:11.663Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T19:06:23.691Z"
+  "updatedAt": "2026-12-26T19:36:10.553Z"
 }
