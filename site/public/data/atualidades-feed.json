@@ -1,6 +1,85 @@
 {
   "items": [
     {
+      "id": "ebfe3ddd6f7dbcfc41cb3340",
+      "title": "Tumultos em distribuição de alimentos deixam 39 mortos na Nigéria",
+      "summary": "Pelo menos 20 mulheres morreram em tumulto com pisoteamento em Bauchi, nordeste da Nigéria, durante distribuição de alimentos de Natal. É o segundo episódio em dois dias; 19 pessoas morreram na sexta-feira (25).",
+      "repertoryTip": "Cite para ilustrar desigualdade extrema, insegurança alimentar e crises humanitárias em países em desenvolvimento, vinculando à geografia da fome e direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Insegurança Alimentar",
+        "Nigéria",
+        "Pobreza"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-nigeria-mortes.ghtml",
+      "publishedAt": "2026-12-26T15:00:59.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T15:06:29.440Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5d00f9abf3e55bda469da99a",
+      "title": "Ataque de drone em escola de refugiados deixa 7 mortos no Iêmen",
+      "summary": "Ataque de drone matou sete civis e feriu 60 em uma escola que abrigava pessoas deslocadas em Taiz, Iêmen. O governo iemenita atribui a autoria aos rebeldes Houthis, que disputam o território.",
+      "repertoryTip": "Utilize para discutir conflitos armados contemporâneos, impacto sobre civis e refugiados, e o direito internacional humanitário em zonas de guerra.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Armado",
+        "Refugiados",
+        "Iêmen"
+      ],
+      "subjects": [
+        "História",
+        "Geografia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml",
+      "publishedAt": "2026-12-26T14:44:57.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T15:06:29.440Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "34f01e6583de723eb8f97045",
+      "title": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+      "summary": "Um incêndio na Casa de Repouso Lírio do Campo, em Porto Belo (SC), matou 14 pessoas na sexta-feira (25). Um vizinho ajudou a salvar pelo menos cinco idosos, segundo o comandante do 13º Batalhão de Bombeiros Militar.",
+      "repertoryTip": "Use como exemplo de vulnerabilidade da população idosa e falta de segurança em instituições de longa permanência, abordando envelhecimento populacional e responsabilidade do Estado no cuidado social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Idosos",
+        "Segurança Pública",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+      "publishedAt": "2026-12-26T14:24:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T15:06:29.440Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ed93b04758f1dfcdeaf842e1",
       "title": "PGR pede ao STF reassumir caso Master e Fachin ouve Mendonça",
       "summary": "O procurador-geral da República, Paulo Gonet, pediu que a Presidência do Supremo reassuma a condução das investigações do caso Master. O presidente do STF, ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do caso, antes de analisar o pedido.",
@@ -23046,6 +23125,15 @@
   ],
   "syncRuns": [
     {
+      "id": 651,
+      "checkedAt": "2026-12-26T15:06:07.427Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 650,
       "checkedAt": "2026-12-26T14:36:17.875Z",
       "sourcesChecked": 33,
@@ -23215,16 +23303,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 631,
-      "checkedAt": "2026-12-26T05:06:11.749Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T14:36:17.875Z"
+  "updatedAt": "2026-12-26T15:06:07.427Z"
 }
