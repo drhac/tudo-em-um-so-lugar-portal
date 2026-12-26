@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "455e9dbc6b563fb490a64e03",
+      "title": "Japão vive momento decisivo na luta pelo casamento gay",
+      "summary": "Com apoio de cerca de 70% da população, ativistas aguardam decisão da Suprema Corte em 2027 que pode abrir caminho para a legalização de uniões entre pessoas do mesmo sexo no Japão.",
+      "repertoryTip": "Cite como exemplo de pressão social e mobilização civil por direitos LGBTQIA+ em sociedades conservadoras, conectando à evolução do marco legal e à igualdade perante a lei.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Casamento igualitário",
+        "Direitos LGBTQIA+",
+        "Japão",
+        "Suprema Corte"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/jap%C3%A3o-vive-momento-decisivo-na-luta-pelo-casamento-gay/a-80298515?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T16:47:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T17:06:22.229Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f4ed6396acdc2ae8fddf3b72",
       "title": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
       "summary": "O presidente Luiz Inácio Lula da Silva se manifestou sobre o incêndio na casa de repouso Lírio do Campo, em Porto Belo (SC), que deixou 14 mortos e sete feridos na noite de sexta-feira (25), prometendo fiscalização do setor.",
@@ -23291,6 +23320,15 @@
   ],
   "syncRuns": [
     {
+      "id": 655,
+      "checkedAt": "2026-12-26T17:06:08.935Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 654,
       "checkedAt": "2026-12-26T16:36:12.643Z",
       "sourcesChecked": 33,
@@ -23460,16 +23498,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 635,
-      "checkedAt": "2026-12-26T07:06:15.775Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T16:36:12.643Z"
+  "updatedAt": "2026-12-26T17:06:08.935Z"
 }
