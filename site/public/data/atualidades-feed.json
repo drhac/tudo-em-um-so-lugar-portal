@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "a85c90b662b53525e7895467",
+      "title": "Mosaico de 2.400 anos é encontrado em escola de Aristóteles na Grécia",
+      "summary": "Descoberta de mosaico da era clássica em local onde Aristóteles ensinou Alexandre, o Grande, é considerada pelo ministro da cultura grego um dos mais belos do período.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural e valorização da educação clássica na formação do pensamento ocidental.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Grécia Antiga",
+        "Educação Clássica"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm0ee1grrlw5o",
+      "publishedAt": "2026-12-26T23:12:06.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T23:36:24.508Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fcf82751e0095f3a298c2d2c",
       "title": "República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
       "summary": "A República Dominicana apreendeu, com apoio dos Estados Unidos, um carregamento de combustível com destino a Cuba, em meio à pressão de Washington sobre Havana e à escassez de combustível na ilha.",
@@ -23765,6 +23792,15 @@
   ],
   "syncRuns": [
     {
+      "id": 668,
+      "checkedAt": "2026-12-26T23:36:14.685Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 667,
       "checkedAt": "2026-12-26T23:06:08.949Z",
       "sourcesChecked": 33,
@@ -23934,16 +23970,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 648,
-      "checkedAt": "2026-12-26T13:36:11.521Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T23:06:08.949Z"
+  "updatedAt": "2026-12-26T23:36:14.685Z"
 }
