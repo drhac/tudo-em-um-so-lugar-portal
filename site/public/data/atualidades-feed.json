@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "id": "fcf82751e0095f3a298c2d2c",
+      "title": "República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
+      "summary": "A República Dominicana apreendeu, com apoio dos Estados Unidos, um carregamento de combustível com destino a Cuba, em meio à pressão de Washington sobre Havana e à escassez de combustível na ilha.",
+      "repertoryTip": "Use para ilustrar tensões geopolíticas, sanções econômicas e a influência dos Estados Unidos na América Latina e no Caribe.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Sanções Econômicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/republica-dominicana-apreende-combustivel-destinado-a-cuba-com-apoio-dos-eua.ghtml",
+      "publishedAt": "2026-12-26T21:54:51.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T22:06:27.650Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "760ccf57623686ca35ce6b5f",
+      "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira",
+      "summary": "Especialistas apontam que a menopausa, e não a gravidez, é um fator determinante para a saída de mulheres do mercado de trabalho, gerando custos financeiros evitáveis para as empresas.",
+      "repertoryTip": "Aplique em redações sobre desigualdade de gênero, mercado de trabalho e inclusão de mulheres em diferentes fases da vida.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Desigualdade de Gênero",
+        "Mercado de Trabalho",
+        "Saúde da Mulher"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm742wqxjkz5o",
+      "publishedAt": "2026-12-26T21:54:24.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T22:06:27.650Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a44062a6277d3f20391b6f2d",
+      "title": "El Niño deixa rastro de destruição na América Latina",
+      "summary": "O fenômeno climático El Niño ainda não atingiu seu pico, mas já causou centenas de mortes e deixou dezenas de milhares de pessoas desabrigadas na América Latina.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade socioambiental e impactos de fenômenos climáticos extremos sobre populações em desenvolvimento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "El Niño",
+        "Desastres Ambientais",
+        "América Latina"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/el-ni%C3%B1o-deixa-rastro-de-destrui%C3%A7%C3%A3o-na-am%C3%A9rica-latina/a-80299362?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-26T21:39:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-26T22:06:27.650Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ec5b013eb7c2d6cf10a7ab99",
       "title": "México denuncia agressão sexual contra duas mulheres detidas nos EUA",
       "summary": "Duas mulheres mexicanas teriam sofrido agressões sexuais durante transferência sob custódia das autoridades migratórias dos Estados Unidos, segundo denúncias recebidas pelo consulado do México em Atlanta. As denúncias surgem após a presidente Claudia Sheinbaum condenar a morte de um mexicano sob custódia de agentes americanos.",
@@ -23684,6 +23765,15 @@
   ],
   "syncRuns": [
     {
+      "id": 665,
+      "checkedAt": "2026-12-26T22:06:12.251Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 664,
       "checkedAt": "2026-12-26T21:36:09.963Z",
       "sourcesChecked": 33,
@@ -23853,16 +23943,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 645,
-      "checkedAt": "2026-12-26T12:06:12.972Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-26T21:36:09.963Z"
+  "updatedAt": "2026-12-26T22:06:12.251Z"
 }
