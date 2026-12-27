@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "37e8ec80b70b8bfe28b07ee3",
+      "title": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
+      "summary": "Dez anos depois da crise de refugiados de 2015, a maioria dos países da União Europeia aprovou menos pedidos de asilo, e o ritmo de naturalizações caiu em sete de 18 países.",
+      "repertoryTip": "Cite como exemplo de endurecimento de políticas migratórias na Europa, abordando direitos humanos, soberania nacional e desafios da integração de refugiados em sociedades contemporâneas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "União Europeia",
+        "Direitos Humanos",
+        "Asilo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/conseguir-asilo-ou-cidadania-na-uni%C3%A3o-europeia-est%C3%A1-mais-dif%C3%ADcil/a-80302318?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T22:54:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T23:06:20.626Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "669e468224b50ca31a1be1bb",
       "title": "Trump anuncia que não assinará lei sobre exportação de chips de IA e critica impactos na relação com a China",
       "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou que não assinará a Lei de Modernização dos Controles de Exportação de 2026, que trata das restrições à venda de tecnologias americanas para outros países, incluindo chips de inteligência artificial (IA).",
@@ -25713,6 +25742,15 @@
   ],
   "syncRuns": [
     {
+      "id": 715,
+      "checkedAt": "2026-12-27T23:06:10.874Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 13,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 714,
       "checkedAt": "2026-12-27T22:36:15.664Z",
       "sourcesChecked": 33,
@@ -25882,16 +25920,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 695,
-      "checkedAt": "2026-12-27T13:06:11.539Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T22:36:15.664Z"
+  "updatedAt": "2026-12-27T23:06:10.874Z"
 }
