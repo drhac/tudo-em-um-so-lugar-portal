@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "73fb85a340288cf529ead226",
+      "title": "Sérvia realiza eleição presidencial após explosões mortais em fábrica",
+      "summary": "Os sérvios votaram em 27 de dezembro de 2026 em uma eleição presidencial marcada por explosões mortais em uma fábrica de explosivos. O movimento estudantil deve obter mais uma vitória no pleito, segundo a apuração oficial.",
+      "repertoryTip": "Cite como exemplo de mobilização estudantil e instabilidade geopolítica na Europa Oriental, conectando juventude, democracia e crises institucionais em redações de ENEM, UFPR, UEL e UEM.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Eleições Presidenciais",
+        "Sérvia",
+        "Movimento Estudantil",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/servia-realiza-eleicao-presidencial.ghtml",
+      "publishedAt": "2026-12-27T06:33:25.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T06:36:23.208Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ac1d15379a4695e0ba4e522b",
       "title": "Israel mata comandante do Hezbollah em ataque ao sul de Beirute",
       "summary": "O Exército israelense afirmou ter atingido um membro importante do braço armado do Hezbollah em Dawhet el Hoss, ao sul de Beirute, Líbano, em 26 de dezembro de 2026. O grupo apoiado pelo Irã confirmou a morte do comandante militar. Foi o primeiro ataque desse tipo contra uma figura de alta patente do grupo desde o cessar-fogo.",
@@ -242,6 +271,35 @@
       "publishedAt": "2026-12-26T20:08:00.000Z",
       "publishedDate": "2026-12-26",
       "curatedAt": "2026-12-26T20:36:39.056Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6cd830c093cce09d1e3867c4",
+      "title": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+      "summary": "A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos Daniel dos Santos, atingido por disparo na Cidade de Deus. A família denuncia que o projétil teria saído da arma de um policial, e o caso está sob responsabilidade da Delegacia de Homicídios da Capital.",
+      "repertoryTip": "Use como repertório sobre violência urbana, letalidade policial e direitos humanos em favelas, temas recorrentes em redações de ENEM e vestibulares estaduais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Violência Urbana",
+        "Direitos Humanos",
+        "Segurança Pública",
+        "Cidade de Deus"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+      "publishedAt": "2026-12-26T20:00:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-27T06:36:23.208Z",
       "relevanceScore": 4
     },
     {
@@ -23847,6 +23905,15 @@
   ],
   "syncRuns": [
     {
+      "id": 682,
+      "checkedAt": "2026-12-27T06:36:11.419Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 681,
       "checkedAt": "2026-12-27T06:06:14.207Z",
       "sourcesChecked": 32,
@@ -24016,16 +24083,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 662,
-      "checkedAt": "2026-12-26T20:36:26.873Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 14,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T06:06:14.207Z"
+  "updatedAt": "2026-12-27T06:36:11.419Z"
 }
