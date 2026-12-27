@@ -1,6 +1,115 @@
 {
   "items": [
     {
+      "id": "0f1115de62887b46f7acc017",
+      "title": "Alemanha já teve mais de 40 fronteiras antes de se tornar um país",
+      "summary": "A Alemanha como nação só passou a existir em 1871. Antes disso, reis e nobres disputavam territórios fragmentados, deixando marcas que persistem até hoje.",
+      "repertoryTip": "Use para ilustrar processos de unificação nacional, construção de identidade estatal e fragmentação territorial histórica na Europa.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Unificação da Alemanha",
+        "História da Europa"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/antes-de-ser-um-pa%C3%ADs-s%C3%B3-alemanha-j%C3%A1-teve-mais-de-40-fronteiras/a-80301723?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T17:58:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:06:25.563Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c784fd54b97c39125c724e17",
+      "title": "Economia Circular integra currículos da Educação Profissional e Tecnológica",
+      "summary": "A Economia Circular será incluída na base curricular da Rede Federal de Educação Profissional e Tecnológica (EPT). A medida faz parte da segunda fase do programa Profissionais do Futuro, parceria entre GIZ, Ministério da Educação e Instituto Brasileiro.",
+      "repertoryTip": "Cite como exemplo de política educacional alinhada à sustentabilidade e à formação técnica para os desafios ambientais contemporâneos.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Economia Circular",
+        "Educação Profissional",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
+      "publishedAt": "2026-12-27T17:57:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:06:25.563Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c3896a3e969aafc14199f9ee",
+      "title": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo de extradição",
+      "summary": "A jogadora de futebol de areia Letícia Villar retornou ao Brasil após detenção na Rússia desde julho de 2025. Ela chegou a Brasília com outros cinco brasileiros, conforme nota conjunta dos ministérios das Relações Exteriores e da Justiça.",
+      "repertoryTip": "Cite em redações sobre diplomacia, direitos humanos, relações internacionais e proteção consular a cidadãos no exterior.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Direitos Humanos",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/27/atleta-brasileira-presa-na-russia-retorna-ao-brasil-apos-acordo-com-autoridades-russas.ghtml",
+      "publishedAt": "2026-12-27T17:48:01.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:06:25.563Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "02cd7bcdb9084efd50be7943",
+      "title": "EBC esclarece atuação na cobertura da posse presidencial de 2027",
+      "summary": "A EBC informou que sua responsabilidade na geração e distribuição do sinal da posse do presidente Lula, marcada para 5 de janeiro de 2027, está restrita à cerimônia oficial, não incluindo os shows do festival cultural.",
+      "repertoryTip": "Use para discutir o papel da comunicação pública, transparência estatal e cobertura institucional de atos democráticos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Comunicação Pública",
+        "Instituições"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse",
+      "publishedAt": "2026-12-27T17:19:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:06:25.563Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "68017f7197cea2c8e9e866ea",
       "title": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
       "summary": "Apesar dos alertas sobre os riscos de viajar para Burkina Faso, o país tem atraído criadores de conteúdo de várias partes do mundo. A reportagem analisa o fenômeno do turismo de influência em regiões de alta vulnerabilidade e instabilidade.",
@@ -24868,6 +24977,15 @@
   ],
   "syncRuns": [
     {
+      "id": 705,
+      "checkedAt": "2026-12-27T18:06:09.093Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 704,
       "checkedAt": "2026-12-27T17:36:12.517Z",
       "sourcesChecked": 33,
@@ -25037,16 +25155,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 685,
-      "checkedAt": "2026-12-27T08:06:14.841Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T17:36:12.517Z"
+  "updatedAt": "2026-12-27T18:06:09.093Z"
 }
