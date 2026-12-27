@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "9e3332a94aed0f32d88ca2c7",
+      "title": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+      "summary": "Letícia Villar voltou ao Brasil após ser expulsa da Rússia, onde esteve detida desde julho de 2025. O governo brasileiro informou que extraditou um russo que cumpria pena no país desde 2023, após tratativas diplomáticas entre as duas nações.",
+      "repertoryTip": "Cite como exemplo de diplomacia brasileira e proteção a cidadãos no exterior, abordando relações internacionais e direitos humanos em redações sobre geopolítica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Diplomacia",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
+      "publishedAt": "2026-12-27T18:56:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T19:06:35.986Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6852afb9eb72e01841e01280",
+      "title": "Israel: protesto convocado por Netanyahu termina com 100 presos e 31 agentes feridos",
+      "summary": "A polícia de Israel deteve 100 pessoas durante distúrbios em Tel Aviv após protesto convocado pelo ex-primeiro-ministro Benjamin Netanyahu contra o novo governo. Pelo menos 31 agentes de segurança ficaram feridos nos confrontos.",
+      "repertoryTip": "Use como repertório sobre instabilidade política, democracia e conflitos internos em países do Oriente Médio, conectando a temas de Estado e governo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Político",
+        "Oriente Médio",
+        "Democracia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-protesto-convocado-por-netanyahu-termina-com-100-presos-e-31-agentes-feridos.ghtml",
+      "publishedAt": "2026-12-27T18:33:16.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T19:06:35.986Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e52a18e3ef42d70b70cee022",
       "title": "A raridade evolutiva do Jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca",
       "summary": "O Jacu-cigano nasce com garras nas asas, sobe em árvores, nada antes de voar e digere alimentos como uma vaca. Sua evolução continua sendo um enigma para os cientistas.",
@@ -228,6 +284,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "24689cab113dd349f744de25",
+      "title": "Psiquiatra condenada pela morte de Maradona classifica decisão como 'totalmente injusta'",
+      "summary": "A Justiça da Argentina condenou seis membros da equipe médica de Diego Maradona pela morte do ex-jogador. A psiquiatra Agustina Cosachov foi sentenciada a nove anos de prisão e questionou a decisão nas redes sociais.",
+      "repertoryTip": "Cite em discussões sobre responsabilidade profissional, ética médica e saúde pública, explorando limites do cuidado e consequências legais de negligência.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Ética Médica",
+        "Responsabilidade Profissional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml",
+      "publishedAt": "2026-12-27T17:25:16.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T19:06:35.986Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "02cd7bcdb9084efd50be7943",
       "title": "EBC esclarece atuação na cobertura da posse presidencial de 2027",
       "summary": "A EBC informou que sua responsabilidade na geração e distribuição do sinal da posse do presidente Lula, marcada para 5 de janeiro de 2027, está restrita à cerimônia oficial, não incluindo os shows do festival cultural.",
@@ -308,6 +392,33 @@
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T17:36:29.219Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "72675e213017caae430e55ab",
+      "title": "Sobe para 21 o nº de pessoas que morreram esmagadas antes de show em Camarões",
+      "summary": "Vinte e uma pessoas morreram esmagadas em uma aglomeração de fãs que aguardavam um show do rapper Tiakola em Yaoundé, Camarões. O balanço foi divulgado pelo gabinete do primeiro-ministro do país.",
+      "repertoryTip": "Aborde como exemplo de falta de planejamento urbano e segurança pública em grandes eventos, vinculando a temas de desigualdade social e gestão de riscos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Desigualdade Social",
+        "Urbanização"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/mortos-antes-de-show-em-camaroes.ghtml",
+      "publishedAt": "2026-12-27T17:01:27.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T19:06:35.986Z",
+      "relevanceScore": 4
     },
     {
       "id": "988b7692671f8e8b8f0e858a",
@@ -25122,6 +25233,15 @@
   ],
   "syncRuns": [
     {
+      "id": 707,
+      "checkedAt": "2026-12-27T19:06:15.614Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 706,
       "checkedAt": "2026-12-27T18:36:14.515Z",
       "sourcesChecked": 33,
@@ -25291,16 +25411,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 687,
-      "checkedAt": "2026-12-27T09:06:09.629Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T18:36:14.515Z"
+  "updatedAt": "2026-12-27T19:06:15.614Z"
 }
