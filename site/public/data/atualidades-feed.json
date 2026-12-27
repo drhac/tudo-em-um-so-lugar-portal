@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "a86c45947ac66293220215dd",
+      "title": "Irã intensifica execuções e tortura de presos políticos, dizem ONGs",
+      "summary": "Organizações de direitos humanos relatam que o Irã não executava presos políticos com tanta frequência há décadas. O aumento ocorre após milhares de manifestantes serem mortos a tiros em janeiro, com relatos de que o regime busca traumatizar uma geração.",
+      "repertoryTip": "Cite como exemplo de violações de direitos humanos e autoritarismo em redações sobre democracia, liberdade de expressão e repressão estatal, conectando ao contexto geopolítico do Oriente Médio.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Irã",
+        "Autoritarismo",
+        "Repressão Política"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/iranianos-relatam-escalada-de-tortura-e-execucoes-regime-quer-traumatizar-uma-geracao.ghtml",
+      "publishedAt": "2026-12-27T20:59:09.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T21:36:22.267Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "8b9a1aae52ba791c392ec62f",
       "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
       "summary": "Artigo de pesquisadores brasileiros defende o reconhecimento da ciência indígena como campo de conhecimento autônomo em relação à ciência ocidental. Os autores propõem diálogo entre os dois campos sem subordinação dos saberes indígenas às metodologias acadêmicas, visando fortalecer a adaptação do planeta às crises climática e de biodiversidade.",
@@ -25540,6 +25569,15 @@
   ],
   "syncRuns": [
     {
+      "id": 712,
+      "checkedAt": "2026-12-27T21:36:11.693Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 711,
       "checkedAt": "2026-12-27T21:06:11.888Z",
       "sourcesChecked": 33,
@@ -25709,16 +25747,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 692,
-      "checkedAt": "2026-12-27T11:36:12.163Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T21:06:11.888Z"
+  "updatedAt": "2026-12-27T21:36:11.693Z"
 }
