@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "eab52df8f92d896a0a1ef5bf",
+      "title": "Cuba diz que não se renderá a agressão dos EUA, diz presidente",
+      "summary": "O presidente de Cuba, Miguel Díaz-Canel, afirmou que o país não se renderá diante de uma agressão dos Estados Unidos, em meio a especulações sobre uma possível operação militar americana na ilha. A tensão aumentou após o deslocamento de tropas dos EUA nas últimas 24 horas.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas e soberania nacional em redações sobre relações internacionais, embargo e resistência de países frente a potências globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Soberania"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/presidente-de-cuba-diz-que-a-ilha-nao-se-rendera-diante-de-uma-agressao-dos-eua.ghtml",
+      "publishedAt": "2026-12-27T03:21:21.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T03:36:21.862Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a85c90b662b53525e7895467",
       "title": "Mosaico de 2.400 anos é encontrado em escola de Aristóteles na Grécia",
       "summary": "Descoberta de mosaico da era clássica em local onde Aristóteles ensinou Alexandre, o Grande, é considerada pelo ministro da cultura grego um dos mais belos do período.",
@@ -23792,6 +23820,15 @@
   ],
   "syncRuns": [
     {
+      "id": 676,
+      "checkedAt": "2026-12-27T03:36:11.200Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 675,
       "checkedAt": "2026-12-27T03:06:12.706Z",
       "sourcesChecked": 33,
@@ -23961,16 +23998,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 656,
-      "checkedAt": "2026-12-26T17:36:06.404Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T03:06:12.706Z"
+  "updatedAt": "2026-12-27T03:36:11.200Z"
 }
