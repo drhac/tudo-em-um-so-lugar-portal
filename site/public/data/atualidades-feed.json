@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "5f55786c59ed672cc5fb76c8",
+      "title": "Houthis assumem ataque a estação de energia em Jidá, Arábia Saudita",
+      "summary": "Os houthis, grupo do Iêmen alinhado ao Irã, assumiram a autoria de um ataque a uma estação de transmissão de energia em Jidá, cidade da Arábia Saudita às margens do Mar Vermelho. O grupo também afirmou ter atacado uma usina de energia e um alvo sensível em Riad.",
+      "repertoryTip": "Use para ilustrar conflitos no Oriente Médio, tensões geopolíticas envolvendo Irã e Arábia Saudita e impactos na segurança energética global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito no Oriente Médio",
+        "Segurança Energética",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/houthis-ataques.ghtml",
+      "publishedAt": "2026-12-27T19:31:12.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T19:36:25.850Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "12fe4025505cf505cee6fec0",
+      "title": "Possível ação militar de Trump contra Cuba preocupa parlamentares dos EUA",
+      "summary": "Parlamentares democratas e republicanos manifestaram preocupação com a possibilidade de ação militar dos EUA contra Cuba, em meio à presença de um navio de guerra norte-americano próximo à costa da ilha.",
+      "repertoryTip": "Aplique em discussões sobre política externa dos EUA, embargo a Cuba, soberania nacional e tensões geopolíticas nas Américas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/possivel-ataque-de-trump-a-cuba-preocupa-parlamentares-dos-eua.ghtml",
+      "publishedAt": "2026-12-27T19:25:52.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T19:36:25.850Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d696425ff9917597405a93f0",
+      "title": "Rússia extradita suposto espião em acordo para retorno de brasileiros detidos",
+      "summary": "Autoridades russas vinham vinculando, em reuniões reservadas em Brasília, a liberação de brasileiros à entrega de Sergey Cherkasov há pelo menos cinco meses. O acordo envolveu a volta de Letícia Villar e outros cinco brasileiros detidos na Rússia.",
+      "repertoryTip": "Cite como exemplo de geopolítica e negociações diplomáticas entre países, abordando soberania nacional, direitos humanos e relações internacionais em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Direitos Humanos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cr622qg2371xo",
+      "publishedAt": "2026-12-27T19:24:46.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T19:36:25.850Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9e3332a94aed0f32d88ca2c7",
       "title": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
       "summary": "Letícia Villar voltou ao Brasil após ser expulsa da Rússia, onde esteve detida desde julho de 2025. O governo brasileiro informou que extraditou um russo que cumpria pena no país desde 2023, após tratativas diplomáticas entre as duas nações.",
@@ -113,6 +196,34 @@
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T18:36:33.134Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "4e5decd9053696fad05653a5",
+      "title": "Jogadora Letícia Villar retorna ao Brasil após prisão na Rússia",
+      "summary": "Letícia Villar, jogadora brasileira de futebol de areia, retornou ao Brasil após permanecer presa na Rússia desde julho de 2025. Ela chegou a Brasília acompanhada de outros cinco brasileiros detidos no país.",
+      "repertoryTip": "Cite como exemplo de proteção consular, direitos de cidadãos brasileiros no exterior e negociações diplomáticas para libertação de detidos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Relações Internacionais",
+        "Cidadania"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/quem-e-leticia-villar.ghtml",
+      "publishedAt": "2026-12-27T18:27:08.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T19:36:25.850Z",
+      "relevanceScore": 4
     },
     {
       "id": "70c4317399247b4cce7e89f3",
@@ -25233,6 +25344,15 @@
   ],
   "syncRuns": [
     {
+      "id": 708,
+      "checkedAt": "2026-12-27T19:36:06.204Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 707,
       "checkedAt": "2026-12-27T19:06:15.614Z",
       "sourcesChecked": 33,
@@ -25402,16 +25522,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 688,
-      "checkedAt": "2026-12-27T09:36:06.531Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T19:06:15.614Z"
+  "updatedAt": "2026-12-27T19:36:06.204Z"
 }
