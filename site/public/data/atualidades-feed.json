@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "9836816ca56e276d7347bf53",
+      "title": "Índia inaugura maior museu do mundo sobre civilização indiana em 2027",
+      "summary": "Em 2027, será inaugurada a primeira fase de um ambicioso museu da civilização indiana, que contará os 5 mil anos de história do país. O projeto é apresentado como uma forma de narrar a história de 1,5 bilhão de pessoas.",
+      "repertoryTip": "Cite em redações sobre patrimônio cultural, identidade nacional e relações internacionais, mostrando como museus e instituições culturais constroem narrativas históricas e soft power geopolítico.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Índia",
+        "Museus",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqvg2rgp8g04o",
+      "publishedAt": "2026-12-27T13:01:38.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T13:06:33.823Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "51fc10bb482b615fe1bfd749",
+      "title": "Estresse térmico causado por temperaturas extremas traz riscos à saúde",
+      "summary": "O estresse térmico, fenômeno provocado por temperaturas extremas, traz riscos para a saúde e, em casos graves, pode causar até a morte. A reportagem explica como se prevenir do problema.",
+      "repertoryTip": "Use em redações sobre mudanças climáticas, saúde pública e vulnerabilidade social, relacionando ondas de calor ao impacto na população e à necessidade de políticas de adaptação urbana.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Saúde Pública",
+        "Ondas de Calor",
+        "Estresse Térmico"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-que-%C3%A9-estresse-t%C3%A9rmico-causado-por-temperaturas-extremas/a-70322402?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T12:56:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T13:06:33.823Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6fb5e5594f1f8857fdc36f45",
+      "title": "Projeto reintroduz antas na Mata Atlântica do Rio após mais de 100 anos",
+      "summary": "Quatro antas da espécie Tapirus terrestris serão reintroduzidas na Mata Atlântica de Guapimirim, na Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras. Os animais saíram do refúgio biológico da Itaipu Binacional, no Paraná, e chegaram ao Parque Estadual dos Três Picos no dia 9 de dezembro.",
+      "repertoryTip": "Cite como exemplo de restauração ecológica e conservação da biodiversidade em redações sobre meio ambiente, destacando a parceria entre instituições públicas e privadas para recuperar espécies extintas localmente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Mata Atlântica",
+        "Conservação de Espécies",
+        "Refauna"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
+      "publishedAt": "2026-12-27T12:49:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T13:06:33.823Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5da7958b75df839a701d2574",
       "title": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
       "summary": "Eratóstenes de Cirene conseguiu estimar, com boa precisão, o tamanho da circunferência do planeta. O texto destaca o avanço científico da antiguidade e a determinação da forma da Terra por um sábio africano.",
@@ -141,6 +227,35 @@
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T11:36:30.370Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "194aed1b5601294f2b548d96",
+      "title": "UEM amplia fomento artístico e fortalece política cultural em 2026",
+      "summary": "Balanço destaca expansão das bolsas, circulação artística regional e avanços nos projetos de restauro, reforçando o papel da universidade na promoção da cultura e da arte na região.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de cultura, democratização do acesso à arte e o papel das universidades na promoção de direitos culturais e patrimônio imaterial.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Política Cultural",
+        "Universidade",
+        "Arte",
+        "Patrimônio"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-amplia-fomento-artistico-e-fortalece-politica-cultural-em-2026",
+      "publishedAt": "2026-12-27T11:00:07.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T13:06:33.823Z",
+      "relevanceScore": 4
     },
     {
       "id": "2ff031e28d10cb364278c8c0",
@@ -24300,6 +24415,15 @@
   ],
   "syncRuns": [
     {
+      "id": 695,
+      "checkedAt": "2026-12-27T13:06:11.539Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 694,
       "checkedAt": "2026-12-27T12:36:28.337Z",
       "sourcesChecked": 33,
@@ -24469,16 +24593,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 675,
-      "checkedAt": "2026-12-27T03:06:12.706Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T12:36:28.337Z"
+  "updatedAt": "2026-12-27T13:06:11.539Z"
 }
