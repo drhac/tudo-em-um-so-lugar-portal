@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "id": "e52a18e3ef42d70b70cee022",
+      "title": "A raridade evolutiva do Jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca",
+      "summary": "O Jacu-cigano nasce com garras nas asas, sobe em árvores, nada antes de voar e digere alimentos como uma vaca. Sua evolução continua sendo um enigma para os cientistas.",
+      "repertoryTip": "Use como repertório de biodiversidade amazônica e adaptações evolutivas, conectando biologia, geografia e conservação ambiental em argumentos de redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Amazônia",
+        "Biodiversidade",
+        "Evolução",
+        "Fauna"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq800v45dekno",
+      "publishedAt": "2026-12-27T18:32:20.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:36:33.134Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3ed79567b038948ddbe1600b",
+      "title": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
+      "summary": "Quatro pessoas, entre elas uma menina de 11 anos, morreram em ataques aéreos e disparos israelenses na Faixa de Gaza, segundo serviços de emergência do território palestino. A região foi devastada pela guerra entre Israel e o grupo islamista palestino Hamas.",
+      "repertoryTip": "Cite como exemplo de conflito geopolítico contemporâneo, crise humanitária e impactos sobre civis, especialmente crianças, em redações sobre direitos humanos e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Hamas",
+        "Faixa de Gaza",
+        "Direitos humanos",
+        "Guerra"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-israelenses-deixam-quatro-mortos-em-gaza-incluindo-crianca.ghtml",
+      "publishedAt": "2026-12-27T18:30:15.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:36:33.134Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "70c4317399247b4cce7e89f3",
+      "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+      "summary": "O adiamento da Reforma Tributária postergou para 1º de março de 2027 a obrigatoriedade de inscrição no CNPJ técnico para pessoas físicas de determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam cadastrar-se até 31 de dezembro.",
+      "repertoryTip": "Cite como exemplo de impacto da Reforma Tributária na formalização do trabalho autônomo e na arrecadação federal, conectando economia e direitos trabalhistas na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "CNPJ técnico",
+        "Trabalho autônomo",
+        "Formalização"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+      "publishedAt": "2026-12-27T18:24:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:36:33.134Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "484b0d64ce913f7e56ace98f",
+      "title": "Trump anuncia que vai proibir envio de dinheiro dos EUA à Somália",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou que pretende assinar ordem executiva para proibir o envio de dinheiro dos EUA para a Somália. Ele alegou, sem apresentar provas, que valores enviados por imigrantes somalis frequentemente acabam sendo usados indevidamente.",
+      "repertoryTip": "Cite como exemplo de política migratória restritiva, remessas internacionais e impacto de decisões unilaterais de potências sobre países em desenvolvimento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "Remessas internacionais",
+        "Política externa dos EUA",
+        "Somália"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-vai-proibir-envio-de-dinheiro-dos-eua-a-somalia.ghtml",
+      "publishedAt": "2026-12-27T18:16:07.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:36:33.134Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0f1115de62887b46f7acc017",
       "title": "Alemanha já teve mais de 40 fronteiras antes de se tornar um país",
       "summary": "A Alemanha como nação só passou a existir em 1871. Antes disso, reis e nobres disputavam territórios fragmentados, deixando marcas que persistem até hoje.",
@@ -53,6 +169,35 @@
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T18:06:25.563Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "806e4c0f204e3618c19cd12b",
+      "title": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
+      "summary": "Dois militares do Corpo de Bombeiros morreram no combate a um incêndio de grandes proporções no bairro do Méier, zona norte do Rio de Janeiro. Um dos militares chegou a ser levado ao hospital, mas não resistiu; o outro combatia as chamas no subsolo da loja.",
+      "repertoryTip": "Use como exemplo de riscos enfrentados por profissionais de segurança pública e importância de investimentos em prevenção e equipamentos de combate a incêndios urbanos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Segurança pública",
+        "Corpo de Bombeiros",
+        "Incêndio urbano",
+        "Trabalho"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
+      "publishedAt": "2026-12-27T17:56:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T18:36:33.134Z",
+      "relevanceScore": 3
     },
     {
       "id": "c3896a3e969aafc14199f9ee",
@@ -24977,6 +25122,15 @@
   ],
   "syncRuns": [
     {
+      "id": 706,
+      "checkedAt": "2026-12-27T18:36:14.515Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 705,
       "checkedAt": "2026-12-27T18:06:09.093Z",
       "sourcesChecked": 33,
@@ -25146,16 +25300,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 686,
-      "checkedAt": "2026-12-27T08:36:10.741Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T18:06:09.093Z"
+  "updatedAt": "2026-12-27T18:36:14.515Z"
 }
