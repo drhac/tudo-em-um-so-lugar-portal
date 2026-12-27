@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "2e3ea8540a33dd0df12cf83b",
+      "title": "Eratóstenes provou que a Terra é redonda há mais de 2 mil anos com um graveto",
+      "summary": "Eratóstenes de Cirene, que viveu entre 276 a.C. e 194 a.C., utilizou o fenômeno do solstício de verão para demonstrar que a Terra é redonda e estimou com precisão o tamanho da circunferência do planeta.",
+      "repertoryTip": "Cite como exemplo de avanço científico antigo e método empírico para defender a importância da ciência e da educação na Redação do ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Astronomia Antiga",
+        "Ciência",
+        "Terra"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cv988yer4y40o",
+      "publishedAt": "2026-12-27T11:30:28.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T11:36:30.370Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0298867ee8ba239aea320997",
+      "title": "Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
+      "summary": "Israel realizou uma série de ataques aéreos no Vale do Bekaa, no leste do Líbano, um dia após matar um comandante militar do Hezbollah em bombardeio ao sul de Beirute. O grupo é apoiado pelo Irã.",
+      "repertoryTip": "Cite para abordar conflitos no Oriente Médio, influência de potências regionais e impactos humanitários de guerras em redações de vestibular.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito no Oriente Médio",
+        "Hezbollah",
+        "Líbano",
+        "Israel"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-lanca-onda-de-ataques-no-libano-apos-matar-comandante-do-hezbollah.ghtml",
+      "publishedAt": "2026-12-27T11:19:17.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T11:36:30.370Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5d713c5088939627f0290032",
+      "title": "EUA mobilizam aviões militares perto de Cuba e elevam tensão",
+      "summary": "O deslocamento de 22 aviões-tanque, aeronaves de resgate e um navio de guerra aumenta especulações sobre possível ação militar americana contra Havana. O governo cubano afirma que não haverá rendição.",
+      "repertoryTip": "Use como repertório de geopolítica e relações internacionais para discutir tensões globais, soberania nacional e conflitos contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "EUA",
+        "Cuba",
+        "Tensão Militar"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-mobilizam-avi%C3%B5es-militares-perto-de-cuba-e-elevam-tens%C3%A3o/a-80300672?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T11:03:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T11:36:30.370Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2ff031e28d10cb364278c8c0",
       "title": "Governo do Reino Unido propõe abolição da Câmara dos Lordes após quase 7 séculos",
       "summary": "O primeiro-ministro Andy Burnham defendeu o fim da Câmara dos Lordes, afirmando que o Reino Unido não pode ser um 'Estado-museu' onde a pompa e a cerimônia importem mais do que a confiança na política. A proposta causa grande repercussão por encerrar uma instituição com quase 700 anos de história.",
@@ -85,6 +170,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "f71bb3db8ea717a1975ac5c3",
+      "title": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
+      "summary": "A família Miloch produz e vende relógios cuco artesanais na zona rural de Araçatuba (SP), originários da Floresta Negra, na Alemanha. O objetivo é incluir a propriedade na rota turística do município.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial, imigração europeia no Brasil e valorização de tradições artesanais em redações sobre cultura e identidade.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Imigração Alemã",
+        "Artesanato",
+        "Turismo"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
+      "publishedAt": "2026-12-27T10:30:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T11:36:30.370Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "016348eda063667de3529445",
       "title": "Reino Unido propõe abolição da Câmara dos Lordes após quase 7 séculos",
       "summary": "O governo britânico pretende abolir a Câmara dos Lordes, instituição que sobreviveu a uma revolução e perdeu seus aristocratas hereditários. A medida reacende o debate sobre quem deve fazer as leis em uma democracia.",
@@ -109,6 +223,35 @@
       "publishedAt": "2026-12-27T10:29:09.000Z",
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T10:36:36.245Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7eaf14380fab63948e490ddd",
+      "title": "Profissionais que abandonaram carreiras para produzir conteúdo erótico",
+      "summary": "Brasileiros que largaram empregos formais para trabalhar em plataformas eróticas falam sobre os desafios da mudança. Especialistas apontam falta de regulamentação e dificuldades enfrentadas.",
+      "repertoryTip": "Use para discutir transformação do mundo do trabalho, informalidade, regulamentação de novas profissões e direitos trabalhistas na Redação do ENEM.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Trabalho",
+        "Novas Profissões",
+        "Regulamentação",
+        "Economia Digital"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/profissionais-que-abandonaram-carreiras-para-produzir-conte%C3%BAdo-er%C3%B3tico/a-80156437?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T09:37:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T11:36:30.370Z",
       "relevanceScore": 4
     },
     {
@@ -498,6 +641,33 @@
       "publishedDate": "2026-12-26",
       "curatedAt": "2026-12-26T19:36:24.803Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "b9209a52d16d96c279b4960c",
+      "title": "Palmeirenses Gómez e Flaco disputam Rei da América com Messi e Paredes",
+      "summary": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026. Disputam a honraria com Lionel Messi e Leandro Paredes.",
+      "repertoryTip": "Use como exemplo de cultura esportiva e projeção internacional do futebol brasileiro em redações sobre lazer, identidade nacional ou soft power.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Futebol",
+        "Prêmio Rei da América",
+        "Libertadores",
+        "Esportes"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+      "publishedAt": "2026-12-26T19:04:00.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-27T11:36:30.370Z",
+      "relevanceScore": 3
     },
     {
       "id": "9038bc45f8f867fe137735f6",
@@ -24044,6 +24214,15 @@
   ],
   "syncRuns": [
     {
+      "id": 692,
+      "checkedAt": "2026-12-27T11:36:12.163Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 691,
       "checkedAt": "2026-12-27T11:06:07.368Z",
       "sourcesChecked": 33,
@@ -24213,16 +24392,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 672,
-      "checkedAt": "2026-12-27T01:36:14.956Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T11:06:07.368Z"
+  "updatedAt": "2026-12-27T11:36:12.163Z"
 }
