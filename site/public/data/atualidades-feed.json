@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "68017f7197cea2c8e9e866ea",
+      "title": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
+      "summary": "Apesar dos alertas sobre os riscos de viajar para Burkina Faso, o país tem atraído criadores de conteúdo de várias partes do mundo. A reportagem analisa o fenômeno do turismo de influência em regiões de alta vulnerabilidade e instabilidade.",
+      "repertoryTip": "Use para discutir o impacto das redes sociais na percepção de risco, o turismo irresponsável e as desigualdades globais entre países africanos e o restante do mundo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Burkina Faso",
+        "Turismo",
+        "Influenciadores Digitais",
+        "Desigualdade Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6m2llwxy0rdo",
+      "publishedAt": "2026-12-27T17:17:25.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T17:36:29.219Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "477a44af9e8198f4b6d33b44",
+      "title": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
+      "summary": "As forças ucranianas atacaram uma fábrica russa de armas na região de Bryansk utilizando, pela primeira vez, apenas tecnologia doméstica de mísseis. O alvo foi a fábrica Elektrodetal, que produz componentes eletrônicos para mísseis russos Kinzhal e Iskander.",
+      "repertoryTip": "Cite como exemplo de autonomia tecnológica militar e soberania nacional em conflitos contemporâneos, abordando a geopolítica do Leste Europeu e a busca por independência de fornecedores externos de armamento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Tecnologia Militar",
+        "Soberania Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/ucrania-anuncia-ataque-inedito-a-russia-usando-apenas-misseis-proprios.ghtml",
+      "publishedAt": "2026-12-27T17:15:24.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T17:36:29.219Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "988b7692671f8e8b8f0e858a",
       "title": "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
       "summary": "Amir Yaron anunciou que deixará o cargo em março, quase dois anos antes do fim de seu segundo mandato. Ele esteve à frente da instituição por oito anos, guiando a economia de Israel durante a pandemia de Covid-19 e três anos de guerra.",
@@ -26,6 +81,34 @@
       "publishedAt": "2026-12-27T16:55:59.000Z",
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T17:06:28.707Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "591ca47b211dc4d020ce4aaa",
+      "title": "Tumulto em show de rapper francês deixa dezenas de mortos em Camarões",
+      "summary": "Uma multidão tentava entrar em um estádio na capital de Camarões para assistir a apresentação do rapper Tiakola. O incidente provocou mais de 20 mortes e deixou feridos, resultando no cancelamento do espetáculo.",
+      "repertoryTip": "Aborde como repertório sobre segurança pública, gestão de grandes eventos e a vulnerabilidade de populações em países em desenvolvimento diante de aglomerações descontroladas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Camarões",
+        "Segurança Pública",
+        "Aglomeração",
+        "Mortes Acidentais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/tumulto-em-show-de-rapper-franc%C3%AAs-deixa-dezenas-de-mortos-em-camar%C3%B5es/a-80301552?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T16:54:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T17:36:29.219Z",
       "relevanceScore": 4
     },
     {
@@ -226,6 +309,34 @@
       "publishedAt": "2026-12-27T15:14:00.000Z",
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T15:36:42.806Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "81acab0d04855f6b7f8c6e5b",
+      "title": "De quanta água o organismo precisa e para quê?",
+      "summary": "O texto explica que o ser humano pode passar três minutos sem oxigênio, 30 dias sem comida, mas apenas três dias sem ingerir líquido. Também alerta que o excesso de água pode ser fatal para o funcionamento do corpo.",
+      "repertoryTip": "Utilize em redações sobre saúde pública, direito à água e saneamento básico, conectando a necessidade biológica da água com políticas de acesso universal a recursos hídricos.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Água",
+        "Saneamento Básico",
+        "Biologia Humana"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/de-quanta-%C3%A1gua-o-organismo-precisa-e-para-qu%C3%AA/a-61989562?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T14:04:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T17:36:29.219Z",
       "relevanceScore": 4
     },
     {
@@ -24757,6 +24868,15 @@
   ],
   "syncRuns": [
     {
+      "id": 704,
+      "checkedAt": "2026-12-27T17:36:12.517Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 703,
       "checkedAt": "2026-12-27T17:06:07.992Z",
       "sourcesChecked": 33,
@@ -24926,16 +25046,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 684,
-      "checkedAt": "2026-12-27T07:36:26.787Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 12,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T17:06:07.992Z"
+  "updatedAt": "2026-12-27T17:36:12.517Z"
 }
