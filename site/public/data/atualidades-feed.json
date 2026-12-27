@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "016348eda063667de3529445",
+      "title": "Reino Unido propõe abolição da Câmara dos Lordes após quase 7 séculos",
+      "summary": "O governo britânico pretende abolir a Câmara dos Lordes, instituição que sobreviveu a uma revolução e perdeu seus aristocratas hereditários. A medida reacende o debate sobre quem deve fazer as leis em uma democracia.",
+      "repertoryTip": "Cite como exemplo de reforma institucional e tensão entre tradição e democracia representativa em redações sobre poder político e cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Reino Unido",
+        "Democracia",
+        "Instituições Políticas"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmdxxyg0dvdwo",
+      "publishedAt": "2026-12-27T10:29:09.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T10:36:36.245Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "73fb85a340288cf529ead226",
       "title": "Sérvia realiza eleição presidencial após explosões mortais em fábrica",
       "summary": "Os sérvios votaram em 27 de dezembro de 2026 em uma eleição presidencial marcada por explosões mortais em uma fábrica de explosivos. O movimento estudantil deve obter mais uma vitória no pleito, segundo a apuração oficial.",
@@ -23905,6 +23932,15 @@
   ],
   "syncRuns": [
     {
+      "id": 690,
+      "checkedAt": "2026-12-27T10:36:22.613Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 689,
       "checkedAt": "2026-12-27T10:06:06.732Z",
       "sourcesChecked": 33,
@@ -24074,16 +24110,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 670,
-      "checkedAt": "2026-12-27T00:36:13.542Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T10:06:06.732Z"
+  "updatedAt": "2026-12-27T10:36:22.613Z"
 }
