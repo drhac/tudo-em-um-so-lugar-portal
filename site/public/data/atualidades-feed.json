@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "7e2016450493645f5d39a45a",
+      "title": "Inmet emite alerta de onda de calor para dez estados e Distrito Federal",
+      "summary": "O Instituto Nacional de Meteorologia emitiu alerta de grande perigo por onda de calor até 29 de dezembro, afetando dez estados e o Distrito Federal. São esperadas temperaturas 5 graus Celsius acima da média em regiões de Bahia, Goiás, Minas Gerais, Rio de Janeiro, Mato Grosso do Sul e São Paulo, além de partes de Mato Grosso, Paraná, Piauí e outros estados.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e vulnerabilidade urbana em redações sobre meio ambiente, saúde pública e políticas de adaptação climática.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "saude"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Onda de Calor",
+        "Inmet",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
+      "publishedAt": "2026-12-27T15:37:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T16:06:23.961Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "44324cd78bc861d5ad892dd6",
       "title": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
       "summary": "A Secretaria de Relações Públicas do Senado realizou ensaio geral para a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin no Congresso Nacional. A equipe simulou roteiros para dias de sol e chuva e ajustou posicionamento e movimentação das autoridades. Pela primeira vez, a posse presidencial será realizada em 5 de janeiro.",
@@ -24615,6 +24644,15 @@
   ],
   "syncRuns": [
     {
+      "id": 701,
+      "checkedAt": "2026-12-27T16:06:07.700Z",
+      "sourcesChecked": 28,
+      "candidatesFound": 15,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 700,
       "checkedAt": "2026-12-27T15:36:27.708Z",
       "sourcesChecked": 33,
@@ -24784,16 +24822,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 681,
-      "checkedAt": "2026-12-27T06:06:14.207Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T15:36:27.708Z"
+  "updatedAt": "2026-12-27T16:06:07.700Z"
 }
