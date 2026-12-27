@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "a8cc2ee3f0e9bb34f1082238",
+      "title": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em Mato Grosso do Sul",
+      "summary": "O Banco do Brasil anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas fortes chuvas em Mato Grosso do Sul durante o Natal. O pacote inclui assistência humanitária, condições especiais de crédito, prorrogação de financiamentos e atendimento prioritário para acionamento de seguros.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de enfrentamento a desastres climáticos e apoio à agricultura familiar em redações sobre meio ambiente e desenvolvimento regional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Chuvas Extremas",
+        "Mato Grosso do Sul",
+        "Crédito Rural",
+        "Desastres Climáticos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T14:06:22.048Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7ea26b84062047e02ec7a928",
+      "title": "Rio de Janeiro enfrenta quinto dia em alerta máximo de calor",
+      "summary": "A cidade do Rio de Janeiro está no nível máximo de alerta para calor desde quarta-feira (23), com previsão de temperaturas alcançando 40 graus Celsius. A Prefeitura pede que a população redobre atenção com idosos, crianças e animais, reforçando hidratação e busca por locais mais frescos.",
+      "repertoryTip": "Cite como exemplo de ondas de calor e eventos climáticos extremos em redações sobre mudanças climáticas, saúde pública e políticas de adaptação urbana.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Mudanças Climáticas",
+        "Saúde Pública",
+        "Cidade do Rio de Janeiro"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
+      "publishedAt": "2026-12-27T13:48:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T14:06:22.048Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2d581d9aa35f0ef1362eebed",
+      "title": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
+      "summary": "A Rússia voltou a atacar a Ucrânia logo após o fim do cessar-fogo de Natal, deixando 10 mortos em diversas regiões. Autoridades de países europeus vizinhos relataram queda de drones e violações de seus espaços aéreos. Na região de Donetsk, quatro pessoas morreram, segundo o governador local.",
+      "repertoryTip": "Use como repertório sobre conflitos geopolíticos contemporâneos, soberania nacional e crises de segurança internacional em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra na Ucrânia",
+        "Conflito Rússia-Ucrânia",
+        "Segurança Internacional",
+        "Drones Militares"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-russos-matam-10-na-ucrania-paises-vizinhos-relatam-queda-de-drones.ghtml",
+      "publishedAt": "2026-12-27T13:47:57.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T14:06:22.048Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2cc62bb1e5ad209b3397de3f",
       "title": "PF prende advogado investigado por incitar atentado contra Lula",
       "summary": "A Polícia Federal prendeu o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores durante a cerimônia de posse presidencial, marcada para 5 de janeiro, em Brasília. A prisão foi realizada pela Força Integrada de Combate ao Crime Organizado em Minas Gerais (Ficco/MG).",
@@ -24442,6 +24529,15 @@
   ],
   "syncRuns": [
     {
+      "id": 697,
+      "checkedAt": "2026-12-27T14:06:04.972Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 696,
       "checkedAt": "2026-12-27T13:36:15.806Z",
       "sourcesChecked": 33,
@@ -24611,16 +24707,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 677,
-      "checkedAt": "2026-12-27T04:06:09.495Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T13:36:15.806Z"
+  "updatedAt": "2026-12-27T14:06:04.972Z"
 }
