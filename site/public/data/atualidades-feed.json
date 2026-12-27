@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "2ff031e28d10cb364278c8c0",
+      "title": "Governo do Reino Unido propõe abolição da Câmara dos Lordes após quase 7 séculos",
+      "summary": "O primeiro-ministro Andy Burnham defendeu o fim da Câmara dos Lordes, afirmando que o Reino Unido não pode ser um 'Estado-museu' onde a pompa e a cerimônia importem mais do que a confiança na política. A proposta causa grande repercussão por encerrar uma instituição com quase 700 anos de história.",
+      "repertoryTip": "Use como repertório de geopolítica e sistemas políticos para contrastar monarquia constitucional, democracia representativa e reformas institucionais em países desenvolvidos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Reino Unido",
+        "Democracia",
+        "Reforma Política",
+        "Monarquia Constitucional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Filosofia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/o-que-e-a-camara-dos-lordes-que-o-governo-do-reino-unido-quer-abolir-apos-quase-7-seculos-de-historia.ghtml",
+      "publishedAt": "2026-12-27T10:50:20.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T11:06:25.154Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a260a9e0f59c2ebbb83b7045",
+      "title": "Senado vota projeto que garante acompanhante para pessoas com deficiência em exames médicos",
+      "summary": "O Plenário do Senado deve votar em regime de urgência o projeto que altera o Estatuto da Pessoa com Deficiência para garantir o direito a acompanhante em atendimentos, procedimentos e exames médicos. A relatora, senadora Mara Gabrilli, citou pesquisas que apontam dificuldades de comunicação entre profissionais de saúde e pacientes com deficiência.",
+      "repertoryTip": "Cite como exemplo de avanço na acessibilidade e direitos humanos no SUS, defendendo a inclusão e a dignidade da pessoa com deficiência no acesso à saúde pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Direitos da Pessoa com Deficiência",
+        "Acessibilidade na Saúde",
+        "Estatuto da Pessoa com Deficiência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/direito-a-acompanhante-para-pessoas-com-deficiencia-em-exames-vai-ao-plenario",
+      "publishedAt": "2026-12-27T10:44:47.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T11:06:25.154Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "230a8a6969d6b54e77a44c88",
+      "title": "Projeto libera tratores e máquinas agrícolas nos acostamentos de rodovias e vai à sanção",
+      "summary": "O PL 6.124/2026 autoriza a circulação de tratores e máquinas agrícolas nos acostamentos das rodovias e inclui regras sobre Carteira Nacional de Habilitação (CNH), física e digital, e atividades de leiloeiros. A Câmara rejeitou as mudanças do Senado, alertando para a mistura de temas distintos na mesma lei.",
+      "repertoryTip": "Aplique em redações sobre infraestrutura, segurança no trânsito e desenvolvimento do agronegócio, discutindo a regulação de veículos agrícolas em vias públicas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Infraestrutura de Transportes",
+        "Agronegócio",
+        "Segurança no Trânsito",
+        "Legislação de Trânsito"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Direito"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/autorizacao-para-tratores-circularem-em-acostamentos-vai-a-sancao",
+      "publishedAt": "2026-12-27T10:41:23.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T11:06:25.154Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "016348eda063667de3529445",
       "title": "Reino Unido propõe abolição da Câmara dos Lordes após quase 7 séculos",
       "summary": "O governo britânico pretende abolir a Câmara dos Lordes, instituição que sobreviveu a uma revolução e perdeu seus aristocratas hereditários. A medida reacende o debate sobre quem deve fazer as leis em uma democracia.",
@@ -109,6 +193,34 @@
       "publishedAt": "2026-12-27T03:21:21.000Z",
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T03:36:21.862Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6c2cfa24bdc50f5bc7611e87",
+      "title": "Tumulto antes de show deixa 9 mortos em estádio de Camarões",
+      "summary": "Pelo menos nove pessoas morreram em um tumulto no Estádio Militar de Yaoundé, em Camarões, enquanto espectadores tentavam entrar para um show do rapper francês Tiakola. O caso ocorreu em 26 de dezembro de 2026, segundo a rádio pública local.",
+      "repertoryTip": "Use como exemplo de falhas em gestão de grandes eventos, segurança pública e planejamento urbano em países em desenvolvimento, abordando desigualdade e falta de infraestrutura.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Grandes Eventos",
+        "África",
+        "Gestão de Crises"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-show-mortos-camaroes.ghtml",
+      "publishedAt": "2026-12-27T02:49:06.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-27T11:06:25.154Z",
       "relevanceScore": 4
     },
     {
@@ -23932,6 +24044,15 @@
   ],
   "syncRuns": [
     {
+      "id": 691,
+      "checkedAt": "2026-12-27T11:06:07.368Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 690,
       "checkedAt": "2026-12-27T10:36:22.613Z",
       "sourcesChecked": 33,
@@ -24101,16 +24222,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 671,
-      "checkedAt": "2026-12-27T01:06:17.378Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T10:36:22.613Z"
+  "updatedAt": "2026-12-27T11:06:07.368Z"
 }
