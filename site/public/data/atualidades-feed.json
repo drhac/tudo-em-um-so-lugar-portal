@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "2cc62bb1e5ad209b3397de3f",
+      "title": "PF prende advogado investigado por incitar atentado contra Lula",
+      "summary": "A Polícia Federal prendeu o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores durante a cerimônia de posse presidencial, marcada para 5 de janeiro, em Brasília. A prisão foi realizada pela Força Integrada de Combate ao Crime Organizado em Minas Gerais (Ficco/MG).",
+      "repertoryTip": "Cite como exemplo de ameaças à democracia e ao Estado Democrático de Direito, abordando a importância das instituições de segurança e do combate à violência política na Redação do ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Democracia",
+        "Violência Política"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+      "publishedAt": "2026-12-27T13:17:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T13:36:29.862Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9836816ca56e276d7347bf53",
       "title": "Índia inaugura maior museu do mundo sobre civilização indiana em 2027",
       "summary": "Em 2027, será inaugurada a primeira fase de um ambicioso museu da civilização indiana, que contará os 5 mil anos de história do país. O projeto é apresentado como uma forma de narrar a história de 1,5 bilhão de pessoas.",
@@ -24415,6 +24442,15 @@
   ],
   "syncRuns": [
     {
+      "id": 696,
+      "checkedAt": "2026-12-27T13:36:15.806Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 13,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 695,
       "checkedAt": "2026-12-27T13:06:11.539Z",
       "sourcesChecked": 33,
@@ -24584,16 +24620,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 676,
-      "checkedAt": "2026-12-27T03:36:11.200Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T13:06:11.539Z"
+  "updatedAt": "2026-12-27T13:36:15.806Z"
 }
