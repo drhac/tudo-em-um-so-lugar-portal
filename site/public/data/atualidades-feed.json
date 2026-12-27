@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "669e468224b50ca31a1be1bb",
+      "title": "Trump anuncia que não assinará lei sobre exportação de chips de IA e critica impactos na relação com a China",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou que não assinará a Lei de Modernização dos Controles de Exportação de 2026, que trata das restrições à venda de tecnologias americanas para outros países, incluindo chips de inteligência artificial (IA).",
+      "repertoryTip": "Cite como exemplo de disputa tecnológica e geopolítica entre EUA e China, abordando protecionismo, inovação tecnológica e relações internacionais na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Inteligência Artificial",
+        "Comércio Internacional",
+        "EUA e China"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
+      "publishedAt": "2026-12-27T21:56:15.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T22:06:36.081Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ef7ad96285a6ab12ed1937fc",
+      "title": "Líder da esquerda francesa denuncia preparação de 'invasão violenta' de Cuba pelos EUA",
+      "summary": "Jean-Luc Mélenchon, candidato da esquerda radical à Presidência da França, acusou os Estados Unidos de preparar uma 'invasão violenta e destrutiva' de Cuba, em um momento de tensão política.",
+      "repertoryTip": "Utilize para discutir soberania nacional, intervencionismo estrangeiro e conflitos ideológicos na América Latina e no contexto da Guerra Fria contemporânea.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "EUA",
+        "Intervencionismo"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/lider-da-esquerda-francesa-denuncia-preparacao-de-invasao-violenta-de-cuba-pelos-eua.ghtml",
+      "publishedAt": "2026-12-27T21:42:47.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T22:06:36.081Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a8a315d31cd1a01420ea8860",
+      "title": "Houthis reportam 18 mortos em ataque saudita em Taiz; governo nega",
+      "summary": "Os houthis afirmam que 18 pessoas morreram em ataques sauditas contra um mercado perto da cidade sitiada de Taiz, no Iêmen, enquanto as forças do governo negam a autoria.",
+      "repertoryTip": "Apresente como exemplo de conflito armado no Oriente Médio, crise humanitária e impactos da guerra sobre civis para redações sobre direitos humanos e paz.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Armado",
+        "Iêmen",
+        "Direitos Humanos",
+        "Crise Humanitária"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/ataque-taiz.ghtml",
+      "publishedAt": "2026-12-27T21:36:27.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T22:06:36.081Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a86c45947ac66293220215dd",
       "title": "Irã intensifica execuções e tortura de presos políticos, dizem ONGs",
       "summary": "Organizações de direitos humanos relatam que o Irã não executava presos políticos com tanta frequência há décadas. O aumento ocorre após milhares de manifestantes serem mortos a tiros em janeiro, com relatos de que o regime busca traumatizar uma geração.",
@@ -25569,6 +25655,15 @@
   ],
   "syncRuns": [
     {
+      "id": 713,
+      "checkedAt": "2026-12-27T22:06:20.703Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 712,
       "checkedAt": "2026-12-27T21:36:11.693Z",
       "sourcesChecked": 33,
@@ -25738,16 +25833,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 693,
-      "checkedAt": "2026-12-27T12:06:16.410Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T21:36:11.693Z"
+  "updatedAt": "2026-12-27T22:06:20.703Z"
 }
