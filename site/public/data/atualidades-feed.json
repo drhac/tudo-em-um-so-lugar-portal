@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "5da7958b75df839a701d2574",
+      "title": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
+      "summary": "Eratóstenes de Cirene conseguiu estimar, com boa precisão, o tamanho da circunferência do planeta. O texto destaca o avanço científico da antiguidade e a determinação da forma da Terra por um sábio africano.",
+      "repertoryTip": "Cite na redação como exemplo de contribuição da ciência africana e antiga para o conhecimento humano, desconstruindo eurocentrismo e valorizando o pensamento científico histórico.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "geografico"
+      ],
+      "topics": [
+        "Ciência Antiga",
+        "Astronomia",
+        "Eratóstenes",
+        "História da Ciência"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Física"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/o-genio-africano-que-ha-mais-de-2-mil-anos-com-um-graveto-provou-que-a-terra-e-redonda.ghtml",
+      "publishedAt": "2026-12-27T12:27:58.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T12:36:45.028Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "73388e97e9531f3eeade58c6",
+      "title": "Israel intensifica ataques no Líbano em meio a protestos internos",
+      "summary": "Bombardeios atingem reduto do Hezbollah um dia após a morte de um comandante do grupo. Em Tel Aviv, manifestações contra o novo governo deixam 123 feridos e levam a 100 detenções.",
+      "repertoryTip": "Cite como exemplo de conflito geopolítico contemporâneo no Oriente Médio, abordando tensões regionais, direitos humanos e impactos de crises políticas em populações civis.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Israel-Líbano",
+        "Geopolítica do Oriente Médio",
+        "Protestos Sociais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/israel-intensifica-ataques-no-l%C3%ADbano-em-meio-a-protestos-internos/a-80300736?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T12:12:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T12:36:45.028Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2e3ea8540a33dd0df12cf83b",
       "title": "Eratóstenes provou que a Terra é redonda há mais de 2 mil anos com um graveto",
       "summary": "Eratóstenes de Cirene, que viveu entre 276 a.C. e 194 a.C., utilizou o fenômeno do solstício de verão para demonstrar que a Terra é redonda e estimou com precisão o tamanho da circunferência do planeta.",
@@ -252,6 +309,35 @@
       "publishedAt": "2026-12-27T09:37:00.000Z",
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T11:36:30.370Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d2eaa66ad51b734e54a4f950",
+      "title": "Casal transforma tradição de família em fábrica de chocolates e aproveita casca do cacau para fazer chá no ES",
+      "summary": "O que antes ia para o lixo virou uma nova fonte de renda para uma fábrica de chocolates artesanais em Guarapari, na Grande Vitória. Ao perceber que as cascas do cacau eram descartadas durante a fabricação dos produtos, o casal decidiu aproveitá-las para produzir chá.",
+      "repertoryTip": "Use como repertório de economia criativa, sustentabilidade e reaproveitamento de resíduos, vinculando inovação produtiva a práticas ambientais e geração de renda local.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Economia Criativa",
+        "Sustentabilidade",
+        "Reaproveitamento de Resíduos",
+        "Agronegócio"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/casal-transforma-tradicao-de-familia-em-fabrica-de-chocolates-e-aproveita-casca-do-cacau-para-fazer-cha-no-es.ghtml",
+      "publishedAt": "2026-12-27T07:00:01.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T12:36:45.028Z",
       "relevanceScore": 4
     },
     {
@@ -24214,6 +24300,15 @@
   ],
   "syncRuns": [
     {
+      "id": 694,
+      "checkedAt": "2026-12-27T12:36:28.337Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 693,
       "checkedAt": "2026-12-27T12:06:16.410Z",
       "sourcesChecked": 33,
@@ -24383,16 +24478,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 674,
-      "checkedAt": "2026-12-27T02:36:18.874Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T12:06:16.410Z"
+  "updatedAt": "2026-12-27T12:36:28.337Z"
 }
