@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "ac1d15379a4695e0ba4e522b",
+      "title": "Israel mata comandante do Hezbollah em ataque ao sul de Beirute",
+      "summary": "O Exército israelense afirmou ter atingido um membro importante do braço armado do Hezbollah em Dawhet el Hoss, ao sul de Beirute, Líbano, em 26 de dezembro de 2026. O grupo apoiado pelo Irã confirmou a morte do comandante militar. Foi o primeiro ataque desse tipo contra uma figura de alta patente do grupo desde o cessar-fogo.",
+      "repertoryTip": "Cite como exemplo de conflito geopolítico no Oriente Médio, envolvendo atores estatais e não estatais (Israel, Irã, Hezbollah), para discutir segurança internacional, soberania e instabilidade regional em redações de Geografia e História.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Líbano",
+        "Hezbollah",
+        "Geopolítica do Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/exercito-israelense-mata-comandante-do-hezbollah-afirma-grupo.ghtml",
+      "publishedAt": "2026-12-27T05:00:15.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T05:06:22.952Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "eab52df8f92d896a0a1ef5bf",
       "title": "Cuba diz que não se renderá a agressão dos EUA, diz presidente",
       "summary": "O presidente de Cuba, Miguel Díaz-Canel, afirmou que o país não se renderá diante de uma agressão dos Estados Unidos, em meio a especulações sobre uma possível operação militar americana na ilha. A tensão aumentou após o deslocamento de tropas dos EUA nas últimas 24 horas.",
@@ -23820,6 +23847,15 @@
   ],
   "syncRuns": [
     {
+      "id": 679,
+      "checkedAt": "2026-12-27T05:06:09.808Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 678,
       "checkedAt": "2026-12-27T04:36:04.571Z",
       "sourcesChecked": 33,
@@ -23989,16 +24025,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 659,
-      "checkedAt": "2026-12-26T19:06:23.691Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T04:36:04.571Z"
+  "updatedAt": "2026-12-27T05:06:09.808Z"
 }
