@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "8d3e6bd419f6262bae3ed87b",
+      "title": "Lula confirma presença no Fórum Econômico Mundial de Davos em janeiro de 2027",
+      "summary": "O presidente Luiz Inácio Lula da Silva anunciou que participará do Fórum Econômico Mundial de Davos, na Suíça, entre 18 e 22 de janeiro de 2027. A confirmação foi feita durante transmissão ao vivo no YouTube ao lado do deputado André Janones. A última participação de Lula no evento foi em 2007, durante seu segundo mandato.",
+      "repertoryTip": "Cite como exemplo de inserção do Brasil no cenário econômico global e diálogo com lideranças internacionais em redações sobre geopolítica, desenvolvimento econômico e soberania nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Fórum Econômico Mundial",
+        "Geopolítica",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
+      "publishedAt": "2026-12-27T20:00:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T20:06:30.914Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4d50103064b5b69793dcb417",
+      "title": "Baleia-jubarte de 12 metros é encontrada morta em praia da Guatemala",
+      "summary": "Uma baleia-jubarte com cerca de 12 metros e 30 toneladas foi encontrada morta em uma praia do Pacífico na Guatemala, em Puerto San José. O Conselho Nacional de Áreas Protegidas informou que a causa da morte está sendo investigada. O cetáceo foi localizado por moradores no sábado, 26 de dezembro de 2026.",
+      "repertoryTip": "Use como repertório sobre biodiversidade marinha, impactos ambientais e necessidade de políticas de conservação de espécies ameaçadas em redações de ciências naturais e meio ambiente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Mudanças Climáticas",
+        "Conservação Marinha"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/baleia-jubarte-de-12-metros-aparece-morta-em-praia-da-guatemala-causa-e-investigada.ghtml",
+      "publishedAt": "2026-12-27T19:53:27.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T20:06:30.914Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5f55786c59ed672cc5fb76c8",
       "title": "Houthis assumem ataque a estação de energia em Jidá, Arábia Saudita",
       "summary": "Os houthis, grupo do Iêmen alinhado ao Irã, assumiram a autoria de um ataque a uma estação de transmissão de energia em Jidá, cidade da Arábia Saudita às margens do Mar Vermelho. O grupo também afirmou ter atacado uma usina de energia e um alvo sensível em Riad.",
@@ -81,6 +135,32 @@
       "publishedAt": "2026-12-27T19:24:46.000Z",
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T19:36:25.850Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d90c4ad609a5b689c05d4d21",
+      "title": "Idosa morre e quatro ficam feridas em incêndio em casa de repouso em SP",
+      "summary": "Uma idosa de 78 anos morreu e quatro outras, entre 60 e 96 anos, ficaram feridas em incêndio em casa de repouso na zona leste de São Paulo. O imóvel não estava liberado pelo Corpo de Bombeiros para funcionar. O fato ocorreu neste domingo, 27 de dezembro de 2026.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade do idoso, falta de fiscalização e necessidade de políticas públicas de proteção e cuidado à população idosa em redações sobre direitos humanos e saúde pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Idosos",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+      "publishedAt": "2026-12-27T19:21:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T20:06:30.914Z",
       "relevanceScore": 4
     },
     {
@@ -25344,6 +25424,15 @@
   ],
   "syncRuns": [
     {
+      "id": 709,
+      "checkedAt": "2026-12-27T20:06:15.414Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 708,
       "checkedAt": "2026-12-27T19:36:06.204Z",
       "sourcesChecked": 33,
@@ -25513,16 +25602,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 689,
-      "checkedAt": "2026-12-27T10:06:06.732Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T19:36:06.204Z"
+  "updatedAt": "2026-12-27T20:06:15.414Z"
 }
