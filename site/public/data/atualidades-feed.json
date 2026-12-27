@@ -116,6 +116,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "9d15ea673db82b82116e40d7",
+      "title": "Jogadora brasileira Letícia Villar é libertada em troca de presos com a Rússia e chega ao Espírito Santo",
+      "summary": "A jogadora brasileira de futebol de areia Letícia Villar chegou ao Espírito Santo após permanecer presa na Rússia desde julho de 2025. Ela desembarcou em Vitória acompanhada de outros cinco brasileiros, após troca de presos entre os dois países.",
+      "repertoryTip": "Cite como exemplo de diplomacia internacional, negociações bilaterais e proteção a cidadãos brasileiros no exterior em redações sobre geopolítica e direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Diplomacia",
+        "Direitos Humanos",
+        "Brasil e Rússia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml",
+      "publishedAt": "2026-12-27T20:53:49.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T22:36:32.129Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8b9a1aae52ba791c392ec62f",
       "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
       "summary": "Artigo de pesquisadores brasileiros defende o reconhecimento da ciência indígena como campo de conhecimento autônomo em relação à ciência ocidental. Os autores propõem diálogo entre os dois campos sem subordinação dos saberes indígenas às metodologias acadêmicas, visando fortalecer a adaptação do planeta às crises climática e de biodiversidade.",
@@ -982,6 +1011,35 @@
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T17:06:28.707Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "2b12518fe3c02afe58372735",
+      "title": "Marlene Dietrich completaria 125 anos; legado de oposição ao nazismo é lembrado",
+      "summary": "A atriz alemã Marlene Dietrich, ícone de Hollywood, completaria 125 anos em 27 de dezembro. Além de sua carreira artística, destacou-se por sua oposição ao nazismo e por sua postura cosmopolita e independente.",
+      "repertoryTip": "Use como repertório histórico-cultural sobre resistência ao nazismo, papel de intelectuais e artistas na Segunda Guerra Mundial e valores democráticos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Segunda Guerra Mundial",
+        "Nazismo",
+        "Resistência Cultural",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "História",
+        "Redação",
+        "Arte"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-legado-contempor%C3%A2neo-de-marlene-dietrich/a-60267649?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T15:48:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T22:36:32.129Z",
+      "relevanceScore": 4
     },
     {
       "id": "7e2016450493645f5d39a45a",
@@ -25655,6 +25713,15 @@
   ],
   "syncRuns": [
     {
+      "id": 714,
+      "checkedAt": "2026-12-27T22:36:15.664Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 713,
       "checkedAt": "2026-12-27T22:06:20.703Z",
       "sourcesChecked": 33,
@@ -25824,16 +25891,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 694,
-      "checkedAt": "2026-12-27T12:36:28.337Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T22:06:20.703Z"
+  "updatedAt": "2026-12-27T22:36:15.664Z"
 }
