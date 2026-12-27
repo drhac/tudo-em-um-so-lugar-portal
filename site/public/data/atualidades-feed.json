@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "44324cd78bc861d5ad892dd6",
+      "title": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
+      "summary": "A Secretaria de Relações Públicas do Senado realizou ensaio geral para a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin no Congresso Nacional. A equipe simulou roteiros para dias de sol e chuva e ajustou posicionamento e movimentação das autoridades. Pela primeira vez, a posse presidencial será realizada em 5 de janeiro.",
+      "repertoryTip": "Use como marco da democracia brasileira e transição de poder, abordando cerimônias republicanas, institucionalidade e a relevância simbólica da posse presidencial para a estabilidade política.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Posse Presidencial",
+        "Instituições Republicanas",
+        "Transição de Poder"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
+      "publishedAt": "2026-12-27T15:30:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T15:36:42.806Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "829969bc6739fe4dc16cdb6c",
+      "title": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
+      "summary": "Milhares de pessoas no Rio de Janeiro enfrentam calor extremo sem energia elétrica. Segundo a concessionária Light, 25.799 unidades consumidoras estavam sem fornecimento na capital às 11h37 de domingo (27), em nível máximo de alerta para altas temperaturas desde quarta-feira (23).",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade urbana diante de eventos climáticos extremos, discutindo infraestrutura energética, adaptação às mudanças climáticas e desigualdade no acesso a serviços essenciais na Redação do ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Energia Elétrica",
+        "Infraestrutura Urbana"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
+      "publishedAt": "2026-12-27T15:14:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T15:36:42.806Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ad4d783b66602951746d9b23",
+      "title": "Calor pode potencializar efeitos colaterais de remédios",
+      "summary": "Especialistas alertam que ondas de calor cada vez mais intensas podem potencializar efeitos colaterais de medicamentos. Defendem maior atenção de médicos e pacientes para ajuste de doses e possíveis mudanças regulatórias diante do aumento das temperaturas.",
+      "repertoryTip": "Relacione à interseção entre mudanças climáticas e saúde pública, discutindo impactos das ondas de calor no organismo, uso racional de medicamentos e necessidade de políticas de adaptação no SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Saúde Pública",
+        "Medicamentos",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Geografia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/calor-pode-potencializar-efeitos-colaterais-de-rem%C3%A9dios/a-75305377?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T15:14:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T15:36:42.806Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a8cc2ee3f0e9bb34f1082238",
       "title": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em Mato Grosso do Sul",
       "summary": "O Banco do Brasil anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas fortes chuvas em Mato Grosso do Sul durante o Natal. O pacote inclui assistência humanitária, condições especiais de crédito, prorrogação de financiamentos e atendimento prioritário para acionamento de seguros.",
@@ -24529,6 +24615,15 @@
   ],
   "syncRuns": [
     {
+      "id": 700,
+      "checkedAt": "2026-12-27T15:36:27.708Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 699,
       "checkedAt": "2026-12-27T15:06:12.659Z",
       "sourcesChecked": 33,
@@ -24698,16 +24793,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 680,
-      "checkedAt": "2026-12-27T05:36:13.369Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T15:06:12.659Z"
+  "updatedAt": "2026-12-27T15:36:27.708Z"
 }
