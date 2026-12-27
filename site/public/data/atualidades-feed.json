@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "988b7692671f8e8b8f0e858a",
+      "title": "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
+      "summary": "Amir Yaron anunciou que deixará o cargo em março, quase dois anos antes do fim de seu segundo mandato. Ele esteve à frente da instituição por oito anos, guiando a economia de Israel durante a pandemia de Covid-19 e três anos de guerra.",
+      "repertoryTip": "Aplique em textos sobre instabilidade econômica em zonas de conflito, papel dos bancos centrais em crises e relação entre guerra e finanças públicas, conectando economia e geopolítica do Oriente Médio.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia Global",
+        "Conflito Israel-Palestina",
+        "Bancos Centrais",
+        "Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml",
+      "publishedAt": "2026-12-27T16:55:59.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T17:06:28.707Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6373f315f36abe020f8844d1",
+      "title": "Como nosso corpo sofre (e se adapta) em uma onda de calor",
+      "summary": "Exposição ao calor causa sintomas graves, como exaustão pelo calor e insolação. A reportagem explica como o corpo reage e como se proteger durante ondas de calor.",
+      "repertoryTip": "Trabalhe como base científica para discutir impactos das mudanças climáticas na saúde pública, grupos de risco e políticas de adaptação urbana, conectando meio ambiente e bem-estar populacional.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Saúde Pública",
+        "Mudanças Climáticas",
+        "Insolação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwyvrmn343mo",
+      "publishedAt": "2026-12-27T16:45:08.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T17:06:28.707Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "369cc9abb8b824d24e8a7693",
+      "title": "Naufrágio deixa 6 mortos e 3 desaparecidos no Equador; país sofre com chuvas extremas",
+      "summary": "Seis pessoas morreram e três estão desaparecidas após o naufrágio de uma embarcação de passageiros na costa do Equador. O país enfrenta temporais e fortes chuvas nos últimos dias, segundo as autoridades.",
+      "repertoryTip": "Use como repertório sobre eventos climáticos extremos, vulnerabilidade socioambiental e impactos de desastres naturais em países em desenvolvimento, ligando à discussão sobre mudanças climáticas e adaptação urbana.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Desastres Naturais",
+        "Equador",
+        "Chuvas Extremas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/naufragio-deixa-6-mortos-e-3-desaparecidos-no-equador-pais-sofre-com-chuvas-extremas.ghtml",
+      "publishedAt": "2026-12-27T16:38:21.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T17:06:28.707Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0e9b5c6e3dd1d0c550ca398d",
+      "title": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
+      "summary": "Segundo o presidente Volodimir Zelenski, a operação contra uma fábrica russa de armas envolveu mísseis de cruzeiro e o FP-7, míssil balístico desenvolvido recentemente na Ucrânia.",
+      "repertoryTip": "Cite como exemplo de soberania tecnológica militar e escalada do conflito Rússia-Ucrânia, abordando geopolítica, segurança nacional e autossuficiência em defesa em redações sobre guerra e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Tecnologia de Defesa",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ucr%C3%A2nia-anuncia-ataque-in%C3%A9dito-%C3%A0-r%C3%BAssia-usando-apenas-m%C3%ADsseis-pr%C3%B3prios/a-80301595?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-27T16:32:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-27T17:06:28.707Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "7e2016450493645f5d39a45a",
       "title": "Inmet emite alerta de onda de calor para dez estados e Distrito Federal",
       "summary": "O Instituto Nacional de Meteorologia emitiu alerta de grande perigo por onda de calor até 29 de dezembro, afetando dez estados e o Distrito Federal. São esperadas temperaturas 5 graus Celsius acima da média em regiões de Bahia, Goiás, Minas Gerais, Rio de Janeiro, Mato Grosso do Sul e São Paulo, além de partes de Mato Grosso, Paraná, Piauí e outros estados.",
@@ -24644,6 +24757,15 @@
   ],
   "syncRuns": [
     {
+      "id": 703,
+      "checkedAt": "2026-12-27T17:06:07.992Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 702,
       "checkedAt": "2026-12-27T16:36:14.377Z",
       "sourcesChecked": 33,
@@ -24813,16 +24935,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 683,
-      "checkedAt": "2026-12-27T07:06:12.774Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T16:36:14.377Z"
+  "updatedAt": "2026-12-27T17:06:07.992Z"
 }
