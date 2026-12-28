@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "5da2e3aecea176337ddce738",
+      "title": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
+      "summary": "Entidades de jornalismo e comunicação brasileiras, incluindo a Associação Brasileira de Imprensa (ABI), condenaram o ataque dos Estados Unidos a Cuba, classificando a agressão como ação covarde e injustificável.",
+      "repertoryTip": "Apresente como manifestação da sociedade civil e da imprensa em defesa da liberdade de imprensa e da soberania em redações sobre democracia e comunicação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Liberdade de Imprensa",
+        "Cuba",
+        "Sociedade Civil"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
+      "publishedAt": "2026-12-28T23:30:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T23:36:37.815Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d84480f24f7e2142c7242713",
+      "title": "Brasil, Canadá e México defendem soberania de Cuba após ataques dos EUA",
+      "summary": "Governos do Brasil, Canadá e México divulgaram comunicado conjunto expressando profunda preocupação com a situação em Cuba. Defendem o respeito à soberania e à integridade territorial da ilha, citando a Carta das Nações Unidas.",
+      "repertoryTip": "Use para ilustrar cooperação regional e multilateralismo em redações sobre direitos dos Estados, soberania e ordem jurídica internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Soberania Nacional",
+        "América Latina",
+        "ONU",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/28/em-comunicado-brasil-canada-e-mexico-defendem-a-soberania-e-a-integridade-territorial-de-cuba.ghtml",
+      "publishedAt": "2026-12-28T23:08:42.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T23:36:37.815Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f147974a98aab8c9cc526cfe",
       "title": "Trump optou por ataque limitado a Cuba, mas próximos passos são incertos",
       "summary": "A justificativa do presidente americano para o ataque será colocada à prova nas próximas semanas, escreve Daniel Bush, correspondente da BBC em Washington.",
@@ -86,6 +140,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "a4ffa6ec932e20f1bc039e3c",
+      "title": "Lula condena ataques dos EUA contra Cuba e chama ação de inaceitável",
+      "summary": "O presidente Luiz Inácio Lula da Silva condenou as ações militares dos Estados Unidos contra Cuba. Em carta ao Conselho de Segurança da ONU, classificou a ofensiva como inaceitável e ameaça à paz na América Latina e no Caribe.",
+      "repertoryTip": "Cite como exemplo de diplomacia brasileira e defesa da soberania nacional em redações sobre geopolítica, relações internacionais e integração latino-americana.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "ONU",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
+      "publishedAt": "2026-12-28T22:48:23.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T23:36:37.815Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0be5d46808dfe1111595b566",
       "title": "Religiosos pedem estátua em memória a Tatá Tancredo no Réveillon de Copacabana",
       "summary": "A tradição do Réveillon de Copacabana, com oferendas a Iemanjá e roupas brancas, ganhou força a partir da década de 1950 pela mobilização de terreiros liderada pelo sacerdote umbandista Tatá Tancredo. Religiosos de matriz africana solicitam uma estátua para reconhecer a contribuição dessas tradições à festa.",
@@ -110,6 +192,33 @@
       "publishedAt": "2026-12-28T22:04:00.000Z",
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T22:36:21.543Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2e4eb6e7e5118d33b4519ee6",
+      "title": "Ato no Rio cobra estátua em memória a precursor do Réveillon",
+      "summary": "Religiosos de matriz africana pedem reconhecimento da contribuição de Tatá Tancredo para o Réveillon de Copacabana. A tradição ganhou força a partir da década de 1950 com mobilização de terreiros liderada pelo sacerdote umbandista.",
+      "repertoryTip": "Cite em redações sobre valorização da cultura afro-brasileira, religiões de matriz africana e patrimônio cultural imaterial no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Cultura Afro-brasileira",
+        "Religiões de Matriz Africana",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
+      "publishedAt": "2026-12-28T22:04:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T23:36:37.815Z",
       "relevanceScore": 4
     },
     {
@@ -30272,6 +30381,15 @@
   ],
   "syncRuns": [
     {
+      "id": 764,
+      "checkedAt": "2026-12-28T23:36:21.608Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 763,
       "checkedAt": "2026-12-28T23:06:23.166Z",
       "sourcesChecked": 33,
@@ -30441,16 +30559,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 744,
-      "checkedAt": "2026-12-28T13:36:06.481Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T23:06:23.166Z"
+  "updatedAt": "2026-12-28T23:36:21.608Z"
 }
