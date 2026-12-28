@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "f7d981eb5234a55e00c4fdb5",
+      "title": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+      "summary": "O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como 'imposto do pecado'. Criado pela reforma tributária, o imposto busca encarecer produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e refrigerantes, para desestimular seu consumo.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de saúde e tributação, discutindo intervenção estatal para desestimular consumo de produtos nocivos e promoção de qualidade de vida.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Política Pública",
+        "Saúde Pública",
+        "Imposto Seletivo"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T08:06:24.542Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "36e501943880902095e09238",
+      "title": "Trump anuncia ataque militar dos EUA contra Cuba e diz ter destruído instalações em Havana",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou um ataque militar contra Cuba e afirmou que forças americanas destruíram uma instalação militar e um estaleiro naval no Porto de Havana. A declaração foi feita na rede social do presidente nesta segunda-feira (28).",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e uso de redes sociais na diplomacia contemporânea, abordando soberania nacional e conflitos internacionais na Redação ENEM ou vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Conflito Cuba-EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-anuncia-ataque-militar-dos-eua-contra-cuba.ghtml",
+      "publishedAt": "2026-12-28T07:11:18.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T08:06:24.542Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "cde10cb2b96a471b5be21587",
       "title": "Ex-premiê de Bangladesh condenada à morte promete voltar ao país após dois anos de exílio",
       "summary": "Sheikh Hasina, ex-primeira-ministra de Bangladesh, anunciou retorno ao país onde enfrenta pena de morte, após mais de dois anos exilada na Índia. O anúncio levou à declaração de estado de alerta na fronteira entre os dois países.",
@@ -26061,6 +26117,15 @@
   ],
   "syncRuns": [
     {
+      "id": 733,
+      "checkedAt": "2026-12-28T08:06:10.476Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 732,
       "checkedAt": "2026-12-28T07:36:12.135Z",
       "sourcesChecked": 31,
@@ -26230,16 +26295,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 713,
-      "checkedAt": "2026-12-27T22:06:20.703Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T07:36:12.135Z"
+  "updatedAt": "2026-12-28T08:06:10.476Z"
 }
