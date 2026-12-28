@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "cad98370f3a1cbbc5cccd9d3",
+      "title": "Professor Radomir Saicic declara vitória em eleição presidencial na Sérvia",
+      "summary": "O professor de química Radomir Saicic declarou vitória nas eleições presidenciais da Sérvia, consolidando o triunfo do movimento liderado pelos estudantes em outubro. A Lista Estudantil, que detém a maioria no Parlamento, afirmou o resultado.",
+      "repertoryTip": "Cite como exemplo de mobilização estudantil e renovação política na geopolítica contemporânea, útil para argumentar sobre participação juvenil e mudanças democráticas em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Eleições Presidenciais",
+        "Sérvia",
+        "Movimento Estudantil",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/professor-radomir-saicic-declara-vitoria-em-eleicao-presidencial-na-servia.ghtml",
+      "publishedAt": "2026-12-28T00:03:23.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-28T00:06:23.048Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "36da75c7c4d7445d7202c192",
+      "title": "Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
+      "summary": "O chanceler cubano Bruno Rodríguez rejeitou a ideia de que Cuba represente ameaça militar aos Estados Unidos e reivindicou o direito legítimo de se defender, em meio a especulações sobre possível operação contra a ilha. Cuba anunciou perdão a 700 presos sob pressão econômica dos EUA.",
+      "repertoryTip": "Use para discutir soberania nacional, relações internacionais e tensões geopolíticas na América Latina, fortalecendo argumentos sobre direito internacional e autonomia de Estados.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos",
+        "Soberania"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/cuba-nega-ameaca-militar-aos-eua-e-reivindica-direito-de-defesa.ghtml",
+      "publishedAt": "2026-12-28T00:00:55.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-28T00:06:23.048Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "37e8ec80b70b8bfe28b07ee3",
       "title": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
       "summary": "Dez anos depois da crise de refugiados de 2015, a maioria dos países da União Europeia aprovou menos pedidos de asilo, e o ritmo de naturalizações caiu em sete de 18 países.",
@@ -25742,6 +25800,15 @@
   ],
   "syncRuns": [
     {
+      "id": 717,
+      "checkedAt": "2026-12-28T00:06:08.897Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 716,
       "checkedAt": "2026-12-27T23:36:31.686Z",
       "sourcesChecked": 33,
@@ -25911,16 +25978,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 697,
-      "checkedAt": "2026-12-27T14:06:04.972Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-27T23:36:31.686Z"
+  "updatedAt": "2026-12-28T00:06:08.897Z"
 }
