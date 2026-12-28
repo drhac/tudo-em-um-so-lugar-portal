@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "25ac4ea6b5fe7e345eea1998",
+      "title": "Governo Lula condena ataque dos EUA a Cuba e fala em 'violação do direito internacional'",
+      "summary": "O Itamaraty pediu fim imediato das hostilidades após ataque dos EUA a Cuba. México, Irã e Rússia também criticaram a ação, enquanto na Europa houve condenações e apelos por contenção.",
+      "repertoryTip": "Use como repertório de geopolítica contemporânea, soberania nacional e direito internacional em redações sobre conflitos globais e papel do Brasil nas relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Direito Internacional",
+        "Conflito EUA-Cuba",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqx22m7ne741o",
+      "publishedAt": "2026-12-28T12:03:43.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T12:06:33.585Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "17e6376894f9ae0f77f22855",
       "title": "ONU leva apoio ao Equador após chuvas que mataram mais de 100",
       "summary": "Cheias associadas ao fenômeno El Niño afetaram mais de 373 mil equatorianos; agências da ONU preparam distribuição de alimentos e fornecimento de brigadas médicas.",
@@ -57,6 +86,63 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T11:07:04.878Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "071500ed8eccea60cea69400",
+      "title": "Inadimplência e endividamento batem recorde; rotativo do cartão chega a R$ 425 bilhões",
+      "summary": "O Banco Central divulgou que a taxa de inadimplência nas operações de crédito bateu recorde, assim como o endividamento das famílias. O uso do cartão de crédito rotativo atingiu R$ 425 bilhões até novembro, superando todo o ano anterior.",
+      "repertoryTip": "Cite dados do Banco Central sobre endividamento familiar e crédito rotativo para ilustrar desigualdade social, crise de consumo e desafios da economia brasileira em redações de economia e sociedade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Endividamento Familiar",
+        "Inadimplência",
+        "Crédito Rotativo",
+        "Economia Brasileira"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+      "publishedAt": "2026-12-28T11:55:20.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T12:06:33.585Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "11496dd0d171dd83621b37f3",
+      "title": "Comissão aprova projeto que institui política de proteção a mulheres ribeirinhas",
+      "summary": "A Comissão da Câmara dos Deputados aprovou proposta que institui política de proteção a mulheres ribeirinhas. O projeto segue em análise na Casa.",
+      "repertoryTip": "Cite como exemplo de política pública voltada à proteção de grupos vulneráveis e à igualdade de gênero em áreas tradicionais, conectando direitos humanos e desenvolvimento regional.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Direitos das Mulheres",
+        "Políticas Públicas",
+        "Populações Ribeirinhas",
+        "Igualdade de Gênero"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332443-comissao-aprova-projeto-que-institui-politica-de-protecao-a-mulheres-ribeirinhas",
+      "publishedAt": "2026-12-28T11:54:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T12:06:33.585Z",
+      "relevanceScore": 4
     },
     {
       "id": "22cbdc5e4344b30256d53e94",
@@ -26903,6 +26989,15 @@
   ],
   "syncRuns": [
     {
+      "id": 741,
+      "checkedAt": "2026-12-28T12:06:14.919Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 740,
       "checkedAt": "2026-12-28T11:36:07.595Z",
       "sourcesChecked": 33,
@@ -27072,16 +27167,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 721,
-      "checkedAt": "2026-12-28T02:06:25.739Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T11:36:07.595Z"
+  "updatedAt": "2026-12-28T12:06:14.919Z"
 }
