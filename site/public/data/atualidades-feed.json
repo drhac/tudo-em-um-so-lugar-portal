@@ -1,6 +1,147 @@
 {
   "items": [
     {
+      "id": "89bf9d0bc24065440d090c46",
+      "title": "Lei permite usar vale-cultura em eventos esportivos",
+      "summary": "O Congresso derrubou veto e a mudança entrou em vigor, autorizando o uso do vale-cultura em eventos esportivos. A medida amplia o acesso da população a atividades culturais e de lazer por meio do benefício.",
+      "repertoryTip": "Use como exemplo de política pública de incentivo à cultura e ao esporte, vinculando à democratização do acesso a bens culturais em redações sobre cidadania e direitos sociais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Vale-Cultura",
+        "Política Pública",
+        "Acesso à Cultura",
+        "Esporte"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Educação Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos",
+      "publishedAt": "2026-12-28T21:03:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T21:06:33.276Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "9214880b4857d5c1da4c2428",
+      "title": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
+      "summary": "O governo brasileiro realizou reunião de emergência para avaliar o ataque dos EUA a Cuba e os riscos de uma reação brasileira. Nos últimos meses, o Planalto já considerava que a instabilidade política nos EUA poderia levar a incursões sobre a ilha.",
+      "repertoryTip": "Use para ilustrar o papel do Brasil na geopolítica latino-americana e os desafios da política externa diante de crises regionais em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Política Externa Brasileira",
+        "América Latina",
+        "Conflito EUA-Cuba",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo",
+      "publishedAt": "2026-12-28T20:55:21.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T21:06:33.276Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "cdc1d3f7de5b342102ec1653",
+      "title": "Oposição nos EUA quer restringir poder de guerra de Trump após agressão a Cuba",
+      "summary": "Lideranças democratas prometem apresentar resolução no Congresso dos Estados Unidos para limitar os poderes de guerra do presidente Donald Trump. A medida ocorre após ação militar contra Cuba, criticada pela oposição por falta de justificativa apresentada.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica contemporânea e de mecanismos de controle democrático do poder executivo em redações sobre soberania nacional, relações internacionais ou democracia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Estados Unidos",
+        "Cuba",
+        "Poder de Guerra"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba",
+      "publishedAt": "2026-12-28T20:50:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T21:06:33.276Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "18c670325f5c266c761e510a",
+      "title": "Os 8 países que foram palco de ataques dos EUA desde a volta de Trump",
+      "summary": "Desde o retorno de Donald Trump ao poder em 2025, os Estados Unidos ampliaram o uso do poder militar em ao menos oito países, incluindo Somália, Venezuela, Irã e Cuba. O cenário contrasta com a promessa de campanha de não iniciar \"novas guerras\".",
+      "repertoryTip": "Apresente como dado de repertório sobre intervencionismo estadunidense e seus impactos na ordem internacional em redações sobre geopolítica e direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Intervencionismo",
+        "Estados Unidos",
+        "Conflitos Armados",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/os-8-pa%C3%ADses-que-foram-palco-de-ataques-dos-eua-desde-a-volta-de-trump/a-80309690?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T20:33:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T21:06:33.276Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "09515ce6c3d4110361350c32",
+      "title": "IA propõe 270 descobertas em biologia ainda por comprovar",
+      "summary": "Catálogo da Anthropic reúne 270 ideias promissoras geradas por inteligência artificial na área de biologia. Pesquisadores brasileiros avaliam que o ineditismo e a relevância dessas descobertas ainda são incertos e precisam de validação científica.",
+      "repertoryTip": "Cite para discutir o papel da inteligência artificial na produção científica e os limites da automação na ciência em redações sobre tecnologia, educação e ética.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Biologia",
+        "Pesquisa Científica",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/ia-propoe-270-descobertas-em-biologia-ainda-por-comprovar/",
+      "publishedAt": "2026-12-28T20:31:04.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T21:06:33.276Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "efede9076a6ce3f371a4cdf3",
       "title": "Brasileiros em Cuba tentam antecipar volta ao país após ataque dos EUA",
       "summary": "Turistas brasileiros em Cuba, incluindo moradores de São Paulo, procuraram agências de viagens para antecipar o retorno ao Brasil após o ataque militar dos Estados Unidos contra Havana.",
@@ -170,6 +311,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T20:06:49.694Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "021a57ea9ebbec975757eb96",
+      "title": "Bombeiros brasileiros resgatam família ilhada por inundações no Paraguai",
+      "summary": "Bombeiros militares do Paraná e do Rio Grande do Sul resgataram 10 pessoas de uma mesma família ilhadas após a cheia do Rio Paraguai em Concepción. A ação integra missão humanitária brasileira em áreas inundadas do país vizinho.",
+      "repertoryTip": "Cite como exemplo de cooperação humanitária regional e de impactos de eventos climáticos extremos em redações sobre meio ambiente, solidariedade ou políticas públicas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Inundações",
+        "Cooperação Humanitária",
+        "Paraguai",
+        "Eventos Climáticos Extremos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/28/bombeiros-brasileiros-resgatam-familia-paraguai.ghtml",
+      "publishedAt": "2026-12-28T19:38:51.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T21:06:33.276Z",
+      "relevanceScore": 4
     },
     {
       "id": "427e590a4ab1f3d13b714cfd",
@@ -29653,6 +29823,15 @@
   ],
   "syncRuns": [
     {
+      "id": 759,
+      "checkedAt": "2026-12-28T21:06:06.564Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 758,
       "checkedAt": "2026-12-28T20:36:07.169Z",
       "sourcesChecked": 33,
@@ -29822,16 +30001,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 739,
-      "checkedAt": "2026-12-28T11:06:34.186Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T20:36:07.169Z"
+  "updatedAt": "2026-12-28T21:06:06.564Z"
 }
