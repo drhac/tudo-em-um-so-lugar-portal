@@ -59,6 +59,88 @@
       "relevanceScore": 5
     },
     {
+      "id": "22cbdc5e4344b30256d53e94",
+      "title": "Presidente de Cuba chama ataque dos EUA de 'covarde', confirma 1 ferido e diz que buscará evitar escalada militar",
+      "summary": "O presidente de Cuba, Miguel Díaz-Canel, repudiou o ataque militar dos Estados Unidos contra seu país, confirmou uma pessoa ferida e afirmou que buscará evitar uma escalada militar contra Washington.",
+      "repertoryTip": "Apresente como exemplo de resposta diplomática a agressões externas e discussão sobre uso da força em relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito EUA-Cuba",
+        "Diplomacia Internacional",
+        "Direito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/presidente-cuba-reage-ataque-militar-eua.ghtml",
+      "publishedAt": "2026-12-28T11:17:32.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:36:26.704Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "824be1cbbae243a364f98ab7",
+      "title": "Rússia e Irã condenam ataques dos Estados Unidos a Cuba",
+      "summary": "Rússia e Irã condenaram os ataques dos Estados Unidos a Cuba na madrugada de segunda-feira (28), classificando a ofensiva como \"não provocada\" e contrária ao direito internacional. Os países se manifestaram após confirmação de ataque a uma instalação militar e um estaleiro naval em Havana.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas atuais e violações ao direito internacional, útil para argumentar sobre soberania nacional e relações internacionais na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Direito Internacional",
+        "Conflito EUA-Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/russia-e-ira-condenam-ataques-dos-estados-unidos-cuba",
+      "publishedAt": "2026-12-28T11:08:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:36:26.704Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ef30eb29399e53624b40bda2",
+      "title": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias",
+      "summary": "O governo brasileiro condenou \"nos mais veementes termos\" os ataques militares dos Estados Unidos contra Cuba, classificando a ofensiva como \"flagrante violação do direito internacional e da Carta das Nações Unidas\".",
+      "repertoryTip": "Cite a posição do Brasil como exemplo de política externa baseada no direito internacional e defesa da soberania de nações.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Política Externa Brasileira",
+        "Direito Internacional",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/28/nota-itamaraty-ataque-dos-eua-a-cuba.ghtml",
+      "publishedAt": "2026-12-28T11:07:11.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:36:26.704Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d4c8211021000bfebec1d756",
       "title": "UEM amplia oferta de graduação em 2026 e prepara novos cursos para 2027",
       "summary": "Instituição prevê abertura de bacharelados em Filosofia e Engenharia de Controle e Automação no ano que vem.",
@@ -82,6 +164,33 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T11:07:04.878Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "69cc602d8ff97cbff10c9e20",
+      "title": "Da explosão do Maine ao ataque a Havana: como nasceu a rivalidade entre Cuba e EUA",
+      "summary": "O ataque anunciado por Trump é o capítulo mais recente de uma relação marcada por invasão apoiada pela CIA, ameaça de guerra nuclear e mais de seis décadas de embargo entre os dois países.",
+      "repertoryTip": "Use o contexto histórico do embargo e da Guerra Fria para embasar argumentos sobre intervenção externa e consequências de longos conflitos diplomáticos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Guerra Fria",
+        "Embargo dos EUA a Cuba",
+        "Relações EUA-Cuba"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqm223rk5574o",
+      "publishedAt": "2026-12-28T10:56:20.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:36:26.704Z",
+      "relevanceScore": 5
     },
     {
       "id": "5e367391c1e4c8e839aceafd",
@@ -109,6 +218,33 @@
       "publishedAt": "2026-12-28T10:55:00.000Z",
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T11:07:04.878Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b0db89488581dfce02cc6efb",
+      "title": "Por que os EUA atacaram Cuba agora e o que já se sabe sobre os objetivos de Trump",
+      "summary": "Trump disse que os EUA atacaram uma instalação naval em Havana, após dias de especulação sobre uma possível ação militar, conforme noticiado pela BBC News Brasil.",
+      "repertoryTip": "Utilize para discutir motivações de política externa dos EUA e impactos na estabilidade regional da América Latina.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Política Externa dos EUA",
+        "América Latina",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqvggmlk7mm4o",
+      "publishedAt": "2026-12-28T10:54:19.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:36:26.704Z",
       "relevanceScore": 4
     },
     {
@@ -26767,6 +26903,15 @@
   ],
   "syncRuns": [
     {
+      "id": 740,
+      "checkedAt": "2026-12-28T11:36:07.595Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 739,
       "checkedAt": "2026-12-28T11:06:34.186Z",
       "sourcesChecked": 33,
@@ -26936,16 +27081,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 720,
-      "checkedAt": "2026-12-28T01:36:14.847Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T11:06:34.186Z"
+  "updatedAt": "2026-12-28T11:36:07.595Z"
 }
