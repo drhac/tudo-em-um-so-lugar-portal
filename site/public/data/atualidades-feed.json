@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "1f80aeefce8c974df97a519b",
+      "title": "Prefeitura do Rio abandona arborização com orçamento de R$ 1 mil para 2027",
+      "summary": "A Prefeitura do Rio de Janeiro esvaziou a Secretaria de Meio Ambiente e adotou políticas ineficientes, resultando no abandono das árvores cariocas. O orçamento para arborização em 2027 será de apenas R$ 1 mil, mesmo valor de 2026.",
+      "repertoryTip": "Cite como exemplo de descaso com políticas públicas ambientais urbanas e falta de planejamento sustentável em cidades, abordando a relação entre gestão pública e qualidade de vida.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Políticas Públicas Ambientais",
+        "Arborização Urbana",
+        "Gestão Municipal",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/reportagens/o-descaso-da-prefeitura-do-rio-com-as-arvores-cariocas/",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T10:06:25.974Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b488057029bd475f9139dac7",
+      "title": "Trump anuncia ataque militar dos EUA contra Cuba",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou ataque militar contra Cuba, afirmando que forças americanas destruíram uma instalação militar e um estaleiro naval no porto de Havana. O fato gerou celebrações no bairro Little Havana, em Miami.",
+      "repertoryTip": "Use como repertório de geopolítica contemporânea, relações internacionais e tensões entre EUA e Cuba, abordando soberania nacional e direito internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "EUA e Cuba",
+        "Geopolítica",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/little-havana-bairro-em-miami-tem-celebracao-nas-ruas-apos-trump-atacar-cuba.ghtml",
+      "publishedAt": "2026-12-28T09:57:57.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T10:06:25.974Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e72111478cd67c63d1e20844",
       "title": "EUA lançam ataque militar contra Cuba, diz Trump",
       "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou um ataque militar contra Cuba, afirmando que a investida destruiu instalações militares em Havana, capital da ilha caribenha, nesta segunda-feira (28). Não havia previsão de invasão terrestre até o momento.",
@@ -169,6 +227,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T09:06:37.076Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "8e8a3c0e5cf7b1d2d1d550ca",
+      "title": "Ataque dos EUA a Cuba e o direito internacional",
+      "summary": "Os Estados Unidos realizaram operação militar em Cuba após meses de escalada de tensões, em meio à campanha do governo Trump para promover mudança de regime na ilha. O texto analisa o que o direito internacional diz sobre a ação.",
+      "repertoryTip": "Aplique em discussões sobre soberania, intervenção estrangeira e normas do direito internacional, conectando a eventos históricos de intervenções norte-americanas na América Latina.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Direito Internacional",
+        "Intervenção Estrangeira",
+        "Soberania Nacional",
+        "América Latina"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Filosofia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-poderia-ter-atacado-cuba-entenda-o-que-diz-o-direito-internacional.ghtml",
+      "publishedAt": "2026-12-28T08:44:29.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T10:06:25.974Z",
+      "relevanceScore": 5
     },
     {
       "id": "4ec4e80bdf111f8159bd8369",
@@ -26398,6 +26485,15 @@
   ],
   "syncRuns": [
     {
+      "id": 737,
+      "checkedAt": "2026-12-28T10:06:10.921Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 736,
       "checkedAt": "2026-12-28T09:36:06.722Z",
       "sourcesChecked": 32,
@@ -26567,16 +26663,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 717,
-      "checkedAt": "2026-12-28T00:06:08.897Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T09:36:06.722Z"
+  "updatedAt": "2026-12-28T10:06:10.921Z"
 }
