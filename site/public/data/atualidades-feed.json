@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "4877015fad611f5e0cda97b8",
+      "title": "Trump diz que Rubio terá conversas importantes com autoridades de Cuba",
+      "summary": "O secretário de Estado dos EUA, Marco Rubio, tem conversas importantes agendadas com autoridades de alto escalão de Cuba. Donald Trump alertou que poderá haver novas ações militares caso Havana não apresente as respostas certas.",
+      "repertoryTip": "Use como exemplo de relações internacionais e geopolítica nas Américas, discutindo a Doutrina Monroe, intervenções externas e soberania nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-diz-que-rubio-tera-conversas-importantes-com-autoridades-de-alto-escalao-de-cuba.ghtml",
+      "publishedAt": "2026-12-28T15:31:02.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:36:45.738Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "313c4ceacef021cc1ace8ce9",
+      "title": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+      "summary": "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Dados do Painel da Reforma Tributária, da Receita Federal, mostram que 80,3% de 6,03 bilhões de documentos especificaram o novo tributo. O período analisado foi de 30 dias corridos até 27 de dezembro de 2026.",
+      "repertoryTip": "Cite como exemplo de implementação gradual da reforma tributária no Brasil, discutindo a transição do sistema tributário e seus impactos na arrecadação e formalização da economia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "CBS",
+        "Receita Federal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+      "publishedAt": "2026-12-28T15:27:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:36:45.738Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "571ec078ea881d5303306c2a",
+      "title": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
+      "summary": "O presidente do STF, Edson Fachin, propôs mudanças no Regimento Interno da Corte para impedir que um ministro derrube decisão monocrática de outro. A proposta cria artigo estabelecendo que decisão individual não poderá suspender efeitos de outra já proferida.",
+      "repertoryTip": "Cite em redações sobre democracia, separação dos poderes e Judiciário, discutindo a estabilidade das decisões judiciais e o funcionamento do STF.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "STF",
+        "Democracia",
+        "Poder Judiciário",
+        "Liminares"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf",
+      "publishedAt": "2026-12-28T15:06:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:36:45.738Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "dda6b98091eea73e8a73106c",
       "title": "De Somália a Cuba: os oito países onde Trump ordenou ataques militares desde que voltou ao poder",
       "summary": "Cuba é o oitavo país onde o presidente dos Estados Unidos Donald Trump ordenou ataques militares desde que retornou à Casa Branca, em janeiro de 2025. A lista inclui ainda Somália, Iraque, Iêmen, Irã, Síria, Nigéria e Venezuela, com diferentes motivações.",
@@ -228,6 +311,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "b0172d9ea782ba913598ef89",
+      "title": "Acordo vai fortalecer saúde de pescadoras artesanais",
+      "summary": "Acordo firmado para fortalecer a saúde de pescadoras artesanais no Brasil. A iniciativa busca ampliar o acesso a cuidados de saúde pública para essa categoria de trabalhadores.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de saúde direcionadas a grupos específicos e trabalhadores informais, vinculando ao SUS e à equidade no acesso à saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Pescadores Artesanais",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/acordo-vai-fortalecer-saude-de-pescadoras-artesanais",
+      "publishedAt": "2026-12-28T14:15:58.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:36:45.738Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "9dfe340831dca104ead0945f",
       "title": "Cuba rompe relações diplomáticas com os EUA após ataque aéreo em Havana",
       "summary": "O chanceler de Cuba, Bruno Rodríguez, anunciou o rompimento das relações diplomáticas com Washington após um ataque aéreo dos Estados Unidos em Havana. Líderes cubanos afirmaram que vão 'lutar e morrer' pelo país.",
@@ -312,6 +422,34 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T14:06:36.381Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "aafbdeb3c53f79e8a5c421bd",
+      "title": "Para onde a IA vai em 2027? As tendências que podem marcar o ano que se aproxima",
+      "summary": "O texto analisa tendências de inteligência artificial para 2027, incluindo agentes de IA mais inteligentes, custos crescentes e avanços científicos. A tecnologia está entrando em uma nova fase de desenvolvimento e aplicação.",
+      "repertoryTip": "Cite em redações sobre tecnologia, educação e futuro do trabalho, discutindo os impactos da IA na sociedade, no mercado de trabalho e na formação escolar.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Tecnologia",
+        "Futuro do Trabalho"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/para-onde-a-ia-vai-em-2027-as-tendencias-que-podem-marcar-o-ano-que-se-aproxima-299517",
+      "publishedAt": "2026-12-28T13:48:46.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:36:45.738Z",
+      "relevanceScore": 4
     },
     {
       "id": "f93a9f5a98d02fe4b9da65fa",
@@ -6904,6 +7042,34 @@
       "publishedAt": "2026-12-24T22:20:41.000Z",
       "publishedDate": "2026-12-24",
       "curatedAt": "2026-12-24T23:06:31.811Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6d19ee54e38bcc8c246f39ac",
+      "title": "Apesar de proibidas no país, bets fazem publicidade nas plataformas da Meta",
+      "summary": "Laboratório de Estudos de Internet e Redes Sociais da UFRJ identificou 12.618 anúncios irregulares de sites de apostas nas plataformas Instagram, Facebook, Messenger, Threads, WhatsApp e Audience Network entre abril e novembro de 2026. As bets são proibidas no Brasil.",
+      "repertoryTip": "Use como exemplo de regulação de plataformas digitais, apostas online e proteção do consumidor, discutindo o papel do Estado na regulação da internet e redes sociais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Apostas Online",
+        "Redes Sociais",
+        "Regulação",
+        "Meta"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/apesar-de-proibidas-no-pais-bets-fazem-publicidade-nas-plataformas-da-meta-299540",
+      "publishedAt": "2026-12-24T22:17:27.000Z",
+      "publishedDate": "2026-12-24",
+      "curatedAt": "2026-12-28T15:36:45.738Z",
       "relevanceScore": 4
     },
     {
@@ -27897,6 +28063,15 @@
   ],
   "syncRuns": [
     {
+      "id": 748,
+      "checkedAt": "2026-12-28T15:36:15.207Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 747,
       "checkedAt": "2026-12-28T15:06:12.969Z",
       "sourcesChecked": 33,
@@ -28066,16 +28241,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 728,
-      "checkedAt": "2026-12-28T05:36:18.653Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T15:06:12.969Z"
+  "updatedAt": "2026-12-28T15:36:15.207Z"
 }
