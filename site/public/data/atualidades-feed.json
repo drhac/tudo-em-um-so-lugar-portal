@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "0be5d46808dfe1111595b566",
+      "title": "Religiosos pedem estátua em memória a Tatá Tancredo no Réveillon de Copacabana",
+      "summary": "A tradição do Réveillon de Copacabana, com oferendas a Iemanjá e roupas brancas, ganhou força a partir da década de 1950 pela mobilização de terreiros liderada pelo sacerdote umbandista Tatá Tancredo. Religiosos de matriz africana solicitam uma estátua para reconhecer a contribuição dessas tradições à festa.",
+      "repertoryTip": "Cite como exemplo de resistência cultural e valorização das matrizes africanas na formação da identidade brasileira, abordando sincretismo religioso e patrimônio cultural imaterial.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Religiões de Matriz Africana",
+        "Cultura Popular",
+        "Patrimônio Cultural"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-percursor-da-festa-de-reveillon",
+      "publishedAt": "2026-12-28T22:04:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T22:36:21.543Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fd879626c72808d973f74ab1",
       "title": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
       "summary": "Norma aprovada trata da tributação de projetos culturais, passagens aéreas, saúde e reciclagem. A lei mantém incentivos fiscais para setores culturais, audiovisuais e esportivos, regulando aspectos tributários relacionados a essas áreas.",
@@ -30132,6 +30159,15 @@
   ],
   "syncRuns": [
     {
+      "id": 762,
+      "checkedAt": "2026-12-28T22:36:10.586Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 761,
       "checkedAt": "2026-12-28T22:06:22.228Z",
       "sourcesChecked": 33,
@@ -30301,16 +30337,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 742,
-      "checkedAt": "2026-12-28T12:36:07.784Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T22:06:22.228Z"
+  "updatedAt": "2026-12-28T22:36:10.586Z"
 }
