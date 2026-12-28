@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "952af41a00856a97254ee126",
+      "title": "México apoia soberania de Cuba em meio a crise com Estados Unidos",
+      "summary": "O governo do México expressou compromisso com a soberania de Cuba e seu direito de decidir seu destino livre de ingerências externas. Os Estados Unidos intensificam a pressão sobre a ilha socialista com sanções em busca de mudança de regime.",
+      "repertoryTip": "Cite como exemplo de geopolítica latino-americana, tensão entre soberania nacional e ingerência externa, e papel de potências regionais como mediadoras em conflitos internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "América Latina",
+        "Soberania Nacional",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/mexico-apoia-soberania-de-cuba-em-meio-a-crise-com-estados-unidos.ghtml",
+      "publishedAt": "2026-12-28T03:38:16.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T04:06:22.412Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5e691f23c2475d89769b67ca",
+      "title": "A Copa do Mundo em 2027 e o futuro do futebol feminino no Brasil",
+      "summary": "Pela primeira vez, a América do Sul será sede da Copa do Mundo de Futebol Feminino. Em 2027, o Brasil recebe a 10ª edição do torneio, que já passou de 1 milhão de ingressos vendidos, em momento de maior visibilidade internacional da modalidade.",
+      "repertoryTip": "Cite para trabalhar equidade de gênero no esporte, visibilidade feminina, políticas públicas de incentivo ao esporte e impacto socioeconômico de megaeventos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Futebol Feminino",
+        "Equidade de Gênero",
+        "Megaeventos Esportivos",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/28/a-copa-do-mundo-em-2027-e-o-futuro-do-futebol-feminino-no-brasil-o-assunto-1873.ghtml",
+      "publishedAt": "2026-12-28T03:30:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T04:06:22.412Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "743cff69d6f22da7dc3c19b2",
+      "title": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil",
+      "summary": "A Agência Nacional de Proteção de Dados (ANPD) abriu inscrições para seu primeiro concurso público com 50 vagas para Especialista em Regulação de Proteção de Dados. O salário inicial é de R$ 17.726,42 com jornada de 40 horas semanais.",
+      "repertoryTip": "Use para discutir proteção de dados pessoais, regulação estatal, LGPD e a criação de agências reguladoras como instrumento de política pública no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Proteção de Dados",
+        "LGPD",
+        "Concurso Público",
+        "Agências Reguladoras"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
+      "publishedAt": "2026-12-28T03:00:01.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T04:06:22.412Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "05416d8e4007385dd3eba74d",
       "title": "Singapura acusa empresa de contrabando de chips de IA da Nvidia para a China",
       "summary": "Promotores de Singapura apresentaram duas acusações contra a empresa de computação em nuvem Megaspeed, envolvida em suspeitas de contrabando de chips de inteligência artificial da Nvidia para a China. As acusações foram baseadas em uma lei que permite o confisco de recursos provenientes de crimes graves, conforme documentos judiciais.",
@@ -25887,6 +25974,15 @@
   ],
   "syncRuns": [
     {
+      "id": 725,
+      "checkedAt": "2026-12-28T04:06:05.884Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 724,
       "checkedAt": "2026-12-28T03:36:06.620Z",
       "sourcesChecked": 32,
@@ -26056,16 +26152,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 705,
-      "checkedAt": "2026-12-27T18:06:09.093Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T03:36:06.620Z"
+  "updatedAt": "2026-12-28T04:06:05.884Z"
 }
