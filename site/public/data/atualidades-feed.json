@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "05416d8e4007385dd3eba74d",
+      "title": "Singapura acusa empresa de contrabando de chips de IA da Nvidia para a China",
+      "summary": "Promotores de Singapura apresentaram duas acusações contra a empresa de computação em nuvem Megaspeed, envolvida em suspeitas de contrabando de chips de inteligência artificial da Nvidia para a China. As acusações foram baseadas em uma lei que permite o confisco de recursos provenientes de crimes graves, conforme documentos judiciais.",
+      "repertoryTip": "Cite como exemplo de disputa tecnológica e geopolítica entre EUA e China, abordando regulamentação de tecnologias sensíveis e segurança nacional na redação de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Geopolítica",
+        "Comércio Internacional",
+        "Segurança Tecnológica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/tecnologia/noticia/2026/12/27/singapura-acusa-empresa-envolvida-em-escandalo-da-nvidia-de-crimes-financeiros.ghtml",
+      "publishedAt": "2026-12-28T02:58:41.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-28T03:06:23.871Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "8d42aa0c0bc3f526410cf095",
       "title": "Trump chama Fed de maior inimigo dos EUA e pede redução de juros",
       "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que o Federal Reserve é o \"inimigo mais perigoso\" do país, à frente de China e Rússia, e pediu ao banco central americano que reduza as taxas de juros. A declaração foi feita durante entrevista coletiva na cúpula do G20.",
@@ -25858,6 +25887,15 @@
   ],
   "syncRuns": [
     {
+      "id": 723,
+      "checkedAt": "2026-12-28T03:06:11.845Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 722,
       "checkedAt": "2026-12-28T02:36:09.541Z",
       "sourcesChecked": 33,
@@ -26027,16 +26065,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 703,
-      "checkedAt": "2026-12-27T17:06:07.992Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T02:36:09.541Z"
+  "updatedAt": "2026-12-28T03:06:11.845Z"
 }
