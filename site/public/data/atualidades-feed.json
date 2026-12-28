@@ -1,6 +1,118 @@
 {
   "items": [
     {
+      "id": "dda6b98091eea73e8a73106c",
+      "title": "De Somália a Cuba: os oito países onde Trump ordenou ataques militares desde que voltou ao poder",
+      "summary": "Cuba é o oitavo país onde o presidente dos Estados Unidos Donald Trump ordenou ataques militares desde que retornou à Casa Branca, em janeiro de 2025. A lista inclui ainda Somália, Iraque, Iêmen, Irã, Síria, Nigéria e Venezuela, com diferentes motivações.",
+      "repertoryTip": "Apresente como evidência da política externa dos EUA sob Trump, útil para discutir intervencionismo, geopolítica global e crises internacionais recentes.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Política Externa dos EUA",
+        "Conflitos Armados",
+        "Geopolítica",
+        "Trump"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/de-somalia-a-cuba-os-oito-paises-onde-trump-ordenou-ataques-militares-desde-que-voltou-ao-poder.ghtml",
+      "publishedAt": "2026-12-28T15:00:39.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:06:39.359Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a3d78789b2c8c5637746a565",
+      "title": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
+      "summary": "O chanceler de Cuba, Bruno Rodríguez, anunciou o rompimento das relações diplomáticas com Washington após ataques dos Estados Unidos a instalações militares e a um estaleiro naval cubanos. O governo cubano estabelecerá prazo para que diplomatas norte-americanos deixem o país.",
+      "repertoryTip": "Cite como exemplo de ruptura diplomática e tensão geopolítica contemporânea, vinculando ao direito internacional, soberania nacional e ao papel da ONU na mediação de conflitos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos",
+        "Direito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:06:39.359Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3f74613866621397ae1a83b8",
+      "title": "O que significa a IA ser consciente? Uma filósofa que estuda ética da IA explica",
+      "summary": "Quando as empresas de tecnologia falam sobre a consciência da IA, elas se referem à resposta de uma máquina a estímulos, e não a conceitos como ter uma alma ou uma vida interior. A filósofa explica os limites éticos e conceituais da inteligência artificial.",
+      "repertoryTip": "Traga para a redação como debate ético contemporâneo sobre inteligência artificial, consciência machine e responsabilidade tecnológica na sociedade digital.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Ética",
+        "Tecnologia",
+        "Filosofia"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/o-que-significa-a-ia-ser-consciente-uma-filosofa-que-estuda-etica-da-ia-explica-299237",
+      "publishedAt": "2026-12-28T14:48:45.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:06:39.359Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "86f91b5348a5a0245e26078e",
+      "title": "Sou jovem, devo me preocupar com a doença de Alzheimer?",
+      "summary": "Embora o Alzheimer geralmente seja diagnosticado clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito antes. O texto aborda fatores de risco e prevenção para jovens.",
+      "repertoryTip": "Use para discutir saúde pública, envelhecimento populacional e prevenção de doenças neurodegenerativas, conectando a políticas de atenção básica e qualidade de vida.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Alzheimer",
+        "Saúde Pública",
+        "Neurodegeneração",
+        "Prevenção"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/sou-jovem-devo-me-preocupar-com-a-doenca-de-alzheimer-299528",
+      "publishedAt": "2026-12-28T14:45:16.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:06:39.359Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "477ec4072e98dc745a13f58e",
       "title": "EUA atacam instalação militar em Havana e ameaçam Cuba com novas ações",
       "summary": "O presidente Donald Trump anunciou um 'ataque de precisão' contra instalações militares e um estaleiro naval no porto de Havana. Cuba classificou a ação como injustificada e rompeu relações diplomáticas com os Estados Unidos.",
@@ -27,6 +139,34 @@
       "publishedAt": "2026-12-28T14:32:00.000Z",
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T14:36:27.880Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "4eb7456d78dc0fd9afacb0f8",
+      "title": "O que se sabe sobre o ataque dos EUA a Cuba",
+      "summary": "Caças F-35 bombardearam uma instalação militar e um estaleiro naval em Havana. O governo Trump afirma que a ação mirou programa de drones e mísseis da ilha, enquanto o regime cubano classifica o pretexto como falso.",
+      "repertoryTip": "Use para ilustrar intervenções militares estrangeiras e seus impactos na estabilidade regional, conectando a debates sobre hegemonia e autodeterminação dos povos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Armado",
+        "Cuba",
+        "Estados Unidos",
+        "Intervenção Militar"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-o-ataque-dos-eua-a-cuba/a-80305861?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T14:25:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:06:39.359Z",
       "relevanceScore": 5
     },
     {
@@ -711,6 +851,34 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T12:06:33.585Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "e79e3483766bea5fe66264c7",
+      "title": "Dólar oscila e Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba",
+      "summary": "O dólar oscila e subia 0,08% por volta das 11h45, cotado a R$ 5,6828, enquanto o Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba. Indicadores econômicos americanos também influenciam o mercado.",
+      "repertoryTip": "Ligue eventos geopolíticos à volatilidade econômica brasileira, mostrando como crises internacionais afetam câmbio, bolsa e a economia nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia",
+        "Dólar",
+        "Ibovespa",
+        "Tensões Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
+      "publishedAt": "2026-12-28T12:00:24.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T15:06:39.359Z",
+      "relevanceScore": 4
     },
     {
       "id": "17e6376894f9ae0f77f22855",
@@ -27729,6 +27897,15 @@
   ],
   "syncRuns": [
     {
+      "id": 747,
+      "checkedAt": "2026-12-28T15:06:12.969Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 746,
       "checkedAt": "2026-12-28T14:36:08.621Z",
       "sourcesChecked": 33,
@@ -27898,16 +28075,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 727,
-      "checkedAt": "2026-12-28T05:06:07.362Z",
-      "sourcesChecked": 31,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T14:36:08.621Z"
+  "updatedAt": "2026-12-28T15:06:12.969Z"
 }
