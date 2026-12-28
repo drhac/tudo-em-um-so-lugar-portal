@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "d6bfae5bf68a3709b17663a1",
+      "title": "Anvisa aprova registro de insulina de aplicação semanal para diabetes tipo 2",
+      "summary": "A Anvisa aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, indicada para adultos com diabetes tipo 2. A resolução foi publicada no Diário Oficial da União. A eliminação mais lenta do medicamento resulta de três características específicas.",
+      "repertoryTip": "Cite como exemplo de avanço tecnológico na saúde pública e no tratamento de doenças crônicas, vinculando ao direito à saúde e à inovação farmacêutica no SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Diabetes Tipo 2",
+        "Inovação Farmacêutica",
+        "Anvisa",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal",
+      "publishedAt": "2026-12-28T18:23:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T18:36:40.568Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "10ef91c4f146908751d9d6d7",
+      "title": "Mercado eleva previsão de inflação e reduz crescimento econômico",
+      "summary": "O boletim Focus do Banco Central elevou a previsão de inflação (IPCA) de 5,20% para 5,21% em 2026. Há quatro semanas, a expectativa era de 5,17%. A previsão de crescimento da economia brasileira também foi reduzida.",
+      "repertoryTip": "Cite como dado econômico atual para discutir inflação, crescimento, políticas monetárias e impactos sociais da instabilidade econômica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Inflação",
+        "Crescimento Econômico",
+        "Banco Central",
+        "IPCA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+      "publishedAt": "2026-12-28T18:13:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T18:36:40.568Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "88e747b752f0597484fb65bf",
+      "title": "MP abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
+      "summary": "Medida provisória abre crédito de R$ 3 bilhões para pagamento de precatórios do Fundef. O texto já está em vigor, mas precisa ser aprovado pela Câmara e pelo Senado para se tornar lei.",
+      "repertoryTip": "Cite em redações sobre financiamento da educação, precatórios e desafios da gestão fiscal para garantir recursos à educação básica pública.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Fundef",
+        "Precatórios",
+        "Financiamento da Educação",
+        "Política Fiscal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332771-medida-provisoria-abre-credito-de-r-3-bilhoes-para-pagar-precatorios-do-fundef",
+      "publishedAt": "2026-12-28T18:07:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T18:36:40.568Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "721d1e98498476650ba7e51d",
       "title": "Lei fixa idade máxima para ingresso nas polícias e nos bombeiros militares",
       "summary": "A lei estabelece limite geral de 35 anos para ingresso nas polícias e nos bombeiros militares, chegando a 40 anos para oficiais médicos, de saúde ou de outras especialidades. A norma regulamenta requisitos de entrada nas forças de segurança estaduais.",
@@ -197,6 +284,64 @@
       "publishedAt": "2026-12-28T17:37:00.000Z",
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T18:06:55.305Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a9ceb3a9dbf08d344da62fda",
+      "title": "Ataque dos EUA a Cuba gera destruição e tensão internacional",
+      "summary": "Bombardeio americano causou destruição em Cuba, segundo imagens divulgadas. O governo Trump alega que pretendia destruir um arsenal cubano de drones e mísseis que poderia ser usado contra os Estados Unidos. Cuba nega a existência dessa ameaça.",
+      "repertoryTip": "Use como repertório de geopolítica contemporânea, relações internacionais e conflitos envolvendo potências globais e soberania nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Conflito EUA-Cuba",
+        "Geopolítica",
+        "Soberania"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o",
+      "publishedAt": "2026-12-28T17:32:32.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T18:36:40.568Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "23ed761096deecb8022c49dd",
+      "title": "Vale-cultura já pode ser usado em eventos esportivos",
+      "summary": "A Lei 15.596, sancionada em 23 de dezembro de 2026, autoriza o uso do vale-cultura em eventos esportivos. O benefício mensal de R$ 50 é destinado prioritariamente a trabalhadores que recebem até cinco salários mínimos. Antes, o valor era restrito a produtos e serviços culturais.",
+      "repertoryTip": "Use como exemplo de política pública de incentivo à cultura e ao esporte, discutindo acesso à lazer e inclusão social por meio de benefícios trabalhistas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Vale-cultura",
+        "Política Pública",
+        "Esportes",
+        "Inclusão Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação Física"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
+      "publishedAt": "2026-12-28T17:32:22.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T18:36:40.568Z",
       "relevanceScore": 4
     },
     {
@@ -28883,6 +29028,15 @@
   ],
   "syncRuns": [
     {
+      "id": 754,
+      "checkedAt": "2026-12-28T18:36:14.222Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 753,
       "checkedAt": "2026-12-28T18:06:16.393Z",
       "sourcesChecked": 33,
@@ -29052,16 +29206,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 734,
-      "checkedAt": "2026-12-28T08:36:12.810Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 17,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T18:06:16.393Z"
+  "updatedAt": "2026-12-28T18:36:14.222Z"
 }
