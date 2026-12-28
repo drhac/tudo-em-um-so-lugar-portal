@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "2675d54d618ba75a8875b68c",
+      "title": "MP abre crédito de R$ 3 bilhões para precatórios do Fundef",
+      "summary": "A Medida Provisória 1.409/2026 abre crédito extraordinário de R$ 3,02 bilhões para antecipar a última parcela dos precatórios do antigo Fundef, decorrentes de dívidas reconhecidas pela Justiça sobre complementação federal ao ensino.",
+      "repertoryTip": "Use como repertório sobre financiamento da educação pública, dívidas históricas com professores e gestão de recursos federais no Ensino Médio.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Fundef",
+        "Educação Pública",
+        "Precatórios",
+        "Política Educacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
+      "publishedAt": "2026-12-28T12:55:14.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T13:06:35.311Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bd70345f2cc08163d43b85e3",
+      "title": "Chuvas em São Paulo somam 23 mortes desde setembro",
+      "summary": "Uma enxurrada na cidade de São Paulo causou uma morte e dois resgates no domingo (27). O estado acumula 23 óbitos por chuvas desde setembro, com 71 mm de chuva em duas horas, segundo a Defesa Civil.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade urbana e eventos climáticos extremos em redações sobre meio ambiente e políticas públicas de prevenção a desastres.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Chuvas",
+        "Defesa Civil",
+        "Mudanças Climáticas",
+        "Desastres Ambientais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-soma-23-mortes-em-decorrencia-das-chuvas-desde-setembro",
+      "publishedAt": "2026-12-28T12:33:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T13:06:35.311Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "326292b2eecc1594c0b4cf04",
+      "title": "EUA atacam base militar em Cuba após previsões de colapso",
+      "summary": "Os Estados Unidos atacaram uma base militar cubana após semanas de previsões de colapso do regime da ilha por parte de Donald Trump. Especialistas analisam as consequências da pressão americana para Cuba.",
+      "repertoryTip": "Use como exemplo de intervenção estrangeira e tensões geopolíticas na América Latina em redações sobre relações internacionais e soberania nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Estados Unidos",
+        "Cuba",
+        "Intervenção Militar",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cj3vvpyq2r0do",
+      "publishedAt": "2026-12-28T12:32:38.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T13:06:35.311Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f728cb2141c0be1922f491fd",
       "title": "Senado aprova integração de prontuários públicos e privados no SUS Digital",
       "summary": "Projeto segue para sanção presidencial e regulamenta a Rede Nacional de Dados em Saúde. A medida unifica gradualmente prontuários das redes pública e privada nas plataformas SUS Digital para evitar perda de exames e repetição de histórico médico.",
@@ -258,6 +343,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "5bc6af6ce959e7d629fc1c9d",
+      "title": "Histórico de intervenções dos EUA na América Latina",
+      "summary": "O recente ataque dos EUA a Cuba insere-se em uma longa história de mais de 200 anos de intervenções militares e influência política americana na região, incluindo episódios da Guerra Fria.",
+      "repertoryTip": "Cite para contextualizar a relação histórica entre EUA e América Latina em redações sobre imperialismo, soberania e integração regional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Intervenções Americanas",
+        "América Latina",
+        "Guerra Fria",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-hist%C3%B3rico-de-interven%C3%A7%C3%B5es-dos-eua-na-am%C3%A9rica-latina/a-75435021?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T11:31:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T13:06:35.311Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "22cbdc5e4344b30256d53e94",
       "title": "Presidente de Cuba chama ataque dos EUA de 'covarde', confirma 1 ferido e diz que buscará evitar escalada militar",
       "summary": "O presidente de Cuba, Miguel Díaz-Canel, repudiou o ataque militar dos Estados Unidos contra seu país, confirmou uma pessoa ferida e afirmou que buscará evitar uma escalada militar contra Washington.",
@@ -363,6 +476,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T11:07:04.878Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "0eda292a3371ab1a4139894e",
+      "title": "Ataques a universidades crescem em 2026 liderados pela direita",
+      "summary": "Relatório do Observatório Lupa registrou 25 atos violentos por motivos políticos em espaços universitários em 2026, com ataques monitorados nas redes sociais.",
+      "repertoryTip": "Cite em redações sobre liberdade de ensino, democracia, polarização política e ataques à autonomia universitária no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Universidades",
+        "Violência Política",
+        "Liberdade de Ensino",
+        "Democracia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/de-olho-nas-redes-ataques-a-universidades-crescem-em-2026-liderados-pela-direita/",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T13:06:35.311Z",
+      "relevanceScore": 4
     },
     {
       "id": "69cc602d8ff97cbff10c9e20",
@@ -27102,6 +27244,15 @@
   ],
   "syncRuns": [
     {
+      "id": 743,
+      "checkedAt": "2026-12-28T13:06:13.831Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 742,
       "checkedAt": "2026-12-28T12:36:07.784Z",
       "sourcesChecked": 33,
@@ -27271,16 +27422,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 723,
-      "checkedAt": "2026-12-28T03:06:11.845Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T12:36:07.784Z"
+  "updatedAt": "2026-12-28T13:06:13.831Z"
 }
