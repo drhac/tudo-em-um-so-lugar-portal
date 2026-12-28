@@ -1,6 +1,145 @@
 {
   "items": [
     {
+      "id": "17e6376894f9ae0f77f22855",
+      "title": "ONU leva apoio ao Equador após chuvas que mataram mais de 100",
+      "summary": "Cheias associadas ao fenômeno El Niño afetaram mais de 373 mil equatorianos; agências da ONU preparam distribuição de alimentos e fornecimento de brigadas médicas.",
+      "repertoryTip": "Use para discutir desastres climáticos, vulnerabilidade social e a cooperação internacional diante de emergências ambientais em países em desenvolvimento.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "El Niño",
+        "Desastres Ambientais",
+        "ONU",
+        "Equador"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855250",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:07:04.878Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "dfeec4f7750bacee435e5fd7",
+      "title": "Escalada do conflito no Sudão leva milhares a fugir no sudeste",
+      "summary": "Confrontos entre militares rivais no estado de Gedaref ameaçam mais de 55 mil refugiados e 150 mil deslocados internos que vivem na região; guerra começou em abril de 2023.",
+      "repertoryTip": "Aplique em redações sobre crises humanitárias, migrações forçadas e o colapso de Estados, destacando a necessidade de proteção a refugiados.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Sudão",
+        "Conflito Armado",
+        "Refugiados",
+        "Deslocados Internos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855248",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:07:04.878Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "d4c8211021000bfebec1d756",
+      "title": "UEM amplia oferta de graduação em 2026 e prepara novos cursos para 2027",
+      "summary": "Instituição prevê abertura de bacharelados em Filosofia e Engenharia de Controle e Automação no ano que vem.",
+      "repertoryTip": "Cite como exemplo de expansão do ensino superior público e diversificação de cursos técnicos e humanísticos no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Ensino Superior",
+        "UEM",
+        "Novos Cursos",
+        "Graduação"
+      ],
+      "subjects": [
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-amplia-oferta-de-graduacao-em-2026-e-prepara-novos-cursos-para-2027",
+      "publishedAt": "2026-12-28T11:00:10.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:07:04.878Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "5e367391c1e4c8e839aceafd",
+      "title": "Relembre: 2026 marcou a 1ª espécie de felino descoberta em um século",
+      "summary": "A espécie, que se assemelha a um gato-do-mato, foi descrita na Bolívia, em setembro, e segue rodeada de perguntas ainda sem resposta.",
+      "repertoryTip": "Explore como repertório sobre biodiversidade, importância da pesquisa científica e a necessidade de conservação de biomas na América do Sul.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Bolívia",
+        "Descoberta Científica",
+        "Felinos"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/relembre-2026-marcou-a-1a-especie-de-felino-descoberta-em-um-seculo/",
+      "publishedAt": "2026-12-28T10:55:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:07:04.878Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ce1a170247ce55fddd7170ee",
+      "title": "Trump diz que EUA atacaram alvos militares em Cuba",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que os EUA atacaram instalações militares e destruíram armas em Havana, capital de Cuba, após ameaças ao país.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica contemporânea e intervenção militar em soberanias nacionais, abordando o impacto nas relações internacionais e no direito internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "EUA",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba",
+      "publishedAt": "2026-12-28T10:36:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:07:04.878Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "37b73d1b6e014080342b7470",
       "title": "OMS alerta para risco moderado de dengue, chikungunya e Zika com El Niño",
       "summary": "A Organização Mundial da Saúde classificou como moderado o risco global à saúde pública associado aos vírus da dengue, chikungunya e Zika. O alerta aponta que o El Niño pode alterar padrões de chuva e elevar temperaturas, favorecendo a reprodução e sobrevivência dos mosquitos transmissores.",
@@ -314,6 +453,34 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T10:36:27.711Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "7be0a466bf2138e5c540a3a7",
+      "title": "Raúl Castro, Díaz-Canel, 'Raulito': quem é quem na cúpula do regime cubano",
+      "summary": "O regime socialista cubano é marcado por décadas pela figura de Fidel Castro; três nomes fortes ajudam a influenciar a cúpula do governo atual.",
+      "repertoryTip": "Utilize para contextualizar a estrutura de poder em regimes socialistas e a sucessão política em Cuba, conectando história e geopolítica atual.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Cuba",
+        "Regime Socialista",
+        "Fidel Castro",
+        "Liderança Política"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/raul-castro-diaz-canel-raulito-quem-e-quem-na-cupula-do-regime-cubano.ghtml",
+      "publishedAt": "2026-12-28T08:50:52.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T11:07:04.878Z",
+      "relevanceScore": 4
     },
     {
       "id": "906c5fddd5adf844aa2c53df",
@@ -26600,6 +26767,15 @@
   ],
   "syncRuns": [
     {
+      "id": 739,
+      "checkedAt": "2026-12-28T11:06:34.186Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 738,
       "checkedAt": "2026-12-28T10:36:11.167Z",
       "sourcesChecked": 32,
@@ -26769,16 +26945,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 719,
-      "checkedAt": "2026-12-28T01:06:12.158Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T10:36:11.167Z"
+  "updatedAt": "2026-12-28T11:06:34.186Z"
 }
