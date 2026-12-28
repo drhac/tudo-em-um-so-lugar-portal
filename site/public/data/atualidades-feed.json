@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "cde10cb2b96a471b5be21587",
+      "title": "Ex-premiê de Bangladesh condenada à morte promete voltar ao país após dois anos de exílio",
+      "summary": "Sheikh Hasina, ex-primeira-ministra de Bangladesh, anunciou retorno ao país onde enfrenta pena de morte, após mais de dois anos exilada na Índia. O anúncio levou à declaração de estado de alerta na fronteira entre os dois países.",
+      "repertoryTip": "Cite como exemplo de instabilidade política e transições democráticas frágeis no Sul Global, abordando exílio político, direitos humanos e tensões geopolíticas regionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Bangladesh",
+        "Exílio Político",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/condenada-a-morte-ex-premie-de-bangladesh-promete-voltar-ao-pais-apos-dois-anos-de-exilio.ghtml",
+      "publishedAt": "2026-12-28T06:09:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T06:36:25.037Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "952af41a00856a97254ee126",
       "title": "México apoia soberania de Cuba em meio a crise com Estados Unidos",
       "summary": "O governo do México expressou compromisso com a soberania de Cuba e seu direito de decidir seu destino livre de ingerências externas. Os Estados Unidos intensificam a pressão sobre a ilha socialista com sanções em busca de mudança de regime.",
@@ -25974,6 +26003,15 @@
   ],
   "syncRuns": [
     {
+      "id": 730,
+      "checkedAt": "2026-12-28T06:36:14.221Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 16,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 729,
       "checkedAt": "2026-12-28T06:06:16.257Z",
       "sourcesChecked": 30,
@@ -26143,16 +26181,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 710,
-      "checkedAt": "2026-12-27T20:36:06.565Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T06:06:16.257Z"
+  "updatedAt": "2026-12-28T06:36:14.221Z"
 }
