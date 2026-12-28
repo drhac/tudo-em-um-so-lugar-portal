@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "ce13cb226887c00fc7ea9502",
+      "title": "Colheita de babaçu resiste a desafios da indústria no Maranhão",
+      "summary": "Reportagem da Mongabay Brasil mostra que quebradeiras de coco babaçu no Médio Mearim, MA, enfrentam pressões da indústria, mas mantêm a produção tradicional a partir do fruto nativo do bioma.",
+      "repertoryTip": "Use como exemplo de extrativismo sustentável, economia popular e conflitos socioambientais na Amazônia/Legal em redações de ENEM, UFPR, UEL e UEM.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Babaçu",
+        "Extrativismo",
+        "Maranhão",
+        "Socioambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/na-mira-da-industria-colheita-de-babacu-resiste-a-desafios-no-maranhao/",
+      "publishedAt": "2026-12-28T09:06:19.444Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T09:06:37.076Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "906c5fddd5adf844aa2c53df",
+      "title": "Cuba x Marco Rubio: por que o secretário de Trump é 'inimigo' do regime de Havana",
+      "summary": "Matéria do G1 Mundo explica a posição do secretário de Estado dos EUA, Marco Rubio, como crítico do regime cubano, no contexto de relações tensas entre os países.",
+      "repertoryTip": "Utilize para ilustrar atores políticos e disputas diplomáticas entre EUA e Cuba em redações de ENEM, UFPR, UEL e UEM.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Marco Rubio",
+        "Cuba",
+        "Relações internacionais",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/cuba-x-marco-rubio-por-que-o-secretario-de-trump-e-inimigo-do-regime-de-havana.ghtml",
+      "publishedAt": "2026-12-28T08:46:30.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T09:06:37.076Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4ec4e80bdf111f8159bd8369",
+      "title": "Trump anuncia ataque militar dos EUA contra Cuba",
+      "summary": "Donald Trump afirma que militares americanos destruíram instalação militar em ataque de precisão ao porto de Havana e ameaça novos ataques caso Cuba retalie.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica contemporânea, intervencionismo e relações internacionais na América Latina para redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "EUA",
+        "Geopolítica",
+        "Conflito internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/trump-anuncia-que-eua-lan%C3%A7aram-ataque-militar-a-cuba/live-80303215?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T08:36:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T09:06:37.076Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9cfacec2440bff4f51330a89",
       "title": "Fim da União Soviética: 6 razões para o desmoronamento de uma superpotência",
       "summary": "A URSS, formada por 15 repúblicas, teve grande influência política, econômica e tecnológica. A reportagem explica as razões para sua dissolução rápida e inesperada, oficializada no Natal de 1991.",
@@ -26200,6 +26285,15 @@
   ],
   "syncRuns": [
     {
+      "id": 735,
+      "checkedAt": "2026-12-28T09:06:14.659Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 734,
       "checkedAt": "2026-12-28T08:36:12.810Z",
       "sourcesChecked": 32,
@@ -26369,16 +26463,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 715,
-      "checkedAt": "2026-12-27T23:06:10.874Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T08:36:12.810Z"
+  "updatedAt": "2026-12-28T09:06:14.659Z"
 }
