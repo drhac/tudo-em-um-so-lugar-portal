@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "477ec4072e98dc745a13f58e",
+      "title": "EUA atacam instalação militar em Havana e ameaçam Cuba com novas ações",
+      "summary": "O presidente Donald Trump anunciou um 'ataque de precisão' contra instalações militares e um estaleiro naval no porto de Havana. Cuba classificou a ação como injustificada e rompeu relações diplomáticas com os Estados Unidos.",
+      "repertoryTip": "Apresente como caso de tensão geopolítica contemporânea envolvendo intervenção externa, soberania nacional e desestabilização de relações internacionais na América Latina.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Conflito EUA-Cuba",
+        "Geopolítica",
+        "Soberania Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-atacam-cuba-e-amea%C3%A7am-com-novas-a%C3%A7%C3%B5es-militares/live-80303215?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T14:32:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:36:27.880Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5a034a84e0fbdc529037d2d2",
+      "title": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
+      "summary": "A Lei 15.597/2026 institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular, com regras para uso em espaços públicos e privados. A norma entrou em vigor na data de sua publicação, em 23 de dezembro de 2026.",
+      "repertoryTip": "Use como marco legal recente de inclusão e direitos da pessoa com deficiência em redações sobre acessibilidade, cidadania e políticas públicas de igualdade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Acessibilidade",
+        "Direitos da Pessoa com Deficiência",
+        "Legislação",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/28/lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
+      "publishedAt": "2026-12-28T14:19:01.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:36:27.880Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2166375470b430f9d486ab73",
+      "title": "Inmet mantém aviso de grande perigo por calor intenso em 10 estados e DF",
+      "summary": "O Instituto Nacional de Meteorologia emitiu alerta vermelho para onda de calor que afeta dez estados e o Distrito Federal, com temperaturas até 7 graus acima da média histórica. O aviso permanece em vigor até as 23h59 de terça-feira (29).",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e impactos da mudança climática no Brasil, conectando à vulnerabilidade de populações urbanas e rurais em redações sobre meio ambiente e saúde pública.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "saude"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Onda de Calor",
+        "Inmet",
+        "Alertas Meteorológicos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df",
+      "publishedAt": "2026-12-28T14:19:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:36:27.880Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9dfe340831dca104ead0945f",
       "title": "Cuba rompe relações diplomáticas com os EUA após ataque aéreo em Havana",
       "summary": "O chanceler de Cuba, Bruno Rodríguez, anunciou o rompimento das relações diplomáticas com Washington após um ataque aéreo dos Estados Unidos em Havana. Líderes cubanos afirmaram que vão 'lutar e morrer' pelo país.",
@@ -27,6 +114,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T14:06:36.381Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "34306a6e626e6cf73bbd5b8b",
+      "title": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
+      "summary": "Integrantes e futuros membros do governo federal repudiaram o ataque dos Estados Unidos a instalações militares e um estaleiro naval em Havana. O governo brasileiro criticou a ação e defendeu o respeito à soberania cubana.",
+      "repertoryTip": "Cite como posicionamento do Brasil em política externa, ilustrando o papel de mediação e defesa da soberania nacional em redações sobre relações internacionais e integração latino-americana.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Política Externa Brasileira",
+        "Relações Brasil-Cuba",
+        "Diplomacia",
+        "Soberania"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba",
+      "publishedAt": "2026-12-28T14:04:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:36:27.880Z",
+      "relevanceScore": 4
     },
     {
       "id": "37ea42e1e48b15e4a1d410dd",
@@ -85,6 +201,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T14:06:36.381Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c930275d6e55a86e91318347",
+      "title": "Jovens fluminenses se interessam por ciência, mas frequentam pouco museus e centros científicos",
+      "summary": "Pesquisa da Fiocruz revela que jovens do Rio de Janeiro demonstram interesse pela ciência, mas têm baixa frequência a museus e centros científicos, apontando lacunas na divulgação científica e no acesso à cultura científica.",
+      "repertoryTip": "Utilize em redações sobre educação científica, acesso à cultura e democratização do conhecimento, conectando à importância de espaços de divulgação científica para a formação cidadã.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Divulgação Científica",
+        "Educação Científica",
+        "Acesso à Cultura",
+        "Juventude"
+      ],
+      "subjects": [
+        "Biologia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/jovens-fluminenses-se-interessam-por-ciencia-mas-frequentam-pouco-museus-e-centros-cientificos",
+      "publishedAt": "2026-12-28T13:45:32.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:36:27.880Z",
+      "relevanceScore": 3
     },
     {
       "id": "f90a1729aea495d52c2ddc4f",
@@ -27584,6 +27729,15 @@
   ],
   "syncRuns": [
     {
+      "id": 746,
+      "checkedAt": "2026-12-28T14:36:08.621Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 745,
       "checkedAt": "2026-12-28T14:06:12.918Z",
       "sourcesChecked": 33,
@@ -27753,16 +27907,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 726,
-      "checkedAt": "2026-12-28T04:36:11.844Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T14:06:12.918Z"
+  "updatedAt": "2026-12-28T14:36:08.621Z"
 }
