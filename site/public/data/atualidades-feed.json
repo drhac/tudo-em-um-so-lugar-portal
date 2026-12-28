@@ -1,6 +1,118 @@
 {
   "items": [
     {
+      "id": "4629596c0d981f6f11af228a",
+      "title": "Após ataque a Cuba, Trump ameaça regime com destino da Venezuela",
+      "summary": "Os Estados Unidos realizaram ataque de precisão contra instalações militares no porto de Havana. Trump ameaça novos ataques em caso de retaliação; Cuba rompeu relações diplomáticas com os EUA e chamou a ação de injustificada.",
+      "repertoryTip": "Explore como repertório de geopolítica contemporânea, intervencionismo norte-americano, soberania nacional e conflitos internacionais nas Américas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ap%C3%B3s-ataque-a-cuba-trump-amea%C3%A7a-regime-com-mesmo-destino-da-venezuela/live-80303215?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T16:54:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:06:33.063Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f033e414720e274e15eb09b4",
+      "title": "Salário mínimo será de R$ 1.743 em 2027",
+      "summary": "A partir de 1º de janeiro de 2027, o salário mínimo passa a ser R$ 1.743,00, com aumento de 7,53% sobre o valor atual de R$ 1.621,00. O reajuste beneficia trabalhadores formais, aposentados, pensionistas e auxílios do INSS.",
+      "repertoryTip": "Use para discutir poder de compra, desigualdade de renda e políticas de valorização do salário mínimo como instrumento de distribuição de renda e proteção social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Salário Mínimo",
+        "INSS",
+        "Desigualdade de Renda",
+        "Política Econômica"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Geografia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
+      "publishedAt": "2026-12-28T16:52:31.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:06:33.063Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a5d2dec456e1fbc9deee78d9",
+      "title": "STF nega redução de pena a Daniel Silveira sob nova Lei da Dosimetria",
+      "summary": "O ministro Alexandre de Moraes negou pedido de redução de pena ao ex-deputado Daniel Silveira, condenado por ameaças a ministros do STF. A defesa solicitava aplicação da Lei da Dosimetria, que altera critérios de cálculo de penas para crimes contra o regime democrático.",
+      "repertoryTip": "Cite como exemplo de tensão entre liberdade de expressão e defesa do Estado Democrático de Direito, abordando o papel do Judiciário na proteção de instituições democráticas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Supremo Tribunal Federal",
+        "Direito Penal",
+        "Democracia",
+        "Lei da Dosimetria"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira",
+      "publishedAt": "2026-12-28T16:45:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:06:33.063Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "d1e6d4b5e694834649c73b92",
+      "title": "Votação de recursos para guardas municipais fica para 2027",
+      "summary": "Comissão de Segurança Pública do Senado adiou votação de projetos que destinam recursos do Fundo Nacional de Segurança Pública para guardas municipais. Propostas preveem policiamento comunitário, mediação de conflitos e justiça restaurativa.",
+      "repertoryTip": "Cite para debater segurança pública, descentralização de políticas de segurança e o papel das guardas municipais na prevenção da violência urbana.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Guardas Municipais",
+        "Política Pública",
+        "Justiça Restaurativa"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/votacao-de-recursos-da-seguranca-publica-para-guardas-municipais-fica-para-2027",
+      "publishedAt": "2026-12-28T16:29:49.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:06:33.063Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "1ae9e6112540cbdb6baf45a8",
       "title": "As reações internacionais ao ataque dos EUA a Cuba",
       "summary": "Ataque a instalações militares no porto de Havana foi condenado por vários países do Sul Global e dividiu aliados dos EUA na Europa. O secretário-geral da ONU vê violação do direito internacional.",
@@ -1359,6 +1471,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T16:36:24.572Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "315e9b3ef0a370f80429b153",
+      "title": "ONU: Guerra no Sudão cruza fronteiras e ameaça Chifre da África",
+      "summary": "Secretário-geral da ONU expressa grave preocupação com ofensivas e ataques de drones no estado de Gedaref. Governo de Cartum declarou a Etiópia como 'Estado agressor', enquanto milhares fogem dos combates.",
+      "repertoryTip": "Aplique em redações sobre crises humanitárias, migrações forçadas, responsabilidade da comunidade internacional e conflitos armados no século XXI.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Guerra no Sudão",
+        "Refugiados",
+        "ONU",
+        "Chifre da África"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:06:33.063Z",
+      "relevanceScore": 4
     },
     {
       "id": "071500ed8eccea60cea69400",
@@ -28347,6 +28488,15 @@
   ],
   "syncRuns": [
     {
+      "id": 751,
+      "checkedAt": "2026-12-28T17:06:08.666Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 750,
       "checkedAt": "2026-12-28T16:36:08.549Z",
       "sourcesChecked": 33,
@@ -28516,16 +28666,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 731,
-      "checkedAt": "2026-12-28T07:06:06.133Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 16,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T16:36:08.549Z"
+  "updatedAt": "2026-12-28T17:06:08.666Z"
 }
