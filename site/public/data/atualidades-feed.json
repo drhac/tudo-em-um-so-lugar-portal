@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "37b73d1b6e014080342b7470",
+      "title": "OMS alerta para risco moderado de dengue, chikungunya e Zika com El Niño",
+      "summary": "A Organização Mundial da Saúde classificou como moderado o risco global à saúde pública associado aos vírus da dengue, chikungunya e Zika. O alerta aponta que o El Niño pode alterar padrões de chuva e elevar temperaturas, favorecendo a reprodução e sobrevivência dos mosquitos transmissores.",
+      "repertoryTip": "Cite como exemplo de interseção entre mudanças climáticas e saúde pública na redação, mostrando como fenômenos climáticos intensificam doenças negligenciadas e exigem políticas de vigilância epidemiológica.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Dengue",
+        "El Niño",
+        "Saúde Pública",
+        "OMS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue",
+      "publishedAt": "2026-12-28T10:30:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T10:36:27.711Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "13bc9e3bb4ae71af724ece5c",
+      "title": "Incerteza climática expõe brecha na governança pública das águas no Brasil",
+      "summary": "A matéria analisa como a incerteza climática revela falhas na gestão pública dos recursos hídricos brasileiros, apontando custos em vidas e patrimônio devido à omissão diante do desafio hídrico.",
+      "repertoryTip": "Use como repertório sobre gestão ambiental e responsabilidade estatal, conectando crise hídrica, mudanças climáticas e direitos humanos à água.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Governança das Águas",
+        "Mudanças Climáticas",
+        "Recursos Hídricos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/os-caminhos-da-agua-e-a-estrategia-de-pilatos/",
+      "publishedAt": "2026-12-28T10:24:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T10:36:27.711Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b12456c6d6e881964dea8073",
+      "title": "Celso Amorim diz que ataque dos EUA a Cuba viola direito internacional",
+      "summary": "O assessor especial da Presidência para assuntos internacionais afirmou que o ataque militar dos Estados Unidos contra Cuba viola a Carta das Nações Unidas e representa séria ameaça à paz na região, com desdobramentos graves e imprevisíveis.",
+      "repertoryTip": "Cite em redações sobre soberania nacional, direito internacional e geopolítica, ilustrando tensões entre potências e o papel da ONU na mediação de conflitos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Direito Internacional",
+        "Cuba",
+        "Geopolítica",
+        "ONU"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/28/amorim-diz-que-ataque-militar-dos-eua-a-cuba-viola-direito-internacional-e-pode-gerar-consequencias-graves.ghtml",
+      "publishedAt": "2026-12-28T10:13:18.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T10:36:27.711Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1f80aeefce8c974df97a519b",
       "title": "Prefeitura do Rio abandona arborização com orçamento de R$ 1 mil para 2027",
       "summary": "A Prefeitura do Rio de Janeiro esvaziou a Secretaria de Meio Ambiente e adotou políticas ineficientes, resultando no abandono das árvores cariocas. O orçamento para arborização em 2027 será de apenas R$ 1 mil, mesmo valor de 2026.",
@@ -199,6 +285,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T09:06:37.076Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "eb0af448a900ec7037b850d1",
+      "title": "Trump anuncia ataque militar dos EUA contra Cuba",
+      "summary": "O presidente dos Estados Unidos anunciou ataque militar contra Cuba, afirmando que forças americanas destruíram uma instalação militar e um estaleiro naval no Porto de Havana, em declaração nas redes sociais.",
+      "repertoryTip": "Use como exemplo de conflito contemporâneo envolvendo intervenção estrangeira, útil para discutir imperialismo, soberania e consequências humanitárias em redações.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "EUA",
+        "Cuba",
+        "Conflito Armado",
+        "Intervenção Estrangeira"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-militar-dos-eua-contra-cuba-leia-na-integra-o-comunicado-de-trump.ghtml",
+      "publishedAt": "2026-12-28T08:56:38.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T10:36:27.711Z",
+      "relevanceScore": 5
     },
     {
       "id": "906c5fddd5adf844aa2c53df",
@@ -26485,6 +26600,15 @@
   ],
   "syncRuns": [
     {
+      "id": 738,
+      "checkedAt": "2026-12-28T10:36:11.167Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 737,
       "checkedAt": "2026-12-28T10:06:10.921Z",
       "sourcesChecked": 32,
@@ -26654,16 +26778,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 718,
-      "checkedAt": "2026-12-28T00:36:16.245Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T10:06:10.921Z"
+  "updatedAt": "2026-12-28T10:36:11.167Z"
 }
