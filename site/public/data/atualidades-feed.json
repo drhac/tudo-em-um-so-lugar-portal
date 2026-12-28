@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "30954685dae03b206459986f",
+      "title": "Hugo Motta condena ataques dos Estados Unidos contra Cuba e defende solução pacífica",
+      "summary": "O presidente da Câmara dos Deputados declarou que o bombardeio contraria tratados internacionais e fere os princípios da Carta das Nações Unidas, defendendo uma solução pacífica.",
+      "repertoryTip": "Aplique em textos sobre o papel do Legislativo brasileiro em crises internacionais e a defesa da paz e da soberania por instituições democráticas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Câmara dos Deputados",
+        "Tratados Internacionais",
+        "Carta da ONU",
+        "Solução Pacífica"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332856-hugo-motta-condena-ataques-dos-estados-unidos-contra-cuba-e-defende-solucao-pacifica",
+      "publishedAt": "2026-12-28T17:28:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:36:34.019Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "14338380368850fb93afe2b0",
+      "title": "Trump diz que Taiwan é parte da China; governo da ilha reage",
+      "summary": "Donald Trump referiu-se a Taiwan como parte da China em publicação na rede Truth Social, em declaração aparentemente contrária à política de longa data dos EUA em relação à ilha e a Pequim.",
+      "repertoryTip": "Utilize como repertório sobre disputas territoriais, reconhecimento diplomático e a rivalidade entre Estados Unidos e China no cenário global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Taiwan",
+        "China",
+        "Estados Unidos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-socias-governo-reage.ghtml",
+      "publishedAt": "2026-12-28T17:16:50.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:36:34.019Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b6e3db3487cc9c3fddbd923d",
+      "title": "Comissão aprova exigência de socorristas em casas de shows e estabelecimentos de grande circulação",
+      "summary": "Projeto de lei aprovado em comissão na Câmara dos Deputados estabelece a obrigatoriedade de socorristas em casas de shows e locais de grande circulação de pessoas.",
+      "repertoryTip": "Cite em redações sobre segurança pública, direito à vida, regulamentação de espaços de entretenimento e responsabilidade do Estado na proteção civil.",
+      "axis": "social",
+      "secondaryAxes": [],
+      "topics": [
+        "Segurança Pública",
+        "Legislação",
+        "Direitos Humanos",
+        "Câmara dos Deputados"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332507-comissao-aprova-exigencia-de-socorristas-em-casas-de-shows-e-estabelecimentos-de-grande-circulacao",
+      "publishedAt": "2026-12-28T17:15:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:36:34.019Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "4629596c0d981f6f11af228a",
       "title": "Após ataque a Cuba, Trump ameaça regime com destino da Venezuela",
       "summary": "Os Estados Unidos realizaram ataque de precisão contra instalações militares no porto de Havana. Trump ameaça novos ataques em caso de retaliação; Cuba rompeu relações diplomáticas com os EUA e chamou a ação de injustificada.",
@@ -82,6 +165,34 @@
       "publishedAt": "2026-12-28T16:45:00.000Z",
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T17:06:33.063Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "36145e2b6b10565d3d3c5b96",
+      "title": "Trump diz que Cuba é ameaça e promete devastação caso haja retaliação",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que ataques contra instalações militares e um estaleiro naval em Cuba foram um sucesso completo, destruindo drones e armamentos que ameaçariam os EUA, sem apresentar provas oficiais.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e uso da força unilateral em redações sobre soberania nacional, direito internacional e conflitos contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Conflito Internacional",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-cuba-e-ameaca-e-promete-devastacao-caso-haja-retaliacao",
+      "publishedAt": "2026-12-28T16:31:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:36:34.019Z",
       "relevanceScore": 5
     },
     {
@@ -1500,6 +1611,34 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T17:06:33.063Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "4525f856a8cf7c21ebcdf855",
+      "title": "Líder da ONU condena ataque a Cuba e diz que mundo não pode ter mais um conflito",
+      "summary": "António Guterres afirmou que a ação militar dos Estados Unidos viola o direito internacional e pediu que as duas nações evitem escalada, buscando diálogo e diplomacia.",
+      "repertoryTip": "Use para argumentar sobre o papel da ONU na mediação de conflitos e a importância do direito internacional nas relações entre nações.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "ONU",
+        "Direito Internacional",
+        "Diplomacia",
+        "Conflito Cuba-EUA"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855260",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T17:36:34.019Z",
+      "relevanceScore": 5
     },
     {
       "id": "071500ed8eccea60cea69400",
@@ -28488,6 +28627,15 @@
   ],
   "syncRuns": [
     {
+      "id": 752,
+      "checkedAt": "2026-12-28T17:36:15.088Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 751,
       "checkedAt": "2026-12-28T17:06:08.666Z",
       "sourcesChecked": 33,
@@ -28657,16 +28805,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 732,
-      "checkedAt": "2026-12-28T07:36:12.135Z",
-      "sourcesChecked": 31,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T17:06:08.666Z"
+  "updatedAt": "2026-12-28T17:36:15.088Z"
 }
