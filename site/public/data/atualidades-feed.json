@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "427e590a4ab1f3d13b714cfd",
+      "title": "Após ataque dos EUA, presidente de Cuba participa de manifestação em frente à embaixada americana em Havana",
+      "summary": "O presidente de Cuba, Miguel Díaz-Canel, e sua esposa participaram de manifestação na Praça Anti-imperialista, em frente à Embaixada dos EUA em Havana, após um ataque dos Estados Unidos a uma instalação militar no porto da cidade. Díaz-Canel afirmou que Cuba jamais atacaria os Estados Unidos.",
+      "repertoryTip": "Use como exemplo de tensões geopolíticas contemporâneas, soberania nacional e relações internacionais entre EUA e Cuba em redações de Geografia e História.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Estados Unidos",
+        "Conflito Internacional",
+        "Soberania"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/apos-ataque-dos-eua-presidente-de-cuba-participa-de-manifestacao-em-frente-a-embaixada-americana-em-havana.ghtml",
+      "publishedAt": "2026-12-28T19:24:21.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:36:38.268Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f921df17a3cba094f00699d3",
+      "title": "Anvisa proíbe bioestimulador de colágeno falsificado",
+      "summary": "A Anvisa determinou a apreensão de lotes falsificados do produto Sculptra (ácido polilático), um bioestimulador de colágeno. A resolução foi publicada no Diário Oficial da União. A empresa Galderma Brasil Ltda identificou unidades com características divergentes da embalagem original no mercado.",
+      "repertoryTip": "Cite como exemplo de regulação sanitária e proteção do consumidor no SUS e na vigilância em saúde, discutindo a importância de agências reguladoras para evitar riscos à população.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Anvisa",
+        "Vigilância Sanitária",
+        "Produtos Falsificados",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado",
+      "publishedAt": "2026-12-28T19:16:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:36:38.268Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "07f481e9115cdbe11a2a288c",
+      "title": "Comissão aprova criação de programa para valorizar orientadores na residência médica",
+      "summary": "Projeto de lei segue em análise na Câmara dos Deputados. A proposta visa criar um programa para valorizar orientadores na residência médica.",
+      "repertoryTip": "Use como repertório sobre formação de profissionais de saúde, valorização do trabalho docente e desafios da educação médica no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "saude"
+      ],
+      "topics": [
+        "Residência Médica",
+        "Valorização Profissional",
+        "Política Pública de Saúde",
+        "Educação Médica"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332436-comissao-aprova-criacao-de-programa-para-valorizar-orientadores-na-residencia-medica",
+      "publishedAt": "2026-12-28T19:04:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:36:38.268Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "6ec05c2d8c0d0bf371db8cd1",
       "title": "Com familiares em Cuba, médicos cubanos no Brasil relatam preocupação após ataque dos EUA",
       "summary": "Médicos cubanos que vivem e trabalham no Brasil estão apreensivos com os desdobramentos do ataque militar dos Estados Unidos contra Cuba, realizado na madrugada de 28 de dezembro de 2026. Parte desses profissionais chegou ao Brasil por meio de programas de cooperação internacional na área da saúde.",
@@ -710,6 +793,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "a6af847335e7b4cd23cb6d39",
+      "title": "Ingresso na PM e nos bombeiros terá limite de idade único no país",
+      "summary": "A idade máxima para concorrer a uma vaga nas polícias militares e nos corpos de bombeiros militares dos estados e do Distrito Federal será de 35 anos. Para oficiais médicos, de saúde ou de outras especialidades, o limite será 40 anos. As diretrizes foram estabelecidas na Lei 15.598, de 2026, publicada no Diário Oficial da União.",
+      "repertoryTip": "Cite como exemplo de legislação nacional que padroniza requisitos para ingresso em forças de segurança, discutindo igualdade de oportunidades e organização das polícias militares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Lei 15.598/2026",
+        "Polícia Militar",
+        "Corpo de Bombeiros",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/28/ingresso-na-pm-e-nos-bombeiros-tera-limite-de-idade-unico-no-pais",
+      "publishedAt": "2026-12-28T16:24:07.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:36:38.268Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f076c1bbba46bd9a2e2a1bc1",
       "title": "Por que os EUA atacaram Cuba, e o que acontece agora?",
       "summary": "Segundo autoridades americanas, o ataque de mísseis contra Cuba, após meses de tensões crescentes, foi 'preciso' e não deverá se repetir. O artigo analisa os motivos e possíveis desdobramentos do conflito entre os dois países.",
@@ -737,6 +848,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T18:06:55.305Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "70eb3593b2a29b91cbea3a07",
+      "title": "Um ano após protestos no Irã, vítimas ainda buscam justiça",
+      "summary": "Há um ano, iranianos se levantaram contra o regime em protestos que evoluíram para manifestações em escala nacional e desencadearam uma resposta brutal do governo. Vítimas ainda buscam justiça um ano depois.",
+      "repertoryTip": "Cite em redações sobre direitos humanos, democracia e repressão estatal, ilustrando conflitos geopolíticos e lutas por justiça transicional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Irã",
+        "Direitos Humanos",
+        "Protestos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/um-ano-ap%C3%B3s-protestos-no-ir%C3%A3-v%C3%ADtimas-ainda-buscam-justi%C3%A7a/a-80307501?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T16:20:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:36:38.268Z",
+      "relevanceScore": 4
     },
     {
       "id": "1ae9e6112540cbdb6baf45a8",
@@ -29171,6 +29311,15 @@
   ],
   "syncRuns": [
     {
+      "id": 756,
+      "checkedAt": "2026-12-28T19:36:09.839Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 755,
       "checkedAt": "2026-12-28T19:06:06.276Z",
       "sourcesChecked": 33,
@@ -29340,16 +29489,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 736,
-      "checkedAt": "2026-12-28T09:36:06.722Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T19:06:06.276Z"
+  "updatedAt": "2026-12-28T19:36:09.839Z"
 }
