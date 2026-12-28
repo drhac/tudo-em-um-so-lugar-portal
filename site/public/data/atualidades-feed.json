@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "6ec05c2d8c0d0bf371db8cd1",
+      "title": "Com familiares em Cuba, médicos cubanos no Brasil relatam preocupação após ataque dos EUA",
+      "summary": "Médicos cubanos que vivem e trabalham no Brasil estão apreensivos com os desdobramentos do ataque militar dos Estados Unidos contra Cuba, realizado na madrugada de 28 de dezembro de 2026. Parte desses profissionais chegou ao Brasil por meio de programas de cooperação internacional na área da saúde.",
+      "repertoryTip": "Use para ilustrar tensões geopolíticas contemporâneas, intervenções estrangeiras e os efeitos de conflitos internacionais sobre trabalhadores migrantes e relações diplomáticas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Conflito EUA-Cuba",
+        "Migração"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/com-familiares-em-cuba-medicos-cubanos-no-brasil-relatam-preocupacao-apos-ataque-dos-eua.ghtml",
+      "publishedAt": "2026-12-28T19:03:11.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:06:30.072Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "319fe454d5efdcd25294bce0",
+      "title": "País terá 953 municípios em alerta para excesso de calor nesta semana",
+      "summary": "Até o fim do ano, 953 municípios brasileiros devem estar em alerta para excesso de calor, sendo 751 classificados como severos ou extremos. O nível extremo configura risco de morte e temperaturas acima do recomendável durante a maior parte do dia.",
+      "repertoryTip": "Cite como exemplo de impactos das mudanças climáticas na saúde pública e na rotina urbana, vinculando emergência climática a vulnerabilidades sociais e à necessidade de políticas de adaptação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Saúde Pública",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana",
+      "publishedAt": "2026-12-28T18:54:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:06:30.072Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d6bfae5bf68a3709b17663a1",
       "title": "Anvisa aprova registro de insulina de aplicação semanal para diabetes tipo 2",
       "summary": "A Anvisa aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, indicada para adultos com diabetes tipo 2. A resolução foi publicada no Diário Oficial da União. A eliminação mais lenta do medicamento resulta de três características específicas.",
@@ -57,6 +115,33 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T18:36:40.568Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c1162925dc7e50f7d72bd321",
+      "title": "Acordados pelo som das explosões, cubanos temem o que virá após ataque dos EUA a Havana",
+      "summary": "Aviões militares dos EUA se aproximaram de Havana na madrugada de segunda-feira (28), enquanto explosões sacudiram residências da capital cubana. O presidente Lula planeja enviar carta a membros do Conselho de Segurança da ONU após o ataque.",
+      "repertoryTip": "Apresente como desdobramento de crise internacional envolvendo potências globais e organismos multilaterais, útil para discutir soberania nacional e papel da ONU em conflitos armados.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Conflito Armado",
+        "ONU",
+        "América Latina"
+      ],
+      "subjects": [
+        "Geografia",
+        "História"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/acordados-pelo-som-das-explosoes-cubanos-temem-o-que-vira-apos-ataque-dos-eua-a-havana.ghtml",
+      "publishedAt": "2026-12-28T18:12:04.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:06:30.072Z",
+      "relevanceScore": 5
     },
     {
       "id": "88e747b752f0597484fb65bf",
@@ -374,6 +459,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "25118b34f5529ba0eabf6aee",
+      "title": "Projeto cria campanha de conscientização sobre alergias alimentares",
+      "summary": "Está pronto para votação no Plenário do Senado o projeto de lei que cria a Campanha de Conscientização sobre Alergias Alimentares, a ser realizada anualmente no mês de maio. O projeto (PL 6.045/2023) recebeu parecer favorável da senadora Mara Gabrilli (PSD-SP).",
+      "repertoryTip": "Cite como exemplo de política pública de promoção da saúde e direitos do consumidor, mostrando atuação legislativa na prevenção de doenças e proteção a grupos vulneráveis.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Alergias Alimentares",
+        "Política Pública de Saúde",
+        "Legislação",
+        "Direitos do Consumidor"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-cria-campanha-de-conscientizacao-sobre-alergias-alimentares",
+      "publishedAt": "2026-12-28T17:22:58.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:06:30.072Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "14338380368850fb93afe2b0",
       "title": "Trump diz que Taiwan é parte da China; governo da ilha reage",
       "summary": "Donald Trump referiu-se a Taiwan como parte da China em publicação na rede Truth Social, em declaração aparentemente contrária à política de longa data dos EUA em relação à ilha e a Pequim.",
@@ -650,6 +764,35 @@
       "publishedAt": "2026-12-28T16:13:00.000Z",
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T16:36:24.572Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "476872e0b9b9fa3d5130b19f",
+      "title": "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes",
+      "summary": "A Confederação Brasileira de Atletismo solicitou a antecipação em duas horas das largadas da Corrida Internacional de São Silvestre, programadas para 31 de dezembro, na capital paulista, devido à onda de calor que atinge o país. Dez estados e o Distrito Federal estão sob alerta vermelho do Inmet até as 23h59 de terça-feira (29).",
+      "repertoryTip": "Use para mostrar como eventos extremos de clima afetam grandes eventos esportivos e a população urbana, conectando meio ambiente, saúde e planejamento de políticas públicas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Eventos Extremos",
+        "Saúde Pública",
+        "Esporte"
+      ],
+      "subjects": [
+        "Geografia",
+        "Educação Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes",
+      "publishedAt": "2026-12-28T16:10:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T19:06:30.072Z",
       "relevanceScore": 4
     },
     {
@@ -29028,6 +29171,15 @@
   ],
   "syncRuns": [
     {
+      "id": 755,
+      "checkedAt": "2026-12-28T19:06:06.276Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 754,
       "checkedAt": "2026-12-28T18:36:14.222Z",
       "sourcesChecked": 33,
@@ -29197,16 +29349,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 735,
-      "checkedAt": "2026-12-28T09:06:14.659Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T18:36:14.222Z"
+  "updatedAt": "2026-12-28T19:06:06.276Z"
 }
