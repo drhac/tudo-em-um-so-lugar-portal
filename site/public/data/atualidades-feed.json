@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "9cfacec2440bff4f51330a89",
+      "title": "Fim da União Soviética: 6 razões para o desmoronamento de uma superpotência",
+      "summary": "A URSS, formada por 15 repúblicas, teve grande influência política, econômica e tecnológica. A reportagem explica as razões para sua dissolução rápida e inesperada, oficializada no Natal de 1991.",
+      "repertoryTip": "Cite o colapso da URSS como exemplo de crise de sistemas políticos e econômicos, útil para discutir geopolítica, bipolaridade mundial e transições históricas na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "União Soviética",
+        "Guerra Fria",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqr77e81zgl0o",
+      "publishedAt": "2026-12-28T08:26:41.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T08:36:31.913Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "471323022a0db9a8da95dbf3",
+      "title": "EUA e Cuba: histórico de tentativas de derrubar o regime cubano",
+      "summary": "O texto detalha o histórico de hostilidades entre EUA e Cuba desde a revolução de 1959, incluindo a Invasão da Baía dos Porcos e outras tentativas de desestabilizar o governo de Fidel Castro.",
+      "repertoryTip": "Use como repertório sobre relações internacionais, imperialismo e resistência de nações soberanas, especialmente em temas de geopolítica latino-americana.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Estados Unidos",
+        "Relações Internacionais",
+        "Guerra Fria"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/invasao-da-baia-dos-porcos-charutos-envenenados-e-mafia-eua-tem-historico-de-tentativas-de-derrubar-regime-de-cuba.ghtml",
+      "publishedAt": "2026-12-28T08:20:35.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T08:36:31.913Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f7d981eb5234a55e00c4fdb5",
       "title": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
       "summary": "O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como 'imposto do pecado'. Criado pela reforma tributária, o imposto busca encarecer produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e refrigerantes, para desestimular seu consumo.",
@@ -28,6 +83,34 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T08:06:24.542Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "bc9fddedc37bcd0a44abfd0d",
+      "title": "Ajustes fiscais e gastos públicos dividem nova equipe econômica",
+      "summary": "A reportagem aborda o debate sobre a política econômica do governo, trazendo posições de economistas sobre ajuste fiscal versus aumento de gastos públicos como solução para a economia.",
+      "repertoryTip": "Aplique em redações sobre economia brasileira, papel do Estado, política fiscal e desenvolvimento sustentável, citando o conflito entre diferentes visões econômicas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Política Econômica",
+        "Gastos Públicos",
+        "Ajuste Fiscal",
+        "Brasil"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T08:36:31.913Z",
+      "relevanceScore": 4
     },
     {
       "id": "36e501943880902095e09238",
@@ -26117,6 +26200,15 @@
   ],
   "syncRuns": [
     {
+      "id": 734,
+      "checkedAt": "2026-12-28T08:36:12.810Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 17,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 733,
       "checkedAt": "2026-12-28T08:06:10.476Z",
       "sourcesChecked": 32,
@@ -26286,16 +26378,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 714,
-      "checkedAt": "2026-12-27T22:36:15.664Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T08:06:10.476Z"
+  "updatedAt": "2026-12-28T08:36:12.810Z"
 }
