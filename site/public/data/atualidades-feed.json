@@ -1,6 +1,120 @@
 {
   "items": [
     {
+      "id": "9dfe340831dca104ead0945f",
+      "title": "Cuba rompe relações diplomáticas com os EUA após ataque aéreo em Havana",
+      "summary": "O chanceler de Cuba, Bruno Rodríguez, anunciou o rompimento das relações diplomáticas com Washington após um ataque aéreo dos Estados Unidos em Havana. Líderes cubanos afirmaram que vão 'lutar e morrer' pelo país.",
+      "repertoryTip": "Cite como exemplo de crise diplomática e ruptura de relações internacionais, abordando soberania nacional e conflitos geopolíticos contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-eua-cuba-chanceler-cubano-rompimento-relacoes-diplomaticas-lideres-vao-lutar-e-morrer-pelo-pais.ghtml",
+      "publishedAt": "2026-12-28T14:05:51.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:06:36.381Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "37ea42e1e48b15e4a1d410dd",
+      "title": "IA é treinada para analisar manguezais com contaminação por petróleo",
+      "summary": "Avanços em Sensoriamento Remoto e modelos de Inteligência Artificial auxiliam na detecção de contaminação por petróleo em manguezais, ecossistemas essenciais à saúde do planeta.",
+      "repertoryTip": "Apresente como exemplo de uso de tecnologia para proteção ambiental e monitoramento de ecossistemas costeiros, ligando ciência e sustentabilidade.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Manguezais",
+        "Contaminação por Petróleo",
+        "Sensoriamento Remoto"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/da-folha-aos-satelites-ia-e-treinada-para-analisar-manguezais-com-contaminacao-por-petroleo-299054",
+      "publishedAt": "2026-12-28T13:53:36.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:06:36.381Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f93a9f5a98d02fe4b9da65fa",
+      "title": "Professor apoiado por estudantes vence eleição presidencial na Sérvia",
+      "summary": "Radomir Saicic, estreante na política e apoiado por estudantes, venceu a eleição presidencial na Sérvia com 85% dos votos, consolidando avanço do movimento estudantil.",
+      "repertoryTip": "Apresente como exemplo de mobilização estudantil e renovação política, discutindo democracia, participação juvenil e mudanças de poder.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Eleições",
+        "Movimento Estudantil",
+        "Sérvia",
+        "Democracia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/professor-apoiado-por-estudantes-vence-elei%C3%A7%C3%A3o-presidencial-na-s%C3%A9rvia/a-80307468?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T13:46:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:06:36.381Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f90a1729aea495d52c2ddc4f",
+      "title": "Fiocruz lança projeto de vigilância popular em Sergipe",
+      "summary": "A Fiocruz lançou um projeto de vigilância popular em Sergipe, ampliando o monitoramento epidemiológico e a participação da comunidade na saúde pública.",
+      "repertoryTip": "Cite como exemplo de vigilância epidemiológica comunitária e fortalecimento do SUS, abordando saúde pública e participação social.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Vigilância Epidemiológica",
+        "Fiocruz",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-lanca-projeto-de-vigilancia-popular-em-sergipe",
+      "publishedAt": "2026-12-28T13:34:11.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:06:36.381Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a0e34747ee1254ea4365cef5",
       "title": "Líderes mundiais condenam ataques dos EUA contra Cuba",
       "summary": "Diversos líderes globais condenaram os ataques militares dos Estados Unidos contra Cuba. Brasil, Rússia e Irã consideraram a ação uma violação ao direito internacional. O presidente Donald Trump anunciou o ataque contra instalações militares e um estaleiro naval na capital cubana.",
@@ -57,6 +171,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "105992351d45231021c723fe",
+      "title": "Celso Amorim diz que ataque a Cuba agrava problemas humanitários",
+      "summary": "O ex-chanceler Celso Amorim afirmou que a condenação brasileira à ação contra Cuba é 'total' e que o ataque agrava os problemas humanitários do povo cubano.",
+      "repertoryTip": "Use para discutir o papel do Brasil na política externa, direitos humanos e a posição de países frente a conflitos internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Política Externa Brasileira",
+        "Direitos Humanos",
+        "Cuba",
+        "Conflitos Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwz00l50lkdlo",
+      "publishedAt": "2026-12-28T13:22:57.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:06:36.381Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c436dddeaf24f30ca0da3796",
       "title": "Fiocruz apresenta pesquisas sobre controle de vetores e recebe prêmio em congresso internacional",
       "summary": "A Fiocruz apresentou pesquisas sobre controle de vetores e recebeu um prêmio em congresso internacional. As pesquisas são relevantes para a saúde pública e prevenção de doenças transmitidas por insetos.",
@@ -82,6 +225,34 @@
       "publishedAt": "2026-12-28T13:17:34.000Z",
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T13:36:37.420Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "64b0ae6f7f884d3c74fd8eb6",
+      "title": "Comissão aprova porte de arma para profissionais de segurança digital",
+      "summary": "A comissão aprovou projeto que autoriza o porte de arma para profissionais de segurança digital. A proposta ainda precisa ser analisada pela Comissão de Constituição e Justiça da Câmara.",
+      "repertoryTip": "Use para debater segurança pública, regulação de novas profissões e o limite entre proteção e violência no contexto digital.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Segurança Digital",
+        "Legislação",
+        "Porte de Arma"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332474-comissao-aprova-porte-de-arma-para-profissionais-de-seguranca-digital",
+      "publishedAt": "2026-12-28T13:17:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T14:06:36.381Z",
       "relevanceScore": 4
     },
     {
@@ -27413,6 +27584,15 @@
   ],
   "syncRuns": [
     {
+      "id": 745,
+      "checkedAt": "2026-12-28T14:06:12.918Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 744,
       "checkedAt": "2026-12-28T13:36:06.481Z",
       "sourcesChecked": 33,
@@ -27582,16 +27762,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 725,
-      "checkedAt": "2026-12-28T04:06:05.884Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T13:36:06.481Z"
+  "updatedAt": "2026-12-28T14:06:12.918Z"
 }
