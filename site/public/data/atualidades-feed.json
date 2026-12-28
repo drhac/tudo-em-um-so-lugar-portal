@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "efede9076a6ce3f371a4cdf3",
+      "title": "Brasileiros em Cuba tentam antecipar volta ao país após ataque dos EUA",
+      "summary": "Turistas brasileiros em Cuba, incluindo moradores de São Paulo, procuraram agências de viagens para antecipar o retorno ao Brasil após o ataque militar dos Estados Unidos contra Havana.",
+      "repertoryTip": "Use para ilustrar impactos de conflitos internacionais na vida de cidadãos comuns e a necessidade de proteção consular em zonas de conflito.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Internacional",
+        "Proteção Consular",
+        "Cuba",
+        "Turismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/brasileiros-em-cuba-tentam-antecipar-volta-ao-pais-apos-ataque-dos-eua-diz-agencia-de-turismo.ghtml",
+      "publishedAt": "2026-12-28T20:12:48.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T20:36:28.873Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c699688b5ada405562d00489",
       "title": "Filipinas prorrogam proibição de importação de carne suína",
       "summary": "As Filipinas prorrogaram por mais 30 dias a proibição de importação de carne suína, que permanece em vigor até 25 de fevereiro. O Departamento de Agricultura permitirá isenções limitadas para processadores de carne qualificados importarem volumes restritos do produto.",
@@ -56,6 +84,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T20:06:49.694Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "314919a80b35e7d348e23587",
+      "title": "São Silvestre antecipa largada por causa do calor",
+      "summary": "A organização da 101ª Corrida Internacional de São Silvestre antecipou os horários de largada devido às altas temperaturas, atendendo a pedido da Confederação Brasileira de Atletismo.",
+      "repertoryTip": "Use como exemplo dos efeitos das mudanças climáticas e ondas de calor em eventos esportivos e na rotina urbana, ligando à pauta ambiental e de saúde.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Esportes",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Educação Física"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios",
+      "publishedAt": "2026-12-28T19:47:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T20:36:28.873Z",
+      "relevanceScore": 4
     },
     {
       "id": "f3192228cb35c655ff1edae1",
@@ -170,6 +227,34 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T20:06:49.694Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c04c6348a9d997fe974908d3",
+      "title": "Qual o real objetivo do ataque de Trump a Cuba? Analistas veem tentativa de desestabilizar o regime",
+      "summary": "Especialistas analisam que o ataque dos EUA a Cuba, justificado por um programa de drones e mísseis, seria na verdade um pretexto para interferir no país, com motivações eleitoreiras e de desestabilização do regime.",
+      "repertoryTip": "Apresente como repertório de relações internacionais, discutindo soberania nacional, intervenção estrangeira e o papel de analistas na interpretação de conflitos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Soberania",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/qual-o-real-objetivo-do-ataque-de-trump-a-cuba-analistas-veem-tentativa-de-desestabilizar-o-regime-e-motivo-eleitoreiro.ghtml",
+      "publishedAt": "2026-12-28T19:16:40.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T20:36:28.873Z",
+      "relevanceScore": 5
     },
     {
       "id": "f921df17a3cba094f00699d3",
@@ -1419,6 +1504,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "6827e8cd73a3a587cec4250b",
+      "title": "Comissão aprova projeto que concede porte de arma para zootecnista",
+      "summary": "A Câmara dos Deputados aprovou em comissão projeto de lei que concede porte de arma para zootecnistas, ampliando a categoria de profissionais autorizados a portar armas de fogo.",
+      "repertoryTip": "Cite em redações sobre segurança pública, desarmamento e regulação de profissões, discutindo riscos e benefícios da ampliação do porte de arma.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Porte de Arma",
+        "Legislação",
+        "Profissões"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332490-comissao-aprova-projeto-que-concede-porte-de-arma-para-zootecnista",
+      "publishedAt": "2026-12-28T15:01:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T20:36:28.873Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "dda6b98091eea73e8a73106c",
       "title": "De Somália a Cuba: os oito países onde Trump ordenou ataques militares desde que voltou ao poder",
       "summary": "Cuba é o oitavo país onde o presidente dos Estados Unidos Donald Trump ordenou ataques militares desde que retornou à Casa Branca, em janeiro de 2025. A lista inclui ainda Somália, Iraque, Iêmen, Irã, Síria, Nigéria e Venezuela, com diferentes motivações.",
@@ -1671,6 +1784,35 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T15:36:45.738Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "c6104233133b559a3b2c7796",
+      "title": "Diáspora cubana celebra em Miami ataque de Trump a Cuba",
+      "summary": "Centenas de exilados cubanos e descendentes saíram às ruas de Miami para celebrar o ataque dos Estados Unidos a uma base militar em Havana, conforme noticiado pela DW Brasil.",
+      "repertoryTip": "Cite como exemplo de geopolítica das Américas, mostrando como diásporas e interesses domésticos influenciam a política externa dos EUA em relação a Cuba.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos",
+        "Diáspora"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/di%C3%A1spora-cubana-celebra-em-miami-ataque-de-trump-a-cuba/a-80307514?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T14:13:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T20:36:28.873Z",
+      "relevanceScore": 5
     },
     {
       "id": "9dfe340831dca104ead0945f",
@@ -2069,6 +2211,34 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T13:36:37.420Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c2ab1160cb746cee366aa3f6",
+      "title": "Na Alemanha, restaurante faz sucesso com comida da vovó",
+      "summary": "Em Colônia, idosas assumem a cozinha de um restaurante e preparam receitas de família, promovendo encontros intergeracionais e combatendo o desperdício de alimentos.",
+      "repertoryTip": "Apresente como iniciativa social de valorização da população idosa, combate ao desperdício alimentar e promoção da convivência intergeracional.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Envelhecimento Populacional",
+        "Desperdício de Alimentos",
+        "Inclusão Social",
+        "Gastronomia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/na-alemanha-restaurante-faz-sucesso-com-comida-da-vov%C3%B3/a-80288958?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-28T12:56:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T20:36:28.873Z",
+      "relevanceScore": 3
     },
     {
       "id": "2675d54d618ba75a8875b68c",
@@ -29483,6 +29653,15 @@
   ],
   "syncRuns": [
     {
+      "id": 758,
+      "checkedAt": "2026-12-28T20:36:07.169Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 757,
       "checkedAt": "2026-12-28T20:06:10.556Z",
       "sourcesChecked": 33,
@@ -29652,16 +29831,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 738,
-      "checkedAt": "2026-12-28T10:36:11.167Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T20:06:10.556Z"
+  "updatedAt": "2026-12-28T20:36:07.169Z"
 }
