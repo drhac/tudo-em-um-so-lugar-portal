@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "e72111478cd67c63d1e20844",
+      "title": "EUA lançam ataque militar contra Cuba, diz Trump",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou um ataque militar contra Cuba, afirmando que a investida destruiu instalações militares em Havana, capital da ilha caribenha, nesta segunda-feira (28). Não havia previsão de invasão terrestre até o momento.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e uso da força militar em relações internacionais, abordando soberania nacional e conflitos contemporâneos na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Conflito Internacional",
+        "EUA",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+      "publishedAt": "2026-12-28T09:28:21.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T09:36:27.897Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "9194a4a2c1ac6ea105906bec",
+      "title": "Rússia condena ataque dos EUA contra Cuba",
+      "summary": "A Rússia condenou nesta segunda-feira (28) um ataque militar realizado pelos Estados Unidos contra Cuba, classificando-o como uma agressão não provocada. O Irã, em guerra com os EUA desde fevereiro, também condenou a ação norte-americana contra a ilha.",
+      "repertoryTip": "Utilize para ilustrar a polarização internacional e o papel de potências globais em crises regionais, conectando a temas de direito internacional e diplomacia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Conflito EUA-Cuba",
+        "Rússia",
+        "Direito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/eua-atacam-cuba-repercussao.ghtml",
+      "publishedAt": "2026-12-28T09:23:37.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T09:36:27.897Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5afbd550e58f89bc11d95d04",
+      "title": "Cuba denuncia violação do direito internacional em ataque dos EUA",
+      "summary": "O governo de Cuba denunciou que o ataque militar realizado pelos Estados Unidos contra o país representou uma violação do direito internacional. O vice-chanceler cubano, Carlos Cossio, afirmou que o país vencerá e que será 'pátria ou morte, venceremos'.",
+      "repertoryTip": "Explore como repertório sobre resistência nacional, soberania e o papel de organismos internacionais na mediação de conflitos armados.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Soberania Nacional",
+        "Direito Internacional",
+        "Cuba",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/cuba-reacao-ataque-militar-eua.ghtml",
+      "publishedAt": "2026-12-28T09:21:25.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T09:36:27.897Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ff1a0f7af0a3290acd3cdefd",
+      "title": "Testemunha dos ataques americanos contra Cuba descreve cenas de pânico",
+      "summary": "Uma testemunha dos ataques dos Estados Unidos contra instalações militares em Havana disse à agência de notícias AFP que sentiu pânico ao ouvir bombas e estrondos e ver uma fumaça densa. Leonardo Israel Paíbere, de 47 anos, estava na região de Havana Velha.",
+      "repertoryTip": "Use para abordar impactos humanitários de conflitos armados sobre a população civil, conectando a direitos humanos e proteção de civis em zonas de guerra.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "População Civil",
+        "Conflito Armado",
+        "Cuba"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/testemunha-ataques-eua-contra-cuba-descreve-panico.ghtml",
+      "publishedAt": "2026-12-28T09:17:25.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T09:36:27.897Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ce13cb226887c00fc7ea9502",
       "title": "Colheita de babaçu resiste a desafios da indústria no Maranhão",
       "summary": "Reportagem da Mongabay Brasil mostra que quebradeiras de coco babaçu no Médio Mearim, MA, enfrentam pressões da indústria, mas mantêm a produção tradicional a partir do fruto nativo do bioma.",
@@ -26285,6 +26398,15 @@
   ],
   "syncRuns": [
     {
+      "id": 736,
+      "checkedAt": "2026-12-28T09:36:06.722Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 735,
       "checkedAt": "2026-12-28T09:06:14.659Z",
       "sourcesChecked": 32,
@@ -26454,16 +26576,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 716,
-      "checkedAt": "2026-12-27T23:36:31.686Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T09:06:14.659Z"
+  "updatedAt": "2026-12-28T09:36:06.722Z"
 }
