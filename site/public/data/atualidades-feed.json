@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "f728cb2141c0be1922f491fd",
+      "title": "Senado aprova integração de prontuários públicos e privados no SUS Digital",
+      "summary": "Projeto segue para sanção presidencial e regulamenta a Rede Nacional de Dados em Saúde. A medida unifica gradualmente prontuários das redes pública e privada nas plataformas SUS Digital para evitar perda de exames e repetição de histórico médico.",
+      "repertoryTip": "Use como repertório sobre universalização do acesso à saúde, modernização do SUS e direito à saúde na redação de ENEM e vestibulares.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "SUS Digital",
+        "Saúde Pública",
+        "Prontuário Eletrônico",
+        "Inclusão Digital"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/integracao-de-prontuarios-das-redes-publica-e-privada-vai-a-sancao",
+      "publishedAt": "2026-12-28T12:29:57.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T12:36:24.376Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "609716c42067cfd3d930c8a0",
+      "title": "Brasil condena ataques dos EUA a Cuba e cita violação do direito internacional",
+      "summary": "O Ministério das Relações Exteriores condenou veementemente os ataques militares dos Estados Unidos contra Cuba. Em nota, o Itamaraty classificou a ação como flagrante violação do direito internacional e da Carta das Nações Unidas, reafirmando compromisso com soberania e integridade territorial.",
+      "repertoryTip": "Cite como exemplo de posicionamento diplomático brasileiro e defesa da soberania nacional em redações sobre geopolítica, relações internacionais e direito internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Direito Internacional",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao",
+      "publishedAt": "2026-12-28T12:24:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T12:36:24.376Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f3a08424b61448ec12886223",
+      "title": "Congresso derruba vetos e garante recursos do Fust para inclusão digital nas escolas",
+      "summary": "Derrubada de vetos ao PLP 230/2025 impede bloqueio de recursos do Fundo de Universalização dos Serviços de Telecomunicações. Os recursos serão usados para melhorar o acesso à internet em escolas públicas, especialmente em áreas rurais e periferias, com validade prorrogada até 2031.",
+      "repertoryTip": "Aplique em redações sobre inclusão digital, desigualdade educacional e políticas públicas de conectividade como direito social.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Inclusão Digital",
+        "Escolas Públicas",
+        "Fust",
+        "Conectividade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubada-de-vetos-garante-recursos-do-fust-para-inclusao-digital",
+      "publishedAt": "2026-12-28T12:14:44.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T12:36:24.376Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ad1d50a37ae4426bde9caf98",
+      "title": "Ataque dos EUA a Cuba provoca cancelamento de voos e restrições no espaço aéreo",
+      "summary": "O ataque militar dos Estados Unidos a Cuba gerou cancelamentos de voos e restrições no espaço aéreo da ilha. Companhias aéreas internacionais suspenderam operações ou alteraram rotas devido aos riscos da atividade militar na região.",
+      "repertoryTip": "Utilize para ilustrar impactos de conflitos geopolíticos na aviação civil, turismo e economia regional em provas de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Aviação Civil",
+        "Conflito Internacional",
+        "Cuba",
+        "Transporte"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-dos-eua-a-cuba-provoca-cancelamento-de-voos-e-restricoes-no-espaco-aereo-da-ilha.ghtml",
+      "publishedAt": "2026-12-28T12:13:33.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T12:36:24.376Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "25ac4ea6b5fe7e345eea1998",
       "title": "Governo Lula condena ataque dos EUA a Cuba e fala em 'violação do direito internacional'",
       "summary": "O Itamaraty pediu fim imediato das hostilidades após ataque dos EUA a Cuba. México, Irã e Rússia também criticaram a ação, enquanto na Europa houve condenações e apelos por contenção.",
@@ -26989,6 +27102,15 @@
   ],
   "syncRuns": [
     {
+      "id": 742,
+      "checkedAt": "2026-12-28T12:36:07.784Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 741,
       "checkedAt": "2026-12-28T12:06:14.919Z",
       "sourcesChecked": 33,
@@ -27158,16 +27280,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 722,
-      "checkedAt": "2026-12-28T02:36:09.541Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T12:06:14.919Z"
+  "updatedAt": "2026-12-28T12:36:07.784Z"
 }
