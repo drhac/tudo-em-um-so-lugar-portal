@@ -30,6 +30,64 @@
       "relevanceScore": 5
     },
     {
+      "id": "fad5a481454fa1515fd9d715",
+      "title": "Menopausa expulsa mulheres de empregos no auge da carreira na América Latina",
+      "summary": "Cerca de quatro milhões de mulheres chegaram à menopausa em 2027 na América Latina e no Caribe. O texto relata casos de profissionais que deixaram cargos em bancos e setor público devido aos sintomas da transição, apontando falta de preparo das empresas.",
+      "repertoryTip": "Use como repertório sobre desigualdade de gênero, etarismo no mercado de trabalho e necessidade de políticas de inclusão e saúde da mulher no ambiente corporativo.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Desigualdade de Gênero",
+        "Mercado de Trabalho",
+        "Saúde da Mulher",
+        "Inclusão"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T07:06:19.975Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0da17383e50c70dd26dbba5e",
+      "title": "Ataque a tiros em templo sikh no norte da Califórnia deixa seis pessoas hospitalizadas",
+      "summary": "Um ataque a tiros em um templo sikh em French Camp, norte da Califórnia, deixou seis pessoas hospitalizadas neste domingo (28), segundo o Gabinete do Xerife do Condado de San Joaquin. O tiroteio ocorreu pouco depois das 17h e detalhes sobre os ferimentos não estavam disponíveis imediatamente.",
+      "repertoryTip": "Cite como exemplo de violência religiosa e intolerância contra minorias, abordando direitos humanos e segurança pública em sociedades multiculturalistas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Violência Religiosa",
+        "Minorias",
+        "Direitos Humanos",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-a-tiros-em-templo-religioso-eua.ghtml",
+      "publishedAt": "2026-12-28T05:26:58.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-28T07:06:19.975Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "952af41a00856a97254ee126",
       "title": "México apoia soberania de Cuba em meio a crise com Estados Unidos",
       "summary": "O governo do México expressou compromisso com a soberania de Cuba e seu direito de decidir seu destino livre de ingerências externas. Os Estados Unidos intensificam a pressão sobre a ilha socialista com sanções em busca de mudança de regime.",
@@ -26003,6 +26061,15 @@
   ],
   "syncRuns": [
     {
+      "id": 731,
+      "checkedAt": "2026-12-28T07:06:06.133Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 730,
       "checkedAt": "2026-12-28T06:36:14.221Z",
       "sourcesChecked": 32,
@@ -26172,16 +26239,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 711,
-      "checkedAt": "2026-12-27T21:06:11.888Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T06:36:14.221Z"
+  "updatedAt": "2026-12-28T07:06:06.133Z"
 }
