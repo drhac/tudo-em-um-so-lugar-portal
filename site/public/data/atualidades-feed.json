@@ -1,6 +1,166 @@
 {
   "items": [
     {
+      "id": "a326085bdae43080316c2843",
+      "title": "EBC esclarece Justiça sobre a transmissão da posse presidencial",
+      "summary": "A EBC apresentou esclarecimentos à Justiça Federal em São Paulo sobre sua atuação na posse presidencial de 5 de janeiro de 2027, em ação civil pública movida pela Associação Aviva18. A empresa é responsável pela geração e distribuição do sinal do pool de transmissão.",
+      "repertoryTip": "Use para discutir comunicação pública, papel da EBC e cobertura jornalística de eventos institucionais em redações de ENEM.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Comunicação Pública",
+        "Democracia",
+        "Instituições"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial",
+      "publishedAt": "2026-12-29T18:45:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T18:51:50.697Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "15b94b954b4e32b0134cdec1",
+      "title": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
+      "summary": "Os membros permanentes do Conselho de Segurança da ONU, exceto os EUA, questionaram a agressão militar americana contra Cuba, apontando violação do direito internacional. O governo dos EUA defendeu que Cuba representa uma ameaça à segurança nacional.",
+      "repertoryTip": "Cite este fato para discutir soberania nacional, direito internacional e o papel do Conselho de Segurança da ONU em redações de Geografia e História.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direito Internacional",
+        "Geopolítica",
+        "ONU"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba",
+      "publishedAt": "2026-12-29T18:42:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T18:51:50.697Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "1e4d18f01afe62d6d149f968",
+      "title": "Movimento Roraimeira é reconhecido como manifestação da cultura nacional",
+      "summary": "O presidente Lula sancionou a Lei 15.604/2026, que reconhece o Movimento Cultural Roraimeira como manifestação da cultura nacional. Surgido na década de 1980, o movimento valoriza a cultura e a identidade de Roraima.",
+      "repertoryTip": "Cite para trabalhar diversidade cultural, identidade regional e políticas de patrimônio imaterial em redações de ENEM e vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Identidade Regional",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/movimento-roraimeira-e-reconhecido-como-manifestacao-da-cultura-nacional",
+      "publishedAt": "2026-12-29T18:37:36.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T18:51:50.697Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a2b8b2dfa83dba7e1100db27",
+      "title": "Senado vai debater proposta de porte de arma para mulheres sob medida protetiva",
+      "summary": "A Comissão de Segurança Pública do Senado fará audiência pública em 2027 para discutir o PL 3.272/2024, que autoriza porte de arma para mulheres sob medida protetiva da Lei Maria da Penha. A data ainda será confirmada.",
+      "repertoryTip": "Cite para debater violência de gênero, legislação protetiva e políticas de segurança pública em redações de ENEM e UFPR.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência contra a Mulher",
+        "Lei Maria da Penha",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-vai-debater-proposta-de-porte-de-arma-para-mulheres-sob-medida-protetiva",
+      "publishedAt": "2026-12-29T18:34:49.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T18:51:50.697Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ac46539adb3c301cd3793d44",
+      "title": "Morre Carlos Alberto Serpa de Oliveira, fundador da Fundação Cesgranrio",
+      "summary": "Morreu aos 84 anos o professor Carlos Alberto Serpa de Oliveira, fundador da Fundação Cesgranrio e um dos responsáveis pela implantação do vestibular unificado no Rio de Janeiro. A causa da morte não foi informada.",
+      "repertoryTip": "Cite para discutir história da educação no Brasil, vestibulares e democratização do acesso ao ensino superior.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Educação",
+        "Vestibular",
+        "Ensino Superior"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/29/morre-carlos-alberto-serpa-de-oliveira-fundador-da-fundacao-cesgranrio.ghtml",
+      "publishedAt": "2026-12-29T18:34:32.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T18:51:50.697Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "ef306ae6bfa1a38ad8435967",
+      "title": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar governo",
+      "summary": "O rei Felipe VI encarregou o conservador Alberto Núñez Feijóo de formar governo na Espanha, um mês após a vitória do Partido Popular sem maioria absoluta. As negociações exigirão apoio da legenda de extrema direita Vox.",
+      "repertoryTip": "Use como exemplo de instabilidade política e coalizões partidárias na Europa contemporânea para redações de Sociologia e Geografia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "União Europeia",
+        "Direita Política",
+        "Coalizão Governamental"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Filosofia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/rei-da-espanha-encarrega-lider-da-direita-nunez-feijoo-de-formar-governo.ghtml",
+      "publishedAt": "2026-12-29T18:21:05.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T18:51:50.697Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "47287d5a7c077f9cba3990db",
       "title": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
       "summary": "A Lei 15.602/2026, publicada no Diário Oficial da União, determina que o SUS distribua obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. A exigência foi incluída no Estatuto da Pessoa com Deficiência e a lei já está em vigor.",
@@ -83,6 +243,33 @@
       "publishedAt": "2026-12-29T18:08:02.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T18:21:34.520Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "725c38a06a7084847062e001",
+      "title": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+      "summary": "Lei publicada prorroga até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas nas Regiões Norte e Nordeste. A medida reduz custos logísticos e estimula a competitividade da navegação fluvial e de longo curso.",
+      "repertoryTip": "Use para discutir desenvolvimento regional, escoamento da produção amazônica e desigualdades logísticas entre regiões do Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desenvolvimento Regional",
+        "Logística",
+        "Amazônia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+      "publishedAt": "2026-12-29T17:56:32.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T18:51:50.697Z",
       "relevanceScore": 4
     },
     {
@@ -33864,6 +34051,15 @@
   ],
   "syncRuns": [
     {
+      "id": 802,
+      "checkedAt": "2026-12-29T18:51:25.372Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 801,
       "checkedAt": "2026-12-29T18:21:13.979Z",
       "sourcesChecked": 33,
@@ -34033,16 +34229,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 782,
-      "checkedAt": "2026-12-29T08:51:11.948Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 10,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T18:21:13.979Z"
+  "updatedAt": "2026-12-29T18:51:25.372Z"
 }
