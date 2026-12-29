@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "id": "4feba3b7c797cdcf00da37f7",
+      "title": "CCJ aprova programa de certificação do artesanato brasileiro",
+      "summary": "A Comissão de Constituição e Justiça aprovou projeto que cria programa de certificação do artesanato brasileiro. Caso não haja recurso, o projeto segue para sanção presidencial.",
+      "repertoryTip": "Cite como iniciativa de valorização da cultura popular, geração de renda e inclusão social de artesãos no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Artesanato",
+        "Cultura Popular",
+        "Economia Criativa"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332975-comissao-de-constituicao-e-justica-aprova-programa-de-certificacao-do-artesanato-brasileiro",
+      "publishedAt": "2026-12-29T16:41:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:51:30.897Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3d69e325db8a6d5b6fec9dfb",
+      "title": "Lei institui a Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+      "summary": "A Lei 5.603/2026 institui a Semana Nacional de Enfrentamento das Parasitoses Intestinais, celebrada anualmente na semana de 25 de junho. A norma prevê atividades de prevenção, diagnóstico e tratamento das parasitoses intestinais.",
+      "repertoryTip": "Use como exemplo de política pública de saúde preventiva voltada à população vulnerável e à melhoria das condições sanitárias no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Legislação",
+        "Parasitoses Intestinais"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-institui-a-semana-nacional-de-enfrentamento-das-parasitoses-intestinais",
+      "publishedAt": "2026-12-29T16:32:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:51:30.897Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ec08ad4838a644daac5ef3c1",
+      "title": "Romaria de Veranópolis (RS) ganha reconhecimento nacional",
+      "summary": "A Romaria de Nossa Senhora de Lourdes, em Veranópolis (RS), foi reconhecida como manifestação da cultura nacional pela Lei 15.612/2026, sancionada pelo presidente Lula e publicada no DOU.",
+      "repertoryTip": "Use como exemplo de patrimônio cultural imaterial e expressão religiosa reconhecida pelo Estado brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Religião",
+        "Cultura Gaúcha"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/romaria-de-veranopolis-rs-ganha-reconhecimento-nacional",
+      "publishedAt": "2026-12-29T16:29:48.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:51:30.897Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "57f0eb5388fec913b0251b5f",
+      "title": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
+      "summary": "O Índice Geral de Preços - Mercado (IGP-M) subiu 0,43% em dezembro, acumulando 6,73% nos últimos 12 meses. O indicador desacelerou em relação a novembro (1,24%) e é usado para reajustar contratos de aluguel.",
+      "repertoryTip": "Cite o IGP-M como exemplo de indicador econômico que mede inflação e impacta diretamente o custo de vida e contratos de locação no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inflação",
+        "Economia Brasileira",
+        "IGP-M"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+      "publishedAt": "2026-12-29T16:25:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:51:30.897Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8bd8540caedb46d1c11c5e7e",
       "title": "Lei reconhece Rota Turística Religiosa do Cariri, no Ceará",
       "summary": "A Lei 15.613/2026 reconhece a Rota Turística Religiosa do Cariri, reunindo Juazeiro do Norte, Crato, Barbalha e Santana do Cariri. O objetivo é promover o turismo religioso e valorizar o patrimônio histórico e cultural da região.",
@@ -30,6 +140,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "7b583f85ba7f2d8fd87491a5",
+      "title": "Quando as mortes por calor ameaçam mais os jovens do que idosos",
+      "summary": "Estudo com dados do México revelou que 75% das mortes relacionadas ao calor em duas décadas envolveram pessoas com menos de 35 anos, mais expostas a ambientes externos do que idosos.",
+      "repertoryTip": "Use como evidência dos impactos diferenciados das mudanças climáticas na saúde, desmistificando que apenas idosos são grupo de risco ao calor extremo.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Ondas de Calor",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/quando-as-mortes-por-calor-amea%C3%A7am-mais-os-jovens-do-que-idosos/a-71037500?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T16:12:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:51:30.897Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ed7917d7976e26c99dfaa4da",
       "title": "Na ONU, EUA defendem ataque a Cuba e Rússia e China acusam Washington",
       "summary": "O representante dos EUA na ONU defendeu o ataque dos Estados Unidos contra Cuba, afirmando que Trump cumpriu seu dever de proteger o país. Rússia e China, aliados de Havana, repudiaram a ação e acusam os EUA de buscar mudança de regime.",
@@ -57,6 +195,33 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T16:21:36.551Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "f515dbaa6a4bdcf4823fc037",
+      "title": "Por que a economia de Cuba está em colapso",
+      "summary": "Cuba atravessa sua pior crise econômica em décadas, agravada por bombardeio dos EUA a suposta instalação de drones em Havana e pelo bloqueio americano ao país.",
+      "repertoryTip": "Cite como exemplo de crise econômica agravada por sanções internacionais e tensões geopolíticas entre EUA e Cuba.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Bloqueio Econômico",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/economia-cuba-crise.ghtml",
+      "publishedAt": "2026-12-29T16:07:48.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:51:30.897Z",
+      "relevanceScore": 4
     },
     {
       "id": "6a8efc6e74935b679431410f",
@@ -33223,6 +33388,15 @@
   ],
   "syncRuns": [
     {
+      "id": 798,
+      "checkedAt": "2026-12-29T16:51:09.532Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 797,
       "checkedAt": "2026-12-29T16:21:11.953Z",
       "sourcesChecked": 33,
@@ -33392,16 +33566,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 778,
-      "checkedAt": "2026-12-29T06:51:11.915Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 10,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T16:21:11.953Z"
+  "updatedAt": "2026-12-29T16:51:09.532Z"
 }
