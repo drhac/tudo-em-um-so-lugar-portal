@@ -1,6 +1,139 @@
 {
   "items": [
     {
+      "id": "5529529b83f3218258aa0f44",
+      "title": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+      "summary": "O Índice Geral de Preços – Mercado (IGP-M), conhecido como inflação do aluguel, encerrou 2026 com alta de 6,73%, segundo dados da Fundação Getulio Vargas (FGV).",
+      "repertoryTip": "Use como dado econômico concreto para discutir custo de vida, moradia e inflação em redações e questões de economia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Inflação",
+        "IGP-M",
+        "Custo de Vida"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
+      "publishedAt": "2026-12-29T11:08:04.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:21:30.258Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f5b879b225a7ef8b00a41af3",
+      "title": "UEM disponibiliza plataforma com mais de 19 mil normas para consulta",
+      "summary": "Ferramenta reúne documentos da ABNT e do Mercosul, legislação e recursos de IA para a comunidade acadêmica.",
+      "repertoryTip": "Cite como exemplo de digitalização e modernização da educação superior no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Tecnologia Educacional",
+        "Normas Técnicas",
+        "Ensino Superior"
+      ],
+      "subjects": [
+        "Redação",
+        "Tecnologia"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-disponibiliza-plataforma-com-mais-de-19-mil-normas-para-consulta",
+      "publishedAt": "2026-12-29T11:00:08.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:21:30.258Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "b14d652bb8ed8098b07f8f2f",
+      "title": "Especulação imobiliária e turismo ameaçam indígenas Pataxó na Bahia",
+      "summary": "Agronegócio, resorts e extração de lítio e areia impactam indígenas Pataxó na Bahia, com ameaças concentradas no sul do estado.",
+      "repertoryTip": "Cite como exemplo de conflito entre desenvolvimento econômico e direitos territoriais indígenas na Redação ENEM ou vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Direitos Indígenas",
+        "Especulação Imobiliária",
+        "Povos Tradicionais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Pública",
+      "sourceDomain": "apublica.org",
+      "sourceUrl": "https://apublica.org/2026/12/especulacao-imobiliaria-e-turismo-ameacam-indigenas-pataxo-na-bahia/",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:21:30.258Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3edc54b423c998a6cc58684d",
+      "title": "Brasil, México e Canadá pedem moderação após ataque dos EUA a Cuba",
+      "summary": "Em declaração conjunta, os três países se mostraram dispostos a apoiar e facilitar o diálogo e defendem a desescalada das ações.",
+      "repertoryTip": "Use como repertório de geopolítica e relações internacionais, abordando a atuação de países latino-americanos em crises globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "América Latina",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/brasil-m%C3%A9xico-e-canad%C3%A1-pedem-modera%C3%A7%C3%A3o-ap%C3%B3s-ataque-dos-eua-a-cuba/a-80312650?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T10:58:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:21:30.258Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "73a43f2b0e5aa1aaec156ea2",
+      "title": "Se a natureza pudesse contar suas histórias, nós seríamos os vilões!",
+      "summary": "Após duas décadas fotografando a natureza, o autor percebe que algumas espécies registradas correm risco de desaparecer ainda em seu tempo de vida.",
+      "repertoryTip": "Cite para discutir perda de biodiversidade e responsabilidade humana sobre o meio ambiente em redações e provas de ciências da natureza.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Biodiversidade",
+        "Extinção de Espécies",
+        "Fotografia da Natureza"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/colunas/se-a-natureza-pudesse-contar-suas-historias-nos-seriamos-os-viloes/",
+      "publishedAt": "2026-12-29T10:45:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:21:30.258Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "02d1e0d22bbb9cf7a580d947",
       "title": "Rússia e Ucrânia devem trocar 700 prisioneiros de guerra em meio a alerta de novo ataque russo",
       "summary": "Rússia e Ucrânia devem trocar 700 prisioneiros de guerra um dia antes do início de uma trégua de Ano Novo. O anúncio ocorre após retomada de bombardeios russos contra a Ucrânia e alerta de novo ataque.",
@@ -54,6 +187,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T10:51:22.947Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "9ef2791ef4b332017839e7ed",
+      "title": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+      "summary": "O ano de 2026 foi marcado por catástrofes ambientais, guerras, eleições, Copa do Mundo, emergências em saúde e crises institucionais, incluindo um resultado histórico nas urnas no Brasil.",
+      "repertoryTip": "Utilize como panorama geral de conjuntura para introduções de redação e questões interdisciplinares de atualidades.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Retrospectiva 2026",
+        "Crises Institucionais",
+        "Eleições"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes",
+      "publishedAt": "2026-12-29T10:20:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:21:30.258Z",
+      "relevanceScore": 5
     },
     {
       "id": "84f343abedb9ad9d8e668fc9",
@@ -31550,6 +31711,15 @@
   ],
   "syncRuns": [
     {
+      "id": 787,
+      "checkedAt": "2026-12-29T11:21:08.705Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 786,
       "checkedAt": "2026-12-29T10:51:06.986Z",
       "sourcesChecked": 33,
@@ -31719,16 +31889,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 767,
-      "checkedAt": "2026-12-29T01:06:40.513Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T10:51:06.986Z"
+  "updatedAt": "2026-12-29T11:21:08.705Z"
 }
