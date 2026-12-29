@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "568d498b953a152ae296999a",
+      "title": "Ataque dos EUA a Cuba é flagrado por câmeras de segurança",
+      "summary": "Câmeras de segurança de uma academia próxima ao Porto de Havana registraram o momento do bombardeio dos Estados Unidos contra Cuba na madrugada de segunda-feira (28). As imagens mostram clarões e explosões, conforme reportagem da agência Reuters.",
+      "repertoryTip": "Cite como exemplo de conflito geopolítico contemporâneo e intervenção estrangeira em soberanias nacionais, útil para argumentar sobre direito internacional e tensões globais na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Conflito Internacional",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/video-flagra-momento-ataque-eua-cuba.ghtml",
+      "publishedAt": "2026-12-29T09:22:18.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T09:51:25.245Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "6cb6106dc1bdeabee5c221da",
+      "title": "Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
+      "summary": "Especialistas apontam que a ofensiva militar contra Cuba, justificada pelos EUA como resposta a um suposto programa de drones e mísseis, pode favorecer interesses geopolíticos de Rússia e China, mesmo sem apoio concreto das potências.",
+      "repertoryTip": "Use para discutir disputa de influência entre potências globais e o impacto de conflitos regionais no equilíbrio de poder internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Rússia",
+        "China",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/como-russia-e-china-podem-se-beneficiar-de-ataque-dos-eua-a-cuba.ghtml",
+      "publishedAt": "2026-12-29T09:10:27.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T09:51:25.245Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e0b4e6856079fa03e7f7c576",
       "title": "Rússia e China podem se beneficiar de ataque dos EUA a Cuba, diz BBC",
       "summary": "A atuação militar americana em Cuba pode acelerar mudanças nas relações entre os Estados Unidos e países latino-americanos, segundo analistas ouvidos pela BBC News Brasil.",
@@ -18041,6 +18097,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "93854007790310ffe658d130",
+      "title": "7 das maiores descobertas científicas de 2026",
+      "summary": "A BBC lista avanços científicos de 2026, incluindo a descoberta de partículas minúsculas e a identificação de novas espécies de animais e plantas, entre outros destaques do ano.",
+      "repertoryTip": "Apresente como repertório de avanços científicos e tecnológicos, conectando à importância da pesquisa e da inovação para o desenvolvimento humano.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Ciência",
+        "Descobertas Científicas",
+        "Biodiversidade",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Biologia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c67881912d9eo",
+      "publishedAt": "2026-12-22T15:47:04.000Z",
+      "publishedDate": "2026-12-22",
+      "curatedAt": "2026-12-29T09:51:25.245Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "49b7245b1a820514f5b65c4b",
       "title": "Ministro defende frente ampla com lealdade a Lula no Congresso",
       "summary": "O ministro das Relações Institucionais, José Guimarães, defendeu a manutenção de um governo de frente ampla no próximo mandato de Lula. Ele afirmou que partidos precisam demonstrar lealdade nas votações do Congresso Nacional.",
@@ -31354,6 +31438,15 @@
   ],
   "syncRuns": [
     {
+      "id": 784,
+      "checkedAt": "2026-12-29T09:51:08.519Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 12,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 783,
       "checkedAt": "2026-12-29T09:21:07.032Z",
       "sourcesChecked": 33,
@@ -31523,16 +31616,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 764,
-      "checkedAt": "2026-12-28T23:36:21.608Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T09:21:07.032Z"
+  "updatedAt": "2026-12-29T09:51:08.519Z"
 }
