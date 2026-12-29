@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "id": "ee174223df34fe80712d636f",
+      "title": "Contas do governo registram déficit de R$ 9 bilhões em novembro",
+      "summary": "O Tesouro Nacional informou déficit primário de R$ 9,06 bilhões em novembro, melhor saldo para o mês em dois anos, quando receitas tributárias ficam abaixo das despesas do governo, sem incluir juros da dívida.",
+      "repertoryTip": "Utilize em redações sobre economia pública, gestão fiscal e responsabilidade com recursos do Estado, contextualizando déficit primário e superávit nas contas governamentais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia Pública",
+        "Déficit Primário",
+        "Gestão Fiscal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+      "publishedAt": "2026-12-29T17:36:17.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:51:48.845Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b505647e244516d6ddaed0eb",
+      "title": "Executivos da IA prestarão depoimento ao Congresso dos EUA",
+      "summary": "Mark Zuckerberg, Sam Altman, Elon Musk e outros executivos de tecnologia comparecerão em 9 de fevereiro ao Congresso dos EUA, onde democratas pretendem promover regulações para a inteligência artificial.",
+      "repertoryTip": "Cite em discussões sobre regulação tecnológica, ética da IA e geopolítica da inovação, relacionando poder das big techs à soberania estatal e à regulação da sociedade digital.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Regulação Tecnológica",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-da-ia-prestarao-depoimento-ao-congresso-dos-eua.ghtml",
+      "publishedAt": "2026-12-29T17:36:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:51:48.845Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "56a7858564c33788a3c8818b",
+      "title": "Lei garante assistência integral pelo SUS a vítimas de queimaduras",
+      "summary": "Lei publicada no Diário Oficial assegura tratamento integral pelo SUS a vítimas de queimaduras, incluindo reabilitação física, estética, psicológica, educacional e profissional, abrangendo todas as etapas da recuperação.",
+      "repertoryTip": "Use como repertório de direito à saúde e políticas públicas universais, defendendo o SUS como instrumento de redução de desigualdades e promoção da dignidade humana.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "SUS",
+        "Direitos Humanos",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+      "publishedAt": "2026-12-29T17:30:56.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:51:48.845Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "de821bad504dfe99a4599b66",
+      "title": "Estados têm novo prazo até 2028 para internet em escolas públicas",
+      "summary": "Lei 15.611 prorroga até 31 de dezembro de 2028 o prazo para estados e Distrito Federal aplicarem recursos da União na ampliação do acesso à internet em escolas públicas, incluindo conexão e equipamentos.",
+      "repertoryTip": "Apresente como exemplo de política de inclusão digital e direito à educação, conectando tecnologia escolar à redução de desigualdades educacionais no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Inclusão Digital",
+        "Educação Pública",
+        "Tecnologia Educacional"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Geografia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/estados-tem-novo-prazo-para-uso-de-recursos-destinados-a-internet-em-escolas-publicas",
+      "publishedAt": "2026-12-29T17:23:31.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:51:48.845Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5526fb0f97cbfde8511b952e",
       "title": "Lei institui contrato de primeiro emprego para jovens de 18 a 29 anos",
       "summary": "O Senado promulgou a Lei 15.601/2026, que cria contrato de trabalho para jovens sem experiência formal, com incentivos como redução de FGTS e contribuição previdenciária patronal para empresas.",
@@ -27,6 +137,61 @@
       "publishedAt": "2026-12-29T17:12:42.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T17:21:46.495Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "56a76a31b15ee7482b62ff8d",
+      "title": "Argentina aumenta para US$ 500 mil valor do 'passaporte dourado'",
+      "summary": "O governo de Javier Milei elevou de US$ 350 mil para US$ 500 mil o valor mínimo exigido de estrangeiros para obter cidadania argentina pelo 'passaporte dourado', passando a exigir residência, segundo novas regras publicadas.",
+      "repertoryTip": "Use como exemplo de políticas migratórias e venda de cidadania, debatendo desigualdade global, mobilidade internacional e mercantilização de direitos na geopolítica contemporânea.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Migrações",
+        "Cidadania",
+        "América Latina"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/argentina-passaporte-dourado-cidadania-investimento.ghtml",
+      "publishedAt": "2026-12-29T17:09:34.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:51:48.845Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "07ea8edc63a02760797c24f9",
+      "title": "Alistamento militar obrigatório começa em 1º de janeiro para jovens de 18 anos em 2027",
+      "summary": "O alistamento militar para jovens que completam 18 anos em 2027 inicia em 1º de janeiro e segue até 30 de junho. A inscrição é gratuita e obrigatória para homens e voluntária para mulheres.",
+      "repertoryTip": "Cite como exemplo de dever cívico e formação da cidadania no Brasil, vinculando serviço militar à defesa da democracia e ao papel do Estado na organização da sociedade.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Alistamento Militar",
+        "Cidadania",
+        "Forças Armadas"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar",
+      "publishedAt": "2026-12-29T17:06:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:51:48.845Z",
       "relevanceScore": 4
     },
     {
@@ -33558,6 +33723,15 @@
   ],
   "syncRuns": [
     {
+      "id": 800,
+      "checkedAt": "2026-12-29T17:51:19.229Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 799,
       "checkedAt": "2026-12-29T17:21:24.375Z",
       "sourcesChecked": 33,
@@ -33727,16 +33901,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 780,
-      "checkedAt": "2026-12-29T07:51:15.566Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 9,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T17:21:24.375Z"
+  "updatedAt": "2026-12-29T17:51:19.229Z"
 }
