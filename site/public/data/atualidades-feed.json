@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "c5c2ea838e1efa60846615dc",
+      "title": "Conselho de Segurança da ONU se reúne para discutir ataque dos EUA a Cuba",
+      "summary": "O Conselho de Segurança da ONU se reunirá para discutir o ataque militar dos Estados Unidos a Cuba, após solicitação de reunião de emergência da representação cubana. O país descreve o ataque como violação do direito internacional e da Carta da ONU, pedindo ação do Conselho conforme seu mandato.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e papel dos organismos internacionais na mediação de conflitos, abordando soberania nacional e direito internacional na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "ONU",
+        "Direito Internacional",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
+      "publishedAt": "2026-12-29T13:44:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:51:32.002Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "af10a723ae7badfc06016cac",
+      "title": "Ensaio geral para posse presidencial no Congresso teve direito a dublês",
+      "summary": "O primeiro ensaio geral da posse presidencial aconteceu no Congresso Nacional, repassando todo o roteiro da cerimônia. O presidente e vice-presidente eleitos, Lula e Geraldo Alckmin, serão recebidos na rampa pelos presidentes do Senado e da Câmara, com entrada alternativa pela chapelaria em caso de chuva.",
+      "repertoryTip": "Use como exemplo de ritual democrático, transição de poder e simbolismo institucional em redações sobre democracia e Estado brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Posse Presidencial",
+        "Instituições",
+        "Brasil"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/videos/2026/12/ensaio-geral-para-posse-presidencial-no-congresso-teve-direito-a-dubles",
+      "publishedAt": "2026-12-29T13:19:05.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:51:32.002Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "f658932ceffb2461ab662f5d",
       "title": "Desemprego cai para 5%, menor taxa da série histórica no Brasil",
       "summary": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica iniciada em 2012, segundo a Pnad Contínua do IBGE. O recuo foi de 0,3 ponto percentual em relação ao trimestre encerrado em agosto (5,3%).",
@@ -55,6 +111,34 @@
       "publishedAt": "2026-12-29T13:17:00.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T13:21:56.633Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "514b352ce7798e76dc791908",
+      "title": "Desemprego cai para 5%, menor taxa desde 2012",
+      "summary": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica iniciada em 2012, segundo a Pnad Contínua do IBGE. O recuo foi de 0,3 ponto percentual em relação ao trimestre encerrado em agosto (5,3%).",
+      "repertoryTip": "Use como dado concreto de recuperação do mercado de trabalho e indicador social em redações sobre economia, desigualdade e políticas públicas de emprego.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desemprego",
+        "IBGE",
+        "Mercado de Trabalho",
+        "Economia Brasileira"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+      "publishedAt": "2026-12-29T13:17:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:51:32.002Z",
       "relevanceScore": 5
     },
     {
@@ -113,6 +197,63 @@
       "publishedAt": "2026-12-29T12:51:00.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T13:21:56.633Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "c606061f4ccad75f95f55f19",
+      "title": "Reforma tributária (CBS) começa a impactar cidadão em 2027",
+      "summary": "A partir de 1º de março de 2027, a reorganização tributária com nome e sobrenome: reforma tributária, terá efeitos permanentes nos preços ao consumidor. Alguns itens encarecerão, outros baratearão, e algumas mudanças passarão despercebidas inicialmente.",
+      "repertoryTip": "Cite em redações sobre tributação, justiça fiscal e impacto de reformas estruturais na vida do cidadão e na economia brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Economia",
+        "Política Pública",
+        "Cidadania"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027",
+      "publishedAt": "2026-12-29T12:49:03.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:51:32.002Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2ebfbfc5f0d782c99db60c8f",
+      "title": "Cuba aposta na 'Guerra de Todo o Povo' contra invasão dos EUA",
+      "summary": "Após ataque americano a instalação militar e estaleiro naval no porto de Havana, o presidente Miguel Díaz-Canel liderou marcha e declarou que Cuba se tornaria um 'inferno na Terra' para qualquer invasor. O texto explica os três pilares que sustentam o poder em Cuba.",
+      "repertoryTip": "Explore como repertório de resistência nacional, soberania e conflitos geopolíticos contemporâneos envolvendo potências globais e países em desenvolvimento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "EUA",
+        "Soberania Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/29/cuba-aposta-na-guerra-de-todo-o-povo-contra-invasao-eua.ghtml",
+      "publishedAt": "2026-12-29T12:42:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:51:32.002Z",
       "relevanceScore": 5
     },
     {
@@ -32242,6 +32383,15 @@
   ],
   "syncRuns": [
     {
+      "id": 792,
+      "checkedAt": "2026-12-29T13:51:06.574Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 791,
       "checkedAt": "2026-12-29T13:21:28.218Z",
       "sourcesChecked": 32,
@@ -32411,16 +32561,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 772,
-      "checkedAt": "2026-12-29T03:36:14.035Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T13:21:28.218Z"
+  "updatedAt": "2026-12-29T13:51:06.574Z"
 }
