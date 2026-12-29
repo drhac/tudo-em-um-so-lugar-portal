@@ -59,6 +59,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "98baae0cffaeea562381f01f",
+      "title": "Posse Presidencial: as tradições da cerimônia; assista",
+      "summary": "A cerimônia de posse presidencial segue protocolo rigoroso que une tradição, segurança e história, incluindo cortejo pela Esplanada dos Ministérios, juramento no Plenário Ulysses Guimarães e uso do livro de posse desde 1891.",
+      "repertoryTip": "Cite como exemplo de rituais democráticos, simbolismo institucional e continuidade histórica do Estado brasileiro na Redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Posse Presidencial",
+        "Democracia",
+        "Instituições",
+        "Tradição Republicana"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333267-posse-presidencial-as-tradicoes-da-cerimonia-assista",
+      "publishedAt": "2026-12-29T21:16:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T22:21:30.827Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5381f08c2a0caa24404fb23b",
       "title": "Fiocruz defende saúde como ponte para a paz em solidariedade a Cuba",
       "summary": "A Fiocruz manifestou solidariedade ao povo cubano e defendeu a saúde como ponte para a paz, vinculando saúde pública a questões de conflito e solidariedade internacional.",
@@ -429,6 +457,64 @@
       "relevanceScore": 4
     },
     {
+      "id": "d23ae5e4bba56de895bc5b3d",
+      "title": "Os cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir",
+      "summary": "A Pequena Havana de Miami reuniu pessoas para comemorar o ataque norte-americano contra Cuba em 28 de dezembro, enquanto outros rejeitaram a ideia de uma eventual guerra contra a ilha caribenha.",
+      "repertoryTip": "Use para discutir geopolítica das Américas, relações entre EUA e Cuba e diásporas políticas em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Cuba",
+        "Estados Unidos",
+        "Geopolítica",
+        "Diáspora"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8lyyz3wr417o",
+      "publishedAt": "2026-12-29T20:02:54.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T22:21:30.827Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "35a2ab71be541e714f147cd6",
+      "title": "Governo cubano detém opositores após ataques dos Estados Unidos",
+      "summary": "O governo cubano prendeu pelo menos sete opositores, incluindo o líder dissidente Manuel Cuesta, após ataque militar americano contra instalação militar no porto de Havana em 28 de dezembro de 2026.",
+      "repertoryTip": "Aborde como exemplo de violação de direitos humanos, repressão política e tensões internacionais no contexto latino-americano.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Cuba",
+        "Repressão Política",
+        "Dissidentes"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/governo-cubano-detem-opositores-apos-ataques-dos-estados-unidos.ghtml",
+      "publishedAt": "2026-12-29T19:57:23.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T22:21:30.827Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "24e501091b683e2f4c0ae2a6",
       "title": "Juristas dizem que ataque dos EUA a Cuba viola Direito internacional",
       "summary": "Juristas classificaram como 'completamente ilegal' e 'sem qualquer fundamento no Direito internacional' o ataque a Cuba ordenado por Trump, segundo reportagem da DW Brasil.",
@@ -485,6 +571,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T21:51:23.639Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "aa85f19c6daeb61b57f7c909",
+      "title": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
+      "summary": "O fenômeno El Niño deve continuar influenciando padrões de chuva e temperatura até maio de 2027, segundo o Centro de Previsão Climática da NOAA. Com seu enfraquecimento, espera-se que La Niña ganhe força entre julho e setembro do mesmo ano.",
+      "repertoryTip": "Cite como exemplo de fenômenos climáticos globais e seus impactos na agricultura, recursos hídricos e eventos extremos no Brasil e no mundo.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "El Niño",
+        "La Niña",
+        "Mudanças Climáticas",
+        "NOAA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina",
+      "publishedAt": "2026-12-29T19:51:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T22:21:30.827Z",
+      "relevanceScore": 5
     },
     {
       "id": "816b20b31568afa0a4052ce5",
@@ -1560,6 +1674,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T16:51:30.897Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "6438908b73853956663f75f1",
+      "title": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+      "summary": "As ações do Banco do Brasil subiam mais de 1% em 29 de dezembro, registrando o melhor desempenho entre os bancos do Ibovespa, em meio à expectativa de mudança no comando do banco estatal.",
+      "repertoryTip": "Use para discutir papel dos bancos estatais, economia brasileira, governança corporativa e influência do setor financeiro no desenvolvimento nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Banco do Brasil",
+        "Economia Brasileira",
+        "Ibovespa",
+        "Bancos Estatais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+      "publishedAt": "2026-12-29T16:27:34.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T22:21:30.827Z",
+      "relevanceScore": 4
     },
     {
       "id": "57f0eb5388fec913b0251b5f",
@@ -35004,6 +35146,15 @@
   ],
   "syncRuns": [
     {
+      "id": 809,
+      "checkedAt": "2026-12-29T22:21:13.315Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 808,
       "checkedAt": "2026-12-29T21:51:08.259Z",
       "sourcesChecked": 33,
@@ -35173,16 +35324,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 789,
-      "checkedAt": "2026-12-29T12:21:11.198Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T21:51:08.259Z"
+  "updatedAt": "2026-12-29T22:21:13.315Z"
 }
