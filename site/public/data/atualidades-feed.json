@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "f1977de4392f01249c578f50",
+      "title": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
+      "summary": "O ministro Alexandre de Moraes, do STF, negou pedido do pastor Silas Malafaia para visitar o ex-presidente Jair Bolsonaro na prisão domiciliar. A decisão foi tomada por entender que o encontro teria “finalidade política”.",
+      "repertoryTip": "Cite como exemplo de limites ao direito de visita em prisões domiciliares e do papel do STF na democracia brasileira, útil para redações sobre Estado Democrático de Direito e poderes da República.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "STF",
+        "Prisão Domiciliar",
+        "Democracia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
+      "publishedAt": "2026-12-28T23:32:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T00:06:24.521Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5da2e3aecea176337ddce738",
       "title": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
       "summary": "Entidades de jornalismo e comunicação brasileiras, incluindo a Associação Brasileira de Imprensa (ABI), condenaram o ataque dos Estados Unidos a Cuba, classificando a agressão como ação covarde e injustificável.",
@@ -24,6 +51,114 @@
       "publishedAt": "2026-12-28T23:30:00.000Z",
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T23:36:37.815Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4c6445414850c4fe225cac82",
+      "title": "'Cuba libre': a festa no bairro Little Havana, em Miami, após ataque dos EUA",
+      "summary": "Cubano-americanos foram às ruas de Miami com bandeiras, buzinas e gritos de comemoração após a ofensiva americana contra a ilha.",
+      "repertoryTip": "Use para ilustrar a diáspora cubana nos EUA e as reações internas à política externa americana, relevante para redações sobre geopolítica e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "EUA",
+        "Cuba",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/watch/cwz0034jd70go",
+      "publishedAt": "2026-12-28T23:18:52.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T00:06:24.521Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "6fc7d008de9044e0ebaf85c8",
+      "title": "Embaixador apela para países deterem guerra de Trump contra Cuba",
+      "summary": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou para que a ONU e países influentes atuem para deter a guerra dos EUA contra Cuba, destacando o Brics e o Conselho de Segurança da ONU.",
+      "repertoryTip": "Cite para discutir o papel da ONU, do Brics e da diplomacia internacional em conflitos, útil para redações sobre soberania e cooperação global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "ONU",
+        "Brics",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
+      "publishedAt": "2026-12-28T23:15:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T00:06:24.521Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "4694da91e5aa860e09320876",
+      "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
+      "summary": "A ação anunciada por Donald Trump traz recados sobre a política externa republicana para a América Latina, indo além de ambições militares.",
+      "repertoryTip": "Use para analisar impactos da política externa dos EUA na América Latina e reflexos no Brasil, relevante para redações sobre integração regional e soberania.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "América Latina",
+        "EUA",
+        "Política Externa"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqkggy1kdkmjo",
+      "publishedAt": "2026-12-28T23:12:17.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T00:06:24.521Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "df66450e689126612588a421",
+      "title": "Europa tem protestos em repúdio ao ataque dos EUA contra Cuba",
+      "summary": "Manifestantes na Espanha protestaram contra a ofensiva dos EUA em Havana, com bandeiras de Cuba e frases como 'Ianques não, Cuba sim'.",
+      "repertoryTip": "Cite para mostrar a repercussão internacional de conflitos geopolíticos e o papel de movimentos sociais na Europa, útil para redações sobre direitos e mobilização.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Protestos",
+        "Europa",
+        "Cuba"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/europa-tem-protestos-em-repudio-ao-ataque-dos-eua-contra-cuba.ghtml",
+      "publishedAt": "2026-12-28T23:10:17.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T00:06:24.521Z",
       "relevanceScore": 4
     },
     {
@@ -30381,6 +30516,15 @@
   ],
   "syncRuns": [
     {
+      "id": 765,
+      "checkedAt": "2026-12-29T00:06:06.850Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 764,
       "checkedAt": "2026-12-28T23:36:21.608Z",
       "sourcesChecked": 33,
@@ -30550,16 +30694,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 745,
-      "checkedAt": "2026-12-28T14:06:12.918Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-28T23:36:21.608Z"
+  "updatedAt": "2026-12-29T00:06:06.850Z"
 }
