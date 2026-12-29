@@ -1,6 +1,168 @@
 {
   "items": [
     {
+      "id": "6a8efc6e74935b679431410f",
+      "title": "Rússia e China criticam EUA por ataque a Cuba na ONU",
+      "summary": "Durante reunião de emergência do Conselho de Segurança da ONU, o representante russo Vasily Nebenzya condenou o ataque dos EUA contra Cuba, chamando-o de premeditado, não provocado e ilegal, e duvidou dos argumentos apresentados pelo governo americano.",
+      "repertoryTip": "Cite em redações sobre geopolítica, soberania nacional, conflitos internacionais e o papel da ONU na mediação de crises globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "ONU",
+        "Cuba",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/na-onu-russia-critica-eua-por-ataque-a-cuba-premeditado-totalmente-nao-provocado-e-ilegal.ghtml",
+      "publishedAt": "2026-12-29T15:44:26.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:51:47.029Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "1800a5ca7af19fb849fa7c56",
+      "title": "Comissão aprova projeto que exige detalhamento de gastos com crianças e adolescentes",
+      "summary": "A Câmara dos Deputados aprovou projeto que exige o detalhamento de gastos orçamentários com crianças e adolescentes, visando maior transparência na aplicação de recursos destinados a esse público.",
+      "repertoryTip": "Aplique em redações sobre infância, juventude e políticas públicas, destacando a importância do orçamento público e da transparência para a efetivação de direitos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Crianças e Adolescentes",
+        "Transparência"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333127-comissao-aprova-projeto-que-exige-detalhamento-de-gastos-orcamentarios-com-criancas-e-adolescentes",
+      "publishedAt": "2026-12-29T15:39:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:51:47.029Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "66ee210561aa80e99836e1bd",
+      "title": "Presidência da França perde poder frente ao Parlamento",
+      "summary": "Dificuldades para formar maioria parlamentar e problemas orçamentários têm enfraquecido o poder do presidente da França, apesar da expectativa de que o cargo resolva todos os problemas a cada cinco anos.",
+      "repertoryTip": "Utilize em discussões sobre sistemas políticos, comparação entre presidencialismo e parlamentarismo, e a fragilidade de governos sem maioria no legislativo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "França",
+        "Sistema Político",
+        "Parlamento"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/por-que-a-presid%C3%AAncia-da-fran%C3%A7a-j%C3%A1-n%C3%A3o-tem-o-poder-de-outros-tempos/a-80314970?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T15:33:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:51:47.029Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "64b857b79f4c8dce4d7954ca",
+      "title": "Lei institui Dia de Conscientização sobre Doenças do Sangue",
+      "summary": "Lei sancionada pelo presidente Lula institui o Dia Nacional de Conscientização sobre as Doenças do Sangue, a ser celebrado em 21 de março, com o objetivo de dar visibilidade a doenças que afetam o sangue, a medula óssea e órgãos produtores de células sanguíneas.",
+      "repertoryTip": "Use como exemplo de políticas de saúde pública e conscientização sobre doenças, vinculando ao direito à saúde e ao papel do SUS no diagnóstico e tratamento.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Doenças do Sangue",
+        "Conscientização"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-institui-dia-de-conscientizacao-sobre-as-doencas-do-sangue-em-21-de-marco",
+      "publishedAt": "2026-12-29T15:31:32.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:51:47.029Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "dd6040ee6e9504d2218cac14",
+      "title": "Governo veta projeto que proíbe alterações no texto da Bíblia",
+      "summary": "O governo vetou projeto que proibia alterações no texto da Bíblia. Deputados e senadores ainda podem derrubar o veto presidencial, conforme noticiado pela Agência Câmara.",
+      "repertoryTip": "Aplique em debates sobre laicidade do Estado, liberdade religiosa e a separação entre igreja e Estado na Constituição brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Laicidade",
+        "Liberdade Religiosa",
+        "Constituição"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333035-governo-veta-projeto-que-proibe-alteracoes-no-texto-da-biblia",
+      "publishedAt": "2026-12-29T15:26:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:51:47.029Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c3275ccc7ef4238b97f2b3b5",
+      "title": "STF pede explicações sobre pagamento de penduricalhos no TCDF",
+      "summary": "O ministro Gilmar Mendes, do STF, deu prazo de 15 dias para que o Tribunal de Contas do Distrito Federal e o Ministério Público de Contas expliquem o pagamento de gratificações que podem ir contra a decisão que limita os chamados penduricalhos. O decano ordenou o envio, sob sigilo, dos contracheques dos últimos três meses de todos os conselheiros.",
+      "repertoryTip": "Cite como exemplo de controle de gastos públicos e combate a privilégios no serviço público, abordando a eficiência administrativa e a moralidade na gestão de recursos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Gastos Públicos",
+        "Controle de Contas",
+        "Serviço Público"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos",
+      "publishedAt": "2026-12-29T15:23:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:51:47.029Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "eeaaaac2f00646f744c9146c",
       "title": "Gabaritos da reaplicação do Enem 2026 e Enem PPL estão disponíveis no portal do Inep",
       "summary": "Os gabaritos oficiais e cadernos de questões da reaplicação do Enem 2026 e da edição para pessoas privadas de liberdade e jovens sob medida socioeducativa (Enem PPL) já estão disponíveis no portal do Inep desde segunda-feira (28).",
@@ -54,6 +216,34 @@
       "publishedAt": "2026-12-29T15:05:42.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T15:22:01.172Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7c9c044a063e3cfa076e8dcc",
+      "title": "EUA violaram direito internacional em Cuba? Especialistas analisam",
+      "summary": "Professores de direito internacional afirmam que a ação militar dos EUA em Cuba não se enquadra nas exceções que permitem o uso da força, e o Congresso americano também questiona a operação.",
+      "repertoryTip": "Cite em discussões sobre direito internacional, soberania, uso da força e as consequências de ações unilaterais nas relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direito Internacional",
+        "Cuba",
+        "EUA",
+        "Conflitos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o",
+      "publishedAt": "2026-12-29T14:58:27.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:51:47.029Z",
       "relevanceScore": 4
     },
     {
@@ -953,6 +1143,33 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T15:22:01.172Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "7b860a2d70f38619b9f2d368",
+      "title": "ONU alerta para aumento de ataques a pessoas Lgbtiq+",
+      "summary": "O chefe de Direitos Humanos da ONU, Volker Turk, criticou políticos que baseiam campanhas em retórica de ódio contra esses grupos. Relatos indicam que em 94 países, quase metade das organizações sobre o tema perdeu financiamento, e ele defendeu que violência e discriminação precisam acabar.",
+      "repertoryTip": "Use como repertório sobre direitos humanos, combate à discriminação e a importância do financiamento de organizações da sociedade civil para a proteção de minorias.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Lgbtiq+",
+        "Discriminação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855261",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:51:47.029Z",
+      "relevanceScore": 5
     },
     {
       "id": "211733c27eb2bc5f490ccc26",
@@ -32862,6 +33079,15 @@
   ],
   "syncRuns": [
     {
+      "id": 796,
+      "checkedAt": "2026-12-29T15:51:12.331Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 8,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 795,
       "checkedAt": "2026-12-29T15:21:30.160Z",
       "sourcesChecked": 33,
@@ -33031,16 +33257,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 776,
-      "checkedAt": "2026-12-29T05:36:07.286Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 9,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T15:21:30.160Z"
+  "updatedAt": "2026-12-29T15:51:12.331Z"
 }
