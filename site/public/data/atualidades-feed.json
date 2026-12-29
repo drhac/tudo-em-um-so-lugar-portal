@@ -1,6 +1,148 @@
 {
   "items": [
     {
+      "id": "5526fb0f97cbfde8511b952e",
+      "title": "Lei institui contrato de primeiro emprego para jovens de 18 a 29 anos",
+      "summary": "O Senado promulgou a Lei 15.601/2026, que cria contrato de trabalho para jovens sem experiência formal, com incentivos como redução de FGTS e contribuição previdenciária patronal para empresas.",
+      "repertoryTip": "Cite como exemplo de política pública de inclusão produtiva e combate ao desemprego juvenil em redações sobre trabalho, desigualdade social e direitos trabalhistas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Contrato de Primeiro Emprego",
+        "Juventude",
+        "Mercado de Trabalho",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Economia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+      "publishedAt": "2026-12-29T17:12:42.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:21:46.495Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "73481e73105aa1c2f625d918",
+      "title": "Lei institui Dia da Diversidade Surda em 10 de agosto",
+      "summary": "A Lei 15.610/2026 estabelece o Dia da Diversidade Surda, reconhecendo que a surdez vai além do aspecto clínico e abrange pertencimento, participação social e comunicação.",
+      "repertoryTip": "Use como marco legal de acessibilidade e inclusão de pessoas com deficiência auditiva em redações sobre direitos humanos e diversidade.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos das Pessoas com Deficiência",
+        "Surdez",
+        "Inclusão Social",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-institui-10-de-agosto-como-dia-da-diversidade-surda",
+      "publishedAt": "2026-12-29T17:00:17.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:21:46.495Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0bc268a4970b56978819f80d",
+      "title": "Cuba denuncia ataque dos EUA na ONU e cita risco à América Latina",
+      "summary": "O embaixador de Cuba na ONU classificou ação dos EUA como 'agressão covarde' e afirmou que o governo Trump busca mudança de regime na ilha, colocando a América Latina em perigo.",
+      "repertoryTip": "Cite em redações sobre relações internacionais, soberania e conflitos geopolíticos na América Latina.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "América Latina",
+        "ONU",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/cuba-fala-sobre-ataque-dos-eua-em-reuniao-do-conselho-da-onu.ghtml",
+      "publishedAt": "2026-12-29T16:59:47.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:21:46.495Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "aec0c1d8f85517435c4c2242",
+      "title": "Brasil planeja adquirir 12 baterias antiaéreas",
+      "summary": "Diante do aumento das tensões geopolíticas, o Brasil pretende comprar 12 baterias antiaéreas de longo e médio alcance, gerando debate sobre prioridades da defesa nacional.",
+      "repertoryTip": "Aplique em redações sobre soberania nacional, geopolítica e papel do Brasil no cenário internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Defesa Nacional",
+        "Geopolítica",
+        "Forças Armadas",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/por-que-o-brasil-quer-construir-um-escudo-antia%C3%A9reo/a-80313203?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T16:51:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:21:46.495Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e8258122e8652614549acb6c",
+      "title": "Cidades globais criam cargos para enfrentar calor extremo",
+      "summary": "Capitais como Atenas, Daca, Freetown e Santiago nomeiam profissionais exclusivos para planejar ações contra o aumento das temperaturas; o calor extremo causa 500 mil mortes por ano, segundo a OMS.",
+      "repertoryTip": "Use como exemplo de adaptação urbana às mudanças climáticas e emergência de saúde pública em redações sobre meio ambiente e cidades sustentáveis.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Calor Extremo",
+        "Cidades Sustentáveis",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/como-cidades-globais-se-preparam-para-era-de-calor-extremo/a-75287872?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T16:44:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:21:46.495Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4feba3b7c797cdcf00da37f7",
       "title": "CCJ aprova programa de certificação do artesanato brasileiro",
       "summary": "A Comissão de Constituição e Justiça aprovou projeto que cria programa de certificação do artesanato brasileiro. Caso não haja recurso, o projeto segue para sanção presidencial.",
@@ -306,6 +448,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T15:51:47.029Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "d1d17047bab5c471711c5d31",
+      "title": "Lei cria Dia Nacional da Previdência Complementar em 16 de abril",
+      "summary": "A Lei 15.609/2026 institui o Dia Nacional da Previdência Complementar para ampliar a conscientização sobre planejamento financeiro e segurança econômica para a aposentadoria.",
+      "repertoryTip": "Use como exemplo de política de seguridade social e planejamento previdenciário em redações sobre previdência, trabalho e desigualdade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Previdência Complementar",
+        "Aposentadoria",
+        "Seguridade Social",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/dia-da-previdencia-complementar-sera-celebrado-em-16-de-abril",
+      "publishedAt": "2026-12-29T15:38:07.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T17:21:46.495Z",
+      "relevanceScore": 3
     },
     {
       "id": "66ee210561aa80e99836e1bd",
@@ -33388,6 +33558,15 @@
   ],
   "syncRuns": [
     {
+      "id": 799,
+      "checkedAt": "2026-12-29T17:21:24.375Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 798,
       "checkedAt": "2026-12-29T16:51:09.532Z",
       "sourcesChecked": 33,
@@ -33557,16 +33736,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 779,
-      "checkedAt": "2026-12-29T07:21:54.850Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 9,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T16:51:09.532Z"
+  "updatedAt": "2026-12-29T17:21:24.375Z"
 }
