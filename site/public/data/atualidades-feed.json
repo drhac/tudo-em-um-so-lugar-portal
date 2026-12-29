@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "ca723bf048b44db0a7a24f30",
+      "title": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
+      "summary": "Presidente da Rússia afirma que o incidente não foi intencional e que havia ordenado abater o míssil. O líder finlandês diz que Putin pediu desculpas pelo ocorrido.",
+      "repertoryTip": "Aplique em redações sobre segurança coletiva, OTAN, fronteiras europeias e riscos de escalada militar na região do Báltico.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Rússia",
+        "Finlândia",
+        "Espaço Aéreo",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/putin-admite-que-m%C3%ADssil-russo-entrou-no-espa%C3%A7o-a%C3%A9reo-finland%C3%AAs/a-80312846?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T11:32:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:51:33.892Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9644dd32e0f68ac37d4d174d",
+      "title": "EUA bombardeiam Cuba e geram efeitos globais, diz The Conversation",
+      "summary": "Washington realizou bombardeio contra alvos específicos em Cuba, ação não vista desde a Revolução Cubana de 1959. O episódio não deve ser analisado apenas como conflito regional, pois produz efeitos globais.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e violações ao direito internacional nas relações entre potências e países em desenvolvimento.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Direito Internacional",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/cuba-bombardeio-de-alvos-especificos-pelos-estados-unidos-produziu-efeitos-globais-299664",
+      "publishedAt": "2026-12-29T11:12:22.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:51:33.892Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5529529b83f3218258aa0f44",
       "title": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
       "summary": "O Índice Geral de Preços – Mercado (IGP-M), conhecido como inflação do aluguel, encerrou 2026 com alta de 6,73%, segundo dados da Fundação Getulio Vargas (FGV).",
@@ -107,6 +164,35 @@
       "relevanceScore": 5
     },
     {
+      "id": "e6a4439776f6fac261ca5ed0",
+      "title": "Ataque dos EUA ao porto de Havana viola lei internacional",
+      "summary": "Donald Trump anunciou bombardeio em Cuba sem aprovação do Congresso. O texto analisa se a ação configura legítima defesa ou quebra as regras das Nações Unidas.",
+      "repertoryTip": "Use para discutir soberania nacional, papel da ONU e limites do uso da força entre Estados na redação de vestibulares.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Direito Internacional",
+        "EUA",
+        "Cuba",
+        "ONU"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/ataque-dos-eua-ao-porto-de-havana-viola-a-lei-internacional-299672",
+      "publishedAt": "2026-12-29T10:57:03.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:51:33.892Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "73a43f2b0e5aa1aaec156ea2",
       "title": "Se a natureza pudesse contar suas histórias, nós seríamos os vilões!",
       "summary": "Após duas décadas fotografando a natureza, o autor percebe que algumas espécies registradas correm risco de desaparecer ainda em seu tempo de vida.",
@@ -160,6 +246,33 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T10:51:22.947Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "352132e8bc2ee1d97ffdfe76",
+      "title": "Brasil tem ano dourado na Olimpíada de Inverno de 2026",
+      "summary": "Em fevereiro, Lucas Braathen foi campeão olímpico no slalom gigante nos Jogos de Inverno de Milão-Cortina, na Itália. O Brasil celebrou um pódio em edição de inverno, fora do calendário tradicional dos Jogos de Verão.",
+      "repertoryTip": "Use como exemplo de superação e projeção internacional do Brasil em esportes de inverno, explorando identidade nacional e investimento esportivo.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Olimpíada de Inverno",
+        "Esporte",
+        "Brasil",
+        "Milão-Cortina 2026"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-2026-o-ano-dourado-do-brasil-na-olimpiada-de-inverno",
+      "publishedAt": "2026-12-29T10:31:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T11:51:33.892Z",
+      "relevanceScore": 3
     },
     {
       "id": "e7355c73ede800f993c0db78",
@@ -31711,6 +31824,15 @@
   ],
   "syncRuns": [
     {
+      "id": 788,
+      "checkedAt": "2026-12-29T11:51:14.663Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 787,
       "checkedAt": "2026-12-29T11:21:08.705Z",
       "sourcesChecked": 33,
@@ -31880,16 +32002,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 768,
-      "checkedAt": "2026-12-29T01:36:11.255Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 12,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T11:21:08.705Z"
+  "updatedAt": "2026-12-29T11:51:14.663Z"
 }
