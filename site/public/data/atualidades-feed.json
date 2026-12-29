@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "eeaaaac2f00646f744c9146c",
+      "title": "Gabaritos da reaplicação do Enem 2026 e Enem PPL estão disponíveis no portal do Inep",
+      "summary": "Os gabaritos oficiais e cadernos de questões da reaplicação do Enem 2026 e da edição para pessoas privadas de liberdade e jovens sob medida socioeducativa (Enem PPL) já estão disponíveis no portal do Inep desde segunda-feira (28).",
+      "repertoryTip": "Cite o Enem como política pública de acesso ao ensino superior e instrumento de democratização da educação no Brasil, vinculando ao direito à educação e à avaliação em larga escala.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Enem",
+        "Acesso ao Ensino Superior",
+        "Avaliação Educacional"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Educação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/gabaritos-da-reaplicacao-do-enem-estao-disponiveis-veja-como-acessar",
+      "publishedAt": "2026-12-29T15:09:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:22:01.172Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "0b525513c877fe0b727b7875",
+      "title": "Projeto prevê instalação de data centers em minas de carvão desativadas",
+      "summary": "O PL 6.376/2026 permite que minas subterrâneas de carvão desativadas, ou áreas esgotadas de minas ainda em atividade, abrigem data centers para armazenamento e processamento de dados digitais, com autorização prévia da Agência Nacional de Mineração.",
+      "repertoryTip": "Cite como exemplo de reaproveitamento de áreas degradadas e transição energética, discutindo sustentabilidade, inovação tecnológica e políticas públicas de meio ambiente e economia digital.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Minas de Carvão",
+        "Data Centers",
+        "Reaproveitamento de Áreas Degradadas",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciência",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/projeto-preve-instalacao-de-data-centers-em-minas-de-carvao",
+      "publishedAt": "2026-12-29T15:05:42.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:22:01.172Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "07e617679fc67fd70657bfff",
+      "title": "Banco Central exige autorização prévia para empréstimo no PIX a partir de julho de 2027",
+      "summary": "O Banco Central divulgou novas regras para oferta de empréstimos no momento do PIX: instituições deverão pedir autorização antes de exibir ofertas e informar o custo total ao cliente. As exigências valem a partir de 1º de julho de 2027.",
+      "repertoryTip": "Cite como exemplo de regulação do sistema financeiro e proteção do consumidor, discutindo inclusão financeira, educação financeira e o papel do Banco Central na economia brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Banco Central",
+        "PIX",
+        "Crédito",
+        "Proteção ao Consumidor"
+      ],
+      "subjects": [
+        "Geografia",
+        "Matemática",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+      "publishedAt": "2026-12-29T14:55:53.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:22:01.172Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "279158ddfb4990beb49561dc",
       "title": "Projeto amplia inelegibilidade em casos de violência contra a mulher",
       "summary": "O PLP 289/2026 propõe tornar inelegíveis pessoas condenadas por crimes de violência contra a mulher no Brasil, impedindo que disputem eleições. O texto aguarda relator na Comissão de Direitos Humanos do Senado.",
@@ -813,6 +897,64 @@
       "relevanceScore": 4
     },
     {
+      "id": "1049feefc093ea9ba719a4c7",
+      "title": "Crise de verbas impede atendimento de saúde no leste do Mediterrâneo, diz OMS",
+      "summary": "A região enfrenta fechamento de serviços de saúde, redução de operações médicas e população sem acesso a cuidados essenciais; falha de equipamentos críticos coloca vidas em risco. O Líbano tem recursos até finais de março e a OMS apela a doadores para ampliar apoio financeiro em 2027.",
+      "repertoryTip": "Use como exemplo de crise humanitária e desigualdade no acesso à saúde pública, discutindo o papel de organismos internacionais como a OMS e a cooperação global em emergências sanitárias.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "OMS",
+        "Crise Humanitária",
+        "Direito à Saúde"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Biologia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855256",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:22:01.172Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c4e28e244a1403dfcc9660a5",
+      "title": "Chefe da ajuda da ONU alerta para crise no Sudão em 2027",
+      "summary": "A líder da equipe nacional da ONU no Sudão alerta que milhões estão isolados e há escassez pela metade dos fundos necessários; Denise Brown afirma que falta de recursos torna a ajuda em decisões de vida ou morte, e que paz, proteção e ajuda contínua não podem esperar.",
+      "repertoryTip": "Cite como exemplo de crise humanitária, desigualdade global e desafios da cooperação internacional, vinculando à proteção de civis em conflitos e à responsabilidade de Estados e organismos multilaterais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "saude"
+      ],
+      "topics": [
+        "Sudão",
+        "Crise Humanitária",
+        "ONU",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855264",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:22:01.172Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "211733c27eb2bc5f490ccc26",
       "title": "Pesquisa FAPESP destaca Super El Niño, cannabis medicinal e IA na matemática",
       "summary": "A revista Pesquisa FAPESP reuniu em suas capas do ano temas como Super El Niño, cannabis medicinal, fagoterapia e inteligência artificial aplicada à matemática. Os assuntos refletem destaques da ciência brasileira e internacional.",
@@ -1392,6 +1534,34 @@
       "publishedAt": "2026-12-29T08:11:00.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T08:21:28.187Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3305026f4494270e5855bceb",
+      "title": "Conselho de Segurança da ONU faz reunião de emergência sobre Cuba",
+      "summary": "China e Rússia, membros permanentes do Conselho de Segurança, solicitaram reunião de emergência devido ao 'uso ilegal da força pelos EUA contra Cuba'.",
+      "repertoryTip": "Use como repertório de geopolítica e relações internacionais, discutindo o papel do Conselho de Segurança da ONU, o direito internacional e os conflitos entre potências globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "ONU",
+        "Conselho de Segurança",
+        "Relações Internacionais",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Filosofia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/conselho-de-seguran%C3%A7a-faz-reuni%C3%A3o-de-emerg%C3%AAncia-sobre-cuba/live-80303215?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T08:11:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T15:22:01.172Z",
       "relevanceScore": 5
     },
     {
@@ -32692,6 +32862,15 @@
   ],
   "syncRuns": [
     {
+      "id": 795,
+      "checkedAt": "2026-12-29T15:21:30.160Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 794,
       "checkedAt": "2026-12-29T14:51:18.921Z",
       "sourcesChecked": 33,
@@ -32861,16 +33040,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 775,
-      "checkedAt": "2026-12-29T05:06:15.317Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 9,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T14:51:18.921Z"
+  "updatedAt": "2026-12-29T15:21:30.160Z"
 }
