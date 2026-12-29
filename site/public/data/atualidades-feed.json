@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "02d1e0d22bbb9cf7a580d947",
+      "title": "Rússia e Ucrânia devem trocar 700 prisioneiros de guerra em meio a alerta de novo ataque russo",
+      "summary": "Rússia e Ucrânia devem trocar 700 prisioneiros de guerra um dia antes do início de uma trégua de Ano Novo. O anúncio ocorre após retomada de bombardeios russos contra a Ucrânia e alerta de novo ataque.",
+      "repertoryTip": "Use como repertório de geopolítica contemporânea, conflitos armados, direitos humanos em guerra e crises internacionais em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Direitos Humanos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml",
+      "publishedAt": "2026-12-29T10:43:56.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T10:51:22.947Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e7355c73ede800f993c0db78",
+      "title": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim",
+      "summary": "A Justiça do Rio de Janeiro converteu em preventiva a prisão de Caio Costa Pessanha, que cobrou quase R$ 80 mil por um pacote de amendoim de R$ 20 a um turista filipino em Copacabana. Ele foi preso por agentes da Força Municipal de Segurança no dia de Natal.",
+      "repertoryTip": "Cite como exemplo de exploração do turismo, desigualdade social e abuso econômico contra visitantes, abordando cidadania e direitos do consumidor em redações.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Turismo",
+        "Desigualdade Social",
+        "Direitos do Consumidor"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim",
+      "publishedAt": "2026-12-29T10:30:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T10:51:22.947Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "84f343abedb9ad9d8e668fc9",
+      "title": "Aplicativo brasileiro une trilhas e ciência cidadã pela biodiversidade",
+      "summary": "A plataforma natoo permite que praticantes de atividades ao ar livre registrem observações de fauna, flora e condições ambientais durante seus percursos. A iniciativa une lazer e ciência cidadã para mapear a biodiversidade brasileira.",
+      "repertoryTip": "Cite como exemplo de engajamento da sociedade na ciência e uso de tecnologia para monitoramento ambiental, útil em redações sobre sustentabilidade, educação ambiental e preservação de biomas.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Ciência Cidadã",
+        "Biodiversidade",
+        "Tecnologia Ambiental"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/salada-verde/aplicativo-brasileiro-une-trilhas-e-ciencia-cidada-pela-biodiversidade/",
+      "publishedAt": "2026-12-29T10:17:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T10:51:22.947Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "61de907688b5be403cb895e4",
       "title": "Florestas públicas não destinadas permanecem vulneráveis à grilagem, queimadas e desmatamento",
       "summary": "Enquanto não há uma decisão do poder público, as florestas públicas não destinadas permanecem vulneráveis à grilagem, às queimadas e ao desmatamento.",
@@ -31467,6 +31550,15 @@
   ],
   "syncRuns": [
     {
+      "id": 786,
+      "checkedAt": "2026-12-29T10:51:06.986Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 785,
       "checkedAt": "2026-12-29T10:21:12.060Z",
       "sourcesChecked": 33,
@@ -31636,16 +31728,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 766,
-      "checkedAt": "2026-12-29T00:36:07.824Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T10:21:12.060Z"
+  "updatedAt": "2026-12-29T10:51:06.986Z"
 }
