@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "bc2edfd31101826f5a2ea0aa",
+      "title": "TCE-SP suspende editais de limpeza e desassoreamento do Rio Tietê",
+      "summary": "O Tribunal de Contas do Estado de São Paulo suspendeu três editais da SP Águas para obras de limpeza, desobstrução e desassoreamento do Rio Tietê. A decisão foi publicada no Diário Oficial do TCESP pelo conselheiro Maxwell Borges de Moura Vieira.",
+      "repertoryTip": "Cite como exemplo de gestão ambiental e controle de contaminação hídrica em redações sobre saneamento básico e políticas públicas ambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Rio Tietê",
+        "Saneamento Básico",
+        "Contaminação Hídrica",
+        "Gestão Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
+      "publishedAt": "2026-12-29T23:05:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T23:21:24.142Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e96a077ec20172392270cf18",
+      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+      "summary": "O governo brasileiro acionou mecanismos da Lei da Reciprocidade Econômica para adotar contramedidas provisórias contra a União Europeia. A medida responde a restrições impostas pelo bloco a exportações brasileiras de carne de aves e mel.",
+      "repertoryTip": "Use como repertório de geopolítica comercial e relações internacionais em redações sobre economia global e soberania nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Comércio Exterior",
+        "União Europeia",
+        "Agronegócio"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+      "publishedAt": "2026-12-29T22:58:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T23:21:24.142Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "da314ef428e42a557d8d90af",
+      "title": "Trabalhadores de ônibus encerram greve no Rio de Janeiro",
+      "summary": "Rodoviários de duas empresas do Rio de Janeiro encerraram greve por falta de pagamento de salários e benefícios. O movimento impactou 36 linhas municipais nas zonas Norte, Oeste e Central da cidade.",
+      "repertoryTip": "Cite em redações sobre mobilidade urbana, direitos trabalhistas e impacto de greves no transporte público.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Transporte Público",
+        "Direitos Trabalhistas",
+        "Mobilidade Urbana",
+        "Greve"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
+      "publishedAt": "2026-12-29T22:19:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T23:21:24.142Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "40cffe3a21f25515cd62c40f",
       "title": "Rio de Janeiro segue com milhares de unidades sem energia elétrica",
       "summary": "A cidade do Rio de Janeiro permanece com ao menos 26 mil unidades sem energia elétrica, afetando bairros turísticos da zona sul. A concessionária Light admite falha e o fornecimento instável coloca em risco a vida e prejudica negócios na alta temporada.",
@@ -35286,6 +35373,15 @@
   ],
   "syncRuns": [
     {
+      "id": 811,
+      "checkedAt": "2026-12-29T23:21:08.272Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 810,
       "checkedAt": "2026-12-29T22:51:24.855Z",
       "sourcesChecked": 33,
@@ -35455,16 +35551,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 791,
-      "checkedAt": "2026-12-29T13:21:28.218Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T22:51:24.855Z"
+  "updatedAt": "2026-12-29T23:21:08.272Z"
 }
