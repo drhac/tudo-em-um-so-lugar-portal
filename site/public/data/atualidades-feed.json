@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "3cb3f3d16a36915dd3a5f7c9",
+      "title": "Fernando Morais aposta que Trump não deve achar nome em Cuba para negociar",
+      "summary": "O jornalista e escritor Fernando Morais, autor de obras sobre Cuba, afirma que o Congresso americano deverá barrar uma eventual escalada do conflito. Ele acredita que Cuba não é a Venezuela e que não haverá negociação fácil com os EUA.",
+      "repertoryTip": "Use para discutir a influência de potências globais na América Latina e a importância do conhecimento histórico para compreender conflitos políticos atuais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "América Latina",
+        "Relações Internacionais",
+        "Cuba",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmjww23lwy8lo",
+      "publishedAt": "2026-12-29T00:36:14.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T01:06:59.924Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d52f10d05f2c26be065d0615",
       "title": "O que dizem especialistas sobre a suposta ameaça de drones de Cuba aos EUA",
       "summary": "Estados Unidos afirmam ter destruído um programa de armamento ofensivo cubano, mas especialistas questionam o alcance da ameaça e destacam a deterioração das Forças Armadas da ilha. A reportagem analisa a capacidade militar de Cuba.",
@@ -85,6 +113,63 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-29T00:36:26.299Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "d7feebdbaa962218c007d8d7",
+      "title": "Milhares de cubanos protestam em Havana contra ataque dos EUA",
+      "summary": "Milhares de cubanos foram às ruas de Havana após aviões de guerra dos EUA bombardearem instalações militares na cidade durante a noite. O presidente Díaz-Canel afirmou que o governo norte-americano quer 'exterminar' Cuba e que a ilha 'nunca atacará os EUA'.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas contemporâneas, intervencionismo estrangeiro e resistência popular em redações sobre soberania nacional e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/milhares-de-cubanos-protestam-em-havana-contra-ataque-dos-eua-fotos.ghtml",
+      "publishedAt": "2026-12-29T00:22:06.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T01:06:59.924Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f099a5e440215bd3ad630a9f",
+      "title": "Biógrafo de Cuba diz que ataque dos EUA não deve explodir em conflito maior",
+      "summary": "Fernando Morais considera o ataque grave, mas desacredita em uma escalada maior do conflito entre Estados Unidos e Cuba. O escritor destaca que a situação não deve levar a um confronto mais amplo.",
+      "repertoryTip": "Apresente como análise de especialista sobre riscos de escalada bélica e o papel da diplomacia na contenção de conflitos internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Internacional",
+        "Diplomacia",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/biografo-de-cuba-fernando-morais-aposta-que-trump-nao-vai-achar-nome-na-ilha-pra-negociar-la-nao-e-a-venezuela.ghtml",
+      "publishedAt": "2026-12-28T23:59:27.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T01:06:59.924Z",
+      "relevanceScore": 4
     },
     {
       "id": "f1977de4392f01249c578f50",
@@ -3415,6 +3500,34 @@
       "publishedDate": "2026-12-28",
       "curatedAt": "2026-12-28T12:06:33.585Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "9b64572a04458bfeda03cf4e",
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
+      "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou a Agenda IBGE para a semana de 28 de dezembro de 2026 a 3 de janeiro de 2027. A publicação reúne os principais compromissos institucionais do período.",
+      "repertoryTip": "Mencione como fonte oficial de dados socioeconômicos e demográficos do Brasil, essencial para fundamentar argumentos com estatísticas em redações e provas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "IBGE",
+        "Dados Demográficos",
+        "Pesquisa Social",
+        "Estatística"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Matemática"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49186-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12-a-3-de-janeiro.html",
+      "publishedAt": "2026-12-28T12:00:25.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T01:06:59.924Z",
+      "relevanceScore": 3
     },
     {
       "id": "e79e3483766bea5fe66264c7",
@@ -30660,6 +30773,15 @@
   ],
   "syncRuns": [
     {
+      "id": 767,
+      "checkedAt": "2026-12-29T01:06:40.513Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 766,
       "checkedAt": "2026-12-29T00:36:07.824Z",
       "sourcesChecked": 33,
@@ -30829,16 +30951,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 747,
-      "checkedAt": "2026-12-28T15:06:12.969Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T00:36:07.824Z"
+  "updatedAt": "2026-12-29T01:06:40.513Z"
 }
