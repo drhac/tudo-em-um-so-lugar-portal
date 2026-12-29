@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "dbdb6ae71b1a81ba4f702522",
+      "title": "EUA bombardeiam Havana e geram crise humanitária em Cuba",
+      "summary": "Caças F-35 americanos atacaram o porto de Havana por volta das 3h da manhã, segundo o governo dos EUA. A operação visava destruir um suposto programa cubano de armamentos, sem apresentar evidências, segundo o resumo oficial.",
+      "repertoryTip": "Cite como exemplo de conflito geopolítico contemporâneo, intervenção estrangeira e crise humanitária em redações sobre soberania nacional e direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Conflito Internacional",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/29/o-bombardeio-americano-a-havana-e-a-crise-humanitaria-em-cuba-o-assunto-1874.ghtml",
+      "publishedAt": "2026-12-29T03:30:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T03:36:33.138Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "04bd0bb5578aec1ae5577ff1",
       "title": "Imprensa internacional classifica ataque dos EUA a Cuba como ilegal e irresponsável",
       "summary": "O ataque dos Estados Unidos a instalações militares no porto de Havana foi amplamente criticado pela imprensa internacional. Jornais como The New York Times e The Guardian definiram a operação militar como ilegal.",
@@ -79,6 +108,63 @@
       "publishedAt": "2026-12-29T03:00:00.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T03:06:33.007Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2443249afd7a2bf9ffd55245",
+      "title": "EUA atacam Cuba e relembram ameaças do 2º governo de Trump",
+      "summary": "O ataque dos Estados Unidos a Cuba entrou para a lista de ofensivas militares e ameaças feitas por Donald Trump desde seu segundo mandato, iniciado em 2025. O resumo oficial contextualiza a ofensiva dentro de um padrão de ações do governo americano.",
+      "repertoryTip": "Use para ilustrar tensões internacionais, política externa dos EUA e impactos nas relações diplomáticas entre nações em redações de Geografia e História.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "EUA",
+        "Política Externa",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/eua-atacam-cuba-relembre-todos-os-ataques-e-as-ameacas-do-2o-governo-de-trump.ghtml",
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T03:36:33.138Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "524565c4514bf57cbdcb7f27",
+      "title": "Drones citados por Trump como ameaça de Cuba são improvisados",
+      "summary": "Especialistas em armamentos classificaram os drones apresentados pelo governo Trump como um 'experimento de garagem' e improvisados. O governo americano não divulgou imagens que comprovem as acusações contra Cuba.",
+      "repertoryTip": "Explore como repertório sobre desinformação, justificativas de conflitos armados e o papel da evidência em relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Desinformação",
+        "Armas",
+        "Cuba",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/experimento-de-garagem-drones-apontados-por-trump-como-ameaca-de-cuba-sao-improvisados-e-tem-modelo-vendido-na-internet.ghtml",
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T03:36:33.138Z",
       "relevanceScore": 4
     },
     {
@@ -8089,6 +8175,34 @@
       "publishedDate": "2026-12-26",
       "curatedAt": "2026-12-26T12:06:34.143Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "9ca0c97b3502c8f6ff537e94",
+      "title": "UEM em Números amplia transparência institucional com indicadores",
+      "summary": "Ferramenta disponibiliza dados permitindo acompanhar a dimensão das atividades desenvolvidas pela universidade. A iniciativa busca maior transparência na gestão pública educacional.",
+      "repertoryTip": "Cite como exemplo de transparência pública, gestão baseada em dados e accountability em instituições de ensino superior no Brasil.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Transparência Pública",
+        "Ensino Superior",
+        "Dados Institucionais",
+        "Gestão Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-em-numeros-reune-indicadores-e-amplia-transparencia-institucional",
+      "publishedAt": "2026-12-26T11:00:10.000Z",
+      "publishedDate": "2026-12-26",
+      "curatedAt": "2026-12-29T03:36:33.138Z",
+      "relevanceScore": 3
     },
     {
       "id": "9773daee0f224b1eaaca6022",
@@ -30906,6 +31020,15 @@
   ],
   "syncRuns": [
     {
+      "id": 772,
+      "checkedAt": "2026-12-29T03:36:14.035Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 13,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 771,
       "checkedAt": "2026-12-29T03:06:15.039Z",
       "sourcesChecked": 33,
@@ -31075,16 +31198,7 @@
       "itemsAdded": 9,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 752,
-      "checkedAt": "2026-12-28T17:36:15.088Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T03:06:15.039Z"
+  "updatedAt": "2026-12-29T03:36:14.035Z"
 }
