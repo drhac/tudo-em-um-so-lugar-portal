@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "8bd8540caedb46d1c11c5e7e",
+      "title": "Lei reconhece Rota Turística Religiosa do Cariri, no Ceará",
+      "summary": "A Lei 15.613/2026 reconhece a Rota Turística Religiosa do Cariri, reunindo Juazeiro do Norte, Crato, Barbalha e Santana do Cariri. O objetivo é promover o turismo religioso e valorizar o patrimônio histórico e cultural da região.",
+      "repertoryTip": "Use como exemplo de políticas públicas de valorização do patrimônio cultural e desenvolvimento regional através do turismo, relevante para redações sobre cultura e identidade brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Turismo Religioso",
+        "Cariri Cearense",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-reconhece-a-rota-turistica-religiosa-do-cariri-no-ceara",
+      "publishedAt": "2026-12-29T16:12:19.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:21:36.551Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ed7917d7976e26c99dfaa4da",
+      "title": "Na ONU, EUA defendem ataque a Cuba e Rússia e China acusam Washington",
+      "summary": "O representante dos EUA na ONU defendeu o ataque dos Estados Unidos contra Cuba, afirmando que Trump cumpriu seu dever de proteger o país. Rússia e China, aliados de Havana, repudiaram a ação e acusam os EUA de buscar mudança de regime.",
+      "repertoryTip": "Explore como repertório de conflito geopolítico contemporâneo, envolvendo ONU, grandes potências e tensões internacionais, útil para redações sobre relações globais e soberania.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Conflito Internacional",
+        "EUA",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/eua-defendem-ataque-a-cuba-durante-reuniao-na-onu.ghtml",
+      "publishedAt": "2026-12-29T16:09:20.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:21:36.551Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "6a8efc6e74935b679431410f",
       "title": "Rússia e China criticam EUA por ataque a Cuba na ONU",
       "summary": "Durante reunião de emergência do Conselho de Segurança da ONU, o representante russo Vasily Nebenzya condenou o ataque dos EUA contra Cuba, chamando-o de premeditado, não provocado e ilegal, e duvidou dos argumentos apresentados pelo governo americano.",
@@ -26,6 +84,35 @@
       "publishedAt": "2026-12-29T15:44:26.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T15:51:47.029Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "cbf2a7347e1b6e3b68197630",
+      "title": "Economia de Cuba enfrenta colapso com apagões, inflação e escassez de alimentos",
+      "summary": "Cuba vive a pior crise econômica em décadas, marcada por apagões, inflação e escassez de alimentos. O bloqueio americano de combustíveis agrava a situação e dificulta a recuperação do país.",
+      "repertoryTip": "Cite como exemplo de crise econômica agravada por sanções internacionais e dependência externa, abordando soberania nacional e impactos sociais da escassez em redações de geografia e ciências sociais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Crise Econômica",
+        "Bloqueio Econômico",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/por-que-a-economia-de-cuba-est%C3%A1-em-colapso/a-80316086?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T15:42:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:21:36.551Z",
       "relevanceScore": 5
     },
     {
@@ -187,6 +274,35 @@
       "publishedAt": "2026-12-29T15:09:00.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T15:22:01.172Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "22afc260b0800e915b02f256",
+      "title": "Chefe da ONU diz que risco de escalada em Cuba é real; Rússia e China acusam EUA",
+      "summary": "O secretário-geral da ONU, António Guterres, afirmou que o risco de escalada em Cuba é real após ataque aéreo dos Estados Unidos. Rússia e China, aliados de Havana, repudiaram a ação e acusam Washington de minar a paz e buscar mudança de regime.",
+      "repertoryTip": "Use para ilustrar crises diplomáticas internacionais, o papel da ONU na mediação de conflitos e a polarização geopolítica entre blocos de potências em redações de geografia e história.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Conflito Cuba-EUA",
+        "Relações Internacionais",
+        "Segurança Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/conselho-seguranca-onu-reuniao-ataque-eua-cuba.ghtml",
+      "publishedAt": "2026-12-29T15:06:31.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:21:36.551Z",
       "relevanceScore": 5
     },
     {
@@ -554,6 +670,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T13:51:32.002Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "6bfe58538fefd3c5a40a3755",
+      "title": "Pesquisadoras da Fiocruz recebem Grã-Cruz da Ordem Nacional do Mérito Científico",
+      "summary": "Pesquisadoras da Fiocruz foram agraciadas com a Grã-Cruz da Ordem Nacional do Mérito Científico, reconhecimento pelo trabalho científico desenvolvido na instituição.",
+      "repertoryTip": "Cite como exemplo de reconhecimento à ciência brasileira e à atuação da Fiocruz na saúde pública, relevante para redações sobre ciência, tecnologia e desenvolvimento nacional.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Ciência Brasileira",
+        "Mérite Científico",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/pesquisadoras-da-fiocruz-recebem-gra-cruz-da-ordem-nacional-do-merito-cientifico",
+      "publishedAt": "2026-12-29T13:43:34.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T16:21:36.551Z",
+      "relevanceScore": 4
     },
     {
       "id": "af10a723ae7badfc06016cac",
@@ -33079,6 +33223,15 @@
   ],
   "syncRuns": [
     {
+      "id": 797,
+      "checkedAt": "2026-12-29T16:21:11.953Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 796,
       "checkedAt": "2026-12-29T15:51:12.331Z",
       "sourcesChecked": 33,
@@ -33248,16 +33401,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 777,
-      "checkedAt": "2026-12-29T06:06:08.480Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 12,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T15:51:12.331Z"
+  "updatedAt": "2026-12-29T16:21:11.953Z"
 }
