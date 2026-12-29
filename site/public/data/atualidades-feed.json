@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "279158ddfb4990beb49561dc",
+      "title": "Projeto amplia inelegibilidade em casos de violência contra a mulher",
+      "summary": "O PLP 289/2026 propõe tornar inelegíveis pessoas condenadas por crimes de violência contra a mulher no Brasil, impedindo que disputem eleições. O texto aguarda relator na Comissão de Direitos Humanos do Senado.",
+      "repertoryTip": "Use para discutir representatividade feminina na política, combate à violência de gênero e moralidade administrativa em provas de redação e direito.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Violência contra a mulher",
+        "Inelegibilidade",
+        "Direitos das mulheres",
+        "Política"
+      ],
+      "subjects": [
+        "Direito",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/projeto-amplia-inelegibilidade-em-casos-de-violencia-contra-a-mulher",
+      "publishedAt": "2026-12-29T14:45:14.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T14:51:50.125Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "65415c07fc4331210cb8d849",
+      "title": "Trump anuncia troca de 1,4 mil prisioneiros entre Rússia e Ucrânia",
+      "summary": "Os EUA anunciaram troca de 1,4 mil prisioneiros de guerra entre Rússia e Ucrânia em Belarus nos dias 30 e 31 de dezembro, com 700 libertados de cada lado. A notícia menciona ataque russo a Kiev em 23 de dezembro.",
+      "repertoryTip": "Aplique em redações sobre geopolítica, conflitos armados contemporâneos e o papel de potências na mediação de crises internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Geopolítica",
+        "Direitos humanos em conflitos",
+        "EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-anuncia-troca-de-14-mil-prisioneiros-entre-russia-e-ucrania-nos-dias-30-e-31-de-dezembro.ghtml",
+      "publishedAt": "2026-12-29T14:30:51.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T14:51:50.125Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8c6d6eb73607d2c7182a437a",
+      "title": "ONU alerta para aumento de ataques contra pessoas LGBTQ+ no mundo",
+      "summary": "O alto comissário da ONU para Direitos Humanos, Volker Türk, alertou para a crescente perseguição a pessoas LGBTQ+, com violência e assédio elevados. Em 94 países, 49% das organizações de defesa da comunidade perderam mais da metade do financiamento.",
+      "repertoryTip": "Cite como exemplo de violação de direitos humanos e retrocesso na proteção de minorias, abordando intolerância e discurso de ódio na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "LGBTQ+",
+        "Violência",
+        "ONU"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/onu-alerta-para-aumento-de-ataques-contra-pessoas-lgbtq-no-mundo",
+      "publishedAt": "2026-12-29T14:23:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T14:51:50.125Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b456f480a6b6d9d646b6b29f",
+      "title": "Ministério reforça combate em áreas que levam fumaça a Santarém",
+      "summary": "Seis aviões Air Tractor atuam no combate a incêndios na Resex Verde para Sempre, no Pará, origem da fumaça em Santarém. Foram extintos 295 incêndios florestais no estado, segundo o Ministério do Meio Ambiente.",
+      "repertoryTip": "Explore em redações sobre desmatamento, queimadas na Amazônia, políticas ambientais e impactos na saúde e qualidade de vida de populações locais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Queimadas",
+        "Amazônia",
+        "Política ambiental",
+        "Pará"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem",
+      "publishedAt": "2026-12-29T14:20:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T14:51:50.125Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "b7692e49f0064d5d03775040",
       "title": "Especialistas questionam 'ameaça de Cuba' alegada por Trump",
       "summary": "A Casa Branca alegou que um programa de drones e mísseis de Cuba ameaçava os Estados Unidos. Especialistas duvidam que tal programa exista e destacam que drones rudimentares exibidos para justificar um ataque pareciam 'experimento de garagem'.",
@@ -54,6 +167,62 @@
       "publishedAt": "2026-12-29T14:03:00.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T14:21:41.934Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "65b747658fe6c5d90636d761",
+      "title": "Milei viaja aos EUA para apoiar Trump após decisão de atacar Cuba",
+      "summary": "O presidente argentino Javier Milei viajou aos EUA para jantar com Donald Trump em Mar-a-Lago, buscando apoio de 14 países latino-americanos a um ataque militar dos EUA a Cuba.",
+      "repertoryTip": "Utilize para discutir intervenções estrangeiras na América Latina, soberania nacional e alianças geopolíticas no contexto das relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "América Latina",
+        "EUA",
+        "Cuba",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/milei-viaja-aos-eua-para-apoiar-trump-apos-decisao-de-atacar-cuba.ghtml",
+      "publishedAt": "2026-12-29T14:02:22.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T14:51:50.125Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "15c9198c90b19a807b4bdf2a",
+      "title": "Anvisa determina recolhimento de lote de água Indaiá",
+      "summary": "A Anvisa determinou o recolhimento do lote 260718 da água mineral Indaiá após detecção da bactéria Pseudomonas aeruginosa em análise microbiológica do Laboratório Central de Saúde Pública do DF.",
+      "repertoryTip": "Cite em redações sobre vigilância sanitária, direito do consumidor, saúde pública e papel de agências reguladoras na proteção da população.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Saúde pública",
+        "Anvisa",
+        "Segurança alimentar",
+        "Vigilância sanitária"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia",
+      "publishedAt": "2026-12-29T13:52:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T14:51:50.125Z",
       "relevanceScore": 4
     },
     {
@@ -32523,6 +32692,15 @@
   ],
   "syncRuns": [
     {
+      "id": 794,
+      "checkedAt": "2026-12-29T14:51:18.921Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 793,
       "checkedAt": "2026-12-29T14:21:12.118Z",
       "sourcesChecked": 32,
@@ -32692,16 +32870,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 774,
-      "checkedAt": "2026-12-29T04:36:12.451Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 9,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T14:21:12.118Z"
+  "updatedAt": "2026-12-29T14:51:18.921Z"
 }
