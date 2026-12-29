@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "0dc9a9f1463a3a4e42cd22ae",
+      "title": "Ataque dos EUA a Cuba gera protestos e comemorações no mundo",
+      "summary": "O ataque dos Estados Unidos contra alvos militares em Cuba provocou protestos nesta segunda-feira (28) em cidades da Europa e da América Latina. Em Miami, parte da comunidade cubana comemorou a ofensiva, enquanto outros exilados criticaram a intervenção americana.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas e intervenções estrangeiras em Redação ENEM ou UFPR, abordando soberania nacional e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/entre-protestos-e-comemoracoes-ataque-dos-eua-a-cuba-divide-opinioes-pelo-mundo.ghtml",
+      "publishedAt": "2026-12-29T06:01:29.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T06:06:20.827Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "6992b782c65869da2816d0af",
+      "title": "Física explica descolamento de homem em toboágua de 41 metros",
+      "summary": "O corretor de seguros Fabrício de Oliveira se desprendeu do 'Insano', atração de 41 metros do Beach Park, em Aquiraz, na Grande Fortaleza, e bateu contra a lateral do brinquedo. A cena envolve conceitos de física que explicam o fenômeno.",
+      "repertoryTip": "Use como exemplo de aplicação da ciência no cotidiano e divulgação científica em redações de UEL, UEM ou ENEM, ligando educação e tecnologia.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Física",
+        "Ciência",
+        "Tecnologia",
+        "Educação"
+      ],
+      "subjects": [
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/29/por-que-homem-descolou-de-toboagua-de-41-metros-a-fisica-explica.ghtml",
+      "publishedAt": "2026-12-29T06:00:26.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T06:06:20.827Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b8b23fac582810ceecc76057",
+      "title": "Avisos de multas de trânsito serão enviados por app a partir de 2027",
+      "summary": "A partir de 1º de janeiro de 2027, motoristas cadastrados no aplicativo CNH do Brasil deixarão de receber avisos de infrações pelo correio. A mudança está prevista na Lei Federal 14.440, de 2022, e usa o Sistema de Notificação Eletrônica (SNE).",
+      "repertoryTip": "Cite como exemplo de digitalização de serviços públicos e modernização administrativa em redações de UFPR, UEL ou UEM.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Digitalização",
+        "Serviços Públicos",
+        "Tecnologia",
+        "Legislação"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
+      "publishedAt": "2026-12-29T06:00:19.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T06:06:20.827Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "8ab895338c5eccedb4c34c09",
       "title": "EUA elevam alerta de viagem para Cuba ao nível 3 após ataque",
       "summary": "O Departamento de Estado dos EUA elevou o alerta de viagem para Cuba para o nível 3, recomendando que americanos reconsiderem visitas devido à instabilidade, criminalidade e fornecimento limitado de serviços. A medida segue ataques a instalações militares e destruição de drones de ataque em Havana.",
@@ -31077,6 +31157,15 @@
   ],
   "syncRuns": [
     {
+      "id": 777,
+      "checkedAt": "2026-12-29T06:06:08.480Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 12,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 776,
       "checkedAt": "2026-12-29T05:36:07.286Z",
       "sourcesChecked": 33,
@@ -31246,16 +31335,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 757,
-      "checkedAt": "2026-12-28T20:06:10.556Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T05:36:07.286Z"
+  "updatedAt": "2026-12-29T06:06:08.480Z"
 }
