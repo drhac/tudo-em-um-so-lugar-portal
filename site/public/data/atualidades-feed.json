@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "a54046da9ee6f369a6f431b0",
+      "title": "Alemanha quebra recorde de exportações de armas em 2026",
+      "summary": "O governo alemão autorizou vendas de 20,71 bilhões de euros em armas, quase 55% a mais que o recorde anterior de 13,4 bilhões de euros em 2024.",
+      "repertoryTip": "Use para debater geopolítica global, indústria bélica e conflitos internacionais em redações de ciências humanas e redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Comércio de Armas",
+        "Alemanha",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exporta%C3%A7%C3%B5es-de-armas-em-2026/a-80316863?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T19:03:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:21:44.933Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "52a02e4ce6c901ae585a433b",
+      "title": "Saiba como proteger a saúde dos idosos nos dias de calor intenso",
+      "summary": "Altas temperaturas afetam mais idosos pela redução da percepção de sede e menor capacidade de regulação térmica. Cuidados com exposição ao sol, hidratação e alimentação devem ser redobrados.",
+      "repertoryTip": "Cite em redações sobre mudanças climáticas, saúde pública e envelhecimento populacional, conectando meio ambiente e vulnerabilidade social.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Saúde do Idoso",
+        "Ondas de Calor",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso",
+      "publishedAt": "2026-12-29T19:02:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:21:44.933Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b119bcf96b0ee2e376cd605c",
+      "title": "Déficit do Governo Central cai 55% em novembro",
+      "summary": "O Governo Central registrou déficit primário de R$ 9,1 bilhões em novembro de 2026, queda de 55% em relação ao mesmo mês de 2025, quando foi de R$ 20,1 bilhões. Dados divulgados pelo Tesouro Nacional.",
+      "repertoryTip": "Use como dado econômico concreto para discutir gestão fiscal, contas públicas e políticas econômicas do governo em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia Brasileira",
+        "Déficit Primário",
+        "Tesouro Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:21:44.933Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a326085bdae43080316c2843",
       "title": "EBC esclarece Justiça sobre a transmissão da posse presidencial",
       "summary": "A EBC apresentou esclarecimentos à Justiça Federal em São Paulo sobre sua atuação na posse presidencial de 5 de janeiro de 2027, em ação civil pública movida pela Associação Aviva18. A empresa é responsável pela geração e distribuição do sinal do pool de transmissão.",
@@ -273,6 +355,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "fe3fbc81ee52f5bfbe89e700",
+      "title": "Ângela Diniz: 50 anos de marco na mobilização pelo direito à vida das mulheres",
+      "summary": "O assassinato de Ângela Diniz, em Búzios (RJ), completa 50 anos. A senadora Zenaide Maia destacou a mobilização das mulheres contra a tese da legítima defesa da honra, declarada inconstitucional pelo STF em 2021.",
+      "repertoryTip": "Cite como exemplo de mobilização social e evolução dos direitos das mulheres no Brasil, conectando ao debate sobre feminicídio e igualdade de gênero na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos das Mulheres",
+        "Legítima Defesa da Honra",
+        "STF"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/angela-diniz-50-anos-de-um-marco-na-mobilizacao-pelo-direito-a-vida-das-mulheres",
+      "publishedAt": "2026-12-29T17:52:47.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:21:44.933Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f3ec90e666cdb1674c6579da",
       "title": "Três possíveis respostas de Cuba ao ataque dos EUA",
       "summary": "Com o bombardeio de 28/12/2026, Cuba se une à Venezuela e ao Irã na lista de países alvo de ataques militares dos Estados Unidos em 2026. O presidente americano Donald Trump justificou a operação alegando que Cuba havia criado um programa de mísseis e drones aéreos e anfíbios.",
@@ -299,6 +408,33 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T18:21:34.520Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "4289391438f6270baf6d6e1b",
+      "title": "Lei garante benefício social a trabalhador contratado por safra",
+      "summary": "Lei 15.600/2026 assegura que a remuneração de trabalhadores safristas não seja considerada no cálculo da renda familiar para manutenção de benefícios sociais, como o Bolsa Família.",
+      "repertoryTip": "Aplique em discussões sobre desigualdade social, proteção social e direitos de trabalhadores informais e sazonais no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Bolsa Família",
+        "Trabalho Safrista",
+        "Seguridade Social"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-beneficio-social-a-trabalhador-contratado-por-safra",
+      "publishedAt": "2026-12-29T17:46:40.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:21:44.933Z",
+      "relevanceScore": 4
     },
     {
       "id": "ee174223df34fe80712d636f",
@@ -34051,6 +34187,15 @@
   ],
   "syncRuns": [
     {
+      "id": 803,
+      "checkedAt": "2026-12-29T19:21:26.459Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 802,
       "checkedAt": "2026-12-29T18:51:25.372Z",
       "sourcesChecked": 33,
@@ -34220,16 +34365,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 783,
-      "checkedAt": "2026-12-29T09:21:07.032Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 10,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T18:51:25.372Z"
+  "updatedAt": "2026-12-29T19:21:26.459Z"
 }
