@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "61de907688b5be403cb895e4",
+      "title": "Florestas públicas não destinadas permanecem vulneráveis à grilagem, queimadas e desmatamento",
+      "summary": "Enquanto não há uma decisão do poder público, as florestas públicas não destinadas permanecem vulneráveis à grilagem, às queimadas e ao desmatamento.",
+      "repertoryTip": "Cite como exemplo de omissão do Estado na gestão ambiental e na proteção de biomas, associando à responsabilidade governamental sobre o patrimônio natural.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Desmatamento",
+        "Florestas Públicas",
+        "Grilagem",
+        "Queimadas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/analises/quem-perde-quando-uma-floresta-publica-vira-fumaca/",
+      "publishedAt": "2026-12-29T09:41:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T10:21:21.661Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "568d498b953a152ae296999a",
       "title": "Ataque dos EUA a Cuba é flagrado por câmeras de segurança",
       "summary": "Câmeras de segurança de uma academia próxima ao Porto de Havana registraram o momento do bombardeio dos Estados Unidos contra Cuba na madrugada de segunda-feira (28). As imagens mostram clarões e explosões, conforme reportagem da agência Reuters.",
@@ -31438,6 +31467,15 @@
   ],
   "syncRuns": [
     {
+      "id": 785,
+      "checkedAt": "2026-12-29T10:21:12.060Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 11,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 784,
       "checkedAt": "2026-12-29T09:51:08.519Z",
       "sourcesChecked": 33,
@@ -31607,16 +31645,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 765,
-      "checkedAt": "2026-12-29T00:06:06.850Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T09:51:08.519Z"
+  "updatedAt": "2026-12-29T10:21:12.060Z"
 }
