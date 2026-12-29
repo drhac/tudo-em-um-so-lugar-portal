@@ -1,6 +1,149 @@
 {
   "items": [
     {
+      "id": "f658932ceffb2461ab662f5d",
+      "title": "Desemprego cai para 5%, menor taxa da série histórica no Brasil",
+      "summary": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica iniciada em 2012, segundo a Pnad Contínua do IBGE. O recuo foi de 0,3 ponto percentual em relação ao trimestre encerrado em agosto (5,3%).",
+      "repertoryTip": "Use este dado como repertório de mercado de trabalho e políticas públicas em redações sobre desigualdade social, emprego e desenvolvimento econômico no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desemprego",
+        "IBGE",
+        "Mercado de Trabalho",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-da-serie-historica",
+      "publishedAt": "2026-12-29T13:17:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:21:56.633Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "048fd198d8bfbafe6e456040",
+      "title": "Milhares protestam na Europa contra ataque dos EUA a Cuba",
+      "summary": "Milhares de pessoas protestaram em diversos países da Europa contra o ataque dos Estados Unidos a Cuba. As manifestações ocorreram próximo a embaixadas dos EUA, com palavras de ordem de apoio a Cuba.",
+      "repertoryTip": "Utilize como exemplo de mobilização internacional e relações geopolíticas em redações sobre soberania, imperialismo e direitos dos povos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Protestos Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/milhares-protestam-na-europa-contra-ataque-dos-eua-a-cuba/a-80313522?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-29T13:17:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:21:56.633Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3790298ba1f7d922248c6cc3",
+      "title": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
+      "summary": "A comissão da Câmara aprovou projeto que criminaliza a criação e divulgação de conteúdo sexual gerado por inteligência artificial sem autorização da pessoa. O texto ainda será analisado pelo Plenário da Câmara.",
+      "repertoryTip": "Cite como exemplo de regulação tecnológica e proteção de direitos digitais em redações sobre inteligência artificial, privacidade e legislação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Direitos Digitais",
+        "Legislação",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
+      "publishedAt": "2026-12-29T12:51:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:21:56.633Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a4d37fa15dfd803d61931d17",
+      "title": "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos",
+      "summary": "A Assembleia Internacional dos Povos condenou veementemente os ataques dos Estados Unidos contra instalações militares e um estaleiro naval em Havana. A entidade afirmou que Cuba não ameaça ninguém e que os EUA patrocinam sabotagens contra a ilha.",
+      "repertoryTip": "Cite como argumento sobre intervenção externa e soberania nacional em redações de geopolítica e direitos humanos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Soberania",
+        "Cuba",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ataque-cuba-ameaca-todos-diz-assembleia-internacional-dos-povos",
+      "publishedAt": "2026-12-29T12:51:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:21:56.633Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "496123e58203f5222b0f5653",
+      "title": "Bloqueio de combustível e sanções: como Trump asfixiou Cuba antes de atacar",
+      "summary": "O ataque militar dos EUA contra Cuba ocorreu após quase um ano de pressão do presidente americano, com intensificação de sanções econômicas e restrição de petróleo. Washington ampliou a presença militar no Caribe enquanto ameaçava assumir o controle da ilha.",
+      "repertoryTip": "Use como contexto histórico e geopolítico sobre sanções econômicas e bloqueios em redações sobre relações internacionais e soberania.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Sanções Econômicas",
+        "Cuba",
+        "Estados Unidos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/bloqueio-de-combustivel-aumento-das-sancoes-como-trump-asfixiou-cuba-antes-de-atacar-a-ilha.ghtml",
+      "publishedAt": "2026-12-29T12:34:34.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T13:21:56.633Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "cd05de4dd303ace613a44481",
       "title": "Senado aprova projetos que ampliam proteção às mulheres contra violência de gênero",
       "summary": "O Senado aprovou projetos relevantes para o combate à violência de gênero em 2026, ano do Pacto Nacional Brasil contra o Feminicídio. Destaques incluem a inclusão da violência vicária entre as formas de violência contra a mulher (Lei 15.384/2026) e a tipificação de crimes motivados por misoginia.",
@@ -32099,6 +32242,15 @@
   ],
   "syncRuns": [
     {
+      "id": 791,
+      "checkedAt": "2026-12-29T13:21:28.218Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 790,
       "checkedAt": "2026-12-29T12:51:05.705Z",
       "sourcesChecked": 33,
@@ -32268,16 +32420,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 771,
-      "checkedAt": "2026-12-29T03:06:15.039Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T12:51:05.705Z"
+  "updatedAt": "2026-12-29T13:21:28.218Z"
 }
