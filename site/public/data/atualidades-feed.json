@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "e0b4e6856079fa03e7f7c576",
+      "title": "Rússia e China podem se beneficiar de ataque dos EUA a Cuba, diz BBC",
+      "summary": "A atuação militar americana em Cuba pode acelerar mudanças nas relações entre os Estados Unidos e países latino-americanos, segundo analistas ouvidos pela BBC News Brasil.",
+      "repertoryTip": "Use como exemplo de geopolítica contemporânea e disputa de influência entre potências globais na América Latina, abordando soberania nacional e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "América Latina"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cjqlldq7wnqko",
+      "publishedAt": "2026-12-29T08:56:32.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T09:21:17.561Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "9cf8f06bdb8f49f73b014f90",
       "title": "Mongólia reconhece menino de 11 anos como novo líder espiritual, gerando tensões com a China",
       "summary": "A Mongólia reconheceu um menino de 11 anos como a 10ª reencarnação do Jebtsundamba Khutuktu, ou Bogd Gegeen, em um ritual secular. A identificação do novo líder espiritual pode provocar tensões diplomáticas com a China.",
@@ -31327,6 +31354,15 @@
   ],
   "syncRuns": [
     {
+      "id": 783,
+      "checkedAt": "2026-12-29T09:21:07.032Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 10,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 782,
       "checkedAt": "2026-12-29T08:51:11.948Z",
       "sourcesChecked": 33,
@@ -31496,16 +31532,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 763,
-      "checkedAt": "2026-12-28T23:06:23.166Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T08:51:11.948Z"
+  "updatedAt": "2026-12-29T09:21:07.032Z"
 }
