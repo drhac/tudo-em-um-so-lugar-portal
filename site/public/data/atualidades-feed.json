@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "8606ed47dac40dc709e03ce1",
+      "title": "Número de mortos em Gaza desde o início da guerra chega a 75 mil",
+      "summary": "O Ministério da Saúde de Gaza anunciou que 75 mil pessoas morreram no território palestino desde o início da guerra entre Israel e o Hamas, desencadeada pelo ataque do movimento islamista em 7 de outubro de 2023.",
+      "repertoryTip": "Cite este dado como evidência de crise humanitária e violações de direitos humanos em conflitos armados contemporâneos, abordando o impacto civil e a necessidade de mediação internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Hamas",
+        "Gaza",
+        "Direitos Humanos",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/numero-de-mortos-em-gaza-desde-o-inicio-da-guerra-chega-a-75-mil.ghtml",
+      "publishedAt": "2026-12-29T03:57:16.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T04:06:24.404Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "dbdb6ae71b1a81ba4f702522",
       "title": "EUA bombardeiam Havana e geram crise humanitária em Cuba",
       "summary": "Caças F-35 americanos atacaram o porto de Havana por volta das 3h da manhã, segundo o governo dos EUA. A operação visava destruir um suposto programa cubano de armamentos, sem apresentar evidências, segundo o resumo oficial.",
@@ -31020,6 +31049,15 @@
   ],
   "syncRuns": [
     {
+      "id": 773,
+      "checkedAt": "2026-12-29T04:06:13.804Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 10,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 772,
       "checkedAt": "2026-12-29T03:36:14.035Z",
       "sourcesChecked": 33,
@@ -31189,16 +31227,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 753,
-      "checkedAt": "2026-12-28T18:06:16.393Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 9,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T03:36:14.035Z"
+  "updatedAt": "2026-12-29T04:06:13.804Z"
 }
