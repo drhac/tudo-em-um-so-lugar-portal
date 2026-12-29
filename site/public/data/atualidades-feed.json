@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "9cf8f06bdb8f49f73b014f90",
+      "title": "Mongólia reconhece menino de 11 anos como novo líder espiritual, gerando tensões com a China",
+      "summary": "A Mongólia reconheceu um menino de 11 anos como a 10ª reencarnação do Jebtsundamba Khutuktu, ou Bogd Gegeen, em um ritual secular. A identificação do novo líder espiritual pode provocar tensões diplomáticas com a China.",
+      "repertoryTip": "Cite como exemplo de geopolítica religiosa e disputa de influência na Ásia Central, abordando a relação entre identidade cultural, soberania nacional e tensões internacionais entre Mongólia e China.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Mongólia",
+        "China",
+        "Religião"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/menino-de-11-anos-novo-lider-espiritual-mongolia.ghtml",
+      "publishedAt": "2026-12-29T08:30:28.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T08:51:20.022Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "86711929ce3a585cbb28a9bc",
       "title": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba",
       "summary": "China e Rússia, membros permanentes do Conselho de Segurança, solicitaram reunião de emergência devido ao uso ilegal da força pelos Estados Unidos contra Cuba.",
@@ -31298,6 +31327,15 @@
   ],
   "syncRuns": [
     {
+      "id": 782,
+      "checkedAt": "2026-12-29T08:51:11.948Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 10,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 781,
       "checkedAt": "2026-12-29T08:21:09.464Z",
       "sourcesChecked": 33,
@@ -31467,16 +31505,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 762,
-      "checkedAt": "2026-12-28T22:36:10.586Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T08:21:09.464Z"
+  "updatedAt": "2026-12-29T08:51:11.948Z"
 }
