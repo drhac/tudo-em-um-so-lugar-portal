@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "d8c4539079aa26dc2f2c640d",
+      "title": "Veto presidencial à equoterapia no SUS será analisado pelo Congresso",
+      "summary": "O presidente vetou a inclusão da equoterapia entre as práticas terapêuticas do SUS. O veto ainda será analisado pelo Congresso Nacional, que pode mantê-lo ou derrubá-lo.",
+      "repertoryTip": "Aplique em redações sobre direito à saúde, políticas públicas do SUS e papel do Congresso no controle dos vetos presidenciais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "SUS",
+        "Políticas Públicas de Saúde",
+        "Direito à Saúde",
+        "Veto Presidencial"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332779-vetada-inclusao-da-equoterapia-entre-praticas-terapeuticas-do-sus-pratica-ja-e-oferecida-como-reabilitacao",
+      "publishedAt": "2026-12-29T21:47:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T21:51:23.639Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "1fb436aacdef567f45a56e9d",
+      "title": "Brasil chama justificativa dos EUA para ataque a Cuba de ficção na ONU",
+      "summary": "O governo brasileiro classificou a justificativa dos Estados Unidos para atacar Cuba de “ficção” durante reunião do Conselho de Segurança da ONU. O embaixador Sérgio França Danese condenou veementemente a agressão militar dos EUA contra Cuba, em flagrante violação do direito internacional.",
+      "repertoryTip": "Cite como exemplo de diplomacia brasileira, defesa da soberania nacional e atuação do Brasil em órgãos multilaterais como a ONU em redações sobre geopolítica e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Cuba",
+        "Direito Internacional",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+      "publishedAt": "2026-12-29T21:39:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T21:51:23.639Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5381f08c2a0caa24404fb23b",
+      "title": "Fiocruz defende saúde como ponte para a paz em solidariedade a Cuba",
+      "summary": "A Fiocruz manifestou solidariedade ao povo cubano e defendeu a saúde como ponte para a paz, vinculando saúde pública a questões de conflito e solidariedade internacional.",
+      "repertoryTip": "Use para discutir saúde pública como direito humano e instrumento de diplomacia, conectando ciência, direitos humanos e relações internacionais.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Direitos Humanos",
+        "Solidariedade Internacional",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-manifesta-solidariedade-ao-povo-cubano-e-defende-saude-como-ponte-para-paz",
+      "publishedAt": "2026-12-29T21:14:08.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T21:51:23.639Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b7597f3a81e29e05fe15de8a",
       "title": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
       "summary": "Decisão liminar obrigou a Sabesp a restabelecer em até 24 horas o fornecimento regular de água encanada em todos os bairros de Taubaté afetados pelo desabastecimento. A empresa também deverá fornecer água por caminhões-pipa e reservatórios móveis em até oito horas.",
@@ -55,6 +142,35 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T21:21:34.768Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "1c04766ff6066e6c84058cac",
+      "title": "Entenda por que a posse presidencial mudou de data",
+      "summary": "Mudança aprovada pelo Congresso em 2021 busca facilitar a participação de autoridades nacionais e estrangeiras nas cerimônias de posse presidencial.",
+      "repertoryTip": "Cite em textos sobre democracia, instituições republicanas, tradições da posse presidencial e o papel do Congresso na definição de datas institucionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Posse Presidencial",
+        "Democracia",
+        "Instituições Republicanas",
+        "Congresso Nacional"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332473-entenda-por-que-a-posse-presidencial-mudou-de-data",
+      "publishedAt": "2026-12-29T20:56:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T21:51:23.639Z",
+      "relevanceScore": 3
     },
     {
       "id": "8aafe0ae57635c8f3a1ce9b9",
@@ -339,6 +455,35 @@
       "publishedAt": "2026-12-29T19:57:00.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T20:21:39.719Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d1cedbf6b17bc70083236d46",
+      "title": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
+      "summary": "O Banco do Brasil confirmou a indicação do economista Rossano Maranhão para a presidência da instituição. Maranhão já ocupou o cargo no primeiro mandato de Lula, em 2004, e sucederá Tarciana Medeiros a partir de 5 de janeiro de 2027.",
+      "repertoryTip": "Use para abordar empresas estatais, gestão pública, transição de governos e o papel do Banco do Brasil na economia nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Banco do Brasil",
+        "Estatais",
+        "Transição de Governo",
+        "Economia"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+      "publishedAt": "2026-12-29T19:56:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T21:51:23.639Z",
       "relevanceScore": 4
     },
     {
@@ -34859,6 +35004,15 @@
   ],
   "syncRuns": [
     {
+      "id": 808,
+      "checkedAt": "2026-12-29T21:51:08.259Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 807,
       "checkedAt": "2026-12-29T21:21:12.359Z",
       "sourcesChecked": 33,
@@ -35028,16 +35182,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 788,
-      "checkedAt": "2026-12-29T11:51:14.663Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T21:21:12.359Z"
+  "updatedAt": "2026-12-29T21:51:08.259Z"
 }
