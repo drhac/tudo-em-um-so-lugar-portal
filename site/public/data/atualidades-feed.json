@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "5c234d7333fcdcfc12601c6c",
+      "title": "EUA acusam Cuba de desenvolver drones e mísseis secretos, diz G1",
+      "summary": "O governo dos Estados Unidos, sob Donald Trump, afirmou que Cuba desenvolveu e adquiriu secretamente drones aéreos, mísseis e sistemas de ataque subaquático não tripulados, constituindo ameaça direta à segurança nacional dos EUA. Após meses de tensões entre Washington e Havana, os EUA bombardearam instalações militares cubanas.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica contemporânea e disputa de influência no Caribe, abordando soberania nacional e conflitos internacionais na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Defesa"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/28/o-que-dizem-especialistas-sobre-a-suposta-ameaca-de-drones-de-cuba-aos-eua-e-qual-e-a-capacidade-militar-da-ilha.ghtml",
+      "publishedAt": "2026-12-29T01:28:15.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T01:36:23.057Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3cb3f3d16a36915dd3a5f7c9",
       "title": "Fernando Morais aposta que Trump não deve achar nome em Cuba para negociar",
       "summary": "O jornalista e escritor Fernando Morais, autor de obras sobre Cuba, afirma que o Congresso americano deverá barrar uma eventual escalada do conflito. Ele acredita que Cuba não é a Venezuela e que não haverá negociação fácil com os EUA.",
@@ -30773,6 +30801,15 @@
   ],
   "syncRuns": [
     {
+      "id": 768,
+      "checkedAt": "2026-12-29T01:36:11.255Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 12,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 767,
       "checkedAt": "2026-12-29T01:06:40.513Z",
       "sourcesChecked": 33,
@@ -30942,16 +30979,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 748,
-      "checkedAt": "2026-12-28T15:36:15.207Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T01:06:40.513Z"
+  "updatedAt": "2026-12-29T01:36:11.255Z"
 }
