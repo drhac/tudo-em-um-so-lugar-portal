@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "id": "04bd0bb5578aec1ae5577ff1",
+      "title": "Imprensa internacional classifica ataque dos EUA a Cuba como ilegal e irresponsável",
+      "summary": "O ataque dos Estados Unidos a instalações militares no porto de Havana foi amplamente criticado pela imprensa internacional. Jornais como The New York Times e The Guardian definiram a operação militar como ilegal.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e questionamento à legalidade de intervenções militares unilaterais em redações sobre soberania nacional e ordem internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Conflito EUA-Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/ilegal-e-irresponsavel-trump-fora-da-lei-imprensa-internacional-repercute-ataque-a-cuba.ghtml",
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T03:06:33.007Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "33b64b7c3a459fbd92fec307",
+      "title": "Conselho de Segurança da ONU convoca reunião de emergência sobre ataques dos EUA a Cuba",
+      "summary": "O Conselho de Segurança da ONU realizará reunião de emergência para discutir os ataques dos Estados Unidos contra Cuba. A sessão foi solicitada por Rússia e China após a ofensiva ordenada por Donald Trump.",
+      "repertoryTip": "Use para ilustrar o papel da ONU na mediação de conflitos internacionais e o impacto de ações unilaterais na estabilidade global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "ONU",
+        "Diplomacia Internacional",
+        "Conflito EUA-Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/conselho-de-seguranca-da-onu-tera-reuniao-de-emergencia-nesta-3a-para-discutir-ataques-dos-eua-a-cuba.ghtml",
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T03:06:33.007Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "0a69827da313022fa9caed54",
+      "title": "Ataque dos EUA a Cuba: ofensiva militar ordenada por Trump",
+      "summary": "Os Estados Unidos atacaram um estaleiro militar em Havana, na maior escalada de tensões entre os dois países em décadas. Trump afirmou que o objetivo foi destruir um suposto programa cubano de drones e mísseis.",
+      "repertoryTip": "Aplique em discussões sobre intervenções militares, soberania e desequilíbrio de potências no cenário geopolítico atual.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito EUA-Cuba",
+        "Intervenção Militar",
+        "Soberania Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/ataque-dos-eua-a-cuba-o-que-se-sabe-sobre-a-ofensiva-militar-ordenada-por-trump.ghtml",
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T03:06:33.007Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5c234d7333fcdcfc12601c6c",
       "title": "EUA acusam Cuba de desenvolver drones e mísseis secretos, diz G1",
       "summary": "O governo dos Estados Unidos, sob Donald Trump, afirmou que Cuba desenvolveu e adquiriu secretamente drones aéreos, mísseis e sistemas de ataque subaquático não tripulados, constituindo ameaça direta à segurança nacional dos EUA. Após meses de tensões entre Washington e Havana, os EUA bombardearam instalações militares cubanas.",
@@ -24644,6 +24725,30 @@
       "relevanceScore": 5
     },
     {
+      "id": "7f5fb6b25c129a1ddaf2e063",
+      "title": "UFPR lamenta falecimento do professor aposentado Cesar Cusatis",
+      "summary": "A Universidade Federal do Paraná manifesta pesar pelo falecimento do professor Cesar Cusatis, ex-docente do Departamento de Ciências da Computação.",
+      "repertoryTip": "Pode ser citado como exemplo de reconhecimento à trajetória acadêmica e à contribuição de docentes para o ensino superior público brasileiro.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Ensino Superior",
+        "UFPR",
+        "Docência Universitária"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UFPR Notícias",
+      "sourceDomain": "ufpr.br",
+      "sourceUrl": "https://ufpr.br/ufpr-lamenta-o-falecimento-do-professor-cesar-cusatis/",
+      "publishedAt": "2026-12-20T00:40:50.000Z",
+      "publishedDate": "2026-12-19",
+      "curatedAt": "2026-12-29T03:06:33.007Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "dbd9861645b229f2e4ef108d",
       "title": "Romênia acusa Rússia após ataques a navios no mar Negro",
       "summary": "Preocupação com as ações da Rússia contra países que apoiam a Ucrânia tem aumentado em toda a Europa, especialmente após acusações da Romênia, membro da Otan.",
@@ -30801,6 +30906,15 @@
   ],
   "syncRuns": [
     {
+      "id": 771,
+      "checkedAt": "2026-12-29T03:06:15.039Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 770,
       "checkedAt": "2026-12-29T02:36:20.425Z",
       "sourcesChecked": 33,
@@ -30970,16 +31084,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 751,
-      "checkedAt": "2026-12-28T17:06:08.666Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T02:36:20.425Z"
+  "updatedAt": "2026-12-29T03:06:15.039Z"
 }
