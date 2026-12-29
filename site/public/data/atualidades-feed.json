@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "d52f10d05f2c26be065d0615",
+      "title": "O que dizem especialistas sobre a suposta ameaça de drones de Cuba aos EUA",
+      "summary": "Estados Unidos afirmam ter destruído um programa de armamento ofensivo cubano, mas especialistas questionam o alcance da ameaça e destacam a deterioração das Forças Armadas da ilha. A reportagem analisa a capacidade militar de Cuba.",
+      "repertoryTip": "Aplique em discussões sobre desequilíbrio de potências, narrativa de segurança nacional e crítica à informação em relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Defesa Militar",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o",
+      "publishedAt": "2026-12-29T00:27:46.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T00:36:26.299Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4c5f9ea2bb09ebe40cce98e2",
+      "title": "Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades",
+      "summary": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram o bombardeio dos Estados Unidos a Cuba, ocorrido na última noite. As entidades afirmam que a ação viola o direito internacional e a Carta das Nações Unidas, proibindo o uso da força contra a integridade territorial de países.",
+      "repertoryTip": "Cite como exemplo de violação do direito internacional e impacto humanitário em conflitos geopolíticos contemporâneos, vinculando saúde pública e soberania nacional.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Direito Internacional",
+        "Saúde Pública",
+        "Conflito EUA-Cuba",
+        "Soeiranía Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ataque-dos-eua-agrava-danos-saude-publica-de-cuba-alertam-entidades",
+      "publishedAt": "2026-12-29T00:24:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T00:36:26.299Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "579456330df87d9c35a04153",
+      "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+      "summary": "O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança da ONU para que intervenham na busca pela paz e pelo multilateralismo. A declaração ocorre após os ataques dos Estados Unidos contra Cuba na manhã desta segunda-feira (28).",
+      "repertoryTip": "Use para ilustrar o papel do Brasil na diplomacia internacional e a importância do multilateralismo e da ONU na resolução de conflitos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Diplomacia Brasileira",
+        "Multilateralismo",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+      "publishedAt": "2026-12-29T00:23:00.000Z",
+      "publishedDate": "2026-12-28",
+      "curatedAt": "2026-12-29T00:36:26.299Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f1977de4392f01249c578f50",
       "title": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
       "summary": "O ministro Alexandre de Moraes, do STF, negou pedido do pastor Silas Malafaia para visitar o ex-presidente Jair Bolsonaro na prisão domiciliar. A decisão foi tomada por entender que o encontro teria “finalidade política”.",
@@ -5342,6 +5428,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "2f40815208cd7449e4c3486a",
+      "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
+      "summary": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda.",
+      "repertoryTip": "Trabalhe como exemplo de reforma tributária, formalização do trabalho e tributação sobre serviços no contexto da economia brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Trabalho Autônomo",
+        "Formalização",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
+      "publishedAt": "2026-12-27T18:24:00.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-29T00:36:26.299Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "484b0d64ce913f7e56ace98f",
       "title": "Trump anuncia que vai proibir envio de dinheiro dos EUA à Somália",
       "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou que pretende assinar ordem executiva para proibir o envio de dinheiro dos EUA para a Somália. Ele alegou, sem apresentar provas, que valores enviados por imigrantes somalis frequentemente acabam sendo usados indevidamente.",
@@ -6328,6 +6443,35 @@
       "publishedAt": "2026-12-27T11:00:07.000Z",
       "publishedDate": "2026-12-27",
       "curatedAt": "2026-12-27T13:06:33.823Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2461d66f99c7227499d9b292",
+      "title": "'Me aposentei': profissionais que abandonaram carreiras para produzir conteúdo erótico",
+      "summary": "Profissionais de diferentes áreas, incluindo uma veterinária especializada, abandonaram carreiras consolidadas para produzir conteúdo erótico. A reportagem abrange motivações, escala de trabalho exaustiva e transição de carreira na economia digital.",
+      "repertoryTip": "Use para debater novas formas de trabalho, precarização, valorização do trabalho e transformações do mercado de trabalho na era digital.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Novo Mundo do Trabalho",
+        "Economia Digital",
+        "Precarização",
+        "Reorientação Profissional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/27/profissionais-carreiras-conteudo-erotico.ghtml",
+      "publishedAt": "2026-12-27T10:56:52.000Z",
+      "publishedDate": "2026-12-27",
+      "curatedAt": "2026-12-29T00:36:26.299Z",
       "relevanceScore": 4
     },
     {
@@ -30516,6 +30660,15 @@
   ],
   "syncRuns": [
     {
+      "id": 766,
+      "checkedAt": "2026-12-29T00:36:07.824Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 765,
       "checkedAt": "2026-12-29T00:06:06.850Z",
       "sourcesChecked": 33,
@@ -30685,16 +30838,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 746,
-      "checkedAt": "2026-12-28T14:36:08.621Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T00:06:06.850Z"
+  "updatedAt": "2026-12-29T00:36:07.824Z"
 }
