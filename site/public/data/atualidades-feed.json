@@ -1,6 +1,58 @@
 {
   "items": [
     {
+      "id": "543f43fdd6ca0e5954f5f2a3",
+      "title": "Lula liga para presidente de Cuba para tratar de ataque militar dos EUA",
+      "summary": "O presidente Luiz Inácio Lula da Silva telefonou para o presidente de Cuba, Miguel Díaz-Canel, para expressar solidariedade ao povo cubano pelo ataque recente dos Estados Unidos.",
+      "repertoryTip": "Cite como exemplo de diplomacia brasileira e relações internacionais no contexto geopolítico atual, abordando soberania nacional e conflitos globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Geopolítica",
+        "América Latina"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml",
+      "publishedAt": "2026-12-29T23:42:49.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T23:51:28.874Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b2bea9d8d17174d6de88bff7",
+      "title": "Dois caças F-16 colidem em aeroporto nos EUA e pegam fogo",
+      "summary": "Dois caças F-16 da Força Aérea dos Estados Unidos colidiram no Aeroporto Internacional de Tucson, Arizona, pegando fogo após o acidente, mas os pilotos escaparam ilesos.",
+      "repertoryTip": "Aborde como exemplo de tecnologia militar, segurança aérea e gastos públicos em defesa nas discussões de geopolítica e economia.",
+      "axis": "geografico",
+      "secondaryAxes": [],
+      "topics": [
+        "Tecnologia Militar",
+        "Estados Unidos",
+        "Segurança Aérea"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/dois-cacas-f-16-colidem-em-aeroporto-nos-eua-e-pegam-fogo.ghtml",
+      "publishedAt": "2026-12-29T23:40:55.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T23:51:28.874Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "bc2edfd31101826f5a2ea0aa",
       "title": "TCE-SP suspende editais de limpeza e desassoreamento do Rio Tietê",
       "summary": "O Tribunal de Contas do Estado de São Paulo suspendeu três editais da SP Águas para obras de limpeza, desobstrução e desassoreamento do Rio Tietê. A decisão foi publicada no Diário Oficial do TCESP pelo conselheiro Maxwell Borges de Moura Vieira.",
@@ -1234,6 +1286,33 @@
       "publishedAt": "2026-12-29T18:08:02.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T18:21:34.520Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0610ba4f80a469cba5a0d326",
+      "title": "Esplanada dos Ministérios ficará fechada até 6 de janeiro",
+      "summary": "O governo do Distrito Federal determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até 6 de janeiro de 2027, para reforçar a segurança durante o Réveillon e a preparação para a posse presidencial.",
+      "repertoryTip": "Use para discutir segurança pública, gestão de crises e a importância de espaços simbólicos do poder público na democracia brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Democracia",
+        "Brasília"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro",
+      "publishedAt": "2026-12-29T18:02:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T23:51:28.874Z",
       "relevanceScore": 4
     },
     {
@@ -35373,6 +35452,15 @@
   ],
   "syncRuns": [
     {
+      "id": 812,
+      "checkedAt": "2026-12-29T23:51:17.055Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 811,
       "checkedAt": "2026-12-29T23:21:08.272Z",
       "sourcesChecked": 33,
@@ -35542,16 +35630,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 792,
-      "checkedAt": "2026-12-29T13:51:06.574Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T23:21:08.272Z"
+  "updatedAt": "2026-12-29T23:51:17.055Z"
 }
