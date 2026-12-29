@@ -1,6 +1,117 @@
 {
   "items": [
     {
+      "id": "cd05de4dd303ace613a44481",
+      "title": "Senado aprova projetos que ampliam proteção às mulheres contra violência de gênero",
+      "summary": "O Senado aprovou projetos relevantes para o combate à violência de gênero em 2026, ano do Pacto Nacional Brasil contra o Feminicídio. Destaques incluem a inclusão da violência vicária entre as formas de violência contra a mulher (Lei 15.384/2026) e a tipificação de crimes motivados por misoginia.",
+      "repertoryTip": "Use como repertório sobre direitos humanos, igualdade de gênero e políticas públicas de enfrentamento à violência contra a mulher em redações de ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência contra a Mulher",
+        "Direitos Humanos",
+        "Legislação",
+        "Feminicídio"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/projetos-aprovados-pelo-senado-ampliam-protecao-as-mulheres",
+      "publishedAt": "2026-12-29T12:31:26.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:51:37.862Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "efde74cc83c1d18180e90db1",
+      "title": "Governadores tomam posse em nova data em 2027; quatro são senadores",
+      "summary": "Pela primeira vez, governadores e vice-governadores dos 26 estados e do Distrito Federal tomarão posse em 6 de janeiro, cinco dias depois da data tradicional. Entre os eleitos estão quatro senadores. A mudança foi estabelecida pela Emenda Constitucional 111.",
+      "repertoryTip": "Utilize como exemplo de mudança constitucional e calendário político institucional em redações sobre democracia, federalismo e gestão pública.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Emenda Constitucional",
+        "Federalismo",
+        "Posse de Governadores",
+        "Instituições Políticas"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/governadores-tomam-posse-em-nova-data-em-2027-quatro-sao-senadores",
+      "publishedAt": "2026-12-29T12:28:31.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:51:37.862Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "133eabf75bbe73265600e73f",
+      "title": "Posse presidencial em 5 de janeiro concretiza mudança aprovada em 2021",
+      "summary": "O presidente Luiz Inácio Lula da Silva tomará posse em 5 de janeiro, ao lado do vice-presidente Geraldo Alckmin. Até 2023, a posse ocorria em 1º de janeiro. As novas datas foram estabelecidas pela Emenda Constitucional 111, aprovada pelo Congresso Nacional em 2021.",
+      "repertoryTip": "Cite como marco de reforma institucional e continuidade democrática em redações sobre Estado Democrático de Direito e transição de poder.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Posse Presidencial",
+        "Emenda Constitucional 111",
+        "Democracia",
+        "Instituições"
+      ],
+      "subjects": [
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/posse-presidencial-em-5-de-janeiro-concretiza-mudanca-aprovada-em-2021",
+      "publishedAt": "2026-12-29T12:27:52.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:51:37.862Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "def20c60b178da5b940fc594",
+      "title": "Brasil, Canadá e México defendem soberania cubana após ataques dos EUA",
+      "summary": "Os governos do Brasil, Canadá e México expressaram profunda preocupação com a situação em Cuba após ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana. Os ministérios das Relações Exteriores dos três países reafirmaram a importância do cumprimento das obrigações previstas na Carta das Nações Unidas.",
+      "repertoryTip": "Cite como exemplo de diplomacia multilateral e defesa da soberania nacional em redações sobre geopolítica, relações internacionais e respeito ao direito internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Soberania Nacional",
+        "Cuba",
+        "Direito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
+      "publishedAt": "2026-12-29T12:19:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:51:37.862Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "700ac53f6c5e37ab79d299ed",
       "title": "Imagens de satélite mostram estragos de ataque dos EUA em Cuba",
       "summary": "Imagens de satélite divulgadas nesta terça-feira (29) mostram danos causados por ataque aéreo dos Estados Unidos ao porto de Havana, em Cuba, ocorrido na segunda-feira (28). Militares inspecionam estaleiro atingido.",
@@ -53,6 +164,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T12:21:33.428Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "ac6281b735287f41d3e87194",
+      "title": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série histórica",
+      "summary": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica iniciada em 2012, segundo a PNAD Contínua do IBGE. O resultado representa queda de 0,3 ponto percentual em relação ao trimestre encerrado em agosto, quando a taxa era de 5,3%.",
+      "repertoryTip": "Apresente como dado concreto de indicadores socioeconômicos e mercado de trabalho em redações sobre economia, desigualdade e desenvolvimento nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desemprego",
+        "IBGE",
+        "Mercado de Trabalho",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+      "publishedAt": "2026-12-29T12:00:23.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:51:37.862Z",
+      "relevanceScore": 5
     },
     {
       "id": "b2adb2f288f5ba7aac19f212",
@@ -31960,6 +32099,15 @@
   ],
   "syncRuns": [
     {
+      "id": 790,
+      "checkedAt": "2026-12-29T12:51:05.705Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 789,
       "checkedAt": "2026-12-29T12:21:11.198Z",
       "sourcesChecked": 33,
@@ -32129,16 +32277,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 770,
-      "checkedAt": "2026-12-29T02:36:20.425Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 11,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T12:21:11.198Z"
+  "updatedAt": "2026-12-29T12:51:05.705Z"
 }
