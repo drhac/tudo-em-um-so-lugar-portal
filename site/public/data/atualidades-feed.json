@@ -1,6 +1,142 @@
 {
   "items": [
     {
+      "id": "700ac53f6c5e37ab79d299ed",
+      "title": "Imagens de satélite mostram estragos de ataque dos EUA em Cuba",
+      "summary": "Imagens de satélite divulgadas nesta terça-feira (29) mostram danos causados por ataque aéreo dos Estados Unidos ao porto de Havana, em Cuba, ocorrido na segunda-feira (28). Militares inspecionam estaleiro atingido.",
+      "repertoryTip": "Repertório de geopolítica sobre tensões internacionais, soberania nacional e papel de organismos multilaterais como a ONU.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/imagens-satelite-estragos-ataque-eua-cuba.ghtml",
+      "publishedAt": "2026-12-29T12:16:39.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:21:33.428Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "870682efd7d73d13c94485b8",
+      "title": "Líder opositor é detido em Cuba após ataques dos EUA, diz organização",
+      "summary": "O opositor cubano Manuel Cuesta foi detido em Havana pouco depois do ataque dos Estados Unidos contra instalações militares na ilha, segundo organização que ele preside. A detenção ocorre em meio à tensão entre os dois países.",
+      "repertoryTip": "Cite em redações sobre direitos humanos, liberdade política e crises diplomáticas entre nações.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Cuba",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/lider-opositor-detido-em-cuba-apos-ataques-dos-estados-unidos.ghtml",
+      "publishedAt": "2026-12-29T12:13:22.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:21:33.428Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b2adb2f288f5ba7aac19f212",
+      "title": "Desemprego no Brasil cai para 5,0%, menor taxa da série histórica do IBGE",
+      "summary": "A taxa de desocupação caiu para 5,0% no trimestre encerrado em novembro, a menor da série histórica iniciada em 2012. A população ocupada chegou a 103,8 milhões, também o maior patamar da série.",
+      "repertoryTip": "Cite como dado concreto de recuperação do mercado de trabalho brasileiro em redações sobre emprego, desigualdade social ou políticas públicas de geração de renda.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desemprego",
+        "Mercado de Trabalho",
+        "IBGE"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica.html",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:21:33.428Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "1a572fef9f4c7314fa4ec971",
+      "title": "Taxa de subutilização no Brasil atinge 12,7% no trimestre até novembro",
+      "summary": "A taxa de desocupação foi de 5,0% e a de subutilização de 12,7% no trimestre encerrado em novembro, segundo o IBGE. A queda de 0,3 ponto percentual na desocupação frente ao trimestre anterior consolida o menor patamar histórico.",
+      "repertoryTip": "Use para contrastar desemprego aberto e subutilização na discussão sobre informalidade e precarização do trabalho no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Subutilização",
+        "Desemprego",
+        "IBGE"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:21:33.428Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "211733c27eb2bc5f490ccc26",
+      "title": "Pesquisa FAPESP destaca Super El Niño, cannabis medicinal e IA na matemática",
+      "summary": "A revista Pesquisa FAPESP reuniu em suas capas do ano temas como Super El Niño, cannabis medicinal, fagoterapia e inteligência artificial aplicada à matemática. Os assuntos refletem destaques da ciência brasileira e internacional.",
+      "repertoryTip": "Use como repertório científico em redações sobre meio ambiente, saúde pública ou tecnologia e inovação na educação.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "educacao"
+      ],
+      "topics": [
+        "Ciência",
+        "Pesquisa",
+        "Inovação"
+      ],
+      "subjects": [
+        "Biologia",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/o-ano-pelas-capas-de-pesquisa-fapesp-3/",
+      "publishedAt": "2026-12-29T11:53:29.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T12:21:33.428Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "ca723bf048b44db0a7a24f30",
       "title": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
       "summary": "Presidente da Rússia afirma que o incidente não foi intencional e que havia ordenado abater o míssil. O líder finlandês diz que Putin pediu desculpas pelo ocorrido.",
@@ -31824,6 +31960,15 @@
   ],
   "syncRuns": [
     {
+      "id": 789,
+      "checkedAt": "2026-12-29T12:21:11.198Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 788,
       "checkedAt": "2026-12-29T11:51:14.663Z",
       "sourcesChecked": 33,
@@ -31993,16 +32138,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 769,
-      "checkedAt": "2026-12-29T02:06:16.770Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 11,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T11:51:14.663Z"
+  "updatedAt": "2026-12-29T12:21:11.198Z"
 }
