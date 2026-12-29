@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "8ccdb1fc775be702958bb185",
+      "title": "Jornais escolares e comunitários aproximam ciência da sociedade",
+      "summary": "Iniciativa estimula a divulgação científica por meio de jornais escolares e comunitários, aproximando a ciência da sociedade e formando novos divulgadores científicos.",
+      "repertoryTip": "Cite como exemplo de educação científica e popularização do conhecimento, mostrando como a comunicação científica fortalece a cultura científica na sociedade.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Divulgação Científica",
+        "Educação Escolar",
+        "Comunicação Social"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/jornais-escolares-e-comunitarios-aproximam-ciencia-da-sociedade-e-estimulam-novos-divulgadores",
+      "publishedAt": "2026-12-29T19:26:05.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:51:37.945Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "117f486244d7cfba8f7ea9b6",
+      "title": "CCJ aprova garantia de pagamento a profissionais de saúde em parcerias com Organizações Sociais",
+      "summary": "A Comissão de Constituição e Justiça aprovou projeto de lei que garante pagamento a profissionais de saúde em parcerias com Organizações Sociais. A proposta ainda será analisada pelo Senado Federal.",
+      "repertoryTip": "Use para discutir a valorização dos trabalhadores do SUS e a gestão de parcerias entre poder público e organizações sociais na saúde brasileira.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "SUS",
+        "Organizações Sociais"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332980-comissao-de-constituicao-e-justica-aprova-garantia-de-pagamento-a-profissionais-de-saude-em-parcerias-com-organizacoes-sociais",
+      "publishedAt": "2026-12-29T19:14:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:51:37.945Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "66b8234da5edc6a6135f6d01",
+      "title": "Banco do Brasil confirma indicação de Rossano Maranhão para presidência",
+      "summary": "O Banco do Brasil confirmou que recebeu do presidente Luiz Inácio Lula da Silva a indicação de Rossano Maranhão para presidir o banco. Ele já presidiu a instituição durante o primeiro mandato de Lula. A indicação será submetida à apreciação dos órgãos competentes.",
+      "repertoryTip": "Use para abordar a governança de empresas estatais, a relação entre governo e setor financeiro público e a influência política na economia nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia Brasileira",
+        "Bancos Estatais",
+        "Indicações Políticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+      "publishedAt": "2026-12-29T19:12:20.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:51:37.945Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a54046da9ee6f369a6f431b0",
       "title": "Alemanha quebra recorde de exportações de armas em 2026",
       "summary": "O governo alemão autorizou vendas de 20,71 bilhões de euros em armas, quase 55% a mais que o recorde anterior de 13,4 bilhões de euros em 2024.",
@@ -160,6 +240,33 @@
       "publishedAt": "2026-12-29T18:37:36.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T18:51:50.697Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b553ed15e9b321be3d07c98d",
+      "title": "Lula assume seu quarto mandato em 5 de janeiro com festa na Esplanada dos Ministérios",
+      "summary": "A posse presidencial está marcada para 5 de janeiro, com festa na Esplanada dos Ministérios. Foram confirmadas as presenças de 26 autoridades internacionais, incluindo chefes de Estado e de governo.",
+      "repertoryTip": "Cite como marco da continuidade democrática e da alternância no poder, além de exemplo de cerimônia institucional que reforça a estabilidade política do Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Posse Presidencial",
+        "Democracia",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332451-lula-assume-seu-quarto-mandato-em-5-de-janeiro-com-festa-na-esplanada-dos-ministerios",
+      "publishedAt": "2026-12-29T18:37:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:51:37.945Z",
       "relevanceScore": 4
     },
     {
@@ -544,6 +651,33 @@
       "publishedAt": "2026-12-29T17:23:31.000Z",
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T17:51:48.845Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f1d625fdc875f527d28c08ad",
+      "title": "Educação financeira passa a ser tema obrigatório nas escolas",
+      "summary": "Lei publicada no Diário Oficial da União torna a educação financeira parte obrigatória dos currículos do ensino fundamental e médio. A Base Nacional Comum Curricular já reconhecia a importância do tema, e a Lei 15.607/2026 o inclui na Lei de Diretrizes e Bases da Educação.",
+      "repertoryTip": "Cite como exemplo de política pública educacional que prepara jovens para o consumo consciente e a cidadania financeira, fortalecendo o argumento de que a escola deve formar cidadãos críticos e autônomos.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Financeira",
+        "Currículo Escolar",
+        "Lei de Diretrizes e Bases"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
+      "publishedAt": "2026-12-29T17:18:07.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:51:37.945Z",
       "relevanceScore": 5
     },
     {
@@ -1775,6 +1909,32 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T13:51:32.002Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "9c06e5a06f1e5e65a2166ecb",
+      "title": "Equipes buscam sobreviventes após desabamento de prédio na Alemanha",
+      "summary": "Equipes de resgate vasculhavam escombros em busca de seis pessoas desaparecidas, um dia após o desabamento de um prédio residencial de quatro andares em Leverkusen, oeste da Alemanha, provocado por uma explosão. Duas pessoas foram encontradas mortas.",
+      "repertoryTip": "Use para discutir segurança urbana, infraestrutura envelhecida e riscos de acidentes em centros urbanos, comparando com situações semelhantes no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Segurança Urbana",
+        "Infraestrutura",
+        "Desastres Urbanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/explosao-predio-alemanha.ghtml",
+      "publishedAt": "2026-12-29T13:02:16.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-29T19:51:37.945Z",
+      "relevanceScore": 3
     },
     {
       "id": "3790298ba1f7d922248c6cc3",
@@ -34187,6 +34347,15 @@
   ],
   "syncRuns": [
     {
+      "id": 804,
+      "checkedAt": "2026-12-29T19:51:15.233Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 803,
       "checkedAt": "2026-12-29T19:21:26.459Z",
       "sourcesChecked": 33,
@@ -34356,16 +34525,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 784,
-      "checkedAt": "2026-12-29T09:51:08.519Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 12,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T19:21:26.459Z"
+  "updatedAt": "2026-12-29T19:51:15.233Z"
 }
