@@ -1,6 +1,145 @@
 {
   "items": [
     {
+      "id": "871d59b0dcb5fd1d923ff423",
+      "title": "Ligue 180: orientações contra violência mais que dobram em dezembro",
+      "summary": "A Central de Atendimento à Mulher (Ligue 180) registrou o dobro de atendimentos relativos a pedidos de orientações sobre enfrentamento à violência contra as mulheres em dezembro de 2026, em comparação com o mesmo período de 2025. As chamadas passaram de 2.348, em 2025, para 4.739, em 2026.",
+      "repertoryTip": "Cite o aumento da demanda pelo Ligue 180 como evidência da persistência da violência de gênero e da importância de canais de denúncia e apoio em redações sobre direitos humanos e segurança pública.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Violência contra a mulher",
+        "Direitos humanos",
+        "Políticas públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ligue-180-orientacoes-contra-violencia-mais-que-dobram-em-dezembro",
+      "publishedAt": "2026-12-30T17:49:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "1413ef309468812de0bcf414",
+      "title": "Chefe da ONU pede que houthis libertem funcionários da ONU presos no Iêmen",
+      "summary": "O secretário-geral da ONU, António Guterres, pediu que os houthis libertem todos os funcionários da ONU detidos no Iêmen. O apelo foi feito às vésperas do fim de seu mandato, que se encerra nesta semana.",
+      "repertoryTip": "Cite o apelo da ONU sobre funcionários detidos no Iêmen para abordar conflitos armados, direito internacional humanitário e atuação de organismos multilaterais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito armado",
+        "ONU",
+        "Iêmen",
+        "Direito internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-insta-houthis-do-iemen-a-libertar-pessoal-da-onu-retido.ghtml",
+      "publishedAt": "2026-12-30T17:48:56.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "96b7199925a9be0a85c470bc",
+      "title": "EBC terá programação especial para cobertura da posse e de shows",
+      "summary": "A Empresa Brasil de Comunicação (EBC) prepara uma programação especial para a próxima terça-feira (5), quando acontece a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. A partir das 8h, a TV Brasil abre a cobertura ao vivo, acompanhando as solenidades oficiais até por volta das 14h30.",
+      "repertoryTip": "Use a cobertura da posse presidencial como exemplo de ritual democrático, transferência de poder e papel da comunicação pública na democracia brasileira.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Posse presidencial",
+        "Instituições",
+        "Comunicação pública"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows",
+      "publishedAt": "2026-12-30T17:26:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4c447154407ca4af5c652484",
+      "title": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
+      "summary": "Medida sugerida pela Câmara dos Deputados virou lei depois que os parlamentares derrubaram veto do governo. O SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas.",
+      "repertoryTip": "Cite a lei do cordão de girassóis como exemplo de política pública de inclusão e acessibilidade para pessoas com deficiências não visíveis no SUS.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Inclusão",
+        "Deficiência",
+        "SUS",
+        "Direitos humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333317-sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+      "publishedAt": "2026-12-30T16:56:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2c6e6b089237282068ac4201",
+      "title": "Lei que institui contrato de primeiro emprego já está em vigor",
+      "summary": "Nessas contratações, a alíquota do FGTS paga pelo empregador será reduzida e a contribuição à Seguridade Social passará de 20% para 10% do salário. A lei que institui o contrato de primeiro emprego já está em vigor.",
+      "repertoryTip": "Cite o contrato de primeiro emprego como política de incentivo à contratação de jovens e discussão sobre mercado de trabalho, precarização e proteção social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Emprego",
+        "Jovens",
+        "Direito trabalhista",
+        "Política pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333211-lei-que-institui-contrato-de-primeiro-emprego-ja-esta-em-vigor",
+      "publishedAt": "2026-12-30T16:54:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0b7cd68264310c376d2548bb",
       "title": "Inmet emite alerta vermelho de grande perigo para onda de calor em 13 estados e DF",
       "summary": "O Instituto Nacional de Meteorologia emitiu aviso vermelho para onda de calor nas regiões Centro-Oeste, Sudeste e Nordeste. O alerta vale até 2 de janeiro e abrange 1.964 municípios em 13 estados mais o Distrito Federal, com risco à saúde por temperaturas 5ºC acima da média por mais de cinco dias.",
@@ -28,6 +167,35 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T16:51:25.801Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "7f43ba31d554c40f90404bb5",
+      "title": "Sem luz e sem combustível, Cuba é mesmo uma ameaça aos Estados Unidos?",
+      "summary": "As sanções econômicas mais recentes inviabilizaram até o turismo e a chegada de combustíveis, levando ao colapso da economia, que deve encolher 11,5% em 2026, e da saúde pública. Direitos humanos de milhões de cubanos já estavam negados de forma unilateral pelos interesses dos EUA em Cuba.",
+      "repertoryTip": "Use a crise econômica e humanitária em Cuba sob sanções dos EUA para discutir geopolítica, soberania nacional e impactos de bloqueios econômicos na saúde pública.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Sanções econômicas",
+        "Cuba",
+        "Direitos humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/sem-luz-e-sem-combustivel-cuba-e-mesmo-uma-ameaca-aos-estados-unidos-299695",
+      "publishedAt": "2026-12-30T16:29:31.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 4
     },
     {
       "id": "fc5f16dd428256ce24eac239",
@@ -1075,6 +1243,35 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T10:21:33.535Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "77b204d2c2b3d7e9abda9e09",
+      "title": "OMS alerta para “ameaça invisível” da fumaça dentro de casa que mata milhões",
+      "summary": "Mais de 309 mil crianças menores de cinco anos morreram em 2021 por causa do ar poluído dentro de casa. A OMS alerta que mulheres e crianças pagam o preço mais alto com horas a recolher lenha e a respirar fumaça.",
+      "repertoryTip": "Use os dados da OMS sobre poluição do ar doméstico para abordar desigualdades socioambientais e impactos na saúde pública em redações sobre meio ambiente e desenvolvimento.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Poluição do ar",
+        "Saúde pública",
+        "Desigualdade social",
+        "OMS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855274",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 5
     },
     {
       "id": "a72ea75b93c32e70ed136753",
@@ -37739,6 +37936,15 @@
   ],
   "syncRuns": [
     {
+      "id": 849,
+      "checkedAt": "2026-12-30T18:21:09.742Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 18,
+      "itemsAdded": 7,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 848,
       "checkedAt": "2026-12-30T17:51:12.422Z",
       "sourcesChecked": 33,
@@ -37908,16 +38114,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 829,
-      "checkedAt": "2026-12-30T08:21:06.108Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 12,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T17:51:12.422Z"
+  "updatedAt": "2026-12-30T18:21:09.742Z"
 }
