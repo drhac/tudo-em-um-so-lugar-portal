@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "d080e9cb08cf77051fa8c9c6",
+      "title": "Copa Feminina de 2027 terá isenções de tributos federais",
+      "summary": "Já está em vigor a Lei 15.621, de 2026, que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. As isenções valem para Fifa, CBF, confederações filiadas e prestadores de serviços contratados para o evento.",
+      "repertoryTip": "Use para debater incentivos fiscais a megaeventos esportivos, equidade de gênero no esporte e o papel do Estado na promoção de direitos sociais e culturais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Copa do Mundo Feminina",
+        "Incentivos Fiscais",
+        "Equidade de Gênero",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
+      "publishedAt": "2026-12-30T20:08:20.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T20:21:29.057Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "193714b1281aac8cded2e23a",
+      "title": "Moraes mantém penas de aliados de Bolsonaro por trama golpista",
+      "summary": "O ministro Alexandre de Moraes, do STF, decidiu manter a condenação de aliados do ex-presidente Jair Bolsonaro envolvidos na trama golpista dos atos de 8 de janeiro. A decisão negou a aplicação da Lei da Dosimetria aos condenados que pertenciam ao núcleo crucial da organização criminosa.",
+      "repertoryTip": "Cite como exemplo de fortalecimento das instituições democráticas e do Estado de Direito frente a tentativas de ruptura institucional, útil para argumentar sobre a importância do Judiciário na preservação da democracia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "STF",
+        "Atos de 8 de janeiro",
+        "Estado de Direito"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista",
+      "publishedAt": "2026-12-30T19:52:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T20:21:29.057Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "bc5d0def1b1843eeb9084ff1",
+      "title": "Dívida pública federal sobe 1,82% em novembro e vai a R$ 9,67 tri",
+      "summary": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal em 1,82% em novembro, para R$ 9,67 trilhões, segundo o Tesouro Nacional. O valor representa um acréscimo de R$ 173,20 bilhões em relação a outubro, com alta de 12,03% desde o início do ano.",
+      "repertoryTip": "Use como dado econômico concreto para discutir gestão fiscal, sustentabilidade da dívida pública e impacto dos juros sobre as contas do governo em redações de economia e geografia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Dívida Pública",
+        "Economia Brasileira",
+        "Tesouro Nacional",
+        "Juros"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
+      "publishedAt": "2026-12-30T19:51:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T20:21:29.057Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5395ef8c832c7b4470282847",
       "title": "Orçamento de 2027 limita espaço para prioridades do novo governo",
       "summary": "Gastos obrigatórios ocupam mais de 90% do limite de despesas federais, restringindo investimentos e a meta fiscal para o próximo ano. A informação aponta para restrições orçamentárias estruturais.",
@@ -390,6 +474,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "443f99be3f4458e48487a662",
+      "title": "Lei prorroga até 2030 incentivo à inovação pelo BNDES",
+      "summary": "Norma surgida de projeto aprovado pela Câmara e pelo Senado prorroga até 2030 os incentivos à inovação pelo BNDES. A lei busca estimular o desenvolvimento tecnológico e a inovação nas empresas brasileiras.",
+      "repertoryTip": "Apresente como política pública de fomento à ciência, tecnologia e inovação, conectando desenvolvimento econômico com competitividade nacional e redução da dependência tecnológica externa.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Inovação",
+        "BNDES",
+        "Ciência e Tecnologia",
+        "Desenvolvimento Econômico"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333336-lei-prorroga-ate-2030-incentivo-a-inovacao-pelo-bndes",
+      "publishedAt": "2026-12-30T18:18:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T20:21:29.057Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "61a5764bb2aa82300d852e62",
       "title": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
       "summary": "700 militares são libertados em troca de prisioneiros, enquanto bombardeios deixam mortos e provocam apagões. Uma nova trégua de 48 horas está prevista para o Ano-Novo.",
@@ -416,6 +528,34 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T18:51:52.643Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "fe2d23b54ccd16f754a8b2dd",
+      "title": "Novos parâmetros de segurança para motoristas profissionais entram em vigor",
+      "summary": "O presidente Lula sancionou sem vetos a lei que estabelece novos parâmetros de segurança e saúde para motoristas profissionais. As especificações dos fabricantes, homologadas pela autoridade competente, serão adotadas como referência para características construtivas e técnicas dos veículos.",
+      "repertoryTip": "Cite como exemplo de regulação do trabalho e proteção à saúde do trabalhador, relevante para discussões sobre direitos trabalhistas e segurança no trânsito.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Segurança no Trabalho",
+        "Motoristas Profissionais",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
+      "publishedAt": "2026-12-30T17:59:32.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T20:21:29.057Z",
+      "relevanceScore": 3
     },
     {
       "id": "871d59b0dcb5fd1d923ff423",
@@ -38408,6 +38548,15 @@
   ],
   "syncRuns": [
     {
+      "id": 853,
+      "checkedAt": "2026-12-30T20:21:11.254Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 852,
       "checkedAt": "2026-12-30T19:51:09.819Z",
       "sourcesChecked": 33,
@@ -38577,16 +38726,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 833,
-      "checkedAt": "2026-12-30T10:21:16.460Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T19:51:09.819Z"
+  "updatedAt": "2026-12-30T20:21:11.254Z"
 }
