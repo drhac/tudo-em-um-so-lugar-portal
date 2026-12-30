@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "5395ef8c832c7b4470282847",
+      "title": "Orçamento de 2027 limita espaço para prioridades do novo governo",
+      "summary": "Gastos obrigatórios ocupam mais de 90% do limite de despesas federais, restringindo investimentos e a meta fiscal para o próximo ano. A informação aponta para restrições orçamentárias estruturais.",
+      "repertoryTip": "Cite para argumentar sobre gestão fiscal pública, tensionamento entre gastos obrigatórios e investimentos, e desafios da governança orçamentária no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Orçamento Público",
+        "Gastos Obrigatórios",
+        "Política Fiscal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332327-orcamento-de-2027-limita-espaco-para-prioridades-do-novo-governo",
+      "publishedAt": "2026-12-30T19:27:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:51:32.719Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "da3cc1637a146b68a0050872",
+      "title": "Surto de cólera deixa nove mortos e mais de 760 infectados em Moçambique",
+      "summary": "Autoridades de saúde de Moçambique registraram nove mortes e 766 casos de cólera na província de Nampula entre 20 de novembro e 28 de dezembro. Os óbitos ocorreram no norte do país, segundo boletim sanitário oficial.",
+      "repertoryTip": "Cite como exemplo de crise de saúde pública global, desigualdade no acesso ao saneamento e vulnerabilidade de países em desenvolvimento a doenças infecciosas.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Epidemias",
+        "Saneamento",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/saude/noticia/2026/12/30/surto-de-colera-deixa-nove-mortos-e-mais-de-760-infectados-em-mocambique.ghtml",
+      "publishedAt": "2026-12-30T19:26:57.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:51:32.719Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5c7049611cc30f693b74b099",
+      "title": "Lei cria Alerta Pri para divulgar desaparecimento de crianças, idosos e PcDs por celular",
+      "summary": "A Lei 15.619/2026 institui o Alerta Pri, que exige aviso público imediato e gratuito em celulares de usuários na região do desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência. Operadoras de telefonia deverão enviar o alerta e o governo firmará convênios com provedores.",
+      "repertoryTip": "Cite como exemplo de política pública de proteção a grupos vulneráveis e uso de tecnologia móvel para cidadania e segurança pública na Redação ENEM e vestibulares.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Tecnologia",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
+      "publishedAt": "2026-12-30T19:20:20.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:51:32.719Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "664071ce8301f08f8fd696f6",
       "title": "STF mantém pena de Bolsonaro e nega redução pela Lei da Dosimetria",
       "summary": "O ministro Alexandre de Moraes, do STF, negou pedido da defesa do ex-presidente Jair Bolsonaro para reduzir a condenação de 27 anos e três meses de prisão no processo da trama golpista com base na Lei da Dosimetria.",
@@ -82,6 +166,34 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T18:51:52.643Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "6b0e2b0620df3c2e4f0e0218",
+      "title": "STF mantém pena de Bolsonaro apesar da Lei da Dosimetria",
+      "summary": "O ministro do STF rejeitou pedido da defesa para reduzir a condenação de 27 anos e três meses, considerando que os crimes foram cometidos em contextos distintos. A decisão mantém a pena aplicada anteriormente.",
+      "repertoryTip": "Use para debater Estado Democrático de Direito, separação dos Poderes e jurisprudência sobre condenações criminais de figuras políticas na Redação e provas de História/Geografia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Judiciário",
+        "Direito Penal"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Sociologia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/moraes-mant%C3%A9m-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-30T18:32:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:51:32.719Z",
+      "relevanceScore": 5
     },
     {
       "id": "bdc016f6d650d21f0ccafad7",
@@ -193,6 +305,34 @@
       "publishedAt": "2026-12-30T18:22:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T18:51:52.643Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "cd867a8aef470a354408c96d",
+      "title": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
+      "summary": "O Congresso derrubou veto presidencial e promulgou lei que prorroga a isenção de taxa de navegação de carga nas regiões Norte e Nordeste. A medida busca baratear o escoamento de produção nessas regiões.",
+      "repertoryTip": "Use como exemplo de política de desenvolvimento regional, incentivo ao escoamento da produção e redução de desigualdades regionais no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Desenvolvimento Regional",
+        "Transporte Fluvial",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+      "publishedAt": "2026-12-30T18:19:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:51:32.719Z",
       "relevanceScore": 4
     },
     {
@@ -413,6 +553,34 @@
       "publishedAt": "2026-12-30T16:56:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c14416981aa44e6bbe9d6dff",
+      "title": "Falta de energia no Rio prejudica comércio e coloca estoques em risco",
+      "summary": "A Fecomércio RJ afirma que quedas de energia em vários bairros comprometem o funcionamento de estabelecimentos, causam prejuízos financeiros e colocam mercadorias e estoques em risco, especialmente em período importante para o comércio.",
+      "repertoryTip": "Use para discutir infraestrutura urbana, vulnerabilidade do setor de serviços e impactos econômicos de falhas de serviços essenciais nas grandes cidades.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Infraestrutura Urbana",
+        "Energia Elétrica",
+        "Comércio"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fecomercio-espera-solucao-para-falta-de-energia-no-rio",
+      "publishedAt": "2026-12-30T16:55:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:51:32.719Z",
       "relevanceScore": 4
     },
     {
@@ -38240,6 +38408,15 @@
   ],
   "syncRuns": [
     {
+      "id": 852,
+      "checkedAt": "2026-12-30T19:51:09.819Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 851,
       "checkedAt": "2026-12-30T19:21:15.620Z",
       "sourcesChecked": 33,
@@ -38409,16 +38586,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 832,
-      "checkedAt": "2026-12-30T09:51:05.606Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 12,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T19:21:15.620Z"
+  "updatedAt": "2026-12-30T19:51:09.819Z"
 }
