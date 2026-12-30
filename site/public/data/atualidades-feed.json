@@ -1,6 +1,120 @@
 {
   "items": [
     {
+      "id": "d9b79c8fb9c6ca14480a9770",
+      "title": "PF prepara esquema de segurança para posse presidencial",
+      "summary": "A Polícia Federal prepara esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva em seu quarto mandato, prevista para 5 de janeiro em Brasília. Agentes federais atuarão para garantir a segurança de autoridades nacionais e internacionais.",
+      "repertoryTip": "Use para discutir segurança institucional, transição de poder e democracia, conectando com temas de cidadania e Estado Democrático de Direito na Redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Posse Presidencial",
+        "Polícia Federal",
+        "Segurança Pública",
+        "Democracia"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula",
+      "publishedAt": "2026-12-30T23:44:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T23:51:49.199Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "6eed90042fa7ab30b2dd0230",
+      "title": "Escolhas de Lula para ministérios posicionam peças para sucessão em 2030",
+      "summary": "Matéria analisa como as nomeações de Camilo Santana e outros nomes para ministérios podem estar testando potenciais sucessores de Lula para 2030, além de organizar a base para seu último governo.",
+      "repertoryTip": "Utilize para abordar renovação política, sucessão presidencial e estratégias de poder no contexto da democracia brasileira contemporânea.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Sucessão Presidencial",
+        "Ministérios",
+        "Política Brasileira",
+        "Democracia"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo",
+      "publishedAt": "2026-12-30T23:26:42.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T23:51:49.199Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8f3d04bcd141423107aa5069",
+      "title": "Lei sancionada cria cota nacional de produções brasileiras em plataformas de streaming",
+      "summary": "O presidente Lula sancionou lei que regulamenta serviços de vídeo sob demanda no Brasil. As plataformas deverão reservar, gradualmente, pelo menos 10% do catálogo para produções brasileiras e pagar contribuição anual de até 3% sobre o faturamento no país.",
+      "repertoryTip": "Cite como exemplo de política pública de fomento à cultura nacional e proteção da indústria audiovisual brasileira frente à globalização, útil para argumentar sobre identidade cultural e soberania na Redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Política Cultural",
+        "Streaming",
+        "Produção Brasileira",
+        "Legislação"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Artes"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings",
+      "publishedAt": "2026-12-30T23:19:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T23:51:49.199Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "2e977bda8bea0a6a410d58ba",
+      "title": "STF nega redução de pena de Bolsonaro sob nova lei da dosimetria",
+      "summary": "Ministro Alexandre de Moraes negou redução da pena de Jair Bolsonaro, alegando que ele seria líder de organização criminosa. A defesa anunciou recurso e o caso pode ser julgado pela Primeira Turma do STF.",
+      "repertoryTip": "Cite para discutir Estado Democrático de Direito, separação dos Poderes e responsabilização de autoridades, temas recorrentes em Redação e questões de História/Sociologia.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "STF",
+        "Jair Bolsonaro",
+        "Direito Penal",
+        "Democracia"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo",
+      "publishedAt": "2026-12-30T22:07:56.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T23:51:49.199Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d080e9cb08cf77051fa8c9c6",
       "title": "Copa Feminina de 2027 terá isenções de tributos federais",
       "summary": "Já está em vigor a Lei 15.621, de 2026, que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. As isenções valem para Fifa, CBF, confederações filiadas e prestadores de serviços contratados para o evento.",
@@ -1207,6 +1321,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "6bf816ab9ea9bc8e9d0ff887",
+      "title": "Fiocruz estabelece parceria para nova política farmacêutica da Guiné-Bissau",
+      "summary": "A Fiocruz firmou parceria para apoiar a construção de uma nova política farmacêutica na Guiné-Bissau. A iniciativa envolve cooperação técnica em saúde pública e acesso a medicamentos no país africano.",
+      "repertoryTip": "Apresente como exemplo de cooperação Sul-Sul e diplomacia científica brasileira, relevante para discutir saúde global e protagonismo de instituições públicas de pesquisa.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Fiocruz",
+        "Política Farmacêutica",
+        "Guiné-Bissau",
+        "Cooperação Internacional"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmaceutica-da-guine-bissau",
+      "publishedAt": "2026-12-30T14:29:42.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T23:51:49.199Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0fe881ea22d7f28a6d4161a7",
       "title": "CCJ do Senado analisa quase 300 matérias e aprova PECs em 2026",
       "summary": "A Comissão de Constituição, Justiça e Cidadania do Senado analisou mais de 280 matérias em 23 reuniões. Destaques incluem a aprovação das PECs da Segurança Pública e do fim da jornada 6x1, além da rejeição da PEC da Blindagem.",
@@ -1883,6 +2026,35 @@
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "6836a6103c8d73ef548324e9",
+      "title": "ONU aponta melhorias na segurança no Haiti, mas paz ainda não está garantida",
+      "summary": "Vice-secretária-geral da ONU, Amina Mohammed, visitou o Haiti e relatou esperança em mulheres e jovens. Violência, deslocamento de pessoas e preparação de eleições continuam como desafios urgentes no país caribenho.",
+      "repertoryTip": "Use para discutir intervenções internacionais, direitos humanos e desafios da construção da paz em países em crise, especialmente no contexto latino-americano e caribenho.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Haiti",
+        "ONU",
+        "Segurança Pública",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855278",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T23:51:49.199Z",
       "relevanceScore": 5
     },
     {
@@ -38548,6 +38720,15 @@
   ],
   "syncRuns": [
     {
+      "id": 860,
+      "checkedAt": "2026-12-30T23:51:33.256Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 859,
       "checkedAt": "2026-12-30T23:21:14.779Z",
       "sourcesChecked": 33,
@@ -38717,16 +38898,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 840,
-      "checkedAt": "2026-12-30T13:51:15.983Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T23:21:14.779Z"
+  "updatedAt": "2026-12-30T23:51:33.256Z"
 }
