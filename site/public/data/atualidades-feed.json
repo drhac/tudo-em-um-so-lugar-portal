@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "74d8eb488d37d769cbf3ef97",
+      "title": "Ataque dos EUA a Cuba é precedido por apostas em plataforma de previsão",
+      "summary": "Imagens de satélite mostram danos após bombardeio dos EUA à região portuária de Havana. Empresa BetInt identificou 61 contas recém-criadas na Polymarket que apostaram no ataque horas antes da ação militar.",
+      "repertoryTip": "Cite como exemplo de geopolítica contemporânea, uso de plataformas digitais para inteligência e tensões internacionais envolvendo Cuba e os Estados Unidos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Plataformas Digitais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-60-contas-recem-criadas-em-plataforma-apostaram-em-ataque-dos-eua-a-cuba-horas-antes-de-acao-militar-diz-empresa.ghtml",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T06:21:31.705Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "bb23934f058ad8ab953c39cb",
+      "title": "Novas regras para o MEI entram em vigor em 2027",
+      "summary": "A partir de 1º de janeiro de 2027, aumentam o limite anual de faturamento dos microempreendedores individuais, permitem contratação de mais funcionários em algumas atividades e preveem perdão de dívidas com o governo federal.",
+      "repertoryTip": "Use para discutir formalização do trabalho, empreendedorismo, políticas de incentivo a pequenos negócios e inclusão produtiva no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "MEI",
+        "Economia",
+        "Trabalho",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T06:21:31.705Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d0699a3a9f6b8a6bb7eea4d6",
       "title": "Kim Jong Un critica ataque dos EUA contra Cuba e mantém 'bons sentimentos' por Trump",
       "summary": "O líder norte-coreano Kim Jong Un classificou o ataque militar dos EUA a Cuba como uma 'violação agressiva', mas afirmou manter 'bons sentimentos' em relação ao presidente dos EUA, Donald Trump, segundo a mídia estatal norte-coreana.",
@@ -14265,6 +14323,35 @@
       "publishedDate": "2026-12-25",
       "curatedAt": "2026-12-25T12:36:20.781Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "94f9edb39c76154b62e38ced",
+      "title": "Hospital Universitário de Maringá implanta novo sistema de gestão",
+      "summary": "O HUM inicia implantação do sistema Tasy, integrando ações de transformação digital do hospital com previsão de modernização administrativa e da assistência à saúde.",
+      "repertoryTip": "Apresente como exemplo de digitalização do SUS, gestão hospitalar pública e uso de tecnologia para melhorar o atendimento à população.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "SUS",
+        "Transformação Digital",
+        "Saúde Pública",
+        "Gestão Hospitalar"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/hum-lanca-projeto-de-implantacao-do-novo-sistema-de-gestao-hospitalar",
+      "publishedAt": "2026-12-25T11:00:10.000Z",
+      "publishedDate": "2026-12-25",
+      "curatedAt": "2026-12-30T06:21:31.705Z",
+      "relevanceScore": 4
     },
     {
       "id": "1afa4fe43f08c25f0589e978",
@@ -35676,6 +35763,15 @@
   ],
   "syncRuns": [
     {
+      "id": 825,
+      "checkedAt": "2026-12-30T06:21:18.416Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 12,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 824,
       "checkedAt": "2026-12-30T05:51:07.254Z",
       "sourcesChecked": 32,
@@ -35845,16 +35941,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 805,
-      "checkedAt": "2026-12-29T20:21:13.870Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T05:51:07.254Z"
+  "updatedAt": "2026-12-30T06:21:18.416Z"
 }
