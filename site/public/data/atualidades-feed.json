@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "02a9443e3a5e8859c717f25b",
+      "title": "Trump sugere que Irã forneceu armas a Cuba após críticas por ataque",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que o secretário de Estado Marco Rubio mantém conversas com representantes de Cuba, mas alertou que a paciência de Washington é limitada, após críticas por ataque à ilha.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas contemporâneas e disputas de influência entre potências globais em redações sobre relações internacionais ou soberania nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Estados Unidos",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwz003vmd22jo",
+      "publishedAt": "2026-12-30T09:39:37.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T09:51:15.990Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "53522f9090a9355e6d14784b",
+      "title": "Bombardeio russo deixa mais de 220 mineiros presos na Ucrânia",
+      "summary": "Ataques russos com mísseis e drones em várias partes da Ucrânia deixaram 223 mineiros presos no subsolo poucas horas antes de um cessar-fogo de Ano Novo, além de causar mortos e feridos pelo país.",
+      "repertoryTip": "Use como repertório sobre conflitos armados atuais, impactos humanitários de guerras e a fragilidade de acordos de trégua em redações sobre paz e direitos humanos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Guerra na Ucrânia",
+        "Conflito Armado",
+        "Direitos Humanos",
+        "Cessar-fogo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/30/bombardeio-russo-220-mineiros-presos-ucrania-antes-da-tregua-de-ano-novo.ghtml",
+      "publishedAt": "2026-12-30T09:33:56.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T09:51:15.990Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "b2b3c636c2832f15f2bf7d17",
       "title": "Macacos-prego matam juçaras na Mata Atlântica em busca de palmito",
       "summary": "O macaco-prego-preto sobe até a copa da juçara e arranca folhas para acessar o palmito escondido no alto da palmeira. O comportamento pode matar a árvore, impactando a regeneração da Mata Atlântica.",
@@ -35873,6 +35930,15 @@
   ],
   "syncRuns": [
     {
+      "id": 832,
+      "checkedAt": "2026-12-30T09:51:05.606Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 12,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 831,
       "checkedAt": "2026-12-30T09:21:08.078Z",
       "sourcesChecked": 33,
@@ -36042,16 +36108,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 812,
-      "checkedAt": "2026-12-29T23:51:17.055Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T09:21:08.078Z"
+  "updatedAt": "2026-12-30T09:51:05.606Z"
 }
