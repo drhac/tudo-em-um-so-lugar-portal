@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "7826d6070beb426a8c245d3e",
+      "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
+      "summary": "A BBC News Brasil conversou com cubanos em Havana após um ataque dos EUA à ilha. Alguns entrevistados continuam apoiando o governo, enquanto outros torcem pelo fim do regime.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas e impactos de conflitos internacionais na população civil, abordando soberania nacional e direitos humanos na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Direitos Humanos",
+        "Conflitos Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmqllyg79gn5o",
+      "publishedAt": "2026-12-30T08:43:22.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T08:51:15.051Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "046a3febe610b78cd7433412",
       "title": "EUA atacam Cuba e Conselho de Segurança da ONU realiza reunião de emergência",
       "summary": "Os Estados Unidos realizaram ataques militares contra Cuba em 28 de dezembro de 2026. China e Rússia convocaram sessão de emergência do Conselho de Segurança da ONU para discutir o caso e as possíveis consequências para Trump.",
@@ -35817,6 +35846,15 @@
   ],
   "syncRuns": [
     {
+      "id": 830,
+      "checkedAt": "2026-12-30T08:51:06.223Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 11,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 829,
       "checkedAt": "2026-12-30T08:21:06.108Z",
       "sourcesChecked": 33,
@@ -35986,16 +36024,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 810,
-      "checkedAt": "2026-12-29T22:51:24.855Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T08:21:06.108Z"
+  "updatedAt": "2026-12-30T08:51:06.223Z"
 }
