@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "664071ce8301f08f8fd696f6",
+      "title": "STF mantém pena de Bolsonaro e nega redução pela Lei da Dosimetria",
+      "summary": "O ministro Alexandre de Moraes, do STF, negou pedido da defesa do ex-presidente Jair Bolsonaro para reduzir a condenação de 27 anos e três meses de prisão no processo da trama golpista com base na Lei da Dosimetria.",
+      "repertoryTip": "Cite como exemplo de separação dos Poderes e do papel do STF na responsabilização por atentados à democracia, útil para argumentar sobre Estado Democrático de Direito na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "STF",
+        "Democracia",
+        "Direito Penal"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "História"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+      "publishedAt": "2026-12-30T18:48:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:21:35.276Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "89ae98a0f9cb56b61a1217b9",
       "title": "Lei dá prioridade habitacional a famílias de jovens com câncer",
       "summary": "A Lei 15.620/2026 estabelece precedência para famílias de crianças e adolescentes com câncer no programa Minha Casa, Minha Vida. A norma amplia públicos prioritários já previstos na Lei 14.620/2023.",
@@ -114,6 +141,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "43e6d8533abbaf364beaa270",
+      "title": "Inteligência dos EUA avalia que regime cubano segue firme sem risco de colapso",
+      "summary": "Agências de inteligência dos Estados Unidos avaliam que o governo de Miguel Díaz-Canel permanece consolidado e não apresenta sinais de colapso iminente.",
+      "repertoryTip": "Cite em redações sobre relações internacionais, soberania e impasses políticos na América Latina, especialmente no contexto da Guerra Fria e pós-Guerra Fria.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Relações Internacionais",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml",
+      "publishedAt": "2026-12-30T18:24:15.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:21:35.276Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4b85db0a1b5459ceda80341f",
       "title": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
       "summary": "Dispositivo que considerava vítimas de queimaduras com sequelas como pessoas com deficiência foi vetado pelo governo. A lei assegura atendimento integral pelo Sistema Único de Saúde.",
@@ -139,6 +193,60 @@
       "publishedAt": "2026-12-30T18:22:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T18:51:52.643Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2ad98812703ea6aede4c1a00",
+      "title": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+      "summary": "Norma surgida de projeto aprovado pela Câmara e pelo Senado assegura o direito da defesa se manifestar no julgamento de habeas corpus, ampliando garantias processuais.",
+      "repertoryTip": "Use para ilustrar ampla defesa e devido processo legal, princípios fundamentais para textos sobre direitos humanos e sistema de justiça.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Sistema de Justiça",
+        "Legislação"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+      "publishedAt": "2026-12-30T18:18:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:21:35.276Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8e40db049226114e2363d4d0",
+      "title": "Lei prorroga prazo para estados usarem recursos de internet em escolas públicas",
+      "summary": "Norma aprovada pela Câmara e pelo Senado estende o prazo para que estados apliquem recursos destinados à internet em escolas públicas, ampliando conectividade educacional.",
+      "repertoryTip": "Apresente como política pública de inclusão digital e combate à desigualdade educacional, relevante para redações sobre educação e tecnologia.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação",
+        "Inclusão Digital",
+        "Escolas Públicas"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Tecnologia"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333220-lei-prorroga-prazo-para-estados-usarem-recursos-destinados-a-internet-em-escolas-publicas",
+      "publishedAt": "2026-12-30T18:18:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:21:35.276Z",
       "relevanceScore": 4
     },
     {
@@ -250,6 +358,33 @@
       "publishedAt": "2026-12-30T17:26:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "26af3f856709dbdabba45d2a",
+      "title": "Marinho: cenário externo e tarifaço dos EUA afetam emprego no Brasil",
+      "summary": "O ministro do Trabalho, Luiz Marinho, apontou guerras e tarifas comerciais dos EUA como fatores que influenciam o mercado de trabalho brasileiro, com base nos dados do Caged.",
+      "repertoryTip": "Utilize para discutir geopolítica comercial, protecionismo e seus efeitos no emprego e na economia nacional em textos de ciências humanas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Comércio Internacional",
+        "Emprego",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Economia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
+      "publishedAt": "2026-12-30T17:04:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T19:21:35.276Z",
       "relevanceScore": 4
     },
     {
@@ -38105,6 +38240,15 @@
   ],
   "syncRuns": [
     {
+      "id": 851,
+      "checkedAt": "2026-12-30T19:21:15.620Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 850,
       "checkedAt": "2026-12-30T18:51:33.299Z",
       "sourcesChecked": 33,
@@ -38274,16 +38418,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 831,
-      "checkedAt": "2026-12-30T09:21:08.078Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 11,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T18:51:33.299Z"
+  "updatedAt": "2026-12-30T19:21:15.620Z"
 }
