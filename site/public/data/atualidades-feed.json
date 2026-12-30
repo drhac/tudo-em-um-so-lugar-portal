@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "58a6ee1855ab336531023659",
+      "title": "Papa Leão XIV aceita renúncia de cardeal espanhol acusado de abuso sexual",
+      "summary": "O papa Leão XIV aceitou a renúncia do cardeal espanhol Cristóbal López Romero, acusado de violência sexual por pelo menos cinco mulheres, ao cargo de arcebispo de Rabat, capital do Marrocos. A informação foi informada pelo Vaticano à agência Reuters.",
+      "repertoryTip": "Cite em discussões sobre ética institucional, accountability de líderes religiosos e proteção de direitos humanos dentro de organizações poderosas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Igreja Católica",
+        "Ética",
+        "Abuso Sexual"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/renuncia-cardeal-espanhol-abuso-sexual.ghtml",
+      "publishedAt": "2026-12-30T12:49:40.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:51:35.932Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "cf5f2216ea59ca99b37c2edd",
+      "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+      "summary": "Lei 15.617/2026 prorroga até 2030 o prazo de remuneração menor dos recursos do FAT para financiar projetos de inovação. A norma preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação, publicada em edição extra do DOU.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de ciência, tecnologia e inovação, discutindo o papel do Estado no fomento ao desenvolvimento tecnológico e à economia do conhecimento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Inovação Tecnológica",
+        "BNDES",
+        "Política Pública",
+        "Economia"
+      ],
+      "subjects": [
+        "Economia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
+      "publishedAt": "2026-12-30T12:45:14.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:51:35.932Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8d234dda929370a112dbfd04",
+      "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
+      "summary": "O papa Leão XIV fez um apelo para que Estados Unidos e Cuba iniciem um diálogo urgente após ataques militares do governo de Donald Trump ao país caribenho. A declaração ocorreu ao final da audiência geral no Vaticano, com o pontífice expressando profunda preocupação com as notícias de Cuba.",
+      "repertoryTip": "Cite como exemplo de mediação religiosa em crises geopolíticas contemporâneas, abordando o papel do Vaticano na diplomacia internacional e a importância do diálogo para resolução de conflitos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "EUA",
+        "Cuba",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
+      "publishedAt": "2026-12-30T12:28:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:51:35.932Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3902144b0d751d1cd413bdd9",
+      "title": "Projeto cria agência nacional para regular vestibulares",
+      "summary": "Projeto de Lei 2998/26 cria a Agência Nacional de Regulação de Vestibulares e Seleções, vinculada ao Ministério da Educação. A autarquia terá a finalidade de regular, padronizar e fiscalizar os processos seletivos de ingresso no ensino superior, em análise na Câmara dos Deputados.",
+      "repertoryTip": "Aplique em redações sobre acesso ao ensino superior, desigualdade educacional e padronização de vestibulares, discutindo meritocracia e democratização do ensino.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Vestibulares",
+        "Ensino Superior",
+        "Regulação Educacional",
+        "MEC"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Educação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1312032-projeto-cria-agencia-nacional-para-regular-vestibulares",
+      "publishedAt": "2026-12-30T12:22:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:51:35.932Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "e0e01ebc1b9dd2a7e63c46ee",
       "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bi",
       "summary": "O Banco Central informou que as empresas estatais federais registraram déficit de R$ 11,8 bilhões de janeiro a novembro, o pior resultado para o período da série histórica iniciada em 2002. Déficit significa que o gasto foi maior que a receita.",
@@ -82,6 +195,34 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T12:21:32.031Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "33d62b0ed12c36edf06aff5e",
+      "title": "Dólar opera em queda de olho em ata do Fed e tensões entre EUA e Cuba",
+      "summary": "O dólar recua na manhã desta quarta-feira (30), registrando queda de 0,56%, cotado a R$ 6,19. O movimento reflete atenções à ata do Fed e às tensões geopolíticas entre Estados Unidos e Cuba, além de indicadores do mercado de trabalho americano.",
+      "repertoryTip": "Use para ilustrar a interconexão entre geopolítica e economia, mostrando como crises internacionais impactam o câmbio e a economia brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia",
+        "Dólar",
+        "Geopolítica",
+        "Mercado Financeiro"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+      "publishedAt": "2026-12-30T12:00:11.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:51:35.932Z",
+      "relevanceScore": 4
     },
     {
       "id": "a23e21d3aa527ea29f42a27f",
@@ -731,6 +872,35 @@
       "publishedAt": "2026-12-30T10:13:42.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T10:51:54.817Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3402e6eb9948fc0cd3c6d24d",
+      "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
+      "summary": "BBC conversou com cubanos após ataque dos EUA a um armazém no Porto de Havana. Alguns continuam apoiando o governo, outros torcem pelo fim do regime. Agentes de segurança do Estado bateram à porta de Manuel Cuesta Morúa em Alamar, nos arredores de Havana.",
+      "repertoryTip": "Aplique em redações sobre soberania nacional, intervenções estrangeiras e impactos de conflitos geopolíticos na população civil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Conflito Internacional",
+        "Soberania",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/cubanos-relatam-ansiedade-e-medo-sobre-futuro-da-ilha-apos-ataque-dos-eua.ghtml",
+      "publishedAt": "2026-12-30T10:01:58.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:51:35.932Z",
       "relevanceScore": 5
     },
     {
@@ -36691,6 +36861,15 @@
   ],
   "syncRuns": [
     {
+      "id": 838,
+      "checkedAt": "2026-12-30T12:51:14.906Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 837,
       "checkedAt": "2026-12-30T12:21:06.762Z",
       "sourcesChecked": 33,
@@ -36860,16 +37039,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 818,
-      "checkedAt": "2026-12-30T02:51:10.135Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 10,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T12:21:06.762Z"
+  "updatedAt": "2026-12-30T12:51:14.906Z"
 }
