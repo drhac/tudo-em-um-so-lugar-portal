@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "84dc5f6ba0aac2eee00d7928",
+      "title": "União Europeia proíbe importação de produtos de áreas desmatadas após 2020",
+      "summary": "A lei antidesmatamento da UE (EUDR) passa a valer para grandes e médias empresas, proibindo a importação de produtos vindos de áreas desmatadas após 31 de dezembro de 2020. A soja é um dos principais produtos de exportação do Brasil afetados pela nova legislação.",
+      "repertoryTip": "Cite como exemplo de pressão ambiental internacional sobre o agronegócio brasileiro e o desafio de conciliar produção agrícola com preservação ambiental na redação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Desmatamento",
+        "União Europeia",
+        "Agropecuária",
+        "Legislação Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
+      "publishedAt": "2026-12-30T03:00:01.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T03:21:17.886Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "884ec3b4bd06a81eb82a6dd2",
+      "title": "EUA flexibilizam restrições a voos sobre Cuba, mas interrupções seguem",
+      "summary": "A Administração Federal de Aviação (FAA) flexibilizou algumas restrições a voos dos EUA sobre o espaço aéreo cubano, mantendo, porém, as restrições sobre a parte leste da ilha. As interrupções seguem em vigor após ataques a instalações militares e destruição de drones em Havana.",
+      "repertoryTip": "Use como repertório de tensões geopolíticas entre EUA e Cuba e os impactos de sanções e restrições aéreas nas relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Estados Unidos",
+        "Cuba",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/eua-flexibilizam-restricoes-a-voos-sobre-cuba-mas-interrupcoes-seguem.ghtml",
+      "publishedAt": "2026-12-30T03:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T03:21:17.886Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b1de0d7ca8950ee7690a7df1",
+      "title": "Prazo para saque do abono salarial PIS/Pasep 2026 termina hoje",
+      "summary": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial, cujo prazo termina nesta quarta-feira (30). O benefício é pago a trabalhadores da iniciativa privada e servidores públicos que cumprem os requisitos do programa, pela Caixa (PIS) e Banco do Brasil (Pasep).",
+      "repertoryTip": "Cite como exemplo de política de transferência de renda e proteção ao trabalhador, relevante para discussões sobre desigualdade social e direitos trabalhistas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Trabalho",
+        "Renda",
+        "Direitos Trabalhistas",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/abono-salarial-pispasep-2026-prazo-para-saque-termina-hoje-veja-como-receber.ghtml",
+      "publishedAt": "2026-12-30T03:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T03:21:17.886Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2b87e9411b74a7e191a014a9",
       "title": "Lula telefona para presidente de Cuba e presta solidariedade após ataques dos EUA a Havana",
       "summary": "O presidente Luiz Inácio Lula da Silva telefonou para o presidente de Cuba, Miguel Díaz-Canel, prestando solidariedade após ataques dos Estados Unidos a Havana. Lula criticou a omissão do Conselho de Segurança da ONU e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha.",
@@ -35507,6 +35592,15 @@
   ],
   "syncRuns": [
     {
+      "id": 819,
+      "checkedAt": "2026-12-30T03:21:06.553Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 818,
       "checkedAt": "2026-12-30T02:51:10.135Z",
       "sourcesChecked": 33,
@@ -35676,16 +35770,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 799,
-      "checkedAt": "2026-12-29T17:21:24.375Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T02:51:10.135Z"
+  "updatedAt": "2026-12-30T03:21:06.553Z"
 }
