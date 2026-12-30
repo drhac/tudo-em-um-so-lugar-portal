@@ -1,6 +1,149 @@
 {
   "items": [
     {
+      "id": "1ae4c5c801f868594d002d42",
+      "title": "Lei institui Dia de Conscientização sobre Doenças do Sangue",
+      "summary": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado para criar o Dia de Conscientização sobre as Doenças do Sangue.",
+      "repertoryTip": "Cite como exemplo de política pública de saúde e cidadania, vinculando direito à informação e prevenção de doenças hematológicas na redação.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Legislação",
+        "Doenças do Sangue",
+        "Cidadania"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333170-lei-institui-dia-de-conscientizacao-sobre-as-doencas-do-sangue",
+      "publishedAt": "2026-12-30T13:47:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T13:51:32.305Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "520a40cf9264d6017b976dfb",
+      "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020",
+      "summary": "Economia brasileira fechou 12,75 mil empregos formais em novembro, segundo o Ministério do Trabalho e Emprego, com 1,909 milhão de contratações e 1,922 milhão de demissões.",
+      "repertoryTip": "Use como dado concreto sobre mercado de trabalho, informalidade e desafios econômicos do Brasil na redação de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Emprego Formal",
+        "Mercado de Trabalho",
+        "Economia Brasileira",
+        "MTE"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+      "publishedAt": "2026-12-30T13:37:23.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T13:51:32.305Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "91b04f734469bd345b9c195a",
+      "title": "Cresce pressão na Alemanha para proibir venda de fogos de artifício",
+      "summary": "Petição assinada por 3,6 milhões de pessoas pede proibição nacional da venda de fogos, atualmente liberada no período de Ano-Novo, devido a ferimentos e preocupações médicas e policiais.",
+      "repertoryTip": "Cite como exemplo de mobilização social, segurança pública e regulação de consumo em debates sobre meio ambiente urbano e saúde.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Poluição Sonora",
+        "Segurança Pública",
+        "Alemanha",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/cresce-press%C3%A3o-na-alemanha-para-proibir-venda-de-fogos-de-artif%C3%ADcio/a-80248980?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-30T13:37:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T13:51:32.305Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "6320e2c8aa6654527eb57523",
+      "title": "Eleições de 2026 foram marcadas pelo antagonismo entre identidades",
+      "summary": "O peso das identidades nas disputas políticas ajuda a compreender o resultado das eleições de 2026 e os desafios para a democracia brasileira nos próximos anos.",
+      "repertoryTip": "Use como repertório sobre polarização política, identidade e desafios democráticos no Brasil contemporâneo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Eleições 2026",
+        "Democracia",
+        "Identidade Política",
+        "Polarização"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/eleicoes-de-2026-foram-marcadas-pelo-antagonismo-entre-identidades-298707",
+      "publishedAt": "2026-12-30T13:32:08.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T13:51:32.305Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "7401465d2e4e00c361a3f397",
+      "title": "Presidente de Cuba diz que drones mostrados pelos EUA não representavam ameaça",
+      "summary": "Miguel Díaz-Canel afirmou que os drones mostrados por Donald Trump para justificar ataque contra instalações militares em Havana não representavam ameaça aos Estados Unidos.",
+      "repertoryTip": "Aplique em redações sobre geopolítica, relações internacionais e tensões entre Cuba e Estados Unidos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Estados Unidos",
+        "Geopolítica",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/presidente-cuba-diz-que-drones-em-fotos-nao-representavam-ameaca-eua.ghtml",
+      "publishedAt": "2026-12-30T13:26:47.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T13:51:32.305Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8673b485bdafb869e723fe04",
       "title": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
       "summary": "Regulamento proíbe importação de produtos oriundos de áreas desmatadas após 31 de dezembro de 2020 e vale para soja, café, cacau e carne bovina, entre outros.",
@@ -36946,6 +37089,15 @@
   ],
   "syncRuns": [
     {
+      "id": 840,
+      "checkedAt": "2026-12-30T13:51:15.983Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 839,
       "checkedAt": "2026-12-30T13:21:16.239Z",
       "sourcesChecked": 33,
@@ -37115,16 +37267,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 820,
-      "checkedAt": "2026-12-30T03:51:17.572Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 11,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T13:21:16.239Z"
+  "updatedAt": "2026-12-30T13:51:15.983Z"
 }
