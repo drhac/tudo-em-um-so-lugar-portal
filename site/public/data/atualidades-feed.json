@@ -1,6 +1,175 @@
 {
   "items": [
     {
+      "id": "89ae98a0f9cb56b61a1217b9",
+      "title": "Lei dá prioridade habitacional a famílias de jovens com câncer",
+      "summary": "A Lei 15.620/2026 estabelece precedência para famílias de crianças e adolescentes com câncer no programa Minha Casa, Minha Vida. A norma amplia públicos prioritários já previstos na Lei 14.620/2023.",
+      "repertoryTip": "Use como repertório sobre políticas públicas de moradia, direito à saúde e proteção social de grupos vulneráveis.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Minha Casa Minha Vida",
+        "Câncer Infantil",
+        "Política Habitacional",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+      "publishedAt": "2026-12-30T18:39:37.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:51:52.643Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "45115e98c66a7e5906fca681",
+      "title": "Marco Rubio influencia política dura de Trump na América Latina",
+      "summary": "Marco Rubio, secretário de Estado de Trump, é filho de imigrantes cubanos e já foi crítico do presidente. Agora lidera a política externa dos EUA na região, incluindo negociações com Cuba.",
+      "repertoryTip": "Cite em redações sobre geopolítica americana, relações internacionais e influência de imigrantes na política externa dos EUA.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "América Latina",
+        "Política Externa dos EUA",
+        "Marco Rubio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
+      "publishedAt": "2026-12-30T18:32:36.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:51:52.643Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bdc016f6d650d21f0ccafad7",
+      "title": "Governo cassa aposentadoria de ex-diretor da PRF condenado por trama golpista",
+      "summary": "O governo federal cassou a aposentadoria de Silvinei Vasques, ex-diretor-geral da Polícia Rodoviária Federal, condenado pelo STF por participação na trama golpista. A medida foi publicada no Diário Oficial da União e cumpre decisão da Primeira Turma do Supremo.",
+      "repertoryTip": "Cite como exemplo de responsabilização de agentes públicos e defesa do Estado Democrático de Direito em redações sobre democracia, golpes e instituições.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "STF",
+        "Polícia Rodoviária Federal",
+        "Trama Golpista"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques",
+      "publishedAt": "2026-12-30T18:31:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:51:52.643Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "37230c262c9b78def19546c3",
+      "title": "Tempo seco aumenta alertas de baixa umidade e calor no Brasil",
+      "summary": "O Inmet mantém sete alertas ativos por tempo extremo, enquanto o Ministério da Saúde indica 536 municípios com calor excessivo. O alerta de onda de calor abrange estados da região centro-sul.",
+      "repertoryTip": "Cite em redações sobre mudanças climáticas, eventos extremos e impactos da baixa umidade na saúde pública.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Onda de Calor",
+        "Inmet",
+        "Baixa Umidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tempo-seco-aumenta-alertas-de-baixa-umidade-e-calor-no-pais",
+      "publishedAt": "2026-12-30T18:30:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:51:52.643Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4b85db0a1b5459ceda80341f",
+      "title": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
+      "summary": "Dispositivo que considerava vítimas de queimaduras com sequelas como pessoas com deficiência foi vetado pelo governo. A lei assegura atendimento integral pelo Sistema Único de Saúde.",
+      "repertoryTip": "Aplique em redações sobre SUS, direito à saúde e atendimento a pessoas com sequelas de queimaduras.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "SUS",
+        "Queimaduras",
+        "Assistência Integral",
+        "Veto Presidencial"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333235-nova-lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+      "publishedAt": "2026-12-30T18:22:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:51:52.643Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "61a5764bb2aa82300d852e62",
+      "title": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
+      "summary": "700 militares são libertados em troca de prisioneiros, enquanto bombardeios deixam mortos e provocam apagões. Uma nova trégua de 48 horas está prevista para o Ano-Novo.",
+      "repertoryTip": "Use como exemplo de conflito internacional contemporâneo, crises humanitárias e geopolítica em redações sobre guerra e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Guerra Rússia-Ucrânia",
+        "Troca de Prisioneiros",
+        "Geopolítica",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/r%C3%BAssia-e-ucr%C3%A2nia-trocam-prisioneiros-em-meio-a-ataques/a-80322967?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-30T18:05:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T18:51:52.643Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "871d59b0dcb5fd1d923ff423",
       "title": "Ligue 180: orientações contra violência mais que dobram em dezembro",
       "summary": "A Central de Atendimento à Mulher (Ligue 180) registrou o dobro de atendimentos relativos a pedidos de orientações sobre enfrentamento à violência contra as mulheres em dezembro de 2026, em comparação com o mesmo período de 2025. As chamadas passaram de 2.348, em 2025, para 4.739, em 2026.",
@@ -37936,6 +38105,15 @@
   ],
   "syncRuns": [
     {
+      "id": 850,
+      "checkedAt": "2026-12-30T18:51:33.299Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 849,
       "checkedAt": "2026-12-30T18:21:09.742Z",
       "sourcesChecked": 32,
@@ -38105,16 +38283,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 830,
-      "checkedAt": "2026-12-30T08:51:06.223Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 11,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T18:21:09.742Z"
+  "updatedAt": "2026-12-30T18:51:33.299Z"
 }
