@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "d0699a3a9f6b8a6bb7eea4d6",
+      "title": "Kim Jong Un critica ataque dos EUA contra Cuba e mantém 'bons sentimentos' por Trump",
+      "summary": "O líder norte-coreano Kim Jong Un classificou o ataque militar dos EUA a Cuba como uma 'violação agressiva', mas afirmou manter 'bons sentimentos' em relação ao presidente dos EUA, Donald Trump, segundo a mídia estatal norte-coreana.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas contemporâneas e diplomacia informal entre líderes de potências, útil para argumentar sobre relações internacionais e soberania nacional na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Coreia do Norte",
+        "Estados Unidos",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-critica-ataque-dos-eua-contra-cuba-mas-diz-ter-bons-sentimentos-em-relacao-a-trump.ghtml",
+      "publishedAt": "2026-12-30T05:20:42.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T05:51:25.409Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "84dc5f6ba0aac2eee00d7928",
       "title": "União Europeia proíbe importação de produtos de áreas desmatadas após 2020",
       "summary": "A lei antidesmatamento da UE (EUDR) passa a valer para grandes e médias empresas, proibindo a importação de produtos vindos de áreas desmatadas após 31 de dezembro de 2020. A soja é um dos principais produtos de exportação do Brasil afetados pela nova legislação.",
@@ -112,6 +140,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-30T00:51:18.573Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "f40561c485037ef692380bf7",
+      "title": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
+      "summary": "Duas lanchas naufragaram na Praia dos Ossos, em Armação dos Búzios, no Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida, incluindo o goleiro Diógenes Vinicius, do Santos Futebol Clube.",
+      "repertoryTip": "Use para discutir segurança náutica, regulação de transporte aquático e responsabilidade estatal na prevenção de acidentes em áreas turísticas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Transporte Aquático",
+        "Turismo",
+        "Acidentes"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
+      "publishedAt": "2026-12-30T00:07:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-30T05:51:25.409Z",
+      "relevanceScore": 3
     },
     {
       "id": "543f43fdd6ca0e5954f5f2a3",
@@ -279,6 +335,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T22:51:43.480Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "ae7413bd431b9eaa76206bdd",
+      "title": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+      "summary": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para servidores públicos federais na Esplanada dos Ministérios, devido à preparação e realização das solenidades de posse presidencial, agendada para 5 de janeiro.",
+      "repertoryTip": "Cite para ilustrar rituais democráticos, transição de poder e a centralidade de Brasília como capital política do Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Democracia",
+        "Posse Presidencial",
+        "Instituições Políticas",
+        "Brasília"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
+      "publishedAt": "2026-12-29T22:10:00.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-30T05:51:25.409Z",
+      "relevanceScore": 3
     },
     {
       "id": "92889975d3c1fa7c28a332b9",
@@ -35592,6 +35676,15 @@
   ],
   "syncRuns": [
     {
+      "id": 824,
+      "checkedAt": "2026-12-30T05:51:07.254Z",
+      "sourcesChecked": 32,
+      "candidatesFound": 13,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 823,
       "checkedAt": "2026-12-30T05:21:13.604Z",
       "sourcesChecked": 33,
@@ -35761,16 +35854,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 804,
-      "checkedAt": "2026-12-29T19:51:15.233Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T05:21:13.604Z"
+  "updatedAt": "2026-12-30T05:51:07.254Z"
 }
