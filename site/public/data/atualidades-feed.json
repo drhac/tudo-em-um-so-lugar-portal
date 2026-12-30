@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "bab2a36906376c07d7c6b1ef",
+      "title": "Fiocruz e Guiné-Bissau constroem nova Política Farmacêutica Nacional",
+      "summary": "A Fiocruz e a Guiné-Bissau unem esforços para elaborar uma nova Política Farmacêutica Nacional, fortalecendo cooperação internacional em saúde pública e acesso a medicamentos.",
+      "repertoryTip": "Apresente como exemplo de cooperação Sul-Sul e acesso universal a medicamentos, relevante para debates sobre saúde pública e soberania farmacêutica.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Política Farmacêutica",
+        "Cooperação Internacional",
+        "Acesso a Medicamentos"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-e-guine-bissau-unem-esforcos-para-construcao-de-nova-politica-farmaceutica-nacional",
+      "publishedAt": "2026-12-30T14:29:42.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T14:51:27.695Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0fe881ea22d7f28a6d4161a7",
+      "title": "CCJ do Senado analisa quase 300 matérias e aprova PECs em 2026",
+      "summary": "A Comissão de Constituição, Justiça e Cidadania do Senado analisou mais de 280 matérias em 23 reuniões. Destaques incluem a aprovação das PECs da Segurança Pública e do fim da jornada 6x1, além da rejeição da PEC da Blindagem.",
+      "repertoryTip": "Use para discutir reforma da previdência, jornada de trabalho e segurança pública, conectando legislação, direitos trabalhistas e democracia no repertório sociocultural.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Legislação Brasileira",
+        "Direitos Trabalhistas",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-constituicao-e-justica-analisou-quase-300-materias-em-2026",
+      "publishedAt": "2026-12-30T14:17:48.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T14:51:27.695Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6c7d80d87a57c987aebd56b0",
+      "title": "Lei regulamenta streaming no Brasil com cota de 10% de produções nacionais",
+      "summary": "Lei 15.616/2026 obriga plataformas de streaming a reservar pelo menos 10% do catálogo para produções brasileiras e pagar contribuição anual de até 3% sobre o faturamento no país. A norma foi sancionada com vetos pelo presidente Lula e publicada no Diário Oficial da União.",
+      "repertoryTip": "Cite como exemplo de política pública de fomento à cultura nacional e regulação de plataformas digitais, abordando soberania cultural e indústria criativa na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Regulação de Streaming",
+        "Produção Audiovisual Brasileira",
+        "Política Cultural"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Artes",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
+      "publishedAt": "2026-12-30T14:16:06.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T14:51:27.695Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "156478f02ec56cd3f3d1d45e",
       "title": "Lei cria a Rota Turística Religiosa do Cariri, no Ceará",
       "summary": "Medida pretende valorizar patrimônio cultural e histórico de municípios cearenses por meio de rota turística religiosa, promovendo desenvolvimento local e preservação da memória regional.",
@@ -57,6 +139,33 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T14:21:40.410Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "fe2942a990eed8ff882095c6",
+      "title": "Dia da Previdência Complementar será celebrado em 16 de abril",
+      "summary": "Nova lei entrou em vigor nesta semana estabelecendo o Dia da Previdência Complementar, a ser celebrado anualmente em 16 de abril.",
+      "repertoryTip": "Utilize para debater previdência pública versus complementar, seguridade social e planejamento de longo prazo para a população brasileira.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Previdência Complementar",
+        "Seguridade Social",
+        "Direitos Previdenciários"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333172-dia-da-previdencia-complementar-sera-celebrado-em-16-de-abril",
+      "publishedAt": "2026-12-30T13:48:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T14:51:27.695Z",
+      "relevanceScore": 3
     },
     {
       "id": "1ae4c5c801f868594d002d42",
@@ -37203,6 +37312,15 @@
   ],
   "syncRuns": [
     {
+      "id": 842,
+      "checkedAt": "2026-12-30T14:51:09.427Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 841,
       "checkedAt": "2026-12-30T14:21:09.352Z",
       "sourcesChecked": 33,
@@ -37372,16 +37490,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 822,
-      "checkedAt": "2026-12-30T04:51:07.841Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 12,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T14:21:09.352Z"
+  "updatedAt": "2026-12-30T14:51:09.427Z"
 }
