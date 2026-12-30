@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "8673b485bdafb869e723fe04",
+      "title": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
+      "summary": "Regulamento proíbe importação de produtos oriundos de áreas desmatadas após 31 de dezembro de 2020 e vale para soja, café, cacau e carne bovina, entre outros.",
+      "repertoryTip": "Use como argumento sobre pressão ambiental internacional sobre o agronegócio brasileiro e os desafios de conciliar produção e preservação na Amazônia e no Cerrado.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "União Europeia",
+        "Desmatamento",
+        "Agronegócio",
+        "Comércio Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/lei-antidesmatamento-da-ue-entra-em-vigor-ap%C3%B3s-dois-adiamentos/a-80320854?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-30T13:12:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T13:21:40.145Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "7a714c2075f52e7797d0fe49",
+      "title": "Irã acusa Israel de assassinar cientista iraniano",
+      "summary": "Um cientista iraniano que morreu na explosão de uma caminhonete em 20 de dezembro foi assassinado por Israel, afirmou a agência de notícias semioficial iraniana Tasnim. Duas pessoas morreram quando a caminhonete explodiu em Safadasht, a oeste de Teerã.",
+      "repertoryTip": "Aplique em redações sobre conflitos no Oriente Médio, geopolítica internacional e tensões entre Irã e Israel, com cuidado para atribuir a acusação à fonte iraniana.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Irã",
+        "Israel",
+        "Conflito no Oriente Médio",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/ira-acusa-israel-de-assassinar-cientista-iraniano.ghtml",
+      "publishedAt": "2026-12-30T12:54:08.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T13:21:40.145Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "58a6ee1855ab336531023659",
       "title": "Papa Leão XIV aceita renúncia de cardeal espanhol acusado de abuso sexual",
       "summary": "O papa Leão XIV aceitou a renúncia do cardeal espanhol Cristóbal López Romero, acusado de violência sexual por pelo menos cinco mulheres, ao cargo de arcebispo de Rabat, capital do Marrocos. A informação foi informada pelo Vaticano à agência Reuters.",
@@ -308,6 +365,34 @@
       "publishedAt": "2026-12-30T11:57:44.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T12:21:32.031Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7aa9df3d6a50e5ad311f62e8",
+      "title": "Novos ministros tomam posse em 5 de janeiro no Palácio do Planalto",
+      "summary": "Os ministros do quarto mandato do presidente Lula tomam posse na terça-feira (5), no Palácio do Planalto. Entre os destaques estão Luiz Carlos Trabuco, na Fazenda; Geraldo Alckmin, na Segurança Pública; e Camilo Santana, na Casa Civil.",
+      "repertoryTip": "Cite como exemplo de recomposição ministerial e articulação política no Executivo federal, útil para redações sobre governança, democracia e gestão pública no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Governo Federal",
+        "Ministérios",
+        "Posse",
+        "Política Brasileira"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/audios/2026/12/ministros-tomam-posse-em-5-de-janeiro-no-palacio-do-planalto",
+      "publishedAt": "2026-12-30T11:49:24.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T13:21:40.145Z",
       "relevanceScore": 4
     },
     {
@@ -36861,6 +36946,15 @@
   ],
   "syncRuns": [
     {
+      "id": 839,
+      "checkedAt": "2026-12-30T13:21:16.239Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 838,
       "checkedAt": "2026-12-30T12:51:14.906Z",
       "sourcesChecked": 33,
@@ -37030,16 +37124,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 819,
-      "checkedAt": "2026-12-30T03:21:06.553Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T12:51:14.906Z"
+  "updatedAt": "2026-12-30T13:21:16.239Z"
 }
