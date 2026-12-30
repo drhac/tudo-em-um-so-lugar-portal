@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "0b7cd68264310c376d2548bb",
+      "title": "Inmet emite alerta vermelho de grande perigo para onda de calor em 13 estados e DF",
+      "summary": "O Instituto Nacional de Meteorologia emitiu aviso vermelho para onda de calor nas regiões Centro-Oeste, Sudeste e Nordeste. O alerta vale até 2 de janeiro e abrange 1.964 municípios em 13 estados mais o Distrito Federal, com risco à saúde por temperaturas 5ºC acima da média por mais de cinco dias.",
+      "repertoryTip": "Use como exemplo de eventos climáticos extremos e impactos na saúde pública, conectando à emergência climática e à necessidade de políticas de adaptação urbana e proteção de grupos vulneráveis.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "saude",
+        "geografico"
+      ],
+      "topics": [
+        "Onda de Calor",
+        "Mudanças Climáticas",
+        "Saúde Pública",
+        "Inmet"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro",
+      "publishedAt": "2026-12-30T16:34:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T16:51:25.801Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "fc5f16dd428256ce24eac239",
       "title": "BC abre concurso e adota medida que amplia participação feminina",
       "summary": "O Banco Central anunciou novo concurso público com 150 vagas, sendo 100 para auditor e 50 para técnico, com inscrições entre 4 de janeiro e 4 de fevereiro de 2027 pela FGV.",
@@ -82,6 +111,65 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T16:21:26.847Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "66624adb7ce6c54499ee8a10",
+      "title": "Economista Bráulio Borges desiste de cargo na Fazenda após anúncio",
+      "summary": "O economista Bráulio Borges, do FGV Ibre, anunciado como subsecretário de Política Econômica no quarto mandato de Lula, informou que não assumirá o cargo. A desistência ocorre por problemas pessoais, principalmente pelo doutorado que está terminando em São Paulo.",
+      "repertoryTip": "Cite para discutir gestão econômica pública, desafios de formação de equipes técnicas no governo e a relação entre academia e administração pública no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Economia Brasileira",
+        "Política Pública",
+        "Governo Federal",
+        "Ministério da Fazenda"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+      "publishedAt": "2026-12-30T15:20:55.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T16:51:25.801Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c81d542e6ba3ea20592677e2",
+      "title": "Pesquisa FAPESP relembra principais entrevistas com cientistas de 2026",
+      "summary": "A publicação reúne entrevistas com cientistas como Amir Caldeira, Henrique Toma, Denise Duarte e Antoine Petit, destacando pesquisas divulgadas ao longo de 2026 em diferentes áreas do conhecimento.",
+      "repertoryTip": "Utilize para evidenciar a importância da pesquisa científica brasileira, o papel das fundações de amparo à pesquisa e a divulgação científica como ferramenta de educação e desenvolvimento nacional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude",
+        "ambiental"
+      ],
+      "topics": [
+        "Pesquisa Científica",
+        "FAPESP",
+        "Divulgação Científica",
+        "Universidade"
+      ],
+      "subjects": [
+        "Química",
+        "Física",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/as-entrevistas-de-pesquisa-fapesp/",
+      "publishedAt": "2026-12-30T15:15:39.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T16:51:25.801Z",
+      "relevanceScore": 4
     },
     {
       "id": "1468f659cba7d50be4f10b00",
@@ -37651,6 +37739,15 @@
   ],
   "syncRuns": [
     {
+      "id": 846,
+      "checkedAt": "2026-12-30T16:51:11.694Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 845,
       "checkedAt": "2026-12-30T16:21:11.683Z",
       "sourcesChecked": 33,
@@ -37820,16 +37917,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 826,
-      "checkedAt": "2026-12-30T06:51:05.850Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 9,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T16:21:11.683Z"
+  "updatedAt": "2026-12-30T16:51:11.694Z"
 }
