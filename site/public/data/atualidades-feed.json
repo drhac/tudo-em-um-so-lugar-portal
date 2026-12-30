@@ -168,6 +168,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "92889975d3c1fa7c28a332b9",
+      "title": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, foi alertado por Israel de que o Irã teria enviado drones a Cuba que poderiam ser usados em ataques contra o território americano. As informações foram divulgadas pela agência Reuters, com base em relatos de três pessoas com conhecimento direto do assunto.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas atuais envolvendo EUA, Irã e Cuba, ilustrando disputas de poder e segurança internacional na redação de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Segurança"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-recebeu-alerta-de-israel-sobre-possivel-ataque-de-drones-iranianos-a-mar-a-lago-a-partir-de-cuba-diz-agencia.ghtml",
+      "publishedAt": "2026-12-29T22:01:33.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-30T00:21:27.699Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d8c4539079aa26dc2f2c640d",
       "title": "Veto presidencial à equoterapia no SUS será analisado pelo Congresso",
       "summary": "O presidente vetou a inclusão da equoterapia entre as práticas terapêuticas do SUS. O veto ainda será analisado pelo Congresso Nacional, que pode mantê-lo ou derrubá-lo.",
@@ -35452,6 +35479,15 @@
   ],
   "syncRuns": [
     {
+      "id": 813,
+      "checkedAt": "2026-12-30T00:21:16.617Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 11,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 812,
       "checkedAt": "2026-12-29T23:51:17.055Z",
       "sourcesChecked": 33,
@@ -35621,16 +35657,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 793,
-      "checkedAt": "2026-12-29T14:21:12.118Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-29T23:51:17.055Z"
+  "updatedAt": "2026-12-30T00:21:16.617Z"
 }
