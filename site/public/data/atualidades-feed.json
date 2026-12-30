@@ -1,6 +1,120 @@
 {
   "items": [
     {
+      "id": "a23e21d3aa527ea29f42a27f",
+      "title": "Unicef alerta para risco de doenças em crianças após cheias no Equador",
+      "summary": "Inundações provocadas por fenômeno climático limitaram o acesso à água potável e expuseram crianças a atos de violência e separação familiar. Mais de 189 mil pessoas precisam de assistência humanitária, sendo um terço crianças.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade infantil em desastres climáticos e a necessidade de políticas públicas de proteção e saneamento em emergências.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "saude"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Desastres Ambientais",
+        "Direitos da Criança",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855272",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T10:21:33.535Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "7e43e42f8244a02690370c53",
+      "title": "Guterres destaca países lusófonos como pontes contra conflitos",
+      "summary": "O secretário-geral da ONU elogiou o Brasil por respeitar o direito internacional e ter autoridade moral, citando impasse no Conselho de Segurança e clima de impunidade global.",
+      "repertoryTip": "Aplique em redações sobre multilateralismo, papel da ONU e a posição diplomática do Brasil na mediação de conflitos internacionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Diplomacia",
+        "Brasil",
+        "Conflitos Internacionais"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T10:21:33.535Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6f2a5f313c5ed95ff7b8f171",
+      "title": "Receita paga lote da malha fina do Imposto de Renda",
+      "summary": "Cerca de 141 mil contribuintes que regularizaram pendências com o Fisco receberão R$ 498,5 milhões em restituições, incluindo valores residuais de anos anteriores.",
+      "repertoryTip": "Cite para discutir arrecadação tributária, justiça fiscal e o papel do Estado na redistribuição de recursos via Imposto de Renda.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Imposto de Renda",
+        "Receita Federal",
+        "Economia",
+        "Política Fiscal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+      "publishedAt": "2026-12-30T10:14:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T10:21:33.535Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "555ad058923c287025a033a8",
+      "title": "EUA negociam com lideranças cubanas, diz Trump",
+      "summary": "O presidente dos Estados Unidos afirmou que Marco Rubio está conversando diariamente com lideranças cubanas, incluindo Raúl Guillermo Rodríguez Castro, neto de Raúl Castro.",
+      "repertoryTip": "Use para ilustrar tensões geopolíticas no Hemisfério Ocidental e o papel da diplomacia nas relações internacionais contemporâneas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Relações Internacionais",
+        "América Latina"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/trump-diz-que-eua-est%C3%A3o-negociando-com-lideran%C3%A7as-cubanas/a-80319029?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-30T09:51:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T10:21:33.535Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "02a9443e3a5e8859c717f25b",
       "title": "Trump sugere que Irã forneceu armas a Cuba após críticas por ataque",
       "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que o secretário de Estado Marco Rubio mantém conversas com representantes de Cuba, mas alertou que a paciência de Washington é limitada, após críticas por ataque à ilha.",
@@ -35930,6 +36044,15 @@
   ],
   "syncRuns": [
     {
+      "id": 833,
+      "checkedAt": "2026-12-30T10:21:16.460Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 832,
       "checkedAt": "2026-12-30T09:51:05.606Z",
       "sourcesChecked": 32,
@@ -36099,16 +36222,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 813,
-      "checkedAt": "2026-12-30T00:21:16.617Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 11,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T09:51:05.606Z"
+  "updatedAt": "2026-12-30T10:21:16.460Z"
 }
