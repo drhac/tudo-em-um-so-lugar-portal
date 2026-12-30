@@ -86,6 +86,34 @@
       "relevanceScore": 5
     },
     {
+      "id": "95d691c8d32840fe7b38f4ef",
+      "title": "Brasil fecha novembro com saldo negativo de 12 mil empregos formais",
+      "summary": "O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026. Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro, segundo dados do Caged divulgados pelo Ministério do Trabalho e Emprego.",
+      "repertoryTip": "Use os dados do Caged para discutir a dinâmica do mercado de trabalho formal, a recuperação pós-pandemia e os desafios da geração de empregos no Brasil, conectando a indicadores econômicos e sociais na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Mercado de Trabalho",
+        "Emprego Formal",
+        "Caged",
+        "Economia Brasileira"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+      "publishedAt": "2026-12-30T15:08:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:51:25.991Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3ea92d95ace48f6973c9a5f9",
       "title": "Lei cria Semana Nacional de Enfrentamento das Parasitoses Intestinais",
       "summary": "Foi criada a Semana Nacional de Enfrentamento das Parasitoses Intestinais, com data sugerida pela Câmara dos Deputados. A iniciativa visa conscientizar e combater doenças parasitárias que afetam especialmente populações em situação de vulnerabilidade.",
@@ -142,6 +170,34 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T15:21:46.075Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "67ff23ebf1afd713bf73762f",
+      "title": "Romaria de Veranópolis (RS) recebe reconhecimento nacional por lei",
+      "summary": "Nova lei de origem na Câmara dos Deputados concede reconhecimento nacional à Romaria de Veranópolis, no Rio Grande do Sul, valorizando a manifestação cultural e religiosa da região.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e políticas de valorização da diversidade religiosa e regional no Brasil, útil para redações sobre cultura e identidade nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Religião",
+        "Câmara dos Deputados",
+        "Rio Grande do Sul"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333199-romaria-de-veranopolis-rs-ganha-reconhecimento-nacional",
+      "publishedAt": "2026-12-30T14:58:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:51:25.991Z",
+      "relevanceScore": 3
     },
     {
       "id": "7283dca8a0c504ebc8ee5b24",
@@ -1186,6 +1242,34 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T11:21:30.980Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "f112240000a00c23adf2cade",
+      "title": "Papa Leão 14 pede diálogo entre Estados Unidos e Cuba",
+      "summary": "O líder da Igreja Católica defende que é necessário \"superar qualquer espiral de violência e fomentar um caminho de diálogo e paz\" entre os dois países, segundo nota divulgada pela DW Brasil.",
+      "repertoryTip": "Utilize como repertório de relações internacionais, diplomacia e mediação de conflitos, conectando a temas de geopolítica e direitos humanos na redação de vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Diplomacia",
+        "Estados Unidos",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/papa-le%C3%A3o-14-pede-di%C3%A1logo-a-estados-unidos-e-cuba/live-80303215?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-30T10:58:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:51:25.991Z",
+      "relevanceScore": 4
     },
     {
       "id": "878a15b6e00d0ad5cf767dce",
@@ -37484,6 +37568,15 @@
   ],
   "syncRuns": [
     {
+      "id": 844,
+      "checkedAt": "2026-12-30T15:51:08.274Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 843,
       "checkedAt": "2026-12-30T15:21:10.943Z",
       "sourcesChecked": 33,
@@ -37653,16 +37746,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 824,
-      "checkedAt": "2026-12-30T05:51:07.254Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 13,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T15:21:10.943Z"
+  "updatedAt": "2026-12-30T15:51:08.274Z"
 }
