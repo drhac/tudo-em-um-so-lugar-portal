@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "046a3febe610b78cd7433412",
+      "title": "EUA atacam Cuba e Conselho de Segurança da ONU realiza reunião de emergência",
+      "summary": "Os Estados Unidos realizaram ataques militares contra Cuba em 28 de dezembro de 2026. China e Rússia convocaram sessão de emergência do Conselho de Segurança da ONU para discutir o caso e as possíveis consequências para Trump.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica, violação do direito internacional e papel do Conselho de Segurança da ONU em redações sobre soberania, conflitos armados e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "ONU",
+        "Direito Internacional",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/eua-violaram-direito-internacional-ao-atacar-cuba-e-quais-podem-ser-as-consequencias-para-trump.ghtml",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T08:21:20.825Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ba3f3418c3f964e3d5303972",
+      "title": "Explosão derruba prédio residencial e mata oito pessoas na Alemanha",
+      "summary": "Uma explosão provocou o desabamento de um prédio residencial de quatro andares em Leverkusen, oeste da Alemanha, deixando pelo menos oito mortos. Autoridades policiais e promotores investigam se o incidente foi causado intencionalmente por um morador.",
+      "repertoryTip": "Use para abordar segurança urbana, desastres tecnológicos ou acidentes em grandes centros urbanos em redações de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Desastres Urbanos",
+        "Alemanha",
+        "Segurança Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/explosao-que-derrubou-prediona-alemanha-pode-ter-sido-causada-por-morador.ghtml",
+      "publishedAt": "2026-12-30T06:50:21.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T08:21:20.825Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "74d8eb488d37d769cbf3ef97",
       "title": "Ataque dos EUA a Cuba é precedido por apostas em plataforma de previsão",
       "summary": "Imagens de satélite mostram danos após bombardeio dos EUA à região portuária de Havana. Empresa BetInt identificou 61 contas recém-criadas na Polymarket que apostaram no ataque horas antes da ação militar.",
@@ -35763,6 +35817,15 @@
   ],
   "syncRuns": [
     {
+      "id": 829,
+      "checkedAt": "2026-12-30T08:21:06.108Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 12,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 828,
       "checkedAt": "2026-12-30T07:51:15.474Z",
       "sourcesChecked": 33,
@@ -35932,16 +35995,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 809,
-      "checkedAt": "2026-12-29T22:21:13.315Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T07:51:15.474Z"
+  "updatedAt": "2026-12-30T08:21:06.108Z"
 }
