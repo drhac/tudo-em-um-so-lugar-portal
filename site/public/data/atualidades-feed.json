@@ -1,6 +1,178 @@
 {
   "items": [
     {
+      "id": "1468f659cba7d50be4f10b00",
+      "title": "Ministério da Saúde publica orientações para proteger idosos do calor extremo",
+      "summary": "O Ministério da Saúde publicou nota técnica com orientações para que serviços de saúde identifiquem e acompanhem pessoas idosas mais vulneráveis a ondas de calor e eventos climáticos extremos. As recomendações incluem ações de prevenção, atendimento e acompanhamento antes, durante e após esses eventos.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de adaptação às mudanças climáticas e proteção de grupos vulneráveis, especialmente idosos, em redações sobre meio ambiente, saúde pública e envelhecimento populacional.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Idosos",
+        "Ondas de Calor",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
+      "publishedAt": "2026-12-30T15:14:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:21:46.075Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "69d7eaa3d9ac935a34c7a924",
+      "title": "Inep divulga calendário e regras do Enamed 2027",
+      "summary": "O Inep publicou edital com regras e prazos para participação de instituições de ensino superior no Exame Nacional de Avaliação da Formação Médica (Enamed) de 2027, com duas edições previstas para o próximo ano. O documento estabelece calendário de inscrições e provas.",
+      "repertoryTip": "Cite como exemplo de avaliação externa da formação superior e políticas de qualidade na educação médica, relevante para redações sobre educação e saúde.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Enamed",
+        "Educação Médica",
+        "Inep",
+        "Avaliação da Educação Superior"
+      ],
+      "subjects": [
+        "Redação",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/30/enamed-2027-edital-calendario-inscricoes-provas-novas-regras.ghtml",
+      "publishedAt": "2026-12-30T15:12:27.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:21:46.075Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "680ff67e549096c3ae6abdb5",
+      "title": "Brasil perde 12,7 mil empregos formais em novembro de 2026",
+      "summary": "O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026, segundo dados do Caged divulgados pelo Ministério do Trabalho e Emprego. Apesar da queda mensal, o país acumula criação de 1,25 milhão de empregos formais entre janeiro e novembro.",
+      "repertoryTip": "Use como dado concreto do mercado de trabalho brasileiro em redações sobre desemprego, informalidade, políticas de geração de emprego e cenário econômico nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Emprego Formal",
+        "Caged",
+        "Mercado de Trabalho",
+        "Economia Brasileira"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-127-mil-empregos-formais-em-novembro",
+      "publishedAt": "2026-12-30T15:08:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:21:46.075Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3ea92d95ace48f6973c9a5f9",
+      "title": "Lei cria Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+      "summary": "Foi criada a Semana Nacional de Enfrentamento das Parasitoses Intestinais, com data sugerida pela Câmara dos Deputados. A iniciativa visa conscientizar e combater doenças parasitárias que afetam especialmente populações em situação de vulnerabilidade.",
+      "repertoryTip": "Cite como exemplo de política pública de saúde preventiva e combate a doenças negligenciadas, relacionada a saneamento básico e desigualdade social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "saude",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Parasitoses Intestinais",
+        "Política Pública",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333202-lei-cria-semana-nacional-de-enfrentamento-das-parasitoses-intestinais",
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:21:46.075Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "933e9c4edaee8f28ce3e4126",
+      "title": "Dia da Diversidade Surda será celebrado em 10 de agosto",
+      "summary": "Lei que criou o Dia da Diversidade Surda, a ser celebrado em 10 de agosto, foi proposta pela Câmara dos Deputados. A data busca promover a visibilidade e os direitos da comunidade surda no Brasil.",
+      "repertoryTip": "Use como marco legal de inclusão e acessibilidade em redações sobre direitos das pessoas com deficiência, Libras e diversidade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Direitos das Pessoas com Deficiência",
+        "Inclusão",
+        "Libras",
+        "Legislação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação Física"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333206-dia-da-diversidade-surda-sera-celebrado-em-10-de-agosto",
+      "publishedAt": "2026-12-30T14:59:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:21:46.075Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7283dca8a0c504ebc8ee5b24",
+      "title": "Calor no Rio de Janeiro leva a 10 mil atendimentos médicos",
+      "summary": "Entre 19 e 29 de dezembro, a rede de saúde do Rio de Janeiro registrou 7.873 atendimentos por calor em urgência e emergência e 2.085 em clínicas de família e centros municipais de saúde. Os principais motivos foram tontura e vertigem (43,6%), fraqueza (28,9%) e desmaio (9,8%).",
+      "repertoryTip": "Apresente como evidência dos impactos diretos das mudanças climáticas na saúde urbana e na sobrecarga do SUS, útil em redações sobre meio ambiente, saúde pública e cidades.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Ondas de Calor",
+        "SUS",
+        "Cidades"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/calor-na-cidade-do-rio-leva-10-mil-atendimentos-medicos",
+      "publishedAt": "2026-12-30T14:56:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T15:21:46.075Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "bab2a36906376c07d7c6b1ef",
       "title": "Fiocruz e Guiné-Bissau constroem nova Política Farmacêutica Nacional",
       "summary": "A Fiocruz e a Guiné-Bissau unem esforços para elaborar uma nova Política Farmacêutica Nacional, fortalecendo cooperação internacional em saúde pública e acesso a medicamentos.",
@@ -37312,6 +37484,15 @@
   ],
   "syncRuns": [
     {
+      "id": 843,
+      "checkedAt": "2026-12-30T15:21:10.943Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 842,
       "checkedAt": "2026-12-30T14:51:09.427Z",
       "sourcesChecked": 33,
@@ -37481,16 +37662,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 823,
-      "checkedAt": "2026-12-30T05:21:13.604Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 12,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T14:51:09.427Z"
+  "updatedAt": "2026-12-30T15:21:10.943Z"
 }
