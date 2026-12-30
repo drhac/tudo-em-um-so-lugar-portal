@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "b2b3c636c2832f15f2bf7d17",
+      "title": "Macacos-prego matam juçaras na Mata Atlântica em busca de palmito",
+      "summary": "O macaco-prego-preto sobe até a copa da juçara e arranca folhas para acessar o palmito escondido no alto da palmeira. O comportamento pode matar a árvore, impactando a regeneração da Mata Atlântica.",
+      "repertoryTip": "Cite como exemplo de interação entre fauna e flora e discussão sobre conservação de biomas e serviços ecossistêmicos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mata Atlântica",
+        "Biodiversidade",
+        "Conservação Ambiental"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Mongabay Brasil",
+      "sourceDomain": "brasil.mongabay.com",
+      "sourceUrl": "https://brasil.mongabay.com/2026/12/em-busca-de-palmito-macacos-prego-matam-jucaras-na-mata-atlantica/",
+      "publishedAt": "2026-12-30T09:21:11.613Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T09:21:16.903Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "7826d6070beb426a8c245d3e",
       "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
       "summary": "A BBC News Brasil conversou com cubanos em Havana após um ataque dos EUA à ilha. Alguns entrevistados continuam apoiando o governo, enquanto outros torcem pelo fim do regime.",
@@ -35846,6 +35873,15 @@
   ],
   "syncRuns": [
     {
+      "id": 831,
+      "checkedAt": "2026-12-30T09:21:08.078Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 11,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 830,
       "checkedAt": "2026-12-30T08:51:06.223Z",
       "sourcesChecked": 33,
@@ -36015,16 +36051,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 811,
-      "checkedAt": "2026-12-29T23:21:08.272Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T08:51:06.223Z"
+  "updatedAt": "2026-12-30T09:21:08.078Z"
 }
