@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "e0e01ebc1b9dd2a7e63c46ee",
+      "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bi",
+      "summary": "O Banco Central informou que as empresas estatais federais registraram déficit de R$ 11,8 bilhões de janeiro a novembro, o pior resultado para o período da série histórica iniciada em 2002. Déficit significa que o gasto foi maior que a receita.",
+      "repertoryTip": "Cite o déficit das estatais como dado econômico em redações sobre gestão pública, responsabilidade fiscal e papel do Estado na economia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia Brasileira",
+        "Estatais",
+        "Déficit Público",
+        "Banco Central"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+      "publishedAt": "2026-12-30T12:11:14.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:21:32.031Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "47edb0aa0218d6e5ee6c9d56",
+      "title": "ONU e pesquisadores condenam ataques dos EUA contra Cuba",
+      "summary": "Especialistas das Nações Unidas e mais de 100 pesquisadores condenaram ataques dos Estados Unidos contra Cuba, classificando-os como ato de agressão e violação da Carta da ONU. O bombardeio contra instalações em Havana foi chamado de 'manifestamente ilegal'.",
+      "repertoryTip": "Use como exemplo de conflito geopolítico contemporâneo, tensões entre EUA e Cuba e o papel do direito internacional e da ONU na mediação de crises.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "ONU",
+        "EUA",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-100-especialistas-em-direito-internacional-condenam-ataque-dos-eua-contra-cuba.ghtml",
+      "publishedAt": "2026-12-30T12:09:13.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:21:32.031Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "69d867a23423a20dbffc9a80",
+      "title": "Congresso empossa Lula e Alckmin em 5 de janeiro de 2027",
+      "summary": "Luiz Inácio Lula da Silva e Geraldo Alckmin tomarão posse para mais um mandato como presidente e vice-presidente da República no dia 5 de janeiro de 2027. A mudança de data foi estabelecida pela Emenda Constitucional 111, promulgada pelo Congresso Nacional.",
+      "repertoryTip": "Cite a Emenda Constitucional 111 e a data da posse como exemplo de continuidade institucional e regras democráticas de sucessão presidencial no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Posse Presidencial",
+        "Emenda Constitucional 111",
+        "Democracia"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "sourceUrl": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro",
+      "publishedAt": "2026-12-30T12:06:55.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:21:32.031Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "a23e21d3aa527ea29f42a27f",
       "title": "Unicef alerta para risco de doenças em crianças após cheias no Equador",
       "summary": "Inundações provocadas por fenômeno climático limitaram o acesso à água potável e expuseram crianças a atos de violência e separação familiar. Mais de 189 mil pessoas precisam de assistência humanitária, sendo um terço crianças.",
@@ -56,6 +139,34 @@
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T10:21:33.535Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "a72ea75b93c32e70ed136753",
+      "title": "Tempestade de granizo transforma ruas de Córdoba em rios de gelo",
+      "summary": "Uma tempestade de granizo transformou as ruas de Córdoba, na Argentina, em rios de gelo na noite de terça-feira (29). Em pleno verão, pedras de gelo se acumularam pelas ruas da região central do país.",
+      "repertoryTip": "Use como exemplo de evento climático extremo e desastre ambiental, ligando ao debate sobre mudanças climáticas e vulnerabilidade de centros urbanos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Eventos Extremos",
+        "Argentina",
+        "Desastre Ambiental"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/video-tempestade-granizo-argentina.ghtml",
+      "publishedAt": "2026-12-30T11:57:44.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:21:32.031Z",
       "relevanceScore": 4
     },
     {
@@ -197,6 +308,34 @@
       "publishedAt": "2026-12-30T11:37:56.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T11:51:37.258Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c8ca04d812f741426526a35b",
+      "title": "Conglomerado secreto domina economia de Cuba",
+      "summary": "Os Estados Unidos lançaram ataque contra o porto de Havana, destruindo instalação militar e estaleiro naval. O governo cubano negou armas ofensivas no local e rompeu relações diplomáticas com os EUA.",
+      "repertoryTip": "Cite como exemplo de disputa geopolítica no Caribe, sanções econômicas e impacto de conflitos internacionais na economia de países em desenvolvimento.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "EUA",
+        "Conflito Internacional",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
+      "publishedAt": "2026-12-30T11:22:06.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T12:21:32.031Z",
       "relevanceScore": 4
     },
     {
@@ -36552,6 +36691,15 @@
   ],
   "syncRuns": [
     {
+      "id": 837,
+      "checkedAt": "2026-12-30T12:21:06.762Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 836,
       "checkedAt": "2026-12-30T11:51:05.856Z",
       "sourcesChecked": 33,
@@ -36721,16 +36869,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 817,
-      "checkedAt": "2026-12-30T02:21:34.232Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 10,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T11:51:05.856Z"
+  "updatedAt": "2026-12-30T12:21:06.762Z"
 }
