@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "fc5f16dd428256ce24eac239",
+      "title": "BC abre concurso e adota medida que amplia participação feminina",
+      "summary": "O Banco Central anunciou novo concurso público com 150 vagas, sendo 100 para auditor e 50 para técnico, com inscrições entre 4 de janeiro e 4 de fevereiro de 2027 pela FGV.",
+      "repertoryTip": "Cite como exemplo de política de igualdade de gênero no serviço público e meritocracia, discutindo representatividade feminina em instituições econômicas estatais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Concurso Público",
+        "Igualdade de Gênero",
+        "Banco Central",
+        "Serviço Público"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
+      "publishedAt": "2026-12-30T16:15:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T16:21:26.847Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9348cb135e88e06dac7d4333",
+      "title": "Lei inclui educação financeira no currículo das escolas",
+      "summary": "Norma surgiu de projeto apresentado na Câmara dos Deputados e determina a inclusão da educação financeira no currículo escolar.",
+      "repertoryTip": "Cite como exemplo de política pública de cidadania e formação crítica do consumidor, vinculando à BNCC e à necessidade de autonomia financeira dos jovens.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Educação Financeira",
+        "Currículo Escolar",
+        "Cidadania"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia",
+        "Educação Financeira"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333218-lei-inclui-educacao-financeira-no-curriculo-das-escolas",
+      "publishedAt": "2026-12-30T15:55:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T16:21:26.847Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "be5f534588659bbee5095d79",
+      "title": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+      "summary": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na Lei 15.600, publicada no Diário Oficial da União.",
+      "repertoryTip": "Use como repertório sobre proteção social, combate à pobreza rural e direitos trabalhistas, conectando à seguridade social e à redução de desigualdades regionais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Bolsa Família",
+        "Trabalho Rural",
+        "Seguridade Social",
+        "Desigualdade Regional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+      "publishedAt": "2026-12-30T15:54:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T16:21:26.847Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1468f659cba7d50be4f10b00",
       "title": "Ministério da Saúde publica orientações para proteger idosos do calor extremo",
       "summary": "O Ministério da Saúde publicou nota técnica com orientações para que serviços de saúde identifiquem e acompanhem pessoas idosas mais vulneráveis a ondas de calor e eventos climáticos extremos. As recomendações incluem ações de prevenção, atendimento e acompanhamento antes, durante e após esses eventos.",
@@ -37568,6 +37651,15 @@
   ],
   "syncRuns": [
     {
+      "id": 845,
+      "checkedAt": "2026-12-30T16:21:11.683Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 844,
       "checkedAt": "2026-12-30T15:51:08.274Z",
       "sourcesChecked": 33,
@@ -37737,16 +37829,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 825,
-      "checkedAt": "2026-12-30T06:21:18.416Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 12,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T15:51:08.274Z"
+  "updatedAt": "2026-12-30T16:21:11.683Z"
 }
