@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "156478f02ec56cd3f3d1d45e",
+      "title": "Lei cria a Rota Turística Religiosa do Cariri, no Ceará",
+      "summary": "Medida pretende valorizar patrimônio cultural e histórico de municípios cearenses por meio de rota turística religiosa, promovendo desenvolvimento local e preservação da memória regional.",
+      "repertoryTip": "Use como repertório sobre patrimônio cultural, turismo como política pública de desenvolvimento regional e valorização da identidade histórica do Nordeste brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Turismo",
+        "Nordeste",
+        "História Regional"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333174-lei-cria-a-rota-turistica-religiosa-do-cariri-no-ceara",
+      "publishedAt": "2026-12-30T13:49:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T14:21:40.410Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6502d49a73d40fb3d9ec348d",
+      "title": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
+      "summary": "O Ministério da Saúde acionou a Força Nacional do SUS no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes reforçarão a capacidade de resposta da rede assistencial na capital e região metropolitana, impactando sobretudo idosos e população em situação de vulnerabilidade.",
+      "repertoryTip": "Cite como exemplo de políticas públicas de saúde pública e adaptação às mudanças climáticas, vinculando direito à saúde e proteção de grupos vulneráveis em situações de emergência climática.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Calor Extremo",
+        "SUS",
+        "Vulnerabilidade Social"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
+      "publishedAt": "2026-12-30T13:48:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T14:21:40.410Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "1ae4c5c801f868594d002d42",
       "title": "Lei institui Dia de Conscientização sobre Doenças do Sangue",
       "summary": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado para criar o Dia de Conscientização sobre as Doenças do Sangue.",
@@ -395,6 +453,34 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T12:21:32.031Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "804a37de88c27fe45b55e1d4",
+      "title": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
+      "summary": "O dia 31 de dezembro não é feriado nacional, mas ponto facultativo a partir das 14h. A legislação trabalhista não garante folga obrigatória, cabendo a cada empregador ou setor público decidir sobre a dispensa do expediente.",
+      "repertoryTip": "Aplique em discussões sobre legislação trabalhista, direitos do trabalhador e distinção entre feriado e ponto facultativo no contexto das relações de trabalho no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Trabalhistas",
+        "Legislação",
+        "Feriados",
+        "Ponto Facultativo"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
+      "publishedAt": "2026-12-30T12:03:26.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-30T14:21:40.410Z",
+      "relevanceScore": 3
     },
     {
       "id": "33d62b0ed12c36edf06aff5e",
@@ -2867,6 +2953,34 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T18:21:34.520Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "2a256cc413ea5d18ede61621",
+      "title": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
+      "summary": "Um filhote de seis meses foi visto na companhia do papa Leão 14 durante um trajeto, após ser oferecido como presente. O episódio gerou controvérsia no Vaticano por questões relacionadas à tradição e protocolo religioso.",
+      "repertoryTip": "Utilize como exemplo de relações internacionais, influência do Vaticano na geopolítica global e interseção entre religião, protocolo estatal e mídia contemporânea.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Vaticano",
+        "Relações Internacionais",
+        "Religião",
+        "Protocolo Diplomático"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cx7vvz11m2vdo",
+      "publishedAt": "2026-12-29T18:12:07.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-30T14:21:40.410Z",
+      "relevanceScore": 3
     },
     {
       "id": "8b7c8d3addf5f528689afeba",
@@ -37089,6 +37203,15 @@
   ],
   "syncRuns": [
     {
+      "id": 841,
+      "checkedAt": "2026-12-30T14:21:09.352Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 840,
       "checkedAt": "2026-12-30T13:51:15.983Z",
       "sourcesChecked": 33,
@@ -37258,16 +37381,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 821,
-      "checkedAt": "2026-12-30T04:21:16.264Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 11,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T13:51:15.983Z"
+  "updatedAt": "2026-12-30T14:21:09.352Z"
 }
