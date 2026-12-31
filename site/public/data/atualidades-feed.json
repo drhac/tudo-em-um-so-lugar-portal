@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "a21bd2e6081b51aa419f2229",
+      "title": "Poder em Cuba depende de aliança entre partido, militares e família Castro, diz especialista",
+      "summary": "Especialista afirma que Trump não conseguiu rachar a elite cubana e que o poder no país é constituído por aliança institucional entre o Partido Comunista, a cúpula militar e a família Castro. A análise ocorre em meio à pressão máxima dos EUA sobre o governo cubano.",
+      "repertoryTip": "Cite como exemplo de geopolítica e resistência de regimes autoritários sob sanções internacionais, útil para argumentar sobre soberania nacional e relações de poder em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Geopolítica",
+        "Relações Internacionais",
+        "Regime Autoritário"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o",
+      "publishedAt": "2026-12-31T09:00:20.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T09:21:40.314Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "2177d2cba479e34cf0900dc7",
       "title": "Geopolítica de 2026: captura de Maduro, post de Trump sobre Groenlândia e protestos em Paris abalam ordem mundial",
       "summary": "O ano de 2026 foi marcado por novas guerras, invasões, disputas de poder e protestos que reconfiguraram a geopolítica global. Entre os fatos estão a captura de Nicolás Maduro em 3 de janeiro, declarações de Trump sobre a Groenlândia, posicionamento de Ali Khamenei, atuação de António Guterres na ONU e protestos em Paris.",
@@ -40148,6 +40176,15 @@
   ],
   "syncRuns": [
     {
+      "id": 879,
+      "checkedAt": "2026-12-31T09:21:29.153Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 878,
       "checkedAt": "2026-12-31T08:51:10.073Z",
       "sourcesChecked": 33,
@@ -40317,16 +40354,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 859,
-      "checkedAt": "2026-12-30T23:21:14.779Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T08:51:10.073Z"
+  "updatedAt": "2026-12-31T09:21:29.153Z"
 }
