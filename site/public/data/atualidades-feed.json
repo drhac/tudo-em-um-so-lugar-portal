@@ -1,6 +1,121 @@
 {
   "items": [
     {
+      "id": "e024413631246d5b8ccc0d8c",
+      "title": "Fiocruz alerta para riscos associados a ondas de calor e interrupções de energia e água no Rio de Janeiro",
+      "summary": "A Fiocruz emitiu alerta sobre os riscos associados a ondas de calor e interrupções de energia e água no Rio de Janeiro. O comunicado destaca impactos na saúde pública decorrentes desses eventos climáticos.",
+      "repertoryTip": "Use como repertório sobre vulnerabilidade socioambiental e saúde pública diante de eventos climáticos extremos em provas de ENEM e UFPR.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Saúde Pública",
+        "Fiocruz",
+        "Rio de Janeiro"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/fiocruz-alerta-para-riscos-associados-ondas-de-calor-e-interrupcoes-de-energia-e-agua-no-rio-de",
+      "publishedAt": "2026-12-31T16:09:44.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:21:49.866Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "273f9c807120cf5303a2b604",
+      "title": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
+      "summary": "O governo federal anunciou a liberação de mais R$ 100 milhões e a ampliação do efetivo de brigadistas para reforçar o combate aos incêndios florestais no Pará. O anúncio foi feito pelo ministro da Integração e do Desenvolvimento Regional, Waldez Góes, em Santarém (PA).",
+      "repertoryTip": "Cite como exemplo de políticas públicas de enfrentamento às mudanças climáticas e proteção de biomas na Redação do ENEM e vestibulares.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Queimadas",
+        "Pará",
+        "Política Ambiental",
+        "Brigadistas"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para",
+      "publishedAt": "2026-12-31T16:08:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:21:49.866Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a06da959fab32ce0c150d97a",
+      "title": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
+      "summary": "As autoridades israelenses interrogaram três oficiais do Exército suspeitos de permitir o uso de civis palestinos como escudos humanos em Gaza durante a guerra. A investigação foi informada por veículos de comunicação israelenses.",
+      "repertoryTip": "Cite em redações sobre direitos humanos, direito internacional humanitário e conflitos geopolíticos contemporâneos no Oriente Médio.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Direitos Humanos",
+        "Gaza",
+        "Direito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/israel-investiga-oficiais-exercito-palestinos-escudos-humanos-gaza.ghtml",
+      "publishedAt": "2026-12-31T16:01:51.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:21:49.866Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3d23aae32a5dafd1f1ee5d1a",
+      "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, impôs tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro. A medida busca reduzir a dependência do abastecimento estrangeiro e expandir a indústria doméstica de refino, afetando preços globais.",
+      "repertoryTip": "Use como exemplo de protecionismo comercial e tensões geoeconômicas em redações sobre economia global e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Comércio Internacional",
+        "Tarifas",
+        "Estados Unidos",
+        "Cobre"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
+      "publishedAt": "2026-12-31T15:46:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:21:49.866Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "75b90a2d0e18e5216ae4dad3",
       "title": "37 voos decolam em 2027 e pousam em 2026 por causa dos fusos horários",
       "summary": "Segundo o AirNav Radar, 37 voos têm decolagem prevista para 1º de janeiro de 2027 e pouso em 31 de dezembro de 2026. São 18 aeronaves de passageiros e 19 de carga. O fenômeno é possível por causa dos fusos horários e da Linha Internacional de Data.",
@@ -787,6 +902,34 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T11:21:27.596Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "532fe2771d42d0935ed422d6",
+      "title": "Queniano Samwel Nyamai Mailu vence a São Silvestre",
+      "summary": "O queniano Samwel Nyamai Mailu venceu a 101ª edição da Corrida Internacional de São Silvestre, completando a prova em 44 minutos e 22 segundos. O brasileiro mais bem colocado foi Wendell Jeronimo Souza, em sexto lugar.",
+      "repertoryTip": "Cite como exemplo de tradição esportiva e patrimônio cultural imaterial de São Paulo em redações sobre cultura e sociedade.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "São Silvestre",
+        "Esporte",
+        "Patrimônio Cultural",
+        "Corrida de Rua"
+      ],
+      "subjects": [
+        "Educação Física",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/queniano-samwel-nyamai-mailu-vence-sao-silvestre",
+      "publishedAt": "2026-12-31T11:02:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:21:49.866Z",
+      "relevanceScore": 3
     },
     {
       "id": "1a86fd94d0e37db4db47165e",
@@ -41211,6 +41354,15 @@
   ],
   "syncRuns": [
     {
+      "id": 893,
+      "checkedAt": "2026-12-31T16:21:29.142Z",
+      "sourcesChecked": 31,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 892,
       "checkedAt": "2026-12-31T15:51:12.887Z",
       "sourcesChecked": 33,
@@ -41380,16 +41532,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 873,
-      "checkedAt": "2026-12-31T06:21:08.349Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 15,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T15:51:12.887Z"
+  "updatedAt": "2026-12-31T16:21:29.142Z"
 }
