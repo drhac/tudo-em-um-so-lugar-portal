@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "f2a6bcef4e6c1eeeddd4428b",
+      "title": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
+      "summary": "Pelo menos 23 pessoas morreram e 25 ficaram feridas após ônibus de turismo sair da estrada e cair de penhasco de aproximadamente 50 metros no leste da Turquia. O acidente ocorreu em estrada coberta por 'gelo negro' no distrito de Tortum, província de Erzurum.",
+      "repertoryTip": "Cite como exemplo de desastre relacionado a infraestrutura viária e condições climáticas extremas, podendo ser associado a debates sobre segurança no transporte e mudanças climáticas em redações.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Acidente de Trânsito",
+        "Turquia",
+        "Infraestrutura",
+        "Gelo Negro"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/onibus-cai-de-penhasco-na-turquia.ghtml",
+      "publishedAt": "2026-12-31T06:47:33.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T06:51:46.936Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "e932cd7205f025443a0f51a0",
+      "title": "Menino de 11 anos é entronado como líder budista na Mongólia e gera tensão com a China",
+      "summary": "Um menino de 11 anos, nascido nos Estados Unidos, foi entronado como a décima reencarnação de Jebtsundamba Khutuktu, importante figura do budismo tibetano, em cerimônia em Ulaanbaatar. A escolha provocou a ira da China, que se opõe à liderança espiritual ligada ao Dalai Lama e ao budismo tibetano.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica entre China e Mongólia envolvendo liberdade religiosa e influência do budismo tibetano, útil para argumentar sobre soberania nacional e direitos humanos em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Budismo Tibetano",
+        "China",
+        "Mongólia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/por-que-menino-de-11-anos-escolhido-como-lider-budista-na-mongolia-provoca-a-ira-da-china.ghtml",
+      "publishedAt": "2026-12-31T06:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T06:51:46.936Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ccbd5358bc6f31ba70e0277b",
+      "title": "Ex-presidente do Panamá é condenado a 10 anos no caso Odebrecht",
+      "summary": "Ricardo Martinelli, ex-presidente do Panamá, foi condenado a 10 anos de prisão junto com outras dez pessoas por envolvimento no caso Odebrecht, amplo escândalo de corrupção que atingiu diversos países da região. A decisão foi informada por autoridades judiciais panamenhas.",
+      "repertoryTip": "Use como repertório sobre corrupção sistêmica na América Latina, lavagem de dinheiro e impacto de esquemas como a Lava Jato/Odebrecht nas instituições democráticas e na confiança pública.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Corrupção",
+        "América Latina",
+        "Odebrecht",
+        "Panamá"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/ex-presidente-do-panama-e-condenado-a-10-anos-de-prisao-no-caso-odebrecht.ghtml",
+      "publishedAt": "2026-12-31T05:52:22.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T06:51:46.936Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e766ad51ea83e6870eb4028b",
       "title": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
       "summary": "O presidente Donald Trump sancionou lei que proíbe carros chineses nos Estados Unidos pelo menos até 2042. Parlamentares americanos manifestaram preocupações com segurança nacional e empregos no país.",
@@ -39952,6 +40038,15 @@
   ],
   "syncRuns": [
     {
+      "id": 874,
+      "checkedAt": "2026-12-31T06:51:34.128Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 873,
       "checkedAt": "2026-12-31T06:21:08.349Z",
       "sourcesChecked": 32,
@@ -40121,16 +40216,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 854,
-      "checkedAt": "2026-12-30T20:51:06.892Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T06:21:08.349Z"
+  "updatedAt": "2026-12-31T06:51:34.128Z"
 }
