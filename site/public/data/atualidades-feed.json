@@ -257,6 +257,64 @@
       "relevanceScore": 5
     },
     {
+      "id": "d6c7af23e86a6b373f3e8af1",
+      "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+      "summary": "A Advocacia-Geral da União e a Caixa esclareceram que a Medida Provisória 1.407 de 2026 não impacta o prêmio da Mega da Virada, estimado em R$ 1 bilhão. O valor será calculado conforme as regras vigentes em 3 de novembro de 2026, quando o concurso foi lançado.",
+      "repertoryTip": "Use para discutir o papel das loterias estatais na arrecadação pública, a destinação de recursos para áreas sociais e o impacto econômico de prêmios bilionários na economia brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Economia",
+        "Loterias",
+        "Política Pública",
+        "Caixa Econômica Federal"
+      ],
+      "subjects": [
+        "Economia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+      "publishedAt": "2026-12-30T22:51:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T02:21:25.265Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "25d30d132c1b3e1baf497624",
+      "title": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
+      "summary": "O Ministério da Cultura assinou termos de compromisso com 16 organizações da sociedade civil selecionadas no 2º Edital de Pontões de Cultura Viva. As parcerias somam R$ 9,08 milhões e preveem ações de formação, intercâmbio de conhecimentos, comunicação e mobilização cultural em todo o país.",
+      "repertoryTip": "Cite como exemplo de política pública de fomento à cultura e descentralização de recursos para a sociedade civil, útil em redações sobre patrimônio cultural, direitos culturais e democratização do acesso à arte.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Política Cultural",
+        "Pontos de Cultura",
+        "Sociedade Civil",
+        "Ministério da Cultura"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais",
+      "publishedAt": "2026-12-30T22:25:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T02:21:25.265Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2e977bda8bea0a6a410d58ba",
       "title": "STF nega redução de pena de Bolsonaro sob nova lei da dosimetria",
       "summary": "Ministro Alexandre de Moraes negou redução da pena de Jair Bolsonaro, alegando que ele seria líder de organização criminosa. A defesa anunciou recurso e o caso pode ser julgado pela Primeira Turma do STF.",
@@ -3493,6 +3551,34 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T03:21:17.886Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "f87533a76fa4f14d65342640",
+      "title": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
+      "summary": "O concurso especial da Mega da Virada 2026 tem prêmio estimado em mais de R$ 1 bilhão, o maior da história. As apostas podem ser registradas até as 22h do dia 31 de dezembro de 2026, e o sorteio está previsto para 1º de janeiro de 2027, às 11h.",
+      "repertoryTip": "Apoie argumentos sobre consumo, jogos de azar, distribuição de renda e o papel das loterias na arrecadação de recursos para políticas públicas sociais e esportivas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Loterias",
+        "Distribuição de Renda",
+        "Consumo",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/loterias/noticia/2026/12/30/mega-da-virada-2026-paga-r-1-bi-ate-quando-posso-jogar.ghtml",
+      "publishedAt": "2026-12-30T03:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T02:21:25.265Z",
+      "relevanceScore": 3
     },
     {
       "id": "2b87e9411b74a7e191a014a9",
@@ -39114,6 +39200,15 @@
   ],
   "syncRuns": [
     {
+      "id": 865,
+      "checkedAt": "2026-12-31T02:21:14.102Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 864,
       "checkedAt": "2026-12-31T01:51:10.857Z",
       "sourcesChecked": 33,
@@ -39283,16 +39378,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 845,
-      "checkedAt": "2026-12-30T16:21:11.683Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T01:51:10.857Z"
+  "updatedAt": "2026-12-31T02:21:14.102Z"
 }
