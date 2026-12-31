@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "id": "e9a5cb86f84a691e4ebe19be",
+      "title": "EUA x Cuba: veículos militares e soldados são posicionados em Havana",
+      "summary": "Veículos militares armados e soldados foram posicionados em vários pontos estratégicos de Havana, capital de Cuba. A movimentação ocorre em meio ao reforço da presença militar pelas Forças Armadas cubanas após ataques dos Estados Unidos.",
+      "repertoryTip": "Cite em redações sobre geopolítica, relações internacionais e tensões entre EUA e Cuba, abordando soberania nacional e conflitos globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml",
+      "publishedAt": "2026-12-31T15:00:56.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T15:21:28.380Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "cf95f8ba2da8b09157fecf46",
+      "title": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+      "summary": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. O desconto foi reduzido de R$ 0,89 para R$ 0,79 por litro de gasolina A, conforme decreto publicado no Diário Oficial da União.",
+      "repertoryTip": "Cite como exemplo de política fiscal e tributária brasileira, discutindo o impacto dos preços dos combustíveis na inflação e no orçamento das famílias.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Política Fiscal",
+        "Combustíveis",
+        "Tributação",
+        "Economia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "publishedAt": "2026-12-31T14:52:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T15:21:28.380Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4a90317200c89e518ba8e7a6",
+      "title": "Covid-19: crianças e idosos concentram 74% das hospitalizações",
+      "summary": "Dados do Ministério da Saúde indicam que crianças e idosos concentram 74% das hospitalizações por covid-19. Mais de 90% dos menores de 2 anos internados não estavam vacinados, e o risco de morte é maior na população com 60 anos ou mais.",
+      "repertoryTip": "Use como repertório sobre saúde pública, vacinação e vulnerabilidade de grupos de risco no SUS, abordando a importância da imunização infantil e do idoso.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Vacinação",
+        "Covid-19",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes",
+      "publishedAt": "2026-12-31T14:49:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T15:21:28.380Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "79455b5f11e198f5db5b950e",
+      "title": "Mega da Virada: por que apostamos mesmo sabendo que a chance é tão pequena?",
+      "summary": "Com prêmio estimado em R$ 1 bilhão, a Mega da Virada mobiliza famílias brasileiras. O concurso é analisado como um laboratório de economia, estatística e comportamento, ajudando a entender decisões diante de um futuro incerto.",
+      "repertoryTip": "Explore na redação temas como comportamento humano, estatística, esperança e o papel das loterias na sociedade, conectando economia e psicologia social.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Loteria",
+        "Comportamento Humano",
+        "Economia",
+        "Estatística"
+      ],
+      "subjects": [
+        "Matemática",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/mega-da-virada-por-que-apostamos-mesmo-sabendo-que-a-chance-e-tao-pequena-299704",
+      "publishedAt": "2026-12-31T14:31:26.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T15:21:28.380Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "54cb4d6d7c09f90bfeff7a72",
       "title": "A química que fornece as cores dos fogos de artifício do Ano Novo",
       "summary": "As cores e os formatos dos fogos de artifício são criados por reações químicas cuidadosamente controladas. Diferentes substâncias produzem cada um dos efeitos observados no céu, demonstrando a tabela periódica em ação durante espetáculos pirotécnicos.",
@@ -306,6 +422,35 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T12:21:28.507Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "dab5e3029a6e7ca941d7ce50",
+      "title": "Mega da Virada recebe apostas até as 22h de hoje; prêmio é R$ 1 bilhão",
+      "summary": "As apostas na Mega-Sena da Virada (concurso 3.100) podem ser feitas até as 22h do dia 31 de dezembro, em casas lotéricas e canais digitais da Caixa. O prêmio é de R$ 1 bilhão.",
+      "repertoryTip": "Utilize como exemplo de fenômeno social de massa e mobilização popular em torno de prêmios bilionários, discutindo aspectos culturais e econômicos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Loteria",
+        "Cultura Brasileira",
+        "Economia",
+        "Apostas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-da-virada-recebe-apostas-ate-22h-de-hoje-premio-e-r-1-bilhao",
+      "publishedAt": "2026-12-31T12:17:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T15:21:28.380Z",
+      "relevanceScore": 3
     },
     {
       "id": "f6e3943a76962853bf8f0316",
@@ -40982,6 +41127,15 @@
   ],
   "syncRuns": [
     {
+      "id": 891,
+      "checkedAt": "2026-12-31T15:21:11.876Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 890,
       "checkedAt": "2026-12-31T14:51:06.480Z",
       "sourcesChecked": 33,
@@ -41151,16 +41305,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 871,
-      "checkedAt": "2026-12-31T05:21:10.688Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T14:51:06.480Z"
+  "updatedAt": "2026-12-31T15:21:11.876Z"
 }
