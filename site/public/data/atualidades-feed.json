@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "ffd0d719232283435ab4d287",
+      "title": "ONS prepara medidas para controlar excedente de energia solar e eólica",
+      "summary": "O crescimento da geração solar e eólica exige novas medidas para evitar desequilíbrios no sistema elétrico brasileiro. Em 2027, o ONS pretende implantar o Esquema Regional de Alívio de Geração (ERAG), mecanismo automático para reduzir a geração em situações excepcionais de excesso de energia.",
+      "repertoryTip": "Cite como exemplo de desafio da transição energética e necessidade de planejamento estatal na gestão de fontes renováveis no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Energia Renovável",
+        "Sistema Elétrico",
+        "Transição Energética"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+      "publishedAt": "2026-12-31T17:12:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T17:21:50.171Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b0c2230a6ec2ace6e82a5f22",
+      "title": "Dívidas do MEI serão perdoadas automaticamente a partir de 1º de janeiro",
+      "summary": "Microempreendedores Individuais com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente, sem pedido, pagamento de taxas ou contratação de profissionais. A medida está prevista em lei complementar sancionada em outubro do ano passado.",
+      "repertoryTip": "Use para discutir formalização do trabalho, inclusão produtiva e políticas de apoio ao pequeno empreendedor no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Microempreendedor Individual",
+        "Inclusão Produtiva",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+      "publishedAt": "2026-12-31T17:06:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T17:21:50.171Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "4cafb5a3fca40dcadb8d7604",
       "title": "Ciclone causa mortes e deixa mais de 1 milhão sem luz no RS",
       "summary": "Temporais atingiram 165 municípios do Rio Grande do Sul, deixando duas pessoas mortas e 16 feridas. Em Porto Alegre, a ventania provocou o cancelamento da festa de Réveillon.",
@@ -868,6 +922,89 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T12:21:28.507Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "89c64f0af6d1583ad4133320",
+      "title": "Cabo Verde deve ter colheita de milho 55% abaixo da média, alerta FAO",
+      "summary": "Chuvas atrasadas e menor área plantada levarão a colheita de milho a ficar 55% abaixo da média em Cabo Verde. O alerta da FAO aponta um ano crítico para o único cereal cultivado no arquipélago, com impacto na segurança alimentar.",
+      "repertoryTip": "Cite como evidência de vulnerabilidade climática e insegurança alimentar em regiões afetadas por mudanças nos padrões de chuva.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Segurança Alimentar",
+        "Mudanças Climáticas",
+        "Agricultura"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855286",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T17:21:50.171Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6344b5cd4bdbe1f0b2003751",
+      "title": "Comércio internacional de produtos florestais atinge US$ 489 bilhões",
+      "summary": "O comércio internacional de produtos florestais atingiu US$ 489 bilhões, com a China liderando as exportações líquidas, seguida pelo Brasil. Desde 2021, o consumo de madeira em tora para fins industriais cresce no Brasil, enquanto Canadá, Rússia e Estados Unidos indicam queda.",
+      "repertoryTip": "Use para abordar extrativismo florestal, balança comercial e o papel do Brasil no mercado global de produtos florestais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental"
+      ],
+      "topics": [
+        "Comércio Internacional",
+        "Produtos Florestais",
+        "Balança Comercial"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855282",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T17:21:50.171Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "0a2cbe3076b0853f82e18f94",
+      "title": "Jovem brasileiro participa de encontro de Embaixadores da Paz em Omã",
+      "summary": "Representantes da juventude de 20 países se reuniram em Mascate, Omã, para compartilhar ideias e ações que promovem diálogo e compreensão. O brasileiro Evandro da Silva Almeida Júnior produz reportagens sobre o impacto das mudanças climáticas nos conflitos.",
+      "repertoryTip": "Cite como exemplo de engajamento juvenil na construção da paz e articulação entre clima e conflitos internacionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Juventude",
+        "Mudanças Climáticas"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855285",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T17:21:50.171Z",
+      "relevanceScore": 3
     },
     {
       "id": "28d71c9b32d383218c381950",
@@ -41462,6 +41599,15 @@
   ],
   "syncRuns": [
     {
+      "id": 895,
+      "checkedAt": "2026-12-31T17:21:33.748Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 894,
       "checkedAt": "2026-12-31T16:51:28.059Z",
       "sourcesChecked": 33,
@@ -41631,16 +41777,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 875,
-      "checkedAt": "2026-12-31T07:21:05.747Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T16:51:28.059Z"
+  "updatedAt": "2026-12-31T17:21:33.748Z"
 }
