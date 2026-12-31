@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "d319178a177d124ba04a6753",
+      "title": "Guterres destaca 'autoridade moral' do Brasil em tensões internacionais",
+      "summary": "O secretário-geral da ONU, António Guterres, afirmou que o Brasil possui autoridade moral diante do cenário de tensões geopolíticas globais. A declaração foi feita em entrevista ao Podcast ONU News divulgada em 30 de dezembro de 2026.",
+      "repertoryTip": "Use como repertório de relações internacionais e papel do Brasil na geopolítica, especialmente em redações sobre soberania, multilateralismo e liderança de países emergentes.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "ONU",
+        "Geopolítica",
+        "Relações Internacionais",
+        "Brasil no Mundo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/deixando-a-onu-guterres-diz-que-brasil-tem-autoridade-moral-em-meio-a-tensoes-internacionais.ghtml",
+      "publishedAt": "2026-12-31T00:17:03.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:21:22.006Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "d9b79c8fb9c6ca14480a9770",
       "title": "PF prepara esquema de segurança para posse presidencial",
       "summary": "A Polícia Federal prepara esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva em seu quarto mandato, prevista para 5 de janeiro em Brasília. Agentes federais atuarão para garantir a segurança de autoridades nacionais e internacionais.",
@@ -84,6 +113,35 @@
       "publishedAt": "2026-12-30T23:19:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T23:51:49.199Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "aa76a9fba5537c912285392a",
+      "title": "Lula anuncia 21 novos ministros e confirma 41 pastas para quarto mandato",
+      "summary": "O presidente Luiz Inácio Lula da Silva anunciou 21 nomes para compor o ministério de seu quarto mandato, que começa em 5 de janeiro. Com o anúncio, ficam confirmados 41 ministérios, incluindo Rafael Fonteles na Educação e Marco Aurélio de Carvalho na Justiça.",
+      "repertoryTip": "Cite como exemplo de composição do Executivo federal e articulação política na transição de governo, útil para redações sobre democracia, gestão pública e educação no Brasil.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao",
+        "social"
+      ],
+      "topics": [
+        "Governo Federal",
+        "Ministérios",
+        "Política Pública",
+        "Educação"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+      "publishedAt": "2026-12-30T22:51:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:21:22.006Z",
       "relevanceScore": 5
     },
     {
@@ -197,6 +255,64 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T20:21:29.057Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "004c0246f1ed13245e951ebe",
+      "title": "Formação da base aliada será decisiva para votações no Congresso",
+      "summary": "Cientista político aponta que a formação da base aliada será decisiva para aprovar propostas do governo na Câmara e no Senado, com negociações mais difíceis em temas da pauta conservadora.",
+      "repertoryTip": "Use para ilustrar o funcionamento do Legislativo, a importância da base aliada e os desafios da governabilidade em redações sobre política e cidadania.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Congresso Nacional",
+        "Base Aliada",
+        "Governabilidade",
+        "Legislação"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333492-formacao-da-base-aliada-sera-decisiva-para-as-votacoes-na-camara-e-no-senado",
+      "publishedAt": "2026-12-30T19:50:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:21:22.006Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6c2095f60f8d563cfa0106ce",
+      "title": "Embrapa divulga cartilha com cuidados para produção de leite de qualidade",
+      "summary": "A Embrapa elaborou cartilha gratuita com boas práticas de ordenha para propriedades familiares, incluindo cuidados com equipamentos e teste da caneca para identificar sinais de mastite.",
+      "repertoryTip": "Cite como exemplo de tecnologia social e assistência técnica à agricultura familiar, relevante para redações sobre segurança alimentar, desenvolvimento rural e inovação no campo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Agricultura Familiar",
+        "Segurança Alimentar",
+        "Tecnologia Social",
+        "Embrapa"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/30/da-ordenha-ao-queijo-veja-os-cuidados-para-produzir-leite-de-qualidade.ghtml",
+      "publishedAt": "2026-12-30T19:34:22.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:21:22.006Z",
+      "relevanceScore": 3
     },
     {
       "id": "5395ef8c832c7b4470282847",
@@ -613,6 +729,35 @@
       "publishedAt": "2026-12-30T18:18:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T20:21:29.057Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "394ad4839ec459e94b300f2a",
+      "title": "Lei concede prêmio de R$ 500 mil a jogadoras da seleção feminina de 1995",
+      "summary": "Nova lei concede prêmio de R$ 500 mil às jogadoras da seleção feminina de futebol da Copa de 1995 como reparação histórica pela falta de apoio às pioneiras da modalidade no Brasil.",
+      "repertoryTip": "Cite em redações sobre igualdade de gênero, valorização do esporte feminino e políticas de reparação histórica no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Igualdade de Gênero",
+        "Futebol Feminino",
+        "Reparação Histórica",
+        "Direitos das Mulheres"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Educação Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333311-lei-concede-premio-de-r-500-mil-a-jogadoras-da-selecao-feminina-de-futebol-da-copa-de-1995",
+      "publishedAt": "2026-12-30T18:17:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:21:22.006Z",
       "relevanceScore": 4
     },
     {
@@ -38720,6 +38865,15 @@
   ],
   "syncRuns": [
     {
+      "id": 861,
+      "checkedAt": "2026-12-31T00:21:07.676Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 860,
       "checkedAt": "2026-12-30T23:51:33.256Z",
       "sourcesChecked": 33,
@@ -38889,16 +39043,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 841,
-      "checkedAt": "2026-12-30T14:21:09.352Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-30T23:51:33.256Z"
+  "updatedAt": "2026-12-31T00:21:07.676Z"
 }
