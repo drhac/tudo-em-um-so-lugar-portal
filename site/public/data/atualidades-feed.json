@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "434c3113287e1addb0825723",
+      "title": "Lula confirma Jorge Viana no Ministério do Meio Ambiente",
+      "summary": "O presidente Lula anunciou a nomeação do ex-governador do Acre Jorge Viana para assumir o Ministério do Meio Ambiente em janeiro de 2027. A decisão ocorre em meio à mobilização de ambientalistas pela permanência de Marina Silva na pasta.",
+      "repertoryTip": "Cite como exemplo de tensão entre diferentes visões de política ambiental no governo federal e os desafios da governança socioambiental no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "historico",
+        "geografico"
+      ],
+      "topics": [
+        "Meio Ambiente",
+        "Política Pública",
+        "Amazônia",
+        "Governo Federal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "((o))eco",
+      "sourceDomain": "oeco.org.br",
+      "sourceUrl": "https://oeco.org.br/noticias/lula-confirma-jorge-viana-no-meio-ambiente/",
+      "publishedAt": "2026-12-31T03:16:57.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T03:21:36.709Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "4f7482ef0344b919ff929f39",
+      "title": "Cubano relata noite de bombardeio dos EUA em Havana",
+      "summary": "O produtor musical cubano Yunior Sanchez registrou ataques dos EUA em Havana, descrevendo o momento das explosões e a incerteza sobre a natureza dos estrondos. Aviões-caça norte-americanos bombardeavam instalações na cidade.",
+      "repertoryTip": "Cite como exemplo de conflito internacional envolvendo EUA e Cuba, abordando impactos humanitários e tensões geopolíticas na região.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Internacional",
+        "Cuba",
+        "EUA",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/ninguem-quer-uma-guerra-cubano-relata-noite-de-bombardeio-dos-eua-e-diz-ter-esperanca-de-mudanca.ghtml",
+      "publishedAt": "2026-12-31T03:00:02.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T03:21:36.709Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "cbc206123dd7a6b21ffd1a57",
       "title": "Lula busca posto internacional para Marina Silva na área ambiental",
       "summary": "O presidente Luiz Inácio Lula da Silva afirmou que buscará um cargo internacional para que Marina Silva represente o Brasil. Ele destacou que Marina é uma das pessoas mais respeitadas no mundo na questão ambiental.",
@@ -140,6 +198,32 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-31T00:21:22.006Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "607bff268e884dd6f8d6fe9d",
+      "title": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
+      "summary": "A Polícia Civil e o Ministério Público do Rio de Janeiro investigam o naufrágio de uma lancha em Armação dos Búzios que deixou quatro mortos, incluindo o goleiro do Santos Diógenes Vinicius da Silva e seu filho. Serão apuradas causas e responsabilidades criminais.",
+      "repertoryTip": "Use com cautela como exemplo de acidente com repercussão nacional, evitando sensacionalismo e focando em aspectos de segurança e responsabilidade.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Acidente",
+        "Responsabilidade Criminal"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
+      "publishedAt": "2026-12-30T23:49:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T03:21:36.709Z",
+      "relevanceScore": 3
     },
     {
       "id": "d9b79c8fb9c6ca14480a9770",
@@ -424,6 +508,35 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-31T01:51:23.680Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "f143ea639687882f178213cd",
+      "title": "Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça",
+      "summary": "Manifestantes, incluindo povos indígenas, comunidades tradicionais e movimentos sociais, protestam em frente à Prefeitura de Santarém, no Pará, contra queimadas e fumaça que intoxicam a população há meses. Um manifestante foi preso pela Polícia Militar.",
+      "repertoryTip": "Use para ilustrar o impacto ambiental e social das queimadas na Amazônia e a mobilização da sociedade civil por direitos à saúde e ao meio ambiente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Queimadas",
+        "Amazônia",
+        "Direitos Humanos",
+        "Saúde Pública"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca",
+      "publishedAt": "2026-12-30T20:48:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T03:21:36.709Z",
+      "relevanceScore": 5
     },
     {
       "id": "d080e9cb08cf77051fa8c9c6",
@@ -1066,6 +1179,35 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-31T02:51:55.008Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "4eb97f2017c1e2015b3c97e5",
+      "title": "Marco Rubio influencia política 'linha dura' de Trump para a América Latina",
+      "summary": "Marco Rubio, filho de imigrantes cubanos e secretário de Estado, atua na política de linha dura de Trump para a América Latina, com foco em negociações com Cuba. Ele já foi um dos principais críticos de Trump.",
+      "repertoryTip": "Repertório para geopolítica internacional, mostrando a influência de figuras com origem migratória na formulação de políticas externas dos EUA.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Geopolítica",
+        "América Latina",
+        "Relações Internacionais",
+        "Imigração"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c8933krld9rgo",
+      "publishedAt": "2026-12-30T18:08:30.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T03:21:36.709Z",
+      "relevanceScore": 4
     },
     {
       "id": "61a5764bb2aa82300d852e62",
@@ -39337,6 +39479,15 @@
   ],
   "syncRuns": [
     {
+      "id": 867,
+      "checkedAt": "2026-12-31T03:21:23.890Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 866,
       "checkedAt": "2026-12-31T02:51:17.143Z",
       "sourcesChecked": 33,
@@ -39506,16 +39657,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 847,
-      "checkedAt": "2026-12-30T17:21:10.467Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T02:51:17.143Z"
+  "updatedAt": "2026-12-31T03:21:23.890Z"
 }
