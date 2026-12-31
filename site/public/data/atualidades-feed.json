@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "4cafb5a3fca40dcadb8d7604",
+      "title": "Ciclone causa mortes e deixa mais de 1 milhão sem luz no RS",
+      "summary": "Temporais atingiram 165 municípios do Rio Grande do Sul, deixando duas pessoas mortas e 16 feridas. Em Porto Alegre, a ventania provocou o cancelamento da festa de Réveillon.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e vulnerabilidade urbana em redações sobre mudanças climáticas e gestão de riscos ambientais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Desastres Ambientais",
+        "Rio Grande do Sul"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ciclone-causa-mortes-e-deixa-mais-de-1-milh%C3%A3o-sem-luz-no-rs/a-80327300?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-31T16:30:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:51:39.165Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "8ef6272266bae9aa08f450e8",
+      "title": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
+      "summary": "A Anvisa autorizou a comercialização de lava-louças e desinfetantes da marca Ypê produzidos a partir de janeiro de 2025, após apresentação de laudos satisfatórios. Os produtos haviam sido suspensos em maio.",
+      "repertoryTip": "Cite em redações sobre vigilância sanitária, proteção do consumidor e papel de agências reguladoras na saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Anvisa",
+        "Vigilância Sanitária",
+        "Produtos de Limpeza"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
+      "publishedAt": "2026-12-31T16:24:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:51:39.165Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "e024413631246d5b8ccc0d8c",
       "title": "Fiocruz alerta para riscos associados a ondas de calor e interrupções de energia e água no Rio de Janeiro",
       "summary": "A Fiocruz emitiu alerta sobre os riscos associados a ondas de calor e interrupções de energia e água no Rio de Janeiro. O comunicado destaca impactos na saúde pública decorrentes desses eventos climáticos.",
@@ -86,6 +139,33 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T16:21:49.866Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "fd7680fa730072b56f633b81",
+      "title": "Sul do país terá maiores volumes de chuva até 4 de janeiro",
+      "summary": "O Inmet prevê acumulados de precipitação entre 100 e 200 mm no Rio Grande do Sul, podendo alcançar 250 mm em pontos isolados do noroeste gaúcho, devido a sistemas meteorológicos e instabilidade.",
+      "repertoryTip": "Aplique em discussões sobre prevenção de desastres naturais, planejamento urbano e impactos de fenômenos climáticos extremos na população.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Meteorologia",
+        "Chuvas",
+        "Inmet"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro",
+      "publishedAt": "2026-12-31T15:51:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:51:39.165Z",
+      "relevanceScore": 4
     },
     {
       "id": "3d23aae32a5dafd1f1ee5d1a",
@@ -593,6 +673,34 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T13:21:31.550Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "1ff997a31a1e9ba93aa1998e",
+      "title": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
+      "summary": "O governo cubano libertou o opositor Manuel Cuesta Morua, preso em Havana após ataque americano contra instalações militares. Ele seguirá em prisão domiciliar, segundo ONG.",
+      "repertoryTip": "Use como repertório sobre direitos humanos, democracia e tensões geopolíticas entre Cuba e Estados Unidos em redações de ciências humanas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Cuba",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/cuba-liberta-lider-opositor.ghtml",
+      "publishedAt": "2026-12-31T12:44:37.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T16:51:39.165Z",
+      "relevanceScore": 5
     },
     {
       "id": "b83df8beddfebbe8e78152f7",
@@ -41354,6 +41462,15 @@
   ],
   "syncRuns": [
     {
+      "id": 894,
+      "checkedAt": "2026-12-31T16:51:28.059Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 893,
       "checkedAt": "2026-12-31T16:21:29.142Z",
       "sourcesChecked": 31,
@@ -41523,16 +41640,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 874,
-      "checkedAt": "2026-12-31T06:51:34.128Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T16:21:29.142Z"
+  "updatedAt": "2026-12-31T16:51:28.059Z"
 }
