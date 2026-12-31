@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "cbc206123dd7a6b21ffd1a57",
+      "title": "Lula busca posto internacional para Marina Silva na área ambiental",
+      "summary": "O presidente Luiz Inácio Lula da Silva afirmou que buscará um cargo internacional para que Marina Silva represente o Brasil. Ele destacou que Marina é uma das pessoas mais respeitadas no mundo na questão ambiental.",
+      "repertoryTip": "Cite como exemplo de protagonismo brasileiro na diplomacia ambiental e na defesa do desenvolvimento sustentável em redações sobre meio ambiente e relações internacionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Diplomacia Ambiental",
+        "Marina Silva",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+      "publishedAt": "2026-12-31T00:45:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:51:30.618Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "decadf8af5cf4fd5545e86e1",
+      "title": "Grupo Pão de Açúcar fecha acordo e reduz dívida de R$ 10,3 bi para R$ 2,47 bi",
+      "summary": "O Grupo Pão de Açúcar (GPA) anunciou acordo com o governo federal que garante desconto de 75,9% sobre R$ 10,3 bilhões em dívidas e contingências tributárias federais. O acordo foi firmado com a PGFN e a Receita Federal.",
+      "repertoryTip": "Use como exemplo de renegociação de dívidas tributárias, papel da Receita Federal e PGFN, e impacto de acordos fiscais na economia brasileira.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Dívida Tributária",
+        "PGFN",
+        "Receita Federal",
+        "Economia"
+      ],
+      "subjects": [
+        "Economia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml",
+      "publishedAt": "2026-12-31T00:24:52.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:51:30.618Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "5d0733192d5cba5634c66126",
+      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+      "summary": "O governo brasileiro enviou manifestação ao USTR alertando que a tarifa proposta de 10% sobre aeronaves prontas do Brasil prejudica os Estados Unidos. O governo refutou os argumentos de Donald Trump para adoção de novas taxas.",
+      "repertoryTip": "Use como repertório sobre protecionismo comercial, relações Brasil-EUA e impacto de tarifas na indústria aeronáutica e no comércio internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Comércio Internacional",
+        "Tarifas",
+        "Brasil-EUA"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "publishedAt": "2026-12-31T00:22:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:51:30.618Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d319178a177d124ba04a6753",
       "title": "Guterres destaca 'autoridade moral' do Brasil em tensões internacionais",
       "summary": "O secretário-geral da ONU, António Guterres, afirmou que o Brasil possui autoridade moral diante do cenário de tensões geopolíticas globais. A declaração foi feita em entrevista ao Podcast ONU News divulgada em 30 de dezembro de 2026.",
@@ -732,6 +816,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "58454a71642d5692b3909fd5",
+      "title": "Toledo, no Paraná, recebe título de Capital Nacional da Proteína Animal",
+      "summary": "Nova lei entrou em vigor nesta semana concedendo a Toledo, no Paraná, o título de Capital Nacional da Proteína Animal.",
+      "repertoryTip": "Cite como exemplo de identidade regional, agronegócio e desenvolvimento econômico local no Paraná, conectando com pautas de produção alimentar e geração de empregos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Agronegócio",
+        "Proteína Animal",
+        "Desenvolvimento Regional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1333243-toledo-no-parana-recebe-titulo-de-capital-nacional-da-proteina-animal",
+      "publishedAt": "2026-12-30T18:18:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:51:30.618Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "394ad4839ec459e94b300f2a",
       "title": "Lei concede prêmio de R$ 500 mil a jogadoras da seleção feminina de 1995",
       "summary": "Nova lei concede prêmio de R$ 500 mil às jogadoras da seleção feminina de futebol da Copa de 1995 como reparação histórica pela falta de apoio às pioneiras da modalidade no Brasil.",
@@ -1008,6 +1119,34 @@
       "publishedAt": "2026-12-30T16:54:00.000Z",
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T18:21:37.079Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "27b6b179de036b6745f841be",
+      "title": "Ajuste fiscal deve dominar o debate econômico em 2027",
+      "summary": "O ajuste fiscal deve dominar o debate econômico em 2027. Outro desafio será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que substituirá PIS, Cofins e parte do IPI.",
+      "repertoryTip": "Cite em redações sobre política fiscal, reforma tributária e gestão de contas públicas no Brasil, conectando com justiça social e distribuição de renda.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Ajuste Fiscal",
+        "Reforma Tributária",
+        "Política Econômica"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Câmara",
+      "sourceDomain": "www.camara.leg.br",
+      "sourceUrl": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+      "publishedAt": "2026-12-30T16:52:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T00:51:30.618Z",
       "relevanceScore": 4
     },
     {
@@ -38865,6 +39004,15 @@
   ],
   "syncRuns": [
     {
+      "id": 862,
+      "checkedAt": "2026-12-31T00:51:18.329Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 861,
       "checkedAt": "2026-12-31T00:21:07.676Z",
       "sourcesChecked": 33,
@@ -39034,16 +39182,7 @@
       "itemsAdded": 6,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 842,
-      "checkedAt": "2026-12-30T14:51:09.427Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T00:21:07.676Z"
+  "updatedAt": "2026-12-31T00:51:18.329Z"
 }
