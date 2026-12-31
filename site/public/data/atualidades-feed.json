@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "5496544680636874bb6147ad",
+      "title": "Novo governo Lula amplia PT e Centrão na Esplanada com 41 ministros",
+      "summary": "O presidente amplia o espaço do PT e do Centrão para garantir apoio no Congresso. A nova equipe terá 41 ministros, com Marina Silva e Fernando Haddad de fora e menor participação feminina no quarto mandato.",
+      "repertoryTip": "Use para discutir a formação de bases aliadas no presidencialismo de coalizão e a representatividade de gênero no poder executivo brasileiro.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Governo Federal",
+        "Ministérios",
+        "Participação Feminina"
+      ],
+      "subjects": [
+        "História",
+        "Sociologia",
+        "Filosofia"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-31T17:32:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T17:51:23.384Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "ffd0d719232283435ab4d287",
       "title": "ONS prepara medidas para controlar excedente de energia solar e eólica",
       "summary": "O crescimento da geração solar e eólica exige novas medidas para evitar desequilíbrios no sistema elétrico brasileiro. Em 2027, o ONS pretende implantar o Esquema Regional de Alívio de Geração (ERAG), mecanismo automático para reduzir a geração em situações excepcionais de excesso de energia.",
@@ -1005,6 +1033,33 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T17:21:50.171Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "bf17fcee88e0a696f33b8205",
+      "title": "ONU aprova orçamento de US$ 3,39 bi para 2027 com cortes e restrições",
+      "summary": "A ONU aprovou um orçamento global de US$ 3,39 bilhões para 2027, destinando US$ 414,6 milhões a missões políticas especiais e US$ 70 milhões a equipes nacionais, com restrições financeiras.",
+      "repertoryTip": "Cite como exemplo de governança global e desafios de financiamento de organismos internacionais em redações sobre geopolítica e cooperação internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "ONU",
+        "Orçamento Global",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855288",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T17:51:23.384Z",
+      "relevanceScore": 4
     },
     {
       "id": "28d71c9b32d383218c381950",
@@ -6150,6 +6205,29 @@
       "publishedDate": "2026-12-29",
       "curatedAt": "2026-12-29T22:51:43.480Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c695f1912e627c82a3dab066",
+      "title": "UEM registra incêndio no Centro de Convenções e investigação policial",
+      "summary": "Um incêndio no Centro de Convenções da UEM foi controlado pelo Corpo de Bombeiros. A universidade entregou imagens de monitoramento à Polícia Civil para investigação da ocorrência.",
+      "repertoryTip": "Pode ser citado como exemplo de gestão de riscos e segurança patrimonial em instituições públicas de ensino superior.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "UEM",
+        "Segurança Pública",
+        "Instituições de Ensino"
+      ],
+      "subjects": [
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/uem-registra-ocorrencia-policial-apos-incendio-no-centro-de-convencoes",
+      "publishedAt": "2026-12-29T22:13:28.000Z",
+      "publishedDate": "2026-12-29",
+      "curatedAt": "2026-12-31T17:51:23.384Z",
+      "relevanceScore": 3
     },
     {
       "id": "ae7413bd431b9eaa76206bdd",
@@ -41599,6 +41677,15 @@
   ],
   "syncRuns": [
     {
+      "id": 896,
+      "checkedAt": "2026-12-31T17:51:07.263Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 895,
       "checkedAt": "2026-12-31T17:21:33.748Z",
       "sourcesChecked": 33,
@@ -41768,16 +41855,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 876,
-      "checkedAt": "2026-12-31T07:51:07.214Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T17:21:33.748Z"
+  "updatedAt": "2026-12-31T17:51:07.263Z"
 }
