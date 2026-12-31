@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "12c6b0e980059004eaa3c246",
+      "title": "Paquistão diz que 45 militantes e 23 soldados foram mortos em dois confrontos",
+      "summary": "As Forças Armadas do Paquistão informaram que 45 militantes foram mortos em dois confrontos distintos nas províncias de Baluchistão e Khyber Pakhtunkhwa. Um total de 23 soldados paquistaneses morreu nessas operações.",
+      "repertoryTip": "Use para abordar conflitos internos, segurança pública e instabilidade em regiões estratégicas do sul da Ásia, relevante para questões de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Paquistão",
+        "Conflito Armado",
+        "Segurança Pública",
+        "Ásia Meridional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/paquistao-diz-que-45-militantes-e-23-soldados-foram-mortos-em-dois-confrontos.ghtml",
+      "publishedAt": "2026-12-31T21:15:47.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T21:51:41.007Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bc896f663b3d36f867c9cd23",
+      "title": "Venezuela: um ano de transição sob tutela dos EUA e sem eleições",
+      "summary": "Um ano após a captura de Maduro, reformas econômicas avançam na Venezuela, mas a democratização segue sem prazo. A reportagem analisa os limites e riscos do modelo imposto pelos Estados Unidos.",
+      "repertoryTip": "Cite como exemplo de geopolítica e influência de potências externas em processos de transição política, discutindo soberania nacional e democracia em redações de ENEM, UFPR, UEL e UEM.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Venezuela",
+        "Geopolítica",
+        "Estados Unidos",
+        "Democracia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/venezuela-um-ano-de-transi%C3%A7%C3%A3o-sob-tutela-dos-eua-e-sem-elei%C3%A7%C3%B5es/a-80327683?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-31T21:08:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T21:51:41.007Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b6b56f5313e85851889a1c2e",
+      "title": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
+      "summary": "Donald Trump afirmou à NBC News que foi informado, com base em inteligência israelense, de que drones vindos de Cuba poderiam ter como alvo sua propriedade no sul da Flórida, mas minimizou o perigo potencial.",
+      "repertoryTip": "Aplique em discussões sobre relações internacionais, tensões entre EUA e Cuba e segurança nacional, servindo como repertório para Redação e Geografia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Estados Unidos",
+        "Cuba",
+        "Relações Internacionais",
+        "Segurança Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-diz-ter-sido-informado-de-que-drones-de-cuba-poderiam-ter-como-alvo-sua-propriedade-afirma-nbc.ghtml",
+      "publishedAt": "2026-12-31T20:44:03.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T21:51:41.007Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "77de732b1c573522ee12f2d2",
       "title": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha até abril de 2027",
       "summary": "A Agência Nacional de Aviação Civil (Anac) aprovou a revisão do cronograma das obras de recuperação do pavimento do Aeroporto de Fernando de Noronha (PE). O novo prazo para conclusão dos serviços na pista de pouso e decolagem é 30 de abril de 2027, ante a previsão anterior de 31 de dezembro de 2026. A decisão consta na Portaria nº 20.606.",
@@ -84,6 +170,35 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T19:21:39.208Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "d4b73987d094aeb328c614d8",
+      "title": "Corridas de rua marcam a virada do ano e inspiram metas para 2027",
+      "summary": "A 101ª edição da corrida de São Silvestre contou com cerca de 46 mil inscritos em São Paulo. Outras cidades brasileiras também realizaram provas na virada do ano, como a 17ª São Silvestre do Cerrado, entre Goiânia e Trindade.",
+      "repertoryTip": "Cite para trabalhar temas de saúde pública, qualidade de vida e incentivo à prática esportiva como política de bem-estar social na Redação do ENEM e vestibulares.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Esporte",
+        "Qualidade de Vida",
+        "Atividade Física"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027",
+      "publishedAt": "2026-12-31T18:17:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T21:51:41.007Z",
+      "relevanceScore": 3
     },
     {
       "id": "698cf537e713ca107ed78c8d",
@@ -41848,6 +41963,15 @@
   ],
   "syncRuns": [
     {
+      "id": 904,
+      "checkedAt": "2026-12-31T21:51:27.261Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 903,
       "checkedAt": "2026-12-31T21:21:12.467Z",
       "sourcesChecked": 33,
@@ -42017,16 +42141,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 884,
-      "checkedAt": "2026-12-31T11:51:12.561Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T21:21:12.467Z"
+  "updatedAt": "2026-12-31T21:51:27.261Z"
 }
