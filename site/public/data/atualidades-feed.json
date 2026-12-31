@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "e766ad51ea83e6870eb4028b",
+      "title": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
+      "summary": "O presidente Donald Trump sancionou lei que proíbe carros chineses nos Estados Unidos pelo menos até 2042. Parlamentares americanos manifestaram preocupações com segurança nacional e empregos no país.",
+      "repertoryTip": "Cite como exemplo de protecionismo comercial e tensões geopolíticas entre EUA e China, abordando soberania econômica e disputas tecnológicas na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Comércio Internacional",
+        "EUA",
+        "China"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
+      "publishedAt": "2026-12-31T05:42:25.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T05:52:16.064Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "527389ca1cdbfe0603643bcb",
+      "title": "Por que Trump terá dificuldade para replicar em Cuba o que fez na Venezuela",
+      "summary": "Após a captura de Nicolás Maduro, o presidente cubano Miguel Díaz-Canel condenou a intervenção americana e reiterou apoio ao líder venezuelano. Ataques dos EUA contra Cuba atingiram instalação militar e estaleiro naval em Havana.",
+      "repertoryTip": "Use como repertório sobre intervenções estrangeiras na América Latina, soberania nacional e relações internacionais no contexto da Guerra Fria e atualidade.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "América Latina",
+        "EUA",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/por-que-trump-tera-dificuldade-para-replicar-em-cuba-o-que-fez-na-venezuela.ghtml",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T05:52:16.064Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e49780bf2e96c3aec3e81c39",
       "title": "EUA orientam americanos a deixar Cuba após ataque",
       "summary": "A Embaixada dos Estados Unidos em Cuba recomendou que cidadãos americanos no país considerem deixar a ilha e limitem a exposição em espaços públicos. A medida ocorre após ataque atribuído ao governo de Donald Trump, que deixou cidadãos dos EUA retidos em território cubano.",
@@ -3352,6 +3408,34 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-30T11:21:30.980Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "680dc5fe52e67dc31959a522",
+      "title": "Críticas de CEO a clientes da Gucci ampliam crise e pressionam ações do grupo",
+      "summary": "Vídeos vazados mostram executivos da Kering, dona da Gucci, fazendo comentários polêmicos sobre clientes e produtos. As ações do grupo francês caíram quase 4% em meio à repercussão do episódio.",
+      "repertoryTip": "Trabalhe temas como consumo, luxo, imagem corporativa, responsabilidade social empresarial e impacto de crises de reputação na economia global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Economia",
+        "Consumo",
+        "Crise Empresarial",
+        "Luxo"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml",
+      "publishedAt": "2026-12-30T11:04:06.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T05:52:16.064Z",
+      "relevanceScore": 3
     },
     {
       "id": "e60e0ae79a283200c30cfc6d",
@@ -39868,6 +39952,15 @@
   ],
   "syncRuns": [
     {
+      "id": 872,
+      "checkedAt": "2026-12-31T05:51:30.801Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 871,
       "checkedAt": "2026-12-31T05:21:10.688Z",
       "sourcesChecked": 33,
@@ -40037,16 +40130,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 852,
-      "checkedAt": "2026-12-30T19:51:09.819Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T05:21:10.688Z"
+  "updatedAt": "2026-12-31T05:51:30.801Z"
 }
