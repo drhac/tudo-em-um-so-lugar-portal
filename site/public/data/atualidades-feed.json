@@ -1,6 +1,146 @@
 {
   "items": [
     {
+      "id": "f82b9522be06397755aa4d58",
+      "title": "Quilombolas compartilham saberes sobre dinheiro e defesa de direitos",
+      "summary": "Casais quilombolas do Povoado do Moinho, em Alto Paraíso de Goiás, relatam o ciclo de plantio e colheita de cabaças e a venda de artesanato na porta de casa. Eles planejam para 2027 cuidar da roça, de si mesmos e visitar os filhos.",
+      "repertoryTip": "Cite como exemplo de economia solidária, resistência cultural e autonomia de comunidades tradicionais na redação sobre desigualdade social e direitos de povos tradicionais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao",
+        "historico"
+      ],
+      "topics": [
+        "Comunidades Quilombolas",
+        "Economia Solidária",
+        "Direitos Humanos",
+        "Agricultura Familiar"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos",
+      "publishedAt": "2026-12-31T13:30:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:51:28.708Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6491144c1f13bbd89d60a827",
+      "title": "Trump assina lei que proíbe venda de carros chineses nos EUA até 2042",
+      "summary": "O governo dos Estados Unidos assinou lei que proíbe a venda de carros chineses no país até 2042, citando preocupações com segurança nacional e empregos.",
+      "repertoryTip": "Cite em redações sobre geopolítica, protecionismo, guerra comercial e disputas tecnológicas entre EUA e China.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "EUA",
+        "China",
+        "Protecionismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o",
+      "publishedAt": "2026-12-31T13:25:48.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:51:28.708Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f949f19b2d7d55ba28c8422b",
+      "title": "Em mensagem de Ano Novo, Xi Jinping cita Taiwan para defender 'grande reunificação nacional'",
+      "summary": "O presidente da China, Xi Jinping, pediu em mensagem de Ano Novo que mais pessoas em Taiwan participem da 'grande causa da reunificação' nacional, afirmando laços de sangue entre os chineses.",
+      "repertoryTip": "Use como exemplo de tensão geopolítica na Ásia, soberania nacional e disputas territoriais em redações sobre relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "China",
+        "Taiwan",
+        "Relações Internacionais",
+        "Soberania"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml",
+      "publishedAt": "2026-12-31T13:23:35.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:51:28.708Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f549a64b9e3e3f9b1be0d67e",
+      "title": "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento",
+      "summary": "O boletim InfoGripe da Fiocruz indica que o número de casos de Síndrome Respiratória Aguda Grave (SRAG) por Covid-19 mantém tendência de aumento.",
+      "repertoryTip": "Use como dado de saúde pública para discutir vigilância epidemiológica, SUS e desafios do sistema de saúde frente a doenças respiratórias.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Covid-19",
+        "Saúde Pública",
+        "Epidemiologia",
+        "SUS"
+      ],
+      "subjects": [
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Fiocruz",
+      "sourceDomain": "agencia.fiocruz.br",
+      "sourceUrl": "https://agencia.fiocruz.br/infogripe-numero-de-casos-de-srag-por-covid-19-mantem-sinal-de-aumento",
+      "publishedAt": "2026-12-31T13:19:12.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:51:28.708Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "abf694da910ffb60d03c1be1",
+      "title": "Parte da obra de Bertolt Brecht entra em domínio público na Alemanha",
+      "summary": "Setenta anos após a morte do dramaturgo alemão Bertolt Brecht, seus textos poderão ser publicados, adaptados e encenados sem autorização dos herdeiros, embora algumas peças famosas continuem protegidas.",
+      "repertoryTip": "Cite em redações sobre cultura, direito autoral, domínio público e acesso à arte como patrimônio cultural imaterial.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Direito Autoral",
+        "Patrimônio Cultural",
+        "Teatro",
+        "Bertolt Brecht"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/parte-da-obra-de-bertolt-brecht-entra-em-dom%C3%ADnio-p%C3%BAblico-na-alemanha/a-80325320?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-31T13:07:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:51:28.708Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "b843f3caf96dfa50907f9f85",
       "title": "EUA investigam advogada suspeita de espionagem a serviço da China",
       "summary": "O Departamento de Justiça dos Estados Unidos investiga uma advogada chinesa suspeita de usar relacionamentos amorosos com diplomatas americanos em Pequim para obter informações sigilosas a serviço da inteligência da China, segundo o The New York Times.",
@@ -40702,6 +40842,15 @@
   ],
   "syncRuns": [
     {
+      "id": 888,
+      "checkedAt": "2026-12-31T13:51:09.827Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 887,
       "checkedAt": "2026-12-31T13:21:10.610Z",
       "sourcesChecked": 33,
@@ -40871,16 +41020,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 868,
-      "checkedAt": "2026-12-31T03:51:07.897Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 7,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T13:21:10.610Z"
+  "updatedAt": "2026-12-31T13:51:09.827Z"
 }
