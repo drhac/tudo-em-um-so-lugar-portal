@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "8d901a6e8c8db54df1e7fc64",
+      "title": "Alemanha alerta contra extremismo e xenofobia em discurso de Ano-Novo",
+      "summary": "O chanceler federal alemão, em discurso de Ano-Novo, expressou preocupações com a democracia e a economia, pediu união e defendeu reformas na saúde e previdência. A guerra na Ucrânia também foi destaque na mensagem.",
+      "repertoryTip": "Cite como exemplo de discurso político que vincula democracia, economia e segurança, útil para argumentar sobre extremismo e coesão social em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Extremismo",
+        "Democracia",
+        "Alemanha",
+        "Guerra na Ucrânia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/em-discurso-de-ano-novo-merz-alerta-contra-extremismo-e-xenofobia/a-80324784?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-31T11:33:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T11:51:24.977Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f9e7b0b6dc863cd8630f4bdf",
+      "title": "Governo mantém desoneração do etanol e reduz benefício da gasolina",
+      "summary": "O Ministério da Fazenda decidiu manter a desoneração sobre etanol e gasolina até o fim de janeiro, mas reduziu o subsídio para a gasolina de R$ 0,89 para R$ 0,79 por litro a partir de 2027. A decisão foi formalizada por decreto presidencial.",
+      "repertoryTip": "Use como dado concreto sobre política de preços de combustíveis e incentivos a biocombustíveis, relevante para temas de meio ambiente, economia e transição energética.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "social"
+      ],
+      "topics": [
+        "Política de Combustíveis",
+        "Etanol",
+        "Gasolina",
+        "Subsídio"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Química"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+      "publishedAt": "2026-12-31T11:27:39.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T11:51:24.977Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "4a41402b59a9705617e425f7",
+      "title": "Férias exigem atenção à alimentação de crianças e adolescentes",
+      "summary": "A Agência Brasil orienta pais e cuidadores sobre manter alimentação equilibrada para crianças e adolescentes durante as férias escolares, sugerindo rotina leve, opções saudáveis e participação dos pequenos no preparo dos alimentos.",
+      "repertoryTip": "Cite como exemplo de política de saúde pública e segurança alimentar infantil, conectando educação, nutrição e direitos da criança em redações sobre infância e SUS.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Alimentação Saudável",
+        "Crianças e Adolescentes",
+        "Férias Escolares",
+        "Nutrição"
+      ],
+      "subjects": [
+        "Biologia",
+        "Educação Física",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferias-exigem-atencao-alimentacao-de-criancas-e-adolescentes",
+      "publishedAt": "2026-12-31T11:23:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T11:51:24.977Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "27cfda4e5ae06377af744f5e",
       "title": "Cardeal espanhol acusado de abuso sexual renuncia e pede desculpas por atos e palavras",
       "summary": "O cardeal Cristóbal López Romero, ex-arcebispo de Rabat, no Marrocos, pediu perdão àqueles que sofreram por suas palavras e atos, um dia após o Vaticano anunciar sua renúncia. Ele é acusado de abuso sexual por ao menos cinco mulheres, após a morte do Papa Francisco em 22 de abril de 2025.",
@@ -40369,6 +40456,15 @@
   ],
   "syncRuns": [
     {
+      "id": 884,
+      "checkedAt": "2026-12-31T11:51:12.561Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 883,
       "checkedAt": "2026-12-31T11:21:12.938Z",
       "sourcesChecked": 33,
@@ -40538,16 +40634,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 864,
-      "checkedAt": "2026-12-31T01:51:10.857Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T11:21:12.938Z"
+  "updatedAt": "2026-12-31T11:51:12.561Z"
 }
