@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "id": "54cb4d6d7c09f90bfeff7a72",
+      "title": "A química que fornece as cores dos fogos de artifício do Ano Novo",
+      "summary": "As cores e os formatos dos fogos de artifício são criados por reações químicas cuidadosamente controladas. Diferentes substâncias produzem cada um dos efeitos observados no céu, demonstrando a tabela periódica em ação durante espetáculos pirotécnicos.",
+      "repertoryTip": "Use como exemplo de ciência aplicada ao cotidiano e cultura popular, conectando química à tradição cultural de réveillon em redações de ciências humanas e exatas.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Química",
+        "Fogos de Artifício",
+        "Tabela Periódica",
+        "Cultura Popular"
+      ],
+      "subjects": [
+        "Química",
+        "Redação",
+        "Física"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/31/a-quimica-que-fornece-as-cores-dos-fogos-de-artificio-do-ano-novo.ghtml",
+      "publishedAt": "2026-12-31T14:25:33.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T14:51:23.436Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "9377231591dcfd0035a9948c",
+      "title": "CMN reduz juros do Minha Casa, Minha Vida para famílias da Faixa 3",
+      "summary": "O Conselho Monetário Nacional reduziu as taxas de juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600. A taxa nominal passou de 8,16% para 7,50% ao ano para não cotistas do FGTS e de 7,66% para 7% ao ano para cotistas.",
+      "repertoryTip": "Cite como exemplo de política pública de habitação e inclusão social, vinculando ao direito à moradia e à redução de desigualdades na redação do ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Minha Casa Minha Vida",
+        "Política Habitacional",
+        "Juros",
+        "Inclusão Social"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+      "publishedAt": "2026-12-31T14:22:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T14:51:23.436Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "38fd4073ede1747823c1249a",
+      "title": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump",
+      "summary": "Avaliações dos serviços de Inteligência dos Estados Unidos não corroboram afirmações do presidente Donald Trump de que Cuba está desenvolvendo mísseis sofisticados capazes de atingir o país. A informação foi divulgada pela agência Reuters com base em fontes dos serviços de inteligência.",
+      "repertoryTip": "Cite em redações sobre geopolítica, relações internacionais e desinformação, ilustrando tensões entre EUA e Cuba e o papel da inteligência na formulação de políticas externas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "EUA",
+        "Cuba",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml",
+      "publishedAt": "2026-12-31T14:07:50.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T14:51:23.436Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "f82b9522be06397755aa4d58",
       "title": "Quilombolas compartilham saberes sobre dinheiro e defesa de direitos",
       "summary": "Casais quilombolas do Povoado do Moinho, em Alto Paraíso de Goiás, relatam o ciclo de plantio e colheita de cabaças e a venda de artesanato na porta de casa. Eles planejam para 2027 cuidar da roça, de si mesmos e visitar os filhos.",
@@ -138,6 +222,34 @@
       "publishedAt": "2026-12-31T13:07:00.000Z",
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T13:51:28.708Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "2de8e2c1e9d8d6ee6a3c1e7a",
+      "title": "Brasileira Núbia de Oliveira celebra terceiro lugar na São Silvestre",
+      "summary": "A corredora brasileira Núbia de Oliveira Silva ficou em terceiro lugar na 101ª edição da Corrida Internacional de São Silvestre, em São Paulo. Foi a terceira vez nos últimos três anos que ela conquistou essa posição na prova.",
+      "repertoryTip": "Use como exemplo de superação e representatividade esportiva brasileira, conectando à cultura corporal e à valorização de atletas nacionais em redações sobre sociedade e cultura.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "São Silvestre",
+        "Esporte",
+        "Atletismo",
+        "Representatividade"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira",
+      "publishedAt": "2026-12-31T13:01:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T14:51:23.436Z",
       "relevanceScore": 3
     },
     {
@@ -860,6 +972,34 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T06:51:46.936Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "bf18acad117c15ef3e1f3bea",
+      "title": "Réveillon já foi nome de lanche noturno e ceia de Natal",
+      "summary": "Na França, o termo réveillon pode se referir a duas noites diferentes: a de Natal e a de 31 de dezembro. Muito antes de ser associada a fogos e contagem regressiva, a palavra dava nome a uma pequena refeição noturna feita em companhia, derivada do verbo réveiller (acordar ou despertar).",
+      "repertoryTip": "Cite como exemplo de evolução linguística e cultural, mostrando como tradições de Ano Novo se transformam ao longo do tempo e atravessam fronteiras nacionais.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Língua Portuguesa",
+        "Tradições Culturais",
+        "Réveillon",
+        "Etimologia"
+      ],
+      "subjects": [
+        "Língua Portuguesa",
+        "Redação",
+        "História"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/31/reveillon-ja-foi-nome-de-lanche-noturno-e-ceia-de-natal-como-a-palavra-virou-sinonimo-de-ano-novo.ghtml",
+      "publishedAt": "2026-12-31T06:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T14:51:23.436Z",
+      "relevanceScore": 3
     },
     {
       "id": "ccbd5358bc6f31ba70e0277b",
@@ -40842,6 +40982,15 @@
   ],
   "syncRuns": [
     {
+      "id": 890,
+      "checkedAt": "2026-12-31T14:51:06.480Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 889,
       "checkedAt": "2026-12-31T14:21:33.255Z",
       "sourcesChecked": 33,
@@ -41011,16 +41160,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 870,
-      "checkedAt": "2026-12-31T04:51:06.688Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T14:21:33.255Z"
+  "updatedAt": "2026-12-31T14:51:06.480Z"
 }
