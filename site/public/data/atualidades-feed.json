@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "id": "63249aa0add43ba24625f086",
+      "title": "Avalanche na Índia pode ter soterrado pelo menos 60 pessoas na Caxemira",
+      "summary": "Uma avalanche atingiu o vale de Gurez, região montanhosa do norte da Índia, podendo ter soterrado pelo menos 60 pessoas e casas da vila de GG Sheikh. O acesso à comunidade é dificultado pela altitude e pelas condições de neve.",
+      "repertoryTip": "Cite como exemplo de desastre natural e vulnerabilidade de regiões montanhosas, conectando à gestão de riscos e à necessidade de políticas de prevenção e resposta humanitária.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Desastres Naturais",
+        "Caxemira",
+        "Gestão de Riscos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/avalanche-na-india.ghtml",
+      "publishedAt": "2026-12-31T08:13:45.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T08:21:26.384Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "bf3c69c8574c9e1cdd23d178",
+      "title": "MEI terá contribuição mensal maior em 2027 com reajuste do salário mínimo",
+      "summary": "A contribuição previdenciária do microempreendedor individual será reajustada a partir de janeiro de 2027, acompanhando o salário mínimo de R$ 1.743. As alíquotas são de 5% para o MEI geral e 12% para o MEI caminhoneiro.",
+      "repertoryTip": "Use para discutir formalização do trabalho, previdência social e o impacto de reajustes salariais sobre pequenos empreendedores e a economia informal.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Microempreendedor Individual",
+        "Salário Mínimo",
+        "Previdência Social"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T08:21:26.384Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "68a13ec28cd4bf7481cb09cb",
+      "title": "Cuba e EUA: comparação de poderio militar e tensões no Caribe",
+      "summary": "O presidente de Cuba, Díaz-Canel, afirmou que o país não se renderá após ataque dos EUA a instalações militares no porto de Havana. Trump justificou a ação citando acúmulo de armas ofensivas e risco ao território americano.",
+      "repertoryTip": "Aplique em redações sobre geopolítica, soberania nacional, conflitos internacionais e o papel de organizações regionais em crises diplomáticas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/davi-x-golias-como-o-poderio-militar-de-cuba-e-eua-se-comparam.ghtml",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T08:21:26.384Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f2a6bcef4e6c1eeeddd4428b",
       "title": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
       "summary": "Pelo menos 23 pessoas morreram e 25 ficaram feridas após ônibus de turismo sair da estrada e cair de penhasco de aproximadamente 50 metros no leste da Turquia. O acidente ocorreu em estrada coberta por 'gelo negro' no distrito de Tortum, província de Erzurum.",
@@ -40038,6 +40120,15 @@
   ],
   "syncRuns": [
     {
+      "id": 877,
+      "checkedAt": "2026-12-31T08:21:13.735Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 876,
       "checkedAt": "2026-12-31T07:51:07.214Z",
       "sourcesChecked": 33,
@@ -40207,16 +40298,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 857,
-      "checkedAt": "2026-12-30T22:21:13.770Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ai_error",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T07:51:07.214Z"
+  "updatedAt": "2026-12-31T08:21:13.735Z"
 }
