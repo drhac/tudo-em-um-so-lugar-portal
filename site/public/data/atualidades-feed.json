@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "b843f3caf96dfa50907f9f85",
+      "title": "EUA investigam advogada suspeita de espionagem a serviço da China",
+      "summary": "O Departamento de Justiça dos Estados Unidos investiga uma advogada chinesa suspeita de usar relacionamentos amorosos com diplomatas americanos em Pequim para obter informações sigilosas a serviço da inteligência da China, segundo o The New York Times.",
+      "repertoryTip": "Use como repertório de geopolítica e relações internacionais na Redação UEL ou UEM, abordando espionagem, disputa EUA-Chã e diplomacia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Espionagem",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/eua-investigam-advogada-suspeita-de-seduzir-diplomatas-em-operacao-de-espionagem-a-servico-da-china-diz-new-york-times.ghtml",
+      "publishedAt": "2026-12-31T13:00:57.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:21:31.550Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b83df8beddfebbe8e78152f7",
       "title": "Fies 2027 terá 113 mil vagas e R$ 2,7 bilhões em recursos",
       "summary": "O Fundo de Financiamento Estudantil (Fies) terá 113 mil vagas em 2027, sendo 79,1 mil na edição do primeiro semestre. O MEC prevê aporte de R$ 2,73 bilhões ao Fundo Garantidor do Fies para viabilizar os financiamentos.",
@@ -81,6 +108,33 @@
       "publishedAt": "2026-12-31T12:04:41.000Z",
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T12:21:28.507Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5a93a7066c7f10ac3b5b1687",
+      "title": "Pesquisa FAPESP destaca sinais precoces do Alzheimer e IA na matemática",
+      "summary": "Entre as reportagens mais lidas do ano estão sinais precoces do Alzheimer, super El Niño, carro voador e a matemática diante da inteligência artificial, segundo a Pesquisa FAPESP.",
+      "repertoryTip": "Aplique em Redação ENEM ou UFPR sobre ciência, tecnologia e saúde pública, citando avanços médicos e o impacto da IA na educação.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Inteligência Artificial",
+        "Pesquisa Científica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Matemática",
+        "Redação"
+      ],
+      "sourceName": "Pesquisa FAPESP",
+      "sourceDomain": "revistapesquisa.fapesp.br",
+      "sourceUrl": "https://revistapesquisa.fapesp.br/as-reportagens-mais-lidas-de-cada-edicao/",
+      "publishedAt": "2026-12-31T12:02:41.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:21:31.550Z",
       "relevanceScore": 4
     },
     {
@@ -364,6 +418,60 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T11:21:27.596Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "ce3a58da840265ec5e24d8a2",
+      "title": "Réveillon Carioca tem origem em mobilização umbandista na virada de 1949 para 1950",
+      "summary": "A festa de Réveillon de Copacabana, hoje um megaevento turístico, teve origem na mobilização de um pai de santo umbandista na virada de 1949 para 1950, segundo a DW Brasil.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e sincretismo religioso brasileiro na Redação ENEM ou UFPR, conectando cultura popular, turismo e identidade nacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Religião de Matriz Africana",
+        "Turismo"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/a-origem-do-r%C3%A9veillon-carioca-a-maior-festa-de-ano-novo-do-mundo/a-80316892?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-31T10:15:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:21:31.550Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5f06af295d2e9aaae6d4a1dc",
+      "title": "Busca pela imortalidade deu origem aos fogos de artifício",
+      "summary": "Fogos de artifício estão presentes na humanidade há séculos para celebrar a paz, demonstrar poder e inspirar admiração; a fórmula pirotécnica veio da China antiga, segundo a DW Brasil.",
+      "repertoryTip": "Explore como exemplo de difusão cultural e tecnologia histórica na Redação UEM ou UEL, conectando história da ciência e celebrações coletivas.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "História da Ciência",
+        "Cultura Material",
+        "Tradições"
+      ],
+      "subjects": [
+        "História",
+        "Química",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/busca-pela-imortalidade-deu-origem-aos-fogos-de-artif%C3%ADcio/a-80280158?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2026-12-31T10:09:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T13:21:31.550Z",
+      "relevanceScore": 3
     },
     {
       "id": "4ee23d7c39714896c57ac616",
@@ -40594,6 +40702,15 @@
   ],
   "syncRuns": [
     {
+      "id": 887,
+      "checkedAt": "2026-12-31T13:21:10.610Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 886,
       "checkedAt": "2026-12-31T12:51:14.074Z",
       "sourcesChecked": 33,
@@ -40763,16 +40880,7 @@
       "itemsAdded": 7,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 867,
-      "checkedAt": "2026-12-31T03:21:23.890Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T12:51:14.074Z"
+  "updatedAt": "2026-12-31T13:21:10.610Z"
 }
