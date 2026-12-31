@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "e49780bf2e96c3aec3e81c39",
+      "title": "EUA orientam americanos a deixar Cuba após ataque",
+      "summary": "A Embaixada dos Estados Unidos em Cuba recomendou que cidadãos americanos no país considerem deixar a ilha e limitem a exposição em espaços públicos. A medida ocorre após ataque atribuído ao governo de Donald Trump, que deixou cidadãos dos EUA retidos em território cubano.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e diplomacia de crise, abordando impactos de decisões unilaterais sobre relações internacionais e mobilidade de cidadãos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Geopolítica",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/eua-orientam-americanos-a-deixar-cuba-apos-ataque.ghtml",
+      "publishedAt": "2026-12-31T04:34:37.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T04:51:19.859Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "70ae257c2b110982f59025a7",
+      "title": "Eleições, Copa do Mundo, guerras, missão lunar e mais: a retrospectiva de 2026 em VÍDEO",
+      "summary": "O ano de 2026 foi marcado pela reeleição do presidente Lula, conflitos internacionais, tragédias provocadas por fenômenos naturais e avanços na ciência e tecnologia, como a missão Artemis II, que levou astronautas ao redor da Lua. A Copa do Mundo reuniu 48 seleções pela primeira vez, enquanto o cinema e a música brasileira conquistaram reconhecimento internacional.",
+      "repertoryTip": "Use como repertório de conjuntura contemporânea para discutir avanços tecnológicos, megaeventos esportivos e desafios climáticos na Redação ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao",
+        "ambiental"
+      ],
+      "topics": [
+        "Missão Artemis II",
+        "Copa do Mundo 2026",
+        "Mudanças Climáticas",
+        "Conjuntura Política"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/eleicoes-copa-do-mundo-guerras-missao-lunar-e-mais-a-retrospectiva-de-2026-em-video.ghtml",
+      "publishedAt": "2026-12-31T04:30:49.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T04:51:19.859Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2bf8ef1eb1fbb72d14a49a58",
       "title": "Marina Silva rebate Lula e defende continuidade da luta ambiental",
       "summary": "Após ser substituída por Jorge Viana no Ministério do Meio Ambiente, a ex-ministra Marina Silva defendeu a continuidade das políticas ambientais, destacou resultados de sua gestão e contestou a justificativa do presidente para sua saída.",
@@ -2958,6 +3014,35 @@
       "publishedDate": "2026-12-30",
       "curatedAt": "2026-12-31T02:51:55.008Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "499af05ade251b89563d5403",
+      "title": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
+      "summary": "A TV Brasil transmite, em 31 de dezembro de 2026, as principais atrações do Trem do Samba, tradicional evento da agenda cultural carioca. A programação reúne performances de bambas com clássicos do cancioneiro nacional, marcando a quarta transmissão exclusiva consecutiva da emissora pública.",
+      "repertoryTip": "Cite como exemplo de patrimônio cultural imaterial e valorização da cultura popular brasileira, relevante para redações sobre identidade nacional e acesso à cultura.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Samba",
+        "Cultura Popular",
+        "TV Brasil"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "publishedDate": "2026-12-30",
+      "curatedAt": "2026-12-31T04:51:19.859Z",
+      "relevanceScore": 3
     },
     {
       "id": "a72ea75b93c32e70ed136753",
@@ -39783,6 +39868,15 @@
   ],
   "syncRuns": [
     {
+      "id": 870,
+      "checkedAt": "2026-12-31T04:51:06.688Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 869,
       "checkedAt": "2026-12-31T04:21:17.302Z",
       "sourcesChecked": 32,
@@ -39952,16 +40046,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 850,
-      "checkedAt": "2026-12-30T18:51:33.299Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 6,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T04:21:17.302Z"
+  "updatedAt": "2026-12-31T04:51:06.688Z"
 }
