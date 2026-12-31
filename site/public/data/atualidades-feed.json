@@ -1062,6 +1062,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "19e336887980d9cc59ee2269",
+      "title": "Chefe da ONU condena ataque à igreja em Moçambique e expansão da violência em Cabo Delgado",
+      "summary": "António Guterres divulgou nota condenando a expansão da violência no norte de Moçambique. Pelo menos 34 pessoas foram mortas durante ofensiva a uma igreja e outras permanecem desaparecidas. Grupos armados de extremistas islâmicos também alvejaram um mercado em Cabo Delgado no Natal, matando oito pessoas.",
+      "repertoryTip": "Cite como exemplo de conflitos armados, extremismo religioso e crise humanitária em países lusófonos africanos, abordando direitos humanos e segurança internacional na redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Moçambique",
+        "Extremismo Islâmico",
+        "Direitos Humanos",
+        "Conflitos Armados"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855290",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T18:21:40.999Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "28d71c9b32d383218c381950",
       "title": "Irã diz que 13 navios atingiram minas navais e pegaram fogo em Ormuz",
       "summary": "O Irã afirmou que 13 embarcações atingiram minas navais nas últimas 48 horas em uma zona a leste do Estreito de Ormuz que Teerã considera área proibida para navegação. Sete dos 13 navios atingidos foram atingidos por minas.",
@@ -41677,6 +41706,15 @@
   ],
   "syncRuns": [
     {
+      "id": 897,
+      "checkedAt": "2026-12-31T18:21:30.906Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 896,
       "checkedAt": "2026-12-31T17:51:07.263Z",
       "sourcesChecked": 33,
@@ -41846,16 +41884,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 877,
-      "checkedAt": "2026-12-31T08:21:13.735Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T17:51:07.263Z"
+  "updatedAt": "2026-12-31T18:21:30.906Z"
 }
