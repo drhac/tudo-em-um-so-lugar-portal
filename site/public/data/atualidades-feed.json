@@ -1,6 +1,144 @@
 {
   "items": [
     {
+      "id": "b83df8beddfebbe8e78152f7",
+      "title": "Fies 2027 terá 113 mil vagas e R$ 2,7 bilhões em recursos",
+      "summary": "O Fundo de Financiamento Estudantil (Fies) terá 113 mil vagas em 2027, sendo 79,1 mil na edição do primeiro semestre. O MEC prevê aporte de R$ 2,73 bilhões ao Fundo Garantidor do Fies para viabilizar os financiamentos.",
+      "repertoryTip": "Use como dado concreto sobre políticas de acesso ao ensino superior e financiamento estudantil no Brasil em redações sobre educação.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social",
+        "geografico"
+      ],
+      "topics": [
+        "Fies",
+        "Ensino Superior",
+        "Política Educacional"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2026/12/31/fies-2027-tera-113-mil-vagas-e-r-27-bilhoes-em-recursos.ghtml",
+      "publishedAt": "2026-12-31T12:17:44.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T12:21:28.507Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f6e3943a76962853bf8f0316",
+      "title": "Marina Silva alerta sobre futuro da política ambiental brasileira após ser preterida por Lula",
+      "summary": "A ex-ministra Marina Silva rebateu declaração do presidente Lula de que ela estaria cansada do cargo, agradeceu pelo apoio durante o governo e deixou um alerta sobre o futuro da política ambiental brasileira.",
+      "repertoryTip": "Cite como exemplo de tensão entre desenvolvimento e sustentabilidade na gestão pública, útil para redações sobre meio ambiente e política nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "Política Ambiental",
+        "Gestão Pública",
+        "Sustentabilidade"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo",
+      "publishedAt": "2026-12-31T12:04:48.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T12:21:28.507Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "4804e93dc112653ea3049c21",
+      "title": "Trump sanciona lei de segurança aérea nos EUA após colisão fatal",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, sancionou lei que exigirá que aviões de passageiros sejam equipados com tecnologia capaz de identificar aeronaves próximas, motivada pelo acidente aéreo mais mortal nos EUA em mais de duas décadas.",
+      "repertoryTip": "Cite em discussões sobre regulação estatal, segurança pública e prevenção de acidentes por meio de tecnologia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Aérea",
+        "Estados Unidos",
+        "Regulação Estatal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-sanciona-lei-de-seguranca-aerea-nos-eua-apos-colisao-fatal-entre-aeronaves.ghtml",
+      "publishedAt": "2026-12-31T12:04:41.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T12:21:28.507Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "3ae6f4f5331fe9845e700a74",
+      "title": "Podcast do IBGE analisa desigualdades sociais e de gênero na afetividade e maternidade",
+      "summary": "O podcast 'Segundo o IBGE' lança último episódio de série especial baseada na 2ª edição de um informativo do Instituto, aproximando a sociedade das informações produzidas sobre desigualdades sociais e de gênero.",
+      "repertoryTip": "Apoie argumentos sobre desigualdade de gênero e recortes sociais na formação da família e na maternidade no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "educacao"
+      ],
+      "topics": [
+        "Desigualdade de Gênero",
+        "IBGE",
+        "Maternidade"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência IBGE Notícias",
+      "sourceDomain": "agenciadenoticias.ibge.gov.br",
+      "sourceUrl": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49201-podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero-afetam-a-vida-afetiva-e-a-experiencia-da-maternidade.html",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T12:21:28.507Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "28d71c9b32d383218c381950",
+      "title": "Irã diz que 13 navios atingiram minas navais e pegaram fogo em Ormuz",
+      "summary": "O Irã afirmou que 13 embarcações atingiram minas navais nas últimas 48 horas em uma zona a leste do Estreito de Ormuz que Teerã considera área proibida para navegação. Sete dos 13 navios atingidos foram atingidos por minas.",
+      "repertoryTip": "Use como exemplo de tensões geopolíticas no Oriente Médio e impactos no comércio global e segurança marítima.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Estreito de Ormuz",
+        "Geopolítica",
+        "Conflito no Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-diz-que-13-navios-atingiram-minas-nas-ultimas-duas-noites-perto-de-ormuz.ghtml",
+      "publishedAt": "2026-12-31T11:52:28.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T12:21:28.507Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8d901a6e8c8db54df1e7fc64",
       "title": "Alemanha alerta contra extremismo e xenofobia em discurso de Ano-Novo",
       "summary": "O chanceler federal alemão, em discurso de Ano-Novo, expressou preocupações com a democracia e a economia, pediu união e defendeu reformas na saúde e previdência. A guerra na Ucrânia também foi destaque na mensagem.",
@@ -40456,6 +40594,15 @@
   ],
   "syncRuns": [
     {
+      "id": 885,
+      "checkedAt": "2026-12-31T12:21:13.843Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 884,
       "checkedAt": "2026-12-31T11:51:12.561Z",
       "sourcesChecked": 33,
@@ -40625,16 +40772,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 865,
-      "checkedAt": "2026-12-31T02:21:14.102Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T11:51:12.561Z"
+  "updatedAt": "2026-12-31T12:21:13.843Z"
 }
