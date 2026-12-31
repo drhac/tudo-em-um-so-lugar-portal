@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "75b90a2d0e18e5216ae4dad3",
+      "title": "37 voos decolam em 2027 e pousam em 2026 por causa dos fusos horários",
+      "summary": "Segundo o AirNav Radar, 37 voos têm decolagem prevista para 1º de janeiro de 2027 e pouso em 31 de dezembro de 2026. São 18 aeronaves de passageiros e 19 de carga. O fenômeno é possível por causa dos fusos horários e da Linha Internacional de Data.",
+      "repertoryTip": "Use como curiosidade geográfica para ilustrar fusos horários, Linha Internacional de Data e a construção social do tempo em provas de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Fusos Horários",
+        "Linha Internacional de Data",
+        "Geografia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/viagem-no-tempo-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda.ghtml",
+      "publishedAt": "2026-12-31T15:34:43.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T15:51:32.134Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "17f75922d1ec66842190c46f",
+      "title": "Chuvas no Rio Grande do Sul causam duas mortes, 16 feridos e 500 mil sem luz",
+      "summary": "Fortes chuvas atingiram o Rio Grande do Sul nesta quarta-feira (30), deixando dois mortos e 16 feridos. A Defesa Civil registrou a queda de uma árvore na RS 331, entre Erechim e Gaurama, que atingiu um veículo, e o desabamento da cobertura de um galpão em Cachoeira do Sul sobre quatro pessoas.",
+      "repertoryTip": "Cite como exemplo de eventos climáticos extremos e vulnerabilidade socioambiental em redações sobre mudanças climáticas, gestão de riscos e resiliência urbana no Brasil.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Chuvas Extremas",
+        "Rio Grande do Sul",
+        "Defesa Civil",
+        "Eventos Climáticos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos",
+      "publishedAt": "2026-12-31T15:06:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T15:51:32.134Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e9a5cb86f84a691e4ebe19be",
       "title": "EUA x Cuba: veículos militares e soldados são posicionados em Havana",
       "summary": "Veículos militares armados e soldados foram posicionados em vários pontos estratégicos de Havana, capital de Cuba. A movimentação ocorre em meio ao reforço da presença militar pelas Forças Armadas cubanas após ataques dos Estados Unidos.",
@@ -339,6 +394,35 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T13:51:28.708Z",
       "relevanceScore": 3
+    },
+    {
+      "id": "5db77f2cbbfdcef76c922a5c",
+      "title": "Milei usa IA para retocar foto com Trump e vira alvo de memes",
+      "summary": "O presidente da Argentina, Javier Milei, compartilhou nas redes sociais uma foto retocada com Inteligência Artificial ao lado de Donald Trump e Nayib Bukele em 30 de dezembro de 2026. A imagem gerou críticas e memes nas redes sociais.",
+      "repertoryTip": "Cite em redações sobre inteligência artificial, desinformação, imagem pública de líderes políticos e uso ético da tecnologia na geopolítica contemporânea.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Inteligência Artificial",
+        "Geopolítica",
+        "Argentina",
+        "Desinformação"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/milei-gafe-foto-trump-ia-memes.ghtml",
+      "publishedAt": "2026-12-31T13:04:57.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T15:51:32.134Z",
+      "relevanceScore": 4
     },
     {
       "id": "2de8e2c1e9d8d6ee6a3c1e7a",
@@ -41127,6 +41211,15 @@
   ],
   "syncRuns": [
     {
+      "id": 892,
+      "checkedAt": "2026-12-31T15:51:12.887Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 891,
       "checkedAt": "2026-12-31T15:21:11.876Z",
       "sourcesChecked": 33,
@@ -41296,16 +41389,7 @@
       "itemsAdded": 0,
       "status": "ai_error",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 872,
-      "checkedAt": "2026-12-31T05:51:30.801Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T15:21:11.876Z"
+  "updatedAt": "2026-12-31T15:51:12.887Z"
 }
