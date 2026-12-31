@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "e4927cd8c436df3c6e663f03",
+      "title": "Governo amplia prazo de biometria para benefícios sociais até junho de 2027",
+      "summary": "O governo federal prorrogou até 30 de junho de 2027 a dispensa da exigência de cadastro biométrico para concessão, manutenção e renovação de benefícios sociais e previdenciários. A medida do Ministério da Gestão e da Inovação em Serviços Públicos contempla salário-maternidade, salário-paternidade e benefício de afastamento protetivo pela Lei Maria da Penha.",
+      "repertoryTip": "Cite como exemplo de política pública de inclusão digital e acesso a direitos previdenciários, destacando a importância da biometria para reduzir fraudes e garantir cidadania.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Biometria",
+        "Benefícios Sociais",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+      "publishedAt": "2026-12-31T18:47:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T19:21:39.208Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "698cf537e713ca107ed78c8d",
+      "title": "Parte de Porto Alegre pode ficar sem água e luz na virada do ano após temporais",
+      "summary": "Após temporais no Rio Grande do Sul, o prefeito de Porto Alegre informou que parte da população pode passar a virada de ano sem energia elétrica e abastecimento de água. A declaração foi feita após reunião com a direção da CEEE Equatorial para alinhar ações de atendimento.",
+      "repertoryTip": "Cite como exemplo de vulnerabilidade urbana frente a eventos climáticos extremos, discutindo infraestrutura, adaptação às mudanças climáticas e gestão de desastres.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Desastres Ambientais",
+        "Infraestrutura Urbana",
+        "Rio Grande do Sul"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz",
+      "publishedAt": "2026-12-31T17:56:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T19:21:39.208Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "5496544680636874bb6147ad",
       "title": "Novo governo Lula amplia PT e Centrão na Esplanada com 41 ministros",
       "summary": "O presidente amplia o espaço do PT e do Centrão para garantir apoio no Congresso. A nova equipe terá 41 ministros, com Marina Silva e Fernando Haddad de fora e menor participação feminina no quarto mandato.",
@@ -1089,6 +1144,35 @@
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T18:21:40.999Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "ca8735837e450d7ab6b7eb61",
+      "title": "ONU News destaca crise global de água e pandemias como temas mais acessados em 2026",
+      "summary": "A lista das matérias e vídeos mais acessados da ONU News em 2026 traz a situação no Afeganistão, a crise global de água, pandemias e eleições como grandes destaques. Discursos de líderes de países de língua portuguesa na Assembleia Geral também atraíram milhares de visualizações.",
+      "repertoryTip": "Use como repertório sobre desafios ambientais globais e governança internacional, conectando escassez hídrica e saúde pública aos Objetivos de Desenvolvimento Sustentável da ONU.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "saude"
+      ],
+      "topics": [
+        "Crise da Água",
+        "ONU",
+        "Pandemias",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "ONU News Português",
+      "sourceDomain": "news.un.org",
+      "sourceUrl": "https://news.un.org/feed/view/pt/story/2026/12/1855293",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2026-12-31T19:21:39.208Z",
+      "relevanceScore": 5
     },
     {
       "id": "28d71c9b32d383218c381950",
@@ -41706,6 +41790,15 @@
   ],
   "syncRuns": [
     {
+      "id": 899,
+      "checkedAt": "2026-12-31T19:21:26.731Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 898,
       "checkedAt": "2026-12-31T18:51:07.243Z",
       "sourcesChecked": 33,
@@ -41875,16 +41968,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 879,
-      "checkedAt": "2026-12-31T09:21:29.153Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2026-12-31T18:51:07.243Z"
+  "updatedAt": "2026-12-31T19:21:26.731Z"
 }
