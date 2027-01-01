@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "9989a5ebebb018d791dfff5a",
+      "title": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+      "summary": "A Fiocruz alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O estudo analisa o impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro.",
+      "repertoryTip": "Cite este estudo da Fiocruz para discutir vulnerabilidades da infraestrutura urbana frente às mudanças climáticas e seus efeitos diretos na saúde pública, especialmente em grandes centros como o Rio de Janeiro.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Saúde Pública",
+        "Infraestrutura Urbana",
+        "Energia Elétrica"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-alerta-para-riscos-de-queda-de-energia-durante-ondas-de-calor",
+      "publishedAt": "2027-01-01T17:14:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T17:21:20.332Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "f865e798de2b5405bd069b31",
       "title": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
       "summary": "A proibição da entrada de GNL russo transportado por navios entrou em vigor nesta sexta-feira. A União Europeia busca reduzir a dependência da Rússia e negar receitas ao Kremlin, com as importações por gasodutos como próximo alvo.",
@@ -26,6 +55,35 @@
       "publishedAt": "2027-01-01T16:24:00.000Z",
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T16:51:15.418Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "e62ca2040f464a538afa5764",
+      "title": "Rio inicia 2027 com 40 mil casas sem energia e temperatura de 40ºC",
+      "summary": "A intermitência no fornecimento de energia elétrica do Rio de Janeiro, que começou antes mesmo do Natal, permanece afetando famílias em bairros de toda a cidade. Nesta sexta-feira (1º), o primeiro dia de 2027, 39,8 mil clientes permaneciam sem luz, alguns por mais de 48h, inclusive em regiões turísticas da zona sul. De acordo com o Mapa de Ocorrências da concessionária Light, mais de 130 bairros estavam sem eletricidade nesta manhã.",
+      "repertoryTip": "Use este caso para ilustrar a crise de infraestrutura energética e seus impactos sociais durante eventos climáticos extremos, conectando gestão pública e desigualdade no acesso a serviços essenciais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "ambiental"
+      ],
+      "topics": [
+        "Infraestrutura Energética",
+        "Ondas de Calor",
+        "Desigualdade Social",
+        "Rio de Janeiro"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/rio-inicia-2027-com-40-mil-casas-sem-energia-e-temperatura-de-40oc",
+      "publishedAt": "2027-01-01T16:00:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T17:21:20.332Z",
       "relevanceScore": 5
     },
     {
@@ -106,6 +164,35 @@
       "publishedAt": "2027-01-01T15:00:00.000Z",
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T15:21:38.294Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "7967456e01bb7a68ada0886c",
+      "title": "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
+      "summary": "A maior festa de réveillon do mundo, registrada no Guinness World Records, reuniu 2,6 milhões de pessoas na Praia de Copacabana, segundo balanço divulgado pela prefeitura da cidade do Rio de Janeiro. A festa na cidade, que contou com a tradicional queima de fogos, além de shows em 13 palcos espalhados pela orla, reuniu, ao todo, 5 milhões de pessoas festejando a chegada de 2027.",
+      "repertoryTip": "Explore este dado para discutir turismo de massa, gestão de grandes eventos públicos e a economia da cultura no Brasil, citando o Rio de Janeiro como referência internacional.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Turismo",
+        "Grandes Eventos",
+        "Cultura Brasileira",
+        "Rio de Janeiro"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/reveillon-no-rio-de-janeiro-reune-5-milhoes-de-pessoas-em-festas-pela",
+      "publishedAt": "2027-01-01T14:57:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T17:21:20.332Z",
       "relevanceScore": 4
     },
     {
@@ -43250,6 +43337,15 @@
   ],
   "syncRuns": [
     {
+      "id": 943,
+      "checkedAt": "2027-01-01T17:21:05.292Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 942,
       "checkedAt": "2027-01-01T16:51:03.645Z",
       "sourcesChecked": 33,
@@ -43419,16 +43515,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 923,
-      "checkedAt": "2027-01-01T07:21:13.130Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T16:51:03.645Z"
+  "updatedAt": "2027-01-01T17:21:05.292Z"
 }
