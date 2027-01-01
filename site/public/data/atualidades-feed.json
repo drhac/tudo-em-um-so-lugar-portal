@@ -1,6 +1,148 @@
 {
   "items": [
     {
+      "id": "bc1ca09a35c6c602c3b99595",
+      "title": "EUA tiveram 23 intervenções na América Latina durante Guerra Fria",
+      "summary": "Estudos apontam que os Estados Unidos tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria, incluindo o Brasil, em uma longa história de intervenções na região.",
+      "repertoryTip": "Fundamenta argumentos sobre imperialismo, intervenção externa e memória histórica nas relações entre América Latina e Estados Unidos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Guerra Fria",
+        "Intervenção Americana",
+        "América Latina",
+        "Brasil"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/o-historico-de-intervencoes-dos-eua-na-america-latina.ghtml",
+      "publishedAt": "2027-01-01T10:45:52.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T10:51:23.929Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "b32f63c30439c922e7f10706",
+      "title": "Ataque dos EUA a Cuba reacende divisão política na América Latina",
+      "summary": "O ataque dos Estados Unidos a Cuba, na madrugada de segunda-feira, reacendeu uma antiga divisão política na América Latina em torno da hostilidade entre os dois países.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e influência externa na América Latina, útil para argumentar sobre soberania nacional e relações internacionais na Redação ENEM.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "América Latina",
+        "Relações Internacionais",
+        "EUA",
+        "Cuba"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo",
+      "publishedAt": "2027-01-01T10:43:43.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T10:51:23.929Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "d1fa4614f51bd976144b7b22",
+      "title": "Eleições na França, Itália e Polônia podem impactar equilíbrio da UE",
+      "summary": "França, Itália e Polônia realizarão eleições decisivas que podem alterar o equilíbrio de forças na União Europeia, com destaque para Marine Le Pen e Georgia Meloni.",
+      "repertoryTip": "Use para discutir a ascensão de direitas na Europa e os desafios à integração europeia, relevante para temas de geopolítica e democracia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "União Europeia",
+        "Eleições",
+        "Extrema-direita",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ano-de-elei%C3%A7%C3%B5es-decisivas-pode-ter-profundo-impacto-na-ue/a-80270547?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T10:35:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T10:51:23.929Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "73567f0ecbe42c5e8b5f418c",
+      "title": "Ataques de Israel matam 12 pessoas em Gaza, incluindo duas crianças",
+      "summary": "Ataques israelenses na Faixa de Gaza mataram 12 pessoas nesta sexta-feira, entre elas duas crianças, segundo autoridades palestinas do Ministério da Saúde.",
+      "repertoryTip": "Apoie discussões sobre conflitos armados, direitos humanos e crises humanitárias no Oriente Médio, temas recorrentes em provas de Humanas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Direitos Humanos",
+        "Gaza",
+        "Crianças em zonas de conflito"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/ataques-de-israel-matam-12-pessoas-em-gaza-entre-elas-duas-criancas-dizem-autoridades-palestinas.ghtml",
+      "publishedAt": "2027-01-01T10:30:01.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T10:51:23.929Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "2415c1b8914aef15419ee70c",
+      "title": "Papa Leão XIV alerta contra 'adoração do poder' em missa de Ano Novo",
+      "summary": "O Papa Leão XIV celebrou missa de Ano Novo na Basílica de São Pedro e alertou contra a 'adoração do poder', afirmando que domínio sobre outros e avanço tecnológico não satisfazem a humanidade.",
+      "repertoryTip": "Útil para abordar ética, poder, tecnologia e valores humanos em redações, conectando religião, filosofia e sociedade contemporânea.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Papa",
+        "Vaticano",
+        "Poder",
+        "Tecnologia"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/papa-leao-xiv-alerta-contra-a-adoracao-do-poder-em-missa-de-ano-novo.ghtml",
+      "publishedAt": "2027-01-01T10:22:54.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T10:51:23.929Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "df58922500af0e1970de6855",
       "title": "Reino Unido proíbe venda de cigarros para nascidos a partir de 2009",
       "summary": "O Reino Unido proibiu, a partir de 1º de janeiro de 2027, a venda de cigarros e produtos de tabaco para qualquer pessoa nascida a partir de 1º de janeiro de 2009, mesmo após atingir a maioridade. O país é o primeiro da Europa e o segundo do mundo a adotar essa proibição, depois das Maldivas.",
@@ -42444,6 +42586,15 @@
   ],
   "syncRuns": [
     {
+      "id": 930,
+      "checkedAt": "2027-01-01T10:51:07.174Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 929,
       "checkedAt": "2027-01-01T10:21:08.460Z",
       "sourcesChecked": 33,
@@ -42613,16 +42764,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 910,
-      "checkedAt": "2027-01-01T00:51:09.839Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T10:21:08.460Z"
+  "updatedAt": "2027-01-01T10:51:07.174Z"
 }
