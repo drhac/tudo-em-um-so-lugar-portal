@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "a5fd3cc65162953570605e5e",
+      "title": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+      "summary": "Segurados do INSS poderão solicitar o salário-paternidade pelos canais da Previdência Social a partir de 1º de janeiro. O benefício garante renda durante afastamento do trabalho para cuidar do filho em casos de nascimento, adoção ou guarda judicial para fins de adoção. Criado pela Lei 15.371, de março do ano passado.",
+      "repertoryTip": "Cite como exemplo de política pública de proteção à família e promoção da igualdade de gênero nos cuidados parentais, relevante para redações sobre direitos sociais e estrutura familiar no Brasil.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Salário-paternidade",
+        "Direitos parentais",
+        "Previdência Social",
+        "Igualdade de gênero"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T13:21:16.069Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2b62c38391070a43d8d682d6",
       "title": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' após ataque dos EUA",
       "summary": "O ex-presidente cubano Raúl Castro insta compatriotas a se unirem e superarem \"todos os obstáculos\", em mensagem de Ano-Novo que marca suas primeiras declarações públicas desde o ataque aéreo americano contra Havana.",
@@ -42892,6 +42920,15 @@
   ],
   "syncRuns": [
     {
+      "id": 935,
+      "checkedAt": "2027-01-01T13:21:08.547Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 934,
       "checkedAt": "2027-01-01T12:51:31.096Z",
       "sourcesChecked": 33,
@@ -43061,16 +43098,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 915,
-      "checkedAt": "2027-01-01T03:21:04.658Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T12:51:31.096Z"
+  "updatedAt": "2027-01-01T13:21:08.547Z"
 }
