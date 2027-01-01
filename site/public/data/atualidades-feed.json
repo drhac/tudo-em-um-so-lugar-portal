@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "5a40f6422e9a4870abb2fa36",
+      "title": "Inmet prevê chuvas acima da média no Nordeste e Sudeste em janeiro de 2027",
+      "summary": "O Instituto Nacional de Meteorologia (Inmet) indica precipitações acima da média para o Nordeste, partes do Sudeste e estados do Centro-Oeste e Minas Gerais. No Sul, as chuvas serão irregulares, e no Norte, os volumes ficarão abaixo da média. Temperaturas devem superar 2 °C acima da média, especialmente no Norte e Nordeste.",
+      "repertoryTip": "Cite como exemplo de variabilidade climática e impactos regionais no Brasil, vinculando a eventos extremos e planejamento de políticas públicas de adaptação.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Mudanças Climáticas",
+        "Previsão do Tempo",
+        "Regiões do Brasil"
+      ],
+      "subjects": [
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste",
+      "publishedAt": "2027-01-01T15:30:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T15:51:20.680Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d0540389423abbfeea6d80e7",
       "title": "Banco Central define novas regras para cartões de crédito e combate superendividamento",
       "summary": "A partir de 1º de janeiro, instituições financeiras terão novas obrigações para acompanhar o uso do crédito rotativo do cartão. A mudança está prevista em resolução do Banco Central publicada em novembro e integra um pacote para conter o superendividamento das famílias.",
@@ -53,6 +79,61 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T15:21:38.294Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "355c1410e4f0f8b89385e941",
+      "title": "Raúl Castro fala sobre Cuba e Trump comenta sobre os Castros",
+      "summary": "Raúl Castro faz primeira declaração desde ataque contra Havana. Nos EUA, veículos informam que avaliações de inteligência concluíram que armas cubanas não seriam capazes de atingir o país.",
+      "repertoryTip": "Use para discutir relações internacionais, tensões geopolíticas na América Latina e o papel de lideranças históricas em processos de transição política.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Relações Internacionais",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmgjj82nz1wyo",
+      "publishedAt": "2027-01-01T14:52:46.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T15:51:20.680Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "e29ac1fc80f81dbef0d4374e",
+      "title": "Ataques israelenses deixam mais de dez mortos em Gaza no 1° dia do ano",
+      "summary": "Entre as vítimas estão sete integrantes de uma mesma família, incluindo uma criança de 4 anos. Mortes elevam para pelo menos 100 o número de palestinos mortos desde a posse do primeiro-ministro Gadi Eisenkot.",
+      "repertoryTip": "Cite como exemplo de conflito armado contemporâneo, crise humanitária e violações de direitos humanos em zonas de guerra.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Direitos Humanos",
+        "Crise Humanitária"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ataques-israelenses-deixam-mais-de-dez-mortos-em-gaza-no-1%C2%B0-dia-do-ano/a-80331868?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T14:49:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T15:51:20.680Z",
+      "relevanceScore": 5
     },
     {
       "id": "e94c81476fcc0556dd3bb98a",
@@ -43141,6 +43222,15 @@
   ],
   "syncRuns": [
     {
+      "id": 940,
+      "checkedAt": "2027-01-01T15:51:07.332Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 939,
       "checkedAt": "2027-01-01T15:21:24.034Z",
       "sourcesChecked": 33,
@@ -43310,16 +43400,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 920,
-      "checkedAt": "2027-01-01T05:51:23.813Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 17,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T15:21:24.034Z"
+  "updatedAt": "2027-01-01T15:51:07.332Z"
 }
