@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "1d796e4dbbd6d86c00824d41",
+      "title": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
+      "summary": "Um bombardeio militar contra um grupo de narcotraficantes no norte da Colômbia deixou pelo menos 29 mortos nesta sexta-feira (1º), segundo balanço preliminar do presidente Abelardo de La Espriella. O país enfrenta a pior onda de violência em uma década, com frequentes ataques contra forças de segurança e civis realizados por guerrilhas e organizações de narcotraficantes.",
+      "repertoryTip": "Cite como exemplo de geopolítica latino-americana e conflitos armados relacionados ao tráfico de drogas, abordando segurança pública e soberania nacional em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Colômbia",
+        "Narcotráfico",
+        "Violência Armada",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/bombardeio-militar-colombia.ghtml",
+      "publishedAt": "2027-01-01T19:17:36.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T19:21:29.010Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "74d7084438db69c99525c631",
+      "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+      "summary": "O secretário de Estado Marco Rubio esteve ao lado do presidente Donald Trump enquanto os dois explicavam e defendiam a decisão dos Estados Unidos de atacar Cuba. Em conversa com jornalistas na manhã de segunda-feira (28/12), poucas horas depois do bombardeio de instalações no porto de Havana, Rubio repetiu a justificativa para a ação militar.",
+      "repertoryTip": "Use como exemplo de relações internacionais, política externa dos Estados Unidos e tensões geopolíticas envolvendo Cuba e sucessão política.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Estados Unidos",
+        "Cuba",
+        "Relações Internacionais",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
+      "publishedAt": "2027-01-01T18:54:20.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T19:21:29.010Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "b0164baec553ba1e1fbcb300",
       "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
       "summary": "O bombardeio americano a Cuba destacou o protagonismo do secretário de Estado Marco Rubio e a ausência do vice-presidente JD Vance, refletindo o desafio de ambos ao avaliarem uma possível candidatura à Presidência dos EUA em 2028.",
@@ -56,6 +114,35 @@
       "relevanceScore": 4
     },
     {
+      "id": "375532a7abb54db7f6696dde",
+      "title": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde",
+      "summary": "Garis da companhia de limpeza urbana do Rio de Janeiro começaram a recolher o lixo da Praia de Copacabana por volta das 6h desta sexta-feira (1º). O local recebeu mais de 2 milhões de pessoas para a festa de réveillon. A megaoperação removeu 1.623 toneladas de resíduos nos pontos que receberam festejos.",
+      "repertoryTip": "Cite para discutir gestão de resíduos sólidos, sustentabilidade urbana e impacto ambiental de grandes eventos em metrópoles brasileiras.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Gestão de Resíduos",
+        "Sustentabilidade Urbana",
+        "Rio de Janeiro",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde",
+      "publishedAt": "2027-01-01T17:23:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T19:21:29.010Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "9989a5ebebb018d791dfff5a",
       "title": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
       "summary": "A Fiocruz alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O estudo analisa o impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro.",
@@ -82,6 +169,35 @@
       "publishedAt": "2027-01-01T17:14:00.000Z",
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T17:21:20.332Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "a008fe3219d82512eeb8f685",
+      "title": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
+      "summary": "A Fiocruz alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O estudo analisa o impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro.",
+      "repertoryTip": "Use como repertório sobre mudanças climáticas, vulnerabilidade da infraestrutura urbana e desafios do SUS diante de emergências climáticas e de saúde pública.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "ambiental",
+        "geografico"
+      ],
+      "topics": [
+        "Ondas de Calor",
+        "Saúde Pública",
+        "Infraestrutura Urbana",
+        "Fiocruz"
+      ],
+      "subjects": [
+        "Biologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude",
+      "publishedAt": "2027-01-01T17:14:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T19:21:29.010Z",
       "relevanceScore": 5
     },
     {
@@ -43418,6 +43534,15 @@
   ],
   "syncRuns": [
     {
+      "id": 947,
+      "checkedAt": "2027-01-01T19:21:10.128Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 946,
       "checkedAt": "2027-01-01T18:51:06.740Z",
       "sourcesChecked": 33,
@@ -43587,16 +43712,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 927,
-      "checkedAt": "2027-01-01T09:21:08.909Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T18:51:06.740Z"
+  "updatedAt": "2027-01-01T19:21:10.128Z"
 }
