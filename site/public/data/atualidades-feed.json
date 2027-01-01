@@ -141,6 +141,34 @@
       "relevanceScore": 4
     },
     {
+      "id": "85e7c2544e51dbac5fe80df1",
+      "title": "Cuba mostra drones após ataque dos EUA e nega ameaça",
+      "summary": "Autoridades cubanas abriram instalação militar bombardeada à imprensa e afirmam que drones têm apenas função defensiva. Inteligência americana aponta expansão do arsenal, mas não menciona ameaça imediata aos EUA.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas na América Latina e disputas de soberania nacional em redações sobre relações internacionais ou defesa nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Defesa Nacional",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/cuba-mostra-drones-ap%C3%B3s-ataque-dos-eua-e-nega-amea%C3%A7a/a-80333119?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T20:41:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T22:51:22.536Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3e2e458b48d2ed45560d119d",
       "title": "Cuba abre visita à base bombardeada pelos EUA e nega produção de drones de ataque",
       "summary": "Cuba afirmou que drones fabricados em complexo militar-industrial atingido por bombas dos EUA destinavam-se estritamente a fins defensivos.",
@@ -43784,6 +43812,15 @@
   ],
   "syncRuns": [
     {
+      "id": 954,
+      "checkedAt": "2027-01-01T22:51:12.604Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 953,
       "checkedAt": "2027-01-01T22:21:08.613Z",
       "sourcesChecked": 33,
@@ -43953,16 +43990,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 934,
-      "checkedAt": "2027-01-01T12:51:31.096Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T22:21:08.613Z"
+  "updatedAt": "2027-01-01T22:51:12.604Z"
 }
