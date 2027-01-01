@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "c52fca1da6b420d572991731",
+      "title": "Reino Unido proíbe venda de cigarros para quem completar 18 anos a partir de 2027",
+      "summary": "No Reino Unido, qualquer pessoa que completar 18 anos a partir desta sexta-feira nunca mais poderá comprar cigarros ou tabaco legalmente.",
+      "repertoryTip": "Útil para argumentar sobre políticas públicas de saúde, proibicionismo e intervenção do Estado na prevenção de doenças relacionadas ao tabagismo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "saude",
+        "social"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Política Antitabaco",
+        "Reino Unido"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o",
+      "publishedAt": "2027-01-01T12:15:25.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T12:21:18.196Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9d6d53b159003e8281454262",
+      "title": "Eleições decisivas podem impactar profundamente a União Europeia",
+      "summary": "A União Europeia se prepara para um ano de eleições decisivas, com a França no centro das atenções, que poderão mudar a configuração de poder político no bloco e arriscam até mesmo paralisar seu processo decisório.",
+      "repertoryTip": "Fundamental para discutir ascensão de forças eurocéticas, nacionalismo e os desafios da integração europeia no contexto político atual.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "União Europeia",
+        "Eleições",
+        "Forças Eurocéticas"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
+      "publishedAt": "2027-01-01T12:05:13.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T12:21:18.196Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f10ede97f9e96073f10b2c1e",
+      "title": "Ucrânia e Rússia trocam acusações de violações de trégua de Ano-Novo",
+      "summary": "Ataques russos mataram pelo menos seis civis e deixaram outros 15 feridos desde o início da trégua de Ano-Novo, segundo o Estado-Maior das Forças Armadas da Ucrânia. Moscou acusa Kiev de lançar ataques com drones.",
+      "repertoryTip": "Repertório sobre conflitos armados contemporâneos, geopolítica internacional e dificuldades de manutenção de cessar-fogos em guerras atuais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Guerra na Ucrânia",
+        "Relações Internacionais",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/ucr%C3%A2nia-e-r%C3%BAssia-trocam-acusa%C3%A7%C3%B5es-de-viola%C3%A7%C3%B5es-de-tr%C3%A9gua/a-80331035?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T11:59:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T12:21:18.196Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "91adff2c4d208c095d353a49",
       "title": "Trump sanciona lei que proíbe venda de carros chineses nos EUA até 2042",
       "summary": "O presidente dos Estados Unidos, Donald Trump, sancionou lei que proíbe a importação, fabricação e venda de carros chineses no país até pelo menos 2042. A decisão foi motivada por preocupações com segurança nacional e empregos no setor automotivo, apesar das altas tarifas já aplicadas.",
@@ -24223,6 +24306,32 @@
       "relevanceScore": 3
     },
     {
+      "id": "c2149c37e570bf22de4b6046",
+      "title": "UEM mantém serviços essenciais durante recesso administrativo",
+      "summary": "Durante o recesso administrativo da UEM, setores essenciais seguem em funcionamento, incluindo academia, Lepac e hospital.",
+      "repertoryTip": "Pode ser citado na redação como exemplo de gestão de serviços públicos essenciais e continuidade do atendimento à população em períodos de recesso institucional.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Gestão Universitária",
+        "Serviços Públicos",
+        "Recesso Administrativo"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "UEM Notícias",
+      "sourceDomain": "noticias.uem.br",
+      "sourceUrl": "https://noticias.uem.br/confira-como-ficam-os-servicos-da-uem-durante-o-recesso-administrativo",
+      "publishedAt": "2026-12-23T19:32:58.000Z",
+      "publishedDate": "2026-12-23",
+      "curatedAt": "2027-01-01T12:21:18.196Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "763f9e5b809b4769e5731124",
       "title": "TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados",
       "summary": "Lei publicada no Diário Oficial da União libera R$ 2,28 milhões para órgãos do Judiciário, sendo R$ 2,22 milhões (97%) destinados ao TJDFT para pagamento de magistrados aposentados compulsoriamente por interesse público. Outros R$ 60 mil vão para o Tribunal Superior Eleitoral.",
@@ -42673,6 +42782,15 @@
   ],
   "syncRuns": [
     {
+      "id": 933,
+      "checkedAt": "2027-01-01T12:21:05.352Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 932,
       "checkedAt": "2027-01-01T11:51:04.832Z",
       "sourcesChecked": 33,
@@ -42842,16 +42960,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 913,
-      "checkedAt": "2027-01-01T02:21:08.226Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T11:51:04.832Z"
+  "updatedAt": "2027-01-01T12:21:05.352Z"
 }
