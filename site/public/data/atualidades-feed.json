@@ -1,6 +1,91 @@
 {
   "items": [
     {
+      "id": "afc353a5e2ff1470bd5c8dcc",
+      "title": "Grécia é o 1° país da UE a proibir redes sociais a menores de 15 anos",
+      "summary": "Medida visa combater o bullying online e o vício em redes sociais. Plataformas devem garantir o cumprimento das restrições, sob pena de multas e outras sanções.",
+      "repertoryTip": "Use para discutir regulação de tecnologia, proteção de crianças e adolescentes e o papel do Estado na era digital.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Redes Sociais",
+        "Infância e Adolescência",
+        "União Europeia",
+        "Regulação Digital"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/gr%C3%A9cia-%C3%A9-o-1%C2%B0-pa%C3%ADs-da-ue-a-proibir-redes-sociais-a-menores-de-15-anos/a-80333186?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T22:15:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T22:21:21.972Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "c142a22246a75551b4a099cc",
+      "title": "Cuba abre complexo bombardeado pelos EUA e diz que drones eram para defesa",
+      "summary": "Responsável pelo complexo militar Granma afirmou que o local abrigava até 30 drones aéreos e 50 drones navais, que não poderiam ser ofensivos. A visita à imprensa ocorreu após bombardeio americano.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas contemporâneas e disputas narrativas entre Estados sobre soberania e defesa nacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Cuba",
+        "Estados Unidos",
+        "Defesa Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c6wyywx505jgo",
+      "publishedAt": "2027-01-01T21:59:36.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T22:21:21.972Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "6154017ed655ac7023e269b4",
+      "title": "Colômbia bombardeia grupo paramilitar no primeiro dia de 2027",
+      "summary": "Ofensiva ordenada pelo presidente Abelardo de la Espriella atinge grupo armado no norte do país. Governo relata cerca de 29 mortos, em meio a críticas pelo risco de atingir menores de idade.",
+      "repertoryTip": "Aborde conflitos internos na América Latina, direitos humanos em zonas de conflito e o desafio do Estado no controle de grupos armados.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Colômbia",
+        "Grupos Armados",
+        "Direitos Humanos",
+        "Conflito Interno"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/col%C3%B4mbia-bombardeia-grupo-paramilitar-no-primeiro-dia-de-2027/a-80333175?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T21:27:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T22:21:21.972Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "0f46f190ced44f41fc27095d",
       "title": "EUA se preparam para novos ataques a Cuba, diz jornal",
       "summary": "Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos líderes da ilha, segundo o Wall Street Journal.",
@@ -26,6 +111,34 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T21:51:16.081Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "236604c03b974935f3746093",
+      "title": "Medo de novos ataques dos EUA ainda paira sobre Havana",
+      "summary": "Apesar da aparente normalidade na capital cubana, tensão persiste após bombardeio americano. Governo de Cuba admite diálogo, mas rejeita interferência em assuntos internos, enquanto Trump mantém pressão sobre a ilha.",
+      "repertoryTip": "Explore relações internacionais, soberania nacional e a influência de potências estrangeiras na política latino-americana.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos",
+        "Soberania"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/medo-de-novos-ataques-dos-eua-ainda-paira-sobre-havana/a-80332974?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T21:03:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T22:21:21.972Z",
+      "relevanceScore": 4
     },
     {
       "id": "3e2e458b48d2ed45560d119d",
@@ -43671,6 +43784,15 @@
   ],
   "syncRuns": [
     {
+      "id": 953,
+      "checkedAt": "2027-01-01T22:21:08.613Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 952,
       "checkedAt": "2027-01-01T21:51:02.551Z",
       "sourcesChecked": 33,
@@ -43840,16 +43962,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 933,
-      "checkedAt": "2027-01-01T12:21:05.352Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T21:51:02.551Z"
+  "updatedAt": "2027-01-01T22:21:08.613Z"
 }
