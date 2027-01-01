@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "df58922500af0e1970de6855",
+      "title": "Reino Unido proíbe venda de cigarros para nascidos a partir de 2009",
+      "summary": "O Reino Unido proibiu, a partir de 1º de janeiro de 2027, a venda de cigarros e produtos de tabaco para qualquer pessoa nascida a partir de 1º de janeiro de 2009, mesmo após atingir a maioridade. O país é o primeiro da Europa e o segundo do mundo a adotar essa proibição, depois das Maldivas.",
+      "repertoryTip": "Cite como exemplo de política pública de saúde preventiva e regulação estatal para reduzir o tabagismo e proteger novas gerações, vinculando ao direito à saúde e ao papel do Estado na promoção da qualidade de vida.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Pública",
+        "Política Antitabaco",
+        "Regulação Estatal",
+        "Direito à Saúde"
+      ],
+      "subjects": [
+        "Biologia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
+      "publishedAt": "2027-01-01T10:13:34.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T10:21:19.584Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5e96f1c373f478ec573f9b02",
+      "title": "Cuba sinaliza abertura para diálogo com os EUA após ataques",
+      "summary": "O governo de Cuba sinalizou abertura para dialogar com os Estados Unidos, três dias após ataques aéreos ordenados pelo presidente americano Donald Trump contra a ilha. O vice-ministro das Relações Exteriores de Cuba, Carlos Fernández de Cossío, concedeu entrevista à agência Associated Press.",
+      "repertoryTip": "Use como repertório de relações internacionais e geopolítica, abordando tensões entre Cuba e EUA, soberania nacional e diplomacia em contextos de conflito.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Cuba",
+        "Estados Unidos",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/cuba-dialogo-eua-ataques-presenca-militar-havana.ghtml",
+      "publishedAt": "2027-01-01T09:30:01.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T10:21:19.584Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "8e3cfe7b43651a8b0abec6eb",
       "title": "Mudanças nas regras para MEIs, pequenas empresas, autônomos e aposentadoria entram em vigor em 2027",
       "summary": "A partir de 1º de janeiro de 2027, entram em vigor alterações que afetam microempreendedores individuais, pequenas empresas, profissionais liberais e trabalhadores que planejam se aposentar. As mudanças têm origem na reforma tributária, no reajuste do salário mínimo, em nova lei para o MEI e no calendário gradual da Reforma da Previdência de 2019.",
@@ -42386,6 +42444,15 @@
   ],
   "syncRuns": [
     {
+      "id": 929,
+      "checkedAt": "2027-01-01T10:21:08.460Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 928,
       "checkedAt": "2027-01-01T09:51:03.860Z",
       "sourcesChecked": 33,
@@ -42555,16 +42622,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 909,
-      "checkedAt": "2027-01-01T00:21:08.697Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 17,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T09:51:03.860Z"
+  "updatedAt": "2027-01-01T10:21:08.460Z"
 }
