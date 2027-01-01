@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "f865e798de2b5405bd069b31",
+      "title": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
+      "summary": "A proibição da entrada de GNL russo transportado por navios entrou em vigor nesta sexta-feira. A União Europeia busca reduzir a dependência da Rússia e negar receitas ao Kremlin, com as importações por gasodutos como próximo alvo.",
+      "repertoryTip": "Cite como exemplo de sanções econômicas e reconfiguração da geopolítica energética global em redações sobre soberania energética, conflitos internacionais e transição energética.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "União Europeia",
+        "Gás Natural Liquefeito",
+        "Geopolítica Energética",
+        "Sanções Econômicas"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/uni%C3%A3o-europeia-pro%C3%ADbe-importa%C3%A7%C3%A3o-de-g%C3%A1s-natural-liquefeito-da-r%C3%BAssia/a-80332259?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T16:24:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T16:51:15.418Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "5a40f6422e9a4870abb2fa36",
       "title": "Inmet prevê chuvas acima da média no Nordeste e Sudeste em janeiro de 2027",
       "summary": "O Instituto Nacional de Meteorologia (Inmet) indica precipitações acima da média para o Nordeste, partes do Sudeste e estados do Centro-Oeste e Minas Gerais. No Sul, as chuvas serão irregulares, e no Norte, os volumes ficarão abaixo da média. Temperaturas devem superar 2 °C acima da média, especialmente no Norte e Nordeste.",
@@ -43222,6 +43250,15 @@
   ],
   "syncRuns": [
     {
+      "id": 942,
+      "checkedAt": "2027-01-01T16:51:03.645Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 941,
       "checkedAt": "2027-01-01T16:21:07.009Z",
       "sourcesChecked": 33,
@@ -43391,16 +43428,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 922,
-      "checkedAt": "2027-01-01T06:51:08.138Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T16:21:07.009Z"
+  "updatedAt": "2027-01-01T16:51:03.645Z"
 }
