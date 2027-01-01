@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "b0164baec553ba1e1fbcb300",
+      "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+      "summary": "O bombardeio americano a Cuba destacou o protagonismo do secretário de Estado Marco Rubio e a ausência do vice-presidente JD Vance, refletindo o desafio de ambos ao avaliarem uma possível candidatura à Presidência dos EUA em 2028.",
+      "repertoryTip": "Cite como exemplo de geopolítica dos EUA e disputa interna de poder para discutir relações internacionais e lideranças globais na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Estados Unidos",
+        "Sucessão Presidencial"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cwlyy8v0rdygo",
+      "publishedAt": "2027-01-01T17:41:58.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T17:51:18.104Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "db4d45270c4817f5cb114f6f",
+      "title": "Aeroporto da era nazista vira centro de disputa por moradias em Berlim",
+      "summary": "Transformado em parque, o antigo terminal divide opiniões entre defensores da preservação ambiental e partidários da construção de milhares de apartamentos.",
+      "repertoryTip": "Use para abordar tensão entre desenvolvimento urbano, habitação e sustentabilidade em redações sobre cidades e meio ambiente.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Urbanização",
+        "Meio Ambiente",
+        "Moradia"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/aeroporto-da-era-nazista-vira-centro-de-disputa-por-moradias-em-berlim/a-80332303?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T17:27:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T17:51:18.104Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "9989a5ebebb018d791dfff5a",
       "title": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
       "summary": "A Fiocruz alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O estudo analisa o impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro.",
@@ -360,6 +415,32 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T13:21:16.069Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "c4c4814dcc4d54953f722170",
+      "title": "Suíça relembra vítimas de incêndio em bar um ano após tragédia",
+      "summary": "Incêndio durante as comemorações na virada de 2025 para 2026 em bar na Suíça deixou 41 mortos e 115 feridos. Investigação ainda está em andamento.",
+      "repertoryTip": "Cite como exemplo de segurança pública e gestão de emergências para discutir prevenção de desastres e responsabilidade estatal.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Acidentes",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/su%C3%AD%C3%A7a-relembra-v%C3%ADtimas-de-inc%C3%AAndio-em-bar-um-ano-ap%C3%B3s-trag%C3%A9dia/a-80331663?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T12:57:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T17:51:18.104Z",
+      "relevanceScore": 3
     },
     {
       "id": "2b62c38391070a43d8d682d6",
@@ -43337,6 +43418,15 @@
   ],
   "syncRuns": [
     {
+      "id": 944,
+      "checkedAt": "2027-01-01T17:51:03.651Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 943,
       "checkedAt": "2027-01-01T17:21:05.292Z",
       "sourcesChecked": 33,
@@ -43506,16 +43596,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 924,
-      "checkedAt": "2027-01-01T07:51:03.961Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T17:21:05.292Z"
+  "updatedAt": "2027-01-01T17:51:03.651Z"
 }
