@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "b3ed1f9e7432b2d22e177815",
+      "title": "Israel confirma ataques contra comandantes militares e bases de mísseis do Irã",
+      "summary": "As Forças Armadas de Israel confirmaram autoria de ataques contra o Irã nesta sexta-feira (1º). Os alvos incluíram comandantes militares, locais de lançamento de mísseis e sistemas de defesa aérea nas regiões central e oeste do país.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica no Oriente Médio, risco de escalada bélica internacional e impacto na segurança global em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Irã",
+        "Geopolítica",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-diz-que-os-ataques-miraram-comandantes-militares-do-ira-e-bases-de-lancamentos-de-misseis.ghtml",
+      "publishedAt": "2027-01-01T23:46:45.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:51:26.985Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "cb5483244e2c2fcff4178452",
+      "title": "Trump confirma ataque dos EUA ao Irã com mísseis, aeronaves e drones",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, confirmou que o país realizou ataques contra o Irã nesta sexta-feira (1º). A ofensiva envolveu mísseis, aeronaves e drones, com ameaça de destruir infraestrutura iraniana.",
+      "repertoryTip": "Use para ilustrar intervenção estadunidense no Oriente Médio, desdobramentos de política externa dos EUA e consequências para o equilíbrio de poder global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Estados Unidos",
+        "Irã",
+        "Conflito Armado",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+      "publishedAt": "2027-01-01T23:20:34.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:51:26.985Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "82b084658d8eedb382b9c283",
       "title": "Israel aciona sirenes de alerta diante da possibilidade de lançamento de mísseis",
       "summary": "Sirenes de alerta foram acionadas em todo o território de Israel nesta sexta-feira (1º), diante da possibilidade de lançamento de mísseis contra o país, segundo as Forças Armadas israelenses. A medida é preventiva e visa preparar a população para um possível ataque. Avisos com instruções foram enviados diretamente aos celulares dos moradores.",
@@ -27,6 +82,33 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T23:21:25.704Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "764b61dbb4a7c5e7378df51c",
+      "title": "Governador de Wisconsin reduz pena de prisão perpétua de Brendan Dassey",
+      "summary": "O governador de Wisconsin, Tony Evers, reduziu a pena de prisão perpétua de Brendan Dassey, condenado por estupro e assassinato na adolescência. O caso ganhou repercussão mundial pela série documental 'Making a Murderer', da Netflix.",
+      "repertoryTip": "Cite para debater erros judiciais, sistema prisional, direitos de adolescentes e influência da mídia na percepção de casos criminais.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Direitos Humanos",
+        "Sistema Prisional",
+        "Justiça"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2027/01/01/governador-reduz-pena-de-prisao-perpetua-de-brendan-dassey-da-serie-making-a-murderer.ghtml",
+      "publishedAt": "2027-01-01T23:08:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:51:26.985Z",
+      "relevanceScore": 3
     },
     {
       "id": "fbfe4827d8cc6f69bcdf0e31",
@@ -303,6 +385,33 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T23:21:25.704Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "19794d0834f7d465025c3b76",
+      "title": "Bombeiros buscam 3 desaparecidos após naufrágio de embarcação de pesca na Região dos Lagos",
+      "summary": "O Corpo de Bombeiros do Rio de Janeiro segue buscas por três pessoas desaparecidas após naufrágio de embarcação de pesca na Região dos Lagos. Duas pessoas foram resgatadas com vida por um navio de cruzeiro próximo ao local, a cerca de 17 km da costa.",
+      "repertoryTip": "Aplique em discussões sobre segurança no trabalho pesqueiro, regulação de embarcações e proteção à vida em atividades econômicas costeiras.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Segurança no Trabalho",
+        "Pesca",
+        "Acidentes Marítimos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos",
+      "publishedAt": "2027-01-01T20:20:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:51:26.985Z",
+      "relevanceScore": 3
     },
     {
       "id": "63276fd89cdb454afc2f330c",
@@ -43948,6 +44057,15 @@
   ],
   "syncRuns": [
     {
+      "id": 956,
+      "checkedAt": "2027-01-01T23:51:13.530Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 955,
       "checkedAt": "2027-01-01T23:21:10.614Z",
       "sourcesChecked": 33,
@@ -44117,16 +44235,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 936,
-      "checkedAt": "2027-01-01T13:51:07.006Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T23:21:10.614Z"
+  "updatedAt": "2027-01-01T23:51:13.530Z"
 }
