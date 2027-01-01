@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "id": "0f46f190ced44f41fc27095d",
+      "title": "EUA se preparam para novos ataques a Cuba, diz jornal",
+      "summary": "Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos líderes da ilha, segundo o Wall Street Journal.",
+      "repertoryTip": "Use para ilustrar conflitos contemporâneos, intervenções estrangeiras e disputas de influência na América Latina.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "EUA",
+        "Cuba",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml",
+      "publishedAt": "2027-01-01T21:15:53.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T21:51:16.081Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "3e2e458b48d2ed45560d119d",
+      "title": "Cuba abre visita à base bombardeada pelos EUA e nega produção de drones de ataque",
+      "summary": "Cuba afirmou que drones fabricados em complexo militar-industrial atingido por bombas dos EUA destinavam-se estritamente a fins defensivos.",
+      "repertoryTip": "Explore em redações sobre desinformação, legítima defesa nacional e narrativas de guerra em conflitos assimétricos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Drones",
+        "Defesa Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/cuba-abre-visita-a-base-bombardeada-pelos-eua-e-nega-producao-de-drones-de-ataque.ghtml",
+      "publishedAt": "2027-01-01T20:30:45.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T21:51:16.081Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "63276fd89cdb454afc2f330c",
+      "title": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
+      "summary": "Jogadora do Cruzeiro venceu prêmio organizado pelo jornal uruguaio El País com 66 votos, superando crises de ansiedade ao longo da carreira.",
+      "repertoryTip": "Cite em redações sobre superação de barreiras de gênero no esporte, saúde mental e representatividade feminina.",
+      "axis": "social",
+      "secondaryAxes": [
+        "educacao"
+      ],
+      "topics": [
+        "Futebol Feminino",
+        "Saúde Mental",
+        "Gênero"
+      ],
+      "subjects": [
+        "Educação Física",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america",
+      "publishedAt": "2027-01-01T20:13:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T21:51:16.081Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "cafe1a87aded3b93daf1dd08",
       "title": "Inmet emite aviso de perigo para tempestade em 21 estados durante onda de calor",
       "summary": "O Instituto Nacional de Meteorologia (Inmet) emitiu aviso amarelo de perigo potencial para tempestades em 21 estados brasileiros, em meio a uma onda de calor que atravessa o país. Apenas Rio Grande do Sul, Espírito Santo, Distrito Federal, Acre, Roraima e Amapá ficaram de fora do alerta.",
@@ -28,6 +109,33 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T20:21:17.566Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "3ba18930ef686e9497d9e64b",
+      "title": "Cubanos refletem sobre quase 70 anos de revolução após ataque dos EUA a Havana",
+      "summary": "Repórter da BBC News Mundo relata de Havana como os cubanos receberam o Ano Novo e suas reflexões dias após o bombardeio americano ao país.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica e resistência nacional em redações sobre soberania, imperialismo e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Cuba",
+        "Geopolítica",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/c39wwggjzrp2o",
+      "publishedAt": "2027-01-01T19:54:09.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T21:51:16.081Z",
+      "relevanceScore": 5
     },
     {
       "id": "1d796e4dbbd6d86c00824d41",
@@ -43563,6 +43671,15 @@
   ],
   "syncRuns": [
     {
+      "id": 952,
+      "checkedAt": "2027-01-01T21:51:02.551Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 951,
       "checkedAt": "2027-01-01T21:21:03.715Z",
       "sourcesChecked": 33,
@@ -43732,16 +43849,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 932,
-      "checkedAt": "2027-01-01T11:51:04.832Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T21:21:03.715Z"
+  "updatedAt": "2027-01-01T21:51:02.551Z"
 }
