@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "d0540389423abbfeea6d80e7",
+      "title": "Banco Central define novas regras para cartões de crédito e combate superendividamento",
+      "summary": "A partir de 1º de janeiro, instituições financeiras terão novas obrigações para acompanhar o uso do crédito rotativo do cartão. A mudança está prevista em resolução do Banco Central publicada em novembro e integra um pacote para conter o superendividamento das famílias.",
+      "repertoryTip": "Cite como exemplo de política pública de regulação financeira e proteção ao consumidor, abordando endividamento familiar e responsabilidade fiscal na redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Superendividamento",
+        "Crédito Rotativo",
+        "Política Econômica"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+      "publishedAt": "2027-01-01T15:01:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T15:21:38.294Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "db10a74f2937885b7939a5a2",
+      "title": "Posse de Lula será em 5 de janeiro por mudança constitucional de 2021",
+      "summary": "A cerimônia cívico-popular da posse para o quarto mandato do presidente Luiz Inácio Lula da Silva será realizada em 5 de janeiro, e não no 1º dia do ano, em razão de mudanças na Constituição aprovadas em 2021. A expectativa é de cerca de 1 milhão de pessoas na capital.",
+      "repertoryTip": "Use como marco histórico e institucional sobre posse presidencial, mudanças constitucionais e democracia brasileira em provas de História e Redação.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Posse Presidencial",
+        "Constituição Federal",
+        "Democracia"
+      ],
+      "subjects": [
+        "História",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+      "publishedAt": "2027-01-01T15:00:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T15:21:38.294Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "e94c81476fcc0556dd3bb98a",
       "title": "Novo salário mínimo de R$ 1.743 passa a valer com reajuste de 7,53%",
       "summary": "O salário mínimo brasileiro foi reajustado para R$ 1.743, representando um aumento de 7,53% ou R$ 122 em relação ao valor de 2026 (R$ 1.621). O novo valor começou a valer em 1º de janeiro de 2027, mas os trabalhadores receberão o pagamento referente a janeiro apenas em fevereiro.",
@@ -25,6 +79,33 @@
       "publishedAt": "2027-01-01T14:17:00.000Z",
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T14:51:10.097Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5c018905a6e0d3701265faf8",
+      "title": "Salário mínimo de R$ 1.743 passa a valer com reajuste de 7,53%",
+      "summary": "A partir de 1º de janeiro está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Os trabalhadores só vão receber o novo valor em fevereiro.",
+      "repertoryTip": "Cite em redações sobre desigualdade social, poder de compra e políticas de renda mínima, conectando economia e direitos trabalhistas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Salário Mínimo",
+        "Desigualdade Social",
+        "Política de Renda"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+      "publishedAt": "2027-01-01T14:17:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T15:21:38.294Z",
       "relevanceScore": 4
     },
     {
@@ -43060,6 +43141,15 @@
   ],
   "syncRuns": [
     {
+      "id": 939,
+      "checkedAt": "2027-01-01T15:21:24.034Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 938,
       "checkedAt": "2027-01-01T14:51:02.841Z",
       "sourcesChecked": 33,
@@ -43229,16 +43319,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 919,
-      "checkedAt": "2027-01-01T05:21:08.456Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T14:51:02.841Z"
+  "updatedAt": "2027-01-01T15:21:24.034Z"
 }
