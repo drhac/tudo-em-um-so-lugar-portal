@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "82b084658d8eedb382b9c283",
+      "title": "Israel aciona sirenes de alerta diante da possibilidade de lançamento de mísseis",
+      "summary": "Sirenes de alerta foram acionadas em todo o território de Israel nesta sexta-feira (1º), diante da possibilidade de lançamento de mísseis contra o país, segundo as Forças Armadas israelenses. A medida é preventiva e visa preparar a população para um possível ataque. Avisos com instruções foram enviados diretamente aos celulares dos moradores.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas no Oriente Médio e impactos na segurança civil em redações sobre conflitos internacionais, direitos humanos ou relações diplomáticas.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Israel-Irã",
+        "Geopolítica do Oriente Médio",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-sirenes-alerta.ghtml",
+      "publishedAt": "2027-01-01T23:10:35.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:21:25.704Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "fbfe4827d8cc6f69bcdf0e31",
+      "title": "EUA e Israel retomam ataques ao Irã, diz agência",
+      "summary": "Explosões foram registradas em Teerã, capital do Irã, na madrugada deste sábado (2), segundo a TV estatal iraniana. Os sistemas de defesa aérea do país foram ativados após as detonações na região leste da capital. A informação indica retomada de ataques envolvendo EUA e Israel contra o Irã.",
+      "repertoryTip": "Use como evidência de escalada de conflitos no Oriente Médio, envolvendo potências globais e repercussões na ordem internacional e no mercado de petróleo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito no Oriente Médio",
+        "Relações Internacionais",
+        "Defesa Aérea"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/explosoes-sao-registradas-em-teera-diz-midia-estatal-iraniana.ghtml",
+      "publishedAt": "2027-01-01T22:41:39.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:21:25.704Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "afc353a5e2ff1470bd5c8dcc",
       "title": "Grécia é o 1° país da UE a proibir redes sociais a menores de 15 anos",
       "summary": "Medida visa combater o bullying online e o vício em redes sociais. Plataformas devem garantir o cumprimento das restrições, sob pena de multas e outras sanções.",
@@ -169,6 +224,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "e3dc6e85feee26ff5db411c6",
+      "title": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
+      "summary": "Mais de 1 milhão de pessoas se reuniram no Aterro da Praia de Iracema, em Fortaleza, para celebrar a chegada de 2027. A noite da virada foi marcada por apresentações musicais de artistas locais e nacionais, como Martinho da Vila, Mart'nália, Diogo Nogueira, Luísa Sonza e Natazinho.",
+      "repertoryTip": "Cite como exemplo de manifestações culturais urbanas e grandes eventos públicos no Brasil, útil para redações sobre cultura, identidade nacional ou políticas de lazer e turismo.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Cultura Brasileira",
+        "Eventos Públicos",
+        "Patrimônio Imaterial"
+      ],
+      "subjects": [
+        "Sociologia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
+      "publishedAt": "2027-01-01T20:37:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:21:25.704Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "3e2e458b48d2ed45560d119d",
       "title": "Cuba abre visita à base bombardeada pelos EUA e nega produção de drones de ataque",
       "summary": "Cuba afirmou que drones fabricados em complexo militar-industrial atingido por bombas dos EUA destinavam-se estritamente a fins defensivos.",
@@ -193,6 +275,33 @@
       "publishedAt": "2027-01-01T20:30:45.000Z",
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T21:51:16.081Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "9bfd6cff4dd0a72b7d9d41bc",
+      "title": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+      "summary": "Uma mulher de 27 anos morreu após o desabamento da estrutura de um bar em uma festa de réveillon em Salvador (BA). Ao menos outras cinco pessoas foram encaminhadas ao Hospital Geral do Estado com ferimentos leves ou moderados. A vítima era médica e trabalhava no município de Tucano, na Bahia.",
+      "repertoryTip": "Use para discutir falta de fiscalização, segurança em espaços públicos e responsabilidade do Estado na prevenção de acidentes, temas recorrentes em redações sobre cidadania e direitos.",
+      "axis": "social",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Segurança Pública",
+        "Fiscalização",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar",
+      "publishedAt": "2027-01-01T20:28:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:21:25.704Z",
       "relevanceScore": 4
     },
     {
@@ -277,6 +386,33 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T21:51:16.081Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "3c9e497dbe7c81976b03f40b",
+      "title": "Paulista reúne milhares com queima de fogos de 16 minutos",
+      "summary": "A festa de réveillon na cidade de São Paulo reuniu uma multidão em 14 horas de evento na Avenida Paulista. Milhares acompanharam a queima de fogos da Virada Paulista, com apresentações musicais de Péricles, Baby do Brasil, Alcione, Joelma e Lauana Prado. A prefeitura instalou telões para o público.",
+      "repertoryTip": "Cite como exemplo de grandes eventos culturais urbanos e políticas públicas de lazer e cultura promovidas por municípios, relevante para redações sobre cidade, cultura e espaço público.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Cultura Urbana",
+        "Políticas Públicas de Lazer",
+        "Eventos Públicos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/paulista-reune-milhares-com-queima-de-fogos-de-16-minutos",
+      "publishedAt": "2027-01-01T19:22:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T23:21:25.704Z",
+      "relevanceScore": 4
     },
     {
       "id": "1d796e4dbbd6d86c00824d41",
@@ -43812,6 +43948,15 @@
   ],
   "syncRuns": [
     {
+      "id": 955,
+      "checkedAt": "2027-01-01T23:21:10.614Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 954,
       "checkedAt": "2027-01-01T22:51:12.604Z",
       "sourcesChecked": 33,
@@ -43981,16 +44126,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 935,
-      "checkedAt": "2027-01-01T13:21:08.547Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T22:51:12.604Z"
+  "updatedAt": "2027-01-01T23:21:10.614Z"
 }
