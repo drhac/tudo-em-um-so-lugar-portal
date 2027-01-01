@@ -1,6 +1,64 @@
 {
   "items": [
     {
+      "id": "91adff2c4d208c095d353a49",
+      "title": "Trump sanciona lei que proíbe venda de carros chineses nos EUA até 2042",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, sancionou lei que proíbe a importação, fabricação e venda de carros chineses no país até pelo menos 2042. A decisão foi motivada por preocupações com segurança nacional e empregos no setor automotivo, apesar das altas tarifas já aplicadas.",
+      "repertoryTip": "Cite como exemplo de protecionismo e disputa tecnológica entre EUA e China em redações sobre geopolítica, economia global e soberania tecnológica.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "educacao"
+      ],
+      "topics": [
+        "Geopolítica",
+        "EUA",
+        "China",
+        "Protecionismo"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
+      "publishedAt": "2027-01-01T11:14:41.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T11:21:24.861Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "cee965ff7891ac1b59821c65",
+      "title": "Avalanche soterrar vilarejo na Caxemira indiana",
+      "summary": "Equipes de resgate buscam sobreviventes e corpos após uma enorme avalanche atingir o Vale de Gurez, na Caxemira controlada pela Índia, em 1º de janeiro de 2027. A Força Aérea Indiana participa das operações de busca em meio a espessas camadas de neve.",
+      "repertoryTip": "Use como exemplo de desastre natural e vulnerabilidade de regiões montanhosas em redações sobre meio ambiente, mudanças climáticas e gestão de riscos.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Desastres Naturais",
+        "Caxemira",
+        "Índia",
+        "Gestão de Riscos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
+      "publishedAt": "2027-01-01T11:03:07.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T11:21:24.861Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "bc1ca09a35c6c602c3b99595",
       "title": "EUA tiveram 23 intervenções na América Latina durante Guerra Fria",
       "summary": "Estudos apontam que os Estados Unidos tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria, incluindo o Brasil, em uma longa história de intervenções na região.",
@@ -170,6 +228,35 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T10:21:19.584Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "c7a44395e09721cf8a0e3227",
+      "title": "Janeiro de 2027 começa com Dia da Confraternização Universal e Janeiro Branco",
+      "summary": "O primeiro dia de janeiro de 2027 marca o Dia da Confraternização Universal, feriado nacional, e também o início da campanha Janeiro Branco, dedicada à saúde mental e emocional. A data abre a série \"Hoje é Dia\" da Agência Brasil.",
+      "repertoryTip": "Cite como marco institucional de promoção da saúde mental no Brasil, útil em redações sobre políticas públicas, bem-estar social e direitos à saúde.",
+      "axis": "saude",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Saúde Mental",
+        "Janeiro Branco",
+        "Políticas Públicas",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Biologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/hoje-e-dia-datas-fatos-e-feriados-de-janeiro-de-2027",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T11:21:24.861Z",
+      "relevanceScore": 4
     },
     {
       "id": "5e96f1c373f478ec573f9b02",
@@ -42586,6 +42673,15 @@
   ],
   "syncRuns": [
     {
+      "id": 931,
+      "checkedAt": "2027-01-01T11:21:11.280Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 930,
       "checkedAt": "2027-01-01T10:51:07.174Z",
       "sourcesChecked": 33,
@@ -42755,16 +42851,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 911,
-      "checkedAt": "2027-01-01T01:21:05.925Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T10:51:07.174Z"
+  "updatedAt": "2027-01-01T11:21:11.280Z"
 }
