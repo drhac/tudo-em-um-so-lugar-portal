@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "e94c81476fcc0556dd3bb98a",
+      "title": "Novo salário mínimo de R$ 1.743 passa a valer com reajuste de 7,53%",
+      "summary": "O salário mínimo brasileiro foi reajustado para R$ 1.743, representando um aumento de 7,53% ou R$ 122 em relação ao valor de 2026 (R$ 1.621). O novo valor começou a valer em 1º de janeiro de 2027, mas os trabalhadores receberão o pagamento referente a janeiro apenas em fevereiro.",
+      "repertoryTip": "Cite este dado para discutir poder de compra, inflação e políticas de renda mínima em redações sobre desigualdade social e economia no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Salário Mínimo",
+        "Economia Brasileira",
+        "Política Pública"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/novo-valor-do-salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+      "publishedAt": "2027-01-01T14:17:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T14:51:10.097Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "135c5966fadf69a39f76e54d",
       "title": "Raúl Castro pede união após ataque dos EUA a Cuba",
       "summary": "O ex-líder cubano Raúl Castro, de 95 anos, afirma que Cuba pode 'superar qualquer obstáculo' em sua primeira manifestação após ataque dos EUA. O pronunciamento ocorre enquanto Donald Trump intensifica pressão pela saída da família Castro da ilha.",
@@ -43033,6 +43060,15 @@
   ],
   "syncRuns": [
     {
+      "id": 938,
+      "checkedAt": "2027-01-01T14:51:02.841Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 17,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 937,
       "checkedAt": "2027-01-01T14:21:18.355Z",
       "sourcesChecked": 33,
@@ -43202,16 +43238,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 918,
-      "checkedAt": "2027-01-01T04:51:07.112Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T14:21:18.355Z"
+  "updatedAt": "2027-01-01T14:51:02.841Z"
 }
