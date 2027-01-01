@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "2b62c38391070a43d8d682d6",
+      "title": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' após ataque dos EUA",
+      "summary": "O ex-presidente cubano Raúl Castro insta compatriotas a se unirem e superarem \"todos os obstáculos\", em mensagem de Ano-Novo que marca suas primeiras declarações públicas desde o ataque aéreo americano contra Havana.",
+      "repertoryTip": "Cite em redações sobre soberania nacional, embargos econômicos e tensões geopolíticas na América Latina, especialmente no contexto das relações entre Cuba e Estados Unidos.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Cuba",
+        "Estados Unidos",
+        "Geopolítica",
+        "Soberania"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml",
+      "publishedAt": "2027-01-01T12:44:41.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T12:51:44.633Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "5ea29b902b47512a8405a88b",
+      "title": "Pacote fiscal: novas regras para controle das contas públicas começam a valer em 2027",
+      "summary": "O ano de 2027 inicia com novas regras para o controle das contas públicas federais. As mudanças integram três medidas aprovadas pelo Congresso Nacional no fim de 2026: a Lei Complementar 239/2026, a Emenda Constitucional 143/2026 e a Lei 15.888, prevendo redução de benefícios tributários e limites para o crescimento das despesas públicas.",
+      "repertoryTip": "Cite como exemplo de política fiscal e responsabilidade orçamentária em redações sobre economia pública, gestão de recursos do Estado e equilíbrio fiscal no Brasil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Política Fiscal",
+        "Contas Públicas",
+        "Emenda Constitucional"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+      "publishedAt": "2027-01-01T12:31:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T12:51:44.633Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "351727fc423434400b6f255c",
+      "title": "Trump anuncia tarifa adicional de 10% sobre carros do Canadá",
+      "summary": "O presidente dos EUA anuncia elevação de 25% para 35% nas tarifas sobre carros e componentes automotivos canadenses. O premiê do Canadá classifica a nova tarifa como \"totalmente injustificada\".",
+      "repertoryTip": "Use como repertório de protecionismo, guerras comerciais e tensões geopolíticas entre países desenvolvidos em redações sobre economia global e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Protecionismo",
+        "Relações Internacionais",
+        "Comércio Exterior"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canad%C3%A1/a-80331218?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T12:16:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T12:51:44.633Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c52fca1da6b420d572991731",
       "title": "Reino Unido proíbe venda de cigarros para quem completar 18 anos a partir de 2027",
       "summary": "No Reino Unido, qualquer pessoa que completar 18 anos a partir desta sexta-feira nunca mais poderá comprar cigarros ou tabaco legalmente.",
@@ -2252,6 +2335,33 @@
       "publishedAt": "2026-12-31T11:23:00.000Z",
       "publishedDate": "2026-12-31",
       "curatedAt": "2026-12-31T11:51:24.977Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "fceaf230c2f47fedd75a5353",
+      "title": "Cientistas afirmam que seres humanos ainda estão evoluindo com edição genética",
+      "summary": "Cientistas afirmam que seres humanos ainda estão evoluindo. Com novas tecnologias, como a edição genética, a aparência futura dos humanos pode se alterar de formas inesperadas.",
+      "repertoryTip": "Use como exemplo de avanço científico e bioética em redações sobre tecnologia, futuro da humanidade e limites da intervenção genética.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "saude"
+      ],
+      "topics": [
+        "Edição Genética",
+        "Evolução Humana",
+        "Bioética"
+      ],
+      "subjects": [
+        "Biologia",
+        "Filosofia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/listen/c3n005kjz9wyo",
+      "publishedAt": "2026-12-31T11:06:57.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2027-01-01T12:51:44.633Z",
       "relevanceScore": 3
     },
     {
@@ -42782,6 +42892,15 @@
   ],
   "syncRuns": [
     {
+      "id": 934,
+      "checkedAt": "2027-01-01T12:51:31.096Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 933,
       "checkedAt": "2027-01-01T12:21:05.352Z",
       "sourcesChecked": 33,
@@ -42951,16 +43070,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 914,
-      "checkedAt": "2027-01-01T02:51:09.690Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T12:21:05.352Z"
+  "updatedAt": "2027-01-01T12:51:31.096Z"
 }
