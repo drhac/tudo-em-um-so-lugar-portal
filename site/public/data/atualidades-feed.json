@@ -1,6 +1,121 @@
 {
   "items": [
     {
+      "id": "13fdce04f2e2fb49b167c4bf",
+      "title": "Pagamentos do Pé-de-Meia de janeiro de 2027 ocorrem de 25 de janeiro a 1º de fevereiro",
+      "summary": "O Governo Federal pagará a parcela de janeiro do Pé-de-Meia entre 25 de janeiro e 1º de fevereiro de 2027, conforme o mês de nascimento dos estudantes. No ensino médio regular, o valor é de R$ 200, referente à frequência escolar de novembro de 2026.",
+      "repertoryTip": "Cite como exemplo de política pública de incentivo à permanência escolar e combate à evasão no ensino médio, vinculando educação e redução de desigualdades sociais.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Pé-de-Meia",
+        "Ensino Médio",
+        "Políticas Públicas",
+        "Evasão Escolar"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Educação",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2027/01/01/calendario-pe-de-meia-de-janeiro-veja-quem-recebe-a-proxima-parcela-e-as-datas-de-pagamento.ghtml",
+      "publishedAt": "2027-01-01T03:00:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T03:21:17.325Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8672c866aca7ead2d4d4e2ec",
+      "title": "Simples Nacional muda em 2027 com novas regras para micro e pequenas empresas",
+      "summary": "A partir de 1º de janeiro de 2027, micro e pequenas empresas do Simples Nacional seguem novas regras decorrentes da reforma tributária, incluindo o recolhimento do IBS e da CBS no primeiro semestre do ano.",
+      "repertoryTip": "Use como exemplo de reforma tributária e seus efeitos no empreendedorismo, formalização e economia brasileira, conectando economia e inclusão produtiva.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "educacao"
+      ],
+      "topics": [
+        "Reforma Tributária",
+        "Simples Nacional",
+        "Microempresas",
+        "Economia"
+      ],
+      "subjects": [
+        "Economia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml",
+      "publishedAt": "2027-01-01T03:00:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-01T03:21:17.325Z",
+      "relevanceScore": 3
+    },
+    {
+      "id": "7b3c943f619f0c40b3386a31",
+      "title": "Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou que Lee Zeldin, administrador da EPA, também assumirá o cargo de embaixador interino dos EUA nas Nações Unidas, acumulando funções ambientais e diplomáticas.",
+      "repertoryTip": "Use como repertório de geopolítica para discutir a influência dos EUA em organismos internacionais e a relação entre política ambiental e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "ambiental",
+        "historico"
+      ],
+      "topics": [
+        "ONU",
+        "Geopolítica",
+        "Estados Unidos",
+        "Meio Ambiente"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
+      "publishedAt": "2027-01-01T02:58:25.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2027-01-01T03:21:17.325Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "c29ff3b63e4bc846079066e2",
+      "title": "Avalanche deixa dezenas de mortos na Caxemira indiana",
+      "summary": "Mais de 65 pessoas morreram devido a uma avalanche de neve e rochas no povoado de Gund Gul Sheikh, no vale de Gurez, na Caxemira administrada pela Índia. Autoridades locais informam que o Exército e a Força Nacional de Resposta a Desastres participam dos resgates.",
+      "repertoryTip": "Cite em redações sobre desastres naturais, vulnerabilidade de regiões montanhosas e impactos das mudanças climáticas em populações locais.",
+      "axis": "ambiental",
+      "secondaryAxes": [
+        "geografico",
+        "social"
+      ],
+      "topics": [
+        "Desastres Naturais",
+        "Caxemira",
+        "Mudanças Climáticas",
+        "Gestão de Riscos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/31/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana.ghtml",
+      "publishedAt": "2027-01-01T02:54:44.000Z",
+      "publishedDate": "2026-12-31",
+      "curatedAt": "2027-01-01T03:21:17.325Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "2920bd9fa3dd7ce6abd5d898",
       "title": "Avalanche deixa dezenas de mortos na Caxemira indiana",
       "summary": "Mais de 65 pessoas morreram e dezenas de casas foram soterradas após fortes nevascas na Caxemira indiana. O mau tempo dificulta os resgates em um povoado isolado, enquanto moradores protestam contra a demora no socorro.",
@@ -41991,6 +42106,15 @@
   ],
   "syncRuns": [
     {
+      "id": 915,
+      "checkedAt": "2027-01-01T03:21:04.658Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 914,
       "checkedAt": "2027-01-01T02:51:09.690Z",
       "sourcesChecked": 33,
@@ -42160,16 +42284,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 895,
-      "checkedAt": "2026-12-31T17:21:33.748Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T02:51:09.690Z"
+  "updatedAt": "2027-01-01T03:21:04.658Z"
 }
