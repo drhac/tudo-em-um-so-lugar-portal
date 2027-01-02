@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "f08ab09be951b74ff8a118f6",
+      "title": "O que sabemos sobre os mais recentes ataques dos EUA e de Israel ao Irã",
+      "summary": "Estados Unidos e Israel lançaram uma série de ataques contra o Irã, reacendendo a guerra que começou em fevereiro do ano passado. Teerã respondeu atacando países em todo o Oriente Médio, com explosões na capital e em todo o país.",
+      "repertoryTip": "Apresente como caso atual de conflito armado regional com repercussões globais, útil para abordar segurança internacional e direitos humanos em zonas de guerra.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Armado",
+        "Oriente Médio",
+        "Direitos Humanos",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/o-que-sabemos-sobre-os-mais-recentes-ataques-dos-eua-e-de-israel-ao-ira.ghtml",
+      "publishedAt": "2027-01-02T14:09:30.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T14:21:21.785Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "75bc5131ee386c5165974d94",
+      "title": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
+      "summary": "O professor Mohamed El-Erian alerta que o aumento dos custos de energia e das taxas de hipoteca é quase inevitável se a escalada de tensões entre EUA, Israel e Irã continuar, aproximando o mundo de uma recessão.",
+      "repertoryTip": "Cite como exemplo de interdependência econômica global e como crises geopolíticas no Oriente Médio afetam diretamente a economia mundial, incluindo custos energéticos e financeiros.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Conflito Oriente Médio",
+        "Recessão Global",
+        "Energia",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmx22qwyg40eo",
+      "publishedAt": "2027-01-02T13:47:37.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T14:21:21.785Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "33f8bdc853db47d472d1acf4",
       "title": "Ataques dos EUA e Israel ao Irã provocam reações pelo mundo; países pedem fim da escalada",
       "summary": "Ataques dos Estados Unidos e Israel contra o Irã provocaram contra-ataques aéreos iranianos na região. A guerra entre os países já dura 10 meses, com mais de 150 mortos e quase 700 feridos em pelo menos seis países. Líderes mundiais pedem o fim da escalada.",
@@ -54,6 +111,34 @@
       "publishedAt": "2027-01-02T12:42:02.000Z",
       "publishedDate": "2027-01-02",
       "curatedAt": "2027-01-02T12:51:22.854Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "d4e071071a909e31429ccfbf",
+      "title": "Trump reacende a guerra com o Irã e se prepara para o confronto com o Congresso",
+      "summary": "O presidente dos EUA lançou grandes ações militares em Cuba e no Irã poucos dias antes de os democratas assumirem o controle do Congresso, segundo análise de Anthony Zurcher.",
+      "repertoryTip": "Use para discutir relações internacionais, poder executivo versus legislativo e os impactos de decisões unilaterais na estabilidade global.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Conflito EUA-Irã",
+        "Democracia",
+        "Conflito Armado"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/crkggqpkppv0o",
+      "publishedAt": "2027-01-02T12:21:26.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T14:21:21.785Z",
       "relevanceScore": 5
     },
     {
@@ -45097,6 +45182,15 @@
   ],
   "syncRuns": [
     {
+      "id": 985,
+      "checkedAt": "2027-01-02T14:21:06.815Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 13,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 984,
       "checkedAt": "2027-01-02T13:51:21.924Z",
       "sourcesChecked": 32,
@@ -45266,16 +45360,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 966,
-      "checkedAt": "2027-01-02T04:51:12.314Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T13:51:21.924Z"
+  "updatedAt": "2027-01-02T14:21:06.815Z"
 }
