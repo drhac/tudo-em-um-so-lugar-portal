@@ -1,6 +1,118 @@
 {
   "items": [
     {
+      "id": "4ab3eb05c8e461f7cb31353c",
+      "title": "Nova regra muda destinação da poupança para imóveis",
+      "summary": "A partir de 2027, entra em vigor novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário. A mudança foi estabelecida por resolução do Conselho Monetário Nacional (CMN) de outubro de 2025 e altera a forma como os bancos contabilizam operações para cumprir as exigências do Sistema Brasileiro de Poupança e Empréstimo (SBPE).",
+      "repertoryTip": "Cite como exemplo de política de crédito e incentivo ao mercado imobiliário em redações sobre economia, habitação ou desenvolvimento urbano, mostrando como normas do CMN afetam o acesso à moradia.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Poupança",
+        "Financiamento Imobiliário",
+        "Economia",
+        "Crédito"
+      ],
+      "subjects": [
+        "Economia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+      "publishedAt": "2027-01-02T12:15:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:21:17.632Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "709c974fcfe76902e4166f08",
+      "title": "Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras",
+      "summary": "A Petrobras reduziu em 20,9% o preço médio de venda do querosene de aviação (QAV) às distribuidoras. O novo valor entrou em vigor nesta sexta-feira (1º). O corte representa uma diminuição de R$ 1,41 por litro em relação ao valor praticado em dezembro, segundo comunicado divulgado pela estatal.",
+      "repertoryTip": "Cite em redações sobre transporte aéreo, preços de combustíveis e política de preços da Petrobras, conectando economia de mercado e custo de viagens.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Petrobras",
+        "Querosene de Aviação",
+        "Preços de Combustíveis",
+        "Transporte Aéreo"
+      ],
+      "subjects": [
+        "Economia",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml",
+      "publishedAt": "2027-01-02T12:12:11.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:21:17.632Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "10b31903cf62b97c0ff18eef",
+      "title": "Duas instalações nucleares do Irã foram alvo de ataques dos EUA e de Israel",
+      "summary": "A Agência Internacional de Energia Atômica (AIEA) informou que foi notificada pelo Irã de que o complexo nuclear de Isfahan foi alvo de ataques aéreos e de mísseis. Mais cedo, o órgão regulador nuclear do Irã já havia comunicado oficialmente à AIEA que a instalação nuclear de Fordow também foi alvo de ataques aéreos.",
+      "repertoryTip": "Use como exemplo de tensão nuclear e fiscalização internacional pela AIEA em redações sobre energia nuclear, não proliferação e segurança global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Programa Nuclear Iraniano",
+        "AIEA",
+        "Conflito no Oriente Médio",
+        "Energia Nuclear"
+      ],
+      "subjects": [
+        "Geografia",
+        "Física",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/instalacoes-nucleares-do-ira-foram-alvo-de-ataques-dos-eua-e-de-israel.ghtml",
+      "publishedAt": "2027-01-02T11:57:01.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:21:17.632Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "4d17c7626742f8797db779c3",
+      "title": "O que se sabe sobre os novos ataques de EUA e Israel contra o Irã",
+      "summary": "Dois dias antes da posse de novo Congresso dominado pela oposição democrata, Trump ordena uma nova e ampla ofensiva contra o Irã, com forças mirando figuras do regime.",
+      "repertoryTip": "Use como repertório de geopolítica contemporânea em redações sobre conflitos internacionais, relações de poder e impacto de ataques militares na estabilidade do Oriente Médio.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Irã-EUA-Israel",
+        "Geopolítica",
+        "Oriente Médio",
+        "Conflitos Armados"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-os-novos-ataques-de-eua-e-israel-contra-o-ir%C3%A3/a-80335135?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-02T11:56:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:21:17.632Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "16ec7cee8449dd4753b46ea5",
       "title": "EUA e Israel retomam ataques de larga escala contra o Irã",
       "summary": "Estados Unidos e Israel lançaram novos ataques contra o Irã, alegando que o país planejava ataques letais contra autoridades norte-americanas e desenvolve armas químicas. Países relataram mortes e centenas de feridos após a retomada do conflito.",
@@ -53,6 +165,35 @@
       "publishedDate": "2027-01-02",
       "curatedAt": "2027-01-02T11:51:16.634Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "41f7a903bdb4ee26203cfab0",
+      "title": "Ataques deixam quase 100 mortos no Irã e dezenas em países da região",
+      "summary": "Pelo menos quatro países relataram mortes após Estados Unidos e Israel retomarem os ataques de larga escala contra o Irã, que retaliou. Há também centenas de feridos, de acordo com as autoridades locais. EUA e Israel retomaram a guerra contra o Irã com bombardeios contra o território iraniano na sexta (1º).",
+      "repertoryTip": "Cite como dado humanitário de conflito armado em redações sobre direitos humanos em zonas de guerra, impacto civil de ataques e crise de refugiados.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Irã-EUA-Israel",
+        "Vítimas Civis",
+        "Direitos Humanos",
+        "Guerra"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/paises-relatam-mortes-apos-retomada-de-ataques-de-eua-e-israel-contra-o-ira.ghtml",
+      "publishedAt": "2027-01-02T11:30:02.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:21:17.632Z",
+      "relevanceScore": 5
     },
     {
       "id": "f70dbbbfebf0a6f3b1895b35",
@@ -44818,6 +44959,15 @@
   ],
   "syncRuns": [
     {
+      "id": 981,
+      "checkedAt": "2027-01-02T12:21:03.833Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 980,
       "checkedAt": "2027-01-02T11:51:03.714Z",
       "sourcesChecked": 33,
@@ -44987,16 +45137,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 962,
-      "checkedAt": "2027-01-02T02:51:07.314Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T11:51:03.714Z"
+  "updatedAt": "2027-01-02T12:21:03.833Z"
 }
