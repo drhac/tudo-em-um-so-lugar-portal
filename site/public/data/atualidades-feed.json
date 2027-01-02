@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "6b4bec4f1b7c6f387f7b1c50",
+      "title": "Irã pede reunião de emergência do Conselho de Segurança da ONU após ataques dos EUA e Israel",
+      "summary": "O Irã solicitou reunião de emergência do Conselho de Segurança da ONU após ataques dos EUA e Israel, buscando medidas imediatas para pôr fim à agressão e garantir responsabilização. A informação foi divulgada pela agência AFP.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica no Oriente Médio, uso do Conselho de Segurança da ONU e desafios à ordem internacional na redação de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Oriente Médio",
+        "ONU",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-e-israel.ghtml",
+      "publishedAt": "2027-01-02T04:24:52.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T04:51:24.041Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "5091889a9caaa113c1aeb530",
+      "title": "Abono salarial PIS/Pasep 2027: calendário, quem tem direito e regras para receber",
+      "summary": "Trabalhadores com carteira assinada em 2025 podem receber o abono salarial em 2027, com pagamentos de 15 de fevereiro a 16 de agosto, conforme calendário do Ministério do Trabalho e Emprego. O benefício é de até um salário mínimo.",
+      "repertoryTip": "Use para discutir políticas de renda, proteção ao trabalhador e desigualdade social no Brasil, conectando economia e direitos trabalhistas.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "PIS/Pasep",
+        "Trabalho",
+        "Renda",
+        "Políticas Públicas"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+      "publishedAt": "2027-01-02T03:00:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T04:51:24.041Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "bf540690da4e3424f25820be",
       "title": "EUA usam 'mãe de todas as bombas' contra o Irã: saiba detalhes sobre a arma",
       "summary": "Os Estados Unidos usaram a bomba GBU-43/B no ataque contra o Irã, conforme confirmado pelo Exército dos EUA. O presidente americano, Donald Trump, confirmou a nova ofensiva militar por meio de post em rede social.",
@@ -44327,6 +44383,15 @@
   ],
   "syncRuns": [
     {
+      "id": 966,
+      "checkedAt": "2027-01-02T04:51:12.314Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 965,
       "checkedAt": "2027-01-02T04:21:11.744Z",
       "sourcesChecked": 33,
@@ -44496,16 +44561,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 947,
-      "checkedAt": "2027-01-01T19:21:10.128Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T04:21:11.744Z"
+  "updatedAt": "2027-01-02T04:51:12.314Z"
 }
