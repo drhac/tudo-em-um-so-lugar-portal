@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "d9c4eea55d057c4827d3706d",
+      "title": "Líderes iranianos mortos em ataque dos EUA e Israel",
+      "summary": "Ataque dos Estados Unidos e Israel ao Irã matou ao menos três líderes iranianos, incluindo Saeed Jalili, conselheiro e ex-negociador nuclear, e Kamran Daneshjoo, ex-ministro da Ciência. Israel afirma que o objetivo é destruir o programa nuclear iraniano.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica no Oriente Médio, envolvendo programa nuclear, sanções e conflitos internacionais, útil para redações sobre soberania e relações internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Irã",
+        "Conflito Internacional",
+        "Programa Nuclear",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/quem-sao-os-lideres-iranianos-mortos-em-ataque-dos-eua-e-de-israel.ghtml",
+      "publishedAt": "2027-01-02T11:06:32.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T11:21:23.477Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "26dfb886d5c910197f5a5e4b",
+      "title": "Manifestante joga tinta em quadro de Van Gogh no MoMA",
+      "summary": "Um manifestante foi preso após jogar tinta vermelha contra a obra 'A Noite Estrelada', de Vincent van Gogh, no Museu de Arte Moderna de Nova York. O protesto era contra o apoio militar dos Estados Unidos a Israel.",
+      "repertoryTip": "Cite como exemplo de ativismo ambiental e político por meio de intervenções artísticas, abordando limites do protesto, patrimônio cultural e liberdade de expressão.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Patrimônio Cultural",
+        "Protesto",
+        "Arte",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "História",
+        "Arte",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/manifestante-joga-tinta-vermelha-no-quadro-a-noite-estrelada-de-van-gogh-em-nova-york.ghtml",
+      "publishedAt": "2027-01-02T10:49:50.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T11:21:23.477Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "a56585e1c439a52ad41c1200",
       "title": "Repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
       "summary": "Repórter é atingida por bombardeio durante entrada ao vivo no Iraque em 2 de janeiro de 2027. Imagens mostram ataque na província de Karbala. Várias pessoas morreram e ficaram feridas em um segundo ataque.",
@@ -272,6 +328,35 @@
       "publishedDate": "2027-01-02",
       "curatedAt": "2027-01-02T04:51:24.041Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "69e1fe47ab67e284b9b6f938",
+      "title": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026",
+      "summary": "O governo federal pagou R$ 46,12 bilhões em emendas parlamentares em 2026, valor nominal recorde da série iniciada em 2015, segundo dados do Siga Brasil do Senado Federal. As emendas permitem que parlamentares direcionem recursos do Orçamento.",
+      "repertoryTip": "Use para discutir orçamento público, fiscalização de gastos, papel do Legislativo e impacto das emendas parlamentares nas políticas públicas e desigualdades regionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Emendas Parlamentares",
+        "Orçamento Público",
+        "Gastos Governamentais",
+        "Senado Federal"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml",
+      "publishedAt": "2027-01-02T03:00:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T11:21:23.477Z",
+      "relevanceScore": 5
     },
     {
       "id": "bf540690da4e3424f25820be",
@@ -1150,6 +1235,31 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T19:21:29.010Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "42dc7d94acdf9d0d540c11d1",
+      "title": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
+      "summary": "O presidente do Santos anunciou que o contrato do goleiro Diógenes, válido até 2028, será cumprido após a morte do atleta em acidente de lancha em Búzios. O acidente também vitimou sua mãe, seu filho de 11 meses e a babá da criança.",
+      "repertoryTip": "Use com cautela apenas para abordar luto, segurança no trânsito aquático e valorização da vida, evitando sensacionalismo; mais adequado como exemplo de impacto social de tragédias.",
+      "axis": "social",
+      "secondaryAxes": [],
+      "topics": [
+        "Segurança no Trânsito",
+        "Luto",
+        "Família",
+        "Tragédia"
+      ],
+      "subjects": [
+        "Redação",
+        "Sociologia"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido",
+      "publishedAt": "2027-01-01T18:18:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T11:21:23.477Z",
+      "relevanceScore": 3
     },
     {
       "id": "b0164baec553ba1e1fbcb300",
@@ -44627,6 +44737,15 @@
   ],
   "syncRuns": [
     {
+      "id": 979,
+      "checkedAt": "2027-01-02T11:21:08.446Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 978,
       "checkedAt": "2027-01-02T10:51:08.344Z",
       "sourcesChecked": 33,
@@ -44796,16 +44915,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 960,
-      "checkedAt": "2027-01-02T01:51:17.117Z",
-      "sourcesChecked": 28,
-      "candidatesFound": 15,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T10:51:08.344Z"
+  "updatedAt": "2027-01-02T11:21:08.446Z"
 }
