@@ -55,6 +55,33 @@
       "relevanceScore": 5
     },
     {
+      "id": "925ec70eb3a9226d9176365b",
+      "title": "EUA e Israel voltam a atacar o Irã",
+      "summary": "Imprensa oficial do Irã registrou explosões no país, incluindo a capital Teerã, indicando ações mais amplas que confrontos pontuais dos últimos meses.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica no Oriente Médio e seus impactos nas relações internacionais e na segurança global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito no Oriente Médio",
+        "Relações Internacionais",
+        "Irã"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-e-israel-voltam-a-atacar-o-ir%C3%A3/live-80333582?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-02T00:02:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T00:51:17.969Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "01c5e061aeaa4c9e439bbb53",
       "title": "EUA e Israel retomam ataques de larga escala contra o Irã",
       "summary": "Estados Unidos e Israel retomaram ataques conjuntos de larga escala contra o Irã, com bombardeios em Teerã e outras cidades. O presidente americano, Donald Trump, confirmou a ofensiva envolvendo mísseis e aviões.",
@@ -44218,6 +44245,15 @@
   ],
   "syncRuns": [
     {
+      "id": 958,
+      "checkedAt": "2027-01-02T00:51:08.746Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 957,
       "checkedAt": "2027-01-02T00:21:49.910Z",
       "sourcesChecked": 33,
@@ -44387,16 +44423,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 939,
-      "checkedAt": "2027-01-01T15:21:24.034Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T00:21:05.532Z"
+  "updatedAt": "2027-01-02T00:51:08.746Z"
 }
