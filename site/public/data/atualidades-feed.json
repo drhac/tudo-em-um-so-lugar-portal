@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "0d7eb599ddf7fb7fa958619d",
+      "title": "EUA e Israel lançam ataques de larga escala contra o Irã",
+      "summary": "Estados Unidos e Israel realizaram ataques contra o Irã no primeiro dia de 2027. Os EUA utilizaram a 'Mãe de Todas as Bombas', considerada sua munição não nuclear mais poderosa. O Irã solicitou reunião de emergência diante da ofensiva.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas no Oriente Médio, envolvendo potências globais e riscos de escalada militar internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Oriente Médio",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cjzxxy20gkgno",
+      "publishedAt": "2027-01-02T12:42:02.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:51:22.854Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "4ab3eb05c8e461f7cb31353c",
       "title": "Nova regra muda destinação da poupança para imóveis",
       "summary": "A partir de 2027, entra em vigor novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário. A mudança foi estabelecida por resolução do Conselho Monetário Nacional (CMN) de outubro de 2025 e altera a forma como os bancos contabilizam operações para cumprir as exigências do Sistema Brasileiro de Poupança e Empréstimo (SBPE).",
@@ -57,6 +84,33 @@
       "relevanceScore": 4
     },
     {
+      "id": "dfe81c1a9ff61f33d858f9e2",
+      "title": "EUA documentam 19 tentativas de assassinato do Irã contra autoridades americanas",
+      "summary": "A Casa Branca divulgou documento de inteligência afirmando que o presidente Donald Trump e outras autoridades dos EUA foram alvos de diversas tentativas de assassinato pelo Irã. As informações foram divulgadas no contexto de ataques de EUA e Israel contra o Irã.",
+      "repertoryTip": "Use para ilustrar conflitos diplomáticos e de segurança entre Estados, com impacto nas relações internacionais e na estabilidade global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Relações Internacionais",
+        "Segurança Pública",
+        "Conflito EUA-Irã"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-documentaram-19-tentativas-de-assassinato-ira-contra-trump-e-autoridades.ghtml",
+      "publishedAt": "2027-01-02T12:08:36.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:51:22.854Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "10b31903cf62b97c0ff18eef",
       "title": "Duas instalações nucleares do Irã foram alvo de ataques dos EUA e de Israel",
       "summary": "A Agência Internacional de Energia Atômica (AIEA) informou que foi notificada pelo Irã de que o complexo nuclear de Isfahan foi alvo de ataques aéreos e de mísseis. Mais cedo, o órgão regulador nuclear do Irã já havia comunicado oficialmente à AIEA que a instalação nuclear de Fordow também foi alvo de ataques aéreos.",
@@ -110,6 +164,34 @@
       "publishedAt": "2027-01-02T11:56:00.000Z",
       "publishedDate": "2027-01-02",
       "curatedAt": "2027-01-02T12:21:17.632Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "bce31763fd08d2f85f3d1786",
+      "title": "Destroços de míssil iraniano caem perto de Jenin, na Cisjordânia",
+      "summary": "Destroços de um míssil iraniano caíram perto de Jenin, na Cisjordânia ocupada por Israel, em 2 de janeiro de 2027. O episódio ocorreu após EUA e Israel retomarem ataques de larga escala contra o Irã, que pediu reunião de emergência.",
+      "repertoryTip": "Apresente como desdobramento do conflito no Oriente Médio, com repercussões na população civil e na questão territorial palestina.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Israel-Palestina",
+        "Cisjordânia",
+        "Mísseis"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/fotos-palestinos-observam-o-local-onde-destrocos-de-um-missil-iraniano-cairam-perto-de-jenin.ghtml",
+      "publishedAt": "2027-01-02T11:55:56.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:51:22.854Z",
       "relevanceScore": 5
     },
     {
@@ -330,6 +412,33 @@
       "publishedAt": "2027-01-02T10:19:56.000Z",
       "publishedDate": "2027-01-02",
       "curatedAt": "2027-01-02T10:51:20.740Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f1217080d896312b17435ffb",
+      "title": "Irã afirma que líder supremo está vivo após ataque de EUA e Israel",
+      "summary": "O ministro das Relações Exteriores do Irã, Abbas Araghchi, informou a líderes regionais que o líder supremo do país está vivo e não foi morto no ataque lançado por Estados Unidos e Israel. A informação não pôde ser confirmada de forma independente.",
+      "repertoryTip": "Utilize para discutir desinformação, lideranças autoritárias e a volatilidade de regimes em contextos de guerra.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Liderança Política",
+        "Irã",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "História",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/ira-afirma-que-lider-supremo-esta-vivo.ghtml",
+      "publishedAt": "2027-01-02T10:17:50.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T12:51:22.854Z",
       "relevanceScore": 4
     },
     {
@@ -44959,6 +45068,15 @@
   ],
   "syncRuns": [
     {
+      "id": 982,
+      "checkedAt": "2027-01-02T12:51:09.006Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 4,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 981,
       "checkedAt": "2027-01-02T12:21:03.833Z",
       "sourcesChecked": 33,
@@ -45128,16 +45246,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 963,
-      "checkedAt": "2027-01-02T03:21:09.699Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T12:21:03.833Z"
+  "updatedAt": "2027-01-02T12:51:09.006Z"
 }
