@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "75babf9fc63809192a62076e",
+      "title": "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones",
+      "summary": "As embaixadas dos Estados Unidos em Bagdá, no Iraque, e em Riade, na Arábia Saudita, foram alvos de ataques com drones neste sábado (2). As informações são das agências Reuters e AFP. Os ataques acontecem após Estados Unidos e Israel retomarem ofensivas conjuntas de larga escala contra o Irã nesta sexta-feira (1º).",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas no Oriente Médio e envolvimento de potências globais em conflitos regionais, abordando soberania nacional e diplomacia internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Oriente Médio",
+        "Conflitos Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataques-com-drones-dizem-agencias.ghtml",
+      "publishedAt": "2027-01-02T08:02:33.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T08:21:21.143Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "39331d2d6bac74e538165296",
+      "title": "2027 é um 'superprimo': veja 7 curiosidades matemáticas do novo ano",
+      "summary": "2027 é o primeiro ano representado por um número primo desde 2017. Além de ser divisível apenas por 1 e por ele mesmo, o número se encaixa em diferentes categorias estudadas por matemáticos, como primo gêmeo e primo seguro.",
+      "repertoryTip": "Use como exemplo de aplicação da matemática no cotidiano e para ilustrar a importância da educação científica e do raciocínio lógico na formação escolar.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Matemática",
+        "Números Primos",
+        "Educação Científica"
+      ],
+      "subjects": [
+        "Matemática",
+        "Redação"
+      ],
+      "sourceName": "G1 Educação",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/educacao/noticia/2027/01/02/2027-superprimo-curiosidades-matematicas-novo-ano.ghtml",
+      "publishedAt": "2027-01-02T08:00:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T08:21:21.143Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "63cc1a5b6c0a7e7bd5d97ae6",
       "title": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump",
       "summary": "O diretor de Inteligência Nacional dos EUA e o diretor da CIA afirmaram que o governo iraniano dedicou recursos substanciais para preparar ataques contra autoridades do governo Trump. A declaração conjunta foi feita neste sábado (2).",
@@ -44468,6 +44519,15 @@
   ],
   "syncRuns": [
     {
+      "id": 973,
+      "checkedAt": "2027-01-02T08:21:10.162Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 972,
       "checkedAt": "2027-01-02T07:51:03.345Z",
       "sourcesChecked": 33,
@@ -44637,16 +44697,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 955,
-      "checkedAt": "2027-01-01T23:21:10.614Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T07:51:03.345Z"
+  "updatedAt": "2027-01-02T08:21:10.162Z"
 }
