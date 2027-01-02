@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "99e4f23d7f00c5eacc86c18a",
+      "title": "Aeroporto de Dubai cancela voos após ataques dos EUA e Israel ao Irã",
+      "summary": "O Aeroporto Internacional de Dubai atrasou ou cancelou voos devido ao fechamento parcial temporário do espaço aéreo dos Emirados Árabes Unidos, em meio aos desdobramentos regionais dos ataques dos EUA e Israel ao Irã.",
+      "repertoryTip": "Cite como exemplo de como tensões geopolíticas no Oriente Médio afetam diretamente a economia global, o turismo e a logística internacional, conectando conflitos armados à interdependência entre nações.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Conflito no Oriente Médio",
+        "Aviação Civil",
+        "Economia Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/aeroporto-de-dubai-um-dos-mais-movimentados-do-mundo-cancela-voos-apos-ataques-dos-eua-e-israel-ao-ira.ghtml",
+      "publishedAt": "2027-01-02T05:50:35.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T06:21:21.542Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "6b4bec4f1b7c6f387f7b1c50",
       "title": "Irã pede reunião de emergência do Conselho de Segurança da ONU após ataques dos EUA e Israel",
       "summary": "O Irã solicitou reunião de emergência do Conselho de Segurança da ONU após ataques dos EUA e Israel, buscando medidas imediatas para pôr fim à agressão e garantir responsabilização. A informação foi divulgada pela agência AFP.",
@@ -44383,6 +44411,15 @@
   ],
   "syncRuns": [
     {
+      "id": 969,
+      "checkedAt": "2027-01-02T06:21:12.164Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 968,
       "checkedAt": "2027-01-02T05:51:20.600Z",
       "sourcesChecked": 32,
@@ -44552,16 +44589,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 950,
-      "checkedAt": "2027-01-01T20:51:03.280Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T05:51:20.600Z"
+  "updatedAt": "2027-01-02T06:21:12.164Z"
 }
