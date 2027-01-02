@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "a56585e1c439a52ad41c1200",
+      "title": "Repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
+      "summary": "Repórter é atingida por bombardeio durante entrada ao vivo no Iraque em 2 de janeiro de 2027. Imagens mostram ataque na província de Karbala. Várias pessoas morreram e ficaram feridas em um segundo ataque.",
+      "repertoryTip": "Use para ilustrar os riscos do jornalismo em zonas de conflito e a instabilidade política no Iraque, abordando liberdade de imprensa e direitos humanos em áreas de guerra.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Conflito no Iraque",
+        "Jornalismo de Guerra",
+        "Direitos Humanos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/video-reporter-atingida-bombardeio-iraque.ghtml",
+      "publishedAt": "2027-01-02T10:34:47.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T10:51:20.740Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "b6f61e59b3921ecdd233da5a",
+      "title": "Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso",
+      "summary": "Trump 'enfraquecido' tinha motivação interna para voltar a atacar o Irã, diz analista. As novas ofensivas ocorrem em meio a cenário de fragilidade política de Donald Trump dentro dos EUA. Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones.",
+      "repertoryTip": "Cite para discutir a relação entre política interna e externa dos EUA, mostrando como crises internas podem influenciar decisões de política externa e conflitos internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Política Externa dos EUA",
+        "Conflito Irã-EUA",
+        "Diplomacia Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/ofensiva-de-trump-contra-o-ira-expoe-fragilidade-politica-do-presidente-diante-da-perda-de-controle-do-congresso-dizem-especialistas.ghtml",
+      "publishedAt": "2027-01-02T10:19:56.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T10:51:20.740Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "c346d2a3e3d7968e93622642",
       "title": "Trump divulga mapa com 159 locais atingidos no Irã",
       "summary": "O presidente dos Estados Unidos, Donald Trump, divulgou um mapa com 159 locais que teriam sido atacados no Irã em 27 províncias do país, em uma retomada da guerra envolvendo EUA e Israel.",
@@ -380,6 +434,33 @@
       "publishedAt": "2027-01-02T00:02:00.000Z",
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-02T00:51:17.969Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "fd49d4cd424c0f4d33735014",
+      "title": "EUA e Israel retomam ofensiva contra o Irã e miram liderança do regime",
+      "summary": "Explosões são registradas no Irã, incluindo a capital Teerã. Novos ataques miram a liderança do regime e instalações nucleares e militares. Iranianos disparam mísseis contra Israel.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica no Oriente Médio, envolvendo interesses estratégicos, nuclear e conflitos internacionais, útil para argumentar sobre soberania e segurança global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Irã-Israel",
+        "Geopolítica",
+        "Instalações Nucleares"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-e-israel-retomam-ofensiva-contra-o-ir%C3%A3-e-miram-lideran%C3%A7a-do-regime/live-80333582?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-02T00:02:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T10:51:20.740Z",
       "relevanceScore": 5
     },
     {
@@ -44546,6 +44627,15 @@
   ],
   "syncRuns": [
     {
+      "id": 978,
+      "checkedAt": "2027-01-02T10:51:08.344Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 977,
       "checkedAt": "2027-01-02T10:21:08.267Z",
       "sourcesChecked": 33,
@@ -44715,16 +44805,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 959,
-      "checkedAt": "2027-01-02T01:21:03.614Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T10:21:08.267Z"
+  "updatedAt": "2027-01-02T10:51:08.344Z"
 }
