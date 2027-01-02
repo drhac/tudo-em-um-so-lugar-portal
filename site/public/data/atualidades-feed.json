@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "c346d2a3e3d7968e93622642",
+      "title": "Trump divulga mapa com 159 locais atingidos no Irã",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, divulgou um mapa com 159 locais que teriam sido atacados no Irã em 27 províncias do país, em uma retomada da guerra envolvendo EUA e Israel.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica no Oriente Médio, envolvendo potências globais e conflitos armados, para discutir relações internacionais e segurança global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Conflito Irã-EUA",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/trump-diz-ter-atingido-159-locais-ira-mapa.ghtml",
+      "publishedAt": "2027-01-02T08:57:20.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T09:21:22.516Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "75babf9fc63809192a62076e",
       "title": "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones",
       "summary": "As embaixadas dos Estados Unidos em Bagdá, no Iraque, e em Riade, na Arábia Saudita, foram alvos de ataques com drones neste sábado (2). As informações são das agências Reuters e AFP. Os ataques acontecem após Estados Unidos e Israel retomarem ofensivas conjuntas de larga escala contra o Irã nesta sexta-feira (1º).",
@@ -44519,6 +44546,15 @@
   ],
   "syncRuns": [
     {
+      "id": 975,
+      "checkedAt": "2027-01-02T09:21:12.003Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 974,
       "checkedAt": "2027-01-02T08:51:30.547Z",
       "sourcesChecked": 33,
@@ -44688,16 +44724,7 @@
       "itemsAdded": 5,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 957,
-      "checkedAt": "2027-01-02T00:21:05.532Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 5,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T08:51:30.547Z"
+  "updatedAt": "2027-01-02T09:21:12.003Z"
 }
