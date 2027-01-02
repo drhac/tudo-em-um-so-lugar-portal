@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "c3f2e23359f27637cb4b1192",
+      "title": "Ex-negociador nuclear do Irã morre em ataque conjunto de Israel e EUA",
+      "summary": "Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, e sua família foram mortos em um ataque conjunto dos Estados Unidos e de Israel, segundo a emissora estatal iraniana Press TV. Jalili era um dos nomes mais conhecidos da ala 'linha-dura' do Irã e rejeitava qualquer aproximação com o Ocidente.",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas no Oriente Médio e do papel de atores estatais em conflitos internacionais, útil para argumentar sobre soberania, diplomacia e segurança global em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Irã",
+        "Conflito Internacional",
+        "Armas Nucleares"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/ex-negociador-nuclear-do-ira-foi-morto-em-ataques-diz-midia-estatal-iraniana.ghtml",
+      "publishedAt": "2027-01-02T02:07:01.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T02:21:17.278Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "476e93ce511437f28cb440f9",
       "title": "Irã diz já ter começado resposta 'esmagadora' contra ataques de Israel e EUA",
       "summary": "O alto comando militar conjunto do Irã confirmou ataques de Estados Unidos e Israel contra alvos em território iraniano e anunciou resposta classificada como 'esmagadora e decisiva'. A Aviação Civil do Irã suspendeu voos diante da escalada.",
@@ -44245,6 +44273,15 @@
   ],
   "syncRuns": [
     {
+      "id": 961,
+      "checkedAt": "2027-01-02T02:21:07.519Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 960,
       "checkedAt": "2027-01-02T01:51:17.117Z",
       "sourcesChecked": 28,
@@ -44414,16 +44451,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 942,
-      "checkedAt": "2027-01-01T16:51:03.645Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T01:51:17.117Z"
+  "updatedAt": "2027-01-02T02:21:07.519Z"
 }
