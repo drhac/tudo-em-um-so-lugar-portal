@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "id": "f0906d4a9c356652b74c5ec8",
+      "title": "EUA adotam cautela sobre possível morte de aiatolá e ataque iraniano com fentanil",
+      "summary": "Os Estados Unidos adotaram tom de cautela sobre relatos de que o líder supremo do Irã, Mojtaba Khamenei, teria morrido no ataque lançado pelas forças americanas e israelenses. O governo Trump voltou a citar suposta intenção do regime iraniano de desenvolver armamentos de dispersão.",
+      "repertoryTip": "Aplique em discussões sobre lideranças políticas, armas de destruição em massa, desinformação em conflitos e instabilidade regional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Liderança do Irã",
+        "Armas Químicas",
+        "Conflito no Oriente Médio",
+        "Desinformação"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-adotam-cautela-sobre-possivel-morte-de-aiatola-e-nao-explicam-suposto-ataque-iraniano-com-fentanil.ghtml",
+      "publishedAt": "2027-01-02T16:12:04.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T16:21:27.639Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "8a8d2b1ff4d5386c04b24957",
+      "title": "Brasil condena ataques dos EUA e Israel contra o Irã",
+      "summary": "O Ministério das Relações Exteriores condenou os ataques dos Estados Unidos e de Israel contra o Irã, realizados em 1º de janeiro contra alvos em diversas cidades do país. Na nota, o Itamaraty classifica a agressão ao Irã como \"flagrante violação ao direito internacional\".",
+      "repertoryTip": "Cite como exemplo de diplomacia brasileira e defesa do direito internacional em redações sobre geopolítica, soberania nacional e conflitos armados contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Irã-EUA-Israel",
+        "Direito Internacional",
+        "Diplomacia Brasileira",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2027-01/brasil-condena-novos-ataques-dos-eua-e-de-israel-contra-o-ira",
+      "publishedAt": "2027-01-02T15:49:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T16:21:27.639Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "f26417bc9610886c8aad868c",
+      "title": "Por que Trump escolheu este momento para lançar ofensiva ao Irã e quais são os riscos?",
+      "summary": "Os líderes de Israel e dos EUA podem ter percebido uma oportunidade ou simplesmente desistido dos esforços diplomáticos. De qualquer forma, novos ataques terão repercussões significativas para a região e para a economia global.",
+      "repertoryTip": "Utilize para analisar tomada de decisão em política externa, riscos de escalada bélica e consequências econômicas de conflitos armados.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico",
+        "historico"
+      ],
+      "topics": [
+        "Conflito Irã-EUA-Israel",
+        "Economia Global",
+        "Diplomacia",
+        "Riscos Geopolíticos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "The Conversation Brasil",
+      "sourceDomain": "theconversation.com",
+      "sourceUrl": "https://theconversation.com/por-que-trump-escolheu-este-momento-para-lancar-uma-ofensiva-em-grande-escala-ao-ira-e-quais-sao-os-riscos-299717",
+      "publishedAt": "2027-01-02T15:37:40.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T16:21:27.639Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "46ccb7f3c0e9eedf86fcb227",
+      "title": "Vídeo registra ataque por drone à embaixada dos EUA em Bagdá",
+      "summary": "Vídeo publicado por agências de notícias mostra o momento em que um drone atinge o prédio da embaixada dos Estados Unidos em Bagdá, no Iraque. As imagens registram uma grande explosão junto a um dos prédios do complexo diplomático.",
+      "repertoryTip": "Cite como exemplo de ataques a instalações diplomáticas, vulnerabilidade de embaixadas e uso de drones em conflitos contemporâneos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Embaixada dos EUA",
+        "Bagdá",
+        "Ataque com Drone",
+        "Diplomacia"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/video-registra-o-momento-em-que-predio-da-embaixada-dos-eua-em-bagda-e-atingido-por-drone.ghtml",
+      "publishedAt": "2027-01-02T15:29:17.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T16:21:27.639Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "fc60a3f6d3941db6536e2f3b",
       "title": "Democratas dos EUA anunciam projeto para encerrar guerra no Irã",
       "summary": "Os democratas da Câmara dos Representantes dos EUA pretendem apresentar projeto de lei para encerrar a guerra contra o Irã. O anúncio foi feito pelo líder democrata na Câmara, Hakeem Jeffries, após novos ataques americanos ao território iraniano. Jeffries classificou o conflito como uma guerra imprudente e custosa.",
@@ -81,6 +197,34 @@
       "publishedDate": "2027-01-02",
       "curatedAt": "2027-01-02T15:21:34.722Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "52b58fb9bf1fb34dd01d010f",
+      "title": "Bombeiros ampliam área de buscas por desaparecidos após naufrágio",
+      "summary": "O Corpo de Bombeiros Militar do Estado do Rio de Janeiro ampliou a área de buscas por três pessoas desaparecidas após o naufrágio de uma embarcação de pesca na Região dos Lagos. As equipes atuam também nos municípios de Araruama e Cabo Frio.",
+      "repertoryTip": "Use para discutir segurança no trabalho pesqueiro, políticas públicas de salvamento marítimo e proteção à vida em atividades econômicas costeiras.",
+      "axis": "social",
+      "secondaryAxes": [
+        "geografico"
+      ],
+      "topics": [
+        "Segurança no Trabalho",
+        "Pesca",
+        "Corpo de Bombeiros",
+        "Desastres Marítimos"
+      ],
+      "subjects": [
+        "Geografia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-ampliam-area-de-buscas-por-desaparecidos-apos-naufragio",
+      "publishedAt": "2027-01-02T14:51:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T16:21:27.639Z",
+      "relevanceScore": 3
     },
     {
       "id": "449c831cb71fbf2b5c6e742c",
@@ -1325,6 +1469,35 @@
       "publishedAt": "2027-01-02T00:02:00.000Z",
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-02T10:51:20.740Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "74b18da245c7be1b054a904c",
+      "title": "Trump diz que vai continuar ofensiva e Irã ataca aliados dos EUA",
+      "summary": "Em pronunciamento, Trump evoca o Império Romano em ameaça, diz que a liderança do regime iraniano é \"fanática\" e que vai manter ataques até \"destruir máquina de guerra do Irã\". Teerã lançou ataques retaliatórios no Oriente Médio.",
+      "repertoryTip": "Use para ilustrar escalada de tensões no Oriente Médio, uso de retórica histórica em discursos políticos e impactos na segurança global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Oriente Médio",
+        "Conflito Irã-EUA",
+        "Relações Internacionais",
+        "Segurança Global"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/trump-diz-que-vai-continuar-ofensiva-e-ir%C3%A3-ataca-aliados-dos-eua/live-80333582?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-02T00:02:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T16:21:27.639Z",
       "relevanceScore": 5
     },
     {
@@ -45516,6 +45689,15 @@
   ],
   "syncRuns": [
     {
+      "id": 989,
+      "checkedAt": "2027-01-02T16:21:07.821Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 6,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 988,
       "checkedAt": "2027-01-02T15:51:09.799Z",
       "sourcesChecked": 33,
@@ -45685,16 +45867,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 970,
-      "checkedAt": "2027-01-02T06:51:11.130Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 15,
-      "itemsAdded": 2,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T15:51:09.799Z"
+  "updatedAt": "2027-01-02T16:21:07.821Z"
 }
