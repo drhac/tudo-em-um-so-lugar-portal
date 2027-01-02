@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "33f8bdc853db47d472d1acf4",
+      "title": "Ataques dos EUA e Israel ao Irã provocam reações pelo mundo; países pedem fim da escalada",
+      "summary": "Ataques dos Estados Unidos e Israel contra o Irã provocaram contra-ataques aéreos iranianos na região. A guerra entre os países já dura 10 meses, com mais de 150 mortos e quase 700 feridos em pelo menos seis países. Líderes mundiais pedem o fim da escalada.",
+      "repertoryTip": "Cite como exemplo de conflito geopolítico contemporâneo envolvendo potências globais e o Oriente Médio, abordando a instabilidade internacional e o papel da diplomacia na resolução de crises.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Conflito Irã-Israel-EUA",
+        "Geopolítica",
+        "Oriente Médio",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/ataques-dos-eua-e-israel-ao-ira-paises-pedem-fim-da-escalada.ghtml",
+      "publishedAt": "2027-01-02T13:10:43.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T13:21:19.302Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "0d7eb599ddf7fb7fa958619d",
       "title": "EUA e Israel lançam ataques de larga escala contra o Irã",
       "summary": "Estados Unidos e Israel realizaram ataques contra o Irã no primeiro dia de 2027. Os EUA utilizaram a 'Mãe de Todas as Bombas', considerada sua munição não nuclear mais poderosa. O Irã solicitou reunião de emergência diante da ofensiva.",
@@ -45068,6 +45097,15 @@
   ],
   "syncRuns": [
     {
+      "id": 983,
+      "checkedAt": "2027-01-02T13:21:08.814Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 11,
+      "itemsAdded": 1,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 982,
       "checkedAt": "2027-01-02T12:51:09.006Z",
       "sourcesChecked": 33,
@@ -45237,16 +45275,7 @@
       "itemsAdded": 0,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 964,
-      "checkedAt": "2027-01-02T03:51:07.382Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 14,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T12:51:09.006Z"
+  "updatedAt": "2027-01-02T13:21:08.814Z"
 }
