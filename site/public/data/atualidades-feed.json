@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "id": "227f63220e1599a430d551b2",
+      "title": "Sucessão no Irã após possível morte do líder supremo",
+      "summary": "Fontes iranianas de alto escalão discutem a sucessão no regime caso a morte de Mojtaba Khamenei seja confirmada. O jornal The New York Times afirmou que autoridades israelenses acreditam que o líder supremo do Irã foi morto em ofensiva americana e israelense.",
+      "repertoryTip": "Utilize para abordar geopolítica do Oriente Médio, conflitos internacionais e a importância da estabilidade de lideranças autoritárias para o equilíbrio de poder global.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Irã",
+        "Geopolítica",
+        "Conflito Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/quem-assume-o-poder-no-ira-em-caso-de-morte-do-lider-supremo.ghtml",
+      "publishedAt": "2027-01-02T14:56:45.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T15:21:34.722Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "05025ad087f0fac7c1c01fa1",
+      "title": "STF discute mudanças no regimento para impedir 'guerra de liminares'",
+      "summary": "O presidente do STF, ministro Edson Fachin, instou a Comissão de Regimento Interno a se reunir para discutir mudanças que visam impedir que um ministro decida sozinho derrubar a decisão de outro. A comissão é composta pelos ministros Kassio Nunes Marques, Alexandre de Moraes e Luiz Fux.",
+      "repertoryTip": "Cite como exemplo de tensão entre os Poderes e desafios à governabilidade judicial, discutindo a necessidade de regras claras para garantir a segurança jurídica e a harmonia entre os órgãos do Estado.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Supremo Tribunal Federal",
+        "Direito",
+        "Separação dos Poderes"
+      ],
+      "subjects": [
+        "Filosofia",
+        "Sociologia",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/fachin-quer-reuniao-de-comissao-para-mudar-regimento-sobre-liminares",
+      "publishedAt": "2027-01-02T14:54:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T15:21:34.722Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "449c831cb71fbf2b5c6e742c",
+      "title": "Brasil condena ataques dos EUA e Israel ao Irã",
+      "summary": "O governo brasileiro condenou a retomada dos ataques dos Estados Unidos e de Israel contra o Irã, classificando a ofensiva como uma 'flagrante violação ao direito internacional'. O comunicado aponta sério risco de renovação da escalada de hostilidades na região do Golfo Pérsico.",
+      "repertoryTip": "Apresente como exemplo da política externa brasileira e do papel da diplomacia na defesa do direito internacional e da resolução pacífica de conflitos.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Brasil",
+        "Direito Internacional",
+        "Conflito no Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/politica/noticia/2027/01/02/brasil-condena-retomada-de-ataques-dos-eua-ao-ira-violacao-ao-direito-internacional.ghtml",
+      "publishedAt": "2027-01-02T14:50:29.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T15:21:34.722Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "861a1ab50f3612cc5db77707",
       "title": "O que é a 'Mãe de Todas as Bombas' e qual o poder da arma dos EUA usada em ataques ao Irã",
       "summary": "Os Estados Unidos afirmam ter atingido a ilha de Farsi, no Irã, usando uma bomba considerada uma das armas não nucleares mais poderosas de seu arsenal.",
@@ -87,6 +168,31 @@
       "relevanceScore": 5
     },
     {
+      "id": "b65c4fcf31d76bc5c150052b",
+      "title": "Primeiro eclipse de 2027 acontece em 6 de fevereiro",
+      "summary": "O ano de 2027 terá cinco eclipses, sendo três da Lua e dois solares, um deles total, segundo a Nasa. Eclipse é um fenômeno astronômico que acontece quando um corpo celeste atravessa a sombra de outro.",
+      "repertoryTip": "Cite como exemplo de avanço da ciência e astronomia, podendo relacionar com a importância do investimento em pesquisa científica e educação científica para o desenvolvimento nacional.",
+      "axis": "educacao",
+      "secondaryAxes": [],
+      "topics": [
+        "Astronomia",
+        "Nasa",
+        "Fenômenos Naturais"
+      ],
+      "subjects": [
+        "Física",
+        "Ciências",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/primeiro-eclipse-de-2027-acontece-em-6-de-fevereiro-veja-o-calendario",
+      "publishedAt": "2027-01-02T14:42:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T15:21:34.722Z",
+      "relevanceScore": 3
+    },
+    {
       "id": "3bdc9769f43f6da7b8cac31e",
       "title": "RS terá novos temporais a partir deste sábado, alerta Defesa Civil",
       "summary": "O Rio Grande do Sul poderá registrar novos temporais a partir da tarde de sábado, com possibilidade de queda de granizo, ventos fortes e chuva intensa em diferentes regiões. Segundo a Defesa Civil estadual, as condições devem se agravar no domingo, com previsão de tempestades que poderão atingir praticamente todo o estado na segunda-feira.",
@@ -143,6 +249,33 @@
       "publishedDate": "2027-01-02",
       "curatedAt": "2027-01-02T14:51:17.155Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "212e0983ebcc6cf5430f021f",
+      "title": "EUA e Israel continuarão bombardeios contra o Irã, diz Trump",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou que continuará os bombardeios conjuntos com Israel contra o Irã até atingir uma 'vitória total', certificando que o país nunca terá armas nucleares. Trump também criticou a oposição democrata que busca acabar com a guerra.",
+      "repertoryTip": "Use para discutir o uso da força na política internacional, a proliferação nuclear e os impactos humanitários de conflitos armados na população civil.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Estados Unidos",
+        "Israel",
+        "Armas Nucleares"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/trump-coletiva-retomada-ataques-ira.ghtml",
+      "publishedAt": "2027-01-02T14:22:45.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T15:21:34.722Z",
+      "relevanceScore": 5
     },
     {
       "id": "241be6067362eb64f830b6ca",
@@ -45355,6 +45488,15 @@
   ],
   "syncRuns": [
     {
+      "id": 987,
+      "checkedAt": "2027-01-02T15:21:22.307Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 14,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 986,
       "checkedAt": "2027-01-02T14:51:00.978Z",
       "sourcesChecked": 33,
@@ -45524,16 +45666,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 968,
-      "checkedAt": "2027-01-02T05:51:20.600Z",
-      "sourcesChecked": 32,
-      "candidatesFound": 13,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T14:51:00.978Z"
+  "updatedAt": "2027-01-02T15:21:22.307Z"
 }
