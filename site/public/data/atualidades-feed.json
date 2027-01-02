@@ -44477,6 +44477,15 @@
       "storageMode": "static_fallback"
     },
     {
+      "id": 970,
+      "checkedAt": "2027-01-02T06:51:11.130Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 969,
       "checkedAt": "2027-01-02T06:21:12.164Z",
       "sourcesChecked": 33,
@@ -44637,16 +44646,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 952,
-      "checkedAt": "2027-01-01T21:51:02.551Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T06:52:30.232Z"
+  "updatedAt": "2027-01-02T06:51:11.130Z"
 }
