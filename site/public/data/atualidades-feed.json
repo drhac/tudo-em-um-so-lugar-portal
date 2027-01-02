@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "63cc1a5b6c0a7e7bd5d97ae6",
+      "title": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump",
+      "summary": "O diretor de Inteligência Nacional dos EUA e o diretor da CIA afirmaram que o governo iraniano dedicou recursos substanciais para preparar ataques contra autoridades do governo Trump. A declaração conjunta foi feita neste sábado (2).",
+      "repertoryTip": "Cite como exemplo de tensões geopolíticas atuais e conflitos no Oriente Médio, abordando relações internacionais, segurança global e diplomacia em redações de ENEM e vestibulares.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Geopolítica",
+        "Irã",
+        "Estados Unidos",
+        "Relações Internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-acusam-ira-de-preparar-ataques-contra-autoridades-do-governo-trump.ghtml",
+      "publishedAt": "2027-01-02T06:35:25.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T06:52:40.480Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "ed4e971a4c61058a8a5a06dd",
+      "title": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
+      "summary": "A Agência Internacional de Energia Atômica (AIEA) afirmou que está buscando informações das autoridades iranianas sobre a segurança nuclear local após um ataque a uma instalação no Irã. A agência ainda não recebeu resposta e está monitorando a situação.",
+      "repertoryTip": "Use para discutir proliferação nuclear, fiscalização internacional da ONU e riscos de conflitos armados envolvendo energia atômica, temas recorrentes em provas de Geografia e Redação.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico",
+        "social"
+      ],
+      "topics": [
+        "Energia Nuclear",
+        "ONU",
+        "Irã",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/agencia-nuclear-da-onu-monitora-situacao-apos-ataque-a-instalacao-no-ira.ghtml",
+      "publishedAt": "2027-01-02T06:23:12.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T06:52:40.480Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "99e4f23d7f00c5eacc86c18a",
       "title": "Aeroporto de Dubai cancela voos após ataques dos EUA e Israel ao Irã",
       "summary": "O Aeroporto Internacional de Dubai atrasou ou cancelou voos devido ao fechamento parcial temporário do espaço aéreo dos Emirados Árabes Unidos, em meio aos desdobramentos regionais dos ataques dos EUA e Israel ao Irã.",
@@ -44411,6 +44468,15 @@
   ],
   "syncRuns": [
     {
+      "id": 970,
+      "checkedAt": "2027-01-02T06:52:30.232Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 15,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 969,
       "checkedAt": "2027-01-02T06:21:12.164Z",
       "sourcesChecked": 33,
@@ -44580,16 +44646,7 @@
       "itemsAdded": 4,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 951,
-      "checkedAt": "2027-01-01T21:21:03.715Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 0,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T06:21:12.164Z"
+  "updatedAt": "2027-01-02T06:52:30.232Z"
 }
