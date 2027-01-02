@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "id": "476e93ce511437f28cb440f9",
+      "title": "Irã diz já ter começado resposta 'esmagadora' contra ataques de Israel e EUA",
+      "summary": "O alto comando militar conjunto do Irã confirmou ataques de Estados Unidos e Israel contra alvos em território iraniano e anunciou resposta classificada como 'esmagadora e decisiva'. A Aviação Civil do Irã suspendeu voos diante da escalada.",
+      "repertoryTip": "Use para discutir a corrida armamentista, a instabilidade regional e os riscos de conflitos armados em redações sobre direitos humanos e paz mundial.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Irã-Israel-EUA",
+        "Escalada Militar",
+        "Soberania Nacional"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/ira-diz-ja-ter-comecado-resposta-esmagadora-contra-ataques-de-israel-e-eua.ghtml",
+      "publishedAt": "2027-01-02T00:16:27.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T00:22:03.214Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "fe5b051117d72df004dbef93",
+      "title": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
+      "summary": "Mídia estatal iraniana relata que explosões foram ouvidas por todo o país, inclusive na capital, Teerã, após ataques dos Estados Unidos.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica no Oriente Médio e escalada militar envolvendo potências globais, útil para argumentar sobre soberania nacional e conflitos internacionais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito EUA-Irã",
+        "Geopolítica",
+        "Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "BBC News Brasil",
+      "sourceDomain": "www.bbc.com",
+      "sourceUrl": "https://www.bbc.com/portuguese/articles/cmd662n1wq4eo",
+      "publishedAt": "2027-01-02T00:10:51.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T00:22:03.214Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "01c5e061aeaa4c9e439bbb53",
+      "title": "EUA e Israel retomam ataques de larga escala contra o Irã",
+      "summary": "Estados Unidos e Israel retomaram ataques conjuntos de larga escala contra o Irã, com bombardeios em Teerã e outras cidades. O presidente americano, Donald Trump, confirmou a ofensiva envolvendo mísseis e aviões.",
+      "repertoryTip": "Apresente como evidência de intervenção estrangeira e desequilíbrio de poder global, relevante para textos sobre relações internacionais e direito internacional.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Ataques aéreos",
+        "Relações Internacionais",
+        "Conflito no Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+      "publishedAt": "2027-01-01T23:57:36.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T00:22:03.214Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "b3ed1f9e7432b2d22e177815",
       "title": "Israel confirma ataques contra comandantes militares e bases de mísseis do Irã",
       "summary": "As Forças Armadas de Israel confirmaram autoria de ataques contra o Irã nesta sexta-feira (1º). Os alvos incluíram comandantes militares, locais de lançamento de mísseis e sistemas de defesa aérea nas regiões central e oeste do país.",
@@ -26,6 +107,33 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T23:51:26.985Z",
       "relevanceScore": 5
+    },
+    {
+      "id": "f52b04f29da4eda839c6804a",
+      "title": "O que há na Montanha Pickaxe, o bunker secreto do Irã?",
+      "summary": "Complexo subterrâneo próximo a Natanz volta ao foco após novos ataques dos EUA e Israel. Sem acesso da AIEA, instalação cercada de sigilo alimenta especulações sobre o programa nuclear iraniano.",
+      "repertoryTip": "Utilize para abordar a proliferação nuclear, fiscalização internacional por órgãos como a AIEA e dilemas éticos da ciência aplicada à defesa.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Programa Nuclear",
+        "AIEA",
+        "Segurança Internacional"
+      ],
+      "subjects": [
+        "Física",
+        "Geografia",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/o-que-h%C3%A1-na-montanha-pickaxe-o-bunker-secreto-do-ir%C3%A3/a-78105976?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-01T23:42:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T00:22:03.214Z",
+      "relevanceScore": 4
     },
     {
       "id": "cb5483244e2c2fcff4178452",
@@ -551,6 +659,33 @@
       "publishedDate": "2027-01-01",
       "curatedAt": "2027-01-01T19:21:29.010Z",
       "relevanceScore": 4
+    },
+    {
+      "id": "6567a3f4b95f9265b35ee9f8",
+      "title": "Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha",
+      "summary": "O ex-banqueiro Daniel Vorcaro retornou à Papudinha, em Brasília, onde está preso desde março por envolvimento nas fraudes financeiras do Banco Master. Recebeu alta hospitalar e segue com tratamentos clínicos na prisão, aguardando resultado de biopsia.",
+      "repertoryTip": "Cite para discutir crimes de colarinho branco, fraudes financeiras e a atuação do sistema prisional e judiciário brasileiro contra corrupção.",
+      "axis": "historico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Fraude Financeira",
+        "Sistema Prisional",
+        "Corrupção"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Direito",
+        "Redação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/apos-alta-hospitalar-vorcaro-passa-ano-novo-na-papudinha",
+      "publishedAt": "2027-01-01T19:02:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T00:22:03.214Z",
+      "relevanceScore": 3
     },
     {
       "id": "74d7084438db69c99525c631",
@@ -44057,6 +44192,15 @@
   ],
   "syncRuns": [
     {
+      "id": 957,
+      "checkedAt": "2027-01-02T00:21:49.910Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 5,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 956,
       "checkedAt": "2027-01-01T23:51:13.530Z",
       "sourcesChecked": 33,
@@ -44226,16 +44370,7 @@
       "itemsAdded": 1,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 937,
-      "checkedAt": "2027-01-01T14:21:18.355Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 4,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-01T23:51:13.530Z"
+  "updatedAt": "2027-01-02T00:21:49.910Z"
 }
