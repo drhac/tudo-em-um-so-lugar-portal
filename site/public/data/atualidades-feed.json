@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "bf540690da4e3424f25820be",
+      "title": "EUA usam 'mãe de todas as bombas' contra o Irã: saiba detalhes sobre a arma",
+      "summary": "Os Estados Unidos usaram a bomba GBU-43/B no ataque contra o Irã, conforme confirmado pelo Exército dos EUA. O presidente americano, Donald Trump, confirmou a nova ofensiva militar por meio de post em rede social.",
+      "repertoryTip": "Utilize para discutir a influência dos Estados Unidos no Oriente Médio, os impactos de ataques conjuntos em larga escala e as tensões internacionais atuais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito EUA-Irã",
+        "Ofensiva militar",
+        "Relações internacionais"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-usam-mae-de-todas-as-bombas-contra-o-ira-saiba-detalhes-sobre-a-arma.ghtml",
+      "publishedAt": "2027-01-02T02:47:16.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T02:51:17.464Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "653e5ab9dff5b2944272e746",
+      "title": "EUA lançam 'mãe de todas as bombas' no Irã",
+      "summary": "Forças americanas lançaram sobre o Irã a bomba GBU-43/B MOAB, uma das maiores armas não nucleares do arsenal dos EUA, conhecida como 'mãe de todas as bombas'. A informação foi confirmada por autoridade à rede CNN.",
+      "repertoryTip": "Cite como exemplo de escalada militar e uso de armas de destruição massiva em conflitos geopolíticos contemporâneos, abordando consequências humanitárias e o papel das potências globais.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito EUA-Irã",
+        "Armas não nucleares",
+        "Geopolítica"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "DW Brasil",
+      "sourceDomain": "www.dw.com",
+      "sourceUrl": "https://www.dw.com/pt-br/eua-lan%C3%A7am-m%C3%A3e-de-todas-as-bombas-no-ir%C3%A3/a-80334286?maca=bra-rss-br-all-1030-rdf",
+      "publishedAt": "2027-01-02T02:16:00.000Z",
+      "publishedDate": "2027-01-01",
+      "curatedAt": "2027-01-02T02:51:17.464Z",
+      "relevanceScore": 5
+    },
+    {
       "id": "c3f2e23359f27637cb4b1192",
       "title": "Ex-negociador nuclear do Irã morre em ataque conjunto de Israel e EUA",
       "summary": "Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, e sua família foram mortos em um ataque conjunto dos Estados Unidos e de Israel, segundo a emissora estatal iraniana Press TV. Jalili era um dos nomes mais conhecidos da ala 'linha-dura' do Irã e rejeitava qualquer aproximação com o Ocidente.",
@@ -44273,6 +44327,15 @@
   ],
   "syncRuns": [
     {
+      "id": 962,
+      "checkedAt": "2027-01-02T02:51:07.314Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 16,
+      "itemsAdded": 2,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 961,
       "checkedAt": "2027-01-02T02:21:07.519Z",
       "sourcesChecked": 33,
@@ -44442,16 +44505,7 @@
       "itemsAdded": 3,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 943,
-      "checkedAt": "2027-01-01T17:21:05.292Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 18,
-      "itemsAdded": 3,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T02:21:07.519Z"
+  "updatedAt": "2027-01-02T02:51:07.314Z"
 }
