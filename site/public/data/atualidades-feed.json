@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "id": "16ec7cee8449dd4753b46ea5",
+      "title": "EUA e Israel retomam ataques de larga escala contra o Irã",
+      "summary": "Estados Unidos e Israel lançaram novos ataques contra o Irã, alegando que o país planejava ataques letais contra autoridades norte-americanas e desenvolve armas químicas. Países relataram mortes e centenas de feridos após a retomada do conflito.",
+      "repertoryTip": "Cite como exemplo de tensão geopolítica no Oriente Médio, abordando conflitos internacionais, segurança global e impactos na economia mundial, como oscilações do petróleo.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "historico"
+      ],
+      "topics": [
+        "Conflito Irã-Israel-EUA",
+        "Geopolítica",
+        "Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "História",
+        "Redação"
+      ],
+      "sourceName": "G1 Mundo",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/ataques-ao-ira-fotos-e-videos-videos-mostram-bombardeios-e-retaliacao-do-pais.ghtml",
+      "publishedAt": "2027-01-02T11:45:26.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T11:51:16.634Z",
+      "relevanceScore": 5
+    },
+    {
+      "id": "ea97654a263e8672067c24c2",
+      "title": "Famílias reaproveitam material escolar para reduzir despesas",
+      "summary": "Pais enfrentam altos custos com material escolar, com orçamentos chegando a R$ 4 mil para livros, e buscam alternativas como reaproveitamento para reduzir gastos no início do ano letivo.",
+      "repertoryTip": "Use para discutir desigualdade social, acesso à educação e o impacto dos custos escolares no orçamento das famílias brasileiras.",
+      "axis": "educacao",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Material escolar",
+        "Desigualdade social",
+        "Custo da educação"
+      ],
+      "subjects": [
+        "Sociologia",
+        "Redação",
+        "Educação"
+      ],
+      "sourceName": "Agência Brasil (EBC)",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas",
+      "publishedAt": "2027-01-02T11:32:00.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T11:51:16.634Z",
+      "relevanceScore": 4
+    },
+    {
+      "id": "f70dbbbfebf0a6f3b1895b35",
+      "title": "Ofensiva contra o Irã reacende temor de petróleo a US$ 100",
+      "summary": "Novos ataques de EUA e Israel contra o Irã elevam o risco de interrupção no fornecimento de petróleo no Oriente Médio, com expectativa de forte alta nos mercados globais de petróleo.",
+      "repertoryTip": "Relacione conflitos geopolíticos à economia global, mostrando como instabilidades regionais afetam preços de commodities e a inflação mundial.",
+      "axis": "geografico",
+      "secondaryAxes": [
+        "social"
+      ],
+      "topics": [
+        "Petróleo",
+        "Economia global",
+        "Conflito no Oriente Médio"
+      ],
+      "subjects": [
+        "Geografia",
+        "Economia",
+        "Redação"
+      ],
+      "sourceName": "G1 Economia",
+      "sourceDomain": "g1.globo.com",
+      "sourceUrl": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
+      "publishedAt": "2027-01-02T11:25:23.000Z",
+      "publishedDate": "2027-01-02",
+      "curatedAt": "2027-01-02T11:51:16.634Z",
+      "relevanceScore": 4
+    },
+    {
       "id": "d9c4eea55d057c4827d3706d",
       "title": "Líderes iranianos mortos em ataque dos EUA e Israel",
       "summary": "Ataque dos Estados Unidos e Israel ao Irã matou ao menos três líderes iranianos, incluindo Saeed Jalili, conselheiro e ex-negociador nuclear, e Kamran Daneshjoo, ex-ministro da Ciência. Israel afirma que o objetivo é destruir o programa nuclear iraniano.",
@@ -44737,6 +44818,15 @@
   ],
   "syncRuns": [
     {
+      "id": 980,
+      "checkedAt": "2027-01-02T11:51:03.714Z",
+      "sourcesChecked": 33,
+      "candidatesFound": 18,
+      "itemsAdded": 3,
+      "status": "ok",
+      "storageMode": "static_fallback"
+    },
+    {
       "id": 979,
       "checkedAt": "2027-01-02T11:21:08.446Z",
       "sourcesChecked": 33,
@@ -44906,16 +44996,7 @@
       "itemsAdded": 2,
       "status": "ok",
       "storageMode": "static_fallback"
-    },
-    {
-      "id": 961,
-      "checkedAt": "2027-01-02T02:21:07.519Z",
-      "sourcesChecked": 33,
-      "candidatesFound": 16,
-      "itemsAdded": 1,
-      "status": "ok",
-      "storageMode": "static_fallback"
     }
   ],
-  "updatedAt": "2027-01-02T11:21:08.446Z"
+  "updatedAt": "2027-01-02T11:51:03.714Z"
 }
